@@ -1,0 +1,152 @@
+[
+  {
+    "id": "far-001",
+    "question": "On December 31, 2026, Rizal Company had the following cash balances: Cash in bank - current account, P1,500,000; Cash in bank - payroll account, P500,000; Cash on hand (includes a customer post-dated check of P50,000), P250,000; Cash in bank - restricted for plant acquisition (to be paid in June 2027), P1,000,000; Three-month treasury bill maturing on February 15, 2027, P800,000. What amount should Rizal Company report as Cash and Cash Equivalents in its statement of financial position as of December 31, 2026?",
+    "options": [
+      "P2,200,000",
+      "P3,000,000",
+      "P3,050,000",
+      "P4,000,000"
+    ],
+    "answer": 1,
+    "explanation": "To determine Cash and Cash Equivalents:\n1. Cash in bank - current account: P1,500,000 (Included - unrestricted cash)\n2. Cash in bank - payroll account: P500,000 (Included - unrestricted cash)\n3. Cash on hand: P200,000 (Included; computed as P250,000 minus post-dated check of P50,000. Customer post-dated checks are accounts receivable, not cash)\n4. Cash restricted for plant acquisition: P0 (Excluded; restricted cash for non-current asset acquisition is presented under non-current assets, even if to be disbursed within 12 months)\n5. Treasury bill: P800,000 (Included; maturity is less than 3 months from acquisition date, thus qualifies as a cash equivalent)\n\nCalculation:\nP1,500,000 + P500,000 + P200,000 + P800,000 = P3,000,000.",
+    "difficulty": "medium",
+    "topic": "Cash and Cash Equivalents",
+    "reference": "PAS 7"
+  },
+  {
+    "id": "far-002",
+    "question": "Manila Corporation uses the allowance method to account for uncollectible accounts. During 2026, Manila wrote off P35,000 of accounts receivable as definitely uncollectible. In addition, Manila recovered P8,000 from an account previously written off. At December 31, 2026, Manila performed an aging of accounts receivable and estimated that P60,000 would be uncollectible. If the Allowance for Doubtful Accounts had a credit balance of P20,000 on January 1, 2026, what was the Bad Debt Expense for the year 2026?",
+    "options": [
+      "P33,000",
+      "P60,000",
+      "P67,000",
+      "P75,000"
+    ],
+    "answer": 2,
+    "explanation": "Using a T-account analysis for the Allowance for Doubtful Accounts (ADA):\n\nBeginning Balance (Cr.) = P20,000\nAdd: Recovery of written-off account (Cr.) = P8,000\nLess: Accounts written off (Dr.) = (P35,000)\nSubtotal before adjustment = P20,000 + P8,000 - P35,000 = P7,000 (Debit Balance)\n\nRequired Ending Balance (Cr.) = P60,000\nTo adjust from a P7,000 debit balance to a P60,000 credit balance, we need a credit adjustment:\nBad Debt Expense = P60,000 (required ending) + P7,000 (debit balance before adjustment) = P67,000.",
+    "difficulty": "medium",
+    "topic": "Receivables",
+    "reference": "PFRS 9"
+  },
+  {
+    "id": "far-003",
+    "question": "Bonifacio Inc. valued its inventory at Cost or Net Realizable Value (LCNRV), applied on an item-by-item basis. At year-end, the company had three inventory items with the following details:\nItem X: Cost P120,000; Selling Price P150,000; Estimated completion/disposal cost P40,000.\nItem Y: Cost P85,000; Selling Price P90,000; Estimated completion/disposal cost P10,000.\nItem Z: Cost P65,000; Selling Price P80,000; Estimated completion/disposal cost P10,000.\nWhat total amount should Bonifacio report as its year-end inventory?",
+    "options": [
+      "P245,000",
+      "P255,000",
+      "P260,000",
+      "P270,000"
+    ],
+    "answer": 2,
+    "explanation": "Net Realizable Value (NRV) is defined as Estimated Selling Price minus Estimated Costs of Completion and Disposal.\nLet us compute LCNRV item-by-item:\n\n- Item X: Cost P120,000 vs. NRV P110,000 (P150,000 - P40,000) -> Lower is P110,000\n- Item Y: Cost P85,000 vs. NRV P80,000 (P90,000 - P10,000) -> Lower is P80,000\n- Item Z: Cost P65,000 vs. NRV P70,000 (P80,000 - P10,000) -> Lower is P65,000\n\nTotal Inventory Value = P110,000 + P80,000 + P65,000 = P260,000.",
+    "difficulty": "easy",
+    "topic": "Inventories",
+    "reference": "PAS 2"
+  },
+  {
+    "id": "far-004",
+    "question": "On January 1, 2025, Katipunan Company purchased a machinery for P2,400,000. The machinery has an estimated useful life of 8 years and a residual value of P200,000. Katipunan uses the double-declining balance method for depreciation. On January 1, 2026, the company decided to switch to the straight-line depreciation method due to a change in the expected pattern of economic benefits. Residual value remained unchanged. What is the depreciation expense of Katipunan Company for the year ended December 31, 2026?",
+    "options": [
+      "P228,571",
+      "P250,000",
+      "P275,000",
+      "P300,000"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Compute Carrying Value on Dec 31, 2025 (after Year 1 DDB depreciation):\nDouble-declining rate = 2 / useful life = 2 / 8 = 25%\nYear 1 Depreciation (2025) = P2,400,000 * 25% = P600,000\nCarrying Value on Jan 1, 2026 = P2,400,000 - P600,000 = P1,800,000\n\nStep 2: Account for change in accounting estimate. A change in depreciation method is treated prospectively under PAS 8. Under PAS 16, we depreciate the remaining depreciable amount over the remaining useful life (7 years) using the straight-line method.\nRemaining Depreciable Amount = Carrying Value (P1,800,000) - Residual Value (P200,000) = P1,600,000\nRemaining Life = 7 years\n2026 Depreciation = P1,600,000 / 7 = P228,571.43.",
+    "difficulty": "hard",
+    "topic": "Property, Plant, and Equipment",
+    "reference": "PAS 16 / PAS 8"
+  },
+  {
+    "id": "far-005",
+    "question": "An entity owns a building that is leased out to an affiliate under an operating lease. The affiliate uses the building as its warehouse. In the entity's individual financial statements, how should this building be classified? And how should it be classified in the group's consolidated financial statements?",
+    "options": [
+      "Individual: Investment Property; Consolidated: Property, Plant, and Equipment",
+      "Individual: Property, Plant, and Equipment; Consolidated: Investment Property",
+      "Individual: Investment Property; Consolidated: Investment Property",
+      "Individual: Property, Plant, and Equipment; Consolidated: Property, Plant, and Equipment"
+    ],
+    "answer": 0,
+    "explanation": "Under PAS 40 (Investment Property), a property rented out to an affiliate qualifies as an investment property in the individual books of the lessor entity because it earns rentals and is not occupied by the owner.\nHowever, from the perspective of the group (consolidated level), the property is owner-occupied because it is used by a group member (the affiliate) in the ordinary course of business. Therefore, in the consolidated financial statements, the building must be reclassified as Property, Plant, and Equipment under PAS 16.",
+    "difficulty": "medium",
+    "topic": "Conceptual Framework & Presentation",
+    "reference": "PAS 40 / PAS 16"
+  },
+  {
+    "id": "far-006",
+    "question": "On January 1, 2026, Aguinaldo Corp. issued P5,000,000 of 10% term bonds at a yield of 12%. Interest is payable annually on December 31. The bonds mature in 5 years on December 31, 2030. The present value factors at 12% for 5 periods are: PV of 1 = 0.56743; PV of ordinary annuity of 1 = 3.60478. What is the initial carrying value of the bonds on January 1, 2026, and the interest expense for 2026?",
+    "options": [
+      "Carrying Value: P4,639,540; Interest Expense: P556,745",
+      "Carrying Value: P5,000,000; Interest Expense: P500,000",
+      "Carrying Value: P4,639,540; Interest Expense: P500,000",
+      "Carrying Value: P4,750,000; Interest Expense: P570,000"
+    ],
+    "answer": 0,
+    "explanation": "Initial carrying value is the present value of cash flows:\n- Principal: P5,000,000 * 0.56743 = P2,837,150\n- Interest Annuity: (P5,000,000 * 10%) * 3.60478 = P500,000 * 3.60478 = P1,802,390\n- Initial Carrying Value = P2,837,150 + P1,802,390 = P4,639,540\n\nInterest Expense for 2026 = Initial Carrying Value * Effective Yield Rate = P4,639,540 * 12% = P556,744.80 (rounded to P556,745).",
+    "difficulty": "hard",
+    "topic": "Liabilities",
+    "reference": "PFRS 9"
+  },
+  {
+    "id": "far-007",
+    "question": "Under PFRS 15, which of the following is NOT one of the five steps required to recognize revenue from contracts with customers?",
+    "options": [
+      "Identify the contract with a customer",
+      "Determine the transaction price",
+      "Determine the cost of goods sold for matching purposes",
+      "Allocate the transaction price to the performance obligations"
+    ],
+    "answer": 2,
+    "explanation": "The five steps for revenue recognition under PFRS 15 are:\n1. Identify the contract(s) with a customer.\n2. Identify the performance obligations in the contract.\n3. Determine the transaction price.\n4. Allocate the transaction price to the performance obligations in the contract.\n5. Recognize revenue when (or as) the entity satisfies a performance obligation.\nMatching cost of goods sold is not part of the 5-step model itself; revenue is recognized based on transfer of control.",
+    "difficulty": "easy",
+    "topic": "Leases & Revenue",
+    "reference": "PFRS 15"
+  },
+  {
+    "id": "far-008",
+    "question": "Quezon Corp. reports a profit before tax of P1,000,000 for 2026. The tax rate is 25%. In computing taxable income, the following items were identified: Interest income on government bonds (tax-exempt) of P100,000; Entertainment and representation expense (permanently non-deductible) of P50,000; Excess tax depreciation over accounting depreciation (temporary difference) of P150,000. What is the current tax expense and the deferred tax expense for 2026?",
+    "options": [
+      "Current Tax: P200,000; Deferred Tax: P37,500",
+      "Current Tax: P237,500; Deferred Tax: P37,500",
+      "Current Tax: P162,500; Deferred Tax: P37,500",
+      "Current Tax: P200,000; Deferred Tax: P25,000"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Compute Taxable Income:\nAccounting Profit before Tax = P1,000,000\nLess: Exempt Interest Income = (P100,000) (Permanent difference)\nAdd: Non-deductible Entertainment = P50,000 (Permanent difference)\nLess: Excess Tax Depreciation = (P150,000) (Temporary difference)\nTaxable Income = P800,000\n\nCurrent Tax Expense = Taxable Income * 25% = P800,000 * 25% = P200,000.\n\nStep 2: Compute Deferred Tax Expense:\nTemporary Difference = P150,000 (cumulative taxable temporary difference will lead to future taxable amounts, creating a Deferred Tax Liability)\nDeferred Tax Liability / Deferred Tax Expense = P150,000 * 25% = P37,500.",
+    "difficulty": "hard",
+    "topic": "Income Taxes & Employee Benefits",
+    "reference": "PAS 12"
+  },
+  {
+    "id": "far-009",
+    "question": "Which of the following is classified as an adjusting event after the reporting period under PAS 10?",
+    "options": [
+      "A major business combination occurring after the reporting period",
+      "The determination after the reporting period of the cost of assets purchased before the reporting period",
+      "Abrupt decline in the market value of investments after the reporting period",
+      "Destruction of a major production plant by fire after the reporting period"
+    ],
+    "answer": 1,
+    "explanation": "PAS 10 defines adjusting events as those that provide evidence of conditions that existed at the end of the reporting period. The determination of the cost of assets purchased before the reporting period provides direct confirmation of a liability/asset value that existed on December 31. Business combinations, market value declines, and plant fires occurring after December 31 represent conditions arising after the reporting period and are classified as non-adjusting events.",
+    "difficulty": "medium",
+    "topic": "Conceptual Framework & Presentation",
+    "reference": "PAS 10"
+  },
+  {
+    "id": "far-010",
+    "question": "Jacinto Corporation had 100,000 ordinary shares outstanding on January 1, 2026. On May 1, the corporation issued 12,000 shares. On September 1, the corporation purchased 6,000 treasury shares. On November 1, a 2-for-1 stock split was declared and distributed. What is the weighted average number of ordinary shares to be used in calculating basic earnings per share for the year ended December 31, 2026?",
+    "options": [
+      "106,000 shares",
+      "212,000 shares",
+      "206,000 shares",
+      "224,000 shares"
+    ],
+    "answer": 1,
+    "explanation": "Weighted Average Number of Shares calculation (reflecting retroactive adjustment for stock splits under PAS 33):\n\n1. Jan 1 - Apr 30 (4 months): 100,000 shares * 4/12 = 33,333.33\n2. May 1 - Aug 31 (4 months): (100,000 + 12,000) = 112,000 shares * 4/12 = 37,333.33\n3. Sept 1 - Dec 31 (4 months): (112,000 - 6,000) = 106,000 shares * 4/12 = 35,333.33\n\nWeighted average before split = 33,333.33 + 37,333.33 + 35,333.33 = 106,000 shares.\n\nSince a 2-for-1 stock split occurred on November 1, it must be applied retroactively to all shares outstanding during the period:\nWeighted Average Shares = 106,000 * 2 = 212,000 shares.",
+    "difficulty": "medium",
+    "topic": "Shareholders' Equity & Earnings Per Share",
+    "reference": "PAS 33"
+  }
+]

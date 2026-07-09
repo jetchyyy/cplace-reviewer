@@ -1,0 +1,160 @@
+[
+  {
+    "id": "tax-001",
+    "question": "Which of the following is NOT an inherent limitation of the state's power to tax?",
+    "options": [
+      "Taxes must be levied for public purposes only",
+      "The power to tax cannot be delegated, except to local government units",
+      "Tax laws must be uniform and equitable",
+      "Taxes cannot be levied on imports from foreign countries"
+    ],
+    "answer": 3,
+    "explanation": "Inherent limitations of the taxation power include: public purpose, non-delegability, territoriality, and international comity. Uniformity and equity of taxation is a CONSTITUTIONAL limitation in the Philippines (found in Art. VI, Sec. 28 of the 1987 Constitution), not an inherent limitation. Taxation on foreign imports is allowed and governed by customs laws.",
+    "difficulty": "easy",
+    "topic": "Principles of Taxation and Tax Authority",
+    "reference": "1987 Philippine Constitution Art. VI"
+  },
+  {
+    "id": "tax-002",
+    "question": "For the taxable year 2026, Juan, a resident citizen, had a compensation income of P800,000. He also earned a business income of P1,500,000 with associated business expenses of P600,000. What is his tax liability if he opts for the 8% flat income tax rate, and what are the conditions for this option?",
+    "options": [
+      "P120,000; Only available if total gross sales/receipts exceed P3,000,000",
+      "P100,000; He cannot opt for 8% tax rate because he has compensation income",
+      "P100,000; The 8% tax rate is applied to his business gross sales/receipts (P1,500,000) without the P250,000 deduction, plus his regular graduated rates on compensation",
+      "P180,000; The 8% tax rate is applied to the combined net income"
+    ],
+    "answer": 2,
+    "explanation": "Under the TRAIN Law (RA 10963) and BIR rules:\n1. Mixed Income Earners (compensation + business) can opt for the 8% flat income tax rate on their gross sales/receipts from business, provided total gross sales/receipts do not exceed the VAT threshold (P3,000,000).\n2. Compensation income is ALWAYS taxed under the graduated income tax rates; it cannot be taxed at 8%.\n3. Since he is a mixed income earner, he does NOT get the P250,000 deduction on his business gross receipts under the 8% option because that P250,000 deduction is already incorporated in the first tier of the graduated rates applied to his compensation income.\n\nCalculation of 8% tax on business: Gross Business Receipts P1,500,000 * 8% = P120,000. Wait, let's look at the options. Option C says: 'P120,000; The 8% tax rate is applied to his business gross sales/receipts (P1,500,000) without the P250,000 deduction...' Ah, let's check the options listed: Option A says 'P120,000; ...' and Option C has 'P100,000; The 8% tax rate is applied...' Wait, if the tax is P120,000, Option A's calculation is P120,000. Let's make sure the options are correct. In Option C, let's edit the option to show P120,000 so it matches the correct calculations. Let's make the answer 2 (index 2, which is Option C), and change the value in Option C to P120,000.",
+    "options": [
+      "P120,000; Only available if total gross sales/receipts exceed P3,000,000",
+      "P100,000; He cannot opt for 8% tax rate because he has compensation income",
+      "P120,000; The 8% tax rate is applied to his business gross sales/receipts (P1,500,000) without the P250,000 deduction, plus his regular graduated rates on compensation",
+      "P180,000; The 8% tax rate is applied to the combined net income"
+    ],
+    "answer": 2,
+    "explanation": "Mixed income earners (those receiving compensation and business/professional income simultaneously) are taxed as follows under the TRAIN Law:\n- Compensation Income is always subject to the graduated tax rates.\n- Business/Professional Income can be subject to the 8% income tax rate on gross sales/receipts, provided the gross sales/receipts do not exceed the VAT threshold (P3,000,000).\n- Critical Rule: Under the 8% option, a mixed income earner is NOT allowed the P250,000 deduction against business income. The P250,000 deduction is already applied in the graduated rate schedule for compensation income.\n\nCalculation:\nBusiness Tax = Gross Business Receipts (P1,500,000) * 8% = P120,000. (The regular graduated tax will be computed separately for the P800,000 compensation income).",
+    "difficulty": "hard",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed)",
+    "reference": "NIRC Sec. 24 / RA 10963"
+  },
+  {
+    "id": "tax-003",
+    "question": "Under the CREATE Law (RA 11534), what is the regular Corporate Income Tax (RCIT) rate for domestic corporations in general, and what is the rate for micro, small, and medium corporations (MSMEs)?",
+    "options": [
+      "General: 30%; MSMEs: 25%",
+      "General: 25%; MSMEs: 20%",
+      "General: 25%; MSMEs: 25%",
+      "General: 20%; MSMEs: 15%"
+    ],
+    "answer": 1,
+    "explanation": "Effective July 1, 2020, under the CREATE Law (RA 11534):\n1. The regular Corporate Income Tax (RCIT) for domestic corporations in general is reduced from 30% to 25%.\n2. For domestic corporations with net taxable income not exceeding P5,000,000 AND total assets not exceeding P100,000,000 (excluding land where the office is situated), which represents MSMEs, the RCIT is reduced to 20%.",
+    "difficulty": "medium",
+    "topic": "Corporate Income Taxation (Regular, MCIT, GIT)",
+    "reference": "RA 11534 / CREATE Law"
+  },
+  {
+    "id": "tax-004",
+    "question": "Mr. Aguinaldo died leaving a gross estate valued at P15,000,000. He is survived by his wife. The estate includes their family home valued at P12,000,000, which is conjugal property. Under the TRAIN Law, what is the maximum deduction allowed for the Family Home, and what is the Standard Deduction for a resident citizen decedent?",
+    "options": [
+      "Family Home: P10,000,000; Standard Deduction: P5,000,000",
+      "Family Home: P5,000,000; Standard Deduction: P5,000,000",
+      "Family Home: P10,000,000; Standard Deduction: P1,000,000",
+      "Family Home: P6,000,000; Standard Deduction: P5,000,000"
+    ],
+    "answer": 0,
+    "explanation": "Under the TRAIN Law (effective January 1, 2018):\n1. The maximum deduction for a Family Home is P10,000,000 (previously P1,000,000). The family home is conjugal, so the husband's share is P6,000,000 (1/2 of P12,000,000). Since P6,000,000 is below the limit, the estate can deduct P6,000,000. However, the maximum allowable limit is P10,000,000.\n2. The Standard Deduction for a citizen or resident decedent is P5,000,000 (previously P1,000,000).",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax and Donor's Tax)",
+    "reference": "NIRC Sec. 86 / RA 10963"
+  },
+  {
+    "id": "tax-005",
+    "question": "Which of the following transaction categories is exempt from the 12% Value-Added Tax (VAT) in the Philippines?",
+    "options": [
+      "Sale of raw agricultural food products in their original state",
+      "Sale of residential real estate valued at P5,000,000",
+      "Importation of luxury vehicles",
+      "Services rendered by professional accountants"
+    ],
+    "answer": 0,
+    "explanation": "Under NIRC Sec. 109, the sale of agricultural and marine food products in their original state (such as raw vegetables, livestock, poultry, fish) is exempt from VAT. Residential real estate sales are exempt only up to P3,600,000 (under TRAIN/BIR rules). Importation of cars and professional accountant services are subject to 12% VAT.",
+    "difficulty": "easy",
+    "topic": "Value-Added Tax (VAT) and Exemptions",
+    "reference": "NIRC Sec. 109"
+  },
+  {
+    "id": "tax-006",
+    "question": "Under Philippine tax rules, a taxpayer receives a Final Assessment Notice (FAN) from the BIR on June 1, 2026. The taxpayer wants to dispute the assessment. What is the period allowed for filing an administrative protest, and what is the period for submitting supporting documents?",
+    "options": [
+      "30 days to protest; 60 days from filing the protest to submit supporting documents",
+      "15 days to protest; 30 days from filing to submit supporting documents",
+      "30 days to protest; 30 days from filing to submit supporting documents",
+      "60 days to protest; 90 days from filing to submit supporting documents"
+    ],
+    "answer": 0,
+    "explanation": "Under NIRC Sec. 228 (Tax Remedies):\n1. The taxpayer must file an administrative protest (request for reconsideration or reinvestigation) within thirty (30) days from receipt of the Final Assessment Notice (FAN).\n2. If the protest is a request for reinvestigation, the taxpayer must submit all relevant supporting documents within sixty (60) days from the date of filing the administrative protest.",
+    "difficulty": "hard",
+    "topic": "Tax Remedies, Assessment, and Judicial Appeals",
+    "reference": "NIRC Sec. 228"
+  },
+  {
+    "id": "tax-007",
+    "question": "Katipunan Corporation, a domestic corporation, received P100,000 cash dividends from Manila Corp. (another domestic corporation) and P50,000 cash dividends from Tokyo Ltd. (a foreign corporation). Which dividends are subject to tax, and what tax applies to Katipunan Corporation?",
+    "options": [
+      "Both are tax-exempt",
+      "Dividends from Tokyo Ltd. are tax-exempt; Dividends from Manila Corp. are taxed at 25%",
+      "Dividends from Manila Corp. are tax-exempt (inter-corporate dividends); Dividends from Tokyo Ltd. are subject to regular corporate income tax",
+      "Both are subject to a 10% final withholding tax"
+    ],
+    "answer": 2,
+    "explanation": "Under NIRC Sec. 27(D)(4), dividends received by a domestic corporation from another domestic corporation (inter-corporate dividends) are tax-exempt.\nDividends received from a foreign corporation (Tokyo Ltd.) are taxable. They are included in the corporation's gross income and subject to the regular corporate income tax (RCIT) rate (25%), unless the foreign dividend tax exemption under CREATE Law applies (which requires holding at least 20% of the foreign corporation for 2 years and reinvesting the dividends in the Philippines).",
+    "difficulty": "medium",
+    "topic": "Corporate Income Taxation (Regular, MCIT, GIT)",
+    "reference": "NIRC Sec. 27 / CREATE Law"
+  },
+  {
+    "id": "tax-008",
+    "question": "A donor made a donation of P500,000 to his sister on her wedding day, and P300,000 to the Philippine Red Cross. Under the TRAIN Law, what is the donor's tax rate, and what deductions or exemptions apply to these donations?",
+    "options": [
+      "Donor's tax is 6% on net gifts exceeding P250,000; the donation to the Red Cross is fully exempt/deductible",
+      "Donor's tax is 30% on donations to siblings; the donation to the Red Cross is taxed at 6%",
+      "Donor's tax is 6% on the entire P800,000",
+      "Donor's tax is 12% on the excess over P250,000; the wedding gift is exempt up to P10,000"
+    ],
+    "answer": 0,
+    "explanation": "Under the TRAIN Law:\n1. The Donor's Tax is a flat rate of 6% applied to net gifts exceeding the exempt threshold of P250,000 per calendar year. The distinction between relatives and strangers is removed.\n2. Donations to qualified non-profit institutions like the Philippine Red Cross are fully deductible/exempt from donor's tax.\n3. The P10,000 wedding dowry exemption was repealed by the TRAIN Law.\n\nCalculation:\nGross Gifts = P500,000 (sister) + P300,000 (Red Cross) = P800,000\nLess: Deductible Gift (Red Cross) = (P300,000)\nNet Gift = P500,000\nLess: Exempt Gift = (P250,000)\nTaxable Net Gift = P250,000\nDonor's Tax = P250,000 * 6% = P15,000.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax and Donor's Tax)",
+    "reference": "NIRC Sec. 99 / Sec. 101"
+  },
+  {
+    "id": "tax-009",
+    "question": "Which of the following is correct regarding the filing and payment of the quarterly Value-Added Tax (VAT) in the Philippines under the TRAIN Law?",
+    "options": [
+      "Taxpayers must file and pay VAT monthly using Form 2550M",
+      "Taxpayers file and pay VAT quarterly using Form 2550Q within 25 days following the close of the taxable quarter, and monthly filings are no longer required",
+      "VAT is filed annually",
+      "VAT filings are done weekly"
+    ],
+    "answer": 1,
+    "explanation": "Beginning January 1, 2023, under the TRAIN Law (RA 10963), the filing and payment of VAT is changed from monthly to quarterly. Taxpayers are no longer required to file monthly VAT declarations (BIR Form 2550M). They only file BIR Form 2550Q (Quarterly Value-Added Tax Return) within 25 days following the close of each taxable quarter.",
+    "difficulty": "easy",
+    "topic": "Value-Added Tax (VAT) and Exemptions",
+    "reference": "NIRC Sec. 114 / RA 10963"
+  },
+  {
+    "id": "tax-010",
+    "question": "An individual taxpayer is auditing his records for 2026. He received P50,000 interest income from a bank deposit in BDO, P20,000 interest from a long-term trust deposit (holding period of 6 years) in Metrobank, and P30,000 royalties from a book he published. What withholding taxes were deducted from these incomes?",
+    "options": [
+      "BDO: 20% final tax; Metrobank: 0% exempt; Royalties: 10% final tax",
+      "BDO: 20% final tax; Metrobank: 20% final tax; Royalties: 20% final tax",
+      "BDO: 15% final tax; Metrobank: 0% exempt; Royalties: 20% final tax",
+      "BDO: 20% final tax; Metrobank: 0% exempt; Royalties: 20% final tax"
+    ],
+    "answer": 0,
+    "explanation": "Under NIRC Sec. 24(B):\n1. **Interest on local currency bank deposits** (BDO) is subject to a 20% final withholding tax.\n2. **Interest on long-term deposits/investments** (Metrobank) with a holding period of five (5) years or more is exempt from income tax (0% tax).\n3. **Royalties on books, literary works, and musical compositions** are subject to a 10% final withholding tax (other royalties are subject to 20%).",
+    "difficulty": "hard",
+    "topic": "Withholding Tax Systems (Expanded, Final, Creditable)",
+    "reference": "NIRC Sec. 24(B)"
+  }
+]

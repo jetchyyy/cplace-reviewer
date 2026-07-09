@@ -1,0 +1,78 @@
+[
+  {
+    "id": "form-001",
+    "subjectCode": "MAS",
+    "name": "Breakeven Point (Units)",
+    "equation": "BEP (Units) = Fixed Costs / (Price - Variable Cost)",
+    "variables": [
+      "Fixed Costs: Total fixed overhead and expenses",
+      "Price: Selling price per unit",
+      "Variable Cost: Product variable cost per unit"
+    ],
+    "explanation": "Calculates the exact unit sales volume needed to make zero operating income before tax.",
+    "example": "If Fixed Costs = P600,000, Price = P150, and Variable Cost = P90. BEP = P600,000 / (P150 - P90) = P600,000 / P60 = 10,000 units."
+  },
+  {
+    "id": "form-002",
+    "subjectCode": "MAS",
+    "name": "Degree of Operating Leverage (DOL)",
+    "equation": "DOL = Contribution Margin / Operating Income",
+    "variables": [
+      "Contribution Margin: Gross Sales less total Variable Costs",
+      "Operating Income: Profit before tax and interest"
+    ],
+    "explanation": "Measures how sensitive operating income is to percentage changes in sales revenue. A high DOL indicates high operational risk.",
+    "example": "If CM = P300,000 and Operating Income = P100,000, DOL = 3.0. A 10% sales increase will generate a 30% profit increase."
+  },
+  {
+    "id": "form-003",
+    "subjectCode": "MAS",
+    "name": "Net Present Value (NPV)",
+    "equation": "NPV = Sum of [CF_t / (1 + r)^t] - Initial Investment",
+    "variables": [
+      "CF_t: Net cash inflow-outflow in period t",
+      "r: Cost of capital (discount rate)",
+      "t: Time period index"
+    ],
+    "explanation": "Calculates the net wealth added to the company by a capital investment project, in today's money value.",
+    "example": "Initial outlay = P500,000; Annual cash flows = P150,000 for 5 years at 10% discount rate. PV of cash flows = P150,000 * 3.79079 = P568,619. NPV = P568,619 - P500,000 = P68,619."
+  },
+  {
+    "id": "form-004",
+    "subjectCode": "FAR",
+    "name": "Earnings Per Share (Basic EPS)",
+    "equation": "Basic EPS = (Net Income - Preferred Dividends) / Weighted Average Shares Outstanding",
+    "variables": [
+      "Net Income: Net profit after tax",
+      "Preferred Dividends: Declared or cumulative preferred share distributions",
+      "Weighted Average Shares: Number of ordinary shares outstanding adjusted for stock splits/dividends"
+    ],
+    "explanation": "Calculates the portion of profit allocated to each outstanding share of common stock.",
+    "example": "Net Income = P1,000,000; Preferred Dividends = P100,000; Weighted Average Shares = 450,000 shares. EPS = (P1,000,000 - P100,000) / 450,000 = P2.00 per share."
+  },
+  {
+    "id": "form-005",
+    "subjectCode": "FAR",
+    "name": "Asset Turnover Ratio",
+    "equation": "Asset Turnover = Net Sales / Average Total Assets",
+    "variables": [
+      "Net Sales: Total revenues less sales returns and discounts",
+      "Average Total Assets: (Beginning Assets + Ending Assets) / 2"
+    ],
+    "explanation": "Measures how efficiently a company uses its assets to generate sales revenue.",
+    "example": "Net Sales = P2,000,000. Beginning Assets = P900,000. Ending Assets = P1,100,000. Average Assets = P1,000,000. Asset Turnover = P2,000,000 / P1,000,000 = 2.0 times."
+  },
+  {
+    "id": "form-006",
+    "subjectCode": "TAX",
+    "name": "Individual Graduated Income Tax (2023-Present)",
+    "equation": "Tax = Flat Base Tax + [Rate % * (Taxable Income - Bracket Floor)]",
+    "variables": [
+      "Bracket Floor: The lower limit of the taxpayer's current income bracket",
+      "Rate %: Graduated marginal tax rate (e.g. 15%, 20%, 25%, 30%, 35%)",
+      "Flat Base Tax: Accumulated tax from lower brackets"
+    ],
+    "explanation": "Philippine tax computation for compensation or business income under regular graduated schedules.",
+    "example": "If taxable income is P500,000. It falls in the P400,000 - P800,000 bracket. Base tax is P22,500 + 20% of excess over P400,000. Tax = P22,500 + 20% * (P500,000 - P400,000) = P22,500 + P20,000 = P42,500."
+  }
+]

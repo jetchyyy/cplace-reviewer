@@ -1,0 +1,128 @@
+[
+  {
+    "id": "far",
+    "name": "Financial Accounting and Reporting",
+    "code": "FAR",
+    "difficulty": "Medium",
+    "studyTime": "120 Hours",
+    "description": "Covers corporate transactions, conceptual frameworks, financial statement presentation, assets, liabilities, and equity standard treatments.",
+    "iconName": "BookOpen",
+    "coverage": [
+      "Conceptual Framework for Financial Reporting",
+      "Presentation of Financial Statements (PAS 1)",
+      "Inventories (PAS 2) & Cost of Goods Sold",
+      "Property, Plant, and Equipment (PAS 16) & Depreciation",
+      "Intangibles (PAS 38) & Goodwill",
+      "Financial Instruments (PFRS 9) & Investments",
+      "Liabilities, Provisions, and Contingencies (PAS 37)",
+      "Shareholders' Equity & Earnings Per Share",
+      "Leases (PFRS 16) & Revenue Recognition (PFRS 15)",
+      "Income Taxes (PAS 12) & Employee Benefits"
+    ]
+  },
+  {
+    "id": "afar",
+    "name": "Advanced Financial Accounting and Reporting",
+    "code": "AFAR",
+    "difficulty": "Hard",
+    "studyTime": "140 Hours",
+    "description": "Advanced topics including partnerships, consolidations, business combinations, foreign exchange, joint ventures, and standard cost accounting.",
+    "iconName": "Award",
+    "coverage": [
+      "Partnership Formation, Operation, Dissolution, and Liquidation",
+      "Corporate Liquidation & Insolvency Procedures",
+      "Revenue from Contracts with Customers (PFRS 15) - Special Cases",
+      "Business Combinations (PFRS 3) & Acquisition Accounting",
+      "Consolidated Financial Statements (PFRS 10)",
+      "Foreign Currency Transactions and Translation (PAS 21)",
+      "Joint Arrangements (PFRS 11) & Associate Investments",
+      "Cost Accounting (Job-Order, Process, and Activity-Based Costing)",
+      "Standard Costing & Variance Analysis",
+      "Nonprofit Organizations & Government Accounting"
+    ]
+  },
+  {
+    "id": "aud",
+    "name": "Auditing",
+    "code": "AUD",
+    "difficulty": "Hard",
+    "studyTime": "130 Hours",
+    "description": "Combines theory of auditing (professional ethics, standards, risk models) and auditing problems (substantive testing of accounting balances).",
+    "iconName": "FileText",
+    "coverage": [
+      "Philippine Standards on Auditing (PSA) Overview",
+      "Auditor's Professional Ethics & Responsibilities",
+      "Audit Planning, Risk Assessment, and Materiality",
+      "Internal Control Evaluation and IT Environment Audits",
+      "Audit Evidence, Substantive Procedures, and Sampling",
+      "Audit of Cash and Cash Equivalents",
+      "Audit of Receivables & Sales Transactions",
+      "Audit of Inventories & Cost of Sales",
+      "Audit of Property, Plant, Equipment & Investments",
+      "Auditor's Reports & Modifying Opinions (PSA 700/705)"
+    ]
+  },
+  {
+    "id": "tax",
+    "name": "Taxation",
+    "code": "TAX",
+    "difficulty": "Medium",
+    "studyTime": "110 Hours",
+    "description": "Covers national tax principles under the TRAIN and CREATE Laws, including income tax, transfer taxes, VAT, excise, and tax remedies.",
+    "iconName": "Percent",
+    "coverage": [
+      "Principles of Taxation and Tax Authority",
+      "Individual Income Taxation (Compensation, Self-Employed)",
+      "Corporate Income Taxation (Regular, MCIT, GIT)",
+      "Partnerships, Estates, and Trusts Taxation",
+      "Transfer Taxes (Estate Tax and Donor's Tax)",
+      "Value-Added Tax (VAT) and Exemptions",
+      "Percentage Taxes & Excise Regulations",
+      "Withholding Tax Systems (Expanded, Final, Creditable)",
+      "Local Government Taxation & Preferential Tax Rates",
+      "Tax Remedies, Assessment, and Judicial Appeals"
+    ]
+  },
+  {
+    "id": "rfbt",
+    "name": "Regulatory Framework for Business Transactions",
+    "code": "RFBT",
+    "difficulty": "Hard",
+    "studyTime": "150 Hours",
+    "description": "Commercial and mercantile legal framework in the Philippines, containing obligations, contracts, partnership laws, and special regulations.",
+    "iconName": "Scale",
+    "coverage": [
+      "Law on Obligations (Art. 1156 - 1304)",
+      "Law on Contracts (Art. 1305 - 1422)",
+      "Law on Sales (Art. 1458 - 1637)",
+      "Credit Transactions (Pledge, Mortgage, Antichresis)",
+      "Law on Partnerships (Art. 1767 - 1867)",
+      "Revised Corporation Code (RA 11232)",
+      "Cooperative Code of the Philippines (RA 9520)",
+      "Bouncing Checks Law (BP 22) & Anti-Money Laundering (AMLA)",
+      "Intellectual Property Code & Data Privacy Act",
+      "Securities Regulation Code (SRC) & PDIC Charter"
+    ]
+  },
+  {
+    "id": "mas",
+    "name": "Management Advisory Services",
+    "code": "MAS",
+    "difficulty": "Medium",
+    "studyTime": "120 Hours",
+    "description": "Evaluates cost behavior, planning, budgeting, financial analysis, capital budgeting, and strategic performance metrics.",
+    "iconName": "TrendingUp",
+    "coverage": [
+      "Role and Scope of Management Advisory Services",
+      "Cost Behavior Analysis & Segregation (High-Low, Regression)",
+      "Cost-Volume-Profit (CVP) Analysis & Breakeven",
+      "Master Budgeting & Operational Planning",
+      "Standard Costing & Variance Analysis",
+      "Responsibility Accounting, Decentralization & Transfer Pricing",
+      "Relevant Costing & Short-Term Non-Routine Decisions",
+      "Capital Budgeting & Long-Term Investment Choices",
+      "Financial Statement Analysis & Ratio Interpretation",
+      "Strategic Management (Balanced Scorecard, Just-In-Time)"
+    ]
+  }
+]

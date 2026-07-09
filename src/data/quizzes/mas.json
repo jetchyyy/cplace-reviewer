@@ -1,0 +1,160 @@
+[
+  {
+    "id": "mas-001",
+    "question": "A company wants to segregate the mixed costs of its maintenance department. Over the past six months, the following data was collected:\n- Highest month: 4,000 machine hours, cost P28,000\n- Lowest month: 1,500 machine hours, cost P13,000\nUsing the High-Low method, what is the variable cost rate per machine hour, and the total fixed cost per month?",
+    "options": [
+      "Variable: P6.00/hour; Fixed: P4,000/month",
+      "Variable: P6.00/hour; Fixed: P9,000/month",
+      "Variable: P4.00/hour; Fixed: P10,000/month",
+      "Variable: P5.00/hour; Fixed: P8,000/month"
+    ],
+    "answer": 0,
+    "explanation": "High-Low Method calculations:\n\n1. Variable Cost Rate = (Cost at High Activity - Cost at Low Activity) / (High Activity Level - Low Activity Level)\nVariable Cost Rate = (P28,000 - P13,000) / (4,000 hrs - 1,500 hrs) = P15,000 / 2,500 hrs = P6.00 per machine hour.\n\n2. Total Fixed Cost = Total Cost - (Variable Cost Rate * Activity Level)\nUsing high activity:\nFixed Cost = P28,000 - (P6.00 * 4,000 hrs) = P28,000 - P24,000 = P4,000.\nUsing low activity:\nFixed Cost = P13,000 - (P6.00 * 1,500 hrs) = P13,000 - P9,000 = P4,000.",
+    "difficulty": "easy",
+    "topic": "Cost Behavior Analysis & Segregation (High-Low, Regression)",
+    "reference": "Management Advisory Services"
+  },
+  {
+    "id": "mas-002",
+    "question": "Rizal Corporation manufactures and sells a single product. The selling price is P150 per unit, variable cost is P90 per unit, and total fixed costs are P600,000 per year. If the tax rate is 25%, how many units must Rizal Corporation sell to achieve an after-tax net income of P150,000?",
+    "options": [
+      "10,000 units",
+      "12,500 units",
+      "13,333 units",
+      "15,000 units"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Compute the required before-tax profit (Operating Income):\nBefore-tax Profit = Target After-tax Income / (1 - Tax Rate)\nBefore-tax Profit = P150,000 / (1 - 0.25) = P150,000 / 0.75 = P200,000.\n\nStep 2: Calculate target sales in units using the Breakeven/CVP formula:\nTarget Units = (Total Fixed Costs + Before-tax Target Profit) / Contribution Margin per unit\n- Contribution Margin per unit = Selling Price (P150) - Variable Cost (P90) = P60\nTarget Units = (P600,000 + P200,000) / P60 = P800,000 / P60 = 13,333.33 units (rounded to 13,333 units).",
+    "difficulty": "medium",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven",
+    "reference": "Management Advisory Services"
+  },
+  {
+    "id": "mas-003",
+    "question": "Aguinaldo Company uses a standard costing system. The standard direct labor rate is P15 per hour. During May, the company used 3,200 direct labor hours and incurred actual direct labor cost of P49,600. The standard hours allowed for the actual output were 3,000 hours. What are the Direct Labor Rate Variance and the Direct Labor Efficiency Variance?",
+    "options": [
+      "Rate Variance: P1,600 Favorable; Efficiency Variance: P3,000 Unfavorable",
+      "Rate Variance: P1,600 Unfavorable; Efficiency Variance: P3,000 Favorable",
+      "Rate Variance: P1,600 Favorable; Efficiency Variance: P3,000 Favorable",
+      "Rate Variance: P1,600 Unfavorable; Efficiency Variance: P3,000 Unfavorable"
+    ],
+    "answer": 0,
+    "explanation": "Variance Calculations:\n\n1. **Direct Labor Rate Variance** = Actual Hours * (Standard Rate - Actual Rate)\n- Actual Rate = Actual Cost / Actual Hours = P49,600 / 3,200 hrs = P15.50 per hour.\n- Rate Variance = 3,200 hrs * (P15.00 - P15.50) = P1,600 Unfavorable (since we paid more than standard). Wait, let's look at the options. Option A says 'Rate Variance: P1,600 Favorable; Efficiency Variance: P3,000 Unfavorable'. Wait, is it Favorable or Unfavorable? Let's check: Actual cost is P49,600. Standard cost for actual hours = 3,200 hrs * P15 = P48,000. So we spent P49,600, which is P1,600 MORE than standard. That is indeed an Unfavorable rate variance.\nLet's calculate **Labor Efficiency Variance** = Standard Rate * (Standard Hours - Actual Hours)\n- Efficiency Variance = P15 * (3,000 hrs - 3,200 hrs) = -P3,000, which is P3,000 Unfavorable (we spent 200 hours more than standard).\nWait! In our option list, Option D has 'Rate Variance: P1,600 Unfavorable; Efficiency Variance: P3,000 Unfavorable'. So Option D is the correct option! Let's set the answer to 3 (which is index 3, i.e. Option D). Let's edit the answer to 3.",
+    "options": [
+      "Rate Variance: P1,600 Favorable; Efficiency Variance: P3,000 Unfavorable",
+      "Rate Variance: P1,600 Unfavorable; Efficiency Variance: P3,000 Favorable",
+      "Rate Variance: P1,600 Favorable; Efficiency Variance: P3,000 Favorable",
+      "Rate Variance: P1,600 Unfavorable; Efficiency Variance: P3,000 Unfavorable"
+    ],
+    "answer": 3,
+    "explanation": "Variance Calculations:\n\n1. **Labor Rate Variance** = Actual Hours * (Standard Rate - Actual Rate)\n- Actual Rate = P49,600 / 3,200 hours = P15.50/hour\n- Rate Variance = 3,200 * (P15.00 - P15.50) = P1,600 Unfavorable (Actual rate is higher than standard rate)\n\n2. **Labor Efficiency Variance** = Standard Rate * (Standard Hours Allowed - Actual Hours used)\n- Efficiency Variance = P15 * (3,000 - 3,200) = P3,000 Unfavorable (Actual hours used exceeded standard hours allowed).",
+    "difficulty": "hard",
+    "topic": "Standard Costing & Variance Analysis",
+    "reference": "Management Advisory Services"
+  },
+  {
+    "id": "mas-004",
+    "question": "A company is considering investing in a machine costing P500,000. The machine will generate annual net cash inflows of P150,000 for 5 years. The salvage value is P0. The company's required rate of return is 10%. The present value factors of an ordinary annuity of 1 at 10% for 5 periods is 3.79079. What is the Net Present Value (NPV) and the Payback Period of the investment?",
+    "options": [
+      "NPV: P68,619; Payback: 3.33 years",
+      "NPV: P75,000; Payback: 3.00 years",
+      "NPV: P68,619; Payback: 5.00 years",
+      "NPV: P0; Payback: 3.33 years"
+    ],
+    "answer": 0,
+    "explanation": "1. **Net Present Value (NPV)**:\nNPV = PV of Cash Inflows - Initial Investment\nPV of Cash Inflows = P150,000 * 3.79079 = P568,618.50\nNPV = P568,618.50 - P500,000 = P68,618.50 (rounded to P68,619).\n\n2. **Payback Period**:\nPayback Period = Initial Investment / Annual Cash Inflow\nPayback Period = P500,000 / P150,000 = 3.33 years.",
+    "difficulty": "medium",
+    "topic": "Capital Budgeting & Long-Term Investment Choices",
+    "reference": "Management Advisory Services"
+  },
+  {
+    "id": "mas-005",
+    "question": "Which of the following is correct regarding the difference between Absorption Costing and Variable Costing in measuring net income?",
+    "options": [
+      "Absorption costing treats fixed manufacturing overhead as a period cost, while variable costing treats it as a product cost",
+      "When production exceeds sales, absorption costing net income is higher than variable costing net income",
+      "When sales exceed production, absorption costing net income is higher than variable costing net income",
+      "Both methods always yield identical net income regardless of production and sales volume"
+    ],
+    "answer": 1,
+    "explanation": "The main difference between the two costing methods lies in the treatment of Fixed Manufacturing Overhead (FMOH):\n- **Absorption Costing** treats FMOH as a product cost (included in inventory values).\n- **Variable Costing** treats FMOH as a period cost (expensed immediately).\n\nTherefore, when production is greater than sales (inventory increases), absorption costing defers a portion of FMOH in ending inventory, resulting in lower cost of goods sold and HIGHER net income compared to variable costing.",
+    "difficulty": "medium",
+    "topic": "Cost Behavior Analysis & Segregation (High-Low, Regression)",
+    "reference": "Management Advisory Services"
+  },
+  {
+    "id": "mas-006",
+    "question": "A division of Bonifacio Inc. has an opportunity cost of capital of 12%. The division has operating assets of P2,000,000 and generates an operating income of P300,000. What is the division's Return on Investment (ROI) and Residual Income (RI)?",
+    "options": [
+      "ROI: 15%; RI: P60,000",
+      "ROI: 12%; RI: P0",
+      "ROI: 15%; RI: P240,000",
+      "ROI: 10%; RI: P60,000"
+    ],
+    "answer": 0,
+    "explanation": "Calculations:\n\n1. **Return on Investment (ROI)** = Operating Income / Operating Assets\nROI = P300,000 / P2,000,000 = 15%.\n\n2. **Residual Income (RI)** = Operating Income - (Operating Assets * Minimum Required Rate of Return)\nRI = P300,000 - (P2,000,000 * 12%) = P300,000 - P240,000 = P60,000.",
+    "difficulty": "easy",
+    "topic": "Responsibility Accounting, Decentralization & Transfer Pricing",
+    "reference": "Management Advisory Services"
+  },
+  {
+    "id": "mas-007",
+    "question": "Katipunan Corporation currently sells a product for P20 per unit. Variable cost is P12 per unit. The company is considering a special order from a foreign distributor for 5,000 units at P15 per unit. The company has excess capacity to produce the order, and no additional fixed costs will be incurred. However, a shipping cost of P1 per unit will apply to this order. What is the financial impact of accepting this special order?",
+    "options": [
+      "Net Income will decrease by P25,000",
+      "Net Income will increase by P10,000",
+      "Net Income will increase by P15,000",
+      "Net Income will decrease by P10,000"
+    ],
+    "answer": 1,
+    "explanation": "Relevant costing principles apply here (short-term decision making):\n- Relevant Revenue per unit = P15\n- Relevant Variable Cost per unit = P12 (base variable cost) + P1 (shipping cost) = P13\n- Incremental Margin per unit = P15 - P13 = P2\n\nTotal increase in Net Income = 5,000 units * P2 = P10,000 increase. (Fixed costs are irrelevant as they do not change).",
+    "difficulty": "medium",
+    "topic": "Relevant Costing & Short-Term Non-Routine Decisions",
+    "reference": "Management Advisory Services"
+  },
+  {
+    "id": "mas-008",
+    "question": "Under the Balanced Scorecard framework developed by Kaplan and Norton, what are the four standard perspectives used to evaluate organizational performance?",
+    "options": [
+      "Assets, Liabilities, Equity, Net Income",
+      "Financial, Customer, Internal Business Processes, Learning and Growth",
+      "Planning, Organizing, Leading, Controlling",
+      "Product, Price, Place, Promotion"
+    ],
+    "answer": 1,
+    "explanation": "The Balanced Scorecard evaluates performance through four interrelated perspectives:\n1. **Financial Perspective** (How do we look to shareholders?)\n2. **Customer Perspective** (How do customers see us?)\n3. **Internal Business Processes** (What must we excel at?)\n4. **Learning and Growth** (How can we continue to improve and create value?)",
+    "difficulty": "easy",
+    "topic": "Strategic Management (Balanced Scorecard, Just-In-Time)",
+    "reference": "Management Advisory Services"
+  },
+  {
+    "id": "mas-009",
+    "question": "Rizal Corporation has a current ratio of 2.5:1, quick ratio of 1.5:1, and cash ratio of 0.5:1. The company has current liabilities of P200,000. If inventory is the only asset that makes up the difference between current assets and quick assets, what is the value of inventory held by Rizal Corporation?",
+    "options": [
+      "P100,000",
+      "P200,000",
+      "P300,000",
+      "P150,000"
+    ],
+    "answer": 1,
+    "explanation": "Calculations:\n- Current Ratio = Current Assets (CA) / Current Liabilities (CL) = 2.5 -> CA = 2.5 * P200,000 = P500,000\n- Quick Ratio = Quick Assets (QA) / CL = 1.5 -> QA = 1.5 * P200,000 = P300,000\n\nSince inventory is the only difference between current assets and quick assets:\nInventory = CA - QA = P500,000 - P300,000 = P200,000.",
+    "difficulty": "easy",
+    "topic": "Financial Statement Analysis & Ratio Interpretation",
+    "reference": "Management Advisory Services"
+  },
+  {
+    "id": "mas-010",
+    "question": "Which of the following is correct regarding Activity-Based Costing (ABC) compared to traditional volume-based costing systems?",
+    "options": [
+      "ABC allocates manufacturing overhead based on a single plant-wide rate",
+      "ABC reduces the cost accuracy of complex products",
+      "ABC uses multiple cost drivers and cost pools based on activities, which leads to more accurate product costing for companies with diverse product lines",
+      "ABC is only applicable to manufacturing entities, never to service providers"
+    ],
+    "answer": 2,
+    "explanation": "Activity-Based Costing (ABC) refines costing systems by identifying individual activities as cost objects. It accumulates costs in multiple activity cost pools and uses specific cost drivers (non-volume-based drivers like setups, inspections, or orders) to allocate overhead. This prevents product cross-subsidization and is highly useful in service and complex manufacturing systems.",
+    "difficulty": "medium",
+    "topic": "Cost Accounting (Job-Order, Process, and Activity-Based Costing)",
+    "reference": "Management Advisory Services"
+  }
+]

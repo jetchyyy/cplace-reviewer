@@ -1,0 +1,152 @@
+[
+  {
+    "id": "rfbt-001",
+    "question": "Under the Law on Obligations, which of the following is NOT one of the sources of obligations under Article 1157 of the Civil Code of the Philippines?",
+    "options": [
+      "Law",
+      "Contracts",
+      "Quasi-contracts",
+      "Public Opinion"
+    ],
+    "answer": 3,
+    "explanation": "Article 1157 of the Civil Code of the Philippines specifies that obligations arise from:\n1. Law;\n2. Contracts;\n3. Quasi-contracts;\n4. Acts or omissions punished by law (Delicts); and\n5. Quasi-delicts.\nPublic opinion is not a legal source of obligations.",
+    "difficulty": "easy",
+    "topic": "Law on Obligations (Art. 1156 - 1304)",
+    "reference": "Civil Code Art. 1157"
+  },
+  {
+    "id": "rfbt-002",
+    "question": "A, B, and C are solidary debtors of X in the amount of P90,000. X releases A from his share of the obligation. If B becomes insolvent and cannot pay any amount, how much can X collect from C?",
+    "options": [
+      "P90,000",
+      "P60,000",
+      "P45,000",
+      "P30,000"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: In a solidary obligation, each debtor is liable for the entire debt. The total debt is P90,000. Since there are three debtors (A, B, C) and no specific shares are stated, their internal shares are equal (P30,000 each).\n\nStep 2: X releases A from his share of the obligation. A's share is P30,000. The remaining joint debt is P60,000 (P90,000 - P30,000).\n\nStep 3: B becomes insolvent. Under Article 1217 of the Civil Code, the insolvency of one solidary debtor must be absorbed by the other co-debtors (A and C) in proportion to their shares. Even though A was released from the joint debt to X, A is still responsible internally to contribute his share of B's insolvency. B's share is P30,000, which must be split between A and C (P15,000 each).\n\nStep 4: The amount X can collect from C is C's share (P30,000) plus C's portion of B's insolvency (P15,000) = P45,000. (C can later seek reimbursement from A for A's P15,000 share of B's insolvency).",
+    "difficulty": "hard",
+    "topic": "Law on Obligations (Art. 1156 - 1304)",
+    "reference": "Civil Code Art. 1217"
+  },
+  {
+    "id": "rfbt-003",
+    "question": "A sold his car to B for P500,000 under a written contract. B made a down payment of P100,000, with the balance to be paid in four equal monthly installments. The contract contains a provision that A retains ownership of the car until B pays the purchase price in full. What type of contract is this, and is this provision valid?",
+    "options": [
+      "Contract of Sale; The provision is void because delivery transfers ownership",
+      "Contract to Sell; The provision is valid as a pactum reservati dominii",
+      "Contract of Agency; The provision is void",
+      "Option Contract; The provision is valid"
+    ],
+    "answer": 1,
+    "explanation": "Under the Law on Sales (Article 1478), the parties may stipulate that ownership of the thing sold shall not pass to the purchaser until he has fully paid the price. This agreement is called a 'Contract to Sell' (or a sale with reservation of title). This is a valid stipulation under Philippine law.",
+    "difficulty": "medium",
+    "topic": "Law on Sales (Art. 1458 - 1637)",
+    "reference": "Civil Code Art. 1478"
+  },
+  {
+    "id": "rfbt-004",
+    "question": "Under the Revised Corporation Code of the Philippines (RA 11232), which of the following is correct regarding the minimum number of incorporators and the capital requirements for forming a domestic corporation?",
+    "options": [
+      "Minimum of 5 incorporators; Minimum authorized capital of P1,000,000",
+      "Minimum of 2 incorporators; At least 25% of authorized capital must be subscribed, and 25% of subscribed capital must be paid",
+      "Incorporators can be a single person (One Person Corporation); There is no minimum authorized capital stock requirement, unless otherwise provided by special law",
+      "Minimum of 15 incorporators; Paid-up capital must be at least P250,000"
+    ],
+    "answer": 2,
+    "explanation": "Under the Revised Corporation Code (RA 11232):\n1. Incorporators can be any person, partnership, association, or corporation, singly or jointly. Thus, a single person can form a One Person Corporation (OPC).\n2. The 25%-25% subscription and paid-up capital requirements under the old code were repealed. Corporations are no longer required to have a minimum authorized capital stock, unless required by special law (e.g., banks, insurance companies).",
+    "difficulty": "medium",
+    "topic": "Revised Corporation Code (RA 11232)",
+    "reference": "Revised Corporation Code Sec. 10 / Sec. 12"
+  },
+  {
+    "id": "rfbt-005",
+    "question": "Under the law on Credit Transactions, what is 'pactum commissorium', and what is its legal status in the Philippines?",
+    "options": [
+      "A stipulation allowing the debtor to pay in installments; Valid",
+      "A stipulation whereby the creditor appropriates the things given or pledged as security without foreclosure proceedings; Void",
+      "A stipulation requiring the debtor to pay interest; Valid",
+      "A stipulation allowing the debtor to recover the property at any time; Valid"
+    ],
+    "answer": 1,
+    "explanation": "Pactum Commissorium is a stipulation in a contract of pledge, mortgage, or antichresis whereby the creditor automatically appropriates the things pledged or mortgaged, or disposes of them in the event of non-payment of the debt. Under Article 2088 of the Civil Code, pactum commissorium is strictly prohibited and is declared NULL and VOID because it deprives the debtor of foreclosure proceedings and property valuations.",
+    "difficulty": "medium",
+    "topic": "Credit Transactions (Pledge, Mortgage, Antichresis)",
+    "reference": "Civil Code Art. 2088"
+  },
+  {
+    "id": "rfbt-006",
+    "question": "Under the Bouncing Checks Law (Batas Pambansa Bilang 22), what constitutes prima facie evidence of knowledge of insufficiency of funds or credit at the time the check was issued?",
+    "options": [
+      "The check is returned unpaid by the bank",
+      "The check is presented for payment within ninety (90) days from its date, returned unpaid, and the drawer fails to pay the amount due or make arrangement for payment within five (5) banking days after receiving written notice of dishonor",
+      "The check is written in red ink",
+      "The drawer closes his bank account within thirty (30) days"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 2 of BP 22, the making, drawing, and issuance of a check, payment of which is refused by the drawee bank because of insufficient funds, is prima facie evidence of knowledge of insufficiency. However, this applies only if the check is presented within 90 days from its date, and the drawer fails to pay the holder the amount due or arrange for payment within five (5) banking days after receiving written notice that the check was dishonored.",
+    "difficulty": "hard",
+    "topic": "Bouncing Checks Law (BP 22) & Anti-Money Laundering (AMLA)",
+    "reference": "BP 22 Section 2"
+  },
+  {
+    "id": "rfbt-007",
+    "question": "Under the Law on Partnerships, which of the following acts is NOT within the authority of a managing partner and requires the consent of all partners?",
+    "options": [
+      "Purchasing office supplies for the partnership",
+      "Hiring an administrative assistant",
+      "Selling the goodwill of the business or submitting a partnership claim to arbitration",
+      "Paying partnership debts using partnership funds"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 1818 of the Civil Code, unless authorized by the other partners, one or more partners have no authority to: assign partnership property, dispose of the goodwill of the business, do any act which would make it impossible to carry on the ordinary business, confess a judgment, or submit a partnership claim or liability to arbitration. Ordinary operations (supplies, hiring, paying debts) are within managing partner scopes.",
+    "difficulty": "medium",
+    "topic": "Law on Partnerships (Art. 1767 - 1867)",
+    "reference": "Civil Code Art. 1818"
+  },
+  {
+    "id": "rfbt-008",
+    "question": "What is the threshold amount of cash transaction that triggers a 'covered transaction report' (CTR) by covered institutions to the Anti-Money Laundering Council (AMLC) under the Anti-Money Laundering Act (AMLA)?",
+    "options": [
+      "A transaction in cash or other equivalent monetary instrument exceeding P500,000 within one banking day",
+      "A transaction exceeding P1,000,000",
+      "A transaction exceeding P100,000",
+      "Any suspicious transaction regardless of the amount"
+    ],
+    "answer": 0,
+    "explanation": "Under the Anti-Money Laundering Act (RA 9160, as amended), a 'Covered Transaction' is a transaction in cash or other equivalent monetary instrument exceeding Five Hundred Thousand Pesos (P500,000) within one (1) banking day. For jewelry dealers, the threshold is P1,000,000; for casino transactions, the threshold is P5,000,000. Suspicious transactions (STRs) must be reported regardless of the amount.",
+    "difficulty": "medium",
+    "topic": "Bouncing Checks Law (BP 22) & Anti-Money Laundering (AMLA)",
+    "reference": "RA 9160 Section 3"
+  },
+  {
+    "id": "rfbt-009",
+    "question": "Under the Philippine Cooperative Code (RA 9520), what is the maximum limit of share capital that any single member of a cooperative may own or hold?",
+    "options": [
+      "No member shall own more than 10% of the share capital of the cooperative",
+      "No member shall own more than 20% of the share capital of the cooperative",
+      "No member shall own more than 5% of the share capital of the cooperative",
+      "There is no limit to share capital ownership"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 73 of the Cooperative Code (RA 9520), no member of a cooperative other than a cooperative itself shall own or hold more than ten percent (10%) of the share capital of the cooperative. This ensures democratic control and prevents individual domination.",
+    "difficulty": "easy",
+    "topic": "Cooperative Code of the Philippines (RA 9520)",
+    "reference": "RA 9520 Section 73"
+  },
+  {
+    "id": "rfbt-010",
+    "question": "Under the law on Contracts, which of the following contracts is UNENFORCEABLE under the Statute of Frauds (Article 1403 of the Civil Code) if not made in writing?",
+    "options": [
+      "An agreement that by its terms is not to be performed within a year from the making thereof",
+      "A contract for the sale of goods, chattels or things in action at a price not less than P500",
+      "A lease of real property for a longer period than one year, or for the sale of real property",
+      "All of the choices are unenforceable under the Statute of Frauds"
+    ],
+    "answer": 3,
+    "explanation": "Article 1403, paragraph 2 of the Civil Code lists contracts that are unenforceable unless they are in writing (or ratified). These include:\n- An agreement not to be performed within 1 year.\n- A special promise to answer for the debt, default or miscarriage of another.\n- An agreement made in consideration of marriage, other than mutual promise to marry.\n- An agreement for the sale of goods/chattels at a price not less than P500.\n- A lease of real property for more than 1 year, or sale of real property.\nTherefore, all of the listed choices are unenforceable if verbal.",
+    "difficulty": "hard",
+    "topic": "Law on Contracts (Art. 1305 - 1422)",
+    "reference": "Civil Code Art. 1403"
+  }
+]

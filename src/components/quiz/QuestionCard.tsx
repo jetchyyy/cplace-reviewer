@@ -1,0 +1,96 @@
+import React from 'react';
+import { Bookmark, HelpCircle } from 'lucide-react';
+import { Question } from '../../types';
+import { AnswerOption } from './AnswerOption';
+import { Card } from '../common/Card';
+
+interface QuestionCardProps {
+  question: Question;
+  selectedIdx?: number;
+  showFeedback: boolean;
+  isBookmarked: boolean;
+  onBookmarkToggle: () => void;
+  onSelectOption: (optionIdx: number) => void;
+}
+
+export const QuestionCard: React.FC<QuestionCardProps> = ({
+  question,
+  selectedIdx,
+  showFeedback,
+  isBookmarked,
+  onBookmarkToggle,
+  onSelectOption,
+}) => {
+  const letters: ('A' | 'B' | 'C' | 'D')[] = ['A', 'B', 'C', 'D'];
+
+  return (
+    <div className="space-y-5">
+      <Card className="p-6 relative overflow-hidden">
+        {/* Topic Header & Bookmark */}
+        <div className="flex justify-between items-center mb-4">
+          <div className="flex items-center gap-1.5 text-[11px] font-bold text-slate-400 uppercase tracking-wider">
+            <span className="bg-slate-50 dark:bg-slate-800 px-2 py-0.5 rounded text-slate-500 dark:text-slate-400">
+              {question.topic}
+            </span>
+            {question.reference && (
+              <span className="text-slate-300 dark:text-slate-600 font-normal">
+                &bull; Ref: {question.reference}
+              </span>
+            )}
+          </div>
+          <button
+            onClick={onBookmarkToggle}
+            className="p-2 rounded-full hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-400 hover:text-amber-500 transition-colors"
+            aria-label={isBookmarked ? "Remove bookmark" : "Bookmark question"}
+          >
+            <Bookmark className={`w-4 h-4 ${isBookmarked ? 'fill-amber-500 text-amber-500' : ''}`} />
+          </button>
+        </div>
+
+        {/* Question Text */}
+        <p className="font-sans font-bold text-base md:text-lg text-slate-800 dark:text-slate-100 leading-relaxed whitespace-pre-line mb-6">
+          {question.question}
+        </p>
+
+        {/* Option Choices */}
+        <div className="grid grid-cols-1 gap-3">
+          {question.options.map((option, idx) => {
+            const isSelected = selectedIdx === idx;
+            const isCorrect = idx === question.answer;
+            const isIncorrect = isSelected && !isCorrect;
+
+            return (
+              <AnswerOption
+                key={idx}
+                letter={letters[idx]}
+                text={option}
+                isSelected={isSelected}
+                isCorrect={isCorrect}
+                isIncorrect={isIncorrect}
+                showFeedback={showFeedback}
+                onClick={() => onSelectOption(idx)}
+                disabled={showFeedback}
+              />
+            );
+          })}
+        </div>
+      </Card>
+
+      {/* Explanations Card */}
+      {showFeedback && (
+        <Card className="p-5 border-l-4 border-l-teal-500 bg-teal-50/10" borderType="accent">
+          <div className="flex items-center gap-2 mb-2 text-teal-600 dark:text-teal-400">
+            <HelpCircle className="w-5 h-5 shrink-0" />
+            <h4 className="font-display font-bold text-xs uppercase tracking-wider">
+              Educational Explanation & Citations
+            </h4>
+          </div>
+          <div className="font-sans text-xs md:text-sm leading-relaxed text-slate-600 dark:text-slate-300 space-y-2 whitespace-pre-line">
+            {question.explanation}
+          </div>
+        </Card>
+      )}
+    </div>
+  );
+};
+export default QuestionCard;

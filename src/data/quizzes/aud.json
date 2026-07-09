@@ -1,0 +1,152 @@
+[
+  {
+    "id": "aud-001",
+    "question": "Which of the following best describes the primary objective of an auditor in expressing an opinion on financial statements?",
+    "options": [
+      "To obtain absolute assurance that the financial statements are free from all misstatements",
+      "To obtain reasonable assurance about whether the financial statements as a whole are free from material misstatement, whether due to fraud or error",
+      "To guarantee the future viability of the entity under review",
+      "To identify all instances of minor employee fraud and report them to the SEC"
+    ],
+    "answer": 1,
+    "explanation": "Under PSA 200, the primary objective of the auditor is to obtain reasonable assurance (which is high, but not absolute assurance) about whether the financial statements as a whole are free from material misstatements, enabling the auditor to express an opinion on whether the financial statements are prepared, in all material respects, in accordance with an applicable financial reporting framework. Guaranteeing future viability or locating all minor frauds is not within the scope of a standard audit.",
+    "difficulty": "easy",
+    "topic": "Philippine Standards on Auditing (PSA) Overview",
+    "reference": "PSA 200"
+  },
+  {
+    "id": "aud-002",
+    "question": "An auditor uses audit risk modeling to plan an engagement. If the auditor assesses the Inherent Risk (IR) as high and Control Risk (CR) as high, what adjustment should the auditor make to the planned Detection Risk (DR), and how does this affect the audit evidence required?",
+    "options": [
+      "DR should be set to high; less audit evidence is required",
+      "DR should be set to low; more audit evidence is required",
+      "DR should be set to medium; the same amount of audit evidence is required",
+      "DR is unaffected by IR and CR"
+    ],
+    "answer": 1,
+    "explanation": "Audit Risk Formula: Audit Risk (AR) = Inherent Risk (IR) * Control Risk (CR) * Detection Risk (DR).\nTo keep overall Audit Risk at an acceptably low level, if IR and CR are assessed as high (meaning Risk of Material Misstatement is high), the auditor must set Detection Risk (DR) to a low level. A lower planned detection risk means the auditor must perform more rigorous substantive testing, thereby gathering more persuasive and extensive audit evidence.",
+    "difficulty": "medium",
+    "topic": "Audit Planning, Risk Assessment, and Materiality",
+    "reference": "PSA 315 / PSA 320"
+  },
+  {
+    "id": "aud-003",
+    "question": "While conducting the audit of Cash of Quezon Corporation, you notice that a check for P15,000 dated December 28, 2026, was drawn and recorded in the cash disbursements journal on December 30, 2026. However, the check was mailed to the creditor on January 5, 2027. Which audit adjustment is required on December 31, 2026?",
+    "options": [
+      "No adjustment is necessary as it was recorded in 2026",
+      "Debit Accounts Receivable P15,000; Credit Cash in Bank P15,000",
+      "Debit Cash in Bank P15,000; Credit Accounts Payable P15,000",
+      "Debit Accounts Payable P15,000; Credit Cash in Bank P15,000"
+    ],
+    "answer": 2,
+    "explanation": "An unreleased check (a check that is written and recorded but not yet delivered to the payee before the reporting date) is not a valid cash disbursement. Control of the cash has not yet been transferred. Therefore, Cash in Bank should be restored (debited) and the liability to the creditor (Accounts Payable) should be reinstated (credited) for P15,000.",
+    "difficulty": "medium",
+    "topic": "Audit of Cash and Cash Equivalents",
+    "reference": "PAS 7 / Audit Problems"
+  },
+  {
+    "id": "aud-004",
+    "question": "Which of the following situations would most likely lead to an auditor expressing a Qualified Opinion or Adverse Opinion under PSA 705?",
+    "options": [
+      "The auditor is unable to obtain sufficient appropriate audit evidence due to a limitation imposed by the client",
+      "The financial statements contain a material misstatement that is not pervasive to the statements",
+      "There is a material misstatement in the financial statements that is both material and pervasive to the statements",
+      "An extreme uncertainty exists regarding the entity's ability to continue as a going concern, which is fully disclosed"
+    ],
+    "answer": 2,
+    "explanation": "According to PSA 705:\n- **Qualified Opinion** is expressed when the auditor, having obtained sufficient appropriate audit evidence, concludes that misstatements, individually or in the aggregate, are material but NOT pervasive to the financial statements.\n- **Adverse Opinion** is expressed when misstatements are both material AND pervasive.\n- A scope limitation (inability to obtain evidence) leads to a Qualified or Disclaimer of Opinion.",
+    "difficulty": "medium",
+    "topic": "Auditor's Reports & Modifying Opinions (PSA 700/705)",
+    "reference": "PSA 705"
+  },
+  {
+    "id": "aud-005",
+    "question": "In auditing accounts receivable, the auditor decides to use external confirmations. Under what conditions is the auditor allowed to use NEGATIVE confirmation requests under PSA 505?",
+    "options": [
+      "Negative confirmations are always preferred due to lower cost",
+      "When the risk of material misstatement is high, and a small number of large balances are involved",
+      "When the assessed risk of material misstatement is low, the population consists of a large number of small homogeneous balances, a very low exception rate is expected, and the auditor is not aware of circumstances that would cause recipients to disregard the requests",
+      "Negative confirmations can never be used in a professional audit under PSA"
+    ],
+    "answer": 2,
+    "explanation": "PSA 505 permits the use of negative confirmation requests (where the respondent replies only if they disagree with the balance) only when ALL of the following are met:\n1. Assessed Risk of Material Misstatement is low.\n2. The population comprises a large number of small, homogeneous balances.\n3. A very low exception rate is expected.\n4. The auditor is not aware of circumstances that would cause recipients to disregard the requests.\nPositive confirmations are required for high-risk accounts.",
+    "difficulty": "medium",
+    "topic": "Audit Evidence, Substantive Procedures, and Sampling",
+    "reference": "PSA 505"
+  },
+  {
+    "id": "aud-006",
+    "question": "The Code of Ethics for Professional Accountants in the Philippines lists five fundamental principles of professional ethics. Which of the following is NOT one of these principles?",
+    "options": [
+      "Integrity",
+      "Objectivity",
+      "Professional Competence and Due Care",
+      "Maximizing Shareholder Wealth"
+    ],
+    "answer": 3,
+    "explanation": "The five fundamental principles established in the Code of Ethics for Professional Accountants in the Philippines are:\n1. Integrity\n2. Objectivity\n3. Professional Competence and Due Care\n4. Confidentiality\n5. Professional Behavior\nMaximizing shareholder wealth is a corporate finance goal, not a code of ethics principle.",
+    "difficulty": "easy",
+    "topic": "Auditor's Professional Ethics & Responsibilities",
+    "reference": "Code of Ethics for Professional Accountants"
+  },
+  {
+    "id": "aud-007",
+    "question": "During the audit of Bonifacio Company's inventory, the auditor performed a physical count on December 30, 2026. The auditor noted that goods valued at P45,000 were shipped FOB destination by a supplier on December 28, 2026, and arrived at Bonifacio's warehouse on January 2, 2027. These goods were NOT included in the physical count. Were these goods correctly excluded, and should they be included in Bonifacio's December 31 balance sheet?",
+    "options": [
+      "Correctly excluded; they should not be included in the balance sheet",
+      "Incorrectly excluded; they must be included in the balance sheet",
+      "Correctly excluded; but must be added to inventory at cost plus profit margin",
+      "Incorrectly excluded; and they represent consignor property"
+    ],
+    "answer": 0,
+    "explanation": "For goods shipped FOB Destination, title (ownership) transfers from the supplier to the buyer (Bonifacio) only when the goods arrive at the buyer's warehouse. Since the goods arrived on January 2, 2027, Bonifacio did not own them on December 31, 2026. Therefore, they were correctly excluded from the physical count and should NOT be presented on Bonifacio's balance sheet.",
+    "difficulty": "easy",
+    "topic": "Audit of Inventories & Cost of Sales",
+    "reference": "PAS 2 / Audit Problems"
+  },
+  {
+    "id": "aud-008",
+    "question": "Which of the following is a control procedure designed to prevent or detect 'lapping' of accounts receivable?",
+    "options": [
+      "Reconciling bank accounts monthly",
+      "Preparing an aging of accounts receivable",
+      "Comparing daily cash receipts journal entries with the details on duplicate deposit slips",
+      "Mating customer purchase orders with bills of lading"
+    ],
+    "answer": 2,
+    "explanation": "Lapping is an accounting fraud technique where an employee steals cash receipts from customer A and covers the shortage by applying cash receipts from customer B. To detect lapping, auditors check if cash receipts are credited to the correct accounts. Comparing the daily cash receipts journal with duplicate deposit slips (which show individual check and cash breakdowns) detects differences in payment timing and source.",
+    "difficulty": "hard",
+    "topic": "Internal Control Evaluation and IT Environment Audits",
+    "reference": "PSA 315 / Internal Control"
+  },
+  {
+    "id": "aud-009",
+    "question": "An auditor performs tests of controls in the audit of payroll. The auditor wants to determine whether payroll checks are distributed to valid employees. Which of the following procedures is most effective for this purpose?",
+    "options": [
+      "Observe the actual distribution of payroll checks or direct deposit slips by an independent payroll clerk",
+      "Trace selected transactions from the payroll journal to employee personnel files",
+      "Recalculate the mathematical accuracy of net pay on payroll register sheets",
+      "Compare hours recorded on time cards with those reported in supervisor summaries"
+    ],
+    "answer": 0,
+    "explanation": "Observing the distribution of payroll checks allows the auditor to verify that the person receiving the check is a real employee (preventing 'ghost employees'). Tracing from journal entries to files verifies record existences, but physically observing check distribution confirms the existence of the worker.",
+    "difficulty": "medium",
+    "topic": "Internal Control Evaluation and IT Environment Audits",
+    "reference": "PSA 330"
+  },
+  {
+    "id": "aud-010",
+    "question": "While auditing the Property, Plant, and Equipment (PPE) account of Jacinto Corporation, the auditor discovered that a major overhaul of a delivery truck costing P120,000 on June 30, 2026, was charged directly to Repairs and Maintenance Expense. The overhaul extended the truck's remaining useful life from 3 years to 6 years. The truck is depreciated using the straight-line method. What is the impact on 2026 Net Income if this error is left uncorrected?",
+    "options": [
+      "Net Income is understated by P120,000",
+      "Net Income is understated by P110,000",
+      "Net Income is understated by P100,000",
+      "Net Income is overstated by P10,000"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Determine the proper accounting treatment. Since the overhaul extended the useful life of the truck, it is a capitalizable expenditure (capitalized to PPE), not an expense.\n- Overhaul Cost Capitalized = P120,000\n- Repairs and Maintenance Expense was incorrectly debited by P120,000 (overstating expenses, understating income before depreciation).\n\nStep 2: Calculate additional depreciation on the capitalized overhaul for 2026:\n- Remaining Life = 6 years (effective from June 30, 2026)\n- Period = 6 months (July 1 - Dec 31)\n- Depreciation Expense = P120,000 / 6 years * (6/12 months) = P10,000\n\nStep 3: Calculate Net Income effect:\n- Expenses overstated by P120,000 (Repairs & Maintenance)\n- Expenses understated by P10,000 (Depreciation Expense)\n- Net impact: Expenses are overstated by P110,000, which means Net Income is understated by P110,000.",
+    "difficulty": "hard",
+    "topic": "Audit of Property, Plant, Equipment & Investments",
+    "reference": "PAS 16 / Audit Problems"
+  }
+]

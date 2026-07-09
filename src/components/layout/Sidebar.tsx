@@ -1,0 +1,102 @@
+import React from 'react';
+import { NavLink } from 'react-router-dom';
+import {
+  Home,
+  BookOpen,
+  Award,
+  Bookmark,
+  AlertCircle,
+  BarChart2,
+  FileText,
+  Settings,
+  Flame,
+  Scale
+} from 'lucide-react';
+import { cn } from '../../lib/utils';
+
+interface SidebarProps {
+  className?: string;
+  onClose?: () => void;
+  streak?: number;
+}
+
+export const Sidebar: React.FC<SidebarProps> = ({ className, onClose, streak = 0 }) => {
+  const navItems = [
+    { to: '/', label: 'Home', icon: Home },
+    { to: '/subjects', label: 'Subjects', icon: BookOpen },
+    { to: '/flashcards', label: 'Flashcards', icon: Award },
+    { to: '/mistakes', label: 'Mistakes', icon: AlertCircle },
+    { to: '/analytics', label: 'Analytics', icon: BarChart2 },
+    { to: '/resources', label: 'Resources', icon: FileText },
+    { to: '/about-cpa', label: 'About CPALE', icon: Scale },
+    { to: '/settings', label: 'Settings', icon: Settings },
+  ];
+
+  return (
+    <aside
+      className={cn(
+        "flex flex-col w-64 h-full bg-white dark:bg-slate-900 border-r border-slate-100 dark:border-slate-800 text-slate-800 dark:text-slate-200 transition-colors duration-200",
+        className
+      )}
+    >
+      {/* Brand Header */}
+      <div className="flex items-center gap-3 px-6 py-6 border-b border-slate-50 dark:border-slate-800/50">
+        <div className="flex items-center justify-center w-10 h-10 rounded-xl bg-blue-600 text-white font-bold text-lg shadow-md shadow-blue-500/20">
+          ₱
+        </div>
+        <div>
+          <h1 className="font-display font-bold text-base leading-tight tracking-tight text-slate-900 dark:text-white">
+            CPALE Review
+          </h1>
+          <p className="text-xs text-slate-400 font-medium">Philippines Reviewer</p>
+        </div>
+      </div>
+
+      {/* Streak Badge Widget */}
+      {streak > 0 && (
+        <div className="mx-4 mt-5 p-3 rounded-xl bg-amber-50 dark:bg-amber-950/20 border border-amber-100 dark:border-amber-900/30 flex items-center justify-between">
+          <div className="flex items-center gap-2">
+            <Flame className="w-5 h-5 text-amber-500 fill-amber-500 animate-pulse" />
+            <span className="text-sm font-semibold text-amber-800 dark:text-amber-300">Daily Streak</span>
+          </div>
+          <span className="text-sm font-extrabold text-amber-600 dark:text-amber-400 bg-white dark:bg-slate-800 px-2.5 py-0.5 rounded-full shadow-sm">
+            {streak} Days
+          </span>
+        </div>
+      )}
+
+      {/* Navigation List */}
+      <nav className="flex-1 px-4 py-6 space-y-1 overflow-y-auto">
+        {navItems.map((item) => {
+          const Icon = item.icon;
+          return (
+            <NavLink
+              key={item.to}
+              to={item.to}
+              onClick={onClose}
+              className={({ isActive }) =>
+                cn(
+                  "flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all duration-200 group",
+                  isActive
+                    ? "bg-blue-50 dark:bg-blue-950/30 text-blue-600 dark:text-blue-400 shadow-sm shadow-blue-500/5"
+                    : "text-slate-500 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800/50 hover:text-slate-800 dark:hover:text-slate-200"
+                )
+              }
+            >
+              <Icon className="w-5 h-5 transition-transform duration-200 group-hover:scale-105" />
+              <span>{item.label}</span>
+            </NavLink>
+          );
+        })}
+      </nav>
+
+      {/* Footer Info */}
+      <div className="p-4 border-t border-slate-50 dark:border-slate-800/50 text-center">
+        <p className="text-[10px] text-slate-400 font-medium">
+          CPA Reviewer v1.0.0
+        </p>
+      </div>
+    </aside>
+  );
+};
+export default Sidebar;
