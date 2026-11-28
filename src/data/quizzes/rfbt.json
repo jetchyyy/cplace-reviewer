@@ -318,5 +318,1285 @@
     "difficulty": "medium",
     "topic": "Securities Regulation Code (SRC) & PDIC Charter",
     "reference": "RA 3591 as amended by RA 10846"
+  },
+  {
+    "id": "rfbt-021",
+    "category": "theory",
+    "question": "Under Article 1156 of the Civil Code, an obligation is defined as:",
+    "options": [
+      "A juridical necessity to give, to do or not to do",
+      "A moral duty to perform a promise made to another",
+      "A meeting of minds between two persons whereby one binds himself to give something",
+      "The power of a person to demand something from another"
+    ],
+    "answer": 0,
+    "explanation": "Article 1156 defines an obligation as a juridical necessity to give, to do or not to do. It is a 'juridical' necessity because non-compliance can be enforced in court. A meeting of minds is the definition of a contract (Art. 1305), not of an obligation, and a mere moral duty is not legally enforceable.",
+    "difficulty": "easy",
+    "topic": "Law on Obligations (Art. 1156 - 1304)",
+    "reference": "Civil Code Art. 1156"
+  },
+  {
+    "id": "rfbt-022",
+    "category": "theory",
+    "question": "Pedro promised to deliver his specific racehorse, 'Kidlat', to Jose on December 1. On November 20, before any delay on Pedro's part, the horse was killed by lightning. The contract has no stipulation on fortuitous events. What is the effect on Pedro's obligation?",
+    "options": [
+      "Pedro must deliver another horse of the same kind and quality",
+      "Pedro must pay Jose the value of the horse",
+      "Pedro's obligation is extinguished",
+      "Pedro is liable for damages because the horse was not delivered"
+    ],
+    "answer": 2,
+    "explanation": "An obligation to deliver a determinate (specific) thing is extinguished when the thing is lost without the debtor's fault and before he has incurred delay (Art. 1262). Lightning is a fortuitous event, and none of the exceptions applies: there is no stipulation, no law making Pedro liable, and he was not yet in delay. Delivering another horse would apply only to a generic obligation.",
+    "difficulty": "medium",
+    "topic": "Law on Obligations (Art. 1156 - 1304)",
+    "reference": "Civil Code Art. 1174, 1262"
+  },
+  {
+    "id": "rfbt-023",
+    "category": "theory",
+    "question": "As a general rule, a debtor incurs delay only from the time the creditor judicially or extrajudicially demands fulfilment. Which of the following is NOT an exception where demand is unnecessary for delay to exist?",
+    "options": [
+      "The contract merely fixes a date for performance",
+      "The obligation or the law expressly declares that demand is not necessary",
+      "Time is the controlling motive for the establishment of the contract",
+      "Demand would be useless, as when the debtor has made performance impossible"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1169, demand is not necessary when (1) the obligation or law expressly so declares, (2) time is the controlling motive for establishing the contract, or (3) demand would be useless. In reciprocal obligations, delay of one party begins once the other has complied. The mere fixing of a due date does not dispense with demand. The contract must expressly state that the debtor will be in default without need of demand.",
+    "difficulty": "medium",
+    "topic": "Law on Obligations (Art. 1156 - 1304)",
+    "reference": "Civil Code Art. 1169"
+  },
+  {
+    "id": "rfbt-024",
+    "category": "theory",
+    "question": "Carlo signed a promissory note: 'I will pay Ana P50,000 if I decide that I want to.' What is the status of Carlo's obligation?",
+    "options": [
+      "Valid; it is a pure obligation demandable at once",
+      "Valid; it is an obligation with a period that the court may fix",
+      "Valid; only the condition is void and the obligation remains",
+      "Void, because the suspensive condition depends solely on the will of the debtor"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 1182, when the fulfilment of a suspensive condition depends solely on the will of the debtor (a purely potestative condition), the conditional obligation is void. Carlo's payment depends entirely on his own decision, so there is no real juridical necessity. If the condition depended on the will of the creditor or of a third person, the obligation would be valid.",
+    "difficulty": "hard",
+    "topic": "Law on Obligations (Art. 1156 - 1304)",
+    "reference": "Civil Code Art. 1182"
+  },
+  {
+    "id": "rfbt-025",
+    "category": "theory",
+    "question": "Under Article 1198 of the Civil Code, the debtor loses the right to make use of the period in all of the following cases, EXCEPT when:",
+    "options": [
+      "After the obligation was contracted, the debtor becomes insolvent, unless he gives a guaranty or security for the debt",
+      "The debtor fails to furnish the guaranties or securities he promised",
+      "The debtor's income decreases, but he remains solvent and the securities given are intact",
+      "The debtor attempts to abscond"
+    ],
+    "answer": 2,
+    "explanation": "Article 1198 lists the cases where the debtor loses the benefit of the period: (1) insolvency after the obligation was contracted, unless he gives a guaranty or security; (2) failure to furnish promised guaranties or securities; (3) impairment of the guaranties or securities through his own acts, or through a fortuitous event unless he gives new ones; (4) violation of an undertaking in consideration of which the creditor agreed to the period; and (5) an attempt to abscond. A mere decrease in income while the debtor stays solvent and the securities are intact is not a ground.",
+    "difficulty": "medium",
+    "topic": "Law on Obligations (Art. 1156 - 1304)",
+    "reference": "Civil Code Art. 1198"
+  },
+  {
+    "id": "rfbt-026",
+    "category": "theory",
+    "question": "A contract states that Rosa and Liza 'promise to pay Bank X P200,000' with no other words describing their liability. How is the obligation of Rosa and Liza presumed to be?",
+    "options": [
+      "Solidary, because there are two debtors",
+      "Joint, so each is liable for P100,000",
+      "Alternative, at the option of the bank",
+      "Subsidiary, so the bank must first proceed against Rosa"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 1207, when there are two or more debtors in one obligation, solidary liability exists only when the obligation expressly so states, or when the law or the nature of the obligation requires it. Otherwise, the obligation is presumed joint. Under Article 1208, the debt is divided into as many equal shares as there are debtors, so each owes P100,000.",
+    "difficulty": "easy",
+    "topic": "Law on Obligations (Art. 1156 - 1304)",
+    "reference": "Civil Code Art. 1207"
+  },
+  {
+    "id": "rfbt-027",
+    "category": "problem",
+    "question": "Ana, Ben and Celia are JOINTLY liable to Dante for P90,000. Celia becomes insolvent. How much can Dante collect from Ana?",
+    "options": [
+      "P30,000",
+      "P45,000",
+      "P60,000",
+      "P90,000"
+    ],
+    "answer": 0,
+    "explanation": "In a joint obligation, each debtor is liable only for his or her proportionate share: P90,000 / 3 = P30,000 each (Art. 1208). The insolvency of one joint debtor is not borne by the others, so Dante bears the loss of Celia's P30,000 share. Dante can collect only P30,000 from Ana. Contrast this with a solidary obligation, where co-debtors share the insolvent debtor's portion (Art. 1217).",
+    "difficulty": "medium",
+    "topic": "Law on Obligations (Art. 1156 - 1304)",
+    "reference": "Civil Code Art. 1208, 1209"
+  },
+  {
+    "id": "rfbt-028",
+    "category": "problem",
+    "question": "Daniel borrowed P200,000 from Carmen, and Gil is the guarantor. Carmen in turn owes Daniel P50,000. Both debts are in money, liquidated, due and demandable, and neither is subject to any claim by third persons. When Daniel fails to pay and Gil is properly sued, what is the most Carmen can make Gil pay?",
+    "options": [
+      "P250,000",
+      "P200,000",
+      "P50,000",
+      "P150,000"
+    ],
+    "answer": 3,
+    "explanation": "Legal compensation takes place when two persons are creditors and debtors of each other in their own right and the requisites of Article 1279 are present. Here, Daniel's P200,000 debt and Carmen's P50,000 debt are compensated up to P50,000, leaving P150,000. Under Article 1280, the guarantor may set up compensation as regards what the creditor owes the principal debtor. Gil can therefore be made to pay at most P150,000.",
+    "difficulty": "medium",
+    "topic": "Law on Obligations (Art. 1156 - 1304)",
+    "reference": "Civil Code Art. 1279, 1280"
+  },
+  {
+    "id": "rfbt-029",
+    "category": "problem",
+    "question": "Ana, Ben and Carlos are solidary debtors of Dina for P120,000, sharing equally. Ana's obligation is subject to a suspensive condition that has not yet happened. Ben's and Carlos's obligations are pure. If Dina sues only Ben now, how much can she collect from him?",
+    "options": [
+      "P120,000",
+      "P80,000",
+      "P40,000",
+      "Nothing until Ana's condition happens"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 1222, a solidary debtor who is sued may raise defenses that personally belong to the other co-debtors, but only as to the share of those co-debtors. Ana's share of P40,000 (P120,000 / 3) is not yet demandable because her condition has not happened. Ben can raise this as a partial defense, so Dina can collect P120,000 - P40,000 = P80,000 from Ben now. Ben's own share and Carlos's share are pure and demandable.",
+    "difficulty": "hard",
+    "topic": "Law on Obligations (Art. 1156 - 1304)",
+    "reference": "Civil Code Art. 1222"
+  },
+  {
+    "id": "rfbt-030",
+    "category": "theory",
+    "question": "In a novation that consists of substituting a new debtor in place of the original one, whose consent is always required?",
+    "options": [
+      "The creditor",
+      "The original debtor",
+      "The new debtor and the original debtor only",
+      "The court"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1293, novation by substituting a new debtor may be made even without the knowledge or against the will of the original debtor (expromision), but not without the consent of the creditor. The creditor's consent is essential because the creditor's right to collect would be affected by a change in the person of the debtor.",
+    "difficulty": "easy",
+    "topic": "Law on Obligations (Art. 1156 - 1304)",
+    "reference": "Civil Code Art. 1293"
+  },
+  {
+    "id": "rfbt-031",
+    "category": "theory",
+    "question": "Under a contract between Mario and Nestor, Nestor agreed to pay P100,000 to Olivia, Mario's former teacher, as a gift from Mario. Olivia learned of it and sent Nestor written notice of her acceptance before the stipulation was revoked. Nestor refuses to pay. Can Olivia sue Nestor?",
+    "options": [
+      "Yes, because there is a valid stipulation pour autrui accepted by Olivia before revocation",
+      "No, because Olivia is not a party to the contract",
+      "No, because a contract can only bind the parties and their heirs",
+      "Yes, but only if Mario joins as co-plaintiff"
+    ],
+    "answer": 0,
+    "explanation": "Contracts generally take effect only between the parties, their assigns and heirs (relativity of contracts). An exception is a stipulation pour autrui under Article 1311: if a contract contains a stipulation clearly and deliberately conferring a favor on a third person, that person may demand its fulfilment, provided he communicated his acceptance to the obligor before its revocation. Olivia accepted before revocation, so she may sue Nestor directly.",
+    "difficulty": "medium",
+    "topic": "Law on Contracts (Art. 1305 - 1422)",
+    "reference": "Civil Code Art. 1311"
+  },
+  {
+    "id": "rfbt-032",
+    "category": "theory",
+    "question": "Which of the following contracts is perfected only upon DELIVERY of the object, and not by mere consent?",
+    "options": [
+      "Sale",
+      "Lease",
+      "Pledge",
+      "Agency"
+    ],
+    "answer": 2,
+    "explanation": "As a rule, contracts are consensual and are perfected by mere consent (Art. 1315). Real contracts, such as deposit, pledge and commodatum, are perfected only upon delivery of the object of the obligation (Art. 1316). Sale, lease and agency are consensual contracts.",
+    "difficulty": "easy",
+    "topic": "Law on Contracts (Art. 1305 - 1422)",
+    "reference": "Civil Code Art. 1315, 1316"
+  },
+  {
+    "id": "rfbt-033",
+    "category": "theory",
+    "question": "Lito offered to sell his car to Mon for P600,000. Mon replied, 'I accept, but at P550,000.' What is the legal effect of Mon's reply?",
+    "options": [
+      "A contract of sale is perfected at P550,000",
+      "A contract of sale is perfected at P600,000",
+      "It is a counter-offer, and no contract is perfected unless Lito accepts it",
+      "It is a valid acceptance subject to a resolutory condition"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 1319, acceptance must be absolute. A qualified acceptance constitutes a counter-offer. Mon's reply changed the price, so it is a counter-offer that ends Lito's original offer. No contract exists unless Lito accepts the counter-offer.",
+    "difficulty": "easy",
+    "topic": "Law on Contracts (Art. 1305 - 1422)",
+    "reference": "Civil Code Art. 1319"
+  },
+  {
+    "id": "rfbt-034",
+    "category": "theory",
+    "question": "On March 1, Ramon offered in writing to sell his lot to Sara for P3,000,000, giving her until March 31 to decide. Sara gave nothing in exchange for the period. On March 15, before Sara accepted, Ramon withdrew the offer. Is the withdrawal valid?",
+    "options": [
+      "No, because Ramon is bound to keep the offer open until March 31",
+      "No, because a written offer can only be withdrawn with court approval",
+      "Yes, but Ramon must pay Sara damages for breach of the option",
+      "Yes, because the period was not supported by a consideration distinct from the price"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 1324, when the offeror has allowed the offeree a certain period to accept, the offer may be withdrawn at any time before acceptance by communicating the withdrawal, except when the option is founded on a consideration (something paid or promised) separate from the price. Sara gave no option money, so Ramon may validly withdraw before she accepts.",
+    "difficulty": "medium",
+    "topic": "Law on Contracts (Art. 1305 - 1422)",
+    "reference": "Civil Code Art. 1324, 1479"
+  },
+  {
+    "id": "rfbt-035",
+    "category": "theory",
+    "question": "Seller lied to the buyer about the year model of a car. The buyer would still have bought the car anyway, but at a lower price. This fraud is classified as:",
+    "options": [
+      "Causal fraud (dolo causante), making the contract voidable",
+      "Incidental fraud (dolo incidente), which only obliges the seller to pay damages",
+      "Causal fraud, making the contract void",
+      "Not fraud at all, because the buyer would have bought the car anyway"
+    ],
+    "answer": 1,
+    "explanation": "Causal fraud (dolo causante) is fraud without which the other party would not have agreed to the contract. It makes the contract voidable (Arts. 1338, 1390). Incidental fraud (dolo incidente) does not induce consent; the party would still have entered into the contract, but on different terms. Under Article 1344, incidental fraud only obliges the person who employed it to pay damages, and the contract remains valid.",
+    "difficulty": "medium",
+    "topic": "Law on Contracts (Art. 1305 - 1422)",
+    "reference": "Civil Code Art. 1338, 1344"
+  },
+  {
+    "id": "rfbt-036",
+    "category": "problem",
+    "question": "A guardian, acting within her powers of administration, sold her ward's car, which had a fair market value of P800,000. At which of the following selling prices would the sale be RESCISSIBLE on the ground of lesion?",
+    "options": [
+      "P650,000",
+      "P610,000",
+      "P600,000",
+      "P590,000"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 1381(1), contracts entered into by guardians are rescissible when the ward suffers lesion of MORE than one-fourth (1/4) of the value of the thing.\n\nOne-fourth of P800,000 = P200,000.\n- At P650,000: lesion is P150,000, not more than 1/4.\n- At P610,000: lesion is P190,000, not more than 1/4.\n- At P600,000: lesion is exactly P200,000, which is not MORE than 1/4.\n- At P590,000: lesion is P210,000, which exceeds P200,000.\n\nOnly the sale at P590,000 is rescissible.",
+    "difficulty": "hard",
+    "topic": "Law on Contracts (Art. 1305 - 1422)",
+    "reference": "Civil Code Art. 1381(1)"
+  },
+  {
+    "id": "rfbt-037",
+    "category": "theory",
+    "question": "Jun, 16, and Kiko, 17, entered into a contract of sale of Jun's gaming laptop. Neither misrepresented his age. What is the status of the contract?",
+    "options": [
+      "Valid, because both parties consented freely",
+      "Voidable, at the option of either party",
+      "Unenforceable, because both parties are incapable of giving consent",
+      "Void, because minors cannot enter into contracts"
+    ],
+    "answer": 2,
+    "explanation": "If only one party is incapable of giving consent, the contract is voidable (Art. 1390). If BOTH parties are incapable of giving consent to a contract, the contract is unenforceable under Article 1403(3). Since Jun and Kiko are both minors, the contract is unenforceable. If the parents or guardians of both parties ratify it, the contract becomes valid (Art. 1407).",
+    "difficulty": "hard",
+    "topic": "Law on Contracts (Art. 1305 - 1422)",
+    "reference": "Civil Code Art. 1390, 1403(3)"
+  },
+  {
+    "id": "rfbt-038",
+    "category": "theory",
+    "question": "Which of the following is NOT a characteristic of a void or inexistent contract?",
+    "options": [
+      "It produces no legal effect",
+      "The action to declare its inexistence does not prescribe",
+      "It cannot be ratified",
+      "It is valid until annulled by a court"
+    ],
+    "answer": 3,
+    "explanation": "Void contracts, such as those whose cause, object or purpose is contrary to law, morals or public policy (Art. 1409), produce no effect from the start. They cannot be ratified (Art. 1409), and the action or defense for the declaration of their inexistence does not prescribe (Art. 1410). A contract that is 'valid until annulled' is a voidable contract, not a void one.",
+    "difficulty": "medium",
+    "topic": "Law on Contracts (Art. 1305 - 1422)",
+    "reference": "Civil Code Art. 1409, 1410"
+  },
+  {
+    "id": "rfbt-039",
+    "category": "theory",
+    "question": "Without any authority, Ella sold her brother Fred's motorcycle in Fred's name to Gary. What is the status of the sale?",
+    "options": [
+      "Void",
+      "Voidable",
+      "Rescissible",
+      "Unenforceable, unless ratified by Fred"
+    ],
+    "answer": 3,
+    "explanation": "A contract entered into in the name of another by one who has no authority or legal representation, or who has acted beyond his powers, is unenforceable unless it is ratified, expressly or impliedly, by the person on whose behalf it was executed (Arts. 1317, 1403(1)). Fred may ratify the sale before Gary revokes it.",
+    "difficulty": "easy",
+    "topic": "Law on Contracts (Art. 1305 - 1422)",
+    "reference": "Civil Code Art. 1317, 1403(1)"
+  },
+  {
+    "id": "rfbt-040",
+    "category": "theory",
+    "question": "When is a contract of sale perfected?",
+    "options": [
+      "At the moment of delivery of the thing sold",
+      "At the moment of full payment of the price",
+      "At the moment there is a meeting of minds on the thing and on the price",
+      "At the moment the contract is notarized"
+    ],
+    "answer": 2,
+    "explanation": "Sale is a consensual contract. Under Article 1475, it is perfected at the moment there is a meeting of minds upon the thing that is the object of the contract and upon the price. From then on, the parties may reciprocally demand performance. Delivery transfers ownership but is not needed for perfection, and notarization is needed only for certain purposes (e.g., registration or the Statute of Frauds for real property).",
+    "difficulty": "easy",
+    "topic": "Law on Sales (Art. 1458 - 1637)",
+    "reference": "Civil Code Art. 1475"
+  },
+  {
+    "id": "rfbt-041",
+    "category": "theory",
+    "question": "In a contract of sale, whenever earnest money is given, it is considered as:",
+    "options": [
+      "Part of the price and proof of the perfection of the contract",
+      "A separate consideration for an option to buy",
+      "A penalty to be forfeited if the buyer backs out",
+      "A deposit returnable upon delivery of the thing"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1482, whenever earnest money is given in a contract of sale, it is considered part of the price and proof of the perfection of the contract. This differs from option money, which is a separate consideration paid for the privilege of deciding whether to buy within a period, and which is not part of the price.",
+    "difficulty": "easy",
+    "topic": "Law on Sales (Art. 1458 - 1637)",
+    "reference": "Civil Code Art. 1482"
+  },
+  {
+    "id": "rfbt-042",
+    "category": "theory",
+    "question": "Tomas sold his land to Ursula on January 5. Ursula did not register the sale or take possession. On February 10, Tomas sold the same land to Victor, who had no knowledge of the first sale and registered the sale in good faith on February 12. Who has the better right to the land?",
+    "options": [
+      "Victor, because he was first to register in good faith",
+      "Ursula, because she was the first buyer",
+      "Ursula, because she holds the oldest title",
+      "Neither; both sales are void"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1544 (double sale), if the same immovable is sold to different buyers, ownership belongs to the person who in good faith first recorded it in the Registry of Property. Failing registration, it goes to the person who first took possession in good faith, and failing that, to the person with the oldest title, provided there is good faith. Victor registered first and in good faith, so he has the better right. Ursula may recover the price and damages from Tomas.",
+    "difficulty": "medium",
+    "topic": "Law on Sales (Art. 1458 - 1637)",
+    "reference": "Civil Code Art. 1544"
+  },
+  {
+    "id": "rfbt-043",
+    "category": "theory",
+    "question": "A buyer discovered that the refrigerator he bought had a hidden defect that existed at the time of sale and made it unfit for its use. Within what period from delivery must the buyer bring an action for breach of the warranty against hidden defects?",
+    "options": [
+      "30 days",
+      "6 months",
+      "1 year",
+      "4 years"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 1571, actions arising from the warranty against hidden defects (Arts. 1561 to 1570) are barred after six (6) months from the delivery of the thing sold. For animals, the period is shorter: 40 days from delivery (Art. 1577).",
+    "difficulty": "medium",
+    "topic": "Law on Sales (Art. 1458 - 1637)",
+    "reference": "Civil Code Art. 1561, 1571"
+  },
+  {
+    "id": "rfbt-044",
+    "category": "theory",
+    "question": "Liza bought a car on installment for P1,200,000, secured by a chattel mortgage on the car. She failed to pay three installments. The seller foreclosed the chattel mortgage, and the auction sale yielded P150,000 less than the unpaid balance. Can the seller recover the P150,000 deficiency from Liza?",
+    "options": [
+      "Yes, because the mortgage only secures the debt and does not limit it",
+      "Yes, but only if the contract expressly allows recovery of a deficiency",
+      "No, because foreclosure of the chattel mortgage bars further action to recover any unpaid balance, and any contrary stipulation is void",
+      "No, unless the seller first files an action for specific performance"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 1484 (Recto Law), in a sale of personal property payable in installments, the seller may (1) exact fulfilment if the buyer fails to pay, (2) cancel the sale if the buyer fails to pay two or more installments, or (3) foreclose the chattel mortgage if the buyer fails to pay two or more installments. If the seller chooses foreclosure, he has no further action against the buyer to recover any unpaid balance of the price, and any agreement to the contrary is void. The remedies are alternative, not cumulative.",
+    "difficulty": "hard",
+    "topic": "Law on Sales (Art. 1458 - 1637)",
+    "reference": "Civil Code Art. 1484 (Recto Law)"
+  },
+  {
+    "id": "rfbt-045",
+    "category": "problem",
+    "question": "A buyer of a condominium unit on installment paid installments for 10 years, totalling P1,000,000, then defaulted. The seller validly cancelled the contract. Under the Maceda Law, how much cash surrender value must be refunded to the buyer?",
+    "options": [
+      "P500,000",
+      "P750,000",
+      "P900,000",
+      "P550,000"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 3(b) of RA 6552, a buyer who has paid at least two years of installments is entitled, upon cancellation, to a cash surrender value of 50% of the total payments made. After five years of installments, there is an additional 5% for every year, but the total may not exceed 90% of the payments.\n\nYears beyond 5 = 10 - 5 = 5 years, so 5 x 5% = 25%.\nRate = 50% + 25% = 75%.\nRefund = P1,000,000 x 75% = P750,000.\n\nCancellation takes effect only after 30 days from the buyer's receipt of a notarial notice of cancellation and full payment of the cash surrender value.",
+    "difficulty": "hard",
+    "topic": "Law on Sales (Art. 1458 - 1637)",
+    "reference": "RA 6552 (Maceda Law) Sec. 3(b)"
+  },
+  {
+    "id": "rfbt-046",
+    "category": "problem",
+    "question": "Sofia sold a parcel of land to Raul at P5,000 per square meter, stating the area as 1,000 square meters. A survey later showed the actual area is only 950 square meters. Raul chose a proportional reduction of the price. How much should Raul pay?",
+    "options": [
+      "P5,000,000",
+      "P4,500,000",
+      "P4,750,000",
+      "P4,950,000"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 1539, when real estate is sold at a rate of a certain price per unit of measure and the seller cannot deliver the full area stated, the buyer may choose between a proportional reduction of the price and rescission. Rescission is available only if the lack in area is not less than one-tenth of the area agreed upon, or if the buyer would not have bought had he known of the smaller area. The shortage here is 50 sq. m. (5%), so Raul may ask for a proportional reduction.\n\nPrice = 950 sq. m. x P5,000 = P4,750,000.",
+    "difficulty": "medium",
+    "topic": "Law on Sales (Art. 1458 - 1637)",
+    "reference": "Civil Code Art. 1539"
+  },
+  {
+    "id": "rfbt-047",
+    "category": "theory",
+    "question": "Mila 'sold' her house and lot worth P5,000,000 to Nilo under a pacto de retro for only P1,000,000. Mila remained in the house paying monthly 'rent' to Nilo, and she continued to pay the real property taxes. How will the law most likely treat the transaction?",
+    "options": [
+      "As an equitable mortgage, so Nilo is merely a creditor holding a security",
+      "As a valid sale with right of repurchase, since the parties called it so",
+      "As a void contract, because the price is grossly inadequate",
+      "As a contract to sell, since ownership has not yet passed"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1602, a contract is presumed to be an equitable mortgage when, among others, (1) the price of a sale with right to repurchase is unusually inadequate, (2) the vendor remains in possession as lessee or otherwise, or (3) the vendor binds himself to pay the taxes on the thing sold. Any one of these circumstances is enough, and here all three are present. Under Article 1604, the same rule applies to a contract purporting to be an absolute sale. The transaction is treated as a loan secured by the property. Nilo cannot claim ownership and must foreclose if Mila does not pay.",
+    "difficulty": "hard",
+    "topic": "Law on Sales (Art. 1458 - 1637)",
+    "reference": "Civil Code Art. 1602, 1604"
+  },
+  {
+    "id": "rfbt-048",
+    "category": "theory",
+    "question": "In a sale with a right of repurchase (conventional redemption), if there is NO express agreement on the period of repurchase, how long does the vendor a retro have to repurchase?",
+    "options": [
+      "30 days from the date of the contract",
+      "1 year from the date of the contract",
+      "4 years from the date of the contract",
+      "10 years from the date of the contract"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 1606, in the absence of an express agreement, the right to repurchase lasts four (4) years from the date of the contract. If there is an agreement, the period cannot exceed ten (10) years. If the vendor a retro loses a case where he claimed the contract was not a pacto de retro sale, he may still repurchase within 30 days from final judgment.",
+    "difficulty": "medium",
+    "topic": "Law on Sales (Art. 1458 - 1637)",
+    "reference": "Civil Code Art. 1606"
+  },
+  {
+    "id": "rfbt-049",
+    "category": "theory",
+    "question": "As a general rule, when is ownership of the thing sold transferred to the buyer?",
+    "options": [
+      "Upon perfection of the contract",
+      "Upon actual or constructive delivery of the thing to the buyer",
+      "Upon full payment of the price, whether or not there was delivery",
+      "Upon registration of the sale with the government"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 1477, the ownership of the thing sold is transferred to the vendee upon its actual or constructive delivery. Perfection only creates the obligation to deliver; it does not by itself transfer ownership. The parties may stipulate otherwise, for example in a contract to sell where the seller reserves ownership until full payment (Art. 1478).",
+    "difficulty": "easy",
+    "topic": "Law on Sales (Art. 1458 - 1637)",
+    "reference": "Civil Code Art. 1477, 1496"
+  },
+  {
+    "id": "rfbt-050",
+    "category": "theory",
+    "question": "Which of the following is NOT an essential requisite common to contracts of pledge and mortgage?",
+    "options": [
+      "They are constituted to secure the fulfilment of a principal obligation",
+      "The pledgor or mortgagor is the absolute owner of the thing pledged or mortgaged",
+      "The thing pledged or mortgaged must be worth at least the amount of the debt",
+      "The persons constituting the pledge or mortgage have the free disposal of their property, or are legally authorized for the purpose"
+    ],
+    "answer": 2,
+    "explanation": "Article 2085 lists the essential requisites of pledge and mortgage: (1) they are constituted to secure the fulfilment of a principal obligation; (2) the pledgor or mortgagor is the absolute owner of the thing; and (3) the persons constituting them have the free disposal of their property, or are legally authorized for the purpose. The law does not require that the value of the security equal or exceed the debt.",
+    "difficulty": "medium",
+    "topic": "Credit Transactions (Pledge, Mortgage, Antichresis)",
+    "reference": "Civil Code Art. 2085"
+  },
+  {
+    "id": "rfbt-051",
+    "category": "problem",
+    "question": "Edna borrowed P100,000 from Fely and pledged her diamond ring as security. Edna failed to pay. Fely had the ring sold at a public auction for P80,000. The pledge contract states that Edna remains liable for any deficiency. How much more can Fely recover from Edna?",
+    "options": [
+      "P20,000",
+      "P100,000",
+      "P80,000",
+      "Nothing"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 2115, the sale of the thing pledged extinguishes the principal obligation, whether or not the proceeds are equal to the amount of the obligation. If the price is less, the creditor is not entitled to recover the deficiency, notwithstanding any stipulation to the contrary. If the price is more, the debtor is not entitled to the excess, unless otherwise agreed. The stipulation is void, so Fely cannot recover the P20,000 deficiency.",
+    "difficulty": "hard",
+    "topic": "Credit Transactions (Pledge, Mortgage, Antichresis)",
+    "reference": "Civil Code Art. 2115"
+  },
+  {
+    "id": "rfbt-052",
+    "category": "theory",
+    "question": "Under the contract of antichresis, which of the following is correct?",
+    "options": [
+      "The creditor acquires the right to receive the fruits of the debtor's immovable, applying them first to the interest, if owing, and then to the principal",
+      "The creditor acquires ownership of the immovable after the debtor fails to pay",
+      "It involves personal property delivered to the creditor",
+      "It is valid even if the amount of principal and interest is not specified in writing"
+    ],
+    "answer": 0,
+    "explanation": "By antichresis, the creditor acquires the right to receive the fruits of an immovable of his debtor, with the obligation to apply them to the payment of the interest, if owing, and then to the principal (Art. 2132). Under Article 2134, the amount of the principal and of the interest must be specified in writing; otherwise the contract is void. The creditor does not acquire ownership by mere non-payment (Art. 2137), as that would be pactum commissorium.",
+    "difficulty": "medium",
+    "topic": "Credit Transactions (Pledge, Mortgage, Antichresis)",
+    "reference": "Civil Code Art. 2132, 2134"
+  },
+  {
+    "id": "rfbt-053",
+    "category": "theory",
+    "question": "Gina mortgaged two parcels of land to secure a P2,000,000 loan. After paying P1,000,000, she asked the bank to release one of the two parcels from the mortgage. The contract is silent on partial releases. Must the bank release one parcel?",
+    "options": [
+      "Yes, because half of the loan has been paid",
+      "Yes, but only the parcel of lesser value",
+      "No, because a mortgage is indivisible, and partial payment does not extinguish it proportionally",
+      "No, because a mortgage can only be released by a court"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 2089, a pledge or mortgage is indivisible, even though the debt may be divided among the successors in interest of the debtor or creditor. A debtor who has paid part of the debt cannot ask for the proportionate extinguishment of the mortgage as long as the debt is not completely satisfied. Both parcels remain mortgaged until full payment, unless the parties agree otherwise.",
+    "difficulty": "medium",
+    "topic": "Credit Transactions (Pledge, Mortgage, Antichresis)",
+    "reference": "Civil Code Art. 2089"
+  },
+  {
+    "id": "rfbt-054",
+    "category": "theory",
+    "question": "Under which of the following circumstances can a guarantor still invoke the benefit of excussion (that the creditor must first exhaust the debtor's property)?",
+    "options": [
+      "The guarantor has bound himself solidarily with the debtor",
+      "The debtor has been declared insolvent",
+      "The debtor has absconded and cannot be sued in the Philippines",
+      "The creditor sued the guarantor while the debtor still has sufficient property in the Philippines, and the guarantor has not renounced the benefit"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 2058, the guarantor cannot be compelled to pay unless the creditor has exhausted all the property of the debtor and resorted to all legal remedies against him. Article 2059 lists when excussion does not apply: (1) the guarantor expressly renounced it; (2) he bound himself solidarily with the debtor; (3) the debtor is insolvent; (4) the debtor has absconded or cannot be sued in the Philippines; and (5) resort to the debtor's property can be anticipated to be fruitless. Where the debtor still has sufficient property in the Philippines and the guarantor has not renounced the benefit, none of these exceptions applies, so the benefit of excussion is available.",
+    "difficulty": "hard",
+    "topic": "Credit Transactions (Pledge, Mortgage, Antichresis)",
+    "reference": "Civil Code Art. 2058, 2059"
+  },
+  {
+    "id": "rfbt-055",
+    "category": "theory",
+    "question": "Rico lent his car to Sam for one week so Sam could use it for a trip, free of charge, with the obligation to return the same car. What contract was created?",
+    "options": [
+      "Mutuum (simple loan)",
+      "Commodatum",
+      "Deposit",
+      "Lease"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 1933, in commodatum one party delivers to another a non-consumable thing so that the latter may use it for a certain time and return it. Commodatum is essentially gratuitous, and the bailor keeps ownership. In mutuum, money or another consumable thing is delivered, ownership passes to the borrower, and he returns the same amount of the same kind and quality. A lease would require a rental, and in a deposit the main purpose is safekeeping, not use.",
+    "difficulty": "easy",
+    "topic": "Credit Transactions (Pledge, Mortgage, Antichresis)",
+    "reference": "Civil Code Art. 1933"
+  },
+  {
+    "id": "rfbt-056",
+    "category": "theory",
+    "question": "Which statement is correct about the juridical personality of a partnership?",
+    "options": [
+      "It has a juridical personality separate and distinct from that of each of the partners",
+      "It has no juridical personality separate from its partners",
+      "It acquires juridical personality only upon approval by the Department of Trade and Industry",
+      "It acquires juridical personality only if its capital is P3,000 or more"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1768, a partnership has a juridical personality separate and distinct from that of each of the partners, even in case of failure to comply with the registration requirement of Article 1772. Registration with the SEC is needed for partnerships with capital of P3,000 or more, but failure to register does not prevent the partnership from existing.",
+    "difficulty": "easy",
+    "topic": "Law on Partnerships (Art. 1767 - 1867)",
+    "reference": "Civil Code Art. 1768"
+  },
+  {
+    "id": "rfbt-057",
+    "category": "theory",
+    "question": "Ramon contributed a parcel of land to a partnership. The articles of partnership were in a public instrument, but no inventory of the land, signed by the parties, was attached to it. What is the status of the partnership contract?",
+    "options": [
+      "Valid, because the contract is in a public instrument",
+      "Voidable at the option of Ramon",
+      "Void",
+      "Unenforceable until the inventory is attached"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 1771, a partnership may be constituted in any form, except where immovable property or real rights are contributed, in which case a public instrument is necessary. Under Article 1773, a contract of partnership is void whenever immovable property is contributed and an inventory of the property, signed by the parties, is not made and attached to the public instrument. Both requirements must be met.",
+    "difficulty": "hard",
+    "topic": "Law on Partnerships (Art. 1767 - 1867)",
+    "reference": "Civil Code Art. 1771, 1773"
+  },
+  {
+    "id": "rfbt-058",
+    "category": "problem",
+    "question": "Ana contributed P300,000 and Ben P200,000 to a partnership; Caloy contributed only his services as an industrial partner. The partnership agreement is silent on profits and losses. The partnership suffered a net loss of P100,000. How much of the loss will Ana bear, as among the partners?",
+    "options": [
+      "P60,000",
+      "P33,333",
+      "P50,000",
+      "P100,000"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1797, if there is no agreement on profits and losses, each capitalist partner's share is in proportion to what he contributed. The industrial partner is not liable for losses as among the partners.\n\nTotal capital = P300,000 + P200,000 = P500,000.\nAna's share of the loss = P300,000 / P500,000 x P100,000 = P60,000.\nBen bears P40,000. Caloy, the industrial partner, bears none.",
+    "difficulty": "medium",
+    "topic": "Law on Partnerships (Art. 1767 - 1867)",
+    "reference": "Civil Code Art. 1797"
+  },
+  {
+    "id": "rfbt-059",
+    "category": "problem",
+    "question": "A general partnership owes a creditor P180,000. After all partnership assets were exhausted, P60,000 was paid. The partners are Arnel and Bea (capitalist partners) and Cora (industrial partner). There is no stipulation on liability to third persons. How much may the creditor collect from Cora's separate property?",
+    "options": [
+      "Nothing, because an industrial partner is not liable for losses",
+      "P60,000",
+      "P40,000",
+      "P120,000"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 1816, all partners, including industrial ones, are liable pro rata with all their property, and after all the partnership assets have been exhausted, for the contracts entered into in the name and for the account of the partnership. 'Pro rata' here means in equal shares.\n\nUnpaid balance = P180,000 - P60,000 = P120,000.\nEach partner's share = P120,000 / 3 = P40,000.\n\nCora may be made to pay P40,000 to the creditor. Because the industrial partner is exempt from losses only as among the partners (Art. 1797), she may then seek reimbursement from Arnel and Bea.",
+    "difficulty": "hard",
+    "topic": "Law on Partnerships (Art. 1767 - 1867)",
+    "reference": "Civil Code Art. 1816"
+  },
+  {
+    "id": "rfbt-060",
+    "category": "problem",
+    "question": "The articles of partnership of Dan, Eva and Fe provide that profits are to be shared 50%, 30% and 20%, respectively, but say nothing about losses. If the partnership suffers a P200,000 loss, how much will Eva bear?",
+    "options": [
+      "P66,667",
+      "P40,000",
+      "P100,000",
+      "P60,000"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 1797, losses and profits are distributed according to the agreement. If only the share of each partner in the profits has been agreed upon, the share of each in the losses is in the same proportion. Eva's share in the loss is 30% x P200,000 = P60,000.",
+    "difficulty": "easy",
+    "topic": "Law on Partnerships (Art. 1767 - 1867)",
+    "reference": "Civil Code Art. 1797"
+  },
+  {
+    "id": "rfbt-061",
+    "category": "theory",
+    "question": "In settling accounts between partners after dissolution, which of the following is paid FIRST from partnership property?",
+    "options": [
+      "Amounts owing to partners in respect of capital",
+      "Amounts owing to creditors other than partners",
+      "Amounts owing to partners other than for capital and profits, such as loans",
+      "Amounts owing to partners in respect of profits"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 1839(2), the liabilities of the partnership are ranked in the following order of payment: (1) those owing to creditors other than partners; (2) those owing to partners other than for capital and profits (e.g., loans or advances); (3) those owing to partners in respect of capital; and (4) those owing to partners in respect of profits. Outside creditors are always paid first.",
+    "difficulty": "medium",
+    "topic": "Law on Partnerships (Art. 1767 - 1867)",
+    "reference": "Civil Code Art. 1839"
+  },
+  {
+    "id": "rfbt-062",
+    "category": "theory",
+    "question": "Which of the following causes the dissolution of a partnership, even without any act of the partners?",
+    "options": [
+      "The death of any partner",
+      "The admission of a new partner with the consent of all",
+      "The appointment of a new managing partner",
+      "A temporary loss in partnership operations"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1830(5), dissolution is caused by the death of any of the partners. Other causes include the insolvency of any partner or of the partnership, the civil interdiction of any partner, the express will of any partner in a partnership at will, and events making the business unlawful. A temporary loss or a change of managing partner does not dissolve the partnership.",
+    "difficulty": "easy",
+    "topic": "Law on Partnerships (Art. 1767 - 1867)",
+    "reference": "Civil Code Art. 1830"
+  },
+  {
+    "id": "rfbt-063",
+    "category": "theory",
+    "question": "Gerry is an INDUSTRIAL partner in a law-book publishing partnership. Without his partners' consent, he opened a small bakery on weekends. What may the capitalist partners do?",
+    "options": [
+      "Exclude Gerry from the firm or avail themselves of the benefits he obtained, with damages in either case",
+      "Nothing, because the bakery is not in the same line of business as the partnership",
+      "Only demand that Gerry share the bakery's profits, but not exclude him",
+      "Nothing, as long as Gerry continues to render his services"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1789, an industrial partner cannot engage in ANY business for himself, unless the partnership expressly permits him. If he does, the capitalist partners may either exclude him from the firm or avail themselves of the benefits he obtained in violation of this provision, with a right to damages in either case. By contrast, a capitalist partner is only prohibited from engaging, for his own account, in an operation of the same kind of business as the partnership, unless there is a stipulation to the contrary (Art. 1808).",
+    "difficulty": "hard",
+    "topic": "Law on Partnerships (Art. 1767 - 1867)",
+    "reference": "Civil Code Art. 1789, 1808"
+  },
+  {
+    "id": "rfbt-064",
+    "category": "theory",
+    "question": "A partnership has a capital of P50,000, but the partners never executed a public instrument or registered with the SEC. What is the effect of this failure?",
+    "options": [
+      "The partnership is void",
+      "The partners are liable only up to their contributions",
+      "The partnership becomes a corporation by estoppel",
+      "The failure does not affect the liability of the partnership and its members to third persons"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 1772, every contract of partnership having a capital of P3,000 or more, in money or property, must appear in a public instrument and be recorded with the Securities and Exchange Commission. However, failure to comply with these requirements does not affect the liability of the partnership and its members to third persons. Under Article 1768, the partnership still has a juridical personality.",
+    "difficulty": "medium",
+    "topic": "Law on Partnerships (Art. 1767 - 1867)",
+    "reference": "Civil Code Art. 1772"
+  },
+  {
+    "id": "rfbt-065",
+    "category": "problem",
+    "question": "ABC Corporation has 10,000 outstanding voting shares and will elect 9 directors. Cumulative voting is allowed. What is the minimum number of shares a stockholder must own to be sure of electing one director?",
+    "options": [
+      "1,111",
+      "1,000",
+      "1,001",
+      "901"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 23 of the Revised Corporation Code, a stockholder may cumulate his votes by giving one candidate as many votes as the number of directors to be elected multiplied by the number of his shares.\n\nThe formula for the minimum number of shares needed to elect a given number of directors is:\n(Outstanding shares x directors desired) / (total directors to be elected + 1), plus 1\n= (10,000 x 1) / (9 + 1) + 1\n= 1,000 + 1 = 1,001 shares.\n\nWith 1,001 shares, the stockholder has 9,009 votes to cast for one candidate. The other 8,999 shares (80,991 votes) cannot give more than 9,009 votes each to nine other candidates.",
+    "difficulty": "hard",
+    "topic": "Revised Corporation Code (RA 11232)",
+    "reference": "RA 11232 Sec. 23"
+  },
+  {
+    "id": "rfbt-066",
+    "category": "problem",
+    "question": "XYZ Corporation has 12,000 issued shares, of which 2,000 are treasury shares. The board validly declared a cash dividend of P5 per share. What is the total cash dividend to be paid?",
+    "options": [
+      "P60,000",
+      "P50,000",
+      "P70,000",
+      "P10,000"
+    ],
+    "answer": 1,
+    "explanation": "Dividends are paid only on outstanding shares. Treasury shares are shares that have been issued and later reacquired by the corporation. While held in the treasury, they have no right to vote or receive dividends.\n\nOutstanding shares = 12,000 - 2,000 = 10,000.\nCash dividend = 10,000 x P5 = P50,000.\n\nUnder Section 42 of the Revised Corporation Code, the board may declare cash dividends out of unrestricted retained earnings without the approval of the stockholders.",
+    "difficulty": "medium",
+    "topic": "Revised Corporation Code (RA 11232)",
+    "reference": "RA 11232 Sec. 42"
+  },
+  {
+    "id": "rfbt-067",
+    "category": "theory",
+    "question": "Under Section 42 of the Revised Corporation Code, what approval is required for the declaration of STOCK dividends?",
+    "options": [
+      "Approval of the board of directors only",
+      "Approval of a majority of the board and of stockholders representing a majority of the outstanding capital stock",
+      "Approval of the SEC only",
+      "Approval of the board and of stockholders representing at least two-thirds (2/3) of the outstanding capital stock, at a regular or special meeting called for the purpose"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 42, the board of directors may declare dividends out of unrestricted retained earnings. However, no stock dividend may be issued without the approval of stockholders representing at least two-thirds (2/3) of the outstanding capital stock, given at a regular or special meeting duly called for the purpose. Cash and property dividends need only board approval.",
+    "difficulty": "medium",
+    "topic": "Revised Corporation Code (RA 11232)",
+    "reference": "RA 11232 Sec. 42"
+  },
+  {
+    "id": "rfbt-068",
+    "category": "theory",
+    "question": "Under the Revised Corporation Code, what is the maximum number of directors of a stock corporation, and what is their term of office?",
+    "options": [
+      "Fifteen (15); one (1) year and until their successors are elected and qualified",
+      "Eleven (11); two (2) years",
+      "Fifteen (15); three (3) years",
+      "No maximum; as provided in the bylaws"
+    ],
+    "answer": 0,
+    "explanation": "The articles of incorporation must state the number of directors, which shall not be more than fifteen (15) (Sec. 13). Directors of stock corporations hold office for one (1) year and until their successors are elected and qualified (Sec. 22). Trustees of non-stock corporations may serve for a term not exceeding three (3) years.",
+    "difficulty": "easy",
+    "topic": "Revised Corporation Code (RA 11232)",
+    "reference": "RA 11232 Sec. 13, 22"
+  },
+  {
+    "id": "rfbt-069",
+    "category": "theory",
+    "question": "Stockholders of DEF Corporation want to remove a director WITHOUT cause. What vote is required?",
+    "options": [
+      "Majority of the board of directors",
+      "Majority of the outstanding capital stock",
+      "At least two-thirds (2/3) of the outstanding capital stock",
+      "Unanimous vote of all stockholders"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 27 of the Revised Corporation Code, a director may be removed, with or without cause, by a vote of stockholders holding or representing at least two-thirds (2/3) of the outstanding capital stock (or 2/3 of the members entitled to vote, in non-stock corporations), at a regular or special meeting called for the purpose. However, removal without cause may not be used to deprive minority stockholders of their right of representation under cumulative voting.",
+    "difficulty": "medium",
+    "topic": "Revised Corporation Code (RA 11232)",
+    "reference": "RA 11232 Sec. 27"
+  },
+  {
+    "id": "rfbt-070",
+    "category": "theory",
+    "question": "A stockholder who dissents from which of the following corporate actions does NOT have an appraisal right under Section 80 of the Revised Corporation Code?",
+    "options": [
+      "Sale of all or substantially all of the corporate property and assets",
+      "Merger or consolidation",
+      "Investment of corporate funds in another corporation or business for a purpose other than the primary purpose",
+      "Increase in the authorized capital stock"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 80, a stockholder may exercise the right of appraisal (to demand payment of the fair value of his shares) in case of: (1) an amendment of the articles that changes or restricts the rights of any stockholder or class of shares, authorizes preferences superior to outstanding shares, or extends or shortens the corporate term; (2) the sale, lease, exchange, transfer, mortgage, pledge or other disposition of all or substantially all of the corporate property and assets; (3) merger or consolidation; and (4) investment of corporate funds in another corporation or business for a purpose other than the primary purpose. A mere increase in authorized capital stock is not among the instances.",
+    "difficulty": "hard",
+    "topic": "Revised Corporation Code (RA 11232)",
+    "reference": "RA 11232 Sec. 80"
+  },
+  {
+    "id": "rfbt-071",
+    "category": "theory",
+    "question": "Which of the following may validly form a One Person Corporation (OPC) under the Revised Corporation Code?",
+    "options": [
+      "A natural person of legal age who wants to operate a trading business",
+      "A bank",
+      "An insurance company",
+      "A publicly listed company"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 116, a One Person Corporation is a corporation with a single stockholder, who may be a natural person, a trust or an estate. A natural person who forms an OPC must be of legal age. Banks and quasi-banks, pre-need, trust and insurance companies, public and publicly listed companies, and non-chartered government-owned or -controlled corporations may not incorporate as an OPC.",
+    "difficulty": "medium",
+    "topic": "Revised Corporation Code (RA 11232)",
+    "reference": "RA 11232 Sec. 116"
+  },
+  {
+    "id": "rfbt-072",
+    "category": "theory",
+    "question": "A corporation's articles of incorporation were registered, but there was a defect in its incorporation. It has been operating in good faith and exercising corporate powers. Under the Revised Corporation Code, how may its right to exist as a corporation be questioned?",
+    "options": [
+      "In any collateral action by any creditor",
+      "Only in a direct proceeding (quo warranto) brought by the State through the Solicitor General",
+      "By any stockholder through a derivative suit",
+      "By the SEC through a cease and desist order only"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 19, the due incorporation of any corporation claiming in good faith to be a corporation under the Code, and its right to exercise corporate powers, shall not be inquired into collaterally in any private suit to which it is a party. Such inquiry may be made by the Solicitor General in a quo warranto proceeding. This describes a de facto corporation, which requires a valid law under which it could be incorporated, an attempt in good faith to incorporate, and the use of corporate powers.",
+    "difficulty": "hard",
+    "topic": "Revised Corporation Code (RA 11232)",
+    "reference": "RA 11232 Sec. 19"
+  },
+  {
+    "id": "rfbt-073",
+    "category": "theory",
+    "question": "Arturo, a debtor of Bert, formed a corporation and transferred all his assets to it so that Bert could not reach them. Bert can ask the court to disregard the separate personality of the corporation and hold Arturo liable. This is known as:",
+    "options": [
+      "The trust fund doctrine",
+      "The business judgment rule",
+      "The doctrine of piercing the corporate veil",
+      "The doctrine of corporate opportunity"
+    ],
+    "answer": 2,
+    "explanation": "A corporation has a personality separate from its stockholders, but courts will disregard this when it is used to defeat public convenience, justify wrong, protect fraud or defend crime, or when the corporation is a mere alter ego of a person. This is the doctrine of piercing the corporate veil. Using a corporation to evade an existing obligation is a classic ground. The trust fund doctrine concerns capital being a fund for creditors, and the business judgment rule protects good-faith board decisions.",
+    "difficulty": "easy",
+    "topic": "Revised Corporation Code (RA 11232)",
+    "reference": "Doctrine of piercing the corporate veil"
+  },
+  {
+    "id": "rfbt-074",
+    "category": "theory",
+    "question": "Lara subscribed to 1,000 shares of a corporation and has paid 60% of her subscription. The bylaws are silent. Can the corporation issue her a stock certificate for 600 shares?",
+    "options": [
+      "Yes, because she has paid for 600 shares",
+      "Yes, if the board approves",
+      "No, because she has not yet paid 25% of the subscription",
+      "No, because no certificate of stock shall be issued to a subscriber until the full amount of the subscription, with interest and expenses, if any, is paid"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 63 of the Revised Corporation Code, no certificate of stock shall be issued to a subscriber until the full amount of the subscription, together with interest and expenses (in case of delinquent shares), if any is due, has been paid. A subscription is indivisible, so partial payment does not entitle Lara to a certificate for part of the shares. Until fully paid, she still has all the rights of a stockholder on her unpaid but non-delinquent shares.",
+    "difficulty": "medium",
+    "topic": "Revised Corporation Code (RA 11232)",
+    "reference": "RA 11232 Sec. 63"
+  },
+  {
+    "id": "rfbt-075",
+    "category": "theory",
+    "question": "Under the Philippine Cooperative Code of 2008 (RA 9520), what is the minimum number of persons required to organize a primary cooperative?",
+    "options": [
+      "Five (5) natural persons",
+      "Ten (10) natural persons",
+      "Fifteen (15) natural persons",
+      "Twenty-five (25) natural persons"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 10 of RA 9520, fifteen (15) or more natural persons who are Filipino citizens, of legal age, with a common bond of interest, and residing or working in the intended area of operation, may organize a primary cooperative. A secondary or tertiary cooperative is formed by registered cooperatives rather than natural persons.",
+    "difficulty": "easy",
+    "topic": "Cooperative Code of the Philippines (RA 9520)",
+    "reference": "RA 9520 Art. 10"
+  },
+  {
+    "id": "rfbt-076",
+    "category": "theory",
+    "question": "With which government agency must a cooperative be registered, and when does it acquire juridical personality?",
+    "options": [
+      "Cooperative Development Authority; from the date of issuance of its certificate of registration",
+      "Securities and Exchange Commission; upon filing of the articles",
+      "Department of Trade and Industry; upon approval of its business name",
+      "Cooperative Development Authority; upon the first general assembly meeting"
+    ],
+    "answer": 0,
+    "explanation": "Cooperatives are registered with the Cooperative Development Authority (CDA), not with the SEC. Under Article 16 of RA 9520, a cooperative acquires juridical personality from the date the CDA issues its certificate of registration.",
+    "difficulty": "easy",
+    "topic": "Cooperative Code of the Philippines (RA 9520)",
+    "reference": "RA 9520 Art. 16"
+  },
+  {
+    "id": "rfbt-077",
+    "category": "theory",
+    "question": "In a primary cooperative, how many votes does each regular member have?",
+    "options": [
+      "One vote for every share owned",
+      "One vote, regardless of the number of shares owned",
+      "Votes in proportion to patronage",
+      "Votes as determined by the board of directors"
+    ],
+    "answer": 1,
+    "explanation": "Democratic member control is a cooperative principle (Art. 4). In primary cooperatives, members have equal voting rights: one member, one vote, regardless of the number of shares they own. This differs from stock corporations, where voting is generally per share.",
+    "difficulty": "easy",
+    "topic": "Cooperative Code of the Philippines (RA 9520)",
+    "reference": "RA 9520 Art. 4(2)"
+  },
+  {
+    "id": "rfbt-078",
+    "category": "theory",
+    "question": "What is the main difference between a regular member and an associate member of a cooperative?",
+    "options": [
+      "An associate member does not pay any share capital",
+      "An associate member has no right to vote or be voted upon",
+      "An associate member cannot avail of the cooperative's services",
+      "An associate member is not entitled to any patronage refund"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 26 of RA 9520, a cooperative may have regular and associate members. A regular member has complied with all the membership requirements and enjoys all rights and privileges. An associate member has no right to vote and be voted upon, and is entitled only to the rights and privileges provided in the bylaws.",
+    "difficulty": "medium",
+    "topic": "Cooperative Code of the Philippines (RA 9520)",
+    "reference": "RA 9520 Art. 26"
+  },
+  {
+    "id": "rfbt-079",
+    "category": "theory",
+    "question": "Under RA 9520, how many members may the board of directors of a cooperative have?",
+    "options": [
+      "Not less than three (3) nor more than eleven (11)",
+      "Not less than five (5) nor more than fifteen (15)",
+      "Not less than seven (7) nor more than twenty-one (21)",
+      "Exactly fifteen (15)"
+    ],
+    "answer": 1,
+    "explanation": "Under RA 9520, the board of directors of a cooperative shall be composed of not less than five (5) nor more than fifteen (15) members elected by the general assembly. The specific number, composition and term are set in the cooperative's articles and bylaws.",
+    "difficulty": "medium",
+    "topic": "Cooperative Code of the Philippines (RA 9520)",
+    "reference": "RA 9520 Art. 37"
+  },
+  {
+    "id": "rfbt-080",
+    "category": "theory",
+    "question": "Students aged 14 to 17 in a public high school want to organize a cooperative to train them in savings and cooperative practices. What type of cooperative may they form?",
+    "options": [
+      "A credit cooperative",
+      "A laboratory cooperative, under the guidance of a registered cooperative",
+      "A multipurpose cooperative",
+      "None, because minors cannot be members of any cooperative"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 26 of RA 9520, a cooperative organized by minors is considered a laboratory cooperative and must be affiliated with a registered cooperative, which guides it. Laboratory cooperatives are among the types listed in Article 23. They train young members in savings and cooperative values and practices. Regular primary cooperatives require members of legal age (Art. 10).",
+    "difficulty": "medium",
+    "topic": "Cooperative Code of the Philippines (RA 9520)",
+    "reference": "RA 9520 Art. 23, 26"
+  },
+  {
+    "id": "rfbt-081",
+    "category": "problem",
+    "question": "A cooperative registered more than five years ago has a net surplus of P1,000,000. It allocates the minimum required to the reserve fund and the community development fund, and the maximum allowed to the education and training fund and the optional fund. How much remains for interest on share capital and patronage refunds?",
+    "options": [
+      "P700,000",
+      "P800,000",
+      "P770,000",
+      "P600,000"
+    ],
+    "answer": 0,
+    "explanation": "Under RA 9520, net surplus is first allocated to:\n- Reserve fund: at least 10% = P100,000 (at least 50% during the first five years of operation)\n- Education and training fund: not more than 10% = P100,000\n- Community development fund: not less than 3% = P30,000\n- Optional fund (land and building and other funds): not more than 7% = P70,000\n\nTotal = P300,000. The remainder, P1,000,000 - P300,000 = P700,000, goes to interest on share capital and patronage refunds.",
+    "difficulty": "hard",
+    "topic": "Cooperative Code of the Philippines (RA 9520)",
+    "reference": "RA 9520 Art. 86"
+  },
+  {
+    "id": "rfbt-082",
+    "category": "theory",
+    "question": "What is the penalty for violation of the Bouncing Checks Law (BP 22)?",
+    "options": [
+      "Imprisonment of 6 months to 2 years only",
+      "A fine of three times the amount of the check, without limit",
+      "Imprisonment of 30 days to 1 year, or a fine of not less than but not more than double the amount of the check (not exceeding P200,000), or both, at the court's discretion",
+      "A fine equal to the amount of the check only"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 1 of BP 22, the penalty is imprisonment of not less than 30 days but not more than one year, or a fine of not less than but not more than double the amount of the check, which fine shall in no case exceed P200,000, or both, at the discretion of the court. Supreme Court Administrative Circular No. 12-2000 states a rule of preference for imposing a fine alone in proper cases.",
+    "difficulty": "medium",
+    "topic": "Bouncing Checks Law (BP 22) & Anti-Money Laundering (AMLA)",
+    "reference": "BP 22 Sec. 1"
+  },
+  {
+    "id": "rfbt-083",
+    "category": "theory",
+    "question": "Rey issued a check to Sonia only as a guarantee for a loan, and told her not to deposit it. Sonia deposited it, and it bounced for insufficient funds. Rey received a notice of dishonor and did not pay within five banking days. Is Rey's defence that the check was only a guarantee valid?",
+    "options": [
+      "Yes, because there was no intent to pay with the check",
+      "Yes, because Sonia violated their agreement",
+      "No, but Rey is liable only for estafa, not for BP 22",
+      "No, because BP 22 punishes the mere issuance of a worthless check, regardless of its purpose"
+    ],
+    "answer": 3,
+    "explanation": "BP 22 is a malum prohibitum offense: what the law punishes is the issuance of a bouncing check, not the purpose for which it was issued. The Supreme Court has repeatedly held that issuing a check as a guarantee or as security is not a defence (e.g., Lozano v. Martinez). Since the elements, including notice of dishonor and failure to pay within five banking days, are present, Rey may be held liable.",
+    "difficulty": "medium",
+    "topic": "Bouncing Checks Law (BP 22) & Anti-Money Laundering (AMLA)",
+    "reference": "BP 22 Sec. 1"
+  },
+  {
+    "id": "rfbt-084",
+    "category": "theory",
+    "question": "The president of a corporation signed a corporate check that later bounced for insufficient funds. Under BP 22, who is criminally liable?",
+    "options": [
+      "The corporation only",
+      "The person who actually signed the check on behalf of the corporation",
+      "All the members of the board of directors",
+      "The corporate treasurer who maintains the account"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 1 of BP 22, where the check is drawn by a corporation, company or entity, the person or persons who actually signed the check on its behalf shall be liable under the law. A corporation cannot be imprisoned, so the law places criminal liability on the signatory.",
+    "difficulty": "easy",
+    "topic": "Bouncing Checks Law (BP 22) & Anti-Money Laundering (AMLA)",
+    "reference": "BP 22 Sec. 1"
+  },
+  {
+    "id": "rfbt-085",
+    "category": "theory",
+    "question": "Under the Anti-Money Laundering Act as amended by RA 11521, real estate developers and brokers must report as a covered transaction a single cash transaction involving an amount in excess of:",
+    "options": [
+      "P500,000",
+      "P1,000,000",
+      "P5,000,000",
+      "P7,500,000"
+    ],
+    "answer": 3,
+    "explanation": "RA 11521 (2021) made real estate developers and brokers covered persons under the AMLA. For them, a covered transaction is a single cash transaction involving an amount in excess of P7,500,000 or its equivalent in foreign currency. Other thresholds: P500,000 within one banking day for most covered persons, and P5,000,000 for single casino cash transactions.",
+    "difficulty": "medium",
+    "topic": "Bouncing Checks Law (BP 22) & Anti-Money Laundering (AMLA)",
+    "reference": "RA 9160 Sec. 3(b), as amended by RA 11521"
+  },
+  {
+    "id": "rfbt-086",
+    "category": "theory",
+    "question": "As a rule, the AMLC needs a court order to inquire into or examine particular bank deposits or investments. In which of the following cases may it inquire WITHOUT a court order?",
+    "options": [
+      "Any case of tax evasion",
+      "Any covered transaction exceeding P500,000",
+      "Unlawful activities such as kidnapping for ransom, violations of the Comprehensive Dangerous Drugs Act, hijacking, and terrorism and its financing",
+      "Any transaction flagged as suspicious by a bank"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 11 of the AMLA, as amended, the AMLC may inquire into or examine bank deposits or investments upon order of a competent court (the Court of Appeals) in cases of violation of the Act, when there is probable cause that they are related to an unlawful activity or a money laundering offense. No court order is required for certain serious unlawful activities, such as kidnapping for ransom, violations of the Comprehensive Dangerous Drugs Act, hijacking and other violations under RA 6235, destructive arson and murder, and terrorism and its financing.",
+    "difficulty": "hard",
+    "topic": "Bouncing Checks Law (BP 22) & Anti-Money Laundering (AMLA)",
+    "reference": "RA 9160 Sec. 11, as amended"
+  },
+  {
+    "id": "rfbt-087",
+    "category": "theory",
+    "question": "A bank teller filed a suspicious transaction report on a client with the AMLC. Afterwards, she told the client, a friend, about the report. Which statement is correct?",
+    "options": [
+      "She committed no violation, because the report was already filed",
+      "She violated the AMLA's prohibition against disclosing (tipping off) the fact that a covered or suspicious transaction report was made",
+      "She is liable only for breach of bank secrecy under RA 1405",
+      "She is protected by the safe harbor provision for any disclosure"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 9(c) of the AMLA, covered persons and their officers and employees are prohibited from communicating, directly or indirectly, to any person the fact that a covered or suspicious transaction report was made, its contents, or any related information. Violating this is a punishable offense. The safe harbor rule protects them from liability for making the report itself, not for disclosing it.",
+    "difficulty": "medium",
+    "topic": "Bouncing Checks Law (BP 22) & Anti-Money Laundering (AMLA)",
+    "reference": "RA 9160 Sec. 9(c), as amended"
+  },
+  {
+    "id": "rfbt-088",
+    "category": "theory",
+    "question": "When is a literary or artistic work protected by copyright under the Intellectual Property Code?",
+    "options": [
+      "From the moment of its creation",
+      "Only upon registration with the IPOPHL",
+      "Only upon publication",
+      "Only upon deposit with the National Library"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 172.2 of RA 8293, works are protected by the sole fact of their creation, irrespective of their mode or form of expression, as well as of their content, quality and purpose. Registration or deposit is not a condition for copyright protection.",
+    "difficulty": "easy",
+    "topic": "Intellectual Property Code & Data Privacy Act",
+    "reference": "RA 8293 Sec. 172.2"
+  },
+  {
+    "id": "rfbt-089",
+    "category": "theory",
+    "question": "After filing a trademark application, within what period must the applicant file a declaration of actual use (DAU) of the mark with the IPOPHL to avoid the application being refused or the mark being removed?",
+    "options": [
+      "Within 1 year from the filing date",
+      "Within 3 years from the filing date",
+      "Within 5 years from the registration date",
+      "Within 10 years from the registration date"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 124.2 of RA 8293, the applicant or registrant shall file a declaration of actual use of the mark, with evidence, within three (3) years from the filing date of the application. Otherwise, the application shall be refused or the mark removed from the Register. A trademark registration lasts 10 years and may be renewed for periods of 10 years.",
+    "difficulty": "medium",
+    "topic": "Intellectual Property Code & Data Privacy Act",
+    "reference": "RA 8293 Sec. 124.2"
+  },
+  {
+    "id": "rfbt-090",
+    "category": "theory",
+    "question": "Which of the following is NOT patentable under the Intellectual Property Code?",
+    "options": [
+      "A new and inventive machine for peeling mangoes",
+      "A new chemical process for purifying water that is industrially applicable",
+      "A new mathematical method for computing loan amortization",
+      "An improvement on an existing rice-planting device that involves an inventive step"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 21, any technical solution of a problem in any field of human activity that is new, involves an inventive step and is industrially applicable is patentable. Section 22 lists non-patentable inventions, which include discoveries, scientific theories and mathematical methods; schemes, rules and methods of performing mental acts, playing games or doing business; and programs for computers. A mathematical method is therefore not patentable.",
+    "difficulty": "medium",
+    "topic": "Intellectual Property Code & Data Privacy Act",
+    "reference": "RA 8293 Sec. 21, 22"
+  },
+  {
+    "id": "rfbt-091",
+    "category": "theory",
+    "question": "Inventors Ana and Bong separately and independently made the same invention. Bong completed his invention first, but Ana filed her patent application with the IPOPHL ahead of Bong. Who has the right to the patent?",
+    "options": [
+      "Bong, because he invented first",
+      "Both of them, as co-owners",
+      "Neither; the invention becomes public domain",
+      "Ana, because she has the earlier filing date"
+    ],
+    "answer": 3,
+    "explanation": "The Philippines follows the first-to-file rule. Under Section 29 of RA 8293, if two or more persons have made the invention separately and independently of each other, the right to the patent belongs to the person who filed an application for the invention first (or who has the earliest priority date). Ana has the earlier filing date.",
+    "difficulty": "hard",
+    "topic": "Intellectual Property Code & Data Privacy Act",
+    "reference": "RA 8293 Sec. 29"
+  },
+  {
+    "id": "rfbt-092",
+    "category": "theory",
+    "question": "An online retailer discovered a breach of its customer database that exposed sensitive personal information and could lead to identity fraud. Within what period must it notify the National Privacy Commission (NPC)?",
+    "options": [
+      "Within 24 hours from discovery",
+      "Within 72 hours from knowledge of, or reasonable belief that, a breach has occurred",
+      "Within 15 days from discovery",
+      "Only after its internal investigation is completed"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 20(f) of the Data Privacy Act and NPC Circular No. 16-03, the personal information controller must notify the NPC and the affected data subjects within seventy-two (72) hours upon knowledge of, or reasonable belief by the controller or processor that, a personal data breach requiring notification has occurred. Notification may not be delayed just to complete a full investigation.",
+    "difficulty": "medium",
+    "topic": "Intellectual Property Code & Data Privacy Act",
+    "reference": "RA 10173 Sec. 20(f); NPC Circular No. 16-03"
+  },
+  {
+    "id": "rfbt-093",
+    "category": "theory",
+    "question": "DEF Company hired GHI Payroll Services to process the salaries of DEF's employees using their personal data, following DEF's instructions. Under the Data Privacy Act, GHI is a:",
+    "options": [
+      "Personal information controller",
+      "Personal information processor",
+      "Data subject",
+      "Data protection officer"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 3(h) of RA 10173, a personal information controller controls the collection, holding, processing or use of personal information (here, DEF). Under Section 3(i), a personal information processor is any person to whom the controller outsources the processing of personal data (here, GHI). The employees are the data subjects. The controller remains responsible for personal information transferred to a processor (Sec. 21).",
+    "difficulty": "easy",
+    "topic": "Intellectual Property Code & Data Privacy Act",
+    "reference": "RA 10173 Sec. 3(h), 3(i)"
+  },
+  {
+    "id": "rfbt-094",
+    "category": "theory",
+    "question": "Under the Securities Regulation Code, which of the following securities may be sold to the public WITHOUT registration with the SEC?",
+    "options": [
+      "Shares of stock of a newly formed mining corporation",
+      "Bonds issued by a private corporation to the public",
+      "Treasury bills and bonds issued by the Government of the Philippines",
+      "Investment contracts offered online by a private company"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 8 of RA 8799, securities shall not be sold or offered for sale in the Philippines without a registration statement filed with and approved by the SEC. Section 9 lists exempt securities, which include any security issued or guaranteed by the Government of the Philippines or any of its political subdivisions or agencies.",
+    "difficulty": "easy",
+    "topic": "Securities Regulation Code (SRC) & PDIC Charter",
+    "reference": "RA 8799 Sec. 8, 9"
+  },
+  {
+    "id": "rfbt-095",
+    "category": "theory",
+    "question": "A corporation wants to raise funds by selling its shares without registering them with the SEC, under the exempt transaction for sales to a limited number of persons. Under Section 10.1(k) of the SRC, to how many persons in the Philippines may it sell during any twelve-month period?",
+    "options": [
+      "Fewer than twenty (20) persons",
+      "Fewer than fifty (50) persons",
+      "Not more than one hundred (100) persons",
+      "Not more than two hundred (200) persons"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 10.1(k) of RA 8799, the sale of securities by an issuer to fewer than twenty (20) persons in the Philippines during any twelve-month period is an exempt transaction (private placement). Sales to qualified buyers are not counted toward this limit (Sec. 10.1(l)). If the number of holders exceeds nineteen within the period, the exemption is lost.",
+    "difficulty": "medium",
+    "topic": "Securities Regulation Code (SRC) & PDIC Charter",
+    "reference": "RA 8799 Sec. 10.1(k)"
+  },
+  {
+    "id": "rfbt-096",
+    "category": "theory",
+    "question": "A director of a listed company learned, before any public announcement, that the company would report a huge loss. He immediately sold his shares in the market. What did he violate?",
+    "options": [
+      "Short-swing profit rule",
+      "Insider trading",
+      "Market manipulation by wash sales",
+      "No violation, because he owns the shares"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 27 of RA 8799, it is unlawful for an insider to sell or buy a security of the issuer while in possession of material information about the issuer or the security that is not generally available to the public, unless the other party also knows the information. A director is an insider, and an unreleased large loss is material non-public information.",
+    "difficulty": "easy",
+    "topic": "Securities Regulation Code (SRC) & PDIC Charter",
+    "reference": "RA 8799 Sec. 27"
+  },
+  {
+    "id": "rfbt-097",
+    "category": "theory",
+    "question": "Under Section 17.2 of the SRC, an issuer that has not registered securities with the SEC is still required to file periodic reports if it has:",
+    "options": [
+      "Total assets of at least P10,000,000 and 100 or more shareholders",
+      "Total assets of at least P50,000,000 and 200 or more holders, each holding at least 100 shares of a class of its equity securities",
+      "Total assets of at least P100,000,000, regardless of the number of shareholders",
+      "500 or more shareholders, regardless of assets"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 17.2 of RA 8799, every issuer with assets of at least Fifty Million Pesos (P50,000,000), or such other amount as the SEC may prescribe, and having two hundred (200) or more holders, each holding at least one hundred (100) shares of a class of its equity securities, must file the reports required of issuers with registered securities, such as annual and quarterly reports.",
+    "difficulty": "hard",
+    "topic": "Securities Regulation Code (SRC) & PDIC Charter",
+    "reference": "RA 8799 Sec. 17.2"
+  },
+  {
+    "id": "rfbt-098",
+    "category": "theory",
+    "question": "Mr. Cruz, who beneficially owns 15% of a listed company's shares, bought additional shares in March and sold them at a profit in July of the same year. Under the SRC, who may recover the profit?",
+    "options": [
+      "No one, since Mr. Cruz did not use inside information",
+      "The SEC, as a fine",
+      "The buyers of the shares in July",
+      "The issuer company, regardless of Mr. Cruz's intent"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 23.2 of RA 8799, any profit realized by a director, officer or beneficial owner of more than ten percent (10%) of a class of equity security from any purchase and sale, or sale and purchase, of the issuer's equity security within any period of less than six (6) months shall belong to and be recoverable by the issuer. This 'short-swing profit' rule applies regardless of intent or the use of inside information. Mr. Cruz's purchase and sale were only four months apart.",
+    "difficulty": "hard",
+    "topic": "Securities Regulation Code (SRC) & PDIC Charter",
+    "reference": "RA 8799 Sec. 23"
+  },
+  {
+    "id": "rfbt-099",
+    "category": "theory",
+    "question": "Which of the following is NOT covered by PDIC deposit insurance?",
+    "options": [
+      "Savings deposit",
+      "Demand (checking) deposit",
+      "Time deposit",
+      "Unit Investment Trust Fund (UITF) placement"
+    ],
+    "answer": 3,
+    "explanation": "PDIC insures deposits, such as savings, demand (checking) and time deposits, in banks operating in the Philippines. Investment products like UITFs, mutual funds, securities and other trust products are not deposits, so they are not covered by deposit insurance even if bought through a bank.",
+    "difficulty": "easy",
+    "topic": "Securities Regulation Code (SRC) & PDIC Charter",
+    "reference": "RA 3591 as amended, Sec. 3(f)"
+  },
+  {
+    "id": "rfbt-100",
+    "category": "problem",
+    "question": "Juan has a savings account of P700,000 and a time deposit of P600,000 in Bank X. He also has a joint account with his wife Maria ('Juan and Maria') of P800,000 in the same bank. The deposit documents state no specific sharing. Bank X closes in 2026. What is the total insured amount for Juan?",
+    "options": [
+      "P1,000,000",
+      "P1,300,000",
+      "P1,400,000",
+      "P2,100,000"
+    ],
+    "answer": 2,
+    "explanation": "The maximum deposit insurance coverage is P1,000,000 per depositor, per bank (effective March 15, 2025).\n\nIndividual accounts: P700,000 + P600,000 = P1,300,000, which is limited to P1,000,000.\n\nJoint accounts are insured separately from individual accounts, and the insured amount is divided equally among the co-depositors unless the documents provide otherwise. Juan's share of the joint account is P800,000 / 2 = P400,000.\n\nTotal insured for Juan = P1,000,000 + P400,000 = P1,400,000.",
+    "difficulty": "hard",
+    "topic": "Securities Regulation Code (SRC) & PDIC Charter",
+    "reference": "RA 3591 as amended by RA 10846; PDIC Board Res. (P1,000,000 coverage eff. March 15, 2025)"
   }
 ]
