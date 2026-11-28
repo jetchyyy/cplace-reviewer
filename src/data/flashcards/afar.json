@@ -4,13 +4,279 @@
     "subjectCode": "AFAR",
     "question": "Under PFRS 10, what are the three elements of control required to consolidate an investee?",
     "answer": "1. Power over the investee;\n2. Exposure, or rights, to variable returns from its involvement with the investee; and\n3. The ability to use its power over the investee to affect the amount of the investor's returns.",
-    "topic": "Consolidations"
+    "topic": "Consolidated Financial Statements (PFRS 10)"
   },
   {
     "id": "fc-004",
     "subjectCode": "AFAR",
     "question": "What is the difference between a Joint Operation and a Joint Venture under PFRS 11?",
-    "answer": "In a Joint Operation, parties have rights to assets and obligations for liabilities (accounted for by recognizing assets/liabilities proportionally). In a Joint Venture, parties have rights to net assets (accounted for using the Equity Method).",
-    "topic": "Joint Arrangements"
+    "answer": "A joint operator has rights to assets and obligations for liabilities, recognizing its own items plus its share of jointly held or incurred items. A joint venturer has rights to net assets and applies the equity method under PAS 28.",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "fc-afar-003",
+    "subjectCode": "AFAR",
+    "question": "How are non-cash asset contributions initially measured upon partnership formation?",
+    "answer": "At agreed value, or in the absence of agreement, at fair market value on the contribution date; any liability assumed by the partnership reduces the partner's capital credit.",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "fc-afar-004",
+    "subjectCode": "AFAR",
+    "question": "In the absence of an agreement, how do capitalist and industrial partners share profits and losses?",
+    "answer": "Capitalist partners share profits and losses in proportion to capital contributions. An industrial partner receives a just and equitable share of profits and is exempt from losses as among partners.",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "fc-afar-005",
+    "subjectCode": "AFAR",
+    "question": "How does admission by purchase of interest differ from admission by investment?",
+    "answer": "Purchase of interest is a personal transaction between partners that merely transfers existing capital without changing total partnership assets or capital. Investment injects new assets into the firm, increasing total capital.",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "fc-afar-006",
+    "subjectCode": "AFAR",
+    "question": "What is the statutory order of payment in partnership liquidation under Civil Code Article 1839?",
+    "answer": "(1) Outside creditors, (2) partner loans and advances, (3) partners' capital balances, and (4) partners' profits. In practice, a partner's loan is subject to the right of offset against a capital deficiency.",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "fc-afar-007",
+    "subjectCode": "AFAR",
+    "question": "At what measurement basis are assets presented in a corporate Statement of Affairs?",
+    "answer": "At estimated realizable (liquidation) values, grouped into assets pledged to fully secured creditors, assets pledged to partially secured creditors, and free assets; carrying amounts are shown only for reference.",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "fc-afar-008",
+    "subjectCode": "AFAR",
+    "question": "How are Net Free Assets and the unsecured recovery percentage computed in corporate liquidation?",
+    "answer": "Net Free Assets equal Free Assets plus excess realizable value of fully secured assets, minus priority liabilities. Recovery percentage equals Net Free Assets divided by total unsecured claims without priority.",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "fc-afar-009",
+    "subjectCode": "AFAR",
+    "question": "Which items appear on the debit (left) side of a Statement of Realization and Liquidation?",
+    "answer": "Assets to be realized, assets acquired, liabilities liquidated, liabilities not liquidated, and supplementary charges (expenses). Credits are liabilities to be liquidated, liabilities assumed, assets realized, assets not realized, and supplementary credits.",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "fc-afar-010",
+    "subjectCode": "AFAR",
+    "question": "What is the defining requirement for joint control under PFRS 11?",
+    "answer": "Contractually agreed sharing of control that exists only when decisions about the relevant activities require the unanimous consent of the parties sharing control; equal ownership is not required.",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "fc-afar-011",
+    "subjectCode": "AFAR",
+    "question": "Under PAS 28, how are unrealized gains from upstream or downstream sales with a joint venture treated?",
+    "answer": "They are eliminated only to the extent of the venturer's ownership interest in the joint venture, unlike full elimination in parent-subsidiary consolidation.",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "fc-afar-012",
+    "subjectCode": "AFAR",
+    "question": "Under PFRS 15, what are the three criteria for recognizing revenue over time?",
+    "answer": "Any one of: (1) customer simultaneously receives and consumes benefits, (2) entity creates or enhances a customer-controlled asset, or (3) asset has no alternative use with an enforceable right to payment.",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "fc-afar-013",
+    "subjectCode": "AFAR",
+    "question": "In long-term construction contracts, when is a Contract Asset versus a Contract Liability presented?",
+    "answer": "A Contract Asset arises when cumulative revenue recognized (costs plus recognized profit) exceeds progress billings; a Contract Liability arises when progress billings exceed cumulative revenue recognized.",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "fc-afar-014",
+    "subjectCode": "AFAR",
+    "question": "Under PFRS 15, how is an initial franchise fee for a license of intellectual property recognized?",
+    "answer": "If it grants a right to access dynamic IP over time (symbolic license), recognize over the license period; if a right to use IP as it exists (functional license), recognize at a point in time.",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "fc-afar-015",
+    "subjectCode": "AFAR",
+    "question": "When does a consignor recognize revenue, and how is freight-in to the consignee treated?",
+    "answer": "Revenue is recognized only when the consignee sells the goods to a third-party customer. Freight paid to ship goods to the consignee is inventoriable and allocated between sold and unsold consigned units.",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "fc-afar-016",
+    "subjectCode": "AFAR",
+    "question": "What are the two primary reciprocal accounts in Home Office and Branch accounting?",
+    "answer": "Investment in Branch (debit balance on Home Office books) and Home Office (credit balance on Branch books). Both are eliminated in full when preparing combined financial statements.",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "fc-afar-017",
+    "subjectCode": "AFAR",
+    "question": "When the Home Office bills merchandise to a branch above cost, how is true branch net income found?",
+    "answer": "Add realized markup on goods sold by the branch (total Allowance for Overvaluation minus unrealized markup in branch ending inventory) to reported branch net income.",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "fc-afar-018",
+    "subjectCode": "AFAR",
+    "question": "How does accounting for a sales agency differ from accounting for a branch?",
+    "answer": "A sales agency does not keep a full double-entry set of books or hold merchandise for direct sale; it operates on an imprest working fund while the Home Office records all agency sales, COGS, and expenses.",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "fc-afar-019",
+    "subjectCode": "AFAR",
+    "question": "Under PFRS 3, how are acquisition-related costs and share issuance costs accounted for?",
+    "answer": "Acquisition-related costs (finder, legal, advisory, valuation fees) are expensed when incurred. Share issuance costs reduce share premium under PAS 32, and debt issuance costs adjust the debt carrying amount under PFRS 9.",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "fc-afar-020",
+    "subjectCode": "AFAR",
+    "question": "What are the two permissible ways to measure Non-Controlling Interest (NCI) at acquisition under PFRS 3?",
+    "answer": "Either at acquisition-date fair value (producing full goodwill, including NCI's share) or at NCI's proportionate share of the acquiree's identifiable net assets (producing partial goodwill attributable only to the parent).",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "fc-afar-021",
+    "subjectCode": "AFAR",
+    "question": "What is the maximum PFRS 3 measurement period, and how is a bargain purchase gain recognized?",
+    "answer": "The measurement period cannot exceed one year from the acquisition date. After reassessing all acquired assets, liabilities, and consideration, any remaining bargain purchase excess is recognized immediately in profit or loss by the acquirer.",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "fc-afar-022",
+    "subjectCode": "AFAR",
+    "question": "Under PAS 27, what three bases may be used for investments in subsidiaries, JVs, and associates?",
+    "answer": "(1) At cost, (2) in accordance with PFRS 9 (fair value), or (3) using the equity method under PAS 28, applied consistently to each category of investments.",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "fc-afar-023",
+    "subjectCode": "AFAR",
+    "question": "How are dividends from a subsidiary, joint venture, or associate recognized under PAS 27?",
+    "answer": "Recognized in profit or loss when the entity's right to receive the dividend is established, unless the entity elects the equity method, in which case dividends reduce the investment's carrying amount.",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "fc-afar-024",
+    "subjectCode": "AFAR",
+    "question": "Under PFRS 10, how do downstream versus upstream intercompany unrealized profits affect NCI?",
+    "answer": "Downstream unrealized profits (Parent to Sub) affect only the parent's share of consolidated net income. Upstream unrealized profits (Sub to Parent) adjust the subsidiary's profit and are shared between Parent and NCI.",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "fc-afar-025",
+    "subjectCode": "AFAR",
+    "question": "Under PFRS 10, how do ownership changes WITHOUT losing control differ from losing control?",
+    "answer": "Without losing control, treat as an equity transaction with no gain, loss, or goodwill change. Upon losing control, derecognize the subsidiary, remeasure any retained interest to fair value, and recognize the gain or loss in profit or loss.",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "fc-afar-026",
+    "subjectCode": "AFAR",
+    "question": "What are the three defining characteristics of a derivative under PFRS 9?",
+    "answer": "(1) Value changes in response to an underlying variable, (2) requires no initial net investment (or a smaller one than similar contracts), and (3) is settled at a future date.",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "fc-afar-027",
+    "subjectCode": "AFAR",
+    "question": "How are hedging instrument gains and losses recognized in a Fair Value Hedge vs. Cash Flow Hedge?",
+    "answer": "In a fair value hedge, hedging instrument and hedged item adjustments go to profit or loss (or OCI for FVOCI equity). In a cash flow hedge, the effective portion goes to OCI and the ineffective portion to profit or loss.",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "fc-afar-028",
+    "subjectCode": "AFAR",
+    "question": "How is a Hedge of a Net Investment in a Foreign Operation accounted for under PFRS 9?",
+    "answer": "Like a cash flow hedge: the effective portion goes to OCI (translation reserve) and is reclassified to profit or loss upon disposal of the foreign operation; any ineffective portion goes to profit or loss.",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "fc-afar-029",
+    "subjectCode": "AFAR",
+    "question": "Under PAS 21, which exchange rates apply at reporting date to monetary vs. non-monetary items?",
+    "answer": "Monetary items use the closing rate (differences in P&L); historical-cost non-monetary items stay at transaction-date rates; fair-value non-monetary items use the rate when fair value was measured.",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "fc-afar-030",
+    "subjectCode": "AFAR",
+    "question": "Under PAS 21 (2025 Lack of Exchangeability amendment), what is required if a currency is not exchangeable?",
+    "answer": "Estimate the spot exchange rate reflecting an orderly transaction between market participants under prevailing economic conditions, and disclose the nature, financial effects, and estimation techniques used.",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "fc-afar-031",
+    "subjectCode": "AFAR",
+    "question": "How are financial statements of a hyperinflationary foreign operation translated into a stable currency?",
+    "answer": "First restate the foreign operation's financial statements for inflation under PAS 29, then translate all amounts (assets, liabilities, equity, income, and expenses) at the closing rate at the latest reporting date.",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "fc-afar-032",
+    "subjectCode": "AFAR",
+    "question": "What are the two net asset classes for Not-for-Profit Organizations under ASU 2016-14 (ASC 958)?",
+    "answer": "(1) Net Assets Without Donor Restrictions (including board-designated funds) and (2) Net Assets With Donor Restrictions (released to Without Donor Restrictions when time or purpose restrictions are met).",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "fc-afar-033",
+    "subjectCode": "AFAR",
+    "question": "In Not-for-Profit accounting, how does a donor-imposed condition differ from a restriction?",
+    "answer": "A donor-imposed condition creates a barrier with a right of return and defers revenue (recorded as a refundable advance until met). A restriction allows immediate revenue recognition classified as With Donor Restrictions.",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "fc-afar-034",
+    "subjectCode": "AFAR",
+    "question": "Under the GAM for NGAs, how are Appropriations, Allotments, Obligations, and NCAs recorded?",
+    "answer": "Appropriations, allotments, and obligations are monitored in budget registries (RAPAL, RAOD) without journal entries. Receipt of Notice of Cash Allocation (NCA) is journalized: Debit Cash-MDS, Regular; Credit Subsidy from National Government.",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "fc-afar-035",
+    "subjectCode": "AFAR",
+    "question": "What is the Philippine government PPE capitalization threshold, and how are items below it treated?",
+    "answer": "P50,000 and above per item (raised from P15,000 by COA Circular No. 2022-004). Tangible items below P50,000 are recorded as Semi-Expendable Property (expensed under MOOE upon issue) and monitored via an Inventory Custodian Slip (ICS).",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "fc-afar-036",
+    "subjectCode": "AFAR",
+    "question": "How do Weighted Average and FIFO process costing differ in computing Equivalent Units (EUP)?",
+    "answer": "Weighted Average blends beginning WIP with current work (Completed + Ending WIP EUP). FIFO separates beginning WIP and counts only current-period work (Beginning WIP to complete + Started & Completed + Ending WIP EUP).",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "fc-afar-037",
+    "subjectCode": "AFAR",
+    "question": "What is Backflush (JIT) costing, and how does it differ from traditional costing?",
+    "answer": "A simplified costing system for Just-In-Time environments that omits some or all Work-in-Process tracking and works backward from completed or sold output using trigger points to assign standard manufacturing costs.",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "fc-afar-038",
+    "subjectCode": "AFAR",
+    "question": "Compare the Direct, Step-Down, and Reciprocal methods of service department cost allocation.",
+    "answer": "Direct ignores all inter-service transfers; Step-Down recognizes one-way transfers in sequence without looping back; Reciprocal fully recognizes mutual services among all support departments using simultaneous equations.",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "fc-afar-039",
+    "subjectCode": "AFAR",
+    "question": "What are the three measurement models under PFRS 17, and when is it mandatory in the Philippines?",
+    "answer": "General Measurement Model (fulfillment cash flows + contractual service margin), Premium Allocation Approach (simplified for short-duration contracts), and Variable Fee Approach (direct participating contracts). Mandatory in the Philippines starting January 1, 2027.",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "fc-afar-040",
+    "subjectCode": "AFAR",
+    "question": "Under IFRIC 12 (Service Concession Arrangements), when is a Financial Asset vs. Intangible Asset recognized?",
+    "answer": "Recognize a Financial Asset when the operator has an unconditional contractual right to receive cash from the grantor; recognize an Intangible Asset when the operator receives a right (license) to charge public users based on usage.",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
   }
 ]
