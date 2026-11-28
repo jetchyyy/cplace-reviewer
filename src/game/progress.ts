@@ -1,6 +1,7 @@
 import type { SubjectCode } from '../types';
 import { SUBJECT_CODES } from '../types';
 import { advanceMissions, generateDailyMissions, type GameEvent, type Mission } from './missions';
+import { evaluateBadges } from './badges';
 import { crosswordReward, rankForXp, xpForAnswer, XP_LIGHTNING_CORRECT, XP_MATCH_COMPLETE, XP_SNL_WIN } from './xp';
 
 export const PROGRESS_KEY = 'cpa-game-progress';
@@ -100,7 +101,6 @@ function eventXp(e: GameEvent): number {
 }
 
 export function applyEvent(p: GameProgress, event: GameEvent, ctx: { streak: number }): ApplyResult {
-  void ctx;
   const next: GameProgress = {
     ...p,
     best: { ...p.best },
@@ -146,5 +146,8 @@ export function applyEvent(p: GameProgress, event: GameEvent, ctx: { streak: num
   next.xp = p.xp + xpGained;
   const rankedUp = rankForXp(next.xp).rank.id !== rankForXp(p.xp).rank.id;
 
-  return { progress: next, xpGained, rankedUp, newBadges: [], completedMissions };
+  const newBadges = evaluateBadges(next, ctx);
+  next.badges.push(...newBadges);
+
+  return { progress: next, xpGained, rankedUp, newBadges, completedMissions };
 }
