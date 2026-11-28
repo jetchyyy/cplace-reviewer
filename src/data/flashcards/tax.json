@@ -2,15 +2,281 @@
   {
     "id": "fc-007",
     "subjectCode": "TAX",
-    "question": "What is the flat income tax rate available to self-employed individuals under the TRAIN Law, and the threshold?",
-    "answer": "8% on gross sales/receipts (and other non-operating income) in excess of P250,000, available only if gross sales/receipts do not exceed the VAT threshold of P3,000,000.",
-    "topic": "Individual Income Tax"
+    "question": "How does the 8% optional income tax apply to purely self-employed versus mixed-income earners?",
+    "answer": "Available if annual gross sales do not exceed P3,000,000 (elected in the Q1 return; in lieu of graduated and 3% percentage taxes). Purely self-employed pay 8% on excess over P250,000; mixed-income earners pay 8% on business gross sales with no P250,000 deduction.",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
   },
   {
     "id": "fc-008",
     "subjectCode": "TAX",
-    "question": "Under the CREATE Law, what is the default RCIT rate for domestic corporations in general and for MSMEs?",
-    "answer": "General domestic corporations: 25% RCIT.\nMSMEs (taxable income <= P5M AND total assets excluding land <= P100M): 20% RCIT.",
-    "topic": "Corporate Income Tax"
+    "question": "What are the RCIT rates for domestic corporations (general, MSME, CREATE MORE EDR) and the MCIT rate?",
+    "answer": "General domestic corporations: 25% RCIT. MSMEs (taxable income <= P5M and total assets excluding land <= P100M): 20% RCIT. RBEs under CREATE MORE EDR: 20% CIT. MCIT: 2% of gross income starting the 4th taxable year (3-year carry-forward).",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "fc-tax-003",
+    "subjectCode": "TAX",
+    "question": "What are the five inherent limitations on the State's power to tax?",
+    "answer": "(1) Public purpose, (2) non-delegability of legislative taxing power (except to LGUs and as constitutionally allowed), (3) territoriality/situs, (4) international comity, and (5) exemption of government agencies performing governmental functions.",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "fc-tax-004",
+    "subjectCode": "TAX",
+    "question": "How do Philippine courts construe tax-imposing statutes versus tax-exemption statutes?",
+    "answer": "Tax-imposing statutes are construed strictly against the government and liberally in favor of the taxpayer. Tax exemptions are construed strictly (strictissimi juris) against the taxpayer, except exemptions granted to government entities.",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "fc-tax-005",
+    "subjectCode": "TAX",
+    "question": "What are the four taxpayer classifications by annual gross sales under the EOPT Act (RA 11976)?",
+    "answer": "Micro (below P3,000,000), Small (P3,000,000 to below P20,000,000), Medium (P20,000,000 to below P1,000,000,000), and Large (P1,000,000,000 and above) under RR 8-2024. Micro and small taxpayers receive reduced penalties and simplified returns.",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "fc-tax-006",
+    "subjectCode": "TAX",
+    "question": "What invoicing threshold and annual registration fee rules apply under the EOPT Act (RR 7-2024)?",
+    "answer": "Non-VAT sellers must issue a registered Invoice for sales of P500 or more (VAT sellers must issue regardless of amount). Official Receipts are merely supplementary documents. The P500 Annual Registration Fee was abolished.",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "fc-tax-007",
+    "subjectCode": "TAX",
+    "question": "What are the ordinary and extraordinary prescriptive periods for BIR tax assessments?",
+    "answer": "Ordinary: 3 years from the last day prescribed for filing or actual filing, whichever is later (NIRC Sec. 203). Extraordinary (false/fraudulent return or failure to file): 10 years from discovery of the falsity, fraud, or omission (Sec. 222).",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "fc-tax-008",
+    "subjectCode": "TAX",
+    "question": "State the key deadlines to contest a PAN and a FAN/FLD under NIRC Sec. 228.",
+    "answer": "Reply to PAN: 15 days from receipt. Protest FAN/FLD: 30 days from receipt. Submit supporting documents (reinvestigation only): 60 days from filing protest. Appeal CIR denial or 180-day inaction to CTA: 30 days.",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "fc-tax-009",
+    "subjectCode": "TAX",
+    "question": "What civil surcharge and interest rates apply to Medium/Large versus Micro/Small taxpayers under EOPT?",
+    "answer": "Medium/Large: 25% surcharge (50% fraud/willful neglect) and 12% annual interest. Micro/Small (RR 6-2024): reduced to 10% surcharge (50% fraud remains) and 6% annual interest (50% of the regular 12% rate).",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "fc-tax-010",
+    "subjectCode": "TAX",
+    "question": "What are the statutory deadlines for an erroneously paid tax refund under NIRC Secs. 204(C) and 229 (EOPT)?",
+    "answer": "File a written administrative claim with the CIR within 2 years from payment. The CIR has 180 days from submission of complete documents to decide; appeal denial or 180-day inaction to the CTA within 30 days.",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "fc-tax-011",
+    "subjectCode": "TAX",
+    "question": "What are the minimum compromise rates for tax liabilities under NIRC Sec. 204(A)?",
+    "answer": "10% of basic assessed tax for financial incapacity, and 40% of basic assessed tax for doubtful validity and other cases. Lower rates or basic tax exceeding P1,000,000 require National Evaluation Board approval.",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "fc-tax-012",
+    "subjectCode": "TAX",
+    "question": "What is the 2023-onwards graduated income tax table for individuals under the TRAIN Law?",
+    "answer": "<= P250k: 0%; >P250k-P400k: 15%; >P400k-P800k: P22,500 + 20%; >P800k-P2M: P102,500 + 25%; >P2M-P8M: P402,500 + 30%; >P8M: P2,202,500 + 35% of excess.",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "fc-tax-013",
+    "subjectCode": "TAX",
+    "question": "What are the 2026 de minimis ceilings under RR 29-2025 for rice, uniform, laundry, and private VL monetization?",
+    "answer": "Effective Jan 6, 2026: rice subsidy P2,500/month; uniform/clothing P8,000/year; laundry P400/month; monetized unused VL (private) 12 days/year. Excess rolls into the P90,000 13th-month and other benefits ceiling.",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "fc-tax-014",
+    "subjectCode": "TAX",
+    "question": "How did CMEPA (RA 12214) change final taxes on bank deposit interest and CGT on unlisted shares?",
+    "answer": "Effective July 1, 2025, bank deposit interest—including resident FCDU (was 15%) and new >=5-year long-term deposits (was 0%)—is taxed at a uniform 20% final tax. Unlisted foreign shares of resident citizens/domestic corporations now incur 15% CGT.",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "fc-tax-015",
+    "subjectCode": "TAX",
+    "question": "When are inter-corporate dividends received by a domestic corporation from domestic or foreign corporations tax-exempt?",
+    "answer": "Domestic-to-domestic dividends are unconditionally exempt. Foreign-to-domestic dividends are exempt under CREATE only if the domestic corporation holds at least 20% directly for at least 2 years and reinvests the dividends in the Philippines within the next taxable year.",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "fc-tax-016",
+    "subjectCode": "TAX",
+    "question": "What tax incentive applies to private employer PERA contributions under CMEPA (RA 12214; RR 22-2025)?",
+    "answer": "Starting July 1, 2025, private employers may deduct actual qualified PERA contributions plus an additional 50% deduction if they match employee contributions and contribute for all employees; exempt from compensation withholding tax.",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "fc-tax-017",
+    "subjectCode": "TAX",
+    "question": "How is a General Professional Partnership (GPP) taxed compared to a business partnership?",
+    "answer": "A GPP is exempt as an entity; partners report distributive shares at graduated rates (no 8% option). A business partnership is taxed as a corporation (25%/20%), and a resident partner's after-tax share incurs 10% final tax.",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "fc-tax-018",
+    "subjectCode": "TAX",
+    "question": "How are judicial estates, revocable trusts, and multiple irrevocable trusts taxed under NIRC Secs. 60-64?",
+    "answer": "Judicial estates and irrevocable trusts are taxed like individuals (deducting income distributed to heirs/beneficiaries; no P20,000 exemption). Revocable trust income is taxed to the grantor. Multiple irrevocable trusts by one grantor for the same beneficiary are consolidated.",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "fc-tax-019",
+    "subjectCode": "TAX",
+    "question": "How did the EOPT Act change expense deductibility when a payor fails to withhold EWT?",
+    "answer": "EOPT repealed NIRC Sec. 34(K) (RR 4-2024), so failure to withhold no longer disallows an otherwise ordinary and necessary business expense. However, the withholding agent remains personally liable for the unwithheld tax plus surcharges and interest.",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "fc-tax-020",
+    "subjectCode": "TAX",
+    "question": "What are the CWT rates for e-marketplaces (RR 5-2025) and TWAs (RR 24-2025), and what does RR 6-2026 require?",
+    "answer": "E-marketplaces/DFSPs: 0.5% on gross remittances (exempt if <=P500,000/yr with declaration). TWAs: 1% goods, 2% services, 0.5% wholesale motor vehicles/medicines/fuels from manufacturers/importers. RR 6-2026 requires showing applicable CWT as a separate invoice line item.",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "fc-tax-021",
+    "subjectCode": "TAX",
+    "question": "What are the Estate Tax rate, standard deductions, and family home ceiling under TRAIN?",
+    "answer": "Flat 6% on net taxable estate. Standard deduction: P5,000,000 (citizens/residents) or P500,000 (nonresident aliens). Family home: decedent's actual interest (one-half if community/conjugal), capped at P10,000,000.",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "fc-tax-022",
+    "subjectCode": "TAX",
+    "question": "State the vanishing deduction rates, estate return deadline, CPA threshold, and Estate Tax Amnesty status.",
+    "answer": "Vanishing deduction: 100% (<=1 yr), 80% (>1-2), 60% (>2-3), 40% (>3-4), 20% (>4-5). Return due within 1 year from death (2-year cash-insufficiency installment); CPA certification if gross estate >P5M. Estate Tax Amnesty expired June 14, 2025.",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "fc-tax-023",
+    "subjectCode": "TAX",
+    "question": "How is Donor's Tax computed under TRAIN, and when is BIR Form 1800 due?",
+    "answer": "Flat 6% on cumulative net gifts exceeding P250,000 per calendar year, regardless of whether the donee is a relative or stranger (wedding dowry exemption repealed). BIR Form 1800 must be filed and paid within 30 days after each gift.",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "fc-tax-024",
+    "subjectCode": "TAX",
+    "question": "When does a transfer for insufficient consideration trigger Donor's Tax under NIRC Sec. 100?",
+    "answer": "Whenever property (other than real property subject to 6% CGT) is transferred for less than adequate and full consideration, the excess of FMV over consideration is a deemed gift—unless made in the ordinary course of business (bona fide, arm's-length).",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "fc-tax-025",
+    "subjectCode": "TAX",
+    "question": "What are the VAT registration threshold, residential dwelling VAT-exempt cap, and VAT filing frequency?",
+    "answer": "Mandatory VAT registration if annual gross sales exceed P3,000,000. House and lot / residential dwelling sales are VAT-exempt up to P3,600,000 (RR 1-2024). Filed quarterly (Form 2550Q) within 25 days after quarter close; no monthly 2550M.",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "fc-tax-026",
+    "subjectCode": "TAX",
+    "question": "How did EOPT change VAT on services and introduce output VAT credit on uncollected receivables?",
+    "answer": "VAT on services shifted from gross receipts to gross sales (accrual/invoice basis). Under Sec. 110(D) (RR 3-2024), sellers may deduct output VAT on uncollected credit sales in the next quarter after payment lapses, if not claimed as bad-debt deduction.",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "fc-tax-027",
+    "subjectCode": "TAX",
+    "question": "How does RA 12023 (VAT on Digital Services) tax Non-Resident Digital Service Providers (NRDSPs)?",
+    "answer": "Effective June 2, 2025, digital services consumed in the Philippines incur 12% VAT. B2C (non-VAT buyer): NRDSP registers and remits VAT (no input VAT credit). B2B (VAT-registered buyer): buyer withholds and remits via reverse charge (creditable input VAT).",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "fc-tax-028",
+    "subjectCode": "TAX",
+    "question": "Explain the risk-based VAT refund system and CTA appeal timeline under NIRC Sec. 112 (EOPT).",
+    "answer": "Input VAT refund claims (filed within 2 years after quarter close) are classified as low-, medium-, or high-risk (RR 5-2024). BIR has 90 days from complete submission to decide; taxpayer has 30 days from denial or inaction to appeal to CTA.",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "fc-tax-029",
+    "subjectCode": "TAX",
+    "question": "What is the Stock Transaction Tax (STT) rate and scope under CMEPA (RA 12214; RR 20-2025)?",
+    "answer": "Effective July 1, 2025, CMEPA cut Sec. 127 STT from 0.6% to 0.1% of gross selling price on shares listed and traded through the local stock exchange and domestic shares listed and traded through a foreign stock exchange; exempt from DST.",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "fc-tax-030",
+    "subjectCode": "TAX",
+    "question": "State the NIRC percentage tax rates for non-VAT businesses, land carriers, franchises, life insurers, and amusements.",
+    "answer": "Non-VAT (Sec. 116): 3% gross sales. Land passenger carriers (Sec. 117): 3% gross sales. Gas/water franchises (Sec. 119): 2% gross sales (radio/TV <=P10M: 3%). Life insurance (Sec. 123): 2% premiums. Amusements (Sec. 125, gross receipts): boxing 10%, basketball 15%, cockpits/clubs 18%, jai-alai/racetracks 30%.",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "fc-tax-031",
+    "subjectCode": "TAX",
+    "question": "What are the automobile excise tax rates, and how did CMEPA (RA 12214) affect pick-up trucks?",
+    "answer": "Ad valorem on net selling price: <=P600k 4%; >P600k-P1M 10%; >P1M-P4M 20%; >P4M 50%. Hybrids pay 50% of rate; purely electric vehicles are exempt. Effective July 1, 2025, CMEPA (RR 18-2025) repealed the excise exemption of pick-up trucks.",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "fc-tax-032",
+    "subjectCode": "TAX",
+    "question": "What excise taxes apply to sweetened beverages, invasive cosmetics, and large-scale metallic mining (RA 12253)?",
+    "answer": "Sweetened beverages: P6/L (caloric/non-caloric) or P12/L (HFCS); stevia/coconut sap sugar exempt. Invasive cosmetics: 5% gross receipts net of excise/VAT. Metallic mining (RA 12253): retains 4% excise tax plus 1%-5% margin-based royalty (0.1% floor) outside reservations (5% inside) and 1%-10% WPT.",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "fc-tax-033",
+    "subjectCode": "TAX",
+    "question": "What are the CMEPA (RA 12214) DST rates on original share issuance (Sec. 174) and debt instruments (Sec. 179)?",
+    "answer": "Effective July 1, 2025 (RR 19-2025): Sec. 174 (original issue of shares) reduced from 1% to 0.75% of par value (or consideration if no-par). Sec. 179 (debt instruments): 0.75% of issue price, prorated over 365 days if term is under 1 year.",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "fc-tax-034",
+    "subjectCode": "TAX",
+    "question": "What are the DST rates on secondary stock transfers (Sec. 175) and real property conveyances (Sec. 196)?",
+    "answer": "Sec. 175 (sale/transfer of unlisted shares): P1.50 per P200 (0.75%) of par value (PSE-listed trades exempt). Sec. 196 (deeds of sale of real property): P15 per P1,000 (1.5%) of consideration or FMV, whichever is higher.",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "fc-tax-035",
+    "subjectCode": "TAX",
+    "question": "Who is liable for DST, when is it filed, and what DST exemptions did CMEPA add under Sec. 199?",
+    "answer": "Liability is joint and several; if one party is exempt, the non-exempt party pays in full (Sec. 173). Filed within 5 days after close of the month (Sec. 200). Unstamped documents are inadmissible in court (Sec. 201). CMEPA exempts mutual fund shares and UITFs.",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "fc-tax-036",
+    "subjectCode": "TAX",
+    "question": "What are the maximum Basic RPT and SEF rates, and how does RPVARA (RA 12001) reform valuation?",
+    "answer": "Basic RPT on assessed value: max 1% (provinces) or 2% (cities and Metro Manila municipalities), plus 1% SEF levy. RPVARA (RA 12001) transitions national and local real property taxes to a single DOF/BLGF-approved Schedule of Market Values (SMV).",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "fc-tax-037",
+    "subjectCode": "TAX",
+    "question": "What are the prescriptive periods and assessment protest deadlines for local taxes under RA 7160?",
+    "answer": "Assessment: 5 years from due date (10 years from discovery of fraud). Collection: 5 years from assessment (Sec. 194). Protest: file with local treasurer within 60 days from receipt; treasurer decides within 60 days; appeal denial/inaction to court within 30 days (Sec. 195).",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "fc-tax-038",
+    "subjectCode": "TAX",
+    "question": "Summarize the CREATE MORE (RA 12066) fiscal incentives: SCIT, EDR, RBELT, and VAT zero-rating.",
+    "answer": "SCIT (export RBEs): 5% on Gross Income Earned (in lieu of national/local taxes; no RBELT). EDR: 20% CIT plus enhanced deductions (100% extra power expense). RBELT: up to 2% of gross income (ITH/EDR only). VAT zero-rating covers 'directly attributable' purchases.",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "fc-tax-039",
+    "subjectCode": "TAX",
+    "question": "What are the qualifying criteria and tax exemptions of a Barangay Micro Business Enterprise (BMBE)?",
+    "answer": "Total assets <= P3,000,000 (excluding land where plant/office sits); excludes licensed professionals. Registered BMBEs are exempt from income tax on BMBE operations (and Minimum Wage Law), but are NOT exempt from VAT, percentage tax, or withholding taxes.",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "fc-tax-040",
+    "subjectCode": "TAX",
+    "question": "What tax privileges apply to Senior Citizens and PWDs, and how did RR 7-2026 refine pharmaceutical deductions?",
+    "answer": "20% discount and VAT exemption on covered goods/services for exclusive use; establishments claim the 20% discount as an itemized deduction from gross income. Under RR 7-2026, under pharmaceutical burden-sharing agreements, each party deducts only the discount portion it actually bears.",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
   }
 ]
