@@ -554,7 +554,7 @@
       "30%"
     ],
     "answer": 0,
-    "explanation": "Under the fee-dependency provisions of the Code, when total fees from a public interest entity audit client exceed 15% of the total fees received by the firm for two consecutive years, the firm shall disclose this fact to those charged with governance and determine whether a pre-issuance review by a professional accountant who is not a member of the firm is a safeguard that reduces the self-interest and intimidation threats.\n\nIf the fee level continues to exceed 15% for five consecutive years, the firm shall generally cease to be the auditor after the fifth year's opinion.",
+    "explanation": "Under the fee-dependency provisions of the Code, when total fees from a public interest entity audit client exceed 15% of the total fees received by the firm for two consecutive years, the firm shall disclose this fact to those charged with governance and determine whether a pre-issuance review by a professional accountant who is not a member of the firm is a safeguard that reduces the self-interest and intimidation threats.\n\nIf the fee level continues to exceed 15% for five consecutive years, the firm shall generally cease to be the auditor after the fifth year's opinion.\n\nUnder the 2024 Code (R410.31), the fee dependency above 15% must also be publicly disclosed (by the firm, if the client does not disclose it).",
     "difficulty": "hard",
     "topic": "Governance, Professional Ethics, and Quality Management",
     "reference": "Code of Ethics (Section 410, Fees)"
@@ -1530,7 +1530,7 @@
       "A disclaimer of opinion"
     ],
     "answer": 0,
-    "explanation": "Under PSA 570 (Revised 2024) (effective for audits of financial statements for periods beginning on or after December 15, 2026):\n- Going concern basis appropriate, material uncertainty ADEQUATELY disclosed: unmodified opinion plus a separate section headed \"Material Uncertainty Related to Going Concern\".\n- Material uncertainty NOT adequately disclosed: qualified or adverse opinion (PSA 705 (Revised)).\n- Going concern basis INAPPROPRIATE: adverse opinion.\n\nNote also that PSA 570 (Revised 2024) introduces a mandatory dedicated \"Going Concern\" section in ALL auditor's reports (even when no material uncertainty exists), stating explicit conclusions on whether management's use of the going concern basis is appropriate and whether a material uncertainty has been identified.",
+    "explanation": "Under PSA 570 (Revised 2024) (effective for audits of financial statements for periods beginning on or after December 15, 2026):\n- Going concern basis appropriate, material uncertainty ADEQUATELY disclosed: unmodified opinion plus a separate section headed \"Material Uncertainty Related to Going Concern\".\n- Material uncertainty NOT adequately disclosed: qualified or adverse opinion (PSA 705 (Revised)).\n- Going concern basis INAPPROPRIATE: adverse opinion.\n\nNote also that PSA 570 (Revised 2024), effective for periods beginning on or after December 15, 2026, requires a dedicated \"Going Concern\" section when no material uncertainty exists (stating explicit conclusions that management's use of the going concern basis is appropriate and no material uncertainty was identified), or a \"Material Uncertainty Related to Going Concern\" section when one exists and is adequately disclosed. Neither section is included when the auditor disclaims an opinion (unless required by law or regulation) or concludes the going concern basis is inappropriate.",
     "difficulty": "medium",
     "topic": "Auditor's Reports, Modifying Opinions, and Communication",
     "reference": "PSA 570 (Revised 2024)"
@@ -1685,7 +1685,7 @@
     "question": "Under Philippine corporate governance standards, which of the following is a PRIMARY responsibility of the Board of Directors' Audit Committee?",
     "options": [
       "Preparing the entity's daily journal entries and monthly bank reconciliations",
-      "Approving the external auditor's audit fees, evaluating auditor independence, and overseeing the integrity of the financial reporting process and internal controls",
+      "Recommending the external auditor's appointment and fees, evaluating auditor independence, and overseeing the integrity of the financial reporting process and internal controls",
       "Guaranteeing that the external auditor issues an unmodified opinion",
       "Replacing management in negotiating routine vendor purchase contracts"
     ],
@@ -1722,7 +1722,7 @@
       "15.0% and 15.5%; only disclose in the notes to the client's financial statements"
     ],
     "answer": 0,
-    "explanation": "Step 1: Compute Horizon Bank's share of total firm fees each year:\n- 2025: P6,600,000 / P40,000,000 = 16.5%\n- 2026: P7,200,000 / P45,000,000 = 16.0%\n\nStep 2: Apply Section 410 (Fee Dependency for PIEs):\nWhen total fees from a PIE audit client exceed 15% of the firm's total fees for TWO consecutive years, the firm shall disclose this fact to those charged with governance and determine whether a pre-issuance review by a professional accountant who is not a member of the firm is a safeguard that reduces the self-interest and intimidation threats to an acceptable level.\n\nMandatory cessation as auditor applies only if fees continue to exceed 15% for FIVE consecutive years.",
+    "explanation": "Step 1: Compute Horizon Bank's share of total firm fees each year:\n- 2025: P6,600,000 / P40,000,000 = 16.5%\n- 2026: P7,200,000 / P45,000,000 = 16.0%\n\nStep 2: Apply Section 410 (Fee Dependency for PIEs):\nWhen total fees from a PIE audit client exceed 15% of the firm's total fees for TWO consecutive years, the firm shall disclose this fact to those charged with governance and determine whether a pre-issuance review by a professional accountant who is not a member of the firm is a safeguard that reduces the self-interest and intimidation threats to an acceptable level.\n\nMandatory cessation as auditor applies only if fees continue to exceed 15% for FIVE consecutive years.\n\nIn addition, under R410.31 the fact that total fees exceed 15% for two consecutive years must be publicly disclosed (by the firm, if the client does not disclose it).",
     "difficulty": "hard",
     "topic": "Governance, Professional Ethics, and Quality Management",
     "reference": "2024 Code of Ethics (Section 410, Fees)"
@@ -1756,7 +1756,7 @@
     "answer": 2,
     "explanation": "Step 1: Compute expected interest expense:\n- Existing loan (12 months): P12,000,000 x 9% = P1,080,000\n- New loan (Oct 1 - Dec 31 = 3 months): P4,000,000 x 12% x 3/12 = P120,000\n- Total expected interest expense = P1,080,000 + P120,000 = P1,200,000\n\nStep 2: Compare with recorded amount:\nDifference = P1,200,000 - P1,080,000 = P120,000 understatement.\n\nBecause P120,000 exceeds the P50,000 acceptable threshold under PSA 520, the auditor must investigate (likely unrecorded accrued interest on the October 1 loan).",
     "difficulty": "medium",
-    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling",
     "reference": "PSA 520"
   },
   {
@@ -1777,19 +1777,19 @@
   },
   {
     "id": "aud-112",
-    "category": "problem",
-    "question": "In testing a credit-approval control using attribute sampling, the auditor examines 60 sales orders and discovers 3 deviations. The tolerable deviation rate is 7%, and the allowance for sampling risk is 4.5%. What are the sample deviation rate and the upper deviation limit?",
+    "category": "theory",
+    "question": "At Leyte Trading, the same employee opens the mail, receives customer remittances, records them in the cash receipts journal and posts to the customer subsidiary ledgers. Which fraud does this weakness most directly allow, and which control best addresses it?",
     "options": [
-      "Sample deviation rate 5.0%; upper deviation limit 9.5% (do not rely as planned)",
-      "Sample deviation rate 5.0%; upper deviation limit 7.0% (rely as planned)",
-      "Sample deviation rate 3.0%; upper deviation limit 7.5% (do not rely as planned)",
-      "Sample deviation rate 4.5%; upper deviation limit 9.5% (rely as planned)"
+      "Lapping; separate the custody of cash receipts from the recording of receivables",
+      "Kiting; prepare a bank transfer schedule at year-end",
+      "Ghost employees; observe a surprise payroll distribution",
+      "Inventory shrinkage; perform test counts during the physical count"
     ],
     "answer": 0,
-    "explanation": "Step 1: Sample deviation rate = 3 deviations / 60 items = 5.0%.\nStep 2: Upper deviation limit = Sample deviation rate (5.0%) + Allowance for sampling risk (4.5%) = 9.5%.\n\nBecause the upper deviation limit (9.5%) exceeds the tolerable deviation rate (7%), the auditor cannot rely on the control as planned and must revise control risk upward and expand substantive procedures.",
+    "explanation": "One person has both CUSTODY of cash receipts and RECORDING of receivables, which are incompatible duties. This allows lapping: the employee steals one customer's remittance and covers the shortage by applying a later customer's payment to the earlier account.\n\nThe key control is segregation of duties: a person independent of the accounting records should list the remittances on receipt, and someone else should post the subsidiary ledgers, with periodic independent reconciliation and positive confirmation of balances.\n\nKiting involves bank transfers; ghost employees and inventory shrinkage relate to other cycles.",
     "difficulty": "easy",
     "topic": "Understanding the Entity and Internal Control Evaluation",
-    "reference": "PSA 330 / PSA 530"
+    "reference": "PSA 315 (Revised 2019); internal control: segregation of duties"
   },
   {
     "id": "aud-113",
@@ -2663,10 +2663,10 @@
       "The auditor's responsibilities in relation to the financial statement audit",
       "An overview of the planned scope and timing of the audit, including significant risks identified",
       "Significant qualitative aspects of the entity's accounting practices and significant difficulties encountered during the audit",
-      "The exact detailed audit procedures, sample sizes, and specific dollar thresholds for every account so management can anticipate all audit tests"
+      "The exact detailed audit procedures, sample sizes, and specific peso thresholds for every account so management can anticipate all audit tests"
     ],
     "answer": 3,
-    "explanation": "PSA 260 (Revised) requires the auditor to communicate: (a) auditor responsibilities, (b) an overview of planned scope and timing (including significant risks), (c) significant findings from the audit (accounting practices, difficulties, uncorrected misstatements, written representations), and (d) independence compliance for publicly traded entities.\n\nHowever, PSA 260 explicitly cautions that communicating the exact nature, timing, and extent of detailed audit procedures would compromise the effectiveness of the audit by making procedures too predictable.",
+    "explanation": "PSA 260 (Revised) requires the auditor to communicate: (a) auditor responsibilities, (b) an overview of planned scope and timing (including significant risks), (c) significant findings from the audit (accounting practices, difficulties, uncorrected misstatements, written representations), and (d) independence compliance for publicly traded entities (formerly listed entities, under the narrow-scope amendments effective for periods beginning on or after December 15, 2026).\n\nHowever, PSA 260 explicitly cautions that communicating the exact nature, timing, and extent of detailed audit procedures would compromise the effectiveness of the audit by making procedures too predictable.",
     "difficulty": "easy",
     "topic": "Auditor's Reports, Modifying Opinions, and Communication",
     "reference": "PSA 260 (Revised)"
@@ -2874,7 +2874,7 @@
       "It prohibits non-accountant assurance practitioners from applying the standard"
     ],
     "answer": 2,
-    "explanation": "PSSA 5000 (the Philippine adoption of IAASB's ISSA 5000 via BOA Resolution No. 44, s. 2025) is an overarching, standalone standard for sustainability assurance engagements. Its key features include:\n- Framework-neutral: works with any suitable sustainability reporting framework (e.g., PFRS S1/S2, GRI, ESRS).\n- Profession-agnostic: usable by both professional accountants and non-accountant assurance practitioners who meet equivalent ethical and quality management requirements.\n- Covers BOTH limited assurance (negative conclusion) and reasonable assurance (positive conclusion) engagements.",
+    "explanation": "PSSA 5000 (the Philippine adoption of IAASB's ISSA 5000 via BOA Resolution No. 44, s. 2025) is an overarching, standalone standard for sustainability assurance engagements. Its key features include:\n- Framework-neutral: works with any suitable sustainability reporting framework (e.g., PFRS S1/S2, GRI, ESRS).\n- Profession-agnostic: usable by both professional accountants and non-accountant assurance practitioners who meet equivalent ethical and quality management requirements.\n- Covers BOTH limited assurance (negative conclusion) and reasonable assurance (positive conclusion) engagements.\n\nPSSA 5000 is effective for assurance engagements on sustainability information for periods beginning on or after December 15, 2026 (or as at a date on or after December 15, 2026), with early application permitted.",
     "difficulty": "medium",
     "topic": "Other Assurance, Attestation, and Related Services",
     "reference": "PSSA 5000 (BOA Res. 44, s. 2025)"

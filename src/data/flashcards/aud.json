@@ -220,7 +220,7 @@
     "id": "fc-aud-032",
     "subjectCode": "AUD",
     "question": "What major reporting change does PSA 570 (Revised 2024) introduce for going concern?",
-    "answer": "Effective for periods beginning on/after Dec 15, 2026, every auditor's report must include a dedicated \"Going Concern\" section with explicit conclusions on the going concern basis and material uncertainty; management's assessment covers >=12 months from FS approval.",
+    "answer": "For periods beginning on/after Dec 15, 2026: a \"Going Concern\" section when no material uncertainty exists, or \"Material Uncertainty Related to Going Concern\" when one exists (none for disclaimers or an inappropriate basis); assessment covers 12+ months from FS approval.",
     "topic": "Completing the Audit and Post-Audit Responsibilities"
   },
   {
@@ -276,7 +276,7 @@
     "id": "fc-aud-040",
     "subjectCode": "AUD",
     "question": "What are the core characteristics of PSSA 5000 (BOA Res. 44, s. 2025)?",
-    "answer": "PSSA 5000 (Philippine adoption of ISSA 5000) is a standalone, framework-neutral, profession-agnostic standard for sustainability assurance engagements covering both limited assurance (negative conclusion) and reasonable assurance (positive conclusion).",
+    "answer": "PSSA 5000 (Philippine adoption of ISSA 5000) is a standalone, framework-neutral, profession-agnostic standard for sustainability assurance engagements covering both limited assurance (negative conclusion) and reasonable assurance (positive conclusion). Effective for periods beginning on/after Dec 15, 2026 (early application permitted).",
     "topic": "Other Assurance, Attestation, and Related Services"
   }
 ]
