@@ -1,13 +1,16 @@
 import { useState, useEffect, useCallback } from 'react';
-import { Question, QuizSession, Bookmark, Mistake } from '../types';
+import { Question, QuizSession, Bookmark } from '../types';
 import { useLocalStorage } from './useLocalStorage';
+import { logMistake, recordStudyActivity } from '../lib/activity';
+import { subjectOf } from '../data/questionBank';
+import { recordEvents } from '../game/store';
+import type { GameEvent } from '../game/missions';
 
 export function useQuiz(subjectId: string, questions: Question[], isMock = false, totalTimeLimit = 0) {
   const [currentIdx, setCurrentIdx] = useState(0);
   const [selectedAnswers, setSelectedAnswers] = useState<Record<number, number>>({});
   const [isAnswered, setIsAnswered] = useState<Record<number, boolean>>({});
   const [bookmarks, setBookmarks] = useLocalStorage<Bookmark[]>('cpa-bookmarks', []);
-  const [mistakes, setMistakes] = useLocalStorage<Mistake[]>('cpa-mistakes', []);
   const [history, setHistory] = useLocalStorage<QuizSession[]>('cpa-quiz-history', []);
   
   // Timer State
@@ -65,19 +68,7 @@ export function useQuiz(subjectId: string, questions: Question[], isMock = false
   };
 
   const addMistake = (questionId: string, userAnswer: number) => {
-    setMistakes((prev) => {
-      // Avoid duplicate mistake entries
-      if (prev.some((m) => m.questionId === questionId)) return prev;
-      return [
-        ...prev,
-        {
-          questionId,
-          subjectCode: subjectId.toUpperCase(),
-          userAnswer,
-          timestamp: Date.now(),
-        },
-      ];
-    });
+    logMistake({ questionId, subjectCode: subjectOf(questionId), userAnswer });
   };
 
   const toggleBookmark = (questionId: string) => {
@@ -143,63 +134,24 @@ export function useQuiz(subjectId: string, questions: Question[], isMock = false
 
     setHistory((prev) => [session, ...prev]);
 
-    // Update study time statistics
-    const todayStr = new Date().toISOString().split('T')[0];
-    const dailyActKey = 'cpa-daily-activity';
-    try {
-      const localAct = localStorage.getItem(dailyActKey);
-      const activity = localAct ? JSON.parse(localAct) : [];
-      const index = activity.findIndex((a: any) => a.date === todayStr);
-      const minutesSpent = Math.ceil(timeSpent / 60);
-      const questionsSolved = Object.keys(selectedAnswers).length;
+    // Update streak, daily activity and totals (shared with the games)
+    recordStudyActivity({
+      questionsAnswered: Object.keys(selectedAnswers).length,
+      correct: finalScore,
+      seconds: timeSpent,
+    });
 
-      if (index !== -1) {
-        activity[index].minutes += minutesSpent;
-        activity[index].questionsSolved += questionsSolved;
-      } else {
-        activity.push({
-          date: todayStr,
-          minutes: minutesSpent,
-          questionsSolved,
-        });
-      }
-      localStorage.setItem(dailyActKey, JSON.stringify(activity));
-
-      // Update generic stats
-      const statsKey = 'cpa-user-stats';
-      const localStats = localStorage.getItem(statsKey);
-      const stats = localStats ? JSON.parse(localStats) : {
-        streak: 1,
-        lastActiveDate: todayStr,
-        totalStudyTime: 0,
-        totalQuestionsAttempted: 0,
-        totalCorrectQuestions: 0
-      };
-
-      stats.totalStudyTime += minutesSpent;
-      stats.totalQuestionsAttempted += questionsSolved;
-      stats.totalCorrectQuestions += finalScore;
-
-      // Handle streaks
-      if (stats.lastActiveDate !== todayStr) {
-        if (stats.lastActiveDate) {
-          const lastDate = new Date(stats.lastActiveDate);
-          const diff = Math.floor((new Date(todayStr).getTime() - lastDate.getTime()) / (1000 * 60 * 60 * 24));
-          if (diff === 1) {
-            stats.streak += 1;
-          } else if (diff > 1) {
-            stats.streak = 1;
-          }
-        } else {
-          stats.streak = 1;
-        }
-        stats.lastActiveDate = todayStr;
-      }
-      localStorage.setItem(statsKey, JSON.stringify(stats));
-
-    } catch (e) {
-      console.error("Error writing activity logs", e);
-    }
+    // XP for each answered question, with combos for consecutive correct answers
+    let combo = 0;
+    const events: GameEvent[] = [];
+    questions.forEach((q, idx) => {
+      const chosen = selectedAnswers[idx];
+      if (chosen === undefined) return;
+      const correct = chosen === q.answer;
+      combo = correct ? combo + 1 : 0;
+      events.push({ type: 'answer', subject: subjectOf(q.id), category: q.category ?? 'theory', correct, combo, source: isMock ? 'mock' : 'quiz' });
+    });
+    recordEvents(events);
   };
 
   return {

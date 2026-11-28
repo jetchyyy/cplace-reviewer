@@ -1,0 +1,31 @@
+import type { Question, SubjectCode } from '../types';
+import { SUBJECT_CODES } from '../types';
+import { filterByQuestionType, type QuestionTypeFilter } from '../lib/questionCategory';
+import far from './quizzes/far.json';
+import afar from './quizzes/afar.json';
+import aud from './quizzes/aud.json';
+import tax from './quizzes/tax.json';
+import rfbt from './quizzes/rfbt.json';
+import mas from './quizzes/mas.json';
+
+export const QUESTIONS_BY_SUBJECT: Record<SubjectCode, Question[]> = {
+  FAR: far as Question[],
+  AFAR: afar as Question[],
+  AUD: aud as Question[],
+  TAX: tax as Question[],
+  RFBT: rfbt as Question[],
+  MAS: mas as Question[],
+};
+
+export function getPool(subject: SubjectCode | 'ALL', type: QuestionTypeFilter): Question[] {
+  const base = subject === 'ALL' ? SUBJECT_CODES.flatMap((s) => QUESTIONS_BY_SUBJECT[s]) : QUESTIONS_BY_SUBJECT[subject] ?? [];
+  return filterByQuestionType(base, type);
+}
+
+export function subjectOf(questionId: string): SubjectCode {
+  return questionId.split('-')[0].toUpperCase() as SubjectCode;
+}
+
+export function findQuestion(questionId: string): Question | undefined {
+  return QUESTIONS_BY_SUBJECT[subjectOf(questionId)]?.find((q) => q.id === questionId);
+}

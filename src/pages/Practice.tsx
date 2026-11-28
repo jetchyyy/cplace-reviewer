@@ -10,6 +10,8 @@ import { useQuiz } from '../hooks/useQuiz';
 import { shuffleArray } from '../lib/utils';
 import { QUESTION_TYPE_LABELS, filterByQuestionType, parseQuestionType } from '../lib/questionCategory';
 import { Question } from '../types';
+import { recordEvents } from '../game/store';
+import { subjectOf } from '../data/questionBank';
 
 import farData from '../data/quizzes/far.json';
 import afarData from '../data/quizzes/afar.json';
@@ -34,6 +36,7 @@ export const Practice: React.FC = () => {
   const [practiceQuestions, setPracticeQuestions] = useState<Question[]>([]);
   const [isReady, setIsReady] = useState(false);
   const [checked, setChecked] = useState<Record<number, boolean>>({});
+  const [combo, setCombo] = useState(0);
   const questionType = parseQuestionType(searchParams.get('type'));
 
   useEffect(() => {
@@ -90,8 +93,14 @@ export const Practice: React.FC = () => {
   const isQuestionChecked = checked[currentIdx] === true;
 
   const handleVerify = () => {
+    if (checked[currentIdx]) return;
     verifyAnswer(currentIdx);
     setChecked(prev => ({ ...prev, [currentIdx]: true }));
+    // Practice has no end, so XP is awarded on every checked answer
+    const correct = selectedAnswers[currentIdx] === currentQuestion.answer;
+    const nextCombo = correct ? combo + 1 : 0;
+    setCombo(nextCombo);
+    recordEvents([{ type: 'answer', subject: subjectOf(currentQuestion.id), category: currentQuestion.category ?? 'theory', correct, combo: nextCombo, source: 'practice' }]);
   };
 
   const handleNext = () => {
