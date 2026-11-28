@@ -426,7 +426,7 @@
       "Going concern"
     ],
     "answer": 3,
-    "explanation": "Chapter 3 of the Conceptual Framework states that financial statements are normally prepared on the assumption that the reporting entity is a going concern and will continue in operation for the foreseeable future. Going concern is the only underlying assumption stated in the 2018 Framework.\n\nAccrual accounting is discussed in Chapter 1 as the basis that best reflects an entity's financial performance, and PAS 1 requires it, but the 2018 Framework does not call it an underlying assumption. Monetary unit and periodicity are concepts found in other frameworks and textbooks, not in the Conceptual Framework.",
+    "explanation": "Chapter 3 of the Conceptual Framework (para. 3.9, \"Going concern assumption\") states that financial statements are normally prepared on the assumption that the reporting entity is a going concern and will continue in operation for the foreseeable future. Going concern is the only underlying assumption stated in the 2018 Framework.\n\nAccrual accounting is discussed in Chapter 1 as the basis that best reflects an entity's financial performance, and PAS 1 requires it, but the 2018 Framework does not call it an underlying assumption. Monetary unit and periodicity are concepts found in other frameworks and textbooks, not in the Conceptual Framework.",
     "difficulty": "easy",
     "topic": "Conceptual Framework for Financial Reporting",
     "reference": "Conceptual Framework (2018), Chapter 3"
@@ -490,10 +490,10 @@
       "Current only for the instalments due in 2027, with the balance remaining non-current"
     ],
     "answer": 2,
-    "explanation": "When an entity breaches a provision of a long-term loan on or before the end of the reporting period so that the liability becomes payable on demand, it classifies the liability as current unless, by the end of the reporting period, the lender has agreed to a grace period ending at least twelve months after the reporting date.\n\nHere the bank's agreement came on February 10, 2027 - after the reporting date. At December 31, 2026, Negros had no right to defer settlement, so the whole loan is current. The later agreement is a non-adjusting event after the reporting period that may be disclosed.",
+    "explanation": "When an entity breaches a provision of a long-term loan on or before the end of the reporting period so that the liability becomes payable on demand, it classifies the liability as current unless, by the end of the reporting period, the lender has agreed to a grace period ending at least twelve months after the reporting date.\n\nHere the bank's agreement came on February 10, 2027 - after the reporting date. At December 31, 2026, Negros had no right to defer settlement, so the whole loan is current. The later agreement is a non-adjusting event after the reporting period that must be disclosed in the notes if material (PAS 1.76; PAS 10.21).",
     "difficulty": "hard",
     "topic": "Presentation of Financial Statements (PAS 1)",
-    "reference": "PAS 1; PAS 10"
+    "reference": "PAS 1 paras. 74-76 (as amended); PAS 10"
   },
   {
     "id": "far-032",
@@ -882,18 +882,18 @@
   {
     "id": "far-056",
     "category": "problem",
-    "question": "On January 1, 2026, Aklan Corp. paid P6,000,000 for 80% of the shares of Biliran Co. The fair value of Biliran's identifiable net assets was P6,500,000, and the fair value of the 20% non-controlling interest (NCI) was P1,400,000. Aklan chose to measure the NCI at fair value. What amount of goodwill should be recognised?",
+    "question": "On January 1, 2024, Aklan Corp. acquired a patent for P1,800,000. It is amortised straight-line over 10 years with no residual value. On January 1, 2026, Aklan paid P120,000 in legal fees to successfully defend the patent against an infringement suit, and it revised the patent's remaining useful life to 4 years. What is the total expense related to the patent in 2026?",
     "options": [
-      "P800,000",
-      "P1,000,000",
-      "P900,000",
-      "Gain on bargain purchase of P500,000"
+      "P480,000",
+      "P390,000",
+      "P360,000",
+      "P300,000"
     ],
-    "answer": 2,
-    "explanation": "Under PFRS 3, goodwill = consideration transferred + NCI + fair value of previously held interest - fair value of identifiable net assets.\n\nNCI at fair value (full goodwill method):\nP6,000,000 + P1,400,000 - P6,500,000 = P900,000\n\nIf NCI were measured at its proportionate share of net assets (20% x P6,500,000 = P1,300,000), goodwill would be P6,000,000 + P1,300,000 - P6,500,000 = P800,000. P1,000,000 wrongly grosses up the parent's price (P6,000,000 / 80% = P7,500,000 - P6,500,000); the fair value of the NCI is given and must be used. There is no bargain purchase because the consideration plus NCI exceeds the net assets.",
+    "answer": 0,
+    "explanation": "Step 1 - Carrying amount on January 1, 2026:\nAnnual amortisation 2024-2025 = P1,800,000 / 10 = P180,000\nCarrying amount = P1,800,000 - (2 x P180,000) = P1,440,000\n\nStep 2 - Revised amortisation (change in estimate, applied prospectively under PAS 8):\nP1,440,000 / 4 remaining years = P360,000\n\nStep 3 - Legal fees: under PAS 38, the cost of defending a patent maintains its existing benefits rather than creating new ones, so it is expensed: P120,000\n\nTotal expense = P360,000 + P120,000 = P480,000\n\nP390,000 capitalises the legal fees ((P1,440,000 + P120,000) / 4). P360,000 ignores the legal fees. P300,000 keeps the original 10-year life (P180,000 + P120,000).",
     "difficulty": "hard",
     "topic": "Intangibles (PAS 38) & Goodwill",
-    "reference": "PFRS 3"
+    "reference": "PAS 38; PAS 8"
   },
   {
     "id": "far-057",
@@ -1106,15 +1106,15 @@
   {
     "id": "far-070",
     "category": "problem",
-    "question": "On January 1, 2026, Laguna Holdings paid P3,000,000 for 30% of the ordinary shares of Lapu Co., giving it significant influence. Lapu's net assets had a carrying amount and fair value of P9,000,000 on that date. For 2026, Lapu reported profit of P1,200,000 and paid cash dividends of P400,000. What is the carrying amount of the investment in associate at December 31, 2026?",
+    "question": "On January 1, 2026, Laguna Holdings paid P3,000,000 for 30% of the ordinary shares of Lapu Co., giving it significant influence. Lapu's net assets had a carrying amount of P8,000,000 and a fair value of P9,000,000; the P1,000,000 difference relates to equipment with a remaining useful life of 5 years. For 2026, Lapu reported profit of P1,200,000 and paid cash dividends of P400,000. What is the carrying amount of the investment at December 31, 2026?",
     "options": [
-      "P2,880,000",
-      "P3,000,000",
+      "P3,180,000",
       "P3,240,000",
-      "P3,360,000"
+      "P3,300,000",
+      "P2,940,000"
     ],
-    "answer": 2,
-    "explanation": "An associate is accounted for using the equity method under PAS 28.\n\nCost of investment: P3,000,000\nAdd: share in profit (30% x P1,200,000): P360,000\nLess: dividends received (30% x P400,000): (P120,000)\nCarrying amount, December 31, 2026 = P3,240,000\n\nThe excess of cost over the share in net assets (P3,000,000 - 30% x P9,000,000 = P300,000) is goodwill included in the investment's carrying amount and is not amortised.\n\nDividends reduce the investment under the equity method; ignoring them gives P3,360,000. P3,000,000 and P2,880,000 come from treating the investment at cost.",
+    "answer": 0,
+    "explanation": "Under the equity method (PAS 28), the investor's share of profit is adjusted for the extra depreciation on the fair value excess of the investee's assets.\n\nShare in profit: 30% x P1,200,000 = P360,000\nLess: extra depreciation on equipment: 30% x P1,000,000 / 5 = (P60,000)\nAdjusted share in profit = P300,000\n\nCost: P3,000,000\nAdd: adjusted share in profit: P300,000\nLess: dividends (30% x P400,000): (P120,000)\nCarrying amount = P3,180,000\n\nThe remaining excess (P3,000,000 - 30% x P9,000,000 = P300,000) is goodwill within the investment and is not amortised.\n\nP3,240,000 ignores the extra depreciation. P3,300,000 ignores the dividends. P2,940,000 wrongly writes off the P300,000 goodwill.",
     "difficulty": "medium",
     "topic": "Financial Instruments (PFRS 9) & Investments",
     "reference": "PAS 28"
@@ -1306,7 +1306,7 @@
       "P4.25"
     ],
     "answer": 1,
-    "explanation": "Basic EPS = P4,800,000 / 1,000,000 = P4.80\n\nStep 1 - Share options (treasury share method):\nProceeds = 120,000 x P40 = P4,800,000; shares that could be bought back at P60 = 80,000\nIncremental shares = 120,000 - 80,000 = 40,000 (no effect on earnings)\n\nStep 2 - Convertible bonds (if-converted method):\nAfter-tax interest saved = P5,000,000 x 8% x (1 - 25%) = P300,000\nIncremental shares = 200,000\nEarnings per incremental share = P1.50, which is below P4.80, so dilutive\n\nStep 3 - Diluted EPS = (P4,800,000 + P300,000) / (1,000,000 + 40,000 + 200,000)\n= P5,100,000 / 1,240,000 = P4.11\n\nP4.19 adds back the pre-tax interest (P400,000). P4.25 leaves out the options. P3.86 adds all 120,000 option shares instead of the 40,000 incremental shares.",
+    "explanation": "Basic EPS = P4,800,000 / 1,000,000 = P4.80\n\nStep 1 - Share options (treasury share method):\nProceeds = 120,000 x P40 = P4,800,000; shares that could be bought back at P60 = 80,000\nIncremental shares = 120,000 - 80,000 = 40,000 (no effect on earnings)\n\nStep 2 - Convertible bonds (if-converted method):\nAfter-tax interest saved = P5,000,000 x 8% x (1 - 25%) = P300,000\nIncremental shares = 200,000\nEarnings per incremental share = P1.50. Securities are added from most to least dilutive: after the options, interim diluted EPS = P4,800,000 / 1,040,000 = P4.62. Since P1.50 is below P4.62, the bonds are dilutive\n\nStep 3 - Diluted EPS = (P4,800,000 + P300,000) / (1,000,000 + 40,000 + 200,000)\n= P5,100,000 / 1,240,000 = P4.11\n\nP4.19 adds back the pre-tax interest (P400,000). P4.25 leaves out the options. P3.86 adds all 120,000 option shares instead of the 40,000 incremental shares.",
     "difficulty": "hard",
     "topic": "Shareholders' Equity & Earnings Per Share",
     "reference": "PAS 33"
@@ -1458,50 +1458,50 @@
   {
     "id": "far-092",
     "category": "problem",
-    "question": "Baguio Builders has a fixed-price contract to construct a building for P20,000,000. It measures progress using costs incurred to date over total estimated costs, and control transfers over time. Data:\n- 2026: costs incurred to date, P6,000,000; estimated costs to complete, P9,000,000\n- 2027: costs incurred to date, P13,000,000; estimated costs to complete, P3,000,000\nWhat gross profit should Baguio recognise in 2027?",
+    "question": "On January 1, 2026, Baguio Supply agreed to sell a part to a customer at P1,000 per unit. If the customer buys more than 1,000 units during 2026, the price for ALL units bought in 2026 is retrospectively reduced to P900 per unit. In the first quarter the customer bought 75 units, and Baguio did not expect the 1,000-unit threshold to be reached. In the second quarter the customer bought 500 more units, and Baguio now expects the threshold to be exceeded. What revenue should Baguio recognise in the second quarter?",
     "options": [
-      "P1,250,000",
-      "P2,000,000",
-      "P3,250,000",
-      "P8,250,000"
+      "P442,500",
+      "P450,000",
+      "P500,000",
+      "P457,500"
     ],
     "answer": 0,
-    "explanation": "2026:\nTotal estimated cost = P6,000,000 + P9,000,000 = P15,000,000\nProgress = 6/15 = 40%\nRevenue = P20,000,000 x 40% = P8,000,000\nGross profit = P8,000,000 - P6,000,000 = P2,000,000\n\n2027:\nTotal estimated cost = P13,000,000 + P3,000,000 = P16,000,000\nProgress = 13/16 = 81.25%\nCumulative revenue = P20,000,000 x 81.25% = P16,250,000\nCumulative gross profit = P16,250,000 - P13,000,000 = P3,250,000\n2027 gross profit = P3,250,000 - P2,000,000 = P1,250,000\n\nThe change in estimated total cost is a change in estimate, so it is absorbed in 2027 (no restatement of 2026). P3,250,000 is cumulative gross profit, P8,250,000 is 2027 revenue, and P2,000,000 is 2026 gross profit.",
+    "explanation": "A volume rebate is variable consideration under PFRS 15. Revenue is recognised at the amount the entity expects to be entitled to, and estimates are updated each reporting period.\n\nQ1: threshold not expected to be met, so revenue = 75 x P1,000 = P75,000\n\nQ2: threshold now expected to be met, so all units are priced at P900.\nRevenue for Q2 units = 500 x P900 = P450,000\nLess: cumulative catch-up for Q1 units = 75 x (P1,000 - P900) = (P7,500)\nQ2 revenue = P442,500\n\nP450,000 ignores the catch-up on Q1 units. P500,000 uses the original price. P457,500 adds the catch-up instead of deducting it.",
     "difficulty": "hard",
     "topic": "Leases (PFRS 16) & Revenue Recognition (PFRS 15)",
-    "reference": "PFRS 15"
+    "reference": "PFRS 15 paras. 50-59, 87-90"
   },
   {
     "id": "far-093",
     "category": "theory",
-    "question": "Under PFRS 15, an entity is acting as an AGENT in a transaction when:",
+    "question": "Under PFRS 15, a franchisor grants a licence that gives the franchisee the right to ACCESS the franchisor's brand as it exists throughout the 5-year licence period, and the franchisor is expected to keep undertaking activities (such as marketing and product development) that significantly affect the brand. How should the franchisor recognise revenue from the licence fee?",
     "options": [
-      "It does not control the specified good or service before it is transferred to the customer, so it recognises revenue for the fee or commission it expects to be entitled to",
-      "It has inventory risk and discretion in setting the price of the specified good or service",
-      "It is primarily responsible for fulfilling the promise to provide the specified good or service",
-      "It collects the full amount from the customer, so it recognises revenue at the gross amount"
+      "Over time, across the 5-year licence period",
+      "At the point in time the licence is granted",
+      "When the franchisee pays the licence fee in cash",
+      "At the end of the 5-year licence period"
     ],
     "answer": 0,
-    "explanation": "PFRS 15 decides principal versus agent by asking whether the entity controls the specified good or service before it is transferred to the customer. A principal controls it and recognises revenue at the gross amount. An agent arranges for another party to provide it and recognises revenue at the net amount of its fee or commission.\n\nIndicators that an entity is a principal include being primarily responsible for fulfilment, having inventory risk, and having discretion over price. Collecting cash from the customer does not by itself make the entity a principal.",
+    "explanation": "PFRS 15 distinguishes two kinds of licences of intellectual property:\n- A right to ACCESS the IP as it exists throughout the licence period: the licensor's ongoing activities significantly affect the IP, so the performance obligation is satisfied over time and revenue is recognised over the licence period.\n- A right to USE the IP as it exists when the licence is granted (e.g. a finished film or software with no further updates): revenue is recognised at a point in time.\n\nA franchise brand that the franchisor keeps developing is a right to access, so revenue is recognised over the 5 years. Timing of cash payment does not determine revenue recognition. (Sales- or usage-based royalties are recognised only as the sales or usage occur.)",
     "difficulty": "medium",
     "topic": "Leases (PFRS 16) & Revenue Recognition (PFRS 15)",
-    "reference": "PFRS 15"
+    "reference": "PFRS 15 paras. B56-B63"
   },
   {
     "id": "far-094",
     "category": "problem",
-    "question": "In December 2026, Laguna Gadgets sold goods to customers for P2,000,000 cash (cost P1,200,000). Customers may return the goods within 60 days for a full refund. Based on experience, Laguna expects 10% of the goods to be returned, and the returned goods can be resold at a profit. At December 31, 2026 none had been returned. What revenue and refund liability should Laguna recognise?",
+    "question": "On December 1, 2026, Laguna Gadgets sold equipment to a bank for P1,000,000 cash. Under the agreement, Laguna must repurchase the equipment on March 1, 2027 for P1,060,000. What should Laguna report in its 2026 financial statements for this transaction?",
     "options": [
-      "Revenue P2,000,000; refund liability P0",
-      "Revenue P1,800,000; refund liability P80,000",
-      "Revenue P1,920,000; refund liability P80,000",
-      "Revenue P1,800,000; refund liability P200,000"
+      "Revenue P0; liability P1,020,000",
+      "Revenue P1,000,000; liability P0",
+      "Revenue P0; liability P1,000,000",
+      "Revenue P1,000,000; liability P1,060,000"
     ],
-    "answer": 3,
-    "explanation": "A right of return is variable consideration under PFRS 15. Revenue is recognised only for the goods not expected to be returned.\n\nRevenue = P2,000,000 x 90% = P1,800,000\nRefund liability = P2,000,000 x 10% = P200,000\n\nLaguna also recognises an asset for its right to recover the goods = P1,200,000 x 10% = P120,000, and cost of sales of P1,080,000.\n\nThe refund liability and the right-to-recover asset are presented separately (gross), not netted to P80,000. Recognising the full P2,000,000 ignores the expected returns.",
+    "answer": 0,
+    "explanation": "Under PFRS 15, when an entity has an obligation (a forward) to repurchase an asset, the customer does not obtain control of it. If the repurchase price is equal to or higher than the original selling price, the arrangement is a FINANCING arrangement, not a sale.\n\nSo Laguna recognises no revenue, keeps the equipment on its books, and records the P1,000,000 received as a liability.\n\nThe P60,000 difference (P1,060,000 - P1,000,000) is interest over 3 months = P20,000 per month.\nInterest for December 2026 = P20,000\nLiability at December 31, 2026 = P1,000,000 + P20,000 = P1,020,000\n\nRecognising revenue of P1,000,000 treats it as a sale, which is wrong because control did not pass.",
     "difficulty": "medium",
     "topic": "Leases (PFRS 16) & Revenue Recognition (PFRS 15)",
-    "reference": "PFRS 15"
+    "reference": "PFRS 15 paras. B64-B69"
   },
   {
     "id": "far-095",
@@ -1546,7 +1546,7 @@
       "Profit or loss: P1,100,000; OCI: P100,000 loss"
     ],
     "answer": 0,
-    "explanation": "Step 1 - Profit or loss:\nCurrent service cost: P900,000\nNet interest on net defined benefit liability: (P10,000,000 - P8,000,000) x 10% = P200,000\nDefined benefit cost in profit or loss = P1,100,000\n\nStep 2 - Remeasurement of the DBO:\nExpected DBO = P10,000,000 + P900,000 + P1,000,000 interest - P600,000 = P11,300,000\nActuarial loss = P11,500,000 - P11,300,000 = P200,000\n\nStep 3 - Remeasurement of plan assets:\nInterest income at discount rate = P8,000,000 x 10% = P800,000\nActual return = P700,000, so return on plan assets is a P100,000 loss\n\nStep 4 - Net remeasurement loss in OCI = P200,000 + P100,000 = P300,000\n\nCheck: closing net liability = P11,500,000 - P9,100,000 = P2,400,000 = P2,000,000 + P1,100,000 + P300,000 - P1,000,000.\n\nUsing the actual return in profit or loss (P1,200,000) was the pre-2013 approach; PAS 19 now uses net interest at the discount rate.",
+    "explanation": "Step 1 - Profit or loss:\nCurrent service cost: P900,000\nNet interest on net defined benefit liability: (P10,000,000 - P8,000,000) x 10% = P200,000\nDefined benefit cost in profit or loss = P1,100,000\n\nStep 2 - Remeasurement of the DBO:\nExpected DBO = P10,000,000 + P900,000 + P1,000,000 interest - P600,000 = P11,300,000\nActuarial loss = P11,500,000 - P11,300,000 = P200,000\n\nStep 3 - Remeasurement of plan assets:\nInterest income at discount rate = P8,000,000 x 10% = P800,000\nActual return = P700,000, so return on plan assets is a P100,000 loss\n\nStep 4 - Net remeasurement loss in OCI = P200,000 + P100,000 = P300,000\n\nCheck: closing net liability = P11,500,000 - P9,100,000 = P2,400,000 = P2,000,000 + P1,100,000 + P300,000 - P1,000,000.\n\nUsing the actual return in profit or loss (P1,200,000) wrongly puts part of the remeasurement in profit or loss. Since the 2013 revision, PAS 19 uses net interest at the discount rate in profit or loss and takes the difference between the actual return and interest income to OCI (the pre-2013 standard used an expected return on plan assets).",
     "difficulty": "hard",
     "topic": "Income Taxes (PAS 12) & Employee Benefits",
     "reference": "PAS 19"
@@ -1570,7 +1570,7 @@
   {
     "id": "far-099",
     "category": "problem",
-    "question": "Mindoro Corp. reported profit before tax of P5,000,000 for 2026. It included: fines and surcharges (not deductible), P200,000; interest income on bank deposits already subjected to final tax, P100,000; and depreciation for tax purposes exceeding book depreciation by P400,000. The regular corporate income tax rate is 25%. What is the total income tax expense for 2026?",
+    "question": "Mindoro Corp. reported profit before tax of P5,000,000 for 2026. It included: fines and surcharges (not deductible), P200,000; interest income on bank deposits already subjected to final tax, P100,000 (recorded net of final tax; disregard the final tax); and depreciation for tax purposes exceeding book depreciation by P400,000. The regular corporate income tax rate is 25%. What is the total income tax expense for 2026?",
     "options": [
       "P1,175,000",
       "P1,250,000",

@@ -370,7 +370,7 @@
   {
     "id": "afar-024",
     "category": "problem",
-    "question": "Partners A, B and C are liquidating their partnership in installments. Their capital balances are A, P120,000; B, P90,000; C, P30,000. They share profits and losses 50:30:20. All liabilities have been paid. After setting aside a reserve for liquidation costs, P60,000 of cash is available for the first installment to partners. The remaining noncash assets have a book value of P180,000. Using the safe-payment approach (assume all remaining assets are a total loss and any partner deficiency is absorbed by the other partners), how much does B receive in the first installment?",
+    "question": "Partners A, B and C are liquidating their partnership in installments. Their capital balances are A, P120,000; B, P90,000; C, P30,000. They share profits and losses 50:30:20. All liabilities have been paid. No further liquidation costs are expected, and P60,000 of cash is available for the first installment to partners. The remaining noncash assets have a book value of P180,000. Using the safe-payment approach (assume all remaining assets are a total loss and any partner deficiency is absorbed by the other partners), how much does B receive in the first installment?",
     "options": [
       "P26,250",
       "P18,000",
@@ -1498,10 +1498,10 @@
       "Cash basis"
     ],
     "answer": 2,
-    "explanation": "The GAM for NGAs, issued by COA under COA Circular No. 2015-007 and effective January 1, 2016, prescribes the accrual basis of accounting in accordance with the Philippine Public Sector Accounting Standards (PPSAS).\n\nUnder the accrual basis, transactions are recognized when they occur, not only when cash is received or paid. The budget, however, is still prepared and monitored on its own (obligation) basis.",
+    "explanation": "The GAM for NGAs, issued by COA under COA Circular No. 2015-007 and effective January 1, 2016, prescribes the accrual basis of accounting in accordance with the public sector accounting standards adopted by COA: originally the Philippine Public Sector Accounting Standards (PPSAS), now adopted as IPSAS with Philippine Application Guidance (COA Resolution No. 2020-001; COA Circular No. 2021-004).\n\nUnder the accrual basis, transactions are recognized when they occur, not only when cash is received or paid. The budget, however, is still prepared and monitored on its own (obligation) basis.",
     "difficulty": "easy",
     "topic": "Nonprofit Organizations & Government Accounting",
-    "reference": "GAM for NGAs (COA Circular No. 2015-007); PPSAS"
+    "reference": "GAM for NGAs (COA Circular No. 2015-007); IPSAS with Philippine Application Guidance (formerly PPSAS)"
   },
   {
     "id": "afar-095",
@@ -1538,18 +1538,18 @@
   {
     "id": "afar-097",
     "category": "theory",
-    "question": "The Philippine Public Sector Accounting Standards (PPSAS) adopted by the Commission on Audit are based on:",
+    "question": "The public sector accounting standards adopted by the Commission on Audit (originally the Philippine Public Sector Accounting Standards, PPSAS, now IPSAS with Philippine Application Guidance) are based on:",
     "options": [
       "US Governmental Accounting Standards Board (GASB) statements",
       "The New Government Accounting System (NGAS) manual",
-      "Philippine Financial Reporting Standards (PFRS) issued by the FRSC",
+      "Philippine Financial Reporting Standards (PFRS) issued by the FSRSC",
       "International Public Sector Accounting Standards (IPSAS) issued by the IPSASB"
     ],
     "answer": 3,
-    "explanation": "COA adopted the PPSAS, which are based on the International Public Sector Accounting Standards (IPSAS) issued by the International Public Sector Accounting Standards Board (IPSASB), for use by public sector entities.\n\nPFRS (based on IFRS) applies to private entities and government business enterprises. The NGAS was the earlier government accounting system replaced by the GAM.",
+    "explanation": "COA adopted the PPSAS, which were based on the International Public Sector Accounting Standards (IPSAS) issued by the International Public Sector Accounting Standards Board (IPSASB). In 2020-2021 COA renamed them and now applies IPSAS directly, with Philippine Application Guidance (COA Resolution No. 2020-001; COA Circular No. 2021-004).\n\nPFRS (based on IFRS, issued in the Philippines by the Financial and Sustainability Reporting Standards Council, FSRSC) applies to private entities and government business enterprises. The NGAS was the earlier government accounting system replaced by the GAM.",
     "difficulty": "easy",
     "topic": "Nonprofit Organizations & Government Accounting",
-    "reference": "PPSAS; COA Resolutions on PPSAS adoption"
+    "reference": "COA Resolution No. 2014-003; COA Resolution No. 2020-001; COA Circular No. 2021-004"
   },
   {
     "id": "afar-098",
@@ -1586,7 +1586,7 @@
   {
     "id": "afar-100",
     "category": "theory",
-    "question": "Under PPSAS 24, a public sector entity that makes its approved budget publicly available is required to:",
+    "question": "Under IPSAS 24 (formerly IPSAS 24), a public sector entity that makes its approved budget publicly available is required to:",
     "options": [
       "Present a comparison of budget and actual amounts, either as a separate statement or as additional budget columns in its financial statements",
       "Present the budget only in the annual report of the Department of Budget and Management",
@@ -1594,9 +1594,9 @@
       "Prepare its financial statements on the budget basis instead of the accrual basis"
     ],
     "answer": 0,
-    "explanation": "PPSAS 24 (Presentation of Budget Information in Financial Statements) requires an entity that makes its approved budget publicly available to present a comparison of budget amounts and actual amounts on a comparable basis, either as a separate financial statement (in the GAM, the Statement of Comparison of Budget and Actual Amounts) or as additional budget columns.\n\nIt also requires explanations of material differences between budget and actual amounts.",
+    "explanation": "IPSAS 24 (formerly IPSAS 24) (Presentation of Budget Information in Financial Statements) requires an entity that makes its approved budget publicly available to present a comparison of budget amounts and actual amounts on a comparable basis, either as a separate financial statement (in the GAM, the Statement of Comparison of Budget and Actual Amounts) or as additional budget columns.\n\nIt also requires explanations of material differences between budget and actual amounts.",
     "difficulty": "medium",
     "topic": "Nonprofit Organizations & Government Accounting",
-    "reference": "PPSAS 24; GAM for NGAs"
+    "reference": "IPSAS 24 (formerly PPSAS 24), para. 14; GAM for NGAs"
   }
 ]
