@@ -320,5 +320,1285 @@
     "difficulty": "medium",
     "topic": "Revenue from Contracts with Customers (PFRS 15) - Special Cases",
     "reference": "PFRS 15"
+  },
+  {
+    "id": "afar-021",
+    "category": "theory",
+    "question": "Under the Civil Code of the Philippines, if the partnership agreement is silent on how profits are to be divided, how are profits shared among the capitalist partners?",
+    "options": [
+      "In proportion to the time each partner devotes to the business",
+      "As determined by a majority vote of the partners at year-end",
+      "Equally among all partners, regardless of contribution",
+      "In proportion to what each partner contributed to the partnership"
+    ],
+    "answer": 3,
+    "explanation": "Article 1797 of the Civil Code provides that if there is no agreement on profit sharing, the share of each partner in the profits and losses is in proportion to what he may have contributed.\n\nThe industrial partner (one who contributes only services) receives such share of the profits as may be just and equitable under the circumstances, and is not liable for losses.\n\nEqual sharing applies only if the partners agree to it.",
+    "difficulty": "easy",
+    "topic": "Partnership Formation, Operation, Dissolution, and Liquidation",
+    "reference": "Civil Code Art. 1797"
+  },
+  {
+    "id": "afar-022",
+    "category": "problem",
+    "question": "Ana and Ben are partners with capital balances of P200,000 and P300,000, respectively. With Ben's consent, Carlo purchases 40% of Ben's interest by paying Ben P150,000 directly. What is Carlo's capital balance in the partnership books after the purchase?",
+    "options": [
+      "P120,000",
+      "P200,000",
+      "P125,000",
+      "P150,000"
+    ],
+    "answer": 0,
+    "explanation": "A purchase of interest is a personal transaction between Carlo and Ben. No cash enters the partnership, so total partnership capital is unchanged and only a transfer of capital is recorded.\n\nCapital transferred to Carlo = Ben's capital P300,000 x 40% = P120,000\n\nEntry: Debit Ben, Capital P120,000; Credit Carlo, Capital P120,000.\n\nThe P150,000 paid by Carlo is ignored in the partnership books.",
+    "difficulty": "easy",
+    "topic": "Partnership Formation, Operation, Dissolution, and Liquidation",
+    "reference": "Partnership Accounting (admission by purchase)"
+  },
+  {
+    "id": "afar-023",
+    "category": "problem",
+    "question": "Dela Cruz and Reyes are partners with capital balances of P240,000 and P160,000, respectively, sharing profits and losses 60:40. Santos is admitted by investing P200,000 cash for a 1/4 interest in total capital. Using the bonus method, what is Dela Cruz's capital balance after Santos's admission?",
+    "options": [
+      "P270,000",
+      "P240,000",
+      "P290,000",
+      "P265,000"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Total capital after admission\nP240,000 + P160,000 + P200,000 = P600,000\n\nStep 2: Santos's capital credit\nP600,000 x 1/4 = P150,000\n\nStep 3: Bonus to old partners\nInvestment P200,000 - Capital credit P150,000 = P50,000 bonus to old partners\n\nStep 4: Allocate bonus in the old profit ratio (60:40)\nDela Cruz: P50,000 x 60% = P30,000\nReyes: P50,000 x 40% = P20,000\n\nDela Cruz's capital = P240,000 + P30,000 = P270,000",
+    "difficulty": "medium",
+    "topic": "Partnership Formation, Operation, Dissolution, and Liquidation",
+    "reference": "Partnership Accounting (admission by investment)"
+  },
+  {
+    "id": "afar-024",
+    "category": "problem",
+    "question": "Partners A, B and C are liquidating their partnership in installments. Their capital balances are A, P120,000; B, P90,000; C, P30,000. They share profits and losses 50:30:20. All liabilities have been paid. After setting aside a reserve for liquidation costs, P60,000 of cash is available for the first installment to partners. The remaining noncash assets have a book value of P180,000. Using the safe-payment approach (assume all remaining assets are a total loss and any partner deficiency is absorbed by the other partners), how much does B receive in the first installment?",
+    "options": [
+      "P26,250",
+      "P18,000",
+      "P33,750",
+      "P36,000"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Assume the maximum possible loss on noncash assets of P180,000, allocated 50:30:20\nA: P90,000; B: P54,000; C: P36,000\n\nStep 2: Capital balances after the assumed loss\nA: P120,000 - P90,000 = P30,000\nB: P90,000 - P54,000 = P36,000\nC: P30,000 - P36,000 = (P6,000) deficiency\n\nStep 3: Absorb C's possible deficiency by A and B in their ratio 50:30 (5/8 and 3/8)\nA: P6,000 x 5/8 = P3,750\nB: P6,000 x 3/8 = P2,250\n\nStep 4: Safe payments\nA: P30,000 - P3,750 = P26,250\nB: P36,000 - P2,250 = P33,750\nC: P0\nTotal = P60,000 (agrees with cash available)\n\nB receives P33,750.",
+    "difficulty": "hard",
+    "topic": "Partnership Formation, Operation, Dissolution, and Liquidation",
+    "reference": "Civil Code Art. 1839; Partnership Accounting (installment liquidation)"
+  },
+  {
+    "id": "afar-025",
+    "category": "problem",
+    "question": "The partnership agreement of Lim and Tan gives Lim, the managing partner, a bonus of 20% of net income after deducting the bonus. Net income before the bonus is P240,000. How much is Lim's bonus?",
+    "options": [
+      "P38,400",
+      "P60,000",
+      "P48,000",
+      "P40,000"
+    ],
+    "answer": 3,
+    "explanation": "Let B = bonus.\nB = 20% x (P240,000 - B)\nB = P48,000 - 0.20B\n1.20B = P48,000\nB = P40,000\n\nCheck: Net income after bonus = P240,000 - P40,000 = P200,000; 20% x P200,000 = P40,000.\n\nP48,000 would be the bonus based on income BEFORE bonus.",
+    "difficulty": "medium",
+    "topic": "Partnership Formation, Operation, Dissolution, and Liquidation",
+    "reference": "Partnership Accounting (profit and loss distribution)"
+  },
+  {
+    "id": "afar-026",
+    "category": "theory",
+    "question": "Under Article 1828 of the Civil Code, the dissolution of a partnership is best described as:",
+    "options": [
+      "The point when all partnership affairs have been wound up and the business ends",
+      "The process of settling the partnership's affairs by selling assets and paying creditors",
+      "The change in the relation of the partners caused by any partner ceasing to be associated in the carrying on of the business",
+      "The conversion of the partnership into a corporation"
+    ],
+    "answer": 2,
+    "explanation": "Art. 1828 defines dissolution as the change in the relation of the partners caused by any partner ceasing to be associated in the carrying on, as distinguished from the winding up, of the business.\n\n- Dissolution: the change in relation (e.g., admission, retirement, death of a partner).\n- Winding up: the process of settling the business affairs after dissolution.\n- Termination: the point when all affairs are wound up.\n\nOn dissolution, the partnership is not terminated but continues until the winding up is completed (Art. 1829).",
+    "difficulty": "easy",
+    "topic": "Partnership Formation, Operation, Dissolution, and Liquidation",
+    "reference": "Civil Code Arts. 1828-1829"
+  },
+  {
+    "id": "afar-027",
+    "category": "theory",
+    "question": "Under Article 1839 of the Civil Code, the liabilities of a dissolved partnership are ranked in order of payment. Which of the following is paid THIRD?",
+    "options": [
+      "Amounts owing to partners in respect of profits",
+      "Amounts owing to creditors other than partners",
+      "Amounts owing to partners in respect of capital",
+      "Amounts owing to partners other than for capital and profits (e.g., partner loans)"
+    ],
+    "answer": 2,
+    "explanation": "Art. 1839 ranks the liabilities of the partnership in this order:\n1. Those owing to creditors other than partners\n2. Those owing to partners other than for capital and profits (e.g., loans and advances from partners)\n3. Those owing to partners in respect of capital\n4. Those owing to partners in respect of profits\n\nThe third item is the return of partners' capital.",
+    "difficulty": "medium",
+    "topic": "Partnership Formation, Operation, Dissolution, and Liquidation",
+    "reference": "Civil Code Art. 1839"
+  },
+  {
+    "id": "afar-028",
+    "category": "problem",
+    "question": "Before liquidation, the partnership of A, B and C had cash of P20,000, noncash assets of P208,000, liabilities to outside creditors of P50,000, and a loan payable to C of P8,000. Capital balances were A, P90,000; B, P70,000; C, P10,000. Profits and losses are shared 40:40:20. All noncash assets are sold for P88,000 and the cash is distributed in a lump sum. C is personally insolvent. Applying the right of offset, how much cash does A receive?",
+    "options": [
+      "P39,000",
+      "P36,000",
+      "P42,000",
+      "P35,000"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Loss on sale = P208,000 - P88,000 = P120,000, allocated 40:40:20\nA: P48,000; B: P48,000; C: P24,000\n\nStep 2: Capital after loss\nA: P90,000 - P48,000 = P42,000\nB: P70,000 - P48,000 = P22,000\nC: P10,000 - P24,000 = (P14,000)\n\nStep 3: Right of offset - apply C's loan against C's deficiency\nC: (P14,000) + P8,000 = (P6,000) remaining deficiency\n\nStep 4: C is insolvent, so A and B absorb P6,000 in their ratio 40:40 (equally)\nA: P42,000 - P3,000 = P39,000\nB: P22,000 - P3,000 = P19,000\n\nCheck: Cash = P20,000 + P88,000 - P50,000 creditors = P58,000 = P39,000 + P19,000.\n\nA receives P39,000.",
+    "difficulty": "hard",
+    "topic": "Partnership Formation, Operation, Dissolution, and Liquidation",
+    "reference": "Civil Code Art. 1839; Partnership Accounting (lump-sum liquidation)"
+  },
+  {
+    "id": "afar-029",
+    "category": "theory",
+    "question": "In a statement of affairs prepared for an insolvent corporation, assets are generally presented at their:",
+    "options": [
+      "Historical cost",
+      "Estimated realizable values",
+      "Carrying amounts per the books",
+      "Replacement cost"
+    ],
+    "answer": 1,
+    "explanation": "The statement of affairs shows the financial condition of a business that is about to be liquidated. Its purpose is to estimate how much each class of creditors can expect to recover, so assets are shown at their estimated realizable (liquidation) values. Book values are often shown only for reference.",
+    "difficulty": "easy",
+    "topic": "Corporate Liquidation & Insolvency Procedures",
+    "reference": "Corporate Liquidation (statement of affairs)"
+  },
+  {
+    "id": "afar-030",
+    "category": "theory",
+    "question": "In a statement of affairs, unsecured liabilities with priority (such as unpaid taxes and employees' wages) are:",
+    "options": [
+      "Ignored, because they are paid only after all other creditors",
+      "Added to the claims of the unsecured creditors without priority",
+      "Deducted from the free assets before determining the amount available to unsecured creditors without priority",
+      "Deducted from the assets pledged to fully secured creditors"
+    ],
+    "answer": 2,
+    "explanation": "Free assets (assets not pledged, plus any excess of pledged assets over the secured claims) are first used to pay unsecured liabilities with priority. Only the remaining net free assets are available to unsecured creditors without priority.\n\nNet free assets = Total free assets - Unsecured liabilities with priority\nRecovery rate of unsecured creditors = Net free assets / Total unsecured claims without priority",
+    "difficulty": "medium",
+    "topic": "Corporate Liquidation & Insolvency Procedures",
+    "reference": "Corporate Liquidation (statement of affairs)"
+  },
+  {
+    "id": "afar-031",
+    "category": "problem",
+    "question": "An insolvent corporation's statement of affairs shows the following estimated realizable values and claims:\n- Free assets (not pledged): P350,000\n- Assets pledged to fully secured creditors: P250,000 (secured claims P180,000)\n- Assets pledged to partially secured creditors: P120,000 (secured claims P220,000)\n- Unsecured liabilities with priority: P60,000\n- Unsecured creditors without priority: P500,000\nWhat is the estimated deficiency to unsecured creditors?",
+    "options": [
+      "P310,000",
+      "P240,000",
+      "P140,000",
+      "P180,000"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Total free assets\nFree assets P350,000\nAdd: Excess of fully secured assets over claims (P250,000 - P180,000) = P70,000\nTotal free assets = P420,000\n\nStep 2: Net free assets\nP420,000 - Priority liabilities P60,000 = P360,000\n\nStep 3: Total unsecured claims without priority\nUnsecured creditors P500,000\nAdd: Unsecured portion of partially secured claims (P220,000 - P120,000) = P100,000\nTotal = P600,000\n\nStep 4: Estimated deficiency\nP600,000 - P360,000 = P240,000",
+    "difficulty": "hard",
+    "topic": "Corporate Liquidation & Insolvency Procedures",
+    "reference": "Corporate Liquidation (statement of affairs)"
+  },
+  {
+    "id": "afar-032",
+    "category": "problem",
+    "question": "In the liquidation of Mabini Corp., net free assets available to unsecured creditors are P360,000 and total unsecured claims without priority (including the unsecured portion of partially secured claims) are P600,000. Banco Uno holds a P220,000 note secured by equipment with an estimated realizable value of P120,000. How much can Banco Uno expect to receive in total?",
+    "options": [
+      "P220,000",
+      "P120,000",
+      "P180,000",
+      "P132,000"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Recovery rate for unsecured claims\nP360,000 / P600,000 = 60%\n\nStep 2: Banco Uno's expected recovery\nFrom the pledged equipment: P120,000\nFrom free assets on the unsecured balance: (P220,000 - P120,000) x 60% = P60,000\nTotal = P180,000",
+    "difficulty": "easy",
+    "topic": "Corporate Liquidation & Insolvency Procedures",
+    "reference": "Corporate Liquidation (statement of affairs)"
+  },
+  {
+    "id": "afar-033",
+    "category": "theory",
+    "question": "In the traditional statement of realization and liquidation, which of the following items appears on the DEBIT (left) side?",
+    "options": [
+      "Liabilities liquidated",
+      "Assets not realized",
+      "Assets realized",
+      "Liabilities to be liquidated"
+    ],
+    "answer": 0,
+    "explanation": "The statement of realization and liquidation is arranged like a T-account.\n\nDebit side: Assets to be realized, Assets acquired, Liabilities liquidated, Liabilities not liquidated, and Supplementary charges (expenses).\n\nCredit side: Liabilities to be liquidated, Liabilities assumed, Assets realized, Assets not realized, and Supplementary credits (revenues).\n\nLiabilities liquidated (paid) is a debit item.",
+    "difficulty": "medium",
+    "topic": "Corporate Liquidation & Insolvency Procedures",
+    "reference": "Corporate Liquidation (statement of realization and liquidation)"
+  },
+  {
+    "id": "afar-034",
+    "category": "problem",
+    "question": "Pilar Corp. is being liquidated. Estimated realizable values: cash P40,000; accounts receivable P90,000; inventory P110,000 (pledged on a P150,000 note to Bank A); land and building P500,000 (pledged on a P400,000 mortgage plus P20,000 accrued interest); equipment P70,000 (free). Other liabilities: accounts payable P370,000; salaries payable P30,000 and taxes payable P20,000 (both with priority); estimated liquidation (administrative) expenses P25,000, which have priority. How much can Bank A expect to receive in total?",
+    "options": [
+      "P150,000",
+      "P75,000",
+      "P110,000",
+      "P130,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Total free assets\nCash P40,000 + Receivables P90,000 + Equipment P70,000 = P200,000\nAdd: Excess of land and building over mortgage and interest (P500,000 - P420,000) = P80,000\nTotal free assets = P280,000\n\nStep 2: Net free assets\nPriority claims: Salaries P30,000 + Taxes P20,000 + Liquidation expenses P25,000 = P75,000\nNet free assets = P280,000 - P75,000 = P205,000\n\nStep 3: Unsecured claims without priority\nAccounts payable P370,000 + Unsecured part of Bank A note (P150,000 - P110,000) P40,000 = P410,000\n\nStep 4: Recovery rate = P205,000 / P410,000 = 50%\n\nStep 5: Bank A's total recovery\nFrom inventory: P110,000\nFrom free assets: P40,000 x 50% = P20,000\nTotal = P130,000",
+    "difficulty": "hard",
+    "topic": "Corporate Liquidation & Insolvency Procedures",
+    "reference": "Corporate Liquidation (statement of affairs)"
+  },
+  {
+    "id": "afar-035",
+    "category": "theory",
+    "question": "Under PAS 1, if management intends to liquidate the entity or has no realistic alternative but to do so, the financial statements should be prepared:",
+    "options": [
+      "Only after liquidation is complete, using the cash basis",
+      "On the going concern basis, but with all assets written down to zero",
+      "On the going concern basis, with a note that liquidation is planned",
+      "On a basis other than the going concern basis, with disclosure of that fact and the basis used"
+    ],
+    "answer": 3,
+    "explanation": "PAS 1 requires financial statements to be prepared on a going concern basis UNLESS management intends to liquidate the entity or to cease trading, or has no realistic alternative but to do so.\n\nWhen the going concern basis is not appropriate, the entity discloses that fact, the basis on which the statements are prepared (e.g., a liquidation basis where assets are measured at amounts expected to be realized), and the reason the entity is not regarded as a going concern.",
+    "difficulty": "medium",
+    "topic": "Corporate Liquidation & Insolvency Procedures",
+    "reference": "PAS 1 Presentation of Financial Statements (going concern)"
+  },
+  {
+    "id": "afar-036",
+    "category": "theory",
+    "question": "Under the PFRS 15 five-step model, which step comes immediately after identifying the performance obligations in the contract?",
+    "options": [
+      "Determine the transaction price",
+      "Identify the contract with the customer",
+      "Allocate the transaction price to the performance obligations",
+      "Recognize revenue when a performance obligation is satisfied"
+    ],
+    "answer": 0,
+    "explanation": "The five steps of PFRS 15 are:\n1. Identify the contract with a customer\n2. Identify the performance obligations in the contract\n3. Determine the transaction price\n4. Allocate the transaction price to the performance obligations\n5. Recognize revenue when (or as) each performance obligation is satisfied\n\nStep 3, determining the transaction price, follows step 2.",
+    "difficulty": "easy",
+    "topic": "Revenue from Contracts with Customers (PFRS 15) - Special Cases",
+    "reference": "PFRS 15"
+  },
+  {
+    "id": "afar-037",
+    "category": "problem",
+    "question": "A telco sells a bundle consisting of a mobile phone and a one-year service plan for P90,000. The stand-alone selling prices are P80,000 for the phone and P40,000 for the service plan. How much of the transaction price is allocated to the phone?",
+    "options": [
+      "P60,000",
+      "P80,000",
+      "P50,000",
+      "P45,000"
+    ],
+    "answer": 0,
+    "explanation": "PFRS 15 allocates the transaction price based on relative stand-alone selling prices.\n\nTotal stand-alone selling prices = P80,000 + P40,000 = P120,000\nAllocated to phone = P90,000 x (P80,000 / P120,000) = P60,000\nAllocated to service = P90,000 x (P40,000 / P120,000) = P30,000\n\nP50,000 would result from the residual approach, which is allowed only when stand-alone selling prices are highly variable or uncertain.",
+    "difficulty": "easy",
+    "topic": "Revenue from Contracts with Customers (PFRS 15) - Special Cases",
+    "reference": "PFRS 15 (allocation of transaction price)"
+  },
+  {
+    "id": "afar-038",
+    "category": "problem",
+    "question": "On December 1, 2026, a retailer sold 1,000 units at P500 each for cash. The cost of each unit is P300. Customers may return unused products within 60 days for a full refund. Based on experience, the retailer expects 5% of the units to be returned. How much revenue should be recognized for this sale?",
+    "options": [
+      "P500,000",
+      "P460,000",
+      "P485,000",
+      "P475,000"
+    ],
+    "answer": 3,
+    "explanation": "For a sale with a right of return, PFRS 15 recognizes revenue only for the products expected NOT to be returned (variable consideration).\n\nUnits expected to be kept = 1,000 x 95% = 950 units\nRevenue = 950 x P500 = P475,000\n\nThe entity also recognizes:\n- Refund liability = 50 x P500 = P25,000\n- Asset for right to recover products = 50 x P300 = P15,000 (reduces cost of sales)",
+    "difficulty": "medium",
+    "topic": "Revenue from Contracts with Customers (PFRS 15) - Special Cases",
+    "reference": "PFRS 15 (sale with a right of return)"
+  },
+  {
+    "id": "afar-039",
+    "category": "problem",
+    "question": "On January 1, 2026, a company sold equipment costing P700,000 to a customer. Control passed on that date. The customer will pay P1,210,000 on December 31, 2027. The cash selling price is not stated; the appropriate discount rate for a financing transaction with this customer is 10%. What total amount should be reported in 2026 profit or loss from this contract (gross profit plus interest income)?",
+    "options": [
+      "P410,000",
+      "P300,000",
+      "P400,000",
+      "P510,000"
+    ],
+    "answer": 2,
+    "explanation": "Because payment is due two years after transfer, the contract has a significant financing component (more than one year, so the practical expedient does not apply).\n\nStep 1: Revenue = present value of P1,210,000 at 10% for 2 years\nP1,210,000 / (1.10 x 1.10) = P1,210,000 / 1.21 = P1,000,000\n\nStep 2: Gross profit = P1,000,000 - P700,000 = P300,000\n\nStep 3: Interest income for 2026 = P1,000,000 x 10% = P100,000\n(2027 interest = P1,100,000 x 10% = P110,000)\n\nTotal in 2026 profit or loss = P300,000 + P100,000 = P400,000",
+    "difficulty": "hard",
+    "topic": "Revenue from Contracts with Customers (PFRS 15) - Special Cases",
+    "reference": "PFRS 15 (significant financing component)"
+  },
+  {
+    "id": "afar-040",
+    "category": "theory",
+    "question": "A manufacturer delivers products to a dealer under a consignment arrangement. The dealer can return unsold products and is not required to pay until the products are sold to end customers. When should the manufacturer recognize revenue?",
+    "options": [
+      "When the consignment agreement is signed",
+      "When the dealer sells the products to the end customer",
+      "When the products are delivered to the dealer",
+      "When the dealer pays the commission"
+    ],
+    "answer": 1,
+    "explanation": "In a consignment arrangement, the consignee (dealer) does not obtain control of the products on delivery: the consignor keeps control until a specified event, the products can be returned, and the dealer has no unconditional obligation to pay.\n\nThe consignor (manufacturer) therefore recognizes revenue when control passes to the end customer, i.e., when the consignee sells the products to a third party.",
+    "difficulty": "easy",
+    "topic": "Revenue from Contracts with Customers (PFRS 15) - Special Cases",
+    "reference": "PFRS 15 (consignment arrangements)"
+  },
+  {
+    "id": "afar-041",
+    "category": "problem",
+    "question": "A contractor has a fixed-price contract of P20,000,000, accounted for over time using the cost-to-cost method. Year 1: costs incurred to date P6,000,000; estimated costs to complete P9,000,000. Year 2: costs incurred to date P14,400,000; estimated costs to complete P3,600,000. What gross profit (loss) should be recognized in Year 2?",
+    "options": [
+      "P400,000 gross profit",
+      "P1,600,000 gross profit",
+      "P400,000 gross loss",
+      "P2,000,000 gross loss"
+    ],
+    "answer": 2,
+    "explanation": "Year 1:\nEstimated total cost = P6,000,000 + P9,000,000 = P15,000,000\nPercentage complete = P6,000,000 / P15,000,000 = 40%\nExpected gross profit = P20,000,000 - P15,000,000 = P5,000,000\nGross profit recognized in Year 1 = P5,000,000 x 40% = P2,000,000\n\nYear 2:\nEstimated total cost = P14,400,000 + P3,600,000 = P18,000,000\nPercentage complete = P14,400,000 / P18,000,000 = 80%\nExpected gross profit = P20,000,000 - P18,000,000 = P2,000,000\nCumulative gross profit to date = P2,000,000 x 80% = P1,600,000\nLess: Gross profit recognized in Year 1 = P2,000,000\nGross loss in Year 2 = (P400,000)\n\nThe contract as a whole is still profitable, so no onerous-contract provision is needed; the change in estimate is recognized prospectively in Year 2.",
+    "difficulty": "hard",
+    "topic": "Revenue from Contracts with Customers (PFRS 15) - Special Cases",
+    "reference": "PFRS 15 (revenue over time; change in estimate)"
+  },
+  {
+    "id": "afar-042",
+    "category": "problem",
+    "question": "In 2026, a retailer made sales of P900,000 under its loyalty program; customers earned points redeemable for discounts on future purchases. The stand-alone selling price of the goods sold was P900,000 and the stand-alone selling price of the points issued was estimated at P100,000. By December 31, 2026, customers had redeemed points representing 40% of the total points expected to be redeemed. What total revenue should the retailer recognize in 2026?",
+    "options": [
+      "P846,000",
+      "P900,000",
+      "P840,000",
+      "P810,000"
+    ],
+    "answer": 0,
+    "explanation": "The loyalty points give customers a material right, so they are a separate performance obligation.\n\nStep 1: Allocate the P900,000 based on relative stand-alone selling prices (P900,000 + P100,000 = P1,000,000)\nGoods: P900,000 x 900/1,000 = P810,000\nPoints: P900,000 x 100/1,000 = P90,000 (initially a contract liability)\n\nStep 2: Revenue from points redeemed\nP90,000 x 40% = P36,000\n\nStep 3: Total 2026 revenue\nP810,000 + P36,000 = P846,000\n\nContract liability at year-end = P90,000 - P36,000 = P54,000",
+    "difficulty": "hard",
+    "topic": "Revenue from Contracts with Customers (PFRS 15) - Special Cases",
+    "reference": "PFRS 15 (customer options / loyalty programs)"
+  },
+  {
+    "id": "afar-043",
+    "category": "theory",
+    "question": "An online platform arranges for third-party merchants to sell goods to customers. The platform never obtains control of the goods and earns a 10% commission on each sale. Under PFRS 15, how should the platform recognize revenue?",
+    "options": [
+      "As an agent, at the net amount of the commission it earns",
+      "As a principal, at the gross amount paid by the customer",
+      "As an agent, at the gross amount paid by the customer",
+      "As a principal, at the gross amount less the cost of goods sold"
+    ],
+    "answer": 0,
+    "explanation": "PFRS 15 asks whether the entity controls the specified good or service before it is transferred to the customer.\n\n- Principal (controls the good): recognizes revenue at the gross amount of consideration.\n- Agent (arranges for another party to provide the good): recognizes revenue at the net amount of the fee or commission.\n\nSince the platform never controls the goods, it is an agent and recognizes only its 10% commission as revenue.",
+    "difficulty": "medium",
+    "topic": "Revenue from Contracts with Customers (PFRS 15) - Special Cases",
+    "reference": "PFRS 15 (principal versus agent)"
+  },
+  {
+    "id": "afar-044",
+    "category": "problem",
+    "question": "On January 1, 2026, Luzon Co. acquired 75% of Visayas Co. for P1,500,000 cash. On that date, Visayas's identifiable net assets had a book value of P1,400,000 and a fair value of P1,600,000. The fair value of the non-controlling interest (NCI) was P450,000. Luzon measures NCI at its proportionate share of the acquiree's identifiable net assets. How much goodwill is recognized?",
+    "options": [
+      "P300,000",
+      "P350,000",
+      "P100,000",
+      "P450,000"
+    ],
+    "answer": 0,
+    "explanation": "Under the proportionate share method:\n\nNCI = 25% x Fair value of identifiable net assets P1,600,000 = P400,000\n\nConsideration transferred: P1,500,000\nAdd: NCI (proportionate share): P400,000\nTotal: P1,900,000\nLess: Fair value of identifiable net assets: P1,600,000\nGoodwill = P300,000\n\nP350,000 would result from measuring NCI at fair value (full goodwill), which Luzon did not elect.",
+    "difficulty": "easy",
+    "topic": "Business Combinations (PFRS 3) & Acquisition Accounting",
+    "reference": "PFRS 3"
+  },
+  {
+    "id": "afar-045",
+    "category": "problem",
+    "question": "Mindanao Co. acquired 80% of Palawan Co. for P2,000,000. The fair value of Palawan's identifiable net assets was P2,800,000, and NCI is measured at its proportionate share of identifiable net assets. After reassessing that all assets and liabilities were correctly identified and measured, how should the difference be reported?",
+    "options": [
+      "Negative goodwill of P240,000 deducted from noncurrent assets",
+      "Gain on bargain purchase of P240,000 recognized in profit or loss",
+      "Gain on bargain purchase of P800,000 recognized in profit or loss",
+      "P240,000 credited directly to retained earnings"
+    ],
+    "answer": 1,
+    "explanation": "Consideration transferred: P2,000,000\nAdd: NCI (20% x P2,800,000): P560,000\nTotal: P2,560,000\nLess: Fair value of identifiable net assets: P2,800,000\nExcess of net assets = P240,000\n\nUnder PFRS 3, the acquirer first reassesses the identification and measurement of the net assets and consideration. If an excess remains, it is recognized as a gain on bargain purchase in profit or loss on the acquisition date, attributed to the acquirer.",
+    "difficulty": "medium",
+    "topic": "Business Combinations (PFRS 3) & Acquisition Accounting",
+    "reference": "PFRS 3 (bargain purchase)"
+  },
+  {
+    "id": "afar-046",
+    "category": "problem",
+    "question": "Cebu Corp. acquired 100% of Bohol Corp. by paying P3,000,000 cash and agreeing to pay an additional amount if Bohol meets earnings targets. The acquisition-date fair value of this contingent consideration (classified as a liability) is P200,000. Cebu also paid P150,000 in legal and due diligence fees. Bohol's identifiable net assets have a fair value of P2,900,000. How much goodwill is recognized?",
+    "options": [
+      "P250,000",
+      "P300,000",
+      "P100,000",
+      "P450,000"
+    ],
+    "answer": 1,
+    "explanation": "Under PFRS 3:\n- Contingent consideration is included in consideration transferred at its acquisition-date fair value.\n- Acquisition-related costs (legal, due diligence) are expensed.\n\nConsideration transferred = P3,000,000 + P200,000 = P3,200,000\nLess: Fair value of identifiable net assets = P2,900,000\nGoodwill = P300,000\n\nThe P150,000 fees are charged to expense.",
+    "difficulty": "medium",
+    "topic": "Business Combinations (PFRS 3) & Acquisition Accounting",
+    "reference": "PFRS 3 (contingent consideration; acquisition-related costs)"
+  },
+  {
+    "id": "afar-047",
+    "category": "theory",
+    "question": "After the measurement period, the fair value of contingent consideration classified as a financial liability increases because the acquiree performed better than expected. Under PFRS 3, how is the increase accounted for?",
+    "options": [
+      "Do not remeasure; the acquisition-date fair value is final",
+      "Increase goodwill by the amount of the change",
+      "Recognize the change directly in equity",
+      "Remeasure the liability at fair value and recognize the change in profit or loss"
+    ],
+    "answer": 3,
+    "explanation": "Changes in the fair value of contingent consideration that result from events after the acquisition date (such as meeting an earnings target) are NOT measurement period adjustments, so goodwill is not changed.\n\n- Contingent consideration classified as equity: not remeasured; settlement is accounted for within equity.\n- Contingent consideration classified as an asset or liability (within the scope of PFRS 9): remeasured at fair value at each reporting date, with changes recognized in profit or loss.",
+    "difficulty": "medium",
+    "topic": "Business Combinations (PFRS 3) & Acquisition Accounting",
+    "reference": "PFRS 3 (subsequent measurement of contingent consideration)"
+  },
+  {
+    "id": "afar-048",
+    "category": "theory",
+    "question": "Under PFRS 3, the measurement period during which the acquirer may adjust provisional amounts recognized for a business combination:",
+    "options": [
+      "Shall not exceed two years from the acquisition date",
+      "Shall not exceed one year from the acquisition date",
+      "Ends on the first reporting date after the acquisition",
+      "Has no time limit as long as new information becomes available"
+    ],
+    "answer": 1,
+    "explanation": "If the initial accounting for a business combination is incomplete at the end of the reporting period, the acquirer reports provisional amounts. During the measurement period, it retrospectively adjusts those amounts for new information about facts and circumstances that existed at the acquisition date.\n\nThe measurement period ends when the acquirer obtains the information it was seeking, but it shall not exceed one year from the acquisition date.",
+    "difficulty": "easy",
+    "topic": "Business Combinations (PFRS 3) & Acquisition Accounting",
+    "reference": "PFRS 3 (measurement period)"
+  },
+  {
+    "id": "afar-049",
+    "category": "problem",
+    "question": "Rizal Co. has held 10% of Quezon Co. for several years, measured at fair value through profit or loss with a carrying amount of P400,000. On July 1, 2026, Rizal acquired an additional 60% for P3,000,000 cash, obtaining control. On that date, the fair value of the original 10% interest was P500,000, the fair value of the 30% NCI was P1,400,000, and Quezon's identifiable net assets had a fair value of P4,200,000. Rizal measures NCI at fair value. How much goodwill is recognized?",
+    "options": [
+      "P700,000",
+      "P600,000",
+      "P200,000",
+      "P560,000"
+    ],
+    "answer": 0,
+    "explanation": "This is a business combination achieved in stages. PFRS 3 requires the previously held interest to be remeasured to its acquisition-date fair value (gain of P500,000 - P400,000 = P100,000 in profit or loss).\n\nConsideration transferred for 60%: P3,000,000\nAdd: Fair value of previously held 10%: P500,000\nAdd: NCI at fair value (30%): P1,400,000\nTotal: P4,900,000\nLess: Fair value of identifiable net assets: P4,200,000\nGoodwill = P700,000\n\nUsing the P400,000 carrying amount instead of fair value gives P600,000; measuring NCI at proportionate share (P1,260,000) gives P560,000.",
+    "difficulty": "hard",
+    "topic": "Business Combinations (PFRS 3) & Acquisition Accounting",
+    "reference": "PFRS 3 (business combination achieved in stages)"
+  },
+  {
+    "id": "afar-050",
+    "category": "problem",
+    "question": "On January 1, 2026, Ilocos Corp. acquired all the net assets of Bicol Corp. (a statutory merger) by issuing 100,000 of its own P10 par ordinary shares with a fair value of P35 per share. Ilocos paid P80,000 in finder's and legal fees and P50,000 in share registration and issuance costs. The fair value of Bicol's identifiable net assets was P3,200,000. What is the net increase in Ilocos's total equity as a result of the business combination on January 1, 2026?",
+    "options": [
+      "P3,370,000",
+      "P3,500,000",
+      "P3,450,000",
+      "P3,420,000"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Equity from shares issued\nFair value of shares: 100,000 x P35 = P3,500,000\n(Share capital P1,000,000; share premium P2,500,000)\nLess: Share issuance costs deducted from share premium (PAS 32): P50,000\nNet increase from share issuance = P3,450,000\n\nStep 2: Acquisition-related costs\nFinder's and legal fees of P80,000 are expensed under PFRS 3, reducing profit and retained earnings.\n\nStep 3: Net increase in total equity\nP3,450,000 - P80,000 = P3,370,000\n\n(Goodwill recognized = P3,500,000 - P3,200,000 = P300,000.)",
+    "difficulty": "hard",
+    "topic": "Business Combinations (PFRS 3) & Acquisition Accounting",
+    "reference": "PFRS 3; PAS 32 (transaction costs of equity)"
+  },
+  {
+    "id": "afar-051",
+    "category": "problem",
+    "question": "Pampanga Inc. acquired 100% of Tarlac Inc. for P5,000,000. Tarlac's net assets had a book value of P3,800,000. Additional information at the acquisition date:\n- Inventory was undervalued by P200,000.\n- Tarlac had an unrecorded customer list (meets the contractual-legal or separability criterion) with a fair value of P300,000.\n- Tarlac had an unrecorded lawsuit that is a present obligation from a past event, with a reliably measured fair value of P150,000.\n- The value of Tarlac's assembled workforce is estimated at P250,000.\nHow much goodwill is recognized?",
+    "options": [
+      "P600,000",
+      "P850,000",
+      "P700,000",
+      "P1,000,000"
+    ],
+    "answer": 1,
+    "explanation": "Fair value of identifiable net assets:\nBook value of net assets: P3,800,000\nAdd: Inventory undervaluation: P200,000\nAdd: Customer list (identifiable intangible): P300,000\nLess: Contingent liability (present obligation, reliably measured): (P150,000)\nFair value of identifiable net assets = P4,150,000\n\nThe assembled workforce is NOT an identifiable asset under PFRS 3; its value is subsumed in goodwill.\n\nGoodwill = P5,000,000 - P4,150,000 = P850,000",
+    "difficulty": "hard",
+    "topic": "Business Combinations (PFRS 3) & Acquisition Accounting",
+    "reference": "PFRS 3 (identifiable assets and contingent liabilities)"
+  },
+  {
+    "id": "afar-052",
+    "category": "theory",
+    "question": "Under PFRS 10, an investor controls an investee when it has all of the following EXCEPT:",
+    "options": [
+      "Ownership of more than 50% of the investee's total assets",
+      "The ability to use its power over the investee to affect the amount of its returns",
+      "Power over the investee",
+      "Exposure, or rights, to variable returns from its involvement with the investee"
+    ],
+    "answer": 0,
+    "explanation": "PFRS 10 defines control using three elements:\n1. Power over the investee (existing rights that give the current ability to direct the relevant activities)\n2. Exposure, or rights, to variable returns from involvement with the investee\n3. The ability to use power over the investee to affect the investor's returns\n\nOwning more than half of the investee's assets is not a criterion. Even majority voting rights are only one way of having power; control can exist with less than 50% of the votes.",
+    "difficulty": "easy",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10 (control)"
+  },
+  {
+    "id": "afar-053",
+    "category": "theory",
+    "question": "In the consolidated statement of financial position, non-controlling interest (NCI) is presented:",
+    "options": [
+      "Only in the notes, not on the face of the statement",
+      "Between liabilities and equity as a mezzanine item",
+      "As a liability, because it is owed to outside shareholders",
+      "Within equity, separately from the equity of the owners of the parent"
+    ],
+    "answer": 3,
+    "explanation": "PFRS 10 requires the parent to present non-controlling interests in the consolidated statement of financial position within equity, separately from the equity of the owners of the parent.\n\nProfit or loss and each component of other comprehensive income are also attributed to the owners of the parent and to NCI.",
+    "difficulty": "easy",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10 (presentation of NCI)"
+  },
+  {
+    "id": "afar-054",
+    "category": "problem",
+    "question": "Parent Co. owns 80% of Sub Co., acquired on January 1, 2026. At acquisition, Sub's equipment had a fair value P100,000 higher than its carrying amount, with a remaining life of 5 years. For 2026, Parent's own net income (excluding dividend income from Sub) was P1,000,000 and Sub's net income was P400,000. There were no intercompany transactions. What is the consolidated net income attributable to the owners of the parent for 2026?",
+    "options": [
+      "P1,380,000",
+      "P1,320,000",
+      "P1,304,000",
+      "P1,300,000"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Sub's adjusted net income\nSub's net income: P400,000\nLess: Additional depreciation on fair value adjustment (P100,000 / 5): (P20,000)\nAdjusted net income = P380,000\n\nStep 2: Consolidated net income = P1,000,000 + P380,000 = P1,380,000\n\nStep 3: NCI share = P380,000 x 20% = P76,000\n\nStep 4: Attributable to parent = P1,380,000 - P76,000 = P1,304,000\n(or P1,000,000 + 80% x P380,000 = P1,304,000)",
+    "difficulty": "medium",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10 (consolidation procedures)"
+  },
+  {
+    "id": "afar-055",
+    "category": "problem",
+    "question": "Parent Co. owns 80% of Sub Co. Sub sells merchandise to Parent at a gross profit rate of 25% on sales. Parent's inventory included goods bought from Sub of P200,000 at January 1, 2026 and P300,000 at December 31, 2026. Sub reported net income of P500,000 for 2026. NCI is measured at proportionate share. What is the NCI in 2026 consolidated net income?",
+    "options": [
+      "P105,000",
+      "P100,000",
+      "P95,000",
+      "P85,000"
+    ],
+    "answer": 2,
+    "explanation": "Sales from Sub to Parent are UPSTREAM, so unrealized profits affect Sub's income and therefore NCI.\n\nSub's reported net income: P500,000\nAdd: Realized profit in beginning inventory (P200,000 x 25%): P50,000\nLess: Unrealized profit in ending inventory (P300,000 x 25%): (P75,000)\nSub's adjusted net income = P475,000\n\nNCI share = P475,000 x 20% = P95,000",
+    "difficulty": "hard",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10 (intragroup transactions)"
+  },
+  {
+    "id": "afar-056",
+    "category": "problem",
+    "question": "On January 1, 2026, Parent Co. sold equipment with a carrying amount of P450,000 to its 90%-owned subsidiary for P600,000. The equipment has a remaining useful life of 5 years, no residual value, and is depreciated using the straight-line method. In the December 31, 2026 consolidated financial statements, what are (1) the carrying amount of the equipment and (2) the net unrealized gain that must be eliminated from 2026 consolidated profit?",
+    "options": [
+      "(1) P360,000; (2) P150,000",
+      "(1) P360,000; (2) P120,000",
+      "(1) P480,000; (2) P150,000",
+      "(1) P450,000; (2) P120,000"
+    ],
+    "answer": 1,
+    "explanation": "From the group's view, the equipment has not been sold, so it stays at its original carrying amount less depreciation.\n\n(1) Consolidated carrying amount\nP450,000 - (P450,000 / 5) = P450,000 - P90,000 = P360,000\n(Subsidiary's books: P600,000 - P120,000 = P480,000)\n\n(2) Net unrealized gain eliminated in 2026\nGain on sale: P600,000 - P450,000 = P150,000\nLess: Gain realized through excess depreciation (P150,000 / 5): P30,000\nNet unrealized gain = P120,000\n\nThis is a downstream sale, so the whole adjustment is charged to the parent's share.",
+    "difficulty": "hard",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10 (intragroup transfer of property, plant and equipment)"
+  },
+  {
+    "id": "afar-057",
+    "category": "problem",
+    "question": "Parent Co. owns 80% of Sub Co. At the January 1, 2026 acquisition date, NCI was measured at its fair value of P1,000,000. For 2026, Sub reported net income of P500,000 (no fair value adjustments needed) and declared dividends of P200,000. What is the NCI balance in the December 31, 2026 consolidated statement of financial position?",
+    "options": [
+      "P1,060,000",
+      "P1,140,000",
+      "P1,000,000",
+      "P1,100,000"
+    ],
+    "answer": 0,
+    "explanation": "NCI, January 1, 2026: P1,000,000\nAdd: NCI share of net income (P500,000 x 20%): P100,000\nLess: NCI share of dividends (P200,000 x 20%): (P40,000)\nNCI, December 31, 2026 = P1,060,000",
+    "difficulty": "easy",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10 (non-controlling interest)"
+  },
+  {
+    "id": "afar-058",
+    "category": "problem",
+    "question": "Parent Co. acquired 70% of Sub Co. on January 1, 2026, measuring NCI at fair value. At acquisition, Sub's inventory was undervalued by P50,000 (all sold in 2026) and its building was undervalued by P200,000 (remaining life 10 years). For 2026, Sub reported net income of P600,000, and goodwill was impaired by P40,000. The impairment is allocated to the parent and NCI in proportion to their ownership interests. What is the NCI in 2026 consolidated net income?",
+    "options": [
+      "P159,000",
+      "P147,000",
+      "P165,000",
+      "P180,000"
+    ],
+    "answer": 1,
+    "explanation": "Sub's reported net income: P600,000\nLess: Inventory fair value adjustment realized (sold): (P50,000)\nLess: Additional depreciation on building (P200,000 / 10): (P20,000)\nLess: Goodwill impairment (NCI at fair value, shared by ownership): (P40,000)\nAdjusted net income for NCI purposes = P490,000\n\nNCI share = P490,000 x 30% = P147,000",
+    "difficulty": "hard",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10; PFRS 3; PAS 36 (goodwill impairment and NCI)"
+  },
+  {
+    "id": "afar-059",
+    "category": "theory",
+    "question": "Under PFRS 10, when a parent loses control of a subsidiary but keeps a 25% interest, how is the retained interest measured at the date control is lost?",
+    "options": [
+      "At fair value, with the resulting gain or loss recognized directly in equity",
+      "At its proportionate share of the former subsidiary's carrying amount, with no gain or loss",
+      "At the original cost of the shares acquired",
+      "At fair value, with the resulting gain or loss recognized in profit or loss"
+    ],
+    "answer": 3,
+    "explanation": "When control is lost, the parent:\n- Derecognizes the subsidiary's assets (including goodwill), liabilities and NCI\n- Recognizes the fair value of consideration received\n- Recognizes any investment retained in the former subsidiary at its fair value at the date control is lost\n- Recognizes the resulting gain or loss in profit or loss attributable to the parent\n\nThe retained interest's fair value then becomes its initial carrying amount (e.g., as an associate under PAS 28).",
+    "difficulty": "medium",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10 (loss of control)"
+  },
+  {
+    "id": "afar-060",
+    "category": "theory",
+    "question": "Parent Co. owns 80% of Sub Co. and sells a 10% interest to outside investors, keeping 70% and control. Under PFRS 10, how is the difference between the selling price and the change in NCI accounted for?",
+    "options": [
+      "Recognized as a gain or loss in profit or loss",
+      "Recognized in other comprehensive income and later reclassified",
+      "Adjusted against goodwill",
+      "Recognized directly in equity attributable to the owners of the parent"
+    ],
+    "answer": 3,
+    "explanation": "Changes in a parent's ownership interest that do NOT result in a loss of control are equity transactions (transactions with owners in their capacity as owners).\n\nThe carrying amounts of the controlling interest and NCI are adjusted to reflect the change, and any difference between the amount by which NCI is adjusted and the fair value of the consideration received is recognized directly in equity attributable to the owners of the parent. No gain or loss is recognized and goodwill is not remeasured.",
+    "difficulty": "medium",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10 (changes in ownership without loss of control)"
+  },
+  {
+    "id": "afar-061",
+    "category": "problem",
+    "question": "For 2026, Parent Co. reported sales of P5,000,000 and its subsidiary reported sales of P3,000,000. During the year, Parent sold goods to the subsidiary for P800,000. What amount of sales should appear in the 2026 consolidated statement of profit or loss?",
+    "options": [
+      "P7,600,000",
+      "P6,400,000",
+      "P7,200,000",
+      "P8,000,000"
+    ],
+    "answer": 2,
+    "explanation": "Intragroup sales are eliminated in full, regardless of the ownership percentage or whether the goods have been resold.\n\nCombined sales: P5,000,000 + P3,000,000 = P8,000,000\nLess: Intercompany sales: (P800,000)\nConsolidated sales = P7,200,000",
+    "difficulty": "easy",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10 (elimination of intragroup transactions)"
+  },
+  {
+    "id": "afar-062",
+    "category": "theory",
+    "question": "At the end of each reporting period, under PAS 21, foreign currency MONETARY items (such as receivables and payables) are translated using the:",
+    "options": [
+      "Closing rate",
+      "Historical rate at the transaction date",
+      "Rate expected at the settlement date",
+      "Average rate for the period"
+    ],
+    "answer": 0,
+    "explanation": "PAS 21 requires that at the end of each reporting period:\n- Foreign currency monetary items are translated using the closing rate.\n- Non-monetary items measured at historical cost are translated using the exchange rate at the date of the transaction.\n- Non-monetary items measured at fair value are translated using the rate at the date the fair value was measured.\n\nExchange differences on monetary items are recognized in profit or loss.",
+    "difficulty": "easy",
+    "topic": "Foreign Currency Transactions and Translation (PAS 21)",
+    "reference": "PAS 21"
+  },
+  {
+    "id": "afar-063",
+    "category": "theory",
+    "question": "When translating the financial statements of a foreign operation from its functional currency into the parent's presentation currency (not hyperinflationary), which treatment is correct under PAS 21?",
+    "options": [
+      "Monetary items at the closing rate and non-monetary items at historical rates; differences in profit or loss",
+      "Assets and liabilities at historical rates; income and expenses at the closing rate; differences in retained earnings",
+      "Assets and liabilities at the closing rate; income and expenses at transaction-date rates (or an average rate); resulting differences in other comprehensive income",
+      "All items at the closing rate; resulting differences in profit or loss"
+    ],
+    "answer": 2,
+    "explanation": "Under PAS 21, for a foreign operation whose functional currency is not hyperinflationary:\n- Assets and liabilities are translated at the closing rate at the reporting date.\n- Income and expenses are translated at the exchange rates at the dates of the transactions (an average rate may be used if rates do not fluctuate significantly).\n- All resulting exchange differences are recognized in other comprehensive income (accumulated in a separate component of equity) and reclassified to profit or loss on disposal of the foreign operation.\n\nThe monetary/non-monetary method is used when remeasuring into the functional currency, not when translating into a presentation currency.",
+    "difficulty": "medium",
+    "topic": "Foreign Currency Transactions and Translation (PAS 21)",
+    "reference": "PAS 21 (translation to presentation currency)"
+  },
+  {
+    "id": "afar-064",
+    "category": "theory",
+    "question": "In determining an entity's functional currency under PAS 21, which factor is given primary consideration?",
+    "options": [
+      "The currency in which the entity's shares are listed",
+      "The currency that mainly influences sales prices for goods and services",
+      "The currency in which the parent company reports",
+      "The currency in which the entity keeps its accounting records"
+    ],
+    "answer": 1,
+    "explanation": "Functional currency is the currency of the primary economic environment in which the entity operates. PAS 21 gives primary consideration to:\n- The currency that mainly influences sales prices for goods and services (often the currency in which prices are denominated and settled), and of the country whose competitive forces and regulations mainly determine sales prices\n- The currency that mainly influences labor, material and other costs\n\nThe currency of financing and of retained operating receipts are secondary indicators. The parent's reporting currency or bookkeeping currency does not determine functional currency.",
+    "difficulty": "medium",
+    "topic": "Foreign Currency Transactions and Translation (PAS 21)",
+    "reference": "PAS 21 (functional currency)"
+  },
+  {
+    "id": "afar-065",
+    "category": "problem",
+    "question": "A Philippine parent owns 100% of a foreign subsidiary whose functional currency is FC. The subsidiary's net assets were FC1,000,000 on January 1, 2026, and it earned net income of FC200,000 during 2026 (no dividends). Exchange rates: January 1, 2026, P12.00 = FC1; 2026 average, P12.50 = FC1; December 31, 2026, P13.00 = FC1. What is the translation difference for 2026 recognized in other comprehensive income?",
+    "options": [
+      "P1,200,000 gain",
+      "P1,100,000 gain",
+      "P3,600,000 gain",
+      "P1,000,000 gain"
+    ],
+    "answer": 1,
+    "explanation": "Net assets, January 1 (FC1,000,000 x P12.00): P12,000,000\nAdd: Net income (FC200,000 x P12.50 average): P2,500,000\nExpected net assets: P14,500,000\nNet assets, December 31 at closing rate (FC1,200,000 x P13.00): P15,600,000\nTranslation gain = P15,600,000 - P14,500,000 = P1,100,000\n\nCheck:\nOpening net assets: FC1,000,000 x (P13.00 - P12.00) = P1,000,000\nNet income: FC200,000 x (P13.00 - P12.50) = P100,000\nTotal = P1,100,000 gain, recognized in OCI",
+    "difficulty": "hard",
+    "topic": "Foreign Currency Transactions and Translation (PAS 21)",
+    "reference": "PAS 21 (translation of a foreign operation)"
+  },
+  {
+    "id": "afar-066",
+    "category": "problem",
+    "question": "On October 1, 2026, a Philippine company bought equipment from a US supplier for US$50,000 when the rate was P55.00 = $1, and paid in full on that date. The equipment is carried at cost. On December 31, 2026, the rate is P58.00 = $1. Before depreciation, at what amount is the equipment carried at December 31, 2026?",
+    "options": [
+      "P150,000",
+      "P2,900,000",
+      "P2,750,000",
+      "P2,825,000"
+    ],
+    "answer": 2,
+    "explanation": "Equipment is a NON-MONETARY item measured at historical cost. Under PAS 21, it is translated at the exchange rate at the date of the transaction and is not retranslated at the closing rate.\n\nCarrying amount = US$50,000 x P55.00 = P2,750,000\n\nP2,900,000 wrongly uses the closing rate of P58.00.",
+    "difficulty": "easy",
+    "topic": "Foreign Currency Transactions and Translation (PAS 21)",
+    "reference": "PAS 21 (non-monetary items)"
+  },
+  {
+    "id": "afar-067",
+    "category": "problem",
+    "question": "On November 1, 2026, a Philippine importer paid a US supplier an advance of $10,000, the full price of goods to be delivered later, when the rate was P56.00 = $1. The goods were delivered on December 15, 2026, when the rate was P57.00 = $1. At what amount should the inventory be initially recognized?",
+    "options": [
+      "P565,000",
+      "P580,000",
+      "P560,000",
+      "P570,000"
+    ],
+    "answer": 2,
+    "explanation": "The advance payment is a non-monetary prepayment asset. Under Philippine Interpretation IFRIC 22, the date of the transaction for determining the exchange rate is the date the entity first recognizes the non-monetary asset from the advance payment, i.e., November 1, 2026.\n\nInventory = $10,000 x P56.00 = P560,000\n\nNo exchange difference arises on delivery, because the prepayment is not retranslated.",
+    "difficulty": "medium",
+    "topic": "Foreign Currency Transactions and Translation (PAS 21)",
+    "reference": "PAS 21; Philippine Interpretation IFRIC 22"
+  },
+  {
+    "id": "afar-068",
+    "category": "problem",
+    "question": "A Philippine company had these 2026 foreign currency transactions:\n- November 1: Purchased goods on account for $20,000 (rate P56.00).\n- December 1: Paid $10,000 of the payable (rate P56.50).\n- December 10: Sold goods on account for $15,000 (rate P56.80).\n- December 31: The remaining payable and the receivable are outstanding (rate P57.20).\nWhat is the net foreign exchange gain or loss in 2026 profit or loss?",
+    "options": [
+      "P6,000 loss",
+      "P11,000 loss",
+      "P17,000 loss",
+      "P23,000 loss"
+    ],
+    "answer": 1,
+    "explanation": "Payable (liability; the dollar rose against the peso, so more pesos are owed, causing a loss):\n- Settled portion: $10,000 x (P56.50 - P56.00) = P5,000 loss\n- Outstanding portion: $10,000 x (P57.20 - P56.00) = P12,000 loss\n\nReceivable (asset; the rising rate means more pesos will be collected, causing a gain):\n- $15,000 x (P57.20 - P56.80) = P6,000 gain\n\nNet = P5,000 loss + P12,000 loss - P6,000 gain = P11,000 net loss",
+    "difficulty": "hard",
+    "topic": "Foreign Currency Transactions and Translation (PAS 21)",
+    "reference": "PAS 21 (exchange differences on monetary items)"
+  },
+  {
+    "id": "afar-069",
+    "category": "problem",
+    "question": "On January 1, 2026, Investor Co. paid P2,500,000 for 25% of Associate Co., obtaining significant influence. Associate's net assets had a book value of P8,000,000; its equipment was undervalued by P400,000 (remaining life 4 years), and the rest of the excess is goodwill. For 2026, Associate reported net income of P1,200,000 and paid dividends of P500,000. What is the carrying amount of the investment on December 31, 2026?",
+    "options": [
+      "P2,775,000",
+      "P2,650,000",
+      "P2,550,000",
+      "P2,675,000"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Share in profit, adjusted\nShare in net income: P1,200,000 x 25% = P300,000\nLess: Share in extra depreciation (P400,000 / 4 x 25%): (P25,000)\nAdjusted share = P275,000\n\nStep 2: Share in dividends: P500,000 x 25% = P125,000 (reduces the investment)\n\nStep 3: Carrying amount\nCost P2,500,000 + P275,000 - P125,000 = P2,650,000\n\n(Implied goodwill = P2,500,000 - 25% x P8,400,000 = P400,000; it is included in the carrying amount and not amortized.)",
+    "difficulty": "medium",
+    "topic": "Joint Arrangements (PFRS 11) & Associate Investments",
+    "reference": "PAS 28 (equity method)"
+  },
+  {
+    "id": "afar-070",
+    "category": "problem",
+    "question": "On January 1, 2026, Investor Co. acquired 30% of Associate Co. for P4,000,000 (equal to its share of fair value of net assets). During 2026, Associate sold inventory to Investor for P500,000 at a gross profit of P100,000; 60% of these goods remained in Investor's inventory at year-end. Associate reported 2026 net income of P900,000 and paid dividends of P300,000. What is the carrying amount of the investment on December 31, 2026?",
+    "options": [
+      "P4,120,000",
+      "P4,252,000",
+      "P4,180,000",
+      "P4,162,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Unrealized profit (upstream sale)\nUnsold goods' profit: P100,000 x 60% = P60,000\nInvestor's share eliminated: P60,000 x 30% = P18,000\n\nStep 2: Share in profit\nP900,000 x 30% = P270,000 - P18,000 = P252,000\n\nStep 3: Share in dividends: P300,000 x 30% = P90,000\n\nStep 4: Carrying amount\nP4,000,000 + P252,000 - P90,000 = P4,162,000\n\nUnder PAS 28, gains from upstream and downstream transactions with an associate are eliminated only to the extent of the investor's interest.",
+    "difficulty": "hard",
+    "topic": "Joint Arrangements (PFRS 11) & Associate Investments",
+    "reference": "PAS 28 (equity method; transactions with associates)"
+  },
+  {
+    "id": "afar-071",
+    "category": "problem",
+    "question": "Investor Co. owns 40% of Associate Co. At January 1, 2026, the investment's carrying amount is P300,000, and Investor also holds a P100,000 long-term loan to Associate for which settlement is neither planned nor likely (part of the net investment). Investor has no obligation to fund Associate's losses. Associate reported a net loss of P1,200,000 in 2026 and net income of P500,000 in 2027. How much share in profit should Investor recognize in 2027?",
+    "options": [
+      "P0",
+      "P100,000",
+      "P200,000",
+      "P120,000"
+    ],
+    "answer": 3,
+    "explanation": "2026:\nShare in loss = P1,200,000 x 40% = P480,000\nApplied to investment: P300,000 (reduced to zero)\nApplied to long-term interest (loan): P100,000 (reduced to zero)\nUnrecognized share of loss = P480,000 - P400,000 = P80,000\n\n2027:\nShare in profit = P500,000 x 40% = P200,000\nUnder PAS 28, the investor resumes recognizing profits only after its share of profits equals the share of losses not recognized.\nProfit recognized = P200,000 - P80,000 = P120,000",
+    "difficulty": "hard",
+    "topic": "Joint Arrangements (PFRS 11) & Associate Investments",
+    "reference": "PAS 28 (share of losses exceeding interest)"
+  },
+  {
+    "id": "afar-072",
+    "category": "theory",
+    "question": "Under PAS 28, if an investor holds, directly or indirectly, 20% or more of the voting power of an investee, it is presumed that the investor:",
+    "options": [
+      "Has joint control over the investee",
+      "Has control and must consolidate the investee",
+      "Must measure the investment at fair value through profit or loss",
+      "Has significant influence, unless it can be clearly demonstrated otherwise"
+    ],
+    "answer": 3,
+    "explanation": "PAS 28 presumes significant influence when an entity holds 20% or more of the voting power of the investee, unless it can be clearly demonstrated that this is not the case. Conversely, holding less than 20% is presumed not to give significant influence unless it can be clearly demonstrated.\n\nEvidence of significant influence includes board representation, participation in policy-making, material transactions, interchange of managerial personnel, and provision of essential technical information.",
+    "difficulty": "easy",
+    "topic": "Joint Arrangements (PFRS 11) & Associate Investments",
+    "reference": "PAS 28 (significant influence)"
+  },
+  {
+    "id": "afar-073",
+    "category": "theory",
+    "question": "Under PFRS 11, joint control exists only when:",
+    "options": [
+      "Decisions about the relevant activities require the unanimous consent of the parties sharing control",
+      "Each party owns exactly 50% of the arrangement",
+      "One party has the majority of the voting rights and the others hold veto rights over capital expenditures",
+      "The arrangement is structured through a separate legal entity"
+    ],
+    "answer": 0,
+    "explanation": "PFRS 11 defines joint control as the contractually agreed sharing of control of an arrangement, which exists only when decisions about the relevant activities require the unanimous consent of the parties sharing control.\n\nEqual ownership is not required, and a joint arrangement can exist with or without a separate vehicle. If one party can direct the relevant activities alone, there is no joint control.",
+    "difficulty": "medium",
+    "topic": "Joint Arrangements (PFRS 11) & Associate Investments",
+    "reference": "PFRS 11 (joint control)"
+  },
+  {
+    "id": "afar-074",
+    "category": "problem",
+    "question": "Alpha and Beta operate a toll road under a joint operation, sharing all revenues, expenses, assets and liabilities 60:40. For 2026, the joint operation's revenues were P5,000,000 and its expenses were P3,200,000. Alpha also incurred P100,000 of its own costs related to its interest in the joint operation. What total expense should Alpha recognize in its 2026 financial statements for the joint operation?",
+    "options": [
+      "P3,300,000",
+      "P2,020,000",
+      "P1,920,000",
+      "P1,980,000"
+    ],
+    "answer": 1,
+    "explanation": "In a joint operation, each joint operator recognizes its own expenses plus its share of expenses incurred jointly (PFRS 11).\n\nShare of joint expenses: P3,200,000 x 60% = P1,920,000\nAdd: Alpha's own expenses: P100,000\nTotal expenses = P2,020,000\n\nAlpha also recognizes its share of revenues: P5,000,000 x 60% = P3,000,000.",
+    "difficulty": "medium",
+    "topic": "Joint Arrangements (PFRS 11) & Associate Investments",
+    "reference": "PFRS 11 (joint operations)"
+  },
+  {
+    "id": "afar-075",
+    "category": "theory",
+    "question": "Under PAS 28, which entity may elect to measure its investments in associates and joint ventures at fair value through profit or loss in accordance with PFRS 9, instead of using the equity method?",
+    "options": [
+      "Any entity listed on the Philippine Stock Exchange",
+      "A venture capital organization, mutual fund, unit trust or similar entity",
+      "Any entity whose investment is less than 20% of the investee's assets",
+      "Any entity that does not prepare consolidated financial statements"
+    ],
+    "answer": 1,
+    "explanation": "PAS 28 allows a venture capital organization, or a mutual fund, unit trust and similar entities (including investment-linked insurance funds), to elect to measure investments in associates and joint ventures at fair value through profit or loss under PFRS 9. The election is made separately for each investment at initial recognition.\n\nOther entities generally must apply the equity method unless an exemption applies (e.g., the investment is classified as held for sale under PFRS 5).",
+    "difficulty": "medium",
+    "topic": "Joint Arrangements (PFRS 11) & Associate Investments",
+    "reference": "PAS 28 (exemption from equity method)"
+  },
+  {
+    "id": "afar-076",
+    "category": "theory",
+    "question": "Job-order costing is most appropriate for a company that:",
+    "options": [
+      "Bottles soft drinks on a high-speed production line",
+      "Produces distinct, custom-made products or services for specific customers",
+      "Refines petroleum products through a series of departments",
+      "Mass-produces identical units in a continuous flow"
+    ],
+    "answer": 1,
+    "explanation": "Job-order costing accumulates costs by individual job, so it suits firms whose products or services differ from one another, such as construction contractors, print shops, furniture made to order, law and audit firms.\n\nProcess costing suits continuous mass production of homogeneous units (oil refining, beverages, cement), where costs are accumulated by department and averaged over units.",
+    "difficulty": "easy",
+    "topic": "Cost Accounting (Job-Order, Process, and Activity-Based Costing)",
+    "reference": "Cost Accounting (job-order costing)"
+  },
+  {
+    "id": "afar-077",
+    "category": "problem",
+    "question": "A company applies factory overhead based on direct labor hours. Budgeted overhead is P1,200,000 and budgeted direct labor hours are 80,000. Job 101 used direct materials of P20,000 and direct labor of P30,000 (500 direct labor hours). What is the total cost of Job 101?",
+    "options": [
+      "P57,500",
+      "P50,000",
+      "P27,500",
+      "P37,500"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Predetermined overhead rate\nP1,200,000 / 80,000 DLH = P15 per DLH\n\nStep 2: Overhead applied to Job 101\n500 DLH x P15 = P7,500\n\nStep 3: Total job cost\nDirect materials: P20,000\nDirect labor: P30,000\nApplied overhead: P7,500\nTotal = P57,500",
+    "difficulty": "easy",
+    "topic": "Cost Accounting (Job-Order, Process, and Activity-Based Costing)",
+    "reference": "Cost Accounting (job-order costing)"
+  },
+  {
+    "id": "afar-078",
+    "category": "problem",
+    "question": "A company's predetermined overhead rate is P15 per direct labor hour (budgeted overhead P1,200,000 / 80,000 hours). Actual overhead was P1,250,000 and actual direct labor hours were 82,000. What is the over- or underapplied overhead?",
+    "options": [
+      "P20,000 overapplied",
+      "P20,000 underapplied",
+      "P30,000 overapplied",
+      "P50,000 underapplied"
+    ],
+    "answer": 1,
+    "explanation": "Applied overhead = Actual hours 82,000 x P15 = P1,230,000\nActual overhead = P1,250,000\nUnderapplied overhead = P1,250,000 - P1,230,000 = P20,000\n\nOverhead is underapplied because actual overhead exceeds the amount applied. P50,000 compares actual overhead with budgeted overhead, which is a budget variance, not under/overapplication.",
+    "difficulty": "medium",
+    "topic": "Cost Accounting (Job-Order, Process, and Activity-Based Costing)",
+    "reference": "Cost Accounting (factory overhead)"
+  },
+  {
+    "id": "afar-079",
+    "category": "problem",
+    "question": "A department had 4,000 units in beginning work in process (25% complete as to conversion). During the period, 20,000 units were started, and 6,000 units remained in ending work in process (50% complete as to conversion). Materials are added at the start of the process. What are the equivalent units for conversion costs under the FIFO method?",
+    "options": [
+      "24,000",
+      "21,000",
+      "17,000",
+      "20,000"
+    ],
+    "answer": 3,
+    "explanation": "Units completed = 4,000 + 20,000 - 6,000 = 18,000\nStarted and completed = 18,000 - 4,000 = 14,000\n\nFIFO equivalent units (conversion):\nTo complete beginning WIP: 4,000 x 75% = 3,000\nStarted and completed: 14,000\nEnding WIP: 6,000 x 50% = 3,000\nTotal = 20,000\n\n(Weighted average would be 18,000 + 3,000 = 21,000.)",
+    "difficulty": "medium",
+    "topic": "Cost Accounting (Job-Order, Process, and Activity-Based Costing)",
+    "reference": "Cost Accounting (process costing - FIFO)"
+  },
+  {
+    "id": "afar-080",
+    "category": "problem",
+    "question": "A company uses weighted-average process costing. Beginning work in process: 2,000 units (materials 100%, conversion 40%) with costs of materials P30,000 and conversion P12,000. Started: 8,000 units, with current costs of materials P120,000 and conversion P164,000. Completed and transferred: 7,000 units. Ending work in process: 3,000 units (materials 100%, conversion 60%). What is the cost of ending work in process?",
+    "options": [
+      "P105,000",
+      "P45,000",
+      "P63,000",
+      "P81,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Equivalent units (weighted average)\nMaterials: 7,000 + 3,000 x 100% = 10,000\nConversion: 7,000 + 3,000 x 60% = 8,800\n\nStep 2: Cost per equivalent unit\nMaterials: (P30,000 + P120,000) / 10,000 = P15.00\nConversion: (P12,000 + P164,000) / 8,800 = P20.00\n\nStep 3: Ending WIP\nMaterials: 3,000 x P15 = P45,000\nConversion: 1,800 x P20 = P36,000\nTotal = P81,000\n\nCheck: Transferred out 7,000 x P35 = P245,000; P245,000 + P81,000 = P326,000 total costs.",
+    "difficulty": "hard",
+    "topic": "Cost Accounting (Job-Order, Process, and Activity-Based Costing)",
+    "reference": "Cost Accounting (process costing - weighted average)"
+  },
+  {
+    "id": "afar-081",
+    "category": "problem",
+    "question": "Joint costs of P540,000 produce 10,000 units of Product X and 20,000 units of Product Y. After split-off, X is processed further at a cost of P100,000 and sold at P60 per unit; Y is processed further at a cost of P200,000 and sold at P30 per unit. Using the net realizable value method, how much joint cost is allocated to Product Y?",
+    "options": [
+      "P360,000",
+      "P300,000",
+      "P270,000",
+      "P240,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Net realizable value at split-off\nX: (10,000 x P60) - P100,000 = P500,000\nY: (20,000 x P30) - P200,000 = P400,000\nTotal NRV = P900,000\n\nStep 2: Allocate joint cost\nX: P540,000 x 500/900 = P300,000\nY: P540,000 x 400/900 = P240,000\n\nP360,000 would result from the physical-units method; P270,000 from relative final sales values (P600,000 each).",
+    "difficulty": "medium",
+    "topic": "Cost Accounting (Job-Order, Process, and Activity-Based Costing)",
+    "reference": "Cost Accounting (joint product costing)"
+  },
+  {
+    "id": "afar-082",
+    "category": "theory",
+    "question": "Under the method in which by-products are recognized at the time of production, the net realizable value of the by-product is usually:",
+    "options": [
+      "Reported as other income when the by-product is sold",
+      "Deducted from the joint production costs before they are allocated to the main products",
+      "Added to the joint production costs allocated to the main products",
+      "Allocated a share of the joint costs using the physical-units method"
+    ],
+    "answer": 1,
+    "explanation": "Under the production (asset recognition) method, the by-product is recorded as inventory at its net realizable value when produced, and that amount is deducted from the joint costs. Only the remaining joint costs are allocated to the main products.\n\nUnder the sales (revenue) method, no value is assigned to the by-product until it is sold; its net revenue is then reported as other income or as a reduction of cost of sales.",
+    "difficulty": "medium",
+    "topic": "Cost Accounting (Job-Order, Process, and Activity-Based Costing)",
+    "reference": "Cost Accounting (by-products)"
+  },
+  {
+    "id": "afar-083",
+    "category": "problem",
+    "question": "A company uses activity-based costing with two activity pools: machine setups (P300,000; 150 setups) and machining (P900,000; 30,000 machine hours). Product A required 40 setups and 6,000 machine hours. How much overhead is assigned to Product A?",
+    "options": [
+      "P240,000",
+      "P260,000",
+      "P180,000",
+      "P300,000"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Activity rates\nSetups: P300,000 / 150 = P2,000 per setup\nMachining: P900,000 / 30,000 = P30 per machine hour\n\nStep 2: Overhead assigned to Product A\nSetups: 40 x P2,000 = P80,000\nMachining: 6,000 x P30 = P180,000\nTotal = P260,000\n\nA single plantwide rate on machine hours would assign P1,200,000 x 6,000/30,000 = P240,000.",
+    "difficulty": "medium",
+    "topic": "Cost Accounting (Job-Order, Process, and Activity-Based Costing)",
+    "reference": "Cost Accounting (activity-based costing)"
+  },
+  {
+    "id": "afar-084",
+    "category": "theory",
+    "question": "In the activity-based costing cost hierarchy, which of the following is a BATCH-LEVEL activity?",
+    "options": [
+      "Operating machines for each unit produced",
+      "Setting up machines for a production run",
+      "Providing plant security",
+      "Designing a new product"
+    ],
+    "answer": 1,
+    "explanation": "ABC cost hierarchy:\n- Unit-level: performed for each unit (e.g., machine operation, direct materials)\n- Batch-level: performed for each batch regardless of units in it (e.g., setups, material handling per run, batch inspection)\n- Product-sustaining: support a product line (e.g., product design, engineering changes)\n- Facility-sustaining: sustain the whole plant (e.g., security, plant management, building depreciation)",
+    "difficulty": "easy",
+    "topic": "Cost Accounting (Job-Order, Process, and Activity-Based Costing)",
+    "reference": "Cost Accounting (activity-based costing)"
+  },
+  {
+    "id": "afar-085",
+    "category": "problem",
+    "question": "A company uses weighted-average process costing with no beginning work in process. During the month, 10,000 units were started; 8,500 good units were completed, 1,000 units are in ending work in process (50% complete as to conversion), and 500 units were spoiled. Inspection occurs at the end of the process, and normal spoilage is 3% of good units completed. Materials are added at the start. Costs: materials P100,000; conversion P190,000. What is the cost of goods transferred to finished goods?",
+    "options": [
+      "P247,650",
+      "P270,000",
+      "P262,650",
+      "P255,000"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Equivalent units\nMaterials: 8,500 + 500 + 1,000 = 10,000\nConversion: 8,500 + 500 + (1,000 x 50%) = 9,500\n\nStep 2: Cost per equivalent unit\nMaterials: P100,000 / 10,000 = P10\nConversion: P190,000 / 9,500 = P20\nTotal = P30 per unit\n\nStep 3: Spoilage\nNormal: 8,500 x 3% = 255 units; Abnormal: 500 - 255 = 245 units\n\nStep 4: Cost transferred to finished goods\nGood units: 8,500 x P30 = P255,000\nAdd: Normal spoilage: 255 x P30 = P7,650\nTotal = P262,650\n\nAbnormal spoilage (245 x P30 = P7,350) is a period loss. Ending WIP = (1,000 x P10) + (500 x P20) = P20,000.\nCheck: P262,650 + P7,350 + P20,000 = P290,000.",
+    "difficulty": "hard",
+    "topic": "Cost Accounting (Job-Order, Process, and Activity-Based Costing)",
+    "reference": "Cost Accounting (process costing - spoilage)"
+  },
+  {
+    "id": "afar-086",
+    "category": "problem",
+    "question": "A company purchased 10,000 kg of material at P18.50 per kg and used 9,000 kg in production. The standard price is P18.00 per kg. The price variance is recognized at the time of purchase. What is the materials price variance?",
+    "options": [
+      "P5,000 unfavorable",
+      "P4,500 unfavorable",
+      "P5,000 favorable",
+      "P4,500 favorable"
+    ],
+    "answer": 0,
+    "explanation": "When the price variance is isolated at purchase, it is based on the quantity PURCHASED.\n\nMaterials price variance = Actual quantity purchased x (Actual price - Standard price)\n= 10,000 x (P18.50 - P18.00)\n= P5,000 unfavorable\n\nIt is unfavorable because the actual price exceeds the standard price. P4,500 uses the quantity used.",
+    "difficulty": "easy",
+    "topic": "Standard Costing & Variance Analysis",
+    "reference": "Standard Costing (materials variances)"
+  },
+  {
+    "id": "afar-087",
+    "category": "problem",
+    "question": "Workers took 2,100 actual hours at an actual rate of P205 per hour. The standard is P200 per hour, and the standard hours allowed for actual output are 2,000. What is the labor efficiency (usage) variance?",
+    "options": [
+      "P10,500 unfavorable",
+      "P20,500 unfavorable",
+      "P20,000 unfavorable",
+      "P30,500 unfavorable"
+    ],
+    "answer": 2,
+    "explanation": "Labor efficiency variance = (Actual hours - Standard hours allowed) x Standard rate\n= (2,100 - 2,000) x P200\n= P20,000 unfavorable\n\nLabor rate variance = 2,100 x (P205 - P200) = P10,500 unfavorable\nTotal labor variance = P30,500 unfavorable\n\nThe efficiency variance uses the STANDARD rate, not the actual rate.",
+    "difficulty": "medium",
+    "topic": "Standard Costing & Variance Analysis",
+    "reference": "Standard Costing (labor variances)"
+  },
+  {
+    "id": "afar-088",
+    "category": "problem",
+    "question": "Overhead is applied on direct labor hours. Budgeted fixed overhead is P600,000 at normal capacity of 20,000 hours; the variable overhead rate is P20 per hour. Actual overhead was P1,000,000, actual hours were 19,500, and standard hours allowed for actual output were 19,000. Using two-way analysis, what is the controllable (budget) variance?",
+    "options": [
+      "P10,000 unfavorable",
+      "P30,000 unfavorable",
+      "P20,000 unfavorable",
+      "P50,000 unfavorable"
+    ],
+    "answer": 2,
+    "explanation": "Fixed overhead rate = P600,000 / 20,000 = P30; standard overhead rate = P20 + P30 = P50 per hour.\n\nBudget allowed on standard hours = P600,000 + (19,000 x P20) = P980,000\nApplied overhead = 19,000 x P50 = P950,000\n\nControllable variance = Actual P1,000,000 - Budget allowed P980,000 = P20,000 unfavorable\nVolume variance = P980,000 - P950,000 = P30,000 unfavorable\nTotal overhead variance = P50,000 unfavorable\n\n(Three-way: spending variance = P1,000,000 - [P600,000 + 19,500 x P20] = P10,000 U; efficiency variance = 500 x P20 = P10,000 U; together they equal the P20,000 controllable variance.)",
+    "difficulty": "hard",
+    "topic": "Standard Costing & Variance Analysis",
+    "reference": "Standard Costing (overhead variance analysis)"
+  },
+  {
+    "id": "afar-089",
+    "category": "problem",
+    "question": "A product uses two materials in a standard mix of 60% Material A (standard price P10 per kg) and 40% Material B (standard price P20 per kg). In June, the company used 700 kg of A and 300 kg of B. What is the materials mix variance?",
+    "options": [
+      "P1,000 favorable",
+      "P3,000 unfavorable",
+      "P2,000 favorable",
+      "P1,000 unfavorable"
+    ],
+    "answer": 0,
+    "explanation": "Total actual input = 700 + 300 = 1,000 kg\nActual input at standard mix: A = 600 kg; B = 400 kg\n\nMix variance = (Actual quantity - Actual total at standard mix) x Standard price\nA: (700 - 600) x P10 = P1,000 unfavorable\nB: (300 - 400) x P20 = P2,000 favorable\nNet mix variance = P1,000 favorable\n\nThe variance is favorable because a larger share of the cheaper Material A was used.",
+    "difficulty": "hard",
+    "topic": "Standard Costing & Variance Analysis",
+    "reference": "Standard Costing (mix and yield variances)"
+  },
+  {
+    "id": "afar-090",
+    "category": "theory",
+    "question": "Which manager is usually held responsible for an unfavorable materials price variance?",
+    "options": [
+      "Purchasing manager",
+      "Sales manager",
+      "Production manager",
+      "Personnel manager"
+    ],
+    "answer": 0,
+    "explanation": "The materials price variance arises from paying more or less than the standard price, which is normally controlled by the purchasing department (supplier choice, order size, freight, discounts).\n\nThe materials quantity (usage) variance is normally the responsibility of the production manager, although purchasing may be responsible if it bought lower-quality materials that caused excess usage.",
+    "difficulty": "easy",
+    "topic": "Standard Costing & Variance Analysis",
+    "reference": "Standard Costing (responsibility for variances)"
+  },
+  {
+    "id": "afar-091",
+    "category": "theory",
+    "question": "Which statement about the fixed overhead volume variance is correct?",
+    "options": [
+      "It arises when actual fixed overhead differs from budgeted fixed overhead",
+      "It measures how efficiently fixed overhead resources were spent",
+      "It arises when standard hours allowed for actual output differ from the denominator (normal capacity) hours, and does not measure spending control",
+      "It is always unfavorable when actual hours exceed standard hours"
+    ],
+    "answer": 2,
+    "explanation": "Fixed overhead volume variance = Budgeted fixed overhead - Fixed overhead applied (standard hours allowed x fixed rate)\n= (Denominator hours - Standard hours allowed) x Fixed overhead rate\n\nIt reflects under- or over-use of capacity, not spending. The difference between actual and budgeted fixed overhead is the fixed overhead budget (spending) variance. Actual hours do not enter the volume variance at all.",
+    "difficulty": "medium",
+    "topic": "Standard Costing & Variance Analysis",
+    "reference": "Standard Costing (fixed overhead variances)"
+  },
+  {
+    "id": "afar-092",
+    "category": "problem",
+    "question": "The labor efficiency variance for the month was P6,000 favorable. The standard labor rate is P120 per hour, and the standard hours allowed for actual production were 3,000. How many actual hours were worked?",
+    "options": [
+      "2,500",
+      "2,950",
+      "3,050",
+      "3,000"
+    ],
+    "answer": 1,
+    "explanation": "Labor efficiency variance = (Actual hours - Standard hours) x Standard rate\n\nA favorable variance means actual hours were less than standard hours.\nP6,000 / P120 = 50 hours fewer than standard\nActual hours = 3,000 - 50 = 2,950\n\n3,050 would result from treating the variance as unfavorable.",
+    "difficulty": "medium",
+    "topic": "Standard Costing & Variance Analysis",
+    "reference": "Standard Costing (labor variances)"
+  },
+  {
+    "id": "afar-093",
+    "category": "theory",
+    "question": "At year-end, a company's standard cost variances are not material in amount. How are they usually disposed of?",
+    "options": [
+      "Prorated among work in process, finished goods and cost of goods sold",
+      "Closed directly to retained earnings",
+      "Closed to cost of goods sold for the period",
+      "Carried forward as a deferred charge or credit to the next year"
+    ],
+    "answer": 2,
+    "explanation": "When variances are immaterial, they are closed to cost of goods sold for the period (they are treated as period adjustments).\n\nWhen variances are material, they are prorated among work in process, finished goods and cost of goods sold, so that inventories approximate actual cost as required by PAS 2. Abnormal amounts, such as abnormal waste, are expensed.",
+    "difficulty": "medium",
+    "topic": "Standard Costing & Variance Analysis",
+    "reference": "Standard Costing (disposition of variances); PAS 2"
+  },
+  {
+    "id": "afar-094",
+    "category": "theory",
+    "question": "Under the Government Accounting Manual (GAM) for National Government Agencies, which basis of accounting is used?",
+    "options": [
+      "Tax basis",
+      "Modified cash basis",
+      "Accrual basis",
+      "Cash basis"
+    ],
+    "answer": 2,
+    "explanation": "The GAM for NGAs, issued by COA under COA Circular No. 2015-007 and effective January 1, 2016, prescribes the accrual basis of accounting in accordance with the Philippine Public Sector Accounting Standards (PPSAS).\n\nUnder the accrual basis, transactions are recognized when they occur, not only when cash is received or paid. The budget, however, is still prepared and monitored on its own (obligation) basis.",
+    "difficulty": "easy",
+    "topic": "Nonprofit Organizations & Government Accounting",
+    "reference": "GAM for NGAs (COA Circular No. 2015-007); PPSAS"
+  },
+  {
+    "id": "afar-095",
+    "category": "theory",
+    "question": "Under the current GAM for National Government Agencies, how are the receipt of allotments and the incurrence of obligations recorded?",
+    "options": [
+      "In budget registries (e.g., Registry of Allotments, Obligations and Disbursements), not through journal entries in the books of accounts",
+      "By journal entries debiting Appropriations and crediting Allotments",
+      "By journal entries debiting Allotments and crediting Obligations",
+      "Only in the notes to the financial statements at year-end"
+    ],
+    "answer": 0,
+    "explanation": "The GAM separates budgetary accounting from financial accounting. Budgetary accounts are no longer journalized in the books. Appropriations, allotments, obligations and disbursements are recorded and monitored in registries, such as the Registry of Appropriations and Allotments (RAPAL) and the Registry of Allotments, Obligations and Disbursements (RAOD), which feed the budget reports (e.g., SAAODB).\n\nJournal entries are made for actual transactions such as receipt of NCA, incurrence of liabilities and payments.",
+    "difficulty": "medium",
+    "topic": "Nonprofit Organizations & Government Accounting",
+    "reference": "GAM for NGAs (budgetary accounts and registries)"
+  },
+  {
+    "id": "afar-096",
+    "category": "problem",
+    "question": "During 2026, a national government agency received allotments of P10,000,000, incurred obligations of P8,700,000, and made disbursements of P8,000,000 against those obligations. What is the balance of unpaid obligations at year-end?",
+    "options": [
+      "P1,300,000",
+      "P700,000",
+      "P2,000,000",
+      "P1,000,000"
+    ],
+    "answer": 1,
+    "explanation": "Unpaid obligations = Obligations incurred - Disbursements\n= P8,700,000 - P8,000,000 = P700,000\n\nUnobligated allotment = Allotments - Obligations = P10,000,000 - P8,700,000 = P1,300,000\n\nP2,000,000 is allotments less disbursements, which mixes the two balances.",
+    "difficulty": "easy",
+    "topic": "Nonprofit Organizations & Government Accounting",
+    "reference": "GAM for NGAs (budget registries)"
+  },
+  {
+    "id": "afar-097",
+    "category": "theory",
+    "question": "The Philippine Public Sector Accounting Standards (PPSAS) adopted by the Commission on Audit are based on:",
+    "options": [
+      "US Governmental Accounting Standards Board (GASB) statements",
+      "The New Government Accounting System (NGAS) manual",
+      "Philippine Financial Reporting Standards (PFRS) issued by the FRSC",
+      "International Public Sector Accounting Standards (IPSAS) issued by the IPSASB"
+    ],
+    "answer": 3,
+    "explanation": "COA adopted the PPSAS, which are based on the International Public Sector Accounting Standards (IPSAS) issued by the International Public Sector Accounting Standards Board (IPSASB), for use by public sector entities.\n\nPFRS (based on IFRS) applies to private entities and government business enterprises. The NGAS was the earlier government accounting system replaced by the GAM.",
+    "difficulty": "easy",
+    "topic": "Nonprofit Organizations & Government Accounting",
+    "reference": "PPSAS; COA Resolutions on PPSAS adoption"
+  },
+  {
+    "id": "afar-098",
+    "category": "problem",
+    "question": "A national government agency acquired office equipment for P1,200,000. Following the GAM, it uses the straight-line method with a residual value of 5% of cost, and the equipment has an estimated useful life of 5 years. What is the annual depreciation?",
+    "options": [
+      "P240,000",
+      "P228,000",
+      "P190,000",
+      "P216,000"
+    ],
+    "answer": 1,
+    "explanation": "Under the GAM, property, plant and equipment is depreciated using the straight-line method, with a residual value of at least 5% of cost; this agency uses exactly 5%.\n\nResidual value = P1,200,000 x 5% = P60,000\nDepreciable amount = P1,200,000 - P60,000 = P1,140,000\nAnnual depreciation = P1,140,000 / 5 = P228,000\n\nP240,000 ignores the residual value; P216,000 uses a 10% residual value.",
+    "difficulty": "medium",
+    "topic": "Nonprofit Organizations & Government Accounting",
+    "reference": "GAM for NGAs (property, plant and equipment)"
+  },
+  {
+    "id": "afar-099",
+    "category": "problem",
+    "question": "For 2026, a national government agency had appropriations of P50,000,000, allotments received of P45,000,000, obligations incurred of P41,000,000, NCA received of P38,000,000, and disbursements (all through MDS checks) of P36,000,000. Which combination correctly states the year-end unobligated allotment, the unpaid obligations, and the entry for the unused NCA that lapses at year-end?",
+    "options": [
+      "Unobligated allotment P9,000,000; unpaid obligations P5,000,000; no entry, because unused NCA carries over to the next year",
+      "Unobligated allotment P5,000,000; unpaid obligations P4,000,000; debit Subsidy from National Government and credit Cash-MDS, Regular, P2,000,000",
+      "Unobligated allotment P4,000,000; unpaid obligations P5,000,000; debit Cash-MDS, Regular and credit Subsidy from National Government, P2,000,000",
+      "Unobligated allotment P4,000,000; unpaid obligations P5,000,000; debit Subsidy from National Government and credit Cash-MDS, Regular, P2,000,000"
+    ],
+    "answer": 3,
+    "explanation": "Budget balances (from the registries):\nUnreleased appropriations = P50,000,000 - P45,000,000 = P5,000,000\nUnobligated allotment = P45,000,000 - P41,000,000 = P4,000,000\nUnpaid obligations = P41,000,000 - P36,000,000 = P5,000,000\n\nUnused NCA:\nNCA received P38,000,000 - Disbursements P36,000,000 = P2,000,000\nUnused NCA lapses at year-end and is reverted, reversing the subsidy originally recorded on receipt:\nDebit Subsidy from National Government P2,000,000\nCredit Cash-Modified Disbursement System (MDS), Regular P2,000,000",
+    "difficulty": "hard",
+    "topic": "Nonprofit Organizations & Government Accounting",
+    "reference": "GAM for NGAs (NCA and budget balances)"
+  },
+  {
+    "id": "afar-100",
+    "category": "theory",
+    "question": "Under PPSAS 24, a public sector entity that makes its approved budget publicly available is required to:",
+    "options": [
+      "Present a comparison of budget and actual amounts, either as a separate statement or as additional budget columns in its financial statements",
+      "Present the budget only in the annual report of the Department of Budget and Management",
+      "Disclose only the final budget, without actual amounts",
+      "Prepare its financial statements on the budget basis instead of the accrual basis"
+    ],
+    "answer": 0,
+    "explanation": "PPSAS 24 (Presentation of Budget Information in Financial Statements) requires an entity that makes its approved budget publicly available to present a comparison of budget amounts and actual amounts on a comparable basis, either as a separate financial statement (in the GAM, the Statement of Comparison of Budget and Actual Amounts) or as additional budget columns.\n\nIt also requires explanations of material differences between budget and actual amounts.",
+    "difficulty": "medium",
+    "topic": "Nonprofit Organizations & Government Accounting",
+    "reference": "PPSAS 24; GAM for NGAs"
   }
 ]
