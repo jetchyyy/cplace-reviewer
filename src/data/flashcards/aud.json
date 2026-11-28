@@ -2,16 +2,281 @@
   {
     "id": "fc-005",
     "subjectCode": "AUD",
-    "question": "Define the Audit Risk Model equation and its components.",
-    "answer": "AR = IR * CR * DR.\nAR (Audit Risk): Risk of inappropriate opinion.\nIR (Inherent Risk): Susceptibility to material misstatement assuming no internal controls.\nCR (Control Risk): Risk that controls fail to prevent/detect misstatements.\nDR (Detection Risk): Risk that auditor procedures fail to detect misstatements.",
-    "topic": "Audit Planning"
+    "question": "State the Audit Risk Model equation and define its four components.",
+    "answer": "AR = IR × CR × DR. Audit Risk (AR) is giving an inappropriate opinion; Inherent Risk (IR) is misstatement susceptibility before controls; Control Risk (CR) is control failure; Detection Risk (DR) is auditor procedures failing to detect misstatement.",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
   },
   {
     "id": "fc-006",
     "subjectCode": "AUD",
-    "question": "Under PSA 505, when can an auditor use negative confirmation requests?",
-    "options": null,
-    "answer": "Only when: (1) RMM is low, (2) population contains large number of small homogeneous balances, (3) expected error rate is low, and (4) auditor expects respondents will not disregard requests.",
-    "topic": "Audit Evidence"
+    "question": "Under PSA 505.15, when may an auditor use negative confirmations as the sole substantive procedure?",
+    "answer": "Only when ALL four hold: (1) RMM is low AND sufficient appropriate evidence on operating effectiveness of relevant controls is obtained, (2) many small homogeneous balances, (3) very low expected exception rate, and (4) no reason to expect disregard.",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "fc-aud-003",
+    "subjectCode": "AUD",
+    "question": "What are the five elements of an assurance engagement under the Philippine Framework?",
+    "answer": "(1) Three-party relationship (practitioner, responsible party, intended users), (2) appropriate underlying subject matter, (3) suitable criteria, (4) sufficient appropriate evidence, and (5) a written assurance report.",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "fc-aud-004",
+    "subjectCode": "AUD",
+    "question": "How do reasonable assurance and limited assurance conclusions differ?",
+    "answer": "Reasonable assurance reduces engagement risk to an acceptably low level and expresses a positive conclusion (\"In our opinion...\"). Limited assurance uses less extensive procedures and expresses a negative conclusion (\"Nothing has come to our attention...\").",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "fc-aud-005",
+    "subjectCode": "AUD",
+    "question": "Under PSA 200, what are the three sources of inherent limitations of an audit?",
+    "answer": "(1) The nature of financial reporting (judgment and estimates), (2) the nature of audit procedures (incomplete info, concealed fraud, no legal search power), and (3) timeliness of reporting and cost-benefit balance.",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "fc-aud-006",
+    "subjectCode": "AUD",
+    "question": "List the eight components of a firm's System of Quality Management under PSQM 1.",
+    "answer": "(1) Firm's risk assessment process, (2) governance and leadership, (3) relevant ethical requirements, (4) acceptance and continuance, (5) engagement performance, (6) resources, (7) information and communication, and (8) monitoring and remediation process.",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "fc-aud-007",
+    "subjectCode": "AUD",
+    "question": "Under PSQM 2, what is the cooling-off period before a former engagement partner can act as EQR?",
+    "answer": "At least two years (or longer if required by relevant ethical requirements, law, or regulation) before serving as Engagement Quality Reviewer for the same engagement.",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "fc-aud-008",
+    "subjectCode": "AUD",
+    "question": "Under the 2024 Code of Ethics (Sec. 600), what is the self-review rule for non-assurance services to PIEs?",
+    "answer": "A firm or network firm is strictly prohibited from providing any non-assurance service to a Public Interest Entity audit client if it might create a self-review threat, regardless of materiality.",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "fc-aud-009",
+    "subjectCode": "AUD",
+    "question": "What are the key audit partner rotation limits for a PIE audit client under the Code of Ethics?",
+    "answer": "Maximum time-on is 7 cumulative years. Cooling-off periods: 5 consecutive years for engagement partner, 3 consecutive years for engagement quality reviewer, and 2 consecutive years for other key audit partners.",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "fc-aud-010",
+    "subjectCode": "AUD",
+    "question": "What are the two preconditions for an audit under PSA 210?",
+    "answer": "(1) An acceptable financial reporting framework, and (2) management's acknowledgment of responsibility for preparing the financial statements, maintaining necessary internal control, and granting the auditor full access to information and personnel.",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "fc-aud-011",
+    "subjectCode": "AUD",
+    "question": "Under PSA 315 (Revised 2019), how is a \"significant risk\" defined?",
+    "answer": "An identified risk of material misstatement whose inherent risk assessment is close to the upper end of the spectrum of inherent risk, or a risk required to be treated as significant by another PSA (e.g., management override under PSA 240).",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "fc-aud-012",
+    "subjectCode": "AUD",
+    "question": "Name the five components of an entity's system of internal control under PSA 315 (Revised 2019).",
+    "answer": "(1) Control environment, (2) entity's risk assessment process, (3) process to monitor the system of internal control, (4) information system and communication, and (5) control activities.",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "fc-aud-013",
+    "subjectCode": "AUD",
+    "question": "Under PSA 330, how often must unchanged controls relied upon by the auditor be tested?",
+    "answer": "At least once in every third audit (testing some controls each audit), EXCEPT controls mitigating a significant risk, which must be tested in the current period if the auditor plans to rely on them.",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "fc-aud-014",
+    "subjectCode": "AUD",
+    "question": "What are the three incompatible functions that proper segregation of duties separates?",
+    "answer": "(1) Authorization of transactions, (2) recording (accounting) of transactions, and (3) custody of related assets. Combining custody with recording enables concealment of theft (e.g., lapping).",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "fc-aud-015",
+    "subjectCode": "AUD",
+    "question": "Distinguish general IT controls from information processing controls under PSA 315 (Revised 2019).",
+    "answer": "General IT controls govern the overall IT environment (access security, program change management, operations). Information processing controls (formerly application controls) govern specific transaction processing (check digits, edit checks, batch totals).",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "fc-aud-016",
+    "subjectCode": "AUD",
+    "question": "Contrast the Test Data approach, Integrated Test Facility (ITF), and Parallel Simulation.",
+    "answer": "Test Data runs auditor dummy data through client programs offline. ITF runs dummy data into a fictitious entity in LIVE production (must purge). Parallel Simulation runs client ACTUAL data through the auditor's own program.",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "fc-aud-017",
+    "subjectCode": "AUD",
+    "question": "What is a hash total, and what type of error does it detect?",
+    "answer": "A hash total is a meaningless sum of non-financial numeric fields (such as customer or invoice numbers) in a batch. It detects transcription, transposition, or omission errors in key identifiers during data entry or transmission.",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "fc-aud-018",
+    "subjectCode": "AUD",
+    "question": "Under PSA 230, what is the ordinary time limit to assemble the final audit file?",
+    "answer": "Ordinarily not more than 60 days after the date of the auditor's report. Only administrative changes are allowed during assembly, and minimum retention is ordinarily at least 5 years.",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "fc-aud-019",
+    "subjectCode": "AUD",
+    "question": "Which sampling risks affect audit EFFECTIVENESS vs. audit EFFICIENCY under PSA 530?",
+    "answer": "Effectiveness (wrong opinion): risk of incorrect acceptance (tests of details) and risk of assessing control risk too low (tests of controls). Efficiency (extra work): risk of incorrect rejection and assessing control risk too high.",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "fc-aud-020",
+    "subjectCode": "AUD",
+    "question": "What is check kiting, and what audit procedure best detects it?",
+    "answer": "Kiting conceals a cash shortage by transferring funds between banks near year-end so the same cash is counted in both accounts. A bank transfer schedule comparing book and bank dates around year-end best detects it.",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "fc-aud-021",
+    "subjectCode": "AUD",
+    "question": "How are unreleased checks and customer postdated checks adjusted at year-end?",
+    "answer": "Unreleased checks (written but not mailed by Dec 31): Dr Cash / Cr Accounts Payable. Customer postdated checks included in cash: Dr Accounts Receivable / Cr Cash.",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "fc-aud-022",
+    "subjectCode": "AUD",
+    "question": "Which primary assertions are tested by tracing shipping documents to the sales journal vs. vouching?",
+    "answer": "Tracing forward from shipping documents to the sales journal tests COMPLETENESS (all shipments recorded). Vouching backward from the sales journal to shipping documents tests OCCURRENCE (recorded sales actually happened).",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "fc-aud-023",
+    "subjectCode": "AUD",
+    "question": "Why does positive confirmation of accounts receivable provide strong evidence of existence but limited evidence of valuation?",
+    "answer": "A customer's confirmation directly verifies the debt exists and is owed, but a customer may confirm a balance they are financially unable to pay. Collectibility (valuation) requires aging analysis and subsequent cash collection review.",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "fc-aud-024",
+    "subjectCode": "AUD",
+    "question": "Who owns goods in transit at year-end under FOB Shipping Point vs. FOB Destination?",
+    "answer": "FOB Shipping Point: title passes to the BUYER upon shipment (buyer includes in inventory). FOB Destination: title stays with the SELLER until arrival at the buyer's premises (seller includes in inventory).",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "fc-aud-025",
+    "subjectCode": "AUD",
+    "question": "Under PAS 2.32, when should raw materials NOT be written down below cost even if replacement cost falls?",
+    "answer": "When the finished goods in which the raw materials will be incorporated are expected to be sold at or above cost. Write-down applies only if a decline in material price indicates finished-goods cost will exceed NRV.",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "fc-aud-026",
+    "subjectCode": "AUD",
+    "question": "Why do auditors analyze the Repairs and Maintenance Expense account when auditing PPE?",
+    "answer": "To detect capitalizable expenditures (major betterments or life-extending overhauls) that were improperly expensed, testing the COMPLETENESS assertion (understatement) of Property, Plant, and Equipment.",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "fc-aud-027",
+    "subjectCode": "AUD",
+    "question": "How are proceeds from selling samples during PPE testing and legal defense costs of patents treated?",
+    "answer": "Under amended PAS 16, proceeds from testing samples are recognized in profit or loss (not deducted from PPE cost). Under PAS 38, legal costs to successfully defend a patent are expensed as incurred.",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "fc-aud-028",
+    "subjectCode": "AUD",
+    "question": "What is the primary audit procedure to search for unrecorded liabilities at year-end?",
+    "answer": "Examine cash disbursements made after year-end and inspect unpaid vendor invoices and unmatched receiving reports near year-end to identify obligations for goods or services received on or before the reporting date.",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "fc-aud-029",
+    "subjectCode": "AUD",
+    "question": "Under PAS 1, how is a long-term loan classified if a covenant is breached at year-end and the waiver arrives in January?",
+    "answer": "As a CURRENT liability. Because the breach existed at the reporting date and the lender's waiver was obtained after year-end, the entity did not have the right to defer settlement at the reporting date.",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "fc-aud-030",
+    "subjectCode": "AUD",
+    "question": "How are direct share issue costs and treasury share reissuance deficiencies accounted for under PAS 32?",
+    "answer": "Direct share issue costs are deducted from Share Premium (not expensed). A treasury share reissuance below cost debits Share Premium—Treasury first, then Retained Earnings (never Share Premium—Ordinary).",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "fc-aud-031",
+    "subjectCode": "AUD",
+    "question": "What are the three approaches to testing accounting estimates under PSA 540 (Revised)?",
+    "answer": "(1) Obtaining evidence from events occurring up to the auditor's report date, (2) testing how management made the estimate (methods, assumptions, data), and (3) developing an auditor's point estimate or range.",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "fc-aud-032",
+    "subjectCode": "AUD",
+    "question": "What major reporting change does PSA 570 (Revised 2024) introduce for going concern?",
+    "answer": "Effective for periods beginning on/after Dec 15, 2026, every auditor's report must include a dedicated \"Going Concern\" section with explicit conclusions on the going concern basis and material uncertainty; management's assessment covers >=12 months from FS approval.",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "fc-aud-033",
+    "subjectCode": "AUD",
+    "question": "How did PSA 600 (Revised) change component scoping in group audits?",
+    "answer": "It eliminated \"significant\" vs. \"non-significant\" component categories, adopting a top-down, risk-based approach based on where risks of material misstatement and aggregation risk reside, and broadened \"component\" to include functions and shared service centers.",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "fc-aud-034",
+    "subjectCode": "AUD",
+    "question": "Summarize the four modified opinion outcomes under PSA 705 (Revised).",
+    "answer": "Material misstatement: Qualified (not pervasive) or Adverse (pervasive). Scope limitation (unable to obtain sufficient appropriate evidence): Qualified (not pervasive) or Disclaimer (pervasive).",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "fc-aud-035",
+    "subjectCode": "AUD",
+    "question": "For which entities are Key Audit Matters (KAMs) mandatory under PSA 701 (as amended eff. Dec 15, 2026)?",
+    "answer": "Mandatory for audits of complete sets of general purpose financial statements of publicly traded entities (formerly listed entities), or when required by law/regulation. KAMs are prohibited when disclaiming an opinion unless required by law.",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "fc-aud-036",
+    "subjectCode": "AUD",
+    "question": "How do corresponding figures and comparative financial statements differ in the auditor's opinion under PSA 710?",
+    "answer": "For corresponding figures, the opinion refers only to the current period (with limited exceptions). For comparative financial statements, the opinion explicitly refers to each period for which financial statements are presented.",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "fc-aud-037",
+    "subjectCode": "AUD",
+    "question": "Distinguish PSRE 2400 (Revised) from PSRE 2410.",
+    "answer": "Both govern limited-assurance review engagements (inquiry and analytical procedures). PSRE 2400 (Revised) applies when the practitioner is NOT the entity's auditor; PSRE 2410 applies when the entity's independent auditor reviews interim financial information.",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "fc-aud-038",
+    "subjectCode": "AUD",
+    "question": "Compare PSRS 4400 (Revised) Agreed-Upon Procedures with PSRS 4410 (Revised) Compilation engagements.",
+    "answer": "Both are related services providing NO assurance. PSRS 4400 reports only factual findings from agreed procedures (independence not required unless specified). PSRS 4410 assists management in preparing financial information without verifying records.",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "fc-aud-039",
+    "subjectCode": "AUD",
+    "question": "What special report elements are required under PSA 800 (Revised) and PSA 810 (Revised)?",
+    "answer": "PSA 800 (special purpose framework) requires an Emphasis of Matter paragraph alerting users that the statements may not be suitable for another purpose. PSA 810 (summary FS) requires the auditor to have audited the complete FS.",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "fc-aud-040",
+    "subjectCode": "AUD",
+    "question": "What are the core characteristics of PSSA 5000 (BOA Res. 44, s. 2025)?",
+    "answer": "PSSA 5000 (Philippine adoption of ISSA 5000) is a standalone, framework-neutral, profession-agnostic standard for sustainability assurance engagements covering both limited assurance (negative conclusion) and reasonable assurance (positive conclusion).",
+    "topic": "Other Assurance, Attestation, and Related Services"
   }
 ]
