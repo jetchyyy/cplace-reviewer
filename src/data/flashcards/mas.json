@@ -38,14 +38,14 @@
     "id": "fc-mas-006",
     "subjectCode": "MAS",
     "question": "In linear cost regression Y = a + bX, what do a, b, and R-squared represent, and how do Absorption and Variable income differ?",
-    "answer": "a is fixed cost, b is variable cost per activity unit, and R-squared (0 to 1) is cost variation explained by X. Absorption income exceeds variable income when production > sales by (Change in Inventory x FMOH/unit).",
+    "answer": "a is fixed cost, b is variable cost per unit of activity, R-squared is the proportion of cost variation explained by X. Absorption income is higher when production > sales, lower when sales > production, by change in inventory x fixed OH per unit.",
     "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
   },
   {
     "id": "fc-mas-007",
     "subjectCode": "MAS",
     "question": "Give the formulas for Target After-Tax Profit Units and Multi-Product Breakeven.",
-    "answer": "Target Units = [Fixed Costs + After-Tax Profit / (1 - t)] / CM per unit. Multi-product breakeven divides Fixed Costs by weighted-average package CM (or weighted-average CM ratio for peso sales) assuming a constant sales mix.",
+    "answer": "Target units = [Fixed costs + After-tax profit / (1 - t)] / CM per unit. Multi-product: divide fixed costs by weighted-average CM per unit (total units) or by package CM (packages); for pesos use the weighted-average CM ratio.",
     "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
   },
   {
@@ -157,7 +157,7 @@
     "id": "fc-mas-023",
     "subjectCode": "MAS",
     "question": "State the PERT Expected Time formula, Critical Path definition, and Learning Curve rule.",
-    "answer": "PERT t_e = (t_o + 4t_m + t_p) / 6. The Critical Path is the longest path through a project network (zero slack). Under a learning curve, cumulative average time per unit drops by a fixed percentage whenever output doubles.",
+    "answer": "PERT t_e = (t_o + 4t_m + t_p) / 6. The Critical Path is the longest path through a project network (zero slack). Under a cumulative average-time learning curve, the cumulative average time per unit falls to the learning rate (e.g. 80%) each time cumulative output doubles.",
     "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
   },
   {
@@ -192,7 +192,7 @@
     "id": "fc-mas-028",
     "subjectCode": "MAS",
     "question": "State the Economic Order Quantity (EOQ), Reorder Point (ROP), and Safety Stock formulas.",
-    "answer": "EOQ = sqrt(2DO / C), where D = annual demand, O = ordering cost, C = annual carrying cost per unit. At EOQ, ordering cost equals carrying cost. ROP = (Normal Daily Usage x Lead Time) + Safety Stock.",
+    "answer": "EOQ = sqrt(2DO / C), where D = annual demand, O = ordering cost, C = annual carrying cost per unit. At EOQ, ordering cost equals carrying cost. ROP = (Normal Daily Usage x Lead Time) + Safety Stock. Safety stock = (Max daily usage x Max lead time) - (Normal daily usage x Normal lead time).",
     "topic": "Working Capital Management & Short-Term Financing"
   },
   {

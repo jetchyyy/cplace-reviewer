@@ -42,7 +42,7 @@
       "Rate Variance: P1,600 Unfavorable; Efficiency Variance: P3,000 Unfavorable"
     ],
     "answer": 3,
-    "explanation": "Variance Calculations:\n\n1. **Labor Rate Variance** = Actual Hours * (Standard Rate - Actual Rate)\n- Actual Rate = P49,600 / 3,200 hours = P15.50/hour\n- Rate Variance = 3,200 * (P15.00 - P15.50) = P1,600 Unfavorable (Actual rate is higher than standard rate)\n\n2. **Labor Efficiency Variance** = Standard Rate * (Standard Hours Allowed - Actual Hours used)\n- Efficiency Variance = P15 * (3,000 - 3,200) = P3,000 Unfavorable (Actual hours used exceeded standard hours allowed).",
+    "explanation": "Variance Calculations:\n\n1. **Labor Rate Variance** = Actual Hours * (Standard Rate - Actual Rate)\n- Actual Rate = P49,600 / 3,200 hours = P15.50/hour\n- Rate Variance = 3,200 * (P15.00 - P15.50) = -P1,600, i.e. P1,600 Unfavorable (Actual rate is higher than standard rate)\n\n2. **Labor Efficiency Variance** = Standard Rate * (Standard Hours Allowed - Actual Hours used)\n- Efficiency Variance = P15 * (3,000 - 3,200) = -P3,000, i.e. P3,000 Unfavorable (Actual hours used exceeded standard hours allowed).",
     "difficulty": "hard",
     "topic": "Standard Costing & Variance Analysis",
     "reference": "Labor Variances (MS 1.2)"
@@ -50,7 +50,7 @@
   {
     "id": "mas-004",
     "category": "problem",
-    "question": "A company is considering investing in a machine costing P500,000. The machine will generate annual net cash inflows of P150,000 for 5 years. The salvage value is P0. The company's required rate of return is 10%. The present value factors of an ordinary annuity of 1 at 10% for 5 periods is 3.79079. What is the Net Present Value (NPV) and the Payback Period of the investment?",
+    "question": "A company is considering investing in a machine costing P500,000. The machine will generate annual net cash inflows of P150,000 for 5 years. The salvage value is P0. The company's required rate of return is 10%. The present value factor of an ordinary annuity of 1 at 10% for 5 periods is 3.79079. What is the Net Present Value (NPV) and the Payback Period of the investment?",
     "options": [
       "NPV: P68,619; Payback: 3.33 years",
       "NPV: P75,000; Payback: 3.00 years",
@@ -242,34 +242,34 @@
   {
     "id": "mas-016",
     "category": "problem",
-    "question": "Workers worked 2,100 actual hours at an actual rate of P52 per hour. The standard rate is P50 per hour, and 2,000 standard hours are allowed for the actual output. What is the labor efficiency variance?",
+    "question": "A company applies fixed manufacturing overhead using standard direct labor hours. Budgeted fixed overhead is P120,000 based on a normal capacity of 10,000 direct labor hours. During the period, the standard hours allowed for actual output were 9,000 and actual fixed overhead was P121,500. What is the fixed overhead volume variance?",
     "options": [
-      "P4,200 unfavorable",
-      "P5,000 unfavorable",
-      "P5,200 unfavorable",
-      "P9,200 unfavorable"
+      "P12,000 unfavorable",
+      "P12,000 favorable",
+      "P1,500 unfavorable",
+      "P13,500 unfavorable"
     ],
-    "answer": 1,
-    "explanation": "Labor efficiency variance = (Actual hours - Standard hours allowed) x Standard rate\n= (2,100 - 2,000) x P50\n= P5,000 Unfavorable\n\nFor reference:\nLabor rate variance = (P52 - P50) x 2,100 = P4,200 Unfavorable\nTotal labor variance = P9,200 Unfavorable",
+    "answer": 0,
+    "explanation": "Standard fixed overhead rate = P120,000 / 10,000 hours = P12 per hour\nApplied fixed overhead = 9,000 standard hours x P12 = P108,000\n\nVolume variance = Budgeted fixed overhead - Applied fixed overhead\n= P120,000 - P108,000 = P12,000 Unfavorable (capacity was under-used: 9,000 < 10,000 hours)\n\nFor reference, the fixed overhead spending (budget) variance = P121,500 - P120,000 = P1,500 Unfavorable, and total fixed overhead variance = P13,500 Unfavorable.",
     "difficulty": "medium",
     "topic": "Standard Costing & Variance Analysis",
-    "reference": "Standard Costing"
+    "reference": "Standard costing: fixed overhead variances"
   },
   {
     "id": "mas-017",
     "category": "problem",
-    "question": "A division reported operating income of P600,000 on average operating assets of P4,000,000. The company's minimum required rate of return is 12%. What is the division's residual income?",
+    "question": "The Visayas Division has average operating assets of P5,000,000 and current operating income of P700,000. Top management requires the division to earn a return on investment (ROI) of 18%. Assuming operating assets stay the same, how much additional operating income must the division generate to reach the target ROI?",
     "options": [
-      "P72,000",
-      "P120,000",
-      "P480,000",
-      "P600,000"
+      "P200,000",
+      "P900,000",
+      "P700,000",
+      "P160,000"
     ],
-    "answer": 1,
-    "explanation": "Residual income = Operating income - (Average operating assets x Minimum required return)\n= P600,000 - (P4,000,000 x 12%)\n= P600,000 - P480,000\n= P120,000\n\nFor reference, ROI = P600,000 / P4,000,000 = 15%.\n\nUnlike ROI, residual income encourages managers to accept any project earning more than the minimum rate, which reduces suboptimization.",
+    "answer": 0,
+    "explanation": "Required operating income = Average operating assets x Target ROI\n= P5,000,000 x 18% = P900,000\n\nAdditional operating income needed = P900,000 - P700,000 = P200,000\n\nCheck: current ROI = P700,000 / P5,000,000 = 14%; the 4-point gap x P5,000,000 = P200,000.\n\nP900,000 is the total required income, not the increase. P160,000 wrongly applies 18% to the current income gap.",
     "difficulty": "medium",
     "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard",
-    "reference": "Performance Measurement"
+    "reference": "Performance measurement: return on investment"
   },
   {
     "id": "mas-018",
@@ -290,18 +290,18 @@
   {
     "id": "mas-019",
     "category": "problem",
-    "question": "A project requires an initial investment of P1,200,000 and will generate annual net cash inflows of P300,000 for 5 years, with no salvage value. The required rate of return is 10% (PV of ordinary annuity of 1 for 5 periods at 10% = 3.7908). What is the project's net present value?",
+    "question": "A company with limited capital is evaluating a project that requires an initial investment of P1,000,000 and will generate annual net cash inflows of P300,000 for 5 years, with no salvage value. The required rate of return is 10% (present value of an ordinary annuity of 1 for 5 periods at 10% = 3.7908). What is the project's profitability index?",
     "options": [
-      "P(62,760)",
-      "P62,760",
-      "P300,000",
-      "P(300,000)"
+      "1.14",
+      "1.50",
+      "0.88",
+      "3.79"
     ],
     "answer": 0,
-    "explanation": "PV of cash inflows = P300,000 x 3.7908 = P1,137,240\nLess: Initial investment = P1,200,000\nNPV = P(62,760)\n\nSince NPV is negative, the project should be REJECTED because it earns less than the required 10% return.\n\nFor reference, the payback period = P1,200,000 / P300,000 = 4 years.",
+    "explanation": "Present value of cash inflows = P300,000 x 3.7908 = P1,137,240\n\nProfitability index = PV of cash inflows / Initial investment\n= P1,137,240 / P1,000,000 = 1.137, or about 1.14\n\nA PI above 1.0 means the project earns more than the 10% required return (NPV = P137,240). Under capital rationing, projects are ranked by PI.\n\n1.50 ignores discounting (P1,500,000 / P1,000,000). 0.88 inverts the ratio. 3.79 is the annuity factor.",
     "difficulty": "medium",
     "topic": "Capital Budgeting & Long-Term Investment Decisions",
-    "reference": "Capital Budgeting"
+    "reference": "Capital budgeting: profitability index"
   },
   {
     "id": "mas-020",
@@ -922,7 +922,7 @@
       "2,400 hours"
     ],
     "answer": 1,
-    "explanation": "Step 1: Find actual hours from the rate variance\nRate variance = Actual hours x (Standard rate - Actual rate)\nP4,400 F = Actual hours x (P41 - P39)\nActual hours = P4,400 / P2 = 2,200 hours\n\nStep 2: Find standard hours from the efficiency variance\nEfficiency variance = Standard rate x (Actual hours - Standard hours)\nP8,200 U = P41 x (2,200 - Standard hours)\n2,200 - Standard hours = 200\nStandard hours allowed = 2,000 hours\n\n2,200 is the actual hours; 1,990 wrongly divides the efficiency variance by the actual rate (P8,200 / P39 = 210 hours); 2,400 adds instead of subtracts.",
+    "explanation": "Step 1: Find actual hours from the rate variance\nRate variance = Actual hours x (Standard rate - Actual rate)\nP4,400 F = Actual hours x (P41 - P39)\nActual hours = P4,400 / P2 = 2,200 hours\n\nStep 2: Find standard hours from the efficiency variance\nEfficiency variance = Standard rate x (Actual hours - Standard hours)\nP8,200 U = P41 x (2,200 - Standard hours)\n2,200 - Standard hours = 200\nStandard hours allowed = 2,000 hours\n\n2,200 is the actual hours; 1,990 wrongly divides the efficiency variance by the actual rate (P8,200 / P39 ≈ 210.26 hours, rounded to 210); 2,400 adds instead of subtracts.",
     "difficulty": "hard",
     "topic": "Standard Costing & Variance Analysis",
     "reference": "Labor Variances"
@@ -1058,7 +1058,7 @@
   {
     "id": "mas-067",
     "category": "theory",
-    "question": "In deciding whether to replace an old machine, the book value of the old machine is:",
+    "question": "Ignoring income taxes, in deciding whether to replace an old machine, the book value of the old machine is:",
     "options": [
       "Relevant, because it will be written off if the machine is replaced",
       "Relevant, because it affects future depreciation",
