@@ -12,7 +12,7 @@
     "answer": 1,
     "explanation": "To determine Cash and Cash Equivalents:\n1. Cash in bank - current account: P1,500,000 (Included - unrestricted cash)\n2. Cash in bank - payroll account: P500,000 (Included - unrestricted cash)\n3. Cash on hand: P200,000 (Included; computed as P250,000 minus post-dated check of P50,000. Customer post-dated checks are accounts receivable, not cash)\n4. Cash restricted for plant acquisition: P0 (Excluded; restricted cash for non-current asset acquisition is presented under non-current assets, even if to be disbursed within 12 months)\n5. Treasury bill: P800,000 (Included; maturity is less than 3 months from acquisition date, thus qualifies as a cash equivalent)\n\nCalculation:\nP1,500,000 + P500,000 + P200,000 + P800,000 = P3,000,000.",
     "difficulty": "medium",
-    "topic": "Cash and Cash Equivalents",
+    "topic": "Financial Instruments (PFRS 9) & Investments",
     "reference": "PAS 7"
   },
   {
@@ -28,7 +28,7 @@
     "answer": 2,
     "explanation": "Using a T-account analysis for the Allowance for Doubtful Accounts (ADA):\n\nBeginning Balance (Cr.) = P20,000\nAdd: Recovery of written-off account (Cr.) = P8,000\nLess: Accounts written off (Dr.) = (P35,000)\nSubtotal before adjustment = P20,000 + P8,000 - P35,000 = P7,000 (Debit Balance)\n\nRequired Ending Balance (Cr.) = P60,000\nTo adjust from a P7,000 debit balance to a P60,000 credit balance, we need a credit adjustment:\nBad Debt Expense = P60,000 (required ending) + P7,000 (debit balance before adjustment) = P67,000.",
     "difficulty": "medium",
-    "topic": "Receivables",
+    "topic": "Financial Instruments (PFRS 9) & Investments",
     "reference": "PFRS 9"
   },
   {
@@ -44,7 +44,7 @@
     "answer": 1,
     "explanation": "Net Realizable Value (NRV) is defined as Estimated Selling Price minus Estimated Costs of Completion and Disposal.\nLet us compute LCNRV item-by-item:\n\n- Item X: Cost P120,000 vs. NRV P110,000 (P150,000 - P40,000) -> Lower is P110,000\n- Item Y: Cost P85,000 vs. NRV P80,000 (P90,000 - P10,000) -> Lower is P80,000\n- Item Z: Cost P65,000 vs. NRV P70,000 (P80,000 - P10,000) -> Lower is P65,000\n\nTotal Inventory Value = P110,000 + P80,000 + P65,000 = P255,000.",
     "difficulty": "easy",
-    "topic": "Inventories",
+    "topic": "Inventories (PAS 2) & Cost of Goods Sold",
     "reference": "PAS 2"
   },
   {
@@ -60,7 +60,7 @@
     "answer": 0,
     "explanation": "Step 1: Compute Carrying Value on Dec 31, 2025 (after Year 1 DDB depreciation):\nDouble-declining rate = 2 / useful life = 2 / 8 = 25%\nYear 1 Depreciation (2025) = P2,400,000 * 25% = P600,000\nCarrying Value on Jan 1, 2026 = P2,400,000 - P600,000 = P1,800,000\n\nStep 2: Account for change in accounting estimate. A change in depreciation method is treated prospectively under PAS 8. Under PAS 16, we depreciate the remaining depreciable amount over the remaining useful life (7 years) using the straight-line method.\nRemaining Depreciable Amount = Carrying Value (P1,800,000) - Residual Value (P200,000) = P1,600,000\nRemaining Life = 7 years\n2026 Depreciation = P1,600,000 / 7 = P228,571.43.",
     "difficulty": "hard",
-    "topic": "Property, Plant, and Equipment",
+    "topic": "Property, Plant, and Equipment (PAS 16) & Depreciation",
     "reference": "PAS 16 / PAS 8"
   },
   {
@@ -76,7 +76,7 @@
     "answer": 0,
     "explanation": "Under PAS 40 (Investment Property), a property rented out to an affiliate qualifies as an investment property in the individual books of the lessor entity because it earns rentals and is not occupied by the owner.\nHowever, from the perspective of the group (consolidated level), the property is owner-occupied because it is used by a group member (the affiliate) in the ordinary course of business. Therefore, in the consolidated financial statements, the building must be reclassified as Property, Plant, and Equipment under PAS 16.",
     "difficulty": "medium",
-    "topic": "Conceptual Framework & Presentation",
+    "topic": "Presentation of Financial Statements (PAS 1)",
     "reference": "PAS 40 / PAS 16"
   },
   {
@@ -92,7 +92,7 @@
     "answer": 0,
     "explanation": "Initial carrying value is the present value of cash flows:\n- Principal: P5,000,000 * 0.56743 = P2,837,150\n- Interest Annuity: (P5,000,000 * 10%) * 3.60478 = P500,000 * 3.60478 = P1,802,390\n- Initial Carrying Value = P2,837,150 + P1,802,390 = P4,639,540\n\nInterest Expense for 2026 = Initial Carrying Value * Effective Yield Rate = P4,639,540 * 12% = P556,744.80 (rounded to P556,745).",
     "difficulty": "hard",
-    "topic": "Liabilities",
+    "topic": "Liabilities, Provisions, and Contingencies (PAS 37)",
     "reference": "PFRS 9"
   },
   {
@@ -108,7 +108,7 @@
     "answer": 2,
     "explanation": "The five steps for revenue recognition under PFRS 15 are:\n1. Identify the contract(s) with a customer.\n2. Identify the performance obligations in the contract.\n3. Determine the transaction price.\n4. Allocate the transaction price to the performance obligations in the contract.\n5. Recognize revenue when (or as) the entity satisfies a performance obligation.\nMatching cost of goods sold is not part of the 5-step model itself; revenue is recognized based on transfer of control.",
     "difficulty": "easy",
-    "topic": "Leases & Revenue",
+    "topic": "Leases (PFRS 16) & Revenue Recognition (PFRS 15)",
     "reference": "PFRS 15"
   },
   {
@@ -124,7 +124,7 @@
     "answer": 0,
     "explanation": "Step 1: Compute Taxable Income:\nAccounting Profit before Tax = P1,000,000\nLess: Exempt Interest Income = (P100,000) (Permanent difference)\nAdd: Non-deductible Entertainment = P50,000 (Permanent difference)\nLess: Excess Tax Depreciation = (P150,000) (Temporary difference)\nTaxable Income = P800,000\n\nCurrent Tax Expense = Taxable Income * 25% = P800,000 * 25% = P200,000.\n\nStep 2: Compute Deferred Tax Expense:\nTemporary Difference = P150,000 (cumulative taxable temporary difference will lead to future taxable amounts, creating a Deferred Tax Liability)\nDeferred Tax Liability / Deferred Tax Expense = P150,000 * 25% = P37,500.",
     "difficulty": "hard",
-    "topic": "Income Taxes & Employee Benefits",
+    "topic": "Income Taxes (PAS 12) & Employee Benefits",
     "reference": "PAS 12"
   },
   {
@@ -140,7 +140,7 @@
     "answer": 1,
     "explanation": "PAS 10 defines adjusting events as those that provide evidence of conditions that existed at the end of the reporting period. The determination of the cost of assets purchased before the reporting period provides direct confirmation of a liability/asset value that existed on December 31. Business combinations, market value declines, and plant fires occurring after December 31 represent conditions arising after the reporting period and are classified as non-adjusting events.",
     "difficulty": "medium",
-    "topic": "Conceptual Framework & Presentation",
+    "topic": "Presentation of Financial Statements (PAS 1)",
     "reference": "PAS 10"
   },
   {
@@ -172,7 +172,7 @@
     "answer": 2,
     "explanation": "Under PAS 2, inventories are measured at the lower of cost and net realizable value (NRV).\n\nNRV = Estimated selling price - Costs to complete - Costs to sell\nNRV = P520,000 - P40,000 - P30,000 = P450,000\n\nSince NRV (P450,000) is lower than cost (P500,000), the write-down is P500,000 - P450,000 = P50,000.",
     "difficulty": "easy",
-    "topic": "Inventories",
+    "topic": "Inventories (PAS 2) & Cost of Goods Sold",
     "reference": "PAS 2"
   },
   {
@@ -188,7 +188,7 @@
     "answer": 1,
     "explanation": "Depreciable amount = P1,200,000 - P200,000 = P1,000,000\nSum of years' digits (4 years) = 4 + 3 + 2 + 1 = 10\n\n2025 (Year 1): P1,000,000 x 4/10 = P400,000\n2026 (Year 2): P1,000,000 x 3/10 = P300,000",
     "difficulty": "medium",
-    "topic": "Property, Plant, and Equipment",
+    "topic": "Property, Plant, and Equipment (PAS 16) & Depreciation",
     "reference": "PAS 16"
   },
   {
@@ -220,7 +220,7 @@
     "answer": 2,
     "explanation": "Under the effective interest method (PFRS 9), interest expense = Carrying amount at the beginning of the period x Effective rate.\n\nInterest expense = P927,880 x 12% = P111,346 (rounded)\nCash interest paid = P1,000,000 x 10% = P100,000\nDiscount amortization = P111,346 - P100,000 = P11,346\n\nCarrying amount on Dec. 31, 2026 = P927,880 + P11,346 = P939,226.",
     "difficulty": "medium",
-    "topic": "Liabilities",
+    "topic": "Liabilities, Provisions, and Contingencies (PAS 37)",
     "reference": "PFRS 9"
   },
   {
@@ -236,7 +236,7 @@
     "answer": 2,
     "explanation": "Under PAS 37, a provision is recognized when an outflow is probable and can be reliably estimated. When there is a continuous range of possible outcomes and each point in the range is as likely as any other, the MIDPOINT of the range is used.\n\nProvision = (P1,000,000 + P3,000,000) / 2 = P2,000,000.\n\nNote: Under US GAAP, the minimum would be used, but PFRS requires the midpoint.",
     "difficulty": "easy",
-    "topic": "Liabilities",
+    "topic": "Liabilities, Provisions, and Contingencies (PAS 37)",
     "reference": "PAS 37"
   },
   {
@@ -284,7 +284,7 @@
     "answer": 1,
     "explanation": "Under PFRS 16, the lease liability is the present value of the unpaid lease payments:\nLease liability = P500,000 x 3.7908 = P1,895,400\n\nThe right-of-use asset = Lease liability + Lease payments made at or before commencement + Initial direct costs + Restoration costs - Lease incentives received\nROU asset = P1,895,400 + P50,000 = P1,945,400",
     "difficulty": "medium",
-    "topic": "Leases & Revenue",
+    "topic": "Leases (PFRS 16) & Revenue Recognition (PFRS 15)",
     "reference": "PFRS 16"
   },
   {
@@ -300,7 +300,7 @@
     "answer": 1,
     "explanation": "Under PAS 12, when the carrying amount of an asset exceeds its tax base, a TAXABLE temporary difference arises, since future taxable income will be higher when the asset is recovered.\n\nDeferred tax liability = P800,000 x 25% = P200,000.",
     "difficulty": "easy",
-    "topic": "Income Taxes & Employee Benefits",
+    "topic": "Income Taxes (PAS 12) & Employee Benefits",
     "reference": "PAS 12"
   },
   {
@@ -316,7 +316,7 @@
     "answer": 1,
     "explanation": "The Conceptual Framework identifies two FUNDAMENTAL qualitative characteristics:\n1. Relevance (which includes predictive value, confirmatory value, and materiality)\n2. Faithful representation (complete, neutral, and free from error)\n\nThe ENHANCING qualitative characteristics are comparability, verifiability, timeliness, and understandability.",
     "difficulty": "easy",
-    "topic": "Conceptual Framework & Presentation",
+    "topic": "Conceptual Framework for Financial Reporting",
     "reference": "Conceptual Framework (2018)"
   },
   {
