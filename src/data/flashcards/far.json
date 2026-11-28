@@ -24,7 +24,7 @@
     "id": "fc-far-004",
     "subjectCode": "FAR",
     "question": "What is the primary role of the Philippine Interpretations Committee (PIC)?",
-    "answer": "Created by the FSRSC, the PIC assists in establishing and improving Philippine financial reporting standards by issuing implementation guidance (PIC Q&As) on PFRS and Philippine-specific accounting issues not explicitly addressed by IFRIC.",
+    "answer": "Created by the FRSC (now FSRSC), the PIC assists in establishing and improving Philippine financial reporting standards by issuing implementation guidance (PIC Q&As) on PFRS and Philippine-specific accounting issues not explicitly addressed by IFRIC.",
     "topic": "Standard-Setting Bodies & Accountancy Regulation"
   },
   {
@@ -87,7 +87,7 @@
     "id": "fc-far-013",
     "subjectCode": "FAR",
     "question": "Under PFRS 9, how are debt financial assets classified and how does the 3-stage ECL model work?",
-    "answer": "Hold-to-collect + SPPI = Amortized Cost; hold-to-collect-and-sell + SPPI = FVOCI (recycled on sale); others = FVPL. Stage 1 uses 12-month ECL (gross interest); Stage 2 uses lifetime ECL (gross interest); Stage 3 uses lifetime ECL (net interest).",
+    "answer": "Hold-to-collect + SPPI = Amortized Cost; hold-to-collect-and-sell + SPPI = FVOCI (recycled on sale); others = FVPL. Stage 1: 12-month ECL, interest on gross carrying amount; Stage 2: lifetime ECL, interest on gross carrying amount; Stage 3: lifetime ECL, interest on net amortized cost.",
     "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
   },
   {
@@ -178,7 +178,7 @@
     "id": "fc-far-026",
     "subjectCode": "FAR",
     "question": "What is the PFRS 9 \"10% test\" for debt modification, and when may electronic payments derecognize a liability early?",
-    "answer": "A modification is substantial (extinguishment) if PV of new cash flows at the original effective rate differs by at least 10% from the old carrying amount. Electronic payments derecognize early only if non-cancellable, cash is inaccessible, and settlement risk is insignificant.",
+    "answer": "A modification is substantial (extinguishment) if PV of new cash flows (including net fees paid or received) at the original effective rate differs by at least 10% from the old carrying amount. Electronic payments derecognize early only if non-cancellable, cash is inaccessible, and settlement risk is insignificant.",
     "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
   },
   {

@@ -154,7 +154,7 @@
       "224,000 shares"
     ],
     "answer": 1,
-    "explanation": "Weighted Average Number of Shares calculation (reflecting retroactive adjustment for stock splits under PAS 33):\n\n1. Jan 1 - Apr 30 (4 months): 100,000 shares * 4/12 = 33,333.33\n2. May 1 - Aug 31 (4 months): (100,000 + 12,000) = 112,000 shares * 4/12 = 37,333.33\n3. Sept 1 - Dec 31 (4 months): (112,000 - 6,000) = 106,000 shares * 4/12 = 35,333.33\n\nWeighted average before split = 33,333.33 + 37,333.33 + 35,333.33 = 106,000 shares.\n\nSince a 2-for-1 stock split occurred on November 1, it must be applied retroactively to all shares outstanding during the period:\nWeighted Average Shares = 106,000 * 2 = 212,000 shares.",
+    "explanation": "Weighted Average Number of Shares calculation (reflecting retrospective adjustment for stock splits under PAS 33):\n\n1. Jan 1 - Apr 30 (4 months): 100,000 shares * 4/12 = 33,333.33\n2. May 1 - Aug 31 (4 months): (100,000 + 12,000) = 112,000 shares * 4/12 = 37,333.33\n3. Sept 1 - Dec 31 (4 months): (112,000 - 6,000) = 106,000 shares * 4/12 = 35,333.33\n\nWeighted average before split = 33,333.33 + 37,333.33 + 35,333.33 = 106,000 shares.\n\nSince a 2-for-1 stock split occurred on November 1, it must be applied retrospectively to all shares outstanding during the period:\nWeighted Average Shares = 106,000 * 2 = 212,000 shares.",
     "difficulty": "medium",
     "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)",
     "reference": "PAS 33"
@@ -1354,7 +1354,7 @@
       "379,500 shares"
     ],
     "answer": 2,
-    "explanation": "A share dividend is applied retroactively to all shares outstanding before it (from January 1 for shares then outstanding, and from April 1 for the shares issued then). Shares bought back after the dividend are not adjusted.\n\nJanuary 1: 300,000 x 110% x 12/12 = 330,000\nApril 1: 60,000 x 110% x 9/12 = 49,500\nOctober 1: (20,000) x 3/12 = (5,000)\nWeighted average = 374,500 shares\n\n370,000 forgets to apply the share dividend to the April 1 issue. 358,000 weights the dividend shares from July 1 instead of restating retroactively. 379,500 ignores the treasury share purchase.",
+    "explanation": "A share dividend is applied retrospectively to all shares outstanding before it (from January 1 for shares then outstanding, and from April 1 for the shares issued then). Shares bought back after the dividend are not adjusted.\n\nJanuary 1: 300,000 x 110% x 12/12 = 330,000\nApril 1: 60,000 x 110% x 9/12 = 49,500\nOctober 1: (20,000) x 3/12 = (5,000)\nWeighted average = 374,500 shares\n\n370,000 forgets to apply the share dividend to the April 1 issue. 358,000 weights the dividend shares from July 1 instead of restating retrospectively. 379,500 ignores the treasury share purchase.",
     "difficulty": "medium",
     "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)",
     "reference": "PAS 33"
@@ -1626,7 +1626,7 @@
       "A Chairman and six (6) members appointed by the Secretary of Finance for a term of four (4) years"
     ],
     "answer": 1,
-    "explanation": "Under Sections 5 and 7 of RA 9298 (Philippine Accountancy Act of 2004), the Professional Regulatory Board of Accountancy (BOA) consists of a Chairman and six (6) members appointed by the President of the Philippines from a list of ranked recommendees submitted by the PRC (sourced from nominees of the accredited national professional organization, PICPA).\n\nThe Chairman and members hold office for a term of three (3) years, and no person may serve for more than two successive complete terms.",
+    "explanation": "Under Sections 5 and 7 of RA 9298 (Philippine Accountancy Act of 2004), the Professional Regulatory Board of Accountancy (BOA) consists of a Chairman and six (6) members appointed by the President of the Philippines from a list of ranked recommendees submitted by the PRC (sourced from nominees of the accredited national professional organization, PICPA).\n\nThe Chairman and members hold office for a term of three (3) years, and no person who has served two (2) successive complete terms is eligible for reappointment until the lapse of one (1) year.",
     "difficulty": "medium",
     "topic": "Standard-Setting Bodies & Accountancy Regulation",
     "reference": "RA 9298, Secs. 5 & 7"
@@ -1954,7 +1954,7 @@
   {
     "id": "far-123",
     "category": "problem",
-    "question": "On December 31, 2026, Pampanga Holdings owed a bank a P6,000,000 note payable plus P400,000 of accrued interest. To settle the debt in full, the bank agreed to accept 200,000 ordinary shares of Pampanga (P10 par value). On December 31, 2026, Pampanga's ordinary shares were actively traded at P27 per share. Under PFRIC 19, what gain on extinguishment of debt and what credit to share premium should Pampanga recognize?",
+    "question": "On December 31, 2026, Pampanga Holdings owed a bank a P6,000,000 note payable plus P400,000 of accrued interest. To settle the debt in full, the bank agreed to accept 200,000 ordinary shares of Pampanga (P10 par value). On December 31, 2026, Pampanga's ordinary shares were actively traded at P27 per share. Under Philippine Interpretation IFRIC 19, what gain on extinguishment of debt and what credit to share premium should Pampanga recognize?",
     "options": [
       "Gain: P1,000,000; Share Premium: P3,400,000",
       "Gain: P0; Share Premium: P4,400,000",
@@ -1962,10 +1962,10 @@
       "Gain: P4,400,000; Share Premium: P0"
     ],
     "answer": 0,
-    "explanation": "Under PFRIC 19 (Extinguishing Financial Liabilities with Equity Instruments), equity instruments issued to a creditor to extinguish a financial liability are measured initially at the fair value of the equity instruments issued (if reliably measurable). The difference between the carrying amount of the liability extinguished and the fair value of the shares is recognized in profit or loss.\n\nStep 1 - Carrying amount of debt extinguished:\nNote payable (P6,000,000) + Accrued interest (P400,000) = P6,400,000\n\nStep 2 - Fair value of shares issued:\n200,000 shares x P27 = P5,400,000\n- Ordinary Share Capital (200,000 x P10 par) = P2,000,000\n- Share Premium = P5,400,000 - P2,000,000 = P3,400,000\n\nStep 3 - Gain on extinguishment of debt:\nP6,400,000 - P5,400,000 = P1,000,000\n\nP0 gain wrongly measures the shares at the debt's carrying amount. P600,000 omits the P400,000 accrued interest. P4,400,000 gain wrongly measures the shares at par value.",
+    "explanation": "Under Philippine Interpretation IFRIC 19 (Extinguishing Financial Liabilities with Equity Instruments), equity instruments issued to a creditor to extinguish a financial liability are measured initially at the fair value of the equity instruments issued (if reliably measurable). The difference between the carrying amount of the liability extinguished and the fair value of the shares is recognized in profit or loss.\n\nStep 1 - Carrying amount of debt extinguished:\nNote payable (P6,000,000) + Accrued interest (P400,000) = P6,400,000\n\nStep 2 - Fair value of shares issued:\n200,000 shares x P27 = P5,400,000\n- Ordinary Share Capital (200,000 x P10 par) = P2,000,000\n- Share Premium = P5,400,000 - P2,000,000 = P3,400,000\n\nStep 3 - Gain on extinguishment of debt:\nP6,400,000 - P5,400,000 = P1,000,000\n\nP0 gain wrongly measures the shares at the debt's carrying amount. P600,000 omits the P400,000 accrued interest. P4,400,000 gain wrongly measures the shares at par value.",
     "difficulty": "medium",
     "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)",
-    "reference": "PFRIC 19; PFRS 9"
+    "reference": "Philippine Interpretation IFRIC 19; PFRS 9"
   },
   {
     "id": "far-124",
@@ -2002,18 +2002,18 @@
   {
     "id": "far-126",
     "category": "problem",
-    "question": "During 2026, Manila Supermart operated a customer loyalty program under which cash sales of P9,000,000 (standalone selling price of merchandise = P9,000,000) earned customers 125,000 loyalty points. Each point is redeemable for P10 off future purchases, and management expects 80% of the points (100,000 points) to be redeemed. By December 31, 2026, customers had redeemed 40,000 points. What is the unearned loyalty points liability (contract liability) at December 31, 2026?",
+    "question": "In 2026, Bohol Appliances sold 5,000 units with a two-year assurance-type warranty. Based on experience, warranty costs are expected to average P300 per unit sold. Actual warranty costs paid in 2026 on these sales were P400,000. What warranty provision should Bohol report at December 31, 2026?",
     "options": [
-      "P540,000",
-      "P600,000",
-      "P612,000",
-      "P900,000"
+      "P1,100,000",
+      "P1,500,000",
+      "P400,000",
+      "P1,900,000"
     ],
     "answer": 0,
-    "explanation": "Step 1 - Compute standalone selling price (SSP) of loyalty points:\nExpected redeemed points = 125,000 x 80% = 100,000 points\nSSP of points = 100,000 x P10 = P1,000,000\nTotal SSP = P9,000,000 (merchandise) + P1,000,000 (points) = P10,000,000\n\nStep 2 - Allocate the P9,000,000 transaction price:\nAllocated to merchandise = P9,000,000 x (9,000,000 / 10,000,000) = P8,100,000\nAllocated to loyalty points (initial liability) = P9,000,000 x (1,000,000 / 10,000,000) = P900,000\n\nStep 3 - Recognize revenue for points redeemed in 2026 and compute ending liability:\nProportion redeemed = 40,000 / 100,000 expected points = 40%\nPoints revenue recognized in 2026 = P900,000 x 40% = P360,000\nEnding unearned loyalty points liability = P900,000 - P360,000 = P540,000\n\nP600,000 uses the unallocated P1,000,000 SSP instead of P900,000. P612,000 divides 40,000 by total granted points (125,000) instead of expected redemptions (100,000). P900,000 forgets to reduce the liability for points redeemed in 2026.",
+    "explanation": "An assurance-type warranty (assuring the product works as agreed) is not a separate performance obligation; it is accounted for as a provision under PAS 37.\n\nTotal expected warranty cost = 5,000 units x P300 = P1,500,000 (recognized as warranty expense in 2026, the year of sale)\nLess: warranty costs paid in 2026 = (P400,000)\nWarranty provision, December 31, 2026 = P1,100,000\n\nP1,500,000 ignores the costs already paid. P400,000 is the cash basis. A service-type warranty (sold separately or giving an extra service) would instead be a separate performance obligation under PFRS 15.",
     "difficulty": "hard",
     "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)",
-    "reference": "Customer Loyalty Programs / Unearned Revenue Liabilities"
+    "reference": "PAS 37 paras. 14, 36; PFRS 15 paras. B28-B33"
   },
   {
     "id": "far-127",
@@ -2093,7 +2093,7 @@
     "explanation": "Under PAS 34 (Interim Financial Reporting), an entity applies the same accounting policies and asset/liability definitions as in its annual financial statements:\n\n1. Annual fire insurance (P240,000 x 3/12): P60,000 (remaining P180,000 is a valid prepaid asset)\n2. Inventory NRV write-down: P150,000 (recognized immediately at the interim date; not deferred)\n3. Advertising campaign aired in February: P300,000 (advertising does not meet asset recognition criteria under PAS 38, so it cannot be deferred to later quarters)\n4. Planned October renovation: P0 (no present obligation exists at March 31, so future planned costs are not accrued in advance)\n\nTotal Q1 2026 expense = P60,000 + P150,000 + P300,000 + P0 = P510,000\n\nP285,000 improperly defers 3/4 of the advertising cost. P610,000 improperly accrues 1/4 of the planned renovation. P690,000 expenses the entire annual insurance premium in Q1.",
     "difficulty": "medium",
     "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)",
-    "reference": "PAS 34 paras. 28, 39, B2, B7"
+    "reference": "PAS 34 paras. 28, 39, B2, B8, B25; PAS 38 para. 69(c)"
   },
   {
     "id": "far-132",
