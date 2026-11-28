@@ -97,8 +97,8 @@ export const Home: React.FC = () => {
             Practice board-exam style questions, memorize codal provisions, identify weak areas, and master computations in a distraction-free, professional environment.
           </p>
           <div className="flex flex-wrap gap-3">
-            <Button variant="accent" onClick={() => navigate('/subjects')}>
-              Browse Course Subjects
+            <Button variant="accent" onClick={() => navigate('/play')}>
+              Play & Review
               <ArrowRight className="w-4 h-4 ml-2" />
             </Button>
             <Button

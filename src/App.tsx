@@ -17,6 +17,13 @@ import Resources from './pages/Resources';
 import AboutCPA from './pages/AboutCPA';
 import Settings from './pages/Settings';
 import NotFound from './pages/NotFound';
+import Play from './pages/Play';
+import QuickRun from './pages/play/QuickRun';
+import SwipeCards from './pages/play/SwipeCards';
+import Match from './pages/play/Match';
+import Lightning from './pages/play/Lightning';
+import Crossword from './pages/play/Crossword';
+import SnakesLadders from './pages/play/SnakesLadders';
 
 export const App: React.FC = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -72,6 +79,13 @@ export const App: React.FC = () => {
           <main className="flex-1 overflow-y-auto flex flex-col">
             <Routes>
               <Route path="/" element={<Home />} />
+              <Route path="/play" element={<Play />} />
+              <Route path="/play/run" element={<QuickRun />} />
+              <Route path="/play/swipe" element={<SwipeCards />} />
+              <Route path="/play/match" element={<Match />} />
+              <Route path="/play/lightning" element={<Lightning />} />
+              <Route path="/play/crossword" element={<Crossword />} />
+              <Route path="/play/snakes-ladders" element={<SnakesLadders />} />
               <Route path="/subjects" element={<Subjects />} />
               <Route path="/quiz" element={<Quiz />} />
               <Route path="/practice" element={<Practice />} />

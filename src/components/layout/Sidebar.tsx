@@ -10,7 +10,8 @@ import {
   FileText,
   Settings,
   Flame,
-  Scale
+  Scale,
+  Gamepad2
 } from 'lucide-react';
 import { cn } from '../../lib/utils';
 import { BrandMark } from '../common/BrandMark';
@@ -24,6 +25,7 @@ interface SidebarProps {
 export const Sidebar: React.FC<SidebarProps> = ({ className, onClose, streak = 0 }) => {
   const navItems = [
     { to: '/', label: 'Home', icon: Home },
+    { to: '/play', label: 'Play', icon: Gamepad2 },
     { to: '/subjects', label: 'Subjects', icon: BookOpen },
     { to: '/flashcards', label: 'Flashcards', icon: Award },
     { to: '/mistakes', label: 'Mistakes', icon: AlertCircle },

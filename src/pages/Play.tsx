@@ -1,0 +1,115 @@
+import React, { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
+import { Dices, Layers, PenLine, Puzzle, Timer, X, Zap } from 'lucide-react';
+import { PageWrapper } from '../components/layout/PageWrapper';
+import { Ody } from '../components/common/Ody';
+import { RankCard } from '../components/play/RankCard';
+import { MissionList } from '../components/play/MissionList';
+import { BadgeShelf } from '../components/play/BadgeShelf';
+import { PlayFilters } from '../components/play/PlayFilters';
+import { useGameProgress } from '../hooks/useGameProgress';
+import { usePlayFilters } from '../hooks/usePlayFilters';
+import { RANKS, rankForXp } from '../game/xp';
+
+const RANK_SEEN_KEY = 'cpa-rank-seen';
+
+const GAMES = [
+  { path: 'run', name: 'Quick Run', blurb: '5-10 questions, build combos', icon: Zap },
+  { path: 'swipe', name: 'Swipe Cards', blurb: 'Got it or not yet', icon: Layers },
+  { path: 'match', name: 'Match', blurb: 'Pair terms with meanings', icon: Puzzle },
+  { path: 'lightning', name: 'Lightning', blurb: '60 seconds of true or false', icon: Timer },
+  { path: 'crossword', name: 'Crossword', blurb: 'CPA terms, laws and rates', icon: PenLine },
+  { path: 'snakes-ladders', name: 'Snakes & Ladders', blurb: 'vs Ody or friends', icon: Dices },
+];
+
+function readSeen(): string | null {
+  try {
+    return localStorage.getItem(RANK_SEEN_KEY);
+  } catch {
+    return null;
+  }
+}
+function writeSeen(id: string) {
+  try {
+    localStorage.setItem(RANK_SEEN_KEY, id);
+  } catch {
+    // ignore
+  }
+}
+
+export const Play: React.FC = () => {
+  const { progress } = useGameProgress();
+  const { subject, type, setFilters, query } = usePlayFilters();
+  const current = rankForXp(progress.xp).rank;
+  const [promoted, setPromoted] = useState(false);
+
+  useEffect(() => {
+    const seen = readSeen();
+    const seenIdx = RANKS.findIndex((r) => r.id === seen);
+    const curIdx = RANKS.findIndex((r) => r.id === current.id);
+    if (seen === null) writeSeen(current.id);
+    else if (curIdx > seenIdx) setPromoted(true);
+  }, [current.id]);
+
+  const dismiss = () => {
+    writeSeen(current.id);
+    setPromoted(false);
+  };
+
+  return (
+    <PageWrapper>
+      <div className="mb-6">
+        <h1 className="font-display font-bold text-2xl md:text-3xl text-slate-900 dark:text-slate-50">Play &amp; Review</h1>
+        <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">Earn XP, clear missions and climb from Reviewee to Board-Ready CPA.</p>
+      </div>
+
+      {promoted && (
+        <div role="status" className="mb-6 flex items-center gap-4 rounded-2xl border border-blue-500/30 bg-blue-50 dark:bg-slate-900 p-4">
+          <Ody expression="celebrate" size={88} />
+          <div className="flex-1">
+            <p className="font-display font-bold text-lg text-slate-900 dark:text-slate-50">You're now a {current.name}!</p>
+            <p className="text-sm text-slate-600 dark:text-slate-300">Keep playing to reach the next rank.</p>
+          </div>
+          <button onClick={dismiss} aria-label="Dismiss" className="p-2 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800">
+            <X className="w-5 h-5" />
+          </button>
+        </div>
+      )}
+
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+        <div className="lg:col-span-2 flex items-center gap-4">
+          <div className="flex-1">
+            <RankCard xp={progress.xp} />
+          </div>
+          {!promoted && <Ody expression="happy" size={104} className="hidden sm:inline-flex shrink-0" />}
+        </div>
+        <MissionList missions={progress.missions} />
+      </div>
+
+      <section aria-labelledby="games-title" className="mb-8">
+        <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-4">
+          <h2 id="games-title" className="font-display font-bold text-lg text-slate-900 dark:text-slate-50">Choose a game</h2>
+          <PlayFilters subject={subject} type={type} onChange={setFilters} />
+        </div>
+        <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4">
+          {GAMES.map(({ path, name, blurb, icon: Icon }) => (
+            <Link
+              key={path}
+              to={`/play/${path}${query}`}
+              className="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 md:p-5 hover:border-blue-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 transition-colors"
+            >
+              <span className="inline-flex p-2.5 rounded-xl bg-blue-50 text-blue-600 dark:bg-blue-950/40 dark:text-blue-400 mb-3">
+                <Icon className="w-5 h-5" aria-hidden />
+              </span>
+              <p className="font-display font-bold text-sm md:text-base text-slate-900 dark:text-slate-50">{name}</p>
+              <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">{blurb}</p>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <BadgeShelf earned={progress.badges} />
+    </PageWrapper>
+  );
+};
+export default Play;
