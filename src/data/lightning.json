@@ -394,18 +394,18 @@
   {
     "id": "lt-afar-020",
     "subjectCode": "AFAR",
-    "statement": "An unfavorable materials price variance is always the purchasing manager's fault.",
+    "statement": "In a cash flow hedge, the effective portion of the hedging gain or loss is recognized directly in profit or loss.",
     "isTrue": false,
-    "correction": "It may come from rush orders, market prices or quality decisions elsewhere.",
-    "reference": "Standard costing"
+    "correction": "The effective portion goes to OCI (cash flow hedge reserve); only the ineffective portion goes to profit or loss.",
+    "reference": "PFRS 9 6.5.11"
   },
   {
     "id": "lt-afar-021",
     "subjectCode": "AFAR",
-    "statement": "Labor efficiency variance = (actual hours - standard hours allowed) x standard rate.",
+    "statement": "In separate financial statements, investments in subsidiaries may be carried at cost, under PFRS 9, or using the equity method.",
     "isTrue": true,
-    "correction": "This is the formula for the labor efficiency (usage) variance.",
-    "reference": "Standard costing"
+    "correction": "PAS 27 allows any of these three, applied consistently to each category of investment.",
+    "reference": "PAS 27.10"
   },
   {
     "id": "lt-afar-022",
@@ -844,7 +844,7 @@
     "subjectCode": "TAX",
     "statement": "A protest against a final assessment must be filed within 60 days from receipt.",
     "isTrue": false,
-    "correction": "The protest must be filed within 30 days; documents follow within 60 days.",
+    "correction": "The protest must be filed within 30 days; for a request for reinvestigation, supporting documents follow within 60 days from filing.",
     "reference": "NIRC Sec. 228"
   },
   {
@@ -1402,10 +1402,10 @@
   {
     "id": "lt-mas-026",
     "subjectCode": "MAS",
-    "statement": "In an MAS engagement, the CPA should make the final decisions for the client.",
+    "statement": "When demand is price elastic, raising the price increases total revenue.",
     "isTrue": false,
-    "correction": "Management makes all decisions; the CPA advises.",
-    "reference": "MAS practice standards"
+    "correction": "With elastic demand, a price increase reduces total revenue because quantity falls proportionally more.",
+    "reference": "Microeconomics: price elasticity"
   },
   {
     "id": "lt-mas-027",

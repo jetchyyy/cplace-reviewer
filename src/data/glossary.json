@@ -410,18 +410,18 @@
   {
     "id": "gl-afar-022",
     "subjectCode": "AFAR",
-    "answer": "VARIANCE",
-    "clue": "Difference between actual cost and standard cost",
-    "meaning": "Difference between actual cost and standard cost",
-    "reference": "Standard costing"
+    "answer": "DERIVATIVE",
+    "clue": "Contract valued from an underlying, needing little initial investment",
+    "meaning": "Financial instrument whose value changes with an underlying and is settled later",
+    "reference": "PFRS 9 Appendix A"
   },
   {
     "id": "gl-afar-023",
     "subjectCode": "AFAR",
-    "answer": "STANDARD",
-    "clue": "Predetermined unit cost used to measure performance",
-    "meaning": "A predetermined cost of producing one unit under efficient conditions",
-    "reference": "Standard costing"
+    "answer": "HEDGE",
+    "clue": "Using an instrument to offset changes in value or cash flows of another item",
+    "meaning": "Designated relationship where an instrument offsets a risk of the hedged item",
+    "reference": "PFRS 9 Chapter 6"
   },
   {
     "id": "gl-afar-024",
@@ -948,7 +948,7 @@
     "subjectCode": "TAX",
     "answer": "COMMUNITY",
     "clue": "Local ___ tax: P5 basic plus a tax based on income",
-    "meaning": "Local tax of P5 basic plus P1 per P1,000 of income, up to P5,000",
+    "meaning": "Local tax of P5 basic plus P1 per P1,000 of income (additional tax up to P5,000)",
     "reference": "RA 7160 Sec. 157"
   },
   {
@@ -1051,9 +1051,9 @@
     "id": "gl-rfbt-012",
     "subjectCode": "RFBT",
     "answer": "PLEDGE",
-    "clue": "Security over movables delivered to the creditor",
+    "clue": "Repealed Civil Code security over movables delivered to the creditor (now PPSA)",
     "meaning": "Repealed Civil Code security over movables (replaced by RA 11057 / PPSA)",
-    "reference": "RA 11057 (PPSA) Secs. 12, 66 (repealing Civil Code Arts. 2093-2123)"
+    "reference": "RA 11057 Secs. 12, 66 (repealing Civil Code Arts. 2085-2123 as to movables)"
   },
   {
     "id": "gl-rfbt-013",
@@ -1106,10 +1106,10 @@
   {
     "id": "gl-rfbt-019",
     "subjectCode": "RFBT",
-    "answer": "AGENCY",
-    "clue": "Contract to represent another with that person's consent",
-    "meaning": "Contract to render service or act on behalf of another with consent",
-    "reference": "Civil Code Art. 1868"
+    "answer": "PERFECTION",
+    "clue": "PPSA step that makes a security interest effective against third parties",
+    "meaning": "Making a security interest effective against third parties, e.g. by registration",
+    "reference": "RA 11057 Sec. 12"
   },
   {
     "id": "gl-rfbt-020",
@@ -1434,9 +1434,9 @@
   {
     "id": "gl-mas-030",
     "subjectCode": "MAS",
-    "answer": "ADVISORY",
-    "clue": "MAS services giving findings and recommendations: ___ services",
-    "meaning": "Services developing findings and recommendations for the client to decide on",
-    "reference": "MAS practice standards"
+    "answer": "WACC",
+    "clue": "Overall required return from weighted costs of debt and equity (abbr.)",
+    "meaning": "Weighted average cost of capital: blended cost of all long-term financing",
+    "reference": "Cost of capital"
   }
 ]
