@@ -318,5 +318,1285 @@
     "difficulty": "medium",
     "topic": "Audit of Property, Plant, Equipment & Investments",
     "reference": "PSA 500"
+  },
+  {
+    "id": "aud-021",
+    "category": "theory",
+    "question": "Under PSA 200, professional skepticism is BEST described as:",
+    "options": [
+      "Assuming that management is dishonest unless proven otherwise",
+      "Accepting management's representations as sufficient evidence when management has been honest in prior audits",
+      "A requirement to examine every transaction in the accounting records",
+      "An attitude that includes a questioning mind, being alert to conditions that may indicate possible misstatement due to error or fraud, and a critical assessment of audit evidence"
+    ],
+    "answer": 3,
+    "explanation": "PSA 200 defines professional skepticism as an attitude that includes a questioning mind, being alert to conditions which may indicate possible misstatement due to error or fraud, and a critical assessment of audit evidence.\n\nIt is neither an assumption of dishonesty nor blind trust. Past honesty of management does not relieve the auditor of the need to keep a skeptical attitude, and skepticism does not mean testing 100% of transactions.",
+    "difficulty": "easy",
+    "topic": "Philippine Standards on Auditing (PSA) Overview",
+    "reference": "PSA 200"
+  },
+  {
+    "id": "aud-022",
+    "category": "theory",
+    "question": "PSA 200 explains that an audit gives reasonable, not absolute, assurance because of inherent limitations of an audit. Which of the following is NOT a source of those inherent limitations?",
+    "options": [
+      "The nature of financial reporting, which involves judgment and estimates",
+      "The nature of audit procedures, such as the possibility that management may not provide complete information",
+      "The need for the audit to be completed within a reasonable period of time and at a reasonable cost",
+      "The auditor's lack of independence from the audited entity"
+    ],
+    "answer": 3,
+    "explanation": "PSA 200 lists three sources of the inherent limitations of an audit:\n1. The nature of financial reporting (judgment, subjective estimates).\n2. The nature of audit procedures (e.g., management may withhold information, fraud may involve sophisticated concealment, the auditor has no legal power to search).\n3. Timeliness of financial reporting and the balance between benefit and cost.\n\nLack of independence is not an inherent limitation. Independence is an ethical requirement; if it is missing, the auditor should not perform the audit at all.",
+    "difficulty": "medium",
+    "topic": "Philippine Standards on Auditing (PSA) Overview",
+    "reference": "PSA 200"
+  },
+  {
+    "id": "aud-023",
+    "category": "theory",
+    "question": "Under PSA 210, which of the following is a PRECONDITION for an audit that the auditor must establish before accepting the engagement?",
+    "options": [
+      "Management guarantees that the financial statements contain no errors",
+      "The audit fee has been paid in full in advance",
+      "The entity has been profitable for the last three years",
+      "Management agrees that it acknowledges and understands its responsibility for the preparation of the financial statements, for internal control, and for giving the auditor access to information"
+    ],
+    "answer": 3,
+    "explanation": "PSA 210 requires the auditor to establish two preconditions for an audit:\n1. The financial reporting framework to be applied is acceptable.\n2. Management agrees that it acknowledges and understands its responsibility for (a) preparing the financial statements in accordance with the framework, (b) the internal control needed to prepare statements free from material misstatement, and (c) providing the auditor with access to all relevant information and persons.\n\nProfitability, advance payment of fees, and a guarantee of no errors are not preconditions.",
+    "difficulty": "easy",
+    "topic": "Philippine Standards on Auditing (PSA) Overview",
+    "reference": "PSA 210"
+  },
+  {
+    "id": "aud-024",
+    "category": "theory",
+    "question": "PSA 210 lists matters that the audit engagement letter SHALL include. Which of the following is NOT one of the required contents, although it is commonly included?",
+    "options": [
+      "The objective and scope of the audit of the financial statements",
+      "The responsibilities of the auditor and the responsibilities of management",
+      "Identification of the applicable financial reporting framework",
+      "The arrangements concerning fees and billing"
+    ],
+    "answer": 3,
+    "explanation": "PSA 210 requires the engagement letter to include: (a) the objective and scope of the audit; (b) the responsibilities of the auditor; (c) the responsibilities of management; (d) identification of the applicable financial reporting framework; and (e) reference to the expected form and content of any reports to be issued.\n\nFees and billing arrangements are listed in the application material as items the auditor MAY also include. They are not a required content.",
+    "difficulty": "medium",
+    "topic": "Philippine Standards on Auditing (PSA) Overview",
+    "reference": "PSA 210"
+  },
+  {
+    "id": "aud-025",
+    "category": "theory",
+    "question": "Under PSA 230, the auditor should complete the assembly of the final audit file on a timely basis after the date of the auditor's report. What is the appropriate time limit ordinarily given?",
+    "options": [
+      "Not more than 60 days after the date of the auditor's report",
+      "Not more than 30 days after the date of the auditor's report",
+      "Not more than 90 days after the end of the reporting period",
+      "Not more than 5 years after the date of the auditor's report"
+    ],
+    "answer": 0,
+    "explanation": "PSA 230 requires the auditor to assemble the audit documentation in an audit file and complete the administrative process of assembling the final audit file on a timely basis after the date of the auditor's report. The application material states that an appropriate time limit is ordinarily not more than 60 days after the date of the auditor's report.\n\nFive years is the usual minimum retention period for engagement documentation, not the assembly period.",
+    "difficulty": "easy",
+    "topic": "Philippine Standards on Auditing (PSA) Overview",
+    "reference": "PSA 230"
+  },
+  {
+    "id": "aud-026",
+    "category": "theory",
+    "question": "In exceptional circumstances, the auditor judges it necessary to depart from a relevant requirement in a PSA. According to PSA 200, what must the auditor do?",
+    "options": [
+      "Disclaim an opinion because the audit was not performed in accordance with PSAs",
+      "Simply omit the requirement, since departures from PSAs are left to professional judgment",
+      "Obtain written approval from the Auditing and Assurance Standards Council before issuing the report",
+      "Perform alternative audit procedures to achieve the aim of that requirement, and document the reasons for the departure"
+    ],
+    "answer": 3,
+    "explanation": "PSA 200 states that in exceptional circumstances the auditor may judge it necessary to depart from a relevant requirement. In that case the auditor shall perform alternative audit procedures to achieve the aim of that requirement. PSA 230 then requires the auditor to document how the alternative procedures achieve that aim and the reasons for the departure.\n\nThe need for departure is expected to arise only where the requirement is for a specific procedure that would be ineffective in the circumstances. It does not lead automatically to a disclaimer, and no AASC approval is needed.",
+    "difficulty": "hard",
+    "topic": "Philippine Standards on Auditing (PSA) Overview",
+    "reference": "PSA 200"
+  },
+  {
+    "id": "aud-027",
+    "category": "theory",
+    "question": "Under PSA 220 (Revised), Quality Management for an Audit of Financial Statements, who takes overall responsibility for managing and achieving quality on the audit engagement?",
+    "options": [
+      "The engagement quality reviewer",
+      "The firm's managing partner",
+      "The client's audit committee",
+      "The engagement partner"
+    ],
+    "answer": 3,
+    "explanation": "PSA 220 (Revised) requires the ENGAGEMENT PARTNER to take overall responsibility for managing and achieving quality on the audit engagement, including being sufficiently and appropriately involved throughout the engagement.\n\nThe engagement quality reviewer (PSQM 2) performs an objective evaluation of significant judgments but does not take over this responsibility. The firm's leadership is responsible for the system of quality management under PSQM 1, not for each individual engagement.",
+    "difficulty": "medium",
+    "topic": "Philippine Standards on Auditing (PSA) Overview",
+    "reference": "PSA 220 (Revised)"
+  },
+  {
+    "id": "aud-028",
+    "category": "theory",
+    "question": "An audit engagement partner has audited the same client for many years and has become close friends with the client's CFO. Which threat to the fundamental principles is MOST directly created?",
+    "options": [
+      "Familiarity threat",
+      "Self-review threat",
+      "Advocacy threat",
+      "Self-interest threat"
+    ],
+    "answer": 0,
+    "explanation": "A FAMILIARITY threat arises when, because of a long or close relationship with a client, a professional accountant becomes too sympathetic to the client's interests or too accepting of their work.\n\nLong association of senior personnel with an audit client is the standard example of a familiarity threat. Self-review involves evaluating one's own work, advocacy involves promoting the client's position, and self-interest involves a financial or other interest.",
+    "difficulty": "easy",
+    "topic": "Auditor's Professional Ethics & Responsibilities",
+    "reference": "Code of Ethics for Professional Accountants in the Philippines"
+  },
+  {
+    "id": "aud-029",
+    "category": "theory",
+    "question": "Under the Code of Ethics for Professional Accountants in the Philippines, an individual has served as ENGAGEMENT PARTNER on the audit of a public interest entity for seven cumulative years. What is the required cooling-off period before the individual may again serve on that audit?",
+    "options": [
+      "Two consecutive years",
+      "Three consecutive years",
+      "No cooling-off is required if the audit committee approves",
+      "Five consecutive years"
+    ],
+    "answer": 3,
+    "explanation": "For audits of public interest entities, a key audit partner may not serve for more than seven cumulative years (the time-on period). The cooling-off periods then are:\n- Engagement partner: 5 consecutive years\n- Engagement quality reviewer: 3 consecutive years\n- Other key audit partners: 2 consecutive years\n\nTherefore the former engagement partner must cool off for five consecutive years.",
+    "difficulty": "hard",
+    "topic": "Auditor's Professional Ethics & Responsibilities",
+    "reference": "Code of Ethics (Section 540, Long Association)"
+  },
+  {
+    "id": "aud-030",
+    "category": "theory",
+    "question": "An audit firm proposes to charge its audit fee as 2% of the client's reported net income for the year. Under the Code of Ethics, this arrangement is:",
+    "options": [
+      "Allowed, provided the arrangement is disclosed in the auditor's report",
+      "Allowed if the audit committee approves the arrangement in writing",
+      "Allowed, as long as the fee does not exceed 15% of the firm's total fees",
+      "Prohibited, because a firm shall not charge, directly or indirectly, a contingent fee for an audit engagement"
+    ],
+    "answer": 3,
+    "explanation": "A fee based on the client's reported net income is a CONTINGENT FEE, because the amount depends on the outcome or result of the work.\n\nThe Code states that a firm or network firm shall not charge directly or indirectly a contingent fee for an audit engagement. The self-interest threat created is so significant that no safeguard can reduce it to an acceptable level, so disclosure or approval does not cure it.",
+    "difficulty": "easy",
+    "topic": "Auditor's Professional Ethics & Responsibilities",
+    "reference": "Code of Ethics (Section 410, Fees)"
+  },
+  {
+    "id": "aud-031",
+    "category": "theory",
+    "question": "Which of the following disclosures of confidential client information is PERMITTED under the Code of Ethics without breaching the principle of confidentiality?",
+    "options": [
+      "Providing working papers to a quality review conducted by the professional or regulatory body",
+      "Telling a relative about a client's planned merger so the relative can buy the client's shares",
+      "Sharing a client's customer list with another client in the same industry",
+      "Using a former client's pricing information to win a bid for a new client"
+    ],
+    "answer": 0,
+    "explanation": "The Code allows disclosure of confidential information when (a) required by law, (b) permitted by law and authorized by the client, or (c) there is a professional duty or right to disclose, such as complying with a quality review of a professional or regulatory body, responding to an inquiry by a regulatory body, or protecting the accountant's interests in legal proceedings.\n\nUsing or disclosing confidential information for personal advantage or the advantage of third parties is prohibited, so the other three choices are breaches.",
+    "difficulty": "medium",
+    "topic": "Auditor's Professional Ethics & Responsibilities",
+    "reference": "Code of Ethics (Section 114, Confidentiality)"
+  },
+  {
+    "id": "aud-032",
+    "category": "theory",
+    "question": "During an audit, the auditor becomes aware of information about a possible non-compliance with laws and regulations (NOCLAR) by the client. Under the Code of Ethics, what should the auditor do FIRST?",
+    "options": [
+      "Immediately report the matter to the SEC or other appropriate authority without informing the client",
+      "Withdraw from the engagement immediately",
+      "Obtain an understanding of the matter and discuss it with the appropriate level of management and, where appropriate, those charged with governance",
+      "Ignore the matter if it does not directly affect amounts in the financial statements"
+    ],
+    "answer": 2,
+    "explanation": "Section 360 of the Code (Responding to NOCLAR) requires the auditor, upon becoming aware of possible non-compliance, to first obtain an understanding of the matter (the nature of the act, the circumstances, and its possible effects), and then discuss it with the appropriate level of management and, where appropriate, those charged with governance.\n\nOnly after that does the auditor determine whether further action is needed, such as reporting to an appropriate authority or withdrawing. Matters that are not clearly inconsequential must be addressed even if they do not directly affect amounts in the financial statements.",
+    "difficulty": "hard",
+    "topic": "Auditor's Professional Ethics & Responsibilities",
+    "reference": "Code of Ethics (Section 360, NOCLAR) / PSA 250 (Revised)"
+  },
+  {
+    "id": "aud-033",
+    "category": "theory",
+    "question": "A senior on the audit team inherits shares of stock of the firm's audit client (a direct financial interest). What should be done under the Code of Ethics?",
+    "options": [
+      "The senior may keep the shares as long as the amount is not material to the senior",
+      "Nothing, since the shares were received by inheritance and not purchased",
+      "The firm only needs to disclose the shareholding in the auditor's report",
+      "The senior must dispose of the entire direct financial interest as soon as practicable, or be removed from the audit team"
+    ],
+    "answer": 3,
+    "explanation": "A member of the audit team shall not hold a direct financial interest in an audit client, regardless of materiality. When such an interest is received through inheritance, gift or merger, the Code requires that a direct financial interest be disposed of as soon as practicable (for an indirect interest, enough must be disposed of so it is no longer material). Alternatively, the individual can be removed from the audit team.\n\nThe way the shares were acquired does not remove the self-interest threat.",
+    "difficulty": "medium",
+    "topic": "Auditor's Professional Ethics & Responsibilities",
+    "reference": "Code of Ethics (Section 510, Financial Interests)"
+  },
+  {
+    "id": "aud-034",
+    "category": "theory",
+    "question": "Under PSA 240, who has the PRIMARY responsibility for the prevention and detection of fraud?",
+    "options": [
+      "The external auditor",
+      "The Securities and Exchange Commission",
+      "Those charged with governance of the entity and management",
+      "The entity's external legal counsel"
+    ],
+    "answer": 2,
+    "explanation": "PSA 240 states that the primary responsibility for the prevention and detection of fraud rests with both those charged with governance of the entity and management.\n\nThe auditor is responsible for obtaining reasonable assurance that the financial statements as a whole are free from material misstatement, whether caused by fraud or error. Because of inherent limitations, some material misstatements may not be detected even when the audit is properly performed.",
+    "difficulty": "easy",
+    "topic": "Auditor's Professional Ethics & Responsibilities",
+    "reference": "PSA 240"
+  },
+  {
+    "id": "aud-035",
+    "category": "theory",
+    "question": "For an audit client that is a public interest entity, when total fees from that client represent more than a stated percentage of the firm's total fees for two consecutive years, the firm must disclose this to those charged with governance and consider a pre-issuance review by an accountant outside the firm. What is that percentage?",
+    "options": [
+      "15%",
+      "10%",
+      "20%",
+      "30%"
+    ],
+    "answer": 0,
+    "explanation": "Under the fee-dependency provisions of the Code, when total fees from a public interest entity audit client exceed 15% of the total fees received by the firm for two consecutive years, the firm shall disclose this fact to those charged with governance and determine whether a pre-issuance review by a professional accountant who is not a member of the firm is a safeguard that reduces the self-interest and intimidation threats.\n\nIf the fee level continues to exceed 15% for five consecutive years, the firm shall generally cease to be the auditor after the fifth year's opinion.",
+    "difficulty": "hard",
+    "topic": "Auditor's Professional Ethics & Responsibilities",
+    "reference": "Code of Ethics (Section 410, Fees)"
+  },
+  {
+    "id": "aud-036",
+    "category": "problem",
+    "question": "The auditor of Mabini Corporation uses profit before tax as the benchmark for overall materiality. Profit before tax is P8,000,000 and the auditor applies 5%. Performance materiality is set at 75% of overall materiality. What is performance materiality?",
+    "options": [
+      "P300,000",
+      "P400,000",
+      "P600,000",
+      "P6,000,000"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Overall materiality = P8,000,000 x 5% = P400,000\nStep 2: Performance materiality = P400,000 x 75% = P300,000\n\nUnder PSA 320, performance materiality is set below overall materiality to reduce to an appropriately low level the probability that the total of uncorrected and undetected misstatements exceeds materiality for the financial statements as a whole.",
+    "difficulty": "easy",
+    "topic": "Audit Planning, Risk Assessment, and Materiality",
+    "reference": "PSA 320"
+  },
+  {
+    "id": "aud-037",
+    "category": "problem",
+    "question": "For a trading company whose profits are volatile, the auditor uses total revenue as the benchmark and sets overall materiality at 1% of total revenue of P120,000,000. The firm's policy is to treat misstatements below 5% of overall materiality as clearly trivial for accumulation purposes. What is the clearly trivial threshold?",
+    "options": [
+      "P6,000,000",
+      "P1,200,000",
+      "P600,000",
+      "P60,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Overall materiality = P120,000,000 x 1% = P1,200,000\nStep 2: Clearly trivial threshold = P1,200,000 x 5% = P60,000\n\nUnder PSA 450, the auditor accumulates all misstatements identified during the audit other than those that are clearly trivial. Clearly trivial is not the same as 'not material'; it means matters of a wholly different (smaller) order of magnitude.",
+    "difficulty": "easy",
+    "topic": "Audit Planning, Risk Assessment, and Materiality",
+    "reference": "PSA 320 / PSA 450"
+  },
+  {
+    "id": "aud-038",
+    "category": "problem",
+    "question": "An auditor wants to keep audit risk at 5%. Inherent risk is assessed at 100% and control risk at 50%. Substantive analytical procedures are expected to have a 40% risk of failing to detect a material misstatement. Using the expanded audit risk model (AR = IR x CR x AP x TD), what is the allowable risk for tests of details (TD)?",
+    "options": [
+      "2.5%",
+      "10%",
+      "25%",
+      "40%"
+    ],
+    "answer": 2,
+    "explanation": "TD = AR / (IR x CR x AP)\n= 0.05 / (1.00 x 0.50 x 0.40)\n= 0.05 / 0.20\n= 0.25 or 25%\n\nBecause analytical procedures already provide some assurance, the tests of details can be planned with a higher allowable risk (25%) than if no analytical procedures were relied upon (which would give 0.05 / 0.50 = 10%).",
+    "difficulty": "hard",
+    "topic": "Audit Planning, Risk Assessment, and Materiality",
+    "reference": "PSA 200 / PSA 330"
+  },
+  {
+    "id": "aud-039",
+    "category": "theory",
+    "question": "Under PSA 315 (Revised 2019), risk assessment procedures SHALL include all of the following EXCEPT:",
+    "options": [
+      "Inquiries of management and others within the entity",
+      "Analytical procedures",
+      "Observation and inspection",
+      "Sending external confirmation requests for all receivable balances"
+    ],
+    "answer": 3,
+    "explanation": "PSA 315 (Revised 2019) states that risk assessment procedures shall include: (a) inquiries of management and of other appropriate individuals within the entity, including internal audit; (b) analytical procedures; and (c) observation and inspection.\n\nExternal confirmations (PSA 505) are generally further audit procedures performed in response to assessed risks, not required risk assessment procedures.",
+    "difficulty": "easy",
+    "topic": "Audit Planning, Risk Assessment, and Materiality",
+    "reference": "PSA 315 (Revised 2019)"
+  },
+  {
+    "id": "aud-040",
+    "category": "theory",
+    "question": "Under PSA 315 (Revised 2019), a SIGNIFICANT RISK is an identified risk of material misstatement:",
+    "options": [
+      "For which the assessment of inherent risk is close to the upper end of the spectrum of inherent risk, or that is to be treated as significant under other PSAs",
+      "That involves any transaction exceeding performance materiality",
+      "For which control risk has been assessed as low",
+      "That arises only from routine, non-complex transactions"
+    ],
+    "answer": 0,
+    "explanation": "PSA 315 (Revised 2019) defines a significant risk as an identified risk of material misstatement:\n(a) for which the assessment of inherent risk is close to the upper end of the spectrum of inherent risk, due to the degree to which inherent risk factors affect the combination of likelihood and magnitude of misstatement; or\n(b) that is to be treated as a significant risk under other PSAs (for example, fraud risks under PSA 240).\n\nSignificant risks are assessed on inherent risk, before considering controls, and often relate to non-routine or judgmental matters.",
+    "difficulty": "medium",
+    "topic": "Audit Planning, Risk Assessment, and Materiality",
+    "reference": "PSA 315 (Revised 2019)"
+  },
+  {
+    "id": "aud-041",
+    "category": "theory",
+    "question": "Under PSA 315 (Revised 2019), if the auditor does NOT plan to test the operating effectiveness of controls over an assertion, how is the risk of material misstatement for that assertion assessed?",
+    "options": [
+      "Control risk is assessed at a low level by default",
+      "The auditor does not assess the risk of material misstatement for that assertion",
+      "The auditor must assess control risk based on the design of controls alone",
+      "The risk of material misstatement is the same as the assessment of inherent risk"
+    ],
+    "answer": 3,
+    "explanation": "PSA 315 (Revised 2019) requires the auditor to assess inherent risk and control risk separately at the assertion level. If the auditor does not plan to test the operating effectiveness of controls, the assessment of control risk shall be such that the assessment of the risk of material misstatement is the same as the assessment of inherent risk (control risk is effectively at maximum).\n\nControl risk can only be assessed below maximum when the auditor intends to rely on controls and test their operating effectiveness.",
+    "difficulty": "hard",
+    "topic": "Audit Planning, Risk Assessment, and Materiality",
+    "reference": "PSA 315 (Revised 2019)"
+  },
+  {
+    "id": "aud-042",
+    "category": "theory",
+    "question": "Analytical procedures are REQUIRED at which of the following stages of the audit?",
+    "options": [
+      "At the risk assessment stage and near the end of the audit when forming an overall conclusion",
+      "Only as substantive procedures",
+      "Only near the end of the audit",
+      "At the risk assessment stage, as substantive procedures, and at the end of the audit"
+    ],
+    "answer": 0,
+    "explanation": "Analytical procedures are required:\n1. As risk assessment procedures (PSA 315 (Revised 2019)), to help identify risks of material misstatement.\n2. Near the end of the audit (PSA 520), to help form an overall conclusion on whether the financial statements are consistent with the auditor's understanding of the entity.\n\nUsing analytical procedures as substantive procedures is optional; the auditor decides based on the assessed risks and the effectiveness of the procedures.",
+    "difficulty": "easy",
+    "topic": "Audit Planning, Risk Assessment, and Materiality",
+    "reference": "PSA 315 (Revised 2019) / PSA 520"
+  },
+  {
+    "id": "aud-043",
+    "category": "theory",
+    "question": "Under PSA 300, which of the following is included in the AUDIT PLAN rather than in the overall audit strategy?",
+    "options": [
+      "The characteristics of the engagement that define its scope",
+      "The reporting objectives and timing of the audit",
+      "A description of the nature, timing and extent of planned risk assessment procedures and further audit procedures at the assertion level",
+      "The factors that are significant in directing the engagement team's efforts"
+    ],
+    "answer": 2,
+    "explanation": "PSA 300 distinguishes:\n- Overall audit strategy: sets the scope, timing and direction of the audit (engagement characteristics, reporting objectives and timing, significant factors, and the nature, timing and extent of resources).\n- Audit plan: more detailed; describes the nature, timing and extent of planned risk assessment procedures and of planned further audit procedures at the assertion level, and other planned procedures.\n\nThe audit strategy guides the development of the audit plan.",
+    "difficulty": "medium",
+    "topic": "Audit Planning, Risk Assessment, and Materiality",
+    "reference": "PSA 300"
+  },
+  {
+    "id": "aud-044",
+    "category": "theory",
+    "question": "Under PSA 240, which risk is treated as a risk of material misstatement due to fraud in EVERY audit and CANNOT be rebutted by the auditor?",
+    "options": [
+      "The risk of fraud in revenue recognition",
+      "The risk of fraudulent inventory counts",
+      "The risk of misappropriation of petty cash",
+      "The risk of management override of controls"
+    ],
+    "answer": 3,
+    "explanation": "PSA 240 states that the risk of management override of controls is present in all entities and is a significant risk due to fraud. It cannot be rebutted, so the auditor must always perform procedures such as testing journal entries, reviewing accounting estimates for bias, and evaluating the business rationale of significant unusual transactions.\n\nThe presumed risk of fraud in revenue recognition can be rebutted if the auditor concludes it is not applicable, but the reasons must be documented.",
+    "difficulty": "medium",
+    "topic": "Audit Planning, Risk Assessment, and Materiality",
+    "reference": "PSA 240"
+  },
+  {
+    "id": "aud-045",
+    "category": "theory",
+    "question": "Which of the following combinations of duties performed by one employee is the MOST serious weakness in internal control over cash receipts?",
+    "options": [
+      "Handling customer remittances and posting to the accounts receivable subsidiary ledger",
+      "Opening mail and preparing a list of remittances",
+      "Preparing the deposit slip and taking the deposit to the bank",
+      "Approving credit and preparing the aging schedule"
+    ],
+    "answer": 0,
+    "explanation": "Good internal control separates three functions: custody of assets, authorization, and recording.\n\nAn employee who both handles cash receipts (custody) and posts to customer accounts (recording) can steal collections and hide the theft by altering customer records, for example through lapping. This is the most serious incompatibility among the choices.",
+    "difficulty": "easy",
+    "topic": "Internal Control Evaluation and IT Environment Audits",
+    "reference": "PSA 315 (Revised 2019) / Internal Control"
+  },
+  {
+    "id": "aud-046",
+    "category": "theory",
+    "question": "Under PSA 265, how should the auditor communicate SIGNIFICANT DEFICIENCIES in internal control identified during the audit to those charged with governance?",
+    "options": [
+      "Orally, at the next annual stockholders' meeting",
+      "Communication is optional if management has already been told",
+      "Only in the auditor's report as an Other Matter paragraph",
+      "In writing, on a timely basis"
+    ],
+    "answer": 3,
+    "explanation": "PSA 265 requires the auditor to communicate significant deficiencies in internal control identified during the audit in writing to those charged with governance on a timely basis.\n\nThe auditor also communicates to management, at an appropriate level, significant deficiencies (in writing) and other deficiencies that merit management's attention. Telling management does not replace the written communication to those charged with governance.",
+    "difficulty": "medium",
+    "topic": "Internal Control Evaluation and IT Environment Audits",
+    "reference": "PSA 265"
+  },
+  {
+    "id": "aud-047",
+    "category": "theory",
+    "question": "The auditor plans to rely on controls that have NOT changed since they were last tested and that do NOT mitigate a significant risk. Under PSA 330, how often must the operating effectiveness of these controls be tested?",
+    "options": [
+      "Every audit, without exception",
+      "At least once in every third audit, with some controls tested in each audit",
+      "Only once, when the controls were first implemented",
+      "At least once every five audits"
+    ],
+    "answer": 1,
+    "explanation": "PSA 330 allows the auditor to use audit evidence from previous audits about the operating effectiveness of specific controls if the controls have not changed. In that case the auditor shall test the controls at least once in every third audit, and shall test some controls each audit to avoid testing all relied-upon controls in a single period.\n\nHowever, controls that mitigate a SIGNIFICANT risk must be tested in the current period if the auditor plans to rely on them.",
+    "difficulty": "hard",
+    "topic": "Internal Control Evaluation and IT Environment Audits",
+    "reference": "PSA 330"
+  },
+  {
+    "id": "aud-048",
+    "category": "theory",
+    "question": "Under PSA 315 (Revised 2019), which of the following is NOT one of the components of the entity's system of internal control?",
+    "options": [
+      "The control environment",
+      "The entity's risk assessment process",
+      "Control activities",
+      "The external auditor's substantive procedures"
+    ],
+    "answer": 3,
+    "explanation": "PSA 315 (Revised 2019) identifies five components of the system of internal control:\n1. Control environment\n2. The entity's risk assessment process\n3. The entity's process to monitor the system of internal control\n4. The information system and communication\n5. Control activities\n\nThe external auditor's procedures are not part of the entity's internal control.",
+    "difficulty": "easy",
+    "topic": "Internal Control Evaluation and IT Environment Audits",
+    "reference": "PSA 315 (Revised 2019)"
+  },
+  {
+    "id": "aud-049",
+    "category": "theory",
+    "question": "The auditor prepares a set of dummy transactions, both valid and invalid, processes them using the client's application program under the auditor's control, and compares the output with predetermined results. This technique is called:",
+    "options": [
+      "Parallel simulation",
+      "Test data approach",
+      "Integrated test facility",
+      "Generalized audit software"
+    ],
+    "answer": 1,
+    "explanation": "In the TEST DATA approach, the auditor processes the auditor's own fictitious transactions through the CLIENT'S program and compares the results with expected results to test whether programmed controls work.\n\n- Parallel simulation: the auditor uses the auditor's OWN program to reprocess the client's ACTUAL data and compares results.\n- Integrated test facility: fictitious transactions are run against a dummy entity within the client's live system during normal processing.\n- Generalized audit software: packages used to extract and analyze client data files.",
+    "difficulty": "medium",
+    "topic": "Internal Control Evaluation and IT Environment Audits",
+    "reference": "PSA 315 (Revised 2019) / CAATs"
+  },
+  {
+    "id": "aud-050",
+    "category": "theory",
+    "question": "Which general IT control BEST prevents unauthorized changes to application programs?",
+    "options": [
+      "Use of batch totals during data entry",
+      "Program change management procedures requiring authorization, testing and approval before changes are moved into production",
+      "Check digits on customer account numbers",
+      "Reconciliation of the sales journal with the general ledger"
+    ],
+    "answer": 1,
+    "explanation": "Program change controls are general IT controls. They require that changes to programs be requested, authorized, tested and approved, and that only authorized personnel can move changes into the live (production) environment. This prevents unauthorized or untested changes.\n\nBatch totals and check digits are application input controls, and reconciling the sales journal to the general ledger is a manual detective control over recorded amounts, not over program changes.",
+    "difficulty": "medium",
+    "topic": "Internal Control Evaluation and IT Environment Audits",
+    "reference": "PSA 315 (Revised 2019)"
+  },
+  {
+    "id": "aud-051",
+    "category": "theory",
+    "question": "A client uses a service organization to process its payroll. The user auditor plans to RELY on controls at the service organization to reduce substantive testing. Under PSA 402, which report from the service auditor is needed?",
+    "options": [
+      "A Type 1 report on the description and design of controls",
+      "A Type 2 report on the description, design and operating effectiveness of controls",
+      "A management letter issued by the service organization's internal auditor",
+      "A compilation report on the service organization's financial statements"
+    ],
+    "answer": 1,
+    "explanation": "PSA 402 describes two types of service auditor reports:\n- Type 1: covers the description and the design of controls at a specified date. It helps the user auditor understand the controls but does NOT provide evidence of operating effectiveness.\n- Type 2: also covers the operating effectiveness of controls over a specified period.\n\nTo rely on controls at the service organization (i.e., assess control risk below maximum), the user auditor needs evidence of operating effectiveness, such as a Type 2 report.",
+    "difficulty": "hard",
+    "topic": "Internal Control Evaluation and IT Environment Audits",
+    "reference": "PSA 402"
+  },
+  {
+    "id": "aud-052",
+    "category": "theory",
+    "question": "Which of the following types of audit evidence is generally the MOST reliable?",
+    "options": [
+      "A confirmation of a bank balance received directly by the auditor from the bank",
+      "Copies of vendor invoices provided by the client",
+      "Oral explanations from the client's accounting staff",
+      "An internally prepared schedule of accounts receivable"
+    ],
+    "answer": 0,
+    "explanation": "PSA 500 notes that the reliability of audit evidence:\n- increases when it is obtained from independent sources outside the entity;\n- is greater when obtained directly by the auditor;\n- is greater in documentary form than oral;\n- is greater for original documents than photocopies.\n\nA bank confirmation received directly by the auditor satisfies all of these, so it is the most reliable among the choices.",
+    "difficulty": "easy",
+    "topic": "Audit Evidence, Substantive Procedures, and Sampling",
+    "reference": "PSA 500"
+  },
+  {
+    "id": "aud-053",
+    "category": "theory",
+    "question": "The auditor selects a sample of shipping documents and traces them to the related entries in the sales journal. This procedure PRIMARILY tests which assertion?",
+    "options": [
+      "Occurrence of sales",
+      "Completeness of sales",
+      "Cut-off of purchases",
+      "Classification of sales"
+    ],
+    "answer": 1,
+    "explanation": "Direction of testing matters:\n- Tracing from source documents (shipping documents) forward to the accounting records tests COMPLETENESS: were all shipments recorded as sales?\n- Vouching from the accounting records back to source documents tests OCCURRENCE (existence): did recorded sales really happen?\n\nStarting from shipping documents and looking for the journal entry is therefore a completeness test.",
+    "difficulty": "easy",
+    "topic": "Audit Evidence, Substantive Procedures, and Sampling",
+    "reference": "PSA 500"
+  },
+  {
+    "id": "aud-054",
+    "category": "theory",
+    "question": "In substantive testing using sampling, which sampling risk relates to the EFFECTIVENESS of the audit and could cause the auditor to reach an inappropriate audit opinion?",
+    "options": [
+      "Risk of incorrect rejection",
+      "Non-sampling risk",
+      "Risk of incorrect acceptance",
+      "Risk of assessing control risk too high"
+    ],
+    "answer": 2,
+    "explanation": "Under PSA 530:\n- Risk of incorrect ACCEPTANCE (tests of details) and risk of assessing control risk too LOW (tests of controls) affect audit EFFECTIVENESS. The auditor concludes a balance is fairly stated, or controls are effective, when they are not, which may lead to an inappropriate opinion.\n- Risk of incorrect REJECTION and risk of assessing control risk too HIGH affect audit EFFICIENCY; they usually lead to extra work that eventually corrects the wrong conclusion.\n\nNon-sampling risk is not a sampling risk.",
+    "difficulty": "medium",
+    "topic": "Audit Evidence, Substantive Procedures, and Sampling",
+    "reference": "PSA 530"
+  },
+  {
+    "id": "aud-055",
+    "category": "theory",
+    "question": "Management refuses to provide the written representation confirming that it has fulfilled its responsibility for the preparation of the financial statements and for providing the auditor with all relevant information. Under PSA 580, the auditor shall:",
+    "options": [
+      "Issue an unmodified opinion with an Emphasis of Matter paragraph",
+      "Express a qualified opinion",
+      "Express an adverse opinion",
+      "Disclaim an opinion on the financial statements"
+    ],
+    "answer": 3,
+    "explanation": "PSA 580 states that if management does not provide the written representations about its responsibilities for the preparation of the financial statements and for providing information and access (as required by PSA 580), the auditor shall disclaim an opinion in accordance with PSA 705 (Revised).\n\nThis is because those representations are so fundamental that, without them, the auditor cannot obtain sufficient appropriate evidence, and the possible effects are both material and pervasive. The auditor also re-evaluates management's integrity.",
+    "difficulty": "hard",
+    "topic": "Audit Evidence, Substantive Procedures, and Sampling",
+    "reference": "PSA 580"
+  },
+  {
+    "id": "aud-056",
+    "category": "theory",
+    "question": "Which of the following events occurring after the reporting period but before the financial statements are authorized for issue would REQUIRE ADJUSTMENT of the financial statements?",
+    "options": [
+      "A fire destroyed one of the client's warehouses in February",
+      "The client issued additional ordinary shares in January",
+      "A major customer was declared bankrupt in January because of a financial deterioration that existed at year-end",
+      "The market value of the client's investments declined sharply in February"
+    ],
+    "answer": 2,
+    "explanation": "Under PAS 10, adjusting events provide evidence of conditions that EXISTED at the end of the reporting period. The bankruptcy of a customer resulting from a deterioration that already existed at year-end confirms that the receivable was impaired at year-end, so the allowance must be adjusted.\n\nThe fire, the share issue, and the decline in market value after year-end reflect conditions arising AFTER the reporting period; they are non-adjusting events that may need disclosure. PSA 560 requires the auditor to perform procedures to identify such events.",
+    "difficulty": "medium",
+    "topic": "Audit Evidence, Substantive Procedures, and Sampling",
+    "reference": "PSA 560 / PAS 10"
+  },
+  {
+    "id": "aud-057",
+    "category": "problem",
+    "question": "In testing inventory pricing, the auditor examined a sample with a recorded (book) value of P400,000 and found an audited value of P388,000. The population's total book value is P5,000,000. Using ratio estimation, what is the projected misstatement for the population?",
+    "options": [
+      "P12,000 overstatement",
+      "P120,000 overstatement",
+      "P150,000 overstatement",
+      "P180,000 overstatement"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Misstatement in sample = P400,000 - P388,000 = P12,000 overstatement\nStep 2: Misstatement ratio = P12,000 / P400,000 = 3%\nStep 3: Projected misstatement = 3% x P5,000,000 = P150,000 overstatement\n\nPSA 530 requires the auditor to project misstatements found in the sample to the population and compare the result (plus an allowance for sampling risk) with tolerable misstatement.",
+    "difficulty": "medium",
+    "topic": "Audit Evidence, Substantive Procedures, and Sampling",
+    "reference": "PSA 530"
+  },
+  {
+    "id": "aud-058",
+    "category": "problem",
+    "question": "Using difference estimation, the auditor selected 100 accounts from a population of 4,000 accounts receivable. The sample's total book value exceeded its total audited value by P2,500. What is the projected misstatement of the population?",
+    "options": [
+      "P2,500 overstatement",
+      "P40,000 overstatement",
+      "P100,000 overstatement",
+      "P250,000 overstatement"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Average difference per sample item = P2,500 / 100 = P25 (overstatement)\nStep 2: Projected misstatement = P25 x 4,000 items = P100,000 overstatement\n\nDifference estimation uses the average difference per item multiplied by the number of items in the population.",
+    "difficulty": "easy",
+    "topic": "Audit Evidence, Substantive Procedures, and Sampling",
+    "reference": "PSA 530"
+  },
+  {
+    "id": "aud-059",
+    "category": "problem",
+    "question": "In an attribute sampling test of controls, the auditor examined 80 vouchers and found 3 deviations. The tolerable deviation rate is 8%. Based on the statistical table for the desired confidence level, the upper deviation limit is 9.4%. What is the allowance for sampling risk, and may the auditor rely on the control as planned?",
+    "options": [
+      "3.75%; yes, because the sample deviation rate is below the tolerable rate",
+      "4.25%; yes, because the allowance is below the tolerable rate",
+      "5.65%; no, because the upper deviation limit exceeds the tolerable rate",
+      "1.40%; no, because the sample deviation rate exceeds the tolerable rate"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Sample deviation rate = 3 / 80 = 3.75%\nStep 2: Allowance for sampling risk = Upper deviation limit - Sample deviation rate = 9.4% - 3.75% = 5.65%\nStep 3: Compare the upper deviation limit (9.4%) with the tolerable rate (8%).\n\nBecause the upper deviation limit exceeds the tolerable rate, the sample does not support the planned reliance. The auditor should assess control risk higher than planned and increase substantive procedures (or test other controls).",
+    "difficulty": "hard",
+    "topic": "Audit Evidence, Substantive Procedures, and Sampling",
+    "reference": "PSA 530"
+  },
+  {
+    "id": "aud-060",
+    "category": "problem",
+    "question": "Using monetary unit sampling with a sampling interval of P50,000, the auditor found one misstatement: an account with a book value of P20,000 had an audited value of P16,000. What is the projected misstatement for this item?",
+    "options": [
+      "P4,000",
+      "P10,000",
+      "P20,000",
+      "P50,000"
+    ],
+    "answer": 1,
+    "explanation": "In monetary unit sampling, when the book value of the misstated item is LESS than the sampling interval, the misstatement is projected using the tainting percentage.\n\nStep 1: Tainting = (P20,000 - P16,000) / P20,000 = 20%\nStep 2: Projected misstatement = 20% x P50,000 sampling interval = P10,000\n\nIf the item's book value had been equal to or greater than the interval, the projected misstatement would simply be the actual misstatement.",
+    "difficulty": "hard",
+    "topic": "Audit Evidence, Substantive Procedures, and Sampling",
+    "reference": "PSA 530"
+  },
+  {
+    "id": "aud-061",
+    "category": "theory",
+    "question": "Which audit procedure is MOST effective in detecting check KITING at year-end?",
+    "options": [
+      "Preparing a bank transfer schedule for transfers made shortly before and after year-end",
+      "Counting the petty cash fund on a surprise basis",
+      "Confirming the bank balance using the standard bank confirmation form",
+      "Recomputing interest income on savings deposits"
+    ],
+    "answer": 0,
+    "explanation": "Kiting means covering a cash shortage in one bank by transferring money from another bank near year-end, so that the same cash appears in both accounts (the deposit is recorded before the withdrawal is recorded).\n\nA bank transfer schedule compares, for each interbank transfer near year-end, the dates recorded in the books and the dates the banks recorded the withdrawal and the deposit. This reveals transfers counted in two places at once.",
+    "difficulty": "medium",
+    "topic": "Audit of Cash and Cash Equivalents",
+    "reference": "PSA 330 / Audit of Cash"
+  },
+  {
+    "id": "aud-062",
+    "category": "problem",
+    "question": "Del Pilar Company's cash in bank per books on December 31, 2026 is P350,000. The bank statement shows: an NSF customer check returned, P12,000; bank service charge, P800; and a note receivable of P50,000 collected by the bank for the company. The auditor also found that a check for P4,500 issued to a supplier was recorded in the books as P5,400. None of these items has been recorded. What is the adjusted cash balance?",
+    "options": [
+      "P386,300",
+      "P388,100",
+      "P386,500",
+      "P400,900"
+    ],
+    "answer": 1,
+    "explanation": "Adjusted book balance:\nBalance per books: P350,000\nAdd: Note collected by bank: P50,000\nAdd: Book error (check recorded P900 too high: P5,400 - P4,500): P900\nLess: NSF check: (P12,000)\nLess: Bank service charge: (P800)\nAdjusted balance: P388,100",
+    "difficulty": "medium",
+    "topic": "Audit of Cash and Cash Equivalents",
+    "reference": "Audit Problems - Bank Reconciliation"
+  },
+  {
+    "id": "aud-063",
+    "category": "problem",
+    "question": "The auditor gathered the following for Rizal Trading at December 31, 2026:\n- Cash on hand, P25,000, which includes a customer's postdated check of P15,000 and an employee IOU of P2,000\n- Cash in bank (current account), P400,000\n- Petty cash fund, P10,000, of which P3,000 is represented by unreplenished expense vouchers\n- 3-month treasury bill purchased December 1, 2026, maturing February 28, 2027, P200,000\n- 6-month time deposit, P300,000\nWhat amount should be reported as cash and cash equivalents?",
+    "options": [
+      "P618,000",
+      "P630,000",
+      "P915,000",
+      "P615,000"
+    ],
+    "answer": 3,
+    "explanation": "Cash on hand: P25,000 - P15,000 postdated check - P2,000 IOU = P8,000\nCash in bank: P400,000\nPetty cash: P10,000 - P3,000 vouchers = P7,000\nTreasury bill (original maturity of 3 months or less): P200,000\nTotal cash and cash equivalents: P615,000\n\nThe postdated check and IOU are receivables, the vouchers are expenses, and the 6-month time deposit is a short-term investment because its original maturity exceeds three months (PAS 7).",
+    "difficulty": "medium",
+    "topic": "Audit of Cash and Cash Equivalents",
+    "reference": "PAS 7 / Audit Problems"
+  },
+  {
+    "id": "aud-064",
+    "category": "problem",
+    "question": "In preparing a proof of cash, the auditor found that bank credits (receipts) for December 2026 totaled P900,000. Deposits in transit were P60,000 on November 30 and P75,000 on December 31. There were no other reconciling items affecting receipts. What were the cash receipts recorded in the books in December?",
+    "options": [
+      "P885,000",
+      "P900,000",
+      "P915,000",
+      "P1,035,000"
+    ],
+    "answer": 2,
+    "explanation": "Book receipts = Bank receipts - Deposits in transit, beginning + Deposits in transit, ending\n= P900,000 - P60,000 + P75,000\n= P915,000\n\nThe November 30 deposit in transit was recorded by the books in November but by the bank in December, so it is deducted. The December 31 deposit in transit was recorded by the books in December but not yet by the bank, so it is added.",
+    "difficulty": "easy",
+    "topic": "Audit of Cash and Cash Equivalents",
+    "reference": "Audit Problems - Proof of Cash"
+  },
+  {
+    "id": "aud-065",
+    "category": "problem",
+    "question": "In a proof of cash for December 2026, the bank statement shows total charges (disbursements) of P780,000. These include an NSF customer check of P8,000 and a service charge of P500, both charged in December and not yet recorded in the books. Outstanding checks were P42,000 on November 30 and P51,000 on December 31. What were the cash disbursements recorded in the books in December?",
+    "options": [
+      "P771,500",
+      "P789,000",
+      "P780,500",
+      "P762,500"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Checks paid by the bank in December = P780,000 - P8,000 NSF - P500 service charge = P771,500\nStep 2: Book disbursements = Checks paid by bank - Outstanding checks, beginning + Outstanding checks, ending\n= P771,500 - P42,000 + P51,000\n= P780,500\n\nThe NSF check and service charge are removed because they were charged by the bank but not recorded in the books in December.",
+    "difficulty": "hard",
+    "topic": "Audit of Cash and Cash Equivalents",
+    "reference": "Audit Problems - Proof of Cash"
+  },
+  {
+    "id": "aud-066",
+    "category": "problem",
+    "question": "The December 31, 2026 bank statement of Luna Corporation shows a balance of P620,000. Deposits in transit are P45,000. The client's list of outstanding checks totals P88,000, which includes a certified check of P10,000. The bank also erroneously credited Luna's account for a P20,000 deposit belonging to another company. What is the adjusted (correct) cash balance?",
+    "options": [
+      "P557,000",
+      "P567,000",
+      "P587,000",
+      "P607,000"
+    ],
+    "answer": 1,
+    "explanation": "Balance per bank: P620,000\nAdd: Deposits in transit: P45,000\nLess: Outstanding checks (P88,000 - P10,000 certified check): (P78,000)\nLess: Bank error - deposit of another company: (P20,000)\nAdjusted balance: P567,000\n\nA certified check is NOT an outstanding check, because the bank already deducted the amount from the depositor's account when it certified the check.",
+    "difficulty": "hard",
+    "topic": "Audit of Cash and Cash Equivalents",
+    "reference": "Audit Problems - Bank Reconciliation"
+  },
+  {
+    "id": "aud-067",
+    "category": "problem",
+    "question": "Cash in bank per books of Aguinaldo Inc. on December 31, 2026 is P500,000. The auditor found that the books were kept open, and collections from customers of P85,000 received January 1-5, 2027 were recorded as December receipts. Included in the cash balance is also a customer's check of P30,000 dated January 15, 2027. What is the correct cash balance, and what is the adjusting entry?",
+    "options": [
+      "P385,000; debit Accounts Receivable and credit Cash for P115,000",
+      "P415,000; debit Accounts Receivable and credit Cash for P85,000",
+      "P470,000; debit Sales and credit Cash for P30,000",
+      "P385,000; debit Cash and credit Accounts Receivable for P115,000"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Correct cash = P500,000 - P85,000 January collections - P30,000 postdated check = P385,000\nStep 2: Adjusting entry:\nDr Accounts Receivable P115,000\n   Cr Cash P115,000\n\nCollections received after year-end belong to the next period (cut-off), and a postdated check is not cash until its date, so both are restored to receivables. Keeping the books open to improve year-end cash is called window dressing.",
+    "difficulty": "medium",
+    "topic": "Audit of Cash and Cash Equivalents",
+    "reference": "Audit Problems - Cut-off / Window Dressing"
+  },
+  {
+    "id": "aud-068",
+    "category": "problem",
+    "question": "On a surprise count on December 31, 2026, the auditor found the following in the P20,000 imprest petty cash fund of Jacinto Store: currency and coins, P6,250; approved paid vouchers for expenses not yet replenished, P9,800; and an employee's IOU, P1,500. What amount should be reported as petty cash in the December 31, 2026 statement of financial position?",
+    "options": [
+      "P7,750",
+      "P8,700",
+      "P6,250",
+      "P10,200"
+    ],
+    "answer": 2,
+    "explanation": "Only currency and coins actually on hand are cash: P6,250.\n\n- Paid vouchers (P9,800) are expenses to be recorded.\n- The IOU (P1,500) is a receivable from the employee.\n- Shortage = P20,000 - (P6,250 + P9,800 + P1,500) = P2,450, which is charged to the custodian (receivable) or to loss.\n\nThe petty cash balance reported is P6,250.",
+    "difficulty": "medium",
+    "topic": "Audit of Cash and Cash Equivalents",
+    "reference": "Audit Problems - Petty Cash"
+  },
+  {
+    "id": "aud-069",
+    "category": "problem",
+    "question": "Cash per books of Silang Corp. is P712,000 at December 31, 2026. The auditor found that a December customer deposit of P18,000 was recorded in the books as P81,000. The bank also credited interest income of P1,200 not yet recorded by the company. What is the adjusted cash balance?",
+    "options": [
+      "P650,200",
+      "P647,800",
+      "P713,200",
+      "P776,200"
+    ],
+    "answer": 0,
+    "explanation": "Balance per books: P712,000\nLess: Book error (deposit overstated: P81,000 - P18,000): (P63,000)\nAdd: Interest credited by bank: P1,200\nAdjusted balance: P650,200",
+    "difficulty": "easy",
+    "topic": "Audit of Cash and Cash Equivalents",
+    "reference": "Audit Problems - Bank Reconciliation"
+  },
+  {
+    "id": "aud-070",
+    "category": "theory",
+    "question": "Confirmation of accounts receivable with customers PRIMARILY provides evidence about which assertion?",
+    "options": [
+      "Existence",
+      "Valuation (collectibility)",
+      "Completeness",
+      "Presentation"
+    ],
+    "answer": 0,
+    "explanation": "Positive confirmation of receivables mainly tests EXISTENCE: the customer confirms that the recorded amount is owed.\n\nA customer may confirm a balance they cannot pay, so confirmation gives limited evidence of collectibility (valuation); that is tested through aging analysis and review of subsequent collections. Confirmation also gives little evidence of completeness, because accounts not recorded are not selected.",
+    "difficulty": "easy",
+    "topic": "Audit of Receivables & Sales Transactions",
+    "reference": "PSA 505"
+  },
+  {
+    "id": "aud-071",
+    "category": "problem",
+    "question": "Bataan Company's aging of accounts receivable on December 31, 2026 is:\n- 0-30 days: P1,200,000 (1% uncollectible)\n- 31-60 days: P500,000 (5%)\n- 61-90 days: P200,000 (20%)\n- Over 90 days: P100,000 (50%)\nThe allowance for doubtful accounts has an unadjusted CREDIT balance of P40,000. What is the doubtful accounts expense for 2026?",
+    "options": [
+      "P40,000",
+      "P127,000",
+      "P87,000",
+      "P167,000"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Required ending allowance:\nP1,200,000 x 1% = P12,000\nP500,000 x 5% = P25,000\nP200,000 x 20% = P40,000\nP100,000 x 50% = P50,000\nTotal = P127,000\n\nStep 2: Expense = Required allowance - Existing credit balance = P127,000 - P40,000 = P87,000",
+    "difficulty": "medium",
+    "topic": "Audit of Receivables & Sales Transactions",
+    "reference": "PFRS 9 / Audit Problems"
+  },
+  {
+    "id": "aud-072",
+    "category": "problem",
+    "question": "Accounts receivable per ledger of Mabuhay Corp. on December 31, 2026 is P1,800,000. The auditor found that it includes:\n- Goods shipped on consignment to a dealer, billed at selling price of P120,000 (cost P80,000), still unsold by the dealer\n- Advances to company officers, P50,000\n- An invoice of P75,000 for goods shipped FOB shipping point on January 3, 2027, recorded as a December sale\nWhat is the correct trade accounts receivable?",
+    "options": [
+      "P1,595,000",
+      "P1,605,000",
+      "P1,630,000",
+      "P1,555,000"
+    ],
+    "answer": 3,
+    "explanation": "Balance per ledger: P1,800,000\nLess: Consigned goods billed at selling price (no sale yet; the consignor still owns the goods): (P120,000)\nLess: Advances to officers (reclassify to non-trade receivables): (P50,000)\nLess: January 2027 shipment recorded as a December sale (cut-off error): (P75,000)\nCorrect trade accounts receivable: P1,555,000\n\nThe whole billed amount (P120,000), not the cost, is removed from receivables; the cost of P80,000 is restored to inventory.",
+    "difficulty": "hard",
+    "topic": "Audit of Receivables & Sales Transactions",
+    "reference": "PFRS 15 / Audit Problems"
+  },
+  {
+    "id": "aud-073",
+    "category": "problem",
+    "question": "Marikina Corp. uses a periodic inventory system, and its December 31, 2026 physical count was correctly taken. The auditor found these sales cut-off errors:\n(1) Goods shipped FOB shipping point on December 29, 2026 were invoiced on January 4, 2027 for P90,000 (cost P60,000) and recorded as January sales. The goods were excluded from the count.\n(2) Goods shipped FOB shipping point on January 2, 2027 were recorded as December 2026 sales for P50,000 (cost P35,000). The goods were included in the count.\nWhat is the net effect of correcting these errors on 2026 net income?",
+    "options": [
+      "Increase of P15,000",
+      "Increase of P40,000",
+      "Increase of P140,000",
+      "Decrease of P10,000"
+    ],
+    "answer": 1,
+    "explanation": "Because the physical count was correct, ending inventory and cost of sales are already right. Only sales need to be corrected.\n\n(1) Title passed on December 29 (FOB shipping point), so the P90,000 sale belongs to 2026: net income increases by P90,000.\n(2) Title passed only on January 2, 2027, so the P50,000 sale must be reversed from 2026: net income decreases by P50,000.\n\nNet effect = P90,000 - P50,000 = increase of P40,000.",
+    "difficulty": "hard",
+    "topic": "Audit of Receivables & Sales Transactions",
+    "reference": "PFRS 15 / Audit Problems"
+  },
+  {
+    "id": "aud-074",
+    "category": "problem",
+    "question": "On September 1, 2026, Tarlac Inc. accepted a P600,000, 12% one-year note from a customer. Principal and interest are due on September 1, 2027. The company recorded no interest in 2026. What adjusting entry should the auditor propose at December 31, 2026?",
+    "options": [
+      "Debit Interest Receivable P24,000; credit Interest Income P24,000",
+      "Debit Interest Receivable P72,000; credit Interest Income P72,000",
+      "Debit Interest Receivable P48,000; credit Interest Income P48,000",
+      "No entry; interest is recognized only when collected"
+    ],
+    "answer": 0,
+    "explanation": "Accrued interest from September 1 to December 31, 2026 (4 months):\nP600,000 x 12% x 4/12 = P24,000\n\nAdjusting entry:\nDr Interest Receivable P24,000\n   Cr Interest Income P24,000\n\nInterest is recognized as it is earned over time, not when collected.",
+    "difficulty": "easy",
+    "topic": "Audit of Receivables & Sales Transactions",
+    "reference": "PFRS 9 / Audit Problems"
+  },
+  {
+    "id": "aud-075",
+    "category": "problem",
+    "question": "On January 1, 2026, Pampanga Co. sold equipment and received a P1,000,000 non-interest-bearing note due on December 31, 2028. The prevailing interest rate for similar notes is 10%, and the present value of 1 at 10% for 3 periods is 0.7513. The company recorded the note at face value. What is the correct carrying amount of the note receivable on December 31, 2026?",
+    "options": [
+      "P826,430",
+      "P751,300",
+      "P900,000",
+      "P1,000,000"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Initial measurement at present value = P1,000,000 x 0.7513 = P751,300\nStep 2: Interest income for 2026 (effective interest) = P751,300 x 10% = P75,130\nStep 3: Carrying amount, December 31, 2026 = P751,300 + P75,130 = P826,430\n\nA long-term non-interest-bearing note is measured at amortized cost using the effective interest method. Recording it at face value overstates the receivable and the gain on sale.",
+    "difficulty": "hard",
+    "topic": "Audit of Receivables & Sales Transactions",
+    "reference": "PFRS 9 / Audit Problems"
+  },
+  {
+    "id": "aud-076",
+    "category": "problem",
+    "question": "During 2026, the allowance for doubtful accounts of Cavite Corp. had a beginning balance of P80,000. Accounts of P65,000 were written off, and P10,000 of accounts written off in a prior year were recovered. The aging analysis shows a required ending allowance of P95,000. What is the doubtful accounts expense for 2026?",
+    "options": [
+      "P15,000",
+      "P80,000",
+      "P95,000",
+      "P70,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Allowance before adjustment = P80,000 - P65,000 write-offs + P10,000 recoveries = P25,000\nStep 2: Doubtful accounts expense = Required ending allowance - Balance before adjustment = P95,000 - P25,000 = P70,000\n\nRecoveries are credited back to the allowance, which reduces the expense needed to reach the required balance.",
+    "difficulty": "medium",
+    "topic": "Audit of Receivables & Sales Transactions",
+    "reference": "PFRS 9 / Audit Problems"
+  },
+  {
+    "id": "aud-077",
+    "category": "problem",
+    "question": "The accounts receivable control account of Laguna Corp. shows a net debit balance of P3,200,000. The subsidiary ledger shows customer accounts with debit balances totaling P3,350,000 and accounts with credit balances totaling P150,000. How much should be reported as accounts receivable in the statement of financial position?",
+    "options": [
+      "P3,050,000",
+      "P3,200,000",
+      "P3,350,000",
+      "P3,500,000"
+    ],
+    "answer": 2,
+    "explanation": "Customer credit balances are liabilities (advances or overpayments from customers) and should not be offset against debit balances.\n\nAccounts receivable = sum of debit balances = P3,350,000\nCustomer credit balances of P150,000 are reported as a current liability.",
+    "difficulty": "easy",
+    "topic": "Audit of Receivables & Sales Transactions",
+    "reference": "PAS 1 / Audit Problems"
+  },
+  {
+    "id": "aud-078",
+    "category": "problem",
+    "question": "Quezon Corp. uses the allowance method. In December 2026 it collected P45,000 from a customer whose account had been written off in 2025. The bookkeeper recorded the collection by debiting Cash and crediting Sales for P45,000. What adjusting entry should the auditor propose?",
+    "options": [
+      "Debit Sales P45,000; credit Accounts Receivable P45,000",
+      "Debit Sales P45,000; credit Allowance for Doubtful Accounts P45,000",
+      "Debit Allowance for Doubtful Accounts P45,000; credit Sales P45,000",
+      "Debit Cash P45,000; credit Allowance for Doubtful Accounts P45,000"
+    ],
+    "answer": 1,
+    "explanation": "Correct entries for a recovery under the allowance method:\n1. Reinstate: Dr Accounts Receivable / Cr Allowance for Doubtful Accounts P45,000\n2. Collect: Dr Cash / Cr Accounts Receivable P45,000\nNet effect: Dr Cash / Cr Allowance P45,000.\n\nThe client recorded Dr Cash / Cr Sales. Cash is already correct, so the adjusting entry removes the wrong credit to Sales and records the credit to the allowance:\nDr Sales P45,000\n   Cr Allowance for Doubtful Accounts P45,000",
+    "difficulty": "hard",
+    "topic": "Audit of Receivables & Sales Transactions",
+    "reference": "Audit Problems - Receivables"
+  },
+  {
+    "id": "aud-079",
+    "category": "theory",
+    "question": "During the inventory count observation, the auditor selects items on the warehouse floor and traces them to the client's inventory count sheets and final listing. This test PRIMARILY provides evidence about:",
+    "options": [
+      "Existence",
+      "Completeness",
+      "Valuation",
+      "Rights and obligations"
+    ],
+    "answer": 1,
+    "explanation": "Tracing from the physical items (floor) to the records tests COMPLETENESS: are all items that physically exist included in the inventory listing?\n\nThe opposite direction, selecting items from the listing and locating them on the floor, tests EXISTENCE: do the recorded items actually exist?",
+    "difficulty": "medium",
+    "topic": "Audit of Inventories & Cost of Sales",
+    "reference": "PSA 501"
+  },
+  {
+    "id": "aud-080",
+    "category": "problem",
+    "question": "Ilocos Company's physical count on December 31, 2026 shows inventory of P2,400,000. The auditor found:\n(a) Goods purchased FOB shipping point, shipped by the supplier December 29 and received January 3, P90,000, not included in the count.\n(b) Goods held on consignment for Cagayan Supplies, P60,000, included in the count.\n(c) Company goods held by a consignee, at cost of P75,000, not included in the count.\n(d) Goods sold FOB destination, shipped December 30 and received by the customer January 4, cost P40,000, not included in the count.\nWhat is the correct inventory?",
+    "options": [
+      "P2,505,000",
+      "P2,470,000",
+      "P2,545,000",
+      "P2,665,000"
+    ],
+    "answer": 2,
+    "explanation": "Inventory per count: P2,400,000\n(a) Add: FOB shipping point purchase in transit (title passed when shipped): P90,000\n(b) Less: Goods held for a consignor (not owned): (P60,000)\n(c) Add: Goods out on consignment (still owned by the consignor): P75,000\n(d) Add: Goods sold FOB destination still in transit (title passes on arrival): P40,000\nCorrect inventory: P2,545,000",
+    "difficulty": "hard",
+    "topic": "Audit of Inventories & Cost of Sales",
+    "reference": "PAS 2 / Audit Problems"
+  },
+  {
+    "id": "aud-081",
+    "category": "problem",
+    "question": "A fire destroyed the entire inventory of Bicol Store. The auditor gathered: beginning inventory, P500,000; purchases, P2,100,000; purchase returns, P100,000; freight-in, P50,000; sales, P3,000,000; sales returns, P50,000. The normal gross profit rate is 30% of net sales. What is the estimated inventory destroyed by the fire?",
+    "options": [
+      "P435,000",
+      "P450,000",
+      "P1,665,000",
+      "P485,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Goods available for sale = P500,000 + P2,100,000 - P100,000 + P50,000 = P2,550,000\nStep 2: Net sales = P3,000,000 - P50,000 = P2,950,000\nStep 3: Estimated cost of sales = P2,950,000 x (100% - 30%) = P2,065,000\nStep 4: Estimated ending inventory = P2,550,000 - P2,065,000 = P485,000",
+    "difficulty": "medium",
+    "topic": "Audit of Inventories & Cost of Sales",
+    "reference": "PAS 2 / Audit Problems"
+  },
+  {
+    "id": "aud-082",
+    "category": "problem",
+    "question": "The auditor discovered that Davao Corp.'s December 31, 2025 ending inventory was OVERSTATED by P80,000 and its December 31, 2026 ending inventory was UNDERSTATED by P50,000. Neither error has been corrected. What is the effect of these errors on 2026 net income?",
+    "options": [
+      "Understated by P130,000",
+      "Understated by P30,000",
+      "Overstated by P30,000",
+      "Overstated by P130,000"
+    ],
+    "answer": 0,
+    "explanation": "2025 ending inventory = 2026 beginning inventory.\n- Beginning inventory overstated by P80,000 -> 2026 cost of sales overstated -> 2026 net income UNDERSTATED by P80,000.\n- Ending inventory understated by P50,000 -> 2026 cost of sales overstated -> 2026 net income UNDERSTATED by P50,000.\n\nTotal effect: 2026 net income is understated by P80,000 + P50,000 = P130,000.",
+    "difficulty": "medium",
+    "topic": "Audit of Inventories & Cost of Sales",
+    "reference": "PAS 8 / Audit Problems"
+  },
+  {
+    "id": "aud-083",
+    "category": "problem",
+    "question": "Cebu Trading measures inventory at the lower of cost and net realizable value, item by item. At December 31, 2026:\n- Item A: cost P120,000; NRV P110,000\n- Item B: cost P200,000; NRV P220,000\n- Item C: cost P90,000; NRV P70,000\nWhat is the correct carrying amount of inventory?",
+    "options": [
+      "P410,000",
+      "P400,000",
+      "P380,000",
+      "P350,000"
+    ],
+    "answer": 2,
+    "explanation": "Apply lower of cost and NRV to each item (PAS 2 normally requires item-by-item):\n- Item A: lower of P120,000 and P110,000 = P110,000\n- Item B: lower of P200,000 and P220,000 = P200,000\n- Item C: lower of P90,000 and P70,000 = P70,000\nTotal carrying amount = P380,000\n\nThe write-down is P410,000 cost - P380,000 = P30,000. P400,000 is the total NRV, which wrongly lets the gain on Item B offset the losses on A and C.",
+    "difficulty": "easy",
+    "topic": "Audit of Inventories & Cost of Sales",
+    "reference": "PAS 2 / Audit Problems"
+  },
+  {
+    "id": "aud-084",
+    "category": "problem",
+    "question": "Iloilo Corp. uses a periodic inventory system. Goods costing P90,000 bought FOB shipping point were shipped by the supplier on December 28, 2026 and received on January 3, 2027. The purchase was recorded in January 2027 and the goods were excluded from the December 31 count. After correcting both the purchase and the ending inventory, what is the effect on 2026 net income?",
+    "options": [
+      "Increase of P90,000",
+      "Decrease of P90,000",
+      "No effect",
+      "Increase of P180,000"
+    ],
+    "answer": 2,
+    "explanation": "Title passed on December 28 (FOB shipping point), so the goods belong to 2026.\n\nCorrections:\n- Record the purchase: Purchases (cost of sales) increases by P90,000 and Accounts Payable increases by P90,000.\n- Include the goods in ending inventory: ending inventory increases by P90,000, which decreases cost of sales by P90,000.\n\nThe two effects on cost of sales offset, so net income is not affected. However, both inventory and accounts payable were understated by P90,000 and must be corrected.",
+    "difficulty": "medium",
+    "topic": "Audit of Inventories & Cost of Sales",
+    "reference": "PAS 2 / Audit Problems"
+  },
+  {
+    "id": "aud-085",
+    "category": "problem",
+    "question": "Bohol Company's inventory records for 2026 show: beginning inventory 1,000 units at P50; March purchase 2,000 units at P55; August purchase 1,500 units at P60; November purchase 500 units at P62. Ending inventory is 1,200 units. The company uses FIFO but the accountant computed ending inventory using weighted average. What is the correct ending inventory under FIFO?",
+    "options": [
+      "P67,440",
+      "P73,000",
+      "P61,000",
+      "P74,400"
+    ],
+    "answer": 1,
+    "explanation": "Under FIFO, ending inventory consists of the most recent purchases:\n- 500 units from November at P62 = P31,000\n- 700 units from August at P60 = P42,000\nEnding inventory (1,200 units) = P73,000\n\nFor comparison, weighted average = total cost P281,000 / 5,000 units = P56.20 x 1,200 = P67,440, which the accountant used in error.",
+    "difficulty": "medium",
+    "topic": "Audit of Inventories & Cost of Sales",
+    "reference": "PAS 2 / Audit Problems"
+  },
+  {
+    "id": "aud-086",
+    "category": "problem",
+    "question": "Samar Corp. shipped goods costing P100,000 to a consignee and paid P5,000 freight to deliver them. By December 31, 2026, the consignee had sold 40% of the goods. The goods were not included in Samar's ending inventory. How much should be added to Samar's inventory?",
+    "options": [
+      "P60,000",
+      "P63,000",
+      "P100,000",
+      "P105,000"
+    ],
+    "answer": 1,
+    "explanation": "Goods on consignment remain the consignor's inventory until sold by the consignee. Freight paid to deliver them is a cost of bringing the goods to their present location and condition, so it is part of inventory cost.\n\nTotal cost = P100,000 + P5,000 = P105,000\nUnsold portion = 60% x P105,000 = P63,000\n\nP63,000 should be added to Samar's ending inventory.",
+    "difficulty": "hard",
+    "topic": "Audit of Inventories & Cost of Sales",
+    "reference": "PAS 2 / Audit Problems"
+  },
+  {
+    "id": "aud-087",
+    "category": "theory",
+    "question": "Vouching recorded additions to property, plant and equipment to supporting documents such as purchase invoices and contracts PRIMARILY tests:",
+    "options": [
+      "Completeness of PPE",
+      "Existence and rights (overstatement of PPE)",
+      "Presentation of depreciation expense",
+      "Completeness of repairs and maintenance expense"
+    ],
+    "answer": 1,
+    "explanation": "Vouching starts from the recorded entries and goes back to supporting documents. It tests whether recorded additions really exist and are owned by the entity, which addresses OVERSTATEMENT (existence and rights).\n\nTesting for unrecorded additions (completeness) is done by analyzing repairs and maintenance expense and tracing from source documents to the records.",
+    "difficulty": "easy",
+    "topic": "Audit of Property, Plant, Equipment & Investments",
+    "reference": "PSA 500"
+  },
+  {
+    "id": "aud-088",
+    "category": "theory",
+    "question": "Investment securities of a client are held by an independent custodian bank. What is the MOST appropriate procedure to verify their existence at year-end?",
+    "options": [
+      "Inspect the client's investment subsidiary ledger",
+      "Obtain a confirmation directly from the custodian",
+      "Recompute dividend income from published dividend rates",
+      "Inquire of the client's treasurer"
+    ],
+    "answer": 1,
+    "explanation": "When securities are held by a third party, the auditor cannot inspect them physically. Under PSA 505, the auditor should obtain a written confirmation sent directly from the custodian to the auditor, which is reliable external evidence of existence.\n\nInspecting the client's own ledger or asking the treasurer gives internal evidence only, and recomputing dividends tests income rather than existence.",
+    "difficulty": "medium",
+    "topic": "Audit of Property, Plant, Equipment & Investments",
+    "reference": "PSA 505 / PSA 500"
+  },
+  {
+    "id": "aud-089",
+    "category": "problem",
+    "question": "In 2026, Negros Corp. acquired a machine with these costs: list price P2,000,000 less a 5% trade discount; freight P40,000; installation P60,000; testing to check that the machine works properly P25,000; and training of staff to operate it P30,000. Samples produced during testing were sold for P10,000, which the client deducted from the machine's cost. What is the correct cost of the machine?",
+    "options": [
+      "P2,015,000",
+      "P2,025,000",
+      "P2,055,000",
+      "P2,125,000"
+    ],
+    "answer": 1,
+    "explanation": "Purchase price (P2,000,000 x 95%): P1,900,000\nFreight: P40,000\nInstallation: P60,000\nTesting: P25,000\nCost of the machine: P2,025,000\n\n- Staff training is expensed (PAS 16 excludes training costs).\n- Under the 2022 amendment to PAS 16, proceeds from selling items produced while bringing the asset to its intended condition are recognized in profit or loss, NOT deducted from cost. The client's P10,000 deduction must be reversed.",
+    "difficulty": "hard",
+    "topic": "Audit of Property, Plant, Equipment & Investments",
+    "reference": "PAS 16 (as amended) / Audit Problems"
+  },
+  {
+    "id": "aud-090",
+    "category": "problem",
+    "question": "Leyte Corp. acquired a machine on April 1, 2026 for P900,000. It has a residual value of P60,000 and a useful life of 6 years, depreciated by the straight-line method. The client recorded a full year of depreciation of P150,000 for 2026, ignoring residual value. What adjusting entry should the auditor propose?",
+    "options": [
+      "Debit Accumulated Depreciation P45,000; credit Depreciation Expense P45,000",
+      "Debit Accumulated Depreciation P35,000; credit Depreciation Expense P35,000",
+      "Debit Depreciation Expense P45,000; credit Accumulated Depreciation P45,000",
+      "Debit Accumulated Depreciation P10,000; credit Depreciation Expense P10,000"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Correct depreciation = (P900,000 - P60,000) / 6 years x 9/12 = P140,000 x 9/12 = P105,000\nStep 2: Recorded depreciation = P150,000\nStep 3: Overstatement = P150,000 - P105,000 = P45,000\n\nAdjusting entry:\nDr Accumulated Depreciation P45,000\n   Cr Depreciation Expense P45,000",
+    "difficulty": "medium",
+    "topic": "Audit of Property, Plant, Equipment & Investments",
+    "reference": "PAS 16 / Audit Problems"
+  },
+  {
+    "id": "aud-091",
+    "category": "problem",
+    "question": "Equipment costing P1,200,000 was acquired by Zambales Inc. on January 1, 2022. It has an 8-year life and no residual value, depreciated on a straight-line basis. It was sold on July 1, 2026 for P520,000. What is the correct gain or loss on the sale?",
+    "options": [
+      "Loss of P80,000",
+      "Loss of P5,000",
+      "Gain of P70,000",
+      "Gain of P20,000"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Annual depreciation = P1,200,000 / 8 = P150,000\nStep 2: Accumulated depreciation to July 1, 2026 (4.5 years) = P150,000 x 4.5 = P675,000\nStep 3: Carrying amount = P1,200,000 - P675,000 = P525,000\nStep 4: Loss = P520,000 - P525,000 = P5,000 loss\n\nA common error is to stop depreciation at December 31, 2025 (carrying amount P600,000, giving a P80,000 loss); depreciation must be recorded up to the date of disposal.",
+    "difficulty": "medium",
+    "topic": "Audit of Property, Plant, Equipment & Investments",
+    "reference": "PAS 16 / Audit Problems"
+  },
+  {
+    "id": "aud-092",
+    "category": "problem",
+    "question": "On March 1, 2026, Batangas Corp. bought 10,000 shares of a listed company at P80 per share and paid transaction costs of P8,000. The investment is classified at fair value through profit or loss (FVTPL). It received dividends of P2 per share during 2026. The market price on December 31, 2026 is P92 per share. What unrealized gain on the investment should be recognized in 2026 profit or loss?",
+    "options": [
+      "P112,000",
+      "P120,000",
+      "P132,000",
+      "P140,000"
+    ],
+    "answer": 1,
+    "explanation": "For FVTPL financial assets, transaction costs are expensed immediately, so the initial carrying amount is the purchase price only.\n\nInitial carrying amount = 10,000 x P80 = P800,000\nFair value at December 31 = 10,000 x P92 = P920,000\nUnrealized gain = P920,000 - P800,000 = P120,000\n\nDividend income of P20,000 is recognized separately, and the P8,000 transaction cost is an expense.",
+    "difficulty": "medium",
+    "topic": "Audit of Property, Plant, Equipment & Investments",
+    "reference": "PFRS 9 / Audit Problems"
+  },
+  {
+    "id": "aud-093",
+    "category": "problem",
+    "question": "On January 1, 2026, Palawan Corp. acquired 30% of the ordinary shares of Bayani Corp. for P3,000,000, giving it significant influence. Bayani reported net income of P1,500,000 and declared and paid dividends of P500,000 in 2026. The fair values of Bayani's identifiable net assets equal their carrying amounts. What is the carrying amount of the investment on December 31, 2026?",
+    "options": [
+      "P3,000,000",
+      "P3,450,000",
+      "P3,600,000",
+      "P3,300,000"
+    ],
+    "answer": 3,
+    "explanation": "Under the equity method (PAS 28):\nCost: P3,000,000\nAdd: Share in net income (30% x P1,500,000): P450,000\nLess: Dividends received (30% x P500,000): (P150,000)\nCarrying amount, December 31, 2026: P3,300,000\n\nDividends from an associate reduce the investment; they are not income. Any excess of cost over the share in net assets (goodwill) is included in the carrying amount and is not amortized.",
+    "difficulty": "hard",
+    "topic": "Audit of Property, Plant, Equipment & Investments",
+    "reference": "PAS 28 / Audit Problems"
+  },
+  {
+    "id": "aud-094",
+    "category": "problem",
+    "question": "On January 1, 2026, Albay Inc. purchased P1,000,000 face value, 8% bonds that pay interest annually every December 31 and mature on December 31, 2028. The bonds were bought for P950,263 to yield 10% and are measured at amortized cost. What is the carrying amount of the bond investment on December 31, 2026?",
+    "options": [
+      "P965,289",
+      "P950,263",
+      "P935,237",
+      "P1,000,000"
+    ],
+    "answer": 0,
+    "explanation": "Effective interest method:\nInterest income = P950,263 x 10% = P95,026\nCash interest received = P1,000,000 x 8% = P80,000\nDiscount amortization = P95,026 - P80,000 = P15,026\nCarrying amount, December 31, 2026 = P950,263 + P15,026 = P965,289\n\nBecause the bonds were bought at a discount, the carrying amount increases toward face value each year.",
+    "difficulty": "hard",
+    "topic": "Audit of Property, Plant, Equipment & Investments",
+    "reference": "PFRS 9 / Audit Problems"
+  },
+  {
+    "id": "aud-095",
+    "category": "theory",
+    "question": "An Emphasis of Matter paragraph included in the auditor's report under PSA 706 (Revised):",
+    "options": [
+      "Changes the opinion to a qualified opinion",
+      "Refers to a matter appropriately presented or disclosed in the financial statements that is fundamental to users' understanding, and does not modify the opinion",
+      "Is used to disclose information that management failed to disclose",
+      "Replaces the Basis for Opinion section"
+    ],
+    "answer": 1,
+    "explanation": "Under PSA 706 (Revised), an Emphasis of Matter paragraph draws users' attention to a matter that is appropriately presented or disclosed in the financial statements and that, in the auditor's judgment, is fundamental to users' understanding of the financial statements.\n\nIt must state that the auditor's opinion is not modified in respect of the matter. It is not a substitute for a modified opinion and is not used to provide information the entity has not disclosed.",
+    "difficulty": "easy",
+    "topic": "Auditor's Reports & Modifying Opinions (PSA 700/705)",
+    "reference": "PSA 706 (Revised)"
+  },
+  {
+    "id": "aud-096",
+    "category": "theory",
+    "question": "The auditor concludes that a material uncertainty exists related to the entity's ability to continue as a going concern, the use of the going concern basis is appropriate, and the uncertainty is ADEQUATELY disclosed. Under PSA 570 (Revised), the auditor should issue:",
+    "options": [
+      "An unmodified opinion with a separate section headed 'Material Uncertainty Related to Going Concern'",
+      "A qualified opinion",
+      "An adverse opinion",
+      "A disclaimer of opinion"
+    ],
+    "answer": 0,
+    "explanation": "PSA 570 (Revised) provides:\n- Going concern basis appropriate, material uncertainty ADEQUATELY disclosed: unmodified opinion plus a separate 'Material Uncertainty Related to Going Concern' section.\n- Material uncertainty NOT adequately disclosed: qualified or adverse opinion (PSA 705).\n- Going concern basis INAPPROPRIATE: adverse opinion.\n\nThe separate section replaces the old practice of using an Emphasis of Matter paragraph for this situation.",
+    "difficulty": "medium",
+    "topic": "Auditor's Reports & Modifying Opinions (PSA 700/705)",
+    "reference": "PSA 570 (Revised)"
+  },
+  {
+    "id": "aud-097",
+    "category": "theory",
+    "question": "Under PSA 700 (Revised), which section must appear FIRST in the auditor's report on financial statements, immediately after the title and addressee?",
+    "options": [
+      "Basis for Opinion",
+      "Key Audit Matters",
+      "Opinion",
+      "Responsibilities of Management and Those Charged with Governance"
+    ],
+    "answer": 2,
+    "explanation": "PSA 700 (Revised) requires the Opinion section to be presented first in the auditor's report, followed immediately by the Basis for Opinion section.\n\nOther sections such as Material Uncertainty Related to Going Concern, Key Audit Matters (if applicable), Other Information, Responsibilities of Management, and Auditor's Responsibilities follow after these.",
+    "difficulty": "medium",
+    "topic": "Auditor's Reports & Modifying Opinions (PSA 700/705)",
+    "reference": "PSA 700 (Revised)"
+  },
+  {
+    "id": "aud-098",
+    "category": "theory",
+    "question": "When the auditor DISCLAIMS an opinion on the financial statements of a listed entity, which of the following shall NOT be included in the auditor's report (unless required by law or regulation)?",
+    "options": [
+      "A Basis for Disclaimer of Opinion section",
+      "A description of management's responsibilities for the financial statements",
+      "A Key Audit Matters section",
+      "The auditor's signature, address and date of the report"
+    ],
+    "answer": 2,
+    "explanation": "PSA 705 (Revised) states that when the auditor disclaims an opinion, the auditor's report shall NOT include a Key Audit Matters section in accordance with PSA 701, unless the auditor is required by law or regulation to communicate key audit matters. (Similarly, an Other Information section under PSA 720 (Revised) is not included.)\n\nIncluding KAMs alongside a disclaimer could suggest that the financial statements are more credible than is warranted. The Basis for Disclaimer, management's responsibilities, and the signature, address and date are still required.",
+    "difficulty": "hard",
+    "topic": "Auditor's Reports & Modifying Opinions (PSA 700/705)",
+    "reference": "PSA 705 (Revised) / PSA 701"
+  },
+  {
+    "id": "aud-099",
+    "category": "theory",
+    "question": "The auditor concludes that the other information in the client's annual report (outside the audited financial statements) contains a material misstatement, and management refuses to correct it. The financial statements themselves are fairly presented. Under PSA 720 (Revised), the auditor should:",
+    "options": [
+      "Express a qualified opinion on the financial statements",
+      "Express an adverse opinion on the financial statements",
+      "Communicate the matter to those charged with governance and describe the uncorrected material misstatement of the other information in the Other Information section of the report",
+      "Ignore the matter because the auditor does not express an opinion on other information"
+    ],
+    "answer": 2,
+    "explanation": "Under PSA 720 (Revised), if a material misstatement of the other information exists and is not corrected after communication with those charged with governance, the auditor takes appropriate action, which includes describing the uncorrected material misstatement in the Other Information section of the auditor's report (or, where appropriate, withdrawing from the engagement where allowed by law).\n\nThe opinion on the financial statements is not modified because the financial statements themselves are not misstated.",
+    "difficulty": "medium",
+    "topic": "Auditor's Reports & Modifying Opinions (PSA 700/705)",
+    "reference": "PSA 720 (Revised)"
+  },
+  {
+    "id": "aud-100",
+    "category": "theory",
+    "question": "Under PSA 700 (Revised), the auditor's report shall be dated:",
+    "options": [
+      "On the last day of the reporting period",
+      "No earlier than the date on which the auditor has obtained sufficient appropriate evidence, including evidence that all statements have been prepared and that those with recognized authority have asserted responsibility for them",
+      "On the date the financial statements are filed with the SEC",
+      "On the date the audit fieldwork started"
+    ],
+    "answer": 1,
+    "explanation": "PSA 700 (Revised) requires the auditor's report to be dated no earlier than the date on which the auditor has obtained sufficient appropriate audit evidence on which to base the opinion, including evidence that (a) all the statements that make up the financial statements, including the related notes, have been prepared, and (b) those with the recognized authority have asserted that they have taken responsibility for those financial statements.\n\nThe report date tells users that the auditor considered events up to that date.",
+    "difficulty": "medium",
+    "topic": "Auditor's Reports & Modifying Opinions (PSA 700/705)",
+    "reference": "PSA 700 (Revised)"
   }
 ]
