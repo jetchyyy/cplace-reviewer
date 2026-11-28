@@ -2,15 +2,281 @@
   {
     "id": "fc-009",
     "subjectCode": "RFBT",
-    "question": "What is the Statute of Frauds and its legal effect under Article 1403 of the Civil Code?",
-    "answer": "It is a rule requiring certain contracts (e.g. sale of land, leases > 1 year, goods >= P500) to be in writing to be enforceable in court. Verbal contracts covered by it are valid but UNENFORCEABLE unless ratified.",
-    "topic": "Law on Contracts"
+    "question": "What is the Statute of Frauds and its effect on covered oral contracts (Civil Code Art. 1403(2))?",
+    "answer": "Certain contracts (e.g., sale of land, lease over 1 year, sale of goods >= P500, agreements not performable within 1 year) must be in writing to be enforceable in court. Covered oral contracts are valid but UNENFORCEABLE unless executed or ratified.",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
   },
   {
     "id": "fc-010",
     "subjectCode": "RFBT",
-    "question": "Define 'Pactum Commissorium' and explain its validity.",
-    "answer": "A stipulation in a pledge or mortgage where the creditor automatically acquires the collateral if the debtor defaults. It is strictly VOID under Article 2088 of the Civil Code.",
-    "topic": "Credit Transactions"
+    "question": "Define pactum commissorium and explain how Civil Code Art. 2088 and RA 11057 (PPSA) treat it.",
+    "answer": "A void stipulation letting a creditor automatically appropriate collateral on default. Art. 2088 still governs real estate mortgages (Art. 2137 for antichresis). For movables, RA 11057 repealed Civil Code pledge and allows post-default retention only by written proposal and consent (Sec. 54).",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
+  },
+  {
+    "id": "fc-rfbt-003",
+    "subjectCode": "RFBT",
+    "question": "What are the five exclusive sources of obligations under Civil Code Art. 1157?",
+    "answer": "Law, contracts, quasi-contracts, acts or omissions punished by law (delicts), and quasi-delicts.",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
+  },
+  {
+    "id": "fc-rfbt-004",
+    "subjectCode": "RFBT",
+    "question": "When does a debtor incur delay (mora solvendi) without judicial or extrajudicial demand (Art. 1169)?",
+    "answer": "When the obligation or law expressly declares demand unnecessary, when time is the controlling motive for establishing the contract, when demand would be useless, or in reciprocal obligations once one party fulfills or is ready to fulfill.",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
+  },
+  {
+    "id": "fc-rfbt-005",
+    "subjectCode": "RFBT",
+    "question": "What is the prescriptive period to annul a voidable contract under Civil Code Art. 1391?",
+    "answer": "Four (4) years: from discovery in cases of mistake or fraud; from cessation of the defect in cases of intimidation, violence, or undue influence; and from termination of guardianship for minors or incapacitated persons.",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
+  },
+  {
+    "id": "fc-rfbt-006",
+    "subjectCode": "RFBT",
+    "question": "What are the seller's three alternative remedies under the Recto Law (Civil Code Art. 1484)?",
+    "answer": "(1) Exact fulfillment; (2) cancel the sale upon buyer's failure to pay two or more installments; or (3) foreclose the security on the personal property sold—foreclosure bars any deficiency recovery, and Art. 1484 remains unrepealed by RA 11057.",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
+  },
+  {
+    "id": "fc-rfbt-007",
+    "subjectCode": "RFBT",
+    "question": "Under the Maceda Law (RA 6552 Sec. 3), what refund and grace period apply after at least 2 years of installments?",
+    "answer": "A cash surrender value of 50% of total payments made, plus 5% per year after 5 years of installments (capped at 90%), plus a grace period of 1 month per year of installments paid.",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
+  },
+  {
+    "id": "fc-rfbt-008",
+    "subjectCode": "RFBT",
+    "question": "How is a security interest over movable property perfected under the Personal Property Security Act (RA 11057 Sec. 12)?",
+    "answer": "By registration of a notice in the LRA Personal Property Security Registry (PPSR), possession of tangible collateral, or control of investment property or deposit accounts. Physical delivery is no longer mandatory.",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
+  },
+  {
+    "id": "fc-rfbt-009",
+    "subjectCode": "RFBT",
+    "question": "After default and sale of movable collateral under RA 11057 (PPSA Sec. 52(b)), who bears any deficiency?",
+    "answer": "Unless otherwise agreed, the debtor remains liable for any deficiency and is entitled to any surplus—reversing repealed Civil Code Art. 2115 on pledge.",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
+  },
+  {
+    "id": "fc-rfbt-010",
+    "subjectCode": "RFBT",
+    "question": "What formal requirement applies when immovable property is contributed to a partnership (Arts. 1771, 1773)?",
+    "answer": "The partnership contract must appear in a public instrument with an inventory of the immovable property signed by the parties and attached to it; otherwise, the contract of partnership is void.",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)"
+  },
+  {
+    "id": "fc-rfbt-011",
+    "subjectCode": "RFBT",
+    "question": "Distinguish an industrial partner's liability for losses internally vs. to third-party creditors (Arts. 1797, 1816).",
+    "answer": "Internally, an industrial partner is exempt from losses (Art. 1797). To third-party creditors, all general partners—including industrial partners—are subsidiarily liable pro rata after partnership assets are exhausted, with a right of reimbursement from capitalist partners (Art. 1816).",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)"
+  },
+  {
+    "id": "fc-rfbt-012",
+    "subjectCode": "RFBT",
+    "question": "What are the default corporate term and minimum capital rules under the Revised Corporation Code (RA 11232)?",
+    "answer": "Corporations have perpetual existence by default unless the Articles of Incorporation state otherwise (Sec. 11), and have no minimum authorized capital stock requirement unless prescribed by special law (Sec. 12).",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
+  },
+  {
+    "id": "fc-rfbt-013",
+    "subjectCode": "RFBT",
+    "question": "Who may—and may not—form a One Person Corporation (OPC) under RA 11232 Sec. 116?",
+    "answer": "Only a natural person of legal age, trust, or estate may form an OPC. Banks, quasi-banks, pre-need, trust, insurance, public/listed companies, and non-chartered GOCCs are prohibited from forming OPCs.",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
+  },
+  {
+    "id": "fc-rfbt-014",
+    "subjectCode": "RFBT",
+    "question": "What approvals are required to declare cash dividends vs. stock dividends (RA 11232 Sec. 42)?",
+    "answer": "Both require unrestricted retained earnings and board of directors approval. Stock dividends additionally require approval of stockholders representing at least two-thirds (2/3) of the outstanding capital stock.",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
+  },
+  {
+    "id": "fc-rfbt-015",
+    "subjectCode": "RFBT",
+    "question": "When can a dissenting stockholder exercise the right of appraisal (RA 11232 Sec. 80)?",
+    "answer": "On Articles amendments changing/restricting rights or changing corporate term, disposition of all or substantially all corporate assets, merger or consolidation, or investing corporate funds outside the primary purpose.",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
+  },
+  {
+    "id": "fc-rfbt-016",
+    "subjectCode": "RFBT",
+    "question": "Under SEC MC No. 4 (s. 2026), which corporations must submit Audited Financial Statements (AFS)?",
+    "answer": "Stock and non-stock corporations (including OPCs) with total assets or total liabilities exceeding P3,000,000 (replacing the old P600,000 threshold). Those at or below P3,000,000 may file unaudited financial statements with a sworn Statement of Management's Responsibility.",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
+  },
+  {
+    "id": "fc-rfbt-017",
+    "subjectCode": "RFBT",
+    "question": "What changed for Beneficial Ownership reporting under SEC MC No. 15 (s. 2025), effective January 1, 2026?",
+    "answer": "The ownership threshold for natural-person beneficial owners dropped from 25% to 20%, disclosures migrated to the SEC's HARBOR portal, and any changes must be reported within 7 calendar days.",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
+  },
+  {
+    "id": "fc-rfbt-018",
+    "subjectCode": "RFBT",
+    "question": "What are the SRC private placement limit (Sec. 10.1(k)) and short-swing profit rule (Sec. 23.2)?",
+    "answer": "Private placement exempts issuer sales to fewer than 20 persons in the Philippines within any 12-month period (excluding qualified buyers). Short-swing profits realized by a director, officer, or >10% beneficial owner within less than 6 months belong to the issuer.",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
+  },
+  {
+    "id": "fc-rfbt-019",
+    "subjectCode": "RFBT",
+    "question": "When is a mandatory tender offer triggered under SRC Sec. 19 and SRC Rule 19?",
+    "answer": "When a person or group acting in concert intends to acquire at least 35% of a public company's voting shares in one or more transactions within 12 months, or acquires shares resulting in over 50% ownership (requiring an offer for all remaining equity securities).",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
+  },
+  {
+    "id": "fc-rfbt-020",
+    "subjectCode": "RFBT",
+    "question": "State the minimum incorporators, voting rule, and single-member share cap of a primary cooperative (RA 9520).",
+    "answer": "At least 15 Filipino natural persons of legal age (Art. 10); democratic voting of one member, one vote (Art. 4); and no individual member may own more than 10% of the cooperative's share capital (Art. 73).",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)"
+  },
+  {
+    "id": "fc-rfbt-021",
+    "subjectCode": "RFBT",
+    "question": "How is a cooperative's net surplus allocated after its first five years of operation (RA 9520 Art. 86)?",
+    "answer": "Reserve fund at least 10% (at least 50% in the first 5 years), Education and Training not over 10%, Community Development at least 3%, and Optional Fund not over 7%; the remainder funds interest on share capital and patronage refunds.",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)"
+  },
+  {
+    "id": "fc-rfbt-022",
+    "subjectCode": "RFBT",
+    "question": "What is the 'cash and carry' rule under the Insurance Code (RA 10607 Sec. 77)?",
+    "answer": "No insurance policy is valid and binding unless and until the premium is paid, subject to exceptions such as life/industrial life grace periods, credit extension up to 90 days through licensed intermediaries, installment arrangements, and estoppel.",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)"
+  },
+  {
+    "id": "fc-rfbt-023",
+    "subjectCode": "RFBT",
+    "question": "What is the Incontestability Clause in life insurance (RA 10607 Sec. 48)?",
+    "answer": "After a life insurance policy payable on death has been in force during the insured's lifetime for two (2) years from issue or last reinstatement, the insurer cannot prove it void ab initio or rescind it for concealment or misrepresentation.",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)"
+  },
+  {
+    "id": "fc-rfbt-024",
+    "subjectCode": "RFBT",
+    "question": "Distinguish Suspension of Payments from Rehabilitation under FRIA (RA 10142 Secs. 12, 94).",
+    "answer": "Suspension of Payments applies to an individual debtor with sufficient property to cover all debts who foresees inability to pay as they fall due. Rehabilitation applies to an insolvent business debtor (sole proprietorship, partnership, or corporation) to restore viability.",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "fc-rfbt-025",
+    "subjectCode": "RFBT",
+    "question": "What creditor approval thresholds are required for an Out-of-Court Restructuring Agreement (OCRA) under FRIA Sec. 84?",
+    "answer": "Approval by the debtor AND creditors representing at least 67% of secured obligations, at least 75% of unsecured obligations, and at least 85% of total liabilities (secured and unsecured combined).",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "fc-rfbt-026",
+    "subjectCode": "RFBT",
+    "question": "When does prima facie evidence of knowledge of insufficient funds arise under BP 22 Sec. 2?",
+    "answer": "When a check is presented within 90 days from its date, dishonored for insufficient funds or credit, and the drawer fails to pay or arrange payment within 5 banking days after receiving written notice of dishonor.",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "fc-rfbt-027",
+    "subjectCode": "RFBT",
+    "question": "What is the PDIC Maximum Deposit Insurance Coverage (MDIC) effective March 15, 2025, and how are joint accounts insured?",
+    "answer": "P1,000,000 per depositor, per bank (RA 3591 as amended by RA 11840). Individual accounts in the same capacity are combined up to P1M; joint accounts are insured separately up to P1M, divided equally unless otherwise stipulated.",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "fc-rfbt-028",
+    "subjectCode": "RFBT",
+    "question": "What are the four statutory exceptions to the Law on Secrecy of Bank Deposits (RA 1405 Sec. 2)?",
+    "answer": "(1) Written permission of the depositor; (2) impeachment cases; (3) order of a competent court in bribery or dereliction of duty of public officials; and (4) where the money deposited is the subject matter of litigation.",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "fc-rfbt-029",
+    "subjectCode": "RFBT",
+    "question": "What is the civil penalty for non-disclosure under the Truth in Lending Act (RA 3765 Sec. 6)?",
+    "answer": "P100 or twice the finance charge, whichever is greater, capped at P2,000 per credit transaction (plus reasonable attorney's fees and court costs), claimable within 1 year. Non-disclosure does not invalidate the underlying credit contract.",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "fc-rfbt-030",
+    "subjectCode": "RFBT",
+    "question": "What are the three main Covered Transaction Report (CTR) cash thresholds under AMLA (RA 9160 as amended)?",
+    "answer": "Over P500,000 within 1 banking day (general covered persons), over P5,000,000 single cash transaction (casinos), and over P7,500,000 single cash transaction (real estate developers and brokers under RA 11521). Suspicious transactions have no threshold.",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "fc-rfbt-031",
+    "subjectCode": "RFBT",
+    "question": "Who issues an AMLA freeze order, how long does it last, and what is the tax crime threshold under RA 11521?",
+    "answer": "The Court of Appeals issues an ex parte freeze order effective immediately for 20 days, extendable up to a total of 6 months (Sec. 10). Tax crimes become an AMLA predicate offense when deficiency basic tax exceeds P25,000,000 per year with fraud/willfulness.",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "fc-rfbt-032",
+    "subjectCode": "RFBT",
+    "question": "Compare the protection terms of Patent, Trademark, and Copyright under the IP Code (RA 8293).",
+    "answer": "Patent: 20 years from filing date (first-to-file). Trademark: 10 years, renewable (DAU due within 3 years from filing). Copyright: generally the author's lifetime plus 50 years, protected from creation without registration.",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "fc-rfbt-033",
+    "subjectCode": "RFBT",
+    "question": "Within what period must a Personal Information Controller report a notifiable data breach (RA 10173 / NPC Cir. 16-03)?",
+    "answer": "Within 72 hours from knowledge of, or reasonable belief that, a personal data breach involving sensitive personal information (or data enabling identity fraud) with real risk of serious harm has occurred, to both NPC and affected data subjects.",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "fc-rfbt-034",
+    "subjectCode": "RFBT",
+    "question": "Which transactions are covered—and excluded—under the Internet Transactions Act of 2023 (RA 11967)?",
+    "answer": "Covers B2B and B2C internet transactions with Philippine presence or minimum contacts, regulated by the DTI E-Commerce Bureau. Excludes casual C2C sales, online media content, and purely offline transactions.",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "fc-rfbt-035",
+    "subjectCode": "RFBT",
+    "question": "What are the coverage period, mileage cap, and repair-attempt threshold under the Philippine Lemon Law (RA 10642)?",
+    "answer": "Covers brand-new motor vehicles reported within 12 months from original delivery OR 20,000 km of operation, whichever comes first (Sec. 4), after at least 4 separate unresolved repair attempts for the same complaint (Sec. 5).",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "fc-rfbt-036",
+    "subjectCode": "RFBT",
+    "question": "What are the 2026 compulsory M&A notification thresholds under the Philippine Competition Act (PCC Res. 02-2026)?",
+    "answer": "Effective March 1, 2026, parties must notify the PCC when BOTH thresholds are exceeded: Size of Party exceeds P9.1 billion AND Size of Transaction exceeds P3.8 billion.",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "fc-rfbt-037",
+    "subjectCode": "RFBT",
+    "question": "What law repealed RA 9184, and what is MEARB in Philippine government procurement?",
+    "answer": "RA 12009 (New Government Procurement Act, 2024) repealed RA 9184, expanding principles to 8 and introducing MEARB (Most Economically Advantageous and Responsive Bid), which evaluates both quality/technical merit and price.",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "fc-rfbt-038",
+    "subjectCode": "RFBT",
+    "question": "What are the maximum processing periods and effect of agency inaction under the EODB Act (RA 11032 Secs. 9–10)?",
+    "answer": "Maximum of 3 working days (simple), 7 working days (complex), and 20 working days (highly technical), extendable once with notice. Agency inaction on complete applications triggers automatic approval (or automatic extension for renewals).",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "fc-rfbt-039",
+    "subjectCode": "RFBT",
+    "question": "State the basic Labor Code rules on overtime pay, night shift differential, and Service Incentive Leave.",
+    "answer": "Overtime (>8 hrs/day) adds at least +25% on regular workdays and +30% on rest days/holidays (Art. 87). Night shift differential adds >=10% for work between 10 PM and 6 AM (Art. 86). SIL grants 5 paid days after >=1 year of service (Art. 95).",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
+  },
+  {
+    "id": "fc-rfbt-040",
+    "subjectCode": "RFBT",
+    "question": "State the 2025–2026 mandatory contribution rates for SSS (RA 11199), PhilHealth (RA 11223), and Pag-IBIG (RA 9679).",
+    "answer": "SSS: 15% (10% employer, 5% employee) on MSC of P5,000–P35,000. PhilHealth: 5% (2.5% each) on P10,000 floor to P100,000 ceiling. Pag-IBIG: 2% employee + 2% employer capped at P10,000 MFS (max P200 each).",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
   }
 ]
