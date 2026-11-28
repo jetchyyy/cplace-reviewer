@@ -12,23 +12,23 @@
     "answer": 3,
     "explanation": "Inherent limitations of the taxation power are: public purpose, non-delegability (except to local government units and as allowed by the Constitution), territoriality, international comity, and exemption of the government.\n\nThe statement that taxes cannot be levied on imports is simply false: imports are taxed under the customs and tax laws, so it is not a limitation at all.\n\nNote: uniformity and equity of taxation (Art. VI, Sec. 28 of the 1987 Constitution) is a CONSTITUTIONAL limitation, not an inherent one.",
     "difficulty": "easy",
-    "topic": "Principles of Taxation and Tax Authority",
+    "topic": "Principles of Taxation & Tax Administration",
     "reference": "Philippine taxation principles; 1987 Constitution Art. VI, Sec. 28"
   },
   {
     "id": "tax-002",
     "category": "problem",
-    "question": "For the taxable year 2026, Juan, a resident citizen, had a compensation income of P800,000. He also earned a business income of P1,500,000 with associated business expenses of P600,000. If he opts for the 8% income tax rate on his business income, how much is his 8% income tax, and how is it applied?",
+    "question": "For the taxable year 2026, Juan, a resident citizen, had a compensation income of P800,000. He also had business gross sales of P1,500,000 with associated business expenses of P600,000. If he opts for the 8% income tax rate on his business income, how much is his 8% income tax, and how is it applied?",
     "options": [
-      "P120,000; Only available if total gross sales/receipts exceed P3,000,000",
+      "P120,000; Only available if total gross sales exceed P3,000,000",
       "P100,000; He cannot opt for 8% tax rate because he has compensation income",
-      "P120,000; The 8% tax rate is applied to his business gross sales/receipts (P1,500,000) without the P250,000 deduction, plus his regular graduated rates on compensation",
+      "P120,000; The 8% tax rate is applied to his business gross sales (P1,500,000) without the P250,000 deduction, plus his regular graduated rates on compensation",
       "P180,000; The 8% tax rate is applied to the combined net income"
     ],
     "answer": 2,
-    "explanation": "Mixed income earners (those receiving compensation and business/professional income simultaneously) are taxed as follows under the TRAIN Law:\n- Compensation Income is always subject to the graduated tax rates.\n- Business/Professional Income can be subject to the 8% income tax rate on gross sales/receipts, provided the gross sales/receipts do not exceed the VAT threshold (P3,000,000).\n- Critical Rule: Under the 8% option, a mixed income earner is NOT allowed the P250,000 deduction against business income. The P250,000 deduction is already applied in the graduated rate schedule for compensation income.\n\nCalculation:\nBusiness Tax = Gross Business Receipts (P1,500,000) * 8% = P120,000. (The regular graduated tax will be computed separately for the P800,000 compensation income).",
+    "explanation": "Mixed income earners (those receiving compensation and business/professional income simultaneously) are taxed as follows under the TRAIN Law and EOPT Act:\n- Compensation Income is always subject to the graduated tax rates.\n- Business/Professional Income can be subject to the 8% income tax rate on gross sales, provided gross sales do not exceed the VAT threshold (P3,000,000).\n- Critical Rule: Under the 8% option, a mixed income earner is NOT allowed the P250,000 deduction against business income. The P250,000 deduction is already applied in the graduated rate schedule for compensation income.\n\nCalculation:\nBusiness Tax = Gross Business Sales (P1,500,000) x 8% = P120,000. (The regular graduated tax will be computed separately for the P800,000 compensation income.)",
     "difficulty": "hard",
-    "topic": "Individual Income Taxation (Compensation, Self-Employed)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
     "reference": "NIRC Sec. 24(A)(2) as amended by RA 10963 and RA 11976"
   },
   {
@@ -44,7 +44,7 @@
     "answer": 1,
     "explanation": "Effective July 1, 2020, under the CREATE Law (RA 11534):\n1. The regular Corporate Income Tax (RCIT) for domestic corporations in general is reduced from 30% to 25%.\n2. For domestic corporations with net taxable income not exceeding P5,000,000 AND total assets not exceeding P100,000,000 (excluding land where the office is situated), which represents MSMEs, the RCIT is reduced to 20%.",
     "difficulty": "medium",
-    "topic": "Corporate Income Taxation (Regular, MCIT, GIT)",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
     "reference": "RA 11534 / CREATE Law"
   },
   {
@@ -60,7 +60,7 @@
     "answer": 3,
     "explanation": "Under the TRAIN Law (RA 10963):\n1. Family Home: the deduction is the decedent's interest in the family home, capped at P10,000,000. Since the home is conjugal property, only the decedent's one-half share counts: P12,000,000 x 1/2 = P6,000,000, which is below the P10,000,000 cap. Allowable deduction: P6,000,000.\n2. Standard Deduction for a citizen or resident decedent: P5,000,000.\n\nThe P10,000,000 figure is only the ceiling, not the amount this estate may deduct.",
     "difficulty": "medium",
-    "topic": "Transfer Taxes (Estate Tax and Donor's Tax)",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
     "reference": "NIRC Sec. 86(A)(4) & (7) as amended by RA 10963; RR 12-2018"
   },
   {
@@ -76,7 +76,7 @@
     "answer": 0,
     "explanation": "Under NIRC Sec. 109, the sale of agricultural and marine food products in their original state (such as raw vegetables, livestock, poultry, fish) is exempt from VAT. Sales of house and lot and other residential dwellings are exempt up to P3,600,000 (effective January 1, 2024 under RR 1-2024); standalone residential lots, other than socialized housing, have been subject to VAT since January 1, 2021. Importation of cars and professional accountant services are subject to 12% VAT.",
     "difficulty": "easy",
-    "topic": "Value-Added Tax (VAT) and Exemptions",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
     "reference": "NIRC Sec. 109"
   },
   {
@@ -92,7 +92,7 @@
     "answer": 0,
     "explanation": "Under NIRC Sec. 228 (Tax Remedies):\n1. The taxpayer must file an administrative protest (request for reconsideration or reinvestigation) within thirty (30) days from receipt of the Final Assessment Notice (FAN).\n2. If the protest is a request for reinvestigation, the taxpayer must submit all relevant supporting documents within sixty (60) days from the date of filing the administrative protest.",
     "difficulty": "hard",
-    "topic": "Tax Remedies, Assessment, and Judicial Appeals",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
     "reference": "NIRC Sec. 228"
   },
   {
@@ -108,7 +108,7 @@
     "answer": 2,
     "explanation": "Under NIRC Sec. 27(D)(4), dividends received by a domestic corporation from another domestic corporation (inter-corporate dividends) are tax-exempt.\nDividends received from a foreign corporation (Tokyo Ltd.) are taxable. They are included in the corporation's gross income and subject to the regular corporate income tax (RCIT) rate (25%), unless the foreign dividend tax exemption under CREATE Law applies (which requires holding at least 20% of the foreign corporation for 2 years and reinvesting the dividends in the Philippines).",
     "difficulty": "medium",
-    "topic": "Corporate Income Taxation (Regular, MCIT, GIT)",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
     "reference": "NIRC Sec. 27 / CREATE Law"
   },
   {
@@ -124,7 +124,7 @@
     "answer": 0,
     "explanation": "Under the TRAIN Law:\n1. The Donor's Tax is a flat rate of 6% applied to net gifts exceeding the exempt threshold of P250,000 per calendar year. The distinction between relatives and strangers is removed.\n2. Donations to qualified non-profit institutions like the Philippine Red Cross are fully deductible/exempt from donor's tax.\n3. The P10,000 wedding dowry exemption was repealed by the TRAIN Law.\n\nCalculation:\nGross Gifts = P500,000 (sister) + P300,000 (Red Cross) = P800,000\nLess: Deductible Gift (Red Cross) = (P300,000)\nNet Gift = P500,000\nLess: Exempt Gift = (P250,000)\nTaxable Net Gift = P250,000\nDonor's Tax = P250,000 * 6% = P15,000.\n\nThe Philippine Red Cross's exemption from donor's tax is expressly granted by its charter, RA 10072 (Philippine Red Cross Act of 2009), Sec. 5(c).",
     "difficulty": "medium",
-    "topic": "Transfer Taxes (Estate Tax and Donor's Tax)",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
     "reference": "NIRC Sec. 99 & 101; RA 10072 Sec. 5(c)"
   },
   {
@@ -140,7 +140,7 @@
     "answer": 1,
     "explanation": "Beginning January 1, 2023, under the TRAIN Law (RA 10963), the filing and payment of VAT is changed from monthly to quarterly. Taxpayers are no longer required to file monthly VAT declarations (BIR Form 2550M). They only file BIR Form 2550Q (Quarterly Value-Added Tax Return) within 25 days following the close of each taxable quarter.",
     "difficulty": "easy",
-    "topic": "Value-Added Tax (VAT) and Exemptions",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
     "reference": "NIRC Sec. 114 / RA 10963"
   },
   {
@@ -156,7 +156,7 @@
     "answer": 0,
     "explanation": "Under NIRC Sec. 24(B) as amended by RA 12214 (Capital Markets Efficiency Promotion Act, CMEPA), effective July 1, 2025:\n1. Interest on peso bank deposits (BDO) is subject to a 20% final withholding tax.\n2. Long-term deposits: CMEPA repealed the 0% exemption for deposits and investments held 5 years or more. Deposits placed on or after July 1, 2025, like this August 2025 Metrobank deposit, earn interest subject to the same 20% final tax. Only placements made before July 1, 2025 keep the exemption until their original maturity, if not rolled over.\n3. Royalties on books, literary works and musical compositions remain subject to a 10% final withholding tax (other royalties: 20%).",
     "difficulty": "hard",
-    "topic": "Withholding Tax Systems (Expanded, Final, Creditable)",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
     "reference": "NIRC Sec. 24(B) as amended by RA 12214 (CMEPA)"
   },
   {
@@ -172,7 +172,7 @@
     "answer": 0,
     "explanation": "Under the CREATE Act (RA 11534), domestic corporations with:\n- Net taxable income not exceeding P5,000,000, AND\n- Total assets not exceeding P100,000,000 (excluding the land on which the business office, plant, and equipment are situated)\nare subject to a reduced 20% corporate income tax rate. All others are taxed at 25%.\n\nBoth conditions are met, so:\nIncome tax = P4,000,000 x 20% = P800,000",
     "difficulty": "easy",
-    "topic": "Corporate Income Taxation (Regular, MCIT, GIT)",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
     "reference": "NIRC Sec. 27(A) / RA 11534"
   },
   {
@@ -188,7 +188,7 @@
     "answer": 2,
     "explanation": "Compare the regular corporate income tax (RCIT) with the minimum corporate income tax (MCIT), and pay whichever is HIGHER.\n\nRCIT = P300,000 x 25% = P75,000\nMCIT = Gross income P10,000,000 x 2% = P200,000\n\nThe MCIT applies beginning the 4th taxable year after the commencement of business. The temporary 1% MCIT rate under CREATE expired on June 30, 2023, and the rate reverted to 2%.\n\nTax due = P200,000. The P125,000 excess of MCIT over RCIT can be carried forward as a credit against RCIT for the next 3 years.",
     "difficulty": "medium",
-    "topic": "Corporate Income Taxation (Regular, MCIT, GIT)",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
     "reference": "NIRC Sec. 27(E)"
   },
   {
@@ -204,7 +204,7 @@
     "answer": 0,
     "explanation": "Under the TRAIN Law (RA 10963):\n\nGross estate: P15,000,000\nLess: Deductions\n- Claims against the estate: P1,000,000\n- Standard deduction: P5,000,000\n- Family home (actual value, up to P10,000,000): P6,000,000\nNet taxable estate: P3,000,000\n\nEstate tax = P3,000,000 x 6% = P180,000\n\nNote: an unmarried decedent may claim the family home deduction only if the home was constituted as a family home, e.g. as head of a family with qualified dependents (Family Code Art. 152).",
     "difficulty": "medium",
-    "topic": "Transfer Taxes (Estate Tax and Donor's Tax)",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
     "reference": "NIRC Sec. 84 & 86 / RA 10963"
   },
   {
@@ -220,7 +220,7 @@
     "answer": 1,
     "explanation": "Under the TRAIN Law, donor's tax is a flat 6% on total gifts in excess of P250,000 made during the calendar year. This applies regardless of whether the donee is a relative or a stranger.\n\nDonor's tax = (P1,000,000 - P250,000) x 6% = P45,000",
     "difficulty": "easy",
-    "topic": "Transfer Taxes (Estate Tax and Donor's Tax)",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
     "reference": "NIRC Sec. 99 / RA 10963"
   },
   {
@@ -236,7 +236,7 @@
     "answer": 0,
     "explanation": "Output VAT = P2,000,000 x 12% = P240,000\nInput VAT = P1,200,000 x 12% = P144,000\nVAT payable = P240,000 - P144,000 = P96,000",
     "difficulty": "easy",
-    "topic": "Value-Added Tax (VAT) and Exemptions",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
     "reference": "NIRC Sec. 106 & 110"
   },
   {
@@ -250,10 +250,10 @@
       "P216,000"
     ],
     "answer": 2,
-    "explanation": "Under Section 116 of the NIRC, non-VAT taxpayers whose gross sales or receipts do not exceed the P3,000,000 VAT threshold are subject to percentage tax. The temporary 1% rate under CREATE applied only from July 1, 2020 to June 30, 2023. The rate reverted to 3% starting July 1, 2023.\n\nPercentage tax = P1,800,000 x 3% = P54,000\n\nNote: Individuals who elect the 8% income tax option are exempt from the 3% percentage tax.",
+    "explanation": "Under Section 116 of the NIRC as amended by the EOPT Act (RA 11976), non-VAT taxpayers whose gross sales do not exceed the P3,000,000 VAT threshold are subject to percentage tax. The temporary 1% rate under CREATE applied only from July 1, 2020 to June 30, 2023. The rate reverted to 3% starting July 1, 2023.\n\nPercentage tax = P1,800,000 x 3% = P54,000\n\nNote: Individuals who elect the 8% income tax option are exempt from the 3% percentage tax.",
     "difficulty": "easy",
-    "topic": "Percentage Taxes & Excise Regulations",
-    "reference": "NIRC Sec. 116"
+    "topic": "Percentage Taxes",
+    "reference": "NIRC Sec. 116 as amended by RA 11534 and RA 11976"
   },
   {
     "id": "tax-017",
@@ -268,7 +268,7 @@
     "answer": 2,
     "explanation": "Interest income from Philippine currency bank deposits (including deposit substitutes and trust funds) earned by individuals is subject to a 20% final withholding tax.\n\nFinal tax = P50,000 x 20% = P10,000\n\nThis income is no longer included in the taxpayer's gross income for regular income tax purposes.",
     "difficulty": "easy",
-    "topic": "Withholding Tax Systems (Expanded, Final, Creditable)",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
     "reference": "NIRC Sec. 24(B)(1)"
   },
   {
@@ -284,7 +284,7 @@
     "answer": 1,
     "explanation": "Under Section 228 of the NIRC:\n1. The protest must be filed within 30 days from receipt of the assessment.\n2. Relevant supporting documents must be submitted within 60 days from the filing of the protest. Otherwise, the assessment becomes final.\n3. The CIR has 180 days from submission of documents to act on the protest.\n4. The taxpayer may appeal to the CTA within 30 days from receipt of the adverse decision or from the lapse of the 180-day period.\n\nThe 60-day period for submitting documents applies to a request for REINVESTIGATION. For a request for reconsideration (no new evidence), the 180-day period runs from the filing of the protest (RR 18-2013).",
     "difficulty": "medium",
-    "topic": "Tax Remedies, Assessment, and Judicial Appeals",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
     "reference": "NIRC Sec. 228; RR 18-2013"
   },
   {
@@ -294,13 +294,13 @@
     "options": [
       "Taxed as a corporation at 25%",
       "Exempt from income tax; partners are taxed on their distributive shares",
-      "Subject to 8% tax on gross receipts",
+      "Subject to 8% tax on gross sales",
       "Subject to 10% final tax on net income"
     ],
     "answer": 1,
     "explanation": "Under Section 26 of the NIRC, a General Professional Partnership is NOT subject to income tax as an entity. It is still required to file an information return. The partners are liable for income tax in their separate and individual capacities on their distributive share of the GPP's net income, whether actually distributed or not.\n\nThe distributive share is subject to creditable withholding tax. Business partnerships (non-GPP), on the other hand, are taxed as corporations.",
     "difficulty": "medium",
-    "topic": "Partnerships, Estates, and Trusts Taxation",
+    "topic": "Partnerships, Estates & Trusts Taxation",
     "reference": "NIRC Sec. 26"
   },
   {
@@ -316,7 +316,7 @@
     "answer": 1,
     "explanation": "Under Section 233 of the Local Government Code (RA 7160):\n- Provinces: not exceeding 1% of the assessed value of real property\n- Cities and municipalities within Metro Manila: not exceeding 2% of the assessed value\n\nAn additional 1% levy for the Special Education Fund (SEF) may also be imposed (Sec. 235).",
     "difficulty": "medium",
-    "topic": "Local Government Taxation & Preferential Tax Rates",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)",
     "reference": "RA 7160 Sec. 233"
   },
   {
@@ -332,7 +332,7 @@
     "answer": 1,
     "explanation": "Taxes are the lifeblood of the government: without them it cannot function, so their collection should not be delayed or obstructed. This is why Section 218 of the NIRC bars courts from issuing injunctions to restrain the collection of national internal revenue taxes (the only exception being the Court of Tax Appeals under RA 9282 when collection may jeopardize the government and/or the taxpayer).\n\n- Benefits-received and ability-to-pay explain how the tax burden is shared, not why collection cannot be stopped.\n- Administrative feasibility is a canon of a sound tax system (taxes must be capable of convenient and effective enforcement).",
     "difficulty": "easy",
-    "topic": "Principles of Taxation and Tax Authority",
+    "topic": "Principles of Taxation & Tax Administration",
     "reference": "NIRC Sec. 218; CIR v. Algue, Inc. (G.R. No. L-28896)"
   },
   {
@@ -348,7 +348,7 @@
     "answer": 2,
     "explanation": "Tax avoidance (tax minimization) is the use of legally permissible means to reduce taxes. It is not punishable.\n\n- Tax evasion uses illegal or fraudulent means (e.g. under-declaring sales) and is punishable.\n- Tax exemption is a grant of immunity from a tax by law.\n- Tax shifting is passing the burden of a tax to another person (e.g. VAT passed on to buyers).\n\nChoosing a lower-taxed form of business through legal means is avoidance.",
     "difficulty": "easy",
-    "topic": "Principles of Taxation and Tax Authority",
+    "topic": "Principles of Taxation & Tax Administration",
     "reference": "CIR v. The Estate of Benigno Toda, Jr. (G.R. No. 147188)"
   },
   {
@@ -364,7 +364,7 @@
     "answer": 0,
     "explanation": "General rules of construction:\n1. Tax-imposing statutes: in case of doubt, construed strictly against the government and in favor of the taxpayer, because taxes are burdens that are not presumed beyond what the law plainly says.\n2. Tax exemptions: construed strictissimi juris against the taxpayer claiming them, because an exemption is a departure from the rule that everyone should pay taxes. The claimant must show a clear legal basis.\n\n(Exemptions granted to government agencies or political subdivisions are an exception and are construed liberally.)",
     "difficulty": "medium",
-    "topic": "Principles of Taxation and Tax Authority",
+    "topic": "Principles of Taxation & Tax Administration",
     "reference": "CIR v. Court of Appeals (G.R. No. 115349); Mactan Cebu International Airport Authority v. Marcos (G.R. No. 120082)"
   },
   {
@@ -380,7 +380,7 @@
     "answer": 3,
     "explanation": "Article VI, Section 28(3) of the 1987 Constitution exempts from real property tax lands, buildings and improvements ACTUALLY, DIRECTLY and EXCLUSIVELY used for religious, charitable or educational purposes. The test is the USE of the property, not who owns it or where the income goes.\n\n- The chapel portion meets the use test, so it is exempt.\n- The portion leased to a bank is used for commercial purposes, so it is taxable.\n\nThe Supreme Court applied this partial-exemption approach in Lung Center of the Philippines v. Quezon City, where the portions leased to private parties were held taxable.",
     "difficulty": "medium",
-    "topic": "Principles of Taxation and Tax Authority",
+    "topic": "Principles of Taxation & Tax Administration",
     "reference": "1987 Constitution Art. VI, Sec. 28(3); RA 7160 Sec. 234(b); Lung Center of the Philippines v. Quezon City (G.R. No. 144104)"
   },
   {
@@ -396,7 +396,7 @@
     "answer": 1,
     "explanation": "Section 4 of the NIRC gives the Commissioner of Internal Revenue the exclusive and original power to interpret the provisions of the Tax Code and other tax laws. This interpretive power is subject to review by the Secretary of Finance.\n\nThe power to decide disputed assessments, refunds, penalties and other matters arising under the Code is also vested in the CIR, subject to the exclusive appellate jurisdiction of the Court of Tax Appeals.",
     "difficulty": "medium",
-    "topic": "Principles of Taxation and Tax Authority",
+    "topic": "Principles of Taxation & Tax Administration",
     "reference": "NIRC Sec. 4"
   },
   {
@@ -412,7 +412,7 @@
     "answer": 2,
     "explanation": "Direct duplicate taxation requires that the same property be taxed twice when it should be taxed only once, and that both taxes be imposed:\n1. on the same subject matter,\n2. for the same purpose,\n3. by the SAME taxing authority,\n4. within the same jurisdiction,\n5. during the same taxing period, and\n6. of the same kind or character.\n\nIf the taxes are imposed by different taxing authorities (e.g. a national tax and a local business tax), there is no direct duplicate taxation. The Constitution does not expressly prohibit double taxation; it is objected to only when it violates equal protection or uniformity.",
     "difficulty": "hard",
-    "topic": "Principles of Taxation and Tax Authority",
+    "topic": "Principles of Taxation & Tax Administration",
     "reference": "Villanueva v. City of Iloilo (G.R. No. L-26521); City of Manila v. Coca-Cola Bottlers Phils. (G.R. No. 181845)"
   },
   {
@@ -428,7 +428,7 @@
     "answer": 0,
     "explanation": "A charge whose primary purpose is REGULATION, and whose amount is limited to the cost of regulating, inspecting and supervising the activity, is a license or regulatory fee imposed under POLICE POWER.\n\nA tax, by contrast, is imposed primarily to raise revenue. If the main purpose of the charge were revenue, it would be a tax even if called a fee.\n\nEminent domain is the taking of private property for public use with just compensation; a special assessment is a levy on land specially benefited by a public improvement.",
     "difficulty": "easy",
-    "topic": "Principles of Taxation and Tax Authority",
+    "topic": "Principles of Taxation & Tax Administration",
     "reference": "RA 7160 Secs. 147 and 151; Progressive Development Corp. v. Quezon City (G.R. No. L-36081)"
   },
   {
@@ -444,7 +444,7 @@
     "answer": 2,
     "explanation": "Graduated rates under the TRAIN Law (Sec. 24(A)(2)) effective January 1, 2023 onwards apply to 2026:\nOver P400,000 but not over P800,000: P22,500 + 20% of the excess over P400,000.\n\nTax on P400,000 = P22,500\nTax on excess: (P600,000 - P400,000) x 20% = P40,000\nIncome tax due = P62,500\n\nP80,000 is the result using the 2018-2022 table (P30,000 + 25% of the excess over P400,000).",
     "difficulty": "easy",
-    "topic": "Individual Income Taxation (Compensation, Self-Employed)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
     "reference": "NIRC Sec. 24(A)(2)(a) / RA 10963"
   },
   {
@@ -460,7 +460,7 @@
     "answer": 3,
     "explanation": "Step 1 - 13th month pay and other benefits:\n13th month pay + bonus = P60,000 + P50,000 = P110,000\nExempt ceiling = P90,000\nTaxable excess = P20,000\n\nStep 2 - Taxable compensation:\nBasic salary P720,000\nAdd: taxable excess of benefits P20,000\nLess: mandatory contributions (P30,000)\nTaxable compensation = P710,000\n\nStep 3 - Tax (2023 onwards table):\nP22,500 + 20% x (P710,000 - P400,000) = P22,500 + P62,000 = P84,500",
     "difficulty": "medium",
-    "topic": "Individual Income Taxation (Compensation, Self-Employed)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
     "reference": "NIRC Sec. 24(A)(2), Sec. 32(B)(7)(e) and (f)"
   },
   {
@@ -476,7 +476,7 @@
     "answer": 2,
     "explanation": "Section 32(B)(7)(e) of the NIRC, as amended by RA 10963, excludes from gross income the 13th month pay and other benefits not exceeding P90,000 in total. Any excess is taxable compensation.\n\nP30,000 was the ceiling before RA 10653 (2015); P82,000 was the ceiling under RA 10653 before TRAIN.",
     "difficulty": "medium",
-    "topic": "Individual Income Taxation (Compensation, Self-Employed)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
     "reference": "NIRC Sec. 32(B)(7)(e) / RA 10963"
   },
   {
@@ -492,7 +492,7 @@
     "answer": 1,
     "explanation": "A minimum wage earner (MWE) is exempt from income tax on:\n- the statutory minimum wage, and\n- holiday pay, overtime pay, night shift differential pay and hazard pay.\n\nThe MWE is still subject to the general rules on other benefits: 13th month pay and other benefits are exempt only up to P90,000. Any excess, and any other taxable income, is subject to tax at the graduated rates (without losing the MWE exemption on the wage itself).",
     "difficulty": "medium",
-    "topic": "Individual Income Taxation (Compensation, Self-Employed)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
     "reference": "NIRC Sec. 24(A)(2) and Sec. 32(B)(7)(e); RR 11-2018"
   },
   {
@@ -506,10 +506,10 @@
       "P172,000"
     ],
     "answer": 1,
-    "explanation": "Under the 8% option, the tax base is gross sales/receipts PLUS other non-operating income, less P250,000 for a purely self-employed individual.\n\nGross sales P2,400,000\nAdd: non-operating income P100,000\nTotal P2,500,000\nLess: amount exempt (P250,000)\nTax base P2,250,000\nIncome tax = P2,250,000 x 8% = P180,000\n\nThe 8% tax is in lieu of the graduated income tax AND the 3% percentage tax.",
+    "explanation": "Under the 8% option (NIRC Sec. 24(A)(2)(b) as amended by RA 11976), the tax base is gross sales PLUS other non-operating income, less P250,000 for a purely self-employed individual.\n\nGross sales P2,400,000\nAdd: non-operating income P100,000\nTotal P2,500,000\nLess: amount exempt (P250,000)\nTax base P2,250,000\nIncome tax = P2,250,000 x 8% = P180,000\n\nThe 8% tax is in lieu of the graduated income tax AND the 3% percentage tax.",
     "difficulty": "medium",
-    "topic": "Individual Income Taxation (Compensation, Self-Employed)",
-    "reference": "NIRC Sec. 24(A)(2)(b) / RR 8-2018"
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
+    "reference": "NIRC Sec. 24(A)(2)(b) as amended by RA 10963 and RA 11976; RR 8-2018"
   },
   {
     "id": "tax-033",
@@ -522,10 +522,10 @@
       "P140,000"
     ],
     "answer": 1,
-    "explanation": "For INDIVIDUALS, the OSD is 40% of GROSS SALES or receipts (not gross income). Cost of sales is not separately deducted.\n\nGross sales P2,000,000\nLess: OSD (40% x P2,000,000) (P800,000)\nTaxable income P1,200,000\n\nTax: P102,500 + 25% x (P1,200,000 - P800,000) = P102,500 + P100,000 = P202,500\n\nCommon errors:\n- P86,500: OSD computed on gross income (the rule for corporations).\n- P82,500: itemized deductions used instead.\n- P140,000: the 8% option, which he did not elect.",
+    "explanation": "For INDIVIDUALS, the OSD is 40% of GROSS SALES (not gross income) under NIRC Sec. 34(L) as amended by RA 11976. Cost of sales is not separately deducted.\n\nGross sales P2,000,000\nLess: OSD (40% x P2,000,000) (P800,000)\nTaxable income P1,200,000\n\nTax: P102,500 + 25% x (P1,200,000 - P800,000) = P102,500 + P100,000 = P202,500\n\nCommon errors:\n- P86,500: OSD computed on gross income (the rule for corporations).\n- P82,500: itemized deductions used instead.\n- P140,000: the 8% option, which he did not elect.",
     "difficulty": "hard",
-    "topic": "Individual Income Taxation (Compensation, Self-Employed)",
-    "reference": "NIRC Sec. 34(L) and Sec. 24(A)(2)(a) / RR 16-2008"
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
+    "reference": "NIRC Sec. 34(L) and Sec. 24(A)(2)(a) as amended by RA 11976; RR 16-2008"
   },
   {
     "id": "tax-034",
@@ -540,7 +540,7 @@
     "answer": 0,
     "explanation": "Under RR 8-2018, the option to be taxed at 8% must be signified in the 1st quarter percentage and/or income tax return of the taxable year, or in the initial quarter return for a taxpayer who commenced business during the year. The election is irrevocable for that year.\n\nIf no election is made, the taxpayer is deemed to have chosen the graduated income tax rates.",
     "difficulty": "medium",
-    "topic": "Individual Income Taxation (Compensation, Self-Employed)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
     "reference": "NIRC Sec. 24(A)(2)(b) / RR 8-2018 Sec. 2"
   },
   {
@@ -556,7 +556,7 @@
     "answer": 3,
     "explanation": "Mixed income earners are taxed separately on each type of income:\n\n1. Compensation (always graduated rates):\nP22,500 + 20% x (P500,000 - P400,000) = P42,500\n\n2. Business income under 8% (NO P250,000 deduction for mixed income earners, because the P250,000 is already covered by the zero bracket of the compensation tax table):\nP1,000,000 x 8% = P80,000\n\nTotal income tax = P42,500 + P80,000 = P122,500\n\nP102,500 wrongly deducts P250,000 from business sales; P120,000 and P100,000 wrongly apply 8% to compensation.",
     "difficulty": "hard",
-    "topic": "Individual Income Taxation (Compensation, Self-Employed)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
     "reference": "NIRC Sec. 24(A)(2)(c) / RR 8-2018"
   },
   {
@@ -570,10 +570,10 @@
       "P750,000"
     ],
     "answer": 0,
-    "explanation": "Sale of real property in the Philippines classified as a capital asset is subject to a final capital gains tax of 6% of the gross selling price or the fair market value, whichever is HIGHER. Fair market value is the higher of the zonal value and the assessor's value.\n\nHighest value = zonal value P5,000,000\nCGT = P5,000,000 x 6% = P300,000\n\nThe gain or loss is irrelevant; the tax is based on the gross value.",
+    "explanation": "Sale of real property in the Philippines classified as a capital asset is subject to a final capital gains tax of 6% of the gross selling price or the fair market value, whichever is HIGHER. Under NIRC Sec. 6(E) transitional rules (where no single SMV is yet approved for the LGU), fair market value is the higher of the BIR zonal value and the assessor's value.\n\nHighest value = zonal value P5,000,000\nCGT = P5,000,000 x 6% = P300,000\n\nThe gain or loss is irrelevant; the tax is based on the gross value. Note: Under the Real Property Valuation and Assessment Reform Act (RPVARA, RA 12001), national and local real property taxes are transitioning to a single DOF/BLGF-approved Schedule of Market Values (SMV) once adopted by the LGU, replacing the dual BIR zonal and assessor's FMV comparison.",
     "difficulty": "medium",
-    "topic": "Individual Income Taxation (Compensation, Self-Employed)",
-    "reference": "NIRC Sec. 24(D)(1) and Sec. 6(E)"
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
+    "reference": "NIRC Sec. 24(D)(1) and Sec. 6(E); RA 12001 (RPVARA)"
   },
   {
     "id": "tax-037",
@@ -588,7 +588,7 @@
     "answer": 3,
     "explanation": "Net capital gains from the sale of shares NOT traded through a stock exchange are subject to a final tax of 15% (TRAIN; retained by the Capital Markets Efficiency Promotion Act, RA 12214, effective July 1, 2025).\n\nSelling price P1,800,000\nLess: cost (P1,000,000)\nNet capital gain P800,000\nTax = P800,000 x 15% = P120,000\n\nDistractors:\n- P108,000: 6% of gross selling price (the rule for real property, not shares).\n- P75,000: pre-TRAIN 5%/10% rates.\n- P1,800: the 0.1% stock transaction tax, which applies only to shares listed and traded through a local or foreign stock exchange (Sec. 127, as amended by RA 12214).",
     "difficulty": "hard",
-    "topic": "Individual Income Taxation (Compensation, Self-Employed)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
     "reference": "NIRC Sec. 24(C) as amended by RA 12214 (CMEPA) / RA 10963"
   },
   {
@@ -604,7 +604,7 @@
     "answer": 1,
     "explanation": "Prizes exceeding P10,000 received by individuals are subject to a 20% final tax.\n\nFinal tax = P50,000 x 20% = P10,000\n\nPrizes of P10,000 or less are not subject to final tax; they are included in gross income and taxed at the graduated rates.",
     "difficulty": "medium",
-    "topic": "Individual Income Taxation (Compensation, Self-Employed)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
     "reference": "NIRC Sec. 24(B)(1)"
   },
   {
@@ -620,7 +620,7 @@
     "answer": 0,
     "explanation": "Cash and property dividends received by a resident citizen from a domestic corporation are subject to a 10% final tax.\n\nFinal tax = P80,000 x 10% = P8,000\n\n(Inter-corporate dividends between domestic corporations are exempt, but that rule applies only to corporate recipients.)",
     "difficulty": "easy",
-    "topic": "Individual Income Taxation (Compensation, Self-Employed)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
     "reference": "NIRC Sec. 24(B)(2)"
   },
   {
@@ -636,13 +636,13 @@
     "answer": 2,
     "explanation": "A nonresident alien who stays in the Philippines for an aggregate period of MORE THAN 180 days during any calendar year is deemed a nonresident alien ENGAGED in trade or business (NRAETB).\n\nAn NRAETB is taxed like a resident citizen at the graduated rates, but only on income from sources WITHIN the Philippines (aliens are never taxed on foreign-source income).\n\nThe 25% final tax on gross income applies to a nonresident alien NOT engaged in trade or business (stay of 180 days or less).",
     "difficulty": "hard",
-    "topic": "Individual Income Taxation (Compensation, Self-Employed)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
     "reference": "NIRC Sec. 23 and Sec. 25(A)(1) and (B)"
   },
   {
     "id": "tax-041",
     "category": "problem",
-    "question": "Dr. Reyes, a resident citizen physician (VAT-registered), had gross receipts of P4,000,000 and itemized deductions of P1,000,000 in 2026. She has no other income. What is her income tax due?",
+    "question": "Dr. Reyes, a resident citizen physician (VAT-registered), had gross sales of P4,000,000 and itemized deductions of P1,000,000 in 2026. She has no other income. What is her income tax due?",
     "options": [
       "P300,000",
       "P522,500",
@@ -650,10 +650,10 @@
       "P702,500"
     ],
     "answer": 3,
-    "explanation": "The 8% option is NOT available because gross receipts exceed the P3,000,000 VAT threshold. She is taxed at the graduated rates.\n\nGross receipts P4,000,000\nLess: itemized deductions (P1,000,000)\nTaxable income P3,000,000\n\nTax: P402,500 + 30% x (P3,000,000 - P2,000,000) = P402,500 + P300,000 = P702,500\n\nDistractors: P300,000 (8% option, not allowed); P522,500 (OSD, which she did not choose); P810,000 (2018-2022 rate table).",
+    "explanation": "The 8% option is NOT available because gross sales exceed the P3,000,000 VAT threshold. She is taxed at the graduated rates.\n\nGross sales P4,000,000\nLess: itemized deductions (P1,000,000)\nTaxable income P3,000,000\n\nTax: P402,500 + 30% x (P3,000,000 - P2,000,000) = P402,500 + P300,000 = P702,500\n\nDistractors: P300,000 (8% option, not allowed); P522,500 (OSD, which she did not choose); P810,000 (2018-2022 rate table).",
     "difficulty": "medium",
-    "topic": "Individual Income Taxation (Compensation, Self-Employed)",
-    "reference": "NIRC Sec. 24(A)(2)(a) and (b) / RA 10963"
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
+    "reference": "NIRC Sec. 24(A)(2)(a) and (b) as amended by RA 10963 and RA 11976"
   },
   {
     "id": "tax-042",
@@ -668,7 +668,7 @@
     "answer": 1,
     "explanation": "Gross income = P20,000,000 - P14,000,000 = P6,000,000\nTaxable income = P6,000,000 - P5,200,000 = P800,000\n\nRCIT = P800,000 x 25% = P200,000\nMCIT = P6,000,000 x 2% = P120,000\n\nThe corporation pays the HIGHER of RCIT and MCIT. Tax due = P200,000.\n\nThe 20% rate does not apply because total assets exceed P100,000,000. MCIT is based on gross income, not gross sales.",
     "difficulty": "medium",
-    "topic": "Corporate Income Taxation (Regular, MCIT, GIT)",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
     "reference": "NIRC Sec. 27(A) and (E) / RA 11534"
   },
   {
@@ -684,7 +684,7 @@
     "answer": 2,
     "explanation": "Since RCIT (P300,000) is higher than MCIT (P180,000), RCIT is the tax due for 2026.\n\nThe excess of MCIT over RCIT may be carried forward and credited against the RCIT for the three immediately succeeding taxable years. The 2024 excess MCIT can be used in 2025, 2026 and 2027.\n\nRCIT due P300,000\nLess: excess MCIT from 2024 (P50,000)\nLess: quarterly payments (P150,000)\nIncome tax still payable P100,000",
     "difficulty": "hard",
-    "topic": "Corporate Income Taxation (Regular, MCIT, GIT)",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
     "reference": "NIRC Sec. 27(E)(2)"
   },
   {
@@ -700,7 +700,7 @@
     "answer": 1,
     "explanation": "NOLCO may be carried over as a deduction for the next THREE consecutive taxable years (the 5-year carry-over under RA 11494 applies only to losses incurred in 2020 and 2021).\n\n- 2022 loss: usable 2023 to 2025; it expired at the end of 2025.\n- 2023 loss: usable 2024 to 2026; still available.\n\nTaxable income before NOLCO P3,000,000\nLess: NOLCO from 2023 (P600,000)\nTaxable income P2,400,000\nRCIT = P2,400,000 x 25% = P600,000\n\nP225,000 wrongly deducts the expired 2022 loss; P480,000 wrongly uses the 20% rate (assets exceed P100,000,000).",
     "difficulty": "hard",
-    "topic": "Corporate Income Taxation (Regular, MCIT, GIT)",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
     "reference": "NIRC Sec. 34(D)(3); RA 11494; RR 25-2020"
   },
   {
@@ -716,7 +716,7 @@
     "answer": 2,
     "explanation": "Under the interest arbitrage rule, the allowable interest expense is reduced by a percentage of the interest income subjected to final tax. Under CREATE (RA 11534), that percentage is 20% (reduced from 33%).\n\nInterest expense P500,000\nLess: 20% x P200,000 (P40,000)\nDeductible interest expense P460,000\n\nP434,000 uses the old 33% rate.\n\nNote: for a corporation taxed at the 20% rate, the reduction is 0%, because its income tax rate equals the 20% final tax on interest (RR 5-2021).",
     "difficulty": "hard",
-    "topic": "Corporate Income Taxation (Regular, MCIT, GIT)",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
     "reference": "NIRC Sec. 34(B)(1) as amended by RA 11534; RR 5-2021"
   },
   {
@@ -732,7 +732,7 @@
     "answer": 1,
     "explanation": "Proprietary educational institutions and non-profit hospitals are taxed at 10% of taxable income. CREATE temporarily reduced this to 1% from July 1, 2020 to June 30, 2023; the 10% rate applies again from July 1, 2023.\n\nIf gross income from unrelated trade, business or other activity EXCEEDS 50% of total gross income, the institution is taxed at the regular corporate rate (predominance test).",
     "difficulty": "medium",
-    "topic": "Corporate Income Taxation (Regular, MCIT, GIT)",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
     "reference": "NIRC Sec. 27(B) as amended by RA 11534"
   },
   {
@@ -748,7 +748,7 @@
     "answer": 0,
     "explanation": "Profits remitted by a branch of a resident foreign corporation to its head office are subject to a 15% branch profit remittance tax, based on the total profits applied or earmarked for remittance, without deduction for the tax component.\n\nBPRT = P4,000,000 x 15% = P600,000",
     "difficulty": "easy",
-    "topic": "Corporate Income Taxation (Regular, MCIT, GIT)",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
     "reference": "NIRC Sec. 28(A)(5)"
   },
   {
@@ -764,7 +764,7 @@
     "answer": 2,
     "explanation": "Charitable contributions subject to limitation are deductible by a CORPORATION only up to 5% of its taxable income computed without the contribution (10% for individuals).\n\nLimit = P5,000,000 x 5% = P250,000\nActual donation = P400,000\nDeductible = the lower amount, P250,000\n\nP500,000 uses the 10% limit for individuals.",
     "difficulty": "medium",
-    "topic": "Corporate Income Taxation (Regular, MCIT, GIT)",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
     "reference": "NIRC Sec. 34(H)(1)"
   },
   {
@@ -780,7 +780,7 @@
     "answer": 3,
     "explanation": "The CREATE Act (RA 11534) repealed Section 29 of the NIRC, which imposed the 10% improperly accumulated earnings tax. Corporations are no longer subject to IAET for taxable years after the repeal took effect.",
     "difficulty": "easy",
-    "topic": "Corporate Income Taxation (Regular, MCIT, GIT)",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
     "reference": "RA 11534 (repeal of NIRC Sec. 29)"
   },
   {
@@ -796,13 +796,13 @@
     "answer": 2,
     "explanation": "A business partnership is taxed as a corporation, and a partner's share in its distributable net income after tax is treated like a dividend: 10% final tax for a resident citizen.\n\nTaxable income P2,000,000\nLess: income tax at 25% (P500,000)\nDistributable net income P1,500,000\nAna's share (40%) P600,000\nFinal tax = P600,000 x 10% = P60,000\n\nP80,000 wrongly uses the pre-tax share of P800,000.",
     "difficulty": "medium",
-    "topic": "Partnerships, Estates, and Trusts Taxation",
+    "topic": "Partnerships, Estates & Trusts Taxation",
     "reference": "NIRC Sec. 24(B)(2) and Sec. 22(B)"
   },
   {
     "id": "tax-051",
     "category": "problem",
-    "question": "A general professional partnership (GPP) of two CPAs had gross receipts of P5,000,000 and itemized expenses of P2,000,000 in 2026. Partner Bea has a 50% share, no other income and no deductions of her own. How much is Bea's income tax on her distributive share?",
+    "question": "A general professional partnership (GPP) of two CPAs had gross sales of P5,000,000 and itemized expenses of P2,000,000 in 2026. Partner Bea has a 50% share, no other income and no deductions of her own. How much is Bea's income tax on her distributive share?",
     "options": [
       "P340,000",
       "P277,500",
@@ -812,8 +812,8 @@
     "answer": 1,
     "explanation": "A GPP is not taxed as an entity; partners pay tax on their distributive share at the graduated rates. A GPP partner cannot use the 8% option on her share.\n\nGPP net income = P5,000,000 - P2,000,000 = P3,000,000\nBea's share (50%) = P1,500,000\nTax: P102,500 + 25% x (P1,500,000 - P800,000) = P102,500 + P175,000 = P277,500\n\nDistractors: P750,000 taxes the GPP itself at 25%; P180,000 wrongly applies the 8% option; P340,000 uses the 2018-2022 rate table.",
     "difficulty": "hard",
-    "topic": "Partnerships, Estates, and Trusts Taxation",
-    "reference": "NIRC Sec. 26 / RR 8-2018"
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Sec. 26 as amended by RA 11976; RR 8-2018"
   },
   {
     "id": "tax-052",
@@ -828,7 +828,7 @@
     "answer": 2,
     "explanation": "A co-ownership whose activities are limited to the preservation of the property and the collection of its income is not an unregistered partnership and is not taxed as a corporation. Each co-owner is taxed on his or her share of the income.\n\nIf the co-owners invest the income in a business for profit, an unregistered partnership taxable as a corporation may arise.",
     "difficulty": "medium",
-    "topic": "Partnerships, Estates, and Trusts Taxation",
+    "topic": "Partnerships, Estates & Trusts Taxation",
     "reference": "NIRC Sec. 22(B); Obillos, Jr. v. CIR (G.R. No. L-68118); Pascual v. CIR (G.R. No. 78133)"
   },
   {
@@ -844,7 +844,7 @@
     "answer": 0,
     "explanation": "Section 22(B) of the NIRC defines 'corporation' to include partnerships (however created), joint-stock companies, associations and insurance companies. It EXCLUDES general professional partnerships and joint ventures or consortiums formed to undertake construction projects or to engage in petroleum, coal, geothermal and other energy operations under a government service contract.",
     "difficulty": "easy",
-    "topic": "Partnerships, Estates, and Trusts Taxation",
+    "topic": "Partnerships, Estates & Trusts Taxation",
     "reference": "NIRC Sec. 22(B)"
   },
   {
@@ -860,7 +860,7 @@
     "answer": 1,
     "explanation": "An estate under judicial settlement is a separate taxable entity, taxed like an individual. Income distributed to heirs during the year is deductible by the estate (and taxable to the heir).\n\nGross income P1,200,000\nLess: expenses (P300,000)\nLess: income distributed to heir (P400,000)\nTaxable income of the estate P500,000",
     "difficulty": "medium",
-    "topic": "Partnerships, Estates, and Trusts Taxation",
+    "topic": "Partnerships, Estates & Trusts Taxation",
     "reference": "NIRC Secs. 60 and 61"
   },
   {
@@ -876,7 +876,7 @@
     "answer": 2,
     "explanation": "When a grantor creates two or more trusts in favor of the SAME beneficiary, the taxable income of all the trusts is CONSOLIDATED and the tax is computed on the combined income (to prevent splitting income to use lower brackets).\n\nConsolidated taxable income = P400,000 + P350,000 = P750,000\nTax: P22,500 + 20% x (P750,000 - P400,000) = P22,500 + P70,000 = P92,500\n\nThe tax is then shared by the trusts in proportion to their incomes. P37,500 computes the trusts separately, which is not allowed.\n\n(The old P20,000 exemption for estates and trusts under Sec. 62 was repealed by the TRAIN Law, RA 10963.)",
     "difficulty": "hard",
-    "topic": "Partnerships, Estates, and Trusts Taxation",
+    "topic": "Partnerships, Estates & Trusts Taxation",
     "reference": "NIRC Sec. 60(C)(2)"
   },
   {
@@ -892,7 +892,7 @@
     "answer": 3,
     "explanation": "Where the grantor retains the power to revest in himself or herself title to the trust property (a revocable trust), the income of the trust is included in computing the taxable income of the GRANTOR.\n\nThe same rule applies when the income is held or may be distributed for the benefit of the grantor.",
     "difficulty": "medium",
-    "topic": "Partnerships, Estates, and Trusts Taxation",
+    "topic": "Partnerships, Estates & Trusts Taxation",
     "reference": "NIRC Secs. 63 and 64"
   },
   {
@@ -908,7 +908,7 @@
     "answer": 2,
     "explanation": "Gross estate (P20,000,000 + P4,000,000) P24,000,000\nLess: ordinary deduction - claims (community) (P2,000,000)\nLess: special deductions:\n  Family home (1/2 of P8,000,000 community property) (P4,000,000)\n  Standard deduction (P5,000,000)\nLess: share of surviving spouse:\n  (Community property P20,000,000 - community obligations P2,000,000) x 1/2 (P9,000,000)\nNet taxable estate P4,000,000\n\nEstate tax = P4,000,000 x 6% = P240,000\n\nOnly the decedent's half of a community family home is deductible.",
     "difficulty": "hard",
-    "topic": "Transfer Taxes (Estate Tax and Donor's Tax)",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
     "reference": "NIRC Secs. 84, 85 and 86(A) / RA 10963"
   },
   {
@@ -924,7 +924,7 @@
     "answer": 1,
     "explanation": "For a nonresident alien decedent, only Philippine-situs property is included, and the standard deduction is P500,000 (P5,000,000 applies only to citizens and residents).\n\nGross estate P3,000,000\nLess: standard deduction (P500,000)\nNet taxable estate P2,500,000\nEstate tax = P2,500,000 x 6% = P150,000",
     "difficulty": "easy",
-    "topic": "Transfer Taxes (Estate Tax and Donor's Tax)",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
     "reference": "NIRC Sec. 86(B)(1) / RA 10963"
   },
   {
@@ -940,7 +940,7 @@
     "answer": 1,
     "explanation": "Vanishing deduction (property previously taxed) applies to property received by inheritance or gift within 5 years before death.\n\nStep 1 - Initial value: the LOWER of the value at prior transfer (P2,000,000) and at present death (P2,500,000) = P2,000,000\nStep 2 - Less proportionate share of ELIT deductions: none (the standard deduction is not included) = P0\nStep 3 - Rate: more than 2 years but not more than 3 years = 60%\n\nVanishing deduction = P2,000,000 x 60% = P1,200,000\n\nRate schedule: 100% (within 1 year), 80% (over 1 to 2), 60% (over 2 to 3), 40% (over 3 to 4), 20% (over 4 to 5).",
     "difficulty": "hard",
-    "topic": "Transfer Taxes (Estate Tax and Donor's Tax)",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
     "reference": "NIRC Sec. 86(A)(2)"
   },
   {
@@ -956,7 +956,7 @@
     "answer": 2,
     "explanation": "Donor's tax is computed on the total gifts made during the CALENDAR YEAR. The tax on earlier gifts in the same year is credited.\n\nJanuary: (P400,000 - P250,000) x 6% = P9,000\n\nJune:\nTotal gifts for the year (P400,000 + P300,000) P700,000\nLess: exempt amount (P250,000)\nTaxable P450,000\nTax on total = P450,000 x 6% = P27,000\nLess: tax paid on January gift (P9,000)\nDonor's tax due on June gift P18,000",
     "difficulty": "medium",
-    "topic": "Transfer Taxes (Estate Tax and Donor's Tax)",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
     "reference": "NIRC Sec. 99(A) / RA 10963"
   },
   {
@@ -972,7 +972,7 @@
     "answer": 3,
     "explanation": "When property (other than real property subject to capital gains tax) is transferred for less than adequate and full consideration, the amount by which the fair market value exceeds the consideration is deemed a gift.\n\nFair market value P1,500,000\nLess: consideration received (P900,000)\nDeemed gift P600,000\nLess: exempt amount (P250,000)\nTaxable gift P350,000\nDonor's tax = P350,000 x 6% = P21,000",
     "difficulty": "medium",
-    "topic": "Transfer Taxes (Estate Tax and Donor's Tax)",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
     "reference": "NIRC Sec. 100 and Sec. 99(A) / RA 10963"
   },
   {
@@ -988,7 +988,7 @@
     "answer": 0,
     "explanation": "Under TRAIN:\n1. The estate tax return must be filed within ONE YEAR from the decedent's death (previously 6 months).\n2. If the estate has insufficient cash, it may pay in installments within TWO YEARS from the statutory date of payment, without civil penalty and interest.\n\nA return showing a gross estate exceeding P5,000,000 must be supported by a statement certified by a CPA.",
     "difficulty": "easy",
-    "topic": "Transfer Taxes (Estate Tax and Donor's Tax)",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
     "reference": "NIRC Sec. 90(A), (B) and Sec. 91(C) / RA 10963"
   },
   {
@@ -1004,7 +1004,7 @@
     "answer": 1,
     "explanation": "When sales are VAT-inclusive, divide by 112% to remove the VAT.\n\nOutput VAT = P3,360,000 x 12/112 = P360,000\n(Net sales = P3,000,000)\n\nP403,200 wrongly multiplies the VAT-inclusive amount by 12%.",
     "difficulty": "easy",
-    "topic": "Value-Added Tax (VAT) and Exemptions",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
     "reference": "NIRC Sec. 106(A)"
   },
   {
@@ -1020,7 +1020,7 @@
     "answer": 3,
     "explanation": "Input VAT that cannot be directly attributed is allocated in proportion to sales. Only input VAT attributable to VATable and zero-rated sales is creditable; the portion attributable to exempt sales is not.\n\nTotal sales = P2,000,000 + P3,000,000 + P1,000,000 = P6,000,000\nCreditable portion = (P2,000,000 + P3,000,000) / P6,000,000 = 5/6\nCreditable input VAT = P600,000 x 5/6 = P500,000\n\nThe P100,000 attributable to exempt sales becomes part of cost or expense.",
     "difficulty": "hard",
-    "topic": "Value-Added Tax (VAT) and Exemptions",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
     "reference": "NIRC Sec. 110(A)(3) and Sec. 112(A)"
   },
   {
@@ -1036,7 +1036,7 @@
     "answer": 1,
     "explanation": "The Ease of Paying Taxes Act (RA 11976), effective January 22, 2024, changed the VAT base on sale of services from GROSS RECEIPTS (collections) to GROSS SALES (billings), aligning it with sale of goods.\n\nOutput VAT = P1,000,000 x 12% = P120,000\n\nP72,000 is the old collection-basis rule (P600,000 x 12%).",
     "difficulty": "medium",
-    "topic": "Value-Added Tax (VAT) and Exemptions",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
     "reference": "NIRC Sec. 108(A) as amended by RA 11976"
   },
   {
@@ -1050,10 +1050,10 @@
       "P10,000,000"
     ],
     "answer": 2,
-    "explanation": "Under TRAIN, a person whose gross sales or receipts for the past 12 months, other than those exempt under Sec. 109, exceed P3,000,000 must register as a VAT taxpayer. P1,919,500 was the threshold before TRAIN.\n\nThose whose sales do not exceed P3,000,000 are VAT-exempt (Sec. 109(1)(CC)) and, unless they elect 8%, pay the 3% percentage tax.",
+    "explanation": "Under TRAIN and EOPT (RA 11976), a person whose gross sales for the past 12 months, other than those exempt under Sec. 109, exceed P3,000,000 must register as a VAT taxpayer. P1,919,500 was the threshold before TRAIN.\n\nThose whose sales do not exceed P3,000,000 are VAT-exempt (Sec. 109(1)(CC)) and, unless they elect 8%, pay the 3% percentage tax.",
     "difficulty": "easy",
-    "topic": "Value-Added Tax (VAT) and Exemptions",
-    "reference": "NIRC Sec. 109(1)(CC) and Sec. 236(G) / RA 10963"
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
+    "reference": "NIRC Sec. 109(1)(CC) and Sec. 236(G) as amended by RA 10963 and RA 11976"
   },
   {
     "id": "tax-067",
@@ -1068,7 +1068,7 @@
     "answer": 3,
     "explanation": "Export sales by VAT-registered persons are zero-rated: output VAT is 0%, but the seller can still claim (or seek a refund of) input VAT.\n\nThe others are VAT-EXEMPT under Sec. 109: agricultural and marine food products in their original state; lease of residential units with monthly rent not exceeding P15,000; and sale of books. Exempt sellers cannot claim input VAT.",
     "difficulty": "easy",
-    "topic": "Value-Added Tax (VAT) and Exemptions",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
     "reference": "NIRC Sec. 106(A)(2)(a) and Sec. 109(1)"
   },
   {
@@ -1084,7 +1084,7 @@
     "answer": 2,
     "explanation": "VAT on importation is 12% of the total value used by the Bureau of Customs in computing customs duties, plus customs duties, excise taxes (if any), and other charges prior to release from customs.\n\nDutiable value P1,000,000\nAdd: customs duties P100,000\nAdd: other charges P20,000\nVAT base P1,120,000\nVAT = P1,120,000 x 12% = P134,400",
     "difficulty": "medium",
-    "topic": "Value-Added Tax (VAT) and Exemptions",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
     "reference": "NIRC Sec. 107(A)"
   },
   {
@@ -1100,7 +1100,7 @@
     "answer": 0,
     "explanation": "Under TRAIN, the amortization of input VAT on capital goods costing over P1,000,000 (spread over 60 months) applied only until December 31, 2021. For purchases from January 1, 2022, the full input VAT is claimed in the period of purchase.\n\nClaimable input VAT = P720,000\n\nP12,000 is the old monthly amortization (P720,000 / 60); P36,000 is three months of it.",
     "difficulty": "medium",
-    "topic": "Value-Added Tax (VAT) and Exemptions",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
     "reference": "NIRC Sec. 110(A)(2)(b) / RA 10963"
   },
   {
@@ -1116,7 +1116,7 @@
     "answer": 1,
     "explanation": "Only purchases from VAT-registered suppliers supported by VAT invoices give rise to input VAT. Purchases from non-VAT suppliers carry no input VAT.\n\nOutput VAT = P1,500,000 x 12% = P180,000\nInput VAT = P800,000 x 12% = P96,000\nVAT payable = P180,000 - P96,000 = P84,000",
     "difficulty": "easy",
-    "topic": "Value-Added Tax (VAT) and Exemptions",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
     "reference": "NIRC Secs. 106 and 110(A)"
   },
   {
@@ -1132,7 +1132,7 @@
     "answer": 2,
     "explanation": "A person who becomes liable to VAT is allowed a transitional input tax on its beginning inventory equal to 2% of the value of the inventory OR the actual VAT paid on the goods, whichever is HIGHER.\n\n2% x P3,000,000 = P60,000\nActual VAT paid = P120,000\nTransitional input VAT = P120,000 (the higher amount)",
     "difficulty": "hard",
-    "topic": "Value-Added Tax (VAT) and Exemptions",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
     "reference": "NIRC Sec. 111(A); RR 16-2005 Sec. 4.111-1(a)"
   },
   {
@@ -1148,7 +1148,7 @@
     "answer": 2,
     "explanation": "RA 12023 (VAT on Digital Services Act) imposes 12% VAT on digital services consumed in the Philippines, including those supplied by nonresident digital service providers.\n\n- If the buyer is NOT VAT-registered (e.g. an individual consumer), the nonresident provider must register with the BIR and remit the VAT.\n- If the buyer is VAT-registered, the buyer withholds and remits the VAT (reverse charge).\n\nNonresident providers cannot claim input VAT. The VAT took effect for nonresident providers 120 days after the effectivity of RR 3-2025 (effective June 2, 2025).",
     "difficulty": "medium",
-    "topic": "Value-Added Tax (VAT) and Exemptions",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
     "reference": "RA 12023 (VAT on Digital Services Act) amending NIRC Title IV; RR 3-2025"
   },
   {
@@ -1164,7 +1164,7 @@
     "answer": 0,
     "explanation": "Domestic carriers and keepers of garages transporting passengers by land are subject to a 3% percentage tax on their quarterly gross sales (the transport of passengers by land is exempt from VAT under Sec. 109).\n\nCommon carrier's tax = P2,000,000 x 3% = P60,000",
     "difficulty": "easy",
-    "topic": "Percentage Taxes & Excise Regulations",
+    "topic": "Percentage Taxes",
     "reference": "NIRC Sec. 117 as amended by RA 11976"
   },
   {
@@ -1180,7 +1180,7 @@
     "answer": 1,
     "explanation": "Life insurance premiums are subject to a 2% percentage tax on the total premiums collected (not VAT). The rate was reduced from 5% to 2% by RA 10001.\n\nPercentage tax = P10,000,000 x 2% = P200,000",
     "difficulty": "medium",
-    "topic": "Percentage Taxes & Excise Regulations",
+    "topic": "Percentage Taxes",
     "reference": "NIRC Sec. 123 / RA 10001"
   },
   {
@@ -1196,7 +1196,7 @@
     "answer": 1,
     "explanation": "Excise tax on automobiles under TRAIN (rate applied to the whole net manufacturer's/importer's selling price):\n- Up to P600,000: 4%\n- Over P600,000 to P1,000,000: 10%\n- Over P1,000,000 to P4,000,000: 20%\n- Over P4,000,000: 50%\n\nHybrid vehicles pay 50% of the applicable rate; purely electric vehicles are exempt (pick-ups lost their exemption effective July 1, 2025 under RA 12214).\n\nRegular excise = P1,500,000 x 20% = P300,000\nHybrid = P300,000 x 50% = P150,000",
     "difficulty": "hard",
-    "topic": "Percentage Taxes & Excise Regulations",
+    "topic": "Excise Taxes",
     "reference": "NIRC Sec. 149 as amended by RA 10963 and RA 12214"
   },
   {
@@ -1212,7 +1212,7 @@
     "answer": 3,
     "explanation": "Under TRAIN, sweetened beverages are subject to excise tax of:\n- P6.00 per liter for beverages using purely caloric or non-caloric sweeteners, or a mix; and\n- P12.00 per liter for beverages using purely high fructose corn syrup, or in combination with any sweetener.\n\nBeverages using purely coconut sap sugar or steviol glycosides are exempt.",
     "difficulty": "easy",
-    "topic": "Percentage Taxes & Excise Regulations",
+    "topic": "Excise Taxes",
     "reference": "NIRC Sec. 150-B / RA 10963"
   },
   {
@@ -1228,7 +1228,7 @@
     "answer": 2,
     "explanation": "Amusement taxes under Sec. 125 of the NIRC:\n- Cockpits, cabarets, night or day clubs: 18%\n- Boxing exhibitions: 10%\n- Professional basketball games: 15%\n- Jai-alai and racetracks: 30%\n\nAmusement tax = P500,000 x 18% = P90,000",
     "difficulty": "medium",
-    "topic": "Percentage Taxes & Excise Regulations",
+    "topic": "Percentage Taxes",
     "reference": "NIRC Sec. 125"
   },
   {
@@ -1244,7 +1244,7 @@
     "answer": 0,
     "explanation": "Franchise grantees of gas and water utilities pay a 2% percentage (franchise) tax on gross sales.\n\nRadio and television broadcasting companies with annual gross sales not exceeding P10,000,000 pay 3% (they may opt for VAT). Other franchise grantees (e.g. electricity and telecoms) are subject to VAT.",
     "difficulty": "medium",
-    "topic": "Percentage Taxes & Excise Regulations",
+    "topic": "Percentage Taxes",
     "reference": "NIRC Sec. 119 as amended by RA 11976"
   },
   {
@@ -1260,7 +1260,7 @@
     "answer": 1,
     "explanation": "Section 150-A (added by TRAIN) imposes a 5% excise tax on gross receipts, net of excise tax and VAT, from invasive cosmetic procedures, surgeries and body enhancements directed solely towards improving, altering or enhancing appearance.\n\nProcedures needed to correct deformities from congenital defects, trauma, disease, or tumors are not covered.",
     "difficulty": "medium",
-    "topic": "Percentage Taxes & Excise Regulations",
+    "topic": "Excise Taxes",
     "reference": "NIRC Sec. 150-A / RA 10963"
   },
   {
@@ -1276,7 +1276,7 @@
     "answer": 1,
     "explanation": "Fringe benefits given to managerial or supervisory employees are subject to a 35% final fringe benefit tax on the GROSSED-UP monetary value (GMV). The GMV is the monetary value divided by 65%.\n\nGMV = P130,000 / 65% = P200,000\nFBT = P200,000 x 35% = P70,000\n\nP45,500 forgets to gross up (P130,000 x 35%). Fringe benefits of rank-and-file employees are instead taxed as compensation.",
     "difficulty": "medium",
-    "topic": "Withholding Tax Systems (Expanded, Final, Creditable)",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
     "reference": "NIRC Sec. 33(A) / RR 3-98 as amended by RR 11-2018"
   },
   {
@@ -1292,7 +1292,7 @@
     "answer": 3,
     "explanation": "Creditable (expanded) withholding rates under RR 2-98 as amended by RR 11-2018:\n- Professional fees to an individual with gross income over P3,000,000: 10%\n- Rent of real property: 5%\n- Payments to contractors (e.g. janitorial services): 2%\n\nLawyer: P200,000 x 10% = P20,000\nRent: P100,000 x 5% = P5,000\nContractor: P50,000 x 2% = P1,000\nTotal EWT = P26,000\n\nP16,000 uses the 5% rate (only for individuals with gross income not over P3,000,000 who submitted a sworn declaration); P36,000 uses the 15% rate for juridical payees.",
     "difficulty": "medium",
-    "topic": "Withholding Tax Systems (Expanded, Final, Creditable)",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
     "reference": "NIRC Sec. 57(B); RR 2-98 Sec. 2.57.2 as amended by RR 11-2018"
   },
   {
@@ -1308,7 +1308,7 @@
     "answer": 2,
     "explanation": "- BIR Form 2307: Certificate of Creditable Tax Withheld at Source (expanded withholding), which the payee uses to claim a tax credit.\n- BIR Form 2306: Certificate of Final Tax Withheld at Source.\n- BIR Form 2316: Certificate of Compensation Payment/Tax Withheld (for employees).\n- BIR Form 2550Q: Quarterly VAT return.",
     "difficulty": "easy",
-    "topic": "Withholding Tax Systems (Expanded, Final, Creditable)",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
     "reference": "NIRC Sec. 58(B); RR 2-98 Sec. 2.58"
   },
   {
@@ -1324,13 +1324,13 @@
     "answer": 0,
     "explanation": "Final withholding tax: the amount withheld fully settles the payee's tax on that income, and the income is not reported in the annual return. If the tax was not withheld or was under-withheld, the WITHHOLDING AGENT is liable for the deficiency.\n\nCreditable withholding tax: the tax withheld is only an advance payment. The income is reported in the payee's return and the tax withheld is credited against the tax due.",
     "difficulty": "easy",
-    "topic": "Withholding Tax Systems (Expanded, Final, Creditable)",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
     "reference": "RR 2-98 Secs. 2.57(A) and 2.57(B)"
   },
   {
     "id": "tax-084",
     "category": "problem",
-    "question": "An e-marketplace operator remitted P800,000 to an online seller for goods sold through its platform in a month of 2026. The seller's gross remittances for the year already exceed P500,000 and the seller submitted no exemption declaration. Under RR 16-2023, how much creditable withholding tax should the operator withhold?",
+    "question": "An e-marketplace operator remitted P800,000 to an online seller for goods sold through its platform in a month of 2026. The seller's gross remittances for the year already exceed P500,000 and the seller submitted no exemption declaration. Under RR 16-2023 as amended by RR 5-2025, how much creditable withholding tax should the operator withhold?",
     "options": [
       "P8,000",
       "P0",
@@ -1338,10 +1338,10 @@
       "P16,000"
     ],
     "answer": 2,
-    "explanation": "RR 16-2023 requires e-marketplace operators and digital financial services providers to withhold 1% creditable withholding tax on ONE-HALF of the gross remittances to online sellers or merchants. Sellers whose annual gross remittances do not exceed P500,000 may be exempted by submitting a sworn declaration.\n\nBase = P800,000 x 1/2 = P400,000\nWithholding tax = P400,000 x 1% = P4,000\n\nP8,000 wrongly applies 1% to the full remittance.",
+    "explanation": "RR 16-2023, as amended by RR 5-2025 (effective February 2025), requires e-marketplace operators and digital financial services providers to withhold 0.5% (1/2%) creditable withholding tax on gross remittances to online sellers or merchants (formerly expressed as 1% of one-half of gross remittances). Sellers whose annual gross remittances do not exceed P500,000 remain exempt upon submitting a sworn declaration.\n\nWithholding tax = P800,000 x 0.5% = P4,000\n\nP8,000 wrongly applies 1% to the full remittance.",
     "difficulty": "hard",
-    "topic": "Withholding Tax Systems (Expanded, Final, Creditable)",
-    "reference": "RR 16-2023; RMC 8-2024"
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "RR 2-98 as amended by RR 16-2023 and RR 5-2025; RMC 8-2024"
   },
   {
     "id": "tax-085",
@@ -1356,7 +1356,7 @@
     "answer": 2,
     "explanation": "Two points apply to payments made in 2026:\n1. Deductibility: the former Sec. 34(K), which allowed a deduction only if the required withholding tax was paid to the BIR, was repealed by the Ease of Paying Taxes (EOPT) Act, RA 11976, effective January 22, 2024. Failure to withhold no longer, by itself, disallows an otherwise ordinary and necessary business expense.\n2. Liability: under Secs. 58(C) and 251, the withholding agent who fails to withhold is still personally liable for the tax not withheld, plus surcharges, interest and penalties.\n\nThe payee reporting the income does not remove the withholding agent's liability, and the penalty is not limited to a fixed compromise amount.",
     "difficulty": "hard",
-    "topic": "Withholding Tax Systems (Expanded, Final, Creditable)",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
     "reference": "NIRC Secs. 58(C) and 251; RA 11976 (repealing NIRC Sec. 34(K)); RR 4-2024; RMC 60-2024"
   },
   {
@@ -1372,7 +1372,7 @@
     "answer": 1,
     "explanation": "Community tax of individuals:\n- Basic: P5.00\n- Additional: P1.00 for every P1,000 of gross receipts or earnings from business (or salaries/profession, or income from real property) in the preceding year, but the additional tax may not exceed P5,000.\n\nAdditional = P3,000,000 / P1,000 x P1 = P3,000 (within the P5,000 cap)\nTotal community tax = P5 + P3,000 = P3,005",
     "difficulty": "easy",
-    "topic": "Local Government Taxation & Preferential Tax Rates",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)",
     "reference": "RA 7160 Sec. 157"
   },
   {
@@ -1388,7 +1388,7 @@
     "answer": 2,
     "explanation": "Assessed value = Market value x assessment level\n= P10,000,000 x 50% = P5,000,000\n\nBasic RPT (city maximum 2%) = P5,000,000 x 2% = P100,000\nSEF levy (1%) = P5,000,000 x 1% = P50,000\nTotal RPT = P150,000\n\nRPT is computed on the ASSESSED value, not the market value.",
     "difficulty": "medium",
-    "topic": "Local Government Taxation & Preferential Tax Rates",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)",
     "reference": "RA 7160 Secs. 199, 218, 233 and 235"
   },
   {
@@ -1404,7 +1404,7 @@
     "answer": 3,
     "explanation": "Under Sec. 232 of the Local Government Code, the basic real property tax may be levied only by provinces, cities, and municipalities within the Metropolitan Manila Area.\n\nMunicipalities outside Metro Manila receive a share of the provincial RPT collections, but do not levy their own basic RPT.",
     "difficulty": "easy",
-    "topic": "Local Government Taxation & Preferential Tax Rates",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)",
     "reference": "RA 7160 Sec. 232"
   },
   {
@@ -1420,7 +1420,7 @@
     "answer": 1,
     "explanation": "Under Sec. 195 of the Local Government Code:\n1. The taxpayer may file a written protest with the local treasurer within 60 days from receipt of the notice of assessment; otherwise the assessment becomes final.\n2. The treasurer must decide within 60 days from filing of the protest.\n3. The taxpayer may appeal to a court of competent jurisdiction within 30 days from receipt of the denial or from the lapse of the 60-day period.",
     "difficulty": "medium",
-    "topic": "Local Government Taxation & Preferential Tax Rates",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)",
     "reference": "RA 7160 Sec. 195"
   },
   {
@@ -1436,7 +1436,7 @@
     "answer": 0,
     "explanation": "Section 194 of the Local Government Code provides:\n- Local taxes, fees or charges shall be assessed within FIVE years from the date they became due.\n- In case of fraud or intent to evade payment, assessment may be made within TEN years from discovery of the fraud.\n- Assessed local taxes may be collected within five years from the date of assessment.\n\nNote the contrast with national taxes, which generally prescribe in three years (NIRC Sec. 203).",
     "difficulty": "hard",
-    "topic": "Local Government Taxation & Preferential Tax Rates",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)",
     "reference": "RA 7160 Sec. 194"
   },
   {
@@ -1452,7 +1452,7 @@
     "answer": 2,
     "explanation": "CREATE MORE (RA 12066, effective November 28, 2024) reduced the corporate income tax rate for registered business enterprises under the Enhanced Deductions Regime to 20% (from the regular 25%). It also raised the additional deduction for power expenses under EDR to 100%.\n\nThe 5% special corporate income tax on gross income earned is the alternative SCIT regime, not EDR. RBEs under EDR may also be subject to a local tax (RBELT) of not more than 2% of gross income, in lieu of all local taxes, fees and charges.",
     "difficulty": "hard",
-    "topic": "Local Government Taxation & Preferential Tax Rates",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)",
     "reference": "NIRC Secs. 27(A) and 294 as amended by RA 12066"
   },
   {
@@ -1466,10 +1466,10 @@
       "VAT exemption only; no discount is required"
     ],
     "answer": 1,
-    "explanation": "Under RA 9994, senior citizens are entitled to a 20% discount AND exemption from VAT on the sale of medicines and other covered goods and services for their exclusive use.\n\nThe business establishment may claim the 20% discount as a DEDUCTION from gross income (the earlier tax-credit treatment under RA 7432 was replaced).",
+    "explanation": "Under RA 9994, senior citizens are entitled to a 20% discount AND exemption from VAT on the sale of medicines and other covered goods and services for their exclusive use.\n\nThe business establishment may claim the 20% discount as a DEDUCTION from gross income (the earlier tax-credit treatment under RA 7432 was replaced).\n\nNote: Under RR 7-2026 (October 2026), where pharmaceutical manufacturers, distributors, wholesalers, and retailers enter into burden-sharing agreements for the 20% senior citizen discount on medicines, each participating entity may claim as an itemized deduction only the portion of the discount it actually bears.",
     "difficulty": "medium",
-    "topic": "Local Government Taxation & Preferential Tax Rates",
-    "reference": "RA 9994 Sec. 4(a)"
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)",
+    "reference": "RA 9994 Sec. 4(a); RR 7-2010 as amended by RR 7-2026"
   },
   {
     "id": "tax-093",
@@ -1484,7 +1484,7 @@
     "answer": 2,
     "explanation": "Civil penalties:\n- Surcharge: 25% of the basic tax (failure to pay on time, no fraud)\n- Interest: double the legal interest rate, i.e. 12% per annum, on the unpaid amount of TAX (not on the surcharge)\n\nBasic tax P200,000\nSurcharge (25% x P200,000) P50,000\nInterest (12% x P200,000 x 1 year) P24,000\nTotal P274,000\n\nP280,000 wrongly charges interest on the surcharge; P232,000 uses the reduced micro/small taxpayer rates (10% surcharge, 6% interest); P290,000 uses the pre-TRAIN 20% interest rate.",
     "difficulty": "hard",
-    "topic": "Tax Remedies, Assessment, and Judicial Appeals",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
     "reference": "NIRC Secs. 248(A) and 249 / RA 10963"
   },
   {
@@ -1500,7 +1500,7 @@
     "answer": 0,
     "explanation": "The EOPT Act classifies taxpayers as micro (gross sales below P3,000,000), small (P3,000,000 to below P20,000,000), medium, and large. For MICRO and SMALL taxpayers, it reduced:\n- the surcharge from 25% to 10%,\n- the interest to 50% of the regular rate (6% instead of 12%), and\n- the compromise penalty for certain invoicing violations by at least 50%.\n\nThe 50% surcharge for willful neglect or fraud is not reduced.",
     "difficulty": "medium",
-    "topic": "Tax Remedies, Assessment, and Judicial Appeals",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
     "reference": "NIRC Secs. 248 and 249 as amended by RA 11976; RR 6-2024"
   },
   {
@@ -1516,7 +1516,7 @@
     "answer": 1,
     "explanation": "Under Sec. 203 of the NIRC, internal revenue taxes must be assessed within THREE years after the last day prescribed by law for filing the return, or from the actual filing if filed late. A return filed BEFORE the deadline is deemed filed on the last day.\n\nLast day for filing = April 15, 2026\nThree years later = April 15, 2029\n\nThe 10-year period (from discovery) applies only to false or fraudulent returns or failure to file.",
     "difficulty": "medium",
-    "topic": "Tax Remedies, Assessment, and Judicial Appeals",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
     "reference": "NIRC Secs. 203 and 222(a)"
   },
   {
@@ -1532,7 +1532,7 @@
     "answer": 2,
     "explanation": "Under Sec. 222(c) of the NIRC, a tax assessed within the period of limitation under Sec. 222(a) (false or fraudulent return, or failure to file) may be collected by distraint or levy or by a court proceeding within FIVE years following the assessment.\n\nThe Supreme Court has applied a different collection period to assessments issued within the ordinary 3-year period under Sec. 203, which is why this question specifies an extraordinary assessment.",
     "difficulty": "easy",
-    "topic": "Tax Remedies, Assessment, and Judicial Appeals",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
     "reference": "NIRC Secs. 203 and 222(a), (c)"
   },
   {
@@ -1548,7 +1548,7 @@
     "answer": 3,
     "explanation": "Under Secs. 204(C) and 229 of the NIRC, as amended by the EOPT Act (RA 11976):\n1. A written claim for refund must first be filed with the Commissioner within TWO YEARS from the date of payment of the tax (for income tax, generally from the filing of the final adjustment return).\n2. The CIR has 180 days from the submission of complete supporting documents to decide the claim.\n3. If the claim is denied, or the CIR does not act within 180 days, the taxpayer may appeal to the Court of Tax Appeals within 30 days from receipt of the denial or from the lapse of the 180-day period, even if this falls beyond 2 years from payment.\n\nThe period does not run from discovery of the error, and the claim cannot be filed directly with the CTA. (VAT refunds under Sec. 112 have their own rules.)",
     "difficulty": "medium",
-    "topic": "Tax Remedies, Assessment, and Judicial Appeals",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
     "reference": "NIRC Secs. 204(C) and 229 as amended by RA 11976; RR 5-2024"
   },
   {
@@ -1564,7 +1564,7 @@
     "answer": 1,
     "explanation": "Under Sec. 228 of the NIRC and the Revised Rules of the CTA, when the CIR fails to act on a protest within 180 days from submission of documents, the taxpayer may:\n(a) file a petition for review with the CTA within 30 days after the 180-day period lapses; OR\n(b) wait for the CIR's final decision and appeal within 30 days from receipt of it.\n\nThe options are mutually exclusive. Inaction does not cancel the assessment.",
     "difficulty": "hard",
-    "topic": "Tax Remedies, Assessment, and Judicial Appeals",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
     "reference": "NIRC Sec. 228; RA 9282 Sec. 7; Lascona Land Co., Inc. v. CIR (G.R. No. 171251)"
   },
   {
@@ -1580,7 +1580,7 @@
     "answer": 3,
     "explanation": "The taxpayer has 15 days from receipt of the PAN to respond. If the taxpayer does not respond, the BIR issues the Formal Letter of Demand and Final Assessment Notice (FLD/FAN), which must then be protested within 30 days from receipt.",
     "difficulty": "easy",
-    "topic": "Tax Remedies, Assessment, and Judicial Appeals",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
     "reference": "NIRC Sec. 228; RR 12-99 Sec. 3.1.2 as amended by RR 18-2013"
   },
   {
@@ -1596,7 +1596,487 @@
     "answer": 2,
     "explanation": "Under Sec. 204(A) of the NIRC, the CIR may compromise a tax liability when (1) there is reasonable doubt as to the validity of the claim, or (2) the taxpayer's financial position shows a clear inability to pay.\n\nMinimum compromise rates:\n- Financial incapacity: 10% of the basic assessed tax\n- Other cases, including doubtful validity: 40% of the basic assessed tax\n\nCompromises below these minimums need approval of the Evaluation Board.",
     "difficulty": "hard",
-    "topic": "Tax Remedies, Assessment, and Judicial Appeals",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
     "reference": "NIRC Sec. 204(A); RR 30-2002 as amended by RR 8-2004"
+  },
+  {
+    "id": "tax-101",
+    "category": "problem",
+    "question": "In March 2026, Luzon Holdings Corp. issued 100,000 common shares with a par value of P100 per share (total par value P10,000,000) for a total subscription price of P12,000,000. Under NIRC Sec. 174 as amended by CMEPA (RA 12214), how much Documentary Stamp Tax (DST) is due on the original issuance?",
+    "options": [
+      "P100,000",
+      "P75,000",
+      "P90,000",
+      "P120,000"
+    ],
+    "answer": 1,
+    "explanation": "Under NIRC Sec. 174 as amended by CMEPA (RA 12214, effective July 1, 2025) and RR 19-2025, the DST on the original issue of shares of stock was reduced from 1% (P2.00 per P200) to 0.75% (75% of 1%) of the par value.\n\nStep 1: Determine tax base (par value for par-value shares) = 100,000 shares x P100 = P10,000,000.\nStep 2: Multiply by 0.75% = P10,000,000 x 0.75% = P75,000.\n\nDistractors: P100,000 uses the repealed pre-CMEPA 1% rate; P90,000 wrongly applies 0.75% to the P12,000,000 subscription price (actual consideration is used only for no-par shares); P120,000 applies the old 1% rate to the subscription price.",
+    "difficulty": "easy",
+    "topic": "Documentary Stamp Tax (DST)",
+    "reference": "NIRC Sec. 174 as amended by RA 12214 (CMEPA); RR 19-2025"
+  },
+  {
+    "id": "tax-102",
+    "category": "problem",
+    "question": "In 2026, Marco sold two blocks of domestic corporation shares: (1) 20,000 unlisted common shares of Alpha Corp. (par value P100 per share; total par value P2,000,000) for P3,000,000, and (2) 50,000 listed shares of Beta Corp. (par value P10 per share) traded through the Philippine Stock Exchange for P1,000,000. How much total Documentary Stamp Tax is due under NIRC Sec. 175?",
+    "options": [
+      "P15,000",
+      "P22,500",
+      "P18,750",
+      "P20,000"
+    ],
+    "answer": 0,
+    "explanation": "Under NIRC Sec. 175 (unchanged by CMEPA), the sale or transfer of unlisted shares with par value is subject to DST of P1.50 on each P200 (0.75%) of par value. Shares listed and traded through the Philippine Stock Exchange are exempt from DST under NIRC Sec. 199(e) (they are subject instead to the 0.1% Stock Transaction Tax under Sec. 127).\n\nStep 1: Alpha Corp. unlisted shares = (P2,000,000 / P200) x P1.50 = 10,000 x P1.50 = P15,000.\nStep 2: Beta Corp. PSE-listed shares = P0 (exempt).\nTotal DST = P15,000.\n\nDistractors: P22,500 applies 0.75% to the P3,000,000 selling price instead of par value; P18,750 wrongly taxes Beta Corp. shares (P500,000 x 0.75% = P3,750); P20,000 uses a 1% rate.",
+    "difficulty": "hard",
+    "topic": "Documentary Stamp Tax (DST)",
+    "reference": "NIRC Secs. 175 and 199(e)"
+  },
+  {
+    "id": "tax-103",
+    "category": "problem",
+    "question": "On April 1, 2026, Visayas Corp. executed a promissory note for a bank loan of P8,000,000 with a maturity term of 73 days. Under NIRC Sec. 179 as amended by CMEPA (RA 12214) and RR 19-2025, how much Documentary Stamp Tax is due on the loan?",
+    "options": [
+      "P60,000",
+      "P16,000",
+      "P12,000",
+      "P12,167"
+    ],
+    "answer": 2,
+    "explanation": "Under NIRC Sec. 179 as amended by RA 12214 (CMEPA) and RR 19-2025, all debt instruments (including loan agreements and promissory notes) are subject to DST at 0.75% (75% of 1%, equivalent to P1.50 per P200) of the issue price. When the instrument has a term of less than one year, the DST is prorated based on the ratio of its term in days to 365 days.\n\nStep 1: Full-year DST = P8,000,000 x 0.75% = P60,000.\nStep 2: Proration factor = 73 / 365 = 0.20.\nStep 3: DST due = P60,000 x (73 / 365) = P12,000.\n\nDistractors: P60,000 forgets to prorate for a term under 1 year; P16,000 wrongly uses 1%; P12,167 divides by 360 days instead of 365 days.",
+    "difficulty": "hard",
+    "topic": "Documentary Stamp Tax (DST)",
+    "reference": "NIRC Sec. 179 as amended by RA 12214 (CMEPA); RR 19-2025"
+  },
+  {
+    "id": "tax-104",
+    "category": "problem",
+    "question": "In 2026, Clara sold a residential lot in Cebu for a contract price of P3,500,000. At the time of sale, the BIR zonal value was P4,200,000 and the local assessor's fair market value was P3,800,000 (no approved single SMV yet). How much Documentary Stamp Tax is due on the Deed of Absolute Sale under NIRC Sec. 196?",
+    "options": [
+      "P52,500",
+      "P57,000",
+      "P252,000",
+      "P63,000"
+    ],
+    "answer": 3,
+    "explanation": "Under NIRC Sec. 196, conveyances and deeds of sale of real property are subject to DST of P15.00 for every P1,000 (or fractional part thereof)—effectively 1.5%—based on the consideration contracted to be paid or the fair market value (higher of BIR zonal value and assessor's value under transitional rules), whichever is HIGHER.\n\nStep 1: Tax base = highest of P3,500,000, P4,200,000, and P3,800,000 = P4,200,000.\nStep 2: DST = (P4,200,000 / P1,000) x P15 = 4,200 x P15 = P63,000.\n\nDistractors: P52,500 uses the contract price; P57,000 uses the assessor's value; P252,000 computes the 6% capital gains tax instead of DST.",
+    "difficulty": "easy",
+    "topic": "Documentary Stamp Tax (DST)",
+    "reference": "NIRC Sec. 196 as amended by RA 10963"
+  },
+  {
+    "id": "tax-105",
+    "category": "theory",
+    "question": "Under NIRC Sec. 199 as amended by CMEPA (RA 12214) and implemented by RR 19-2025, which of the following transactions executed in 2026 is EXEMPT from Documentary Stamp Tax?",
+    "options": [
+      "Original issuance of common shares by a regular domestic trading corporation",
+      "Original issuance, redemption, or disposition of shares in a mutual fund company, and issuance of certificates of participation in a Unit Investment Trust Fund (UITF)",
+      "Execution of a two-year corporate promissory note for a bank loan of P5,000,000",
+      "Execution of a deed of absolute sale of a commercial building between two private corporations"
+    ],
+    "answer": 1,
+    "explanation": "Effective July 1, 2025, Section 23 of CMEPA (RA 12214) and RR 19-2025 expanded NIRC Sec. 199 to expressly exempt from DST (1) the original issuance, redemption, or other disposition of shares in a mutual fund company, and (2) the issuance of certificates or other evidence of participation in a mutual fund or Unit Investment Trust Fund (UITF).\n\nRegular original share issuances (0.75% under Sec. 174), corporate promissory notes (0.75% under Sec. 179), and real property deeds of sale (P15 per P1,000 under Sec. 196) remain taxable.",
+    "difficulty": "medium",
+    "topic": "Documentary Stamp Tax (DST)",
+    "reference": "NIRC Sec. 199 as amended by RA 12214 (CMEPA); RR 19-2025"
+  },
+  {
+    "id": "tax-106",
+    "category": "theory",
+    "question": "A private domestic corporation executed a taxable loan agreement with a tax-exempt government financial institution on July 18, 2026. Which statement is correct regarding liability, filing deadline, and effect of non-payment of Documentary Stamp Tax (DST)?",
+    "options": [
+      "The transaction is fully exempt from DST because one party is tax-exempt",
+      "Only half of the DST is payable by the private corporation, due within 25 days after the close of the quarter",
+      "The non-exempt private corporation is liable for the full DST, due within 5 days after the close of July (August 5, 2026); an unstamped document cannot be recorded or admitted in evidence in court until stamped",
+      "Failure to pay DST renders the loan contract void ab initio and unenforceable even if the DST is later paid"
+    ],
+    "answer": 2,
+    "explanation": "Three core DST rules under Title VII of the NIRC apply:\n1. Liability (Sec. 173): Parties are jointly and severally liable; whenever one party is exempt from DST, the other party who is NOT exempt is directly liable for the full tax.\n2. Filing and payment deadline (Sec. 200): Generally within five (5) days after the close of the month when the taxable document was made, signed, issued, accepted, or transferred (here, August 5, 2026).\n3. Effect of failure to stamp (Sec. 201): Failure to pay DST does NOT render a contract void; however, the unstamped instrument cannot be recorded, notarized, or admitted in evidence in any court until the requisite DST and penalties are paid.",
+    "difficulty": "easy",
+    "topic": "Documentary Stamp Tax (DST)",
+    "reference": "NIRC Secs. 173, 200 and 201"
+  },
+  {
+    "id": "tax-107",
+    "category": "problem",
+    "question": "In August 2026, a motor vehicle distributor imported and withdrew from customs a brand-new diesel-powered double-cab pick-up truck with a net importer's selling price (net of excise tax and VAT) of P1,400,000. Under NIRC Sec. 149 as amended by CMEPA (RA 12214) and RR 18-2025, how much automobile excise tax is due?",
+    "options": [
+      "P0",
+      "P140,000",
+      "P280,000",
+      "P144,000"
+    ],
+    "answer": 2,
+    "explanation": "Effective July 1, 2025, Section 18 of CMEPA (RA 12214) and RR 18-2025 repealed the TRAIN excise tax exemption for pick-up trucks. Pick-up trucks are now subject to the regular NIRC Sec. 149 ad valorem schedule applied to the entire net manufacturer's/importer's selling price:\n- Up to P600,000: 4%\n- Over P600,000 to P1,000,000: 10%\n- Over P1,000,000 to P4,000,000: 20%\n- Over P4,000,000: 50%\n\nSince P1,400,000 falls in the over-P1,000,000 to P4,000,000 bracket, the 20% rate applies to the whole amount:\nExcise tax = P1,400,000 x 20% = P280,000.\n\nDistractors: P0 applies the repealed TRAIN exemption; P140,000 applies the 50% hybrid vehicle rate; P144,000 wrongly computes marginal brackets (4% of P600,000 + 10% of P400,000 + 20% of P400,000).",
+    "difficulty": "medium",
+    "topic": "Excise Taxes",
+    "reference": "NIRC Sec. 149 as amended by RA 10963 and RA 12214 (CMEPA); RR 18-2025"
+  },
+  {
+    "id": "tax-108",
+    "category": "theory",
+    "question": "Under Title VI of the NIRC, which statement correctly distinguishes specific from ad valorem excise taxes and identifies when excise tax on locally manufactured excisable articles must generally be paid?",
+    "options": [
+      "Specific excise tax is based on selling price or value, while ad valorem tax is based on weight or volume; payment is due quarterly with the VAT return",
+      "Specific excise tax is based on weight, volume capacity, or other physical unit of measurement, while ad valorem tax is based on selling price or specified value; for domestic products, the manufacturer generally pays it before removal from the place of production",
+      "Both specific and ad valorem excise taxes apply only to imported luxury goods, and are paid by the final retail consumer to the BIR",
+      "Excise tax is a direct tax that may never be imposed together with Value-Added Tax on the same article"
+    ],
+    "answer": 1,
+    "explanation": "Under NIRC Secs. 129 and 130:\n- Specific tax is imposed and based on weight or volume capacity or any other physical unit of measurement (e.g., per liter of sweetened beverages or per pack of cigarettes).\n- Ad valorem tax is imposed and based on selling price or other specified value of the goods (e.g., automobiles, non-essential goods, mineral products).\n- Time of payment (Sec. 130(A)(2)): Unless otherwise allowed, excise tax on domestic products is paid by the manufacturer or producer BEFORE removal from the place of production (for imported articles, by the importer before release from customs under Sec. 131).\n\nExcise tax is an indirect tax imposed in addition to VAT.",
+    "difficulty": "easy",
+    "topic": "Excise Taxes",
+    "reference": "NIRC Secs. 129, 130 and 131"
+  },
+  {
+    "id": "tax-109",
+    "category": "problem",
+    "question": "In 2026, Sierra Mining Corp., a large-scale metallic mining contractor operating OUTSIDE a mineral reservation, extracted metallic minerals with an actual market value of gross output of P100,000,000. Its net income margin from mining operations was 25%. Under NIRC Sec. 151 and RA 12253 (Enhanced Fiscal Regime for Large-Scale Metallic Mining Act), what are its excise tax on mineral products and its margin-based royalty payable to the BIR?",
+    "options": [
+      "Excise tax: P4,000,000; Royalty: P2,000,000",
+      "Excise tax: P4,000,000; Royalty: P5,000,000",
+      "Excise tax: P0; Royalty: P2,000,000",
+      "Excise tax: P4,000,000; Royalty: P1,000,000"
+    ],
+    "answer": 0,
+    "explanation": "Under RA 12253 (Enhanced Fiscal Regime for Large-Scale Metallic Mining Act, signed September 2025, effective 2026):\n1. Excise tax: The 4% excise tax on the actual market value of gross output of mineral products (NIRC Sec. 151) is RETAINED regardless of profitability.\n   Excise tax = P100,000,000 x 4% = P4,000,000.\n2. Margin-based royalty outside mineral reservations (collected by the BIR): 0.1% floor if margin <= 0%; 1% (>0% to 15%); 2% (>15% to 30%); 3% (>30% to 45%); 4% (>45% to 60%); 5% (>60%).\n   At a 25% margin (>15% to 30% tier), the royalty rate is 2%.\n   Royalty = P100,000,000 x 2% = P2,000,000.\n\nDistractors: P5,000,000 applies the 5% flat royalty for operations INSIDE a mineral reservation; P0 wrongly assumes the 4% excise tax was abolished; P1,000,000 uses the 1% tier.",
+    "difficulty": "hard",
+    "topic": "Excise Taxes",
+    "reference": "NIRC Sec. 151; RA 12253 (Enhanced Fiscal Regime for Large-Scale Metallic Mining Act)"
+  },
+  {
+    "id": "tax-110",
+    "category": "problem",
+    "question": "In 2026, Pacific Electronics Inc., a PEZA-registered export enterprise under the CREATE MORE Enhanced Deductions Regime (EDR), reported the following from its registered activity: gross sales P50,000,000; direct costs P30,000,000; operating expenses P11,000,000 (which already include P2,000,000 of actual power expenses directly used in production). It has no other enhanced deductions. How much corporate income tax is due under EDR?",
+    "options": [
+      "P1,750,000",
+      "P1,400,000",
+      "P1,600,000",
+      "P1,000,000"
+    ],
+    "answer": 1,
+    "explanation": "Under CREATE MORE (RA 12066; RR 7-2025), Registered Business Enterprises under the Enhanced Deductions Regime (EDR) pay a reduced 20% corporate income tax rate (down from 25%) and may claim an additional 100% deduction on actual power expenses incurred in the registered project (doubled from 50% under CREATE).\n\nStep 1: Regular taxable income before enhanced deductions:\n  Gross sales P50,000,000 - Direct costs P30,000,000 - Operating expenses P11,000,000 = P9,000,000.\nStep 2: Less additional 100% power expense deduction = (P2,000,000).\nStep 3: Adjusted taxable income under EDR = P9,000,000 - P2,000,000 = P7,000,000.\nStep 4: Income tax at 20% EDR rate = P7,000,000 x 20% = P1,400,000.\n\nDistractors: P1,750,000 applies the old 25% CIT rate; P1,600,000 applies the old 50% additional power deduction (P8,000,000 x 20%); P1,000,000 applies the alternative 5% SCIT on P20,000,000 gross income earned.",
+    "difficulty": "hard",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)",
+    "reference": "NIRC Secs. 27(A) and 294(C) as amended by RA 12066 (CREATE MORE); RR 7-2025"
+  },
+  {
+    "id": "tax-111",
+    "category": "theory",
+    "question": "Which statement accurately describes the local tax and VAT incentive reforms introduced by the CREATE MORE Act (RA 12066) for Registered Business Enterprises (RBEs)?",
+    "options": [
+      "RBEs under the 5% SCIT must pay both the 5% SCIT and an additional 2% Registered Business Enterprise Local Tax (RBELT)",
+      "RBE VAT zero-rating remains strictly limited to raw materials physically incorporated into exported goods, excluding all administrative and security services",
+      "All RBEs registered with BOI or PEZA are automatically exempt from all national and local taxes for 50 years",
+      "LGUs may impose an RBE Local Tax (RBELT) of up to 2% of gross income on RBEs under ITH or EDR (in lieu of all local taxes, fees, and charges), and RBE VAT zero-rating on local purchases now uses the broader 'directly attributable' standard covering janitorial, security, financial, consultancy, and administrative services"
+    ],
+    "answer": 3,
+    "explanation": "CREATE MORE (RA 12066, effective November 28, 2024; RR 9-2025) introduced two major incentive enhancements for RBEs:\n1. RBE Local Tax (RBELT): LGUs may enact an ordinance imposing RBELT at not more than 2% of gross income on RBEs enjoying ITH or EDR, in lieu of all local taxes, fees, and charges. RBEs under the 5% SCIT are NOT subject to RBELT because SCIT is already in lieu of all national and local taxes.\n2. Broadened VAT zero-rating/exemption: Replaces the restrictive 'directly and exclusively used' standard with 'directly attributable' to the registered project or activity, explicitly covering janitorial, security, financial, consultancy, marketing, HR, legal, and accounting services.",
+    "difficulty": "medium",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)",
+    "reference": "NIRC Secs. 294 and 295 as amended by RA 12066 (CREATE MORE); RR 9-2025"
+  },
+  {
+    "id": "tax-112",
+    "category": "problem",
+    "question": "Mabuhay Crafts is a sole proprietorship duly registered as a Barangay Micro Business Enterprise (BMBE) under RA 9178, with total assets of P2,200,000 (excluding the land where its workshop sits). In 2026, it had annual gross sales of P2,500,000 and net income of P900,000 from its registered handicraft operations. It is non-VAT-registered. How much income tax and percentage tax (Sec. 116) must it pay for 2026?",
+    "options": [
+      "Income tax: P0; Percentage tax: P0",
+      "Income tax: P127,500; Percentage tax: P75,000",
+      "Income tax: P0; Percentage tax: P75,000",
+      "Income tax: P180,000; Percentage tax: P0"
+    ],
+    "answer": 2,
+    "explanation": "Under the BMBE Act (RA 9178), an enterprise with total assets not exceeding P3,000,000 (excluding the land on which its plant, office, and equipment are situated) and holding a valid Certificate of Authority is EXEMPT from income tax on income arising from its BMBE operations.\n\nHowever, BMBE status does NOT exempt the enterprise from business taxes (VAT or percentage tax) or withholding taxes. Because Mabuhay Crafts is non-VAT-registered with gross sales not exceeding P3,000,000, it must pay the 3% percentage tax under NIRC Sec. 116:\n- Income tax = P0 (BMBE exempt).\n- Percentage tax = P2,500,000 x 3% = P75,000.\n\nDistractors: P0/P0 reflects the common misconception that BMBEs are exempt from all taxes; P127,500 computes graduated income tax ignoring BMBE exemption; P180,000 applies the 8% option.",
+    "difficulty": "medium",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)",
+    "reference": "RA 9178 (BMBE Act of 2002) Secs. 3 and 7; NIRC Sec. 116"
+  },
+  {
+    "id": "tax-113",
+    "category": "problem",
+    "question": "In 2026, a VAT-registered restaurant served a meal priced at P1,120 (VAT-inclusive) exclusively for a customer who presented a valid Person with Disability (PWD) ID under RA 10754. How much is the net amount payable by the PWD customer, and how much may the restaurant claim as an itemized deduction from gross income?",
+    "options": [
+      "Net payable: P800; Deduction: P200",
+      "Net payable: P896; Deduction: P224",
+      "Net payable: P800; Deduction: P320",
+      "Net payable: P896; Deduction: P0 (tax credit instead)"
+    ],
+    "answer": 0,
+    "explanation": "Under RA 10754 (An Act Expanding the Benefits and Privileges of Persons with Disability), PWDs are entitled to a 20% discount AND exemption from 12% VAT on covered goods and services (including restaurant meals) for their exclusive use.\n\nStep 1: Remove 12% VAT to get the VAT-exempt price = P1,120 / 1.12 = P1,000.\nStep 2: Compute 20% PWD discount on the VAT-exempt price = P1,000 x 20% = P200.\nStep 3: Net amount payable by the PWD = P1,000 - P200 = P800.\nStep 4: The restaurant claims ONLY the actual 20% discount granted (P200) as an itemized deduction from gross income (not a tax credit, and not including the P120 VAT removed).\n\nDistractors: P896/P224 fails to remove the 12% VAT before applying the 20% discount; P320 wrongly adds the P120 exempt VAT to the P200 discount.",
+    "difficulty": "easy",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)",
+    "reference": "RA 10754 amending RA 7277; RR 5-2017"
+  },
+  {
+    "id": "tax-114",
+    "category": "theory",
+    "question": "In 2026, a Philippine corporation paid royalties to a nonresident foreign corporation domiciled in a country with an active Double Taxation Agreement (tax treaty) with the Philippines. Relying on the nonresident's Tax Residency Certificate and BIR Form 0901, the Philippine payor applied the lower 10% treaty rate outright instead of the 25% regular NRFC rate. Under BIR RMO 14-2021, what filing is required?",
+    "options": [
+      "The nonresident must have secured a BIR ruling prior to payment; otherwise the treaty rate is automatically forfeited",
+      "The Philippine withholding agent must file a Request for Confirmation (RFC) with the BIR International Tax Affairs Division (ITAD) after withholding tax payment, no later than the last day of the fourth month following the close of the taxable year",
+      "The nonresident must file a Tax Treaty Relief Application (TTRA) only if the withholding agent applied the preferential treaty rate",
+      "No BIR filing is ever required because tax treaties are self-executing and exempt from post-transaction confirmation"
+    ],
+    "answer": 1,
+    "explanation": "Under BIR RMO 14-2021, pre-transaction BIR rulings are no longer required before applying treaty benefits; instead, a post-transaction confirmation system applies:\n- Request for Confirmation (RFC): Filed by the PHILIPPINE WITHHOLDING AGENT with BIR ITAD when it applied the preferential treaty rate outright, any time after withholding tax payment but not later than the last day of the 4th month following the close of the taxable year.\n- Tax Treaty Relief Application (TTRA): Filed by the NONRESIDENT taxpayer when the payor applied the regular domestic rate (e.g., 25%) and the nonresident seeks confirmation and refund of excess tax withheld.\n\nUpon approval of an RFC or TTRA, the BIR issues a Certificate of Entitlement to Treaty Benefit (COE).",
+    "difficulty": "hard",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)",
+    "reference": "BIR RMO 14-2021; RMC 20-2022"
+  },
+  {
+    "id": "tax-115",
+    "category": "problem",
+    "question": "In 2026, Manila Manufacturing Corp., a domestic corporation, declared and paid P4,000,000 cash dividends to its parent company, a Nonresident Foreign Corporation (NRFC) domiciled in a country whose tax law allows a credit against its tax due for taxes deemed paid in the Philippines equivalent to at least 10% (the difference between the 25% regular NRFC rate and 15%). Assuming no lower treaty rate applies, how much final withholding tax must Manila Manufacturing Corp. withhold under the tax sparing rule?",
+    "options": [
+      "P1,000,000",
+      "P400,000",
+      "P0",
+      "P600,000"
+    ],
+    "answer": 3,
+    "explanation": "Under NIRC Sec. 28(B)(5)(b) as amended by CREATE (RA 11534), intercorporate dividends paid by a domestic corporation to an NRFC are generally subject to 25% final withholding tax, EXCEPT that a preferential 15% tax sparing rate applies if the country in which the NRFC is domiciled allows a credit against the tax due from the NRFC for taxes deemed paid in the Philippines equivalent to the difference between the regular corporate income tax rate (25%) and 15% (i.e., 10%), or does not impose any tax on dividends received from foreign sources.\n\nSince the tax sparing condition is met:\nFinal withholding tax = P4,000,000 x 15% = P600,000.\n\nDistractors: P1,000,000 uses the regular 25% NRFC rate; P400,000 wrongly uses the 10% deemed-paid credit spread; P0 applies the domestic-to-domestic exemption, which does not cover NRFCs.",
+    "difficulty": "hard",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)",
+    "reference": "NIRC Sec. 28(B)(5)(b) as amended by RA 11534 (CREATE)"
+  },
+  {
+    "id": "tax-116",
+    "category": "problem",
+    "question": "In September 2026, Elena sold shares of two domestic corporations: (1) shares listed and traded through the Philippine Stock Exchange for a gross selling price of P3,000,000 (cost P2,200,000), and (2) shares of another domestic corporation listed and traded through a foreign stock exchange for a gross selling price of P2,000,000 (cost P1,500,000). Under NIRC Sec. 127 as amended by CMEPA (RA 12214), how much total Stock Transaction Tax is due?",
+    "options": [
+      "P5,000",
+      "P30,000",
+      "P3,000",
+      "P1,300"
+    ],
+    "answer": 0,
+    "explanation": "Effective July 1, 2025, Section 17 of CMEPA (RA 12214) and RR 20-2025 amended NIRC Sec. 127 in two key ways:\n1. Cut the Stock Transaction Tax (STT) rate from 0.6% to 0.1% of the gross selling price (not net gain).\n2. Extended the 0.1% STT to shares of stock of a domestic corporation listed and traded through a FOREIGN stock exchange.\n\nStep 1: Total gross selling price = P3,000,000 + P2,000,000 = P5,000,000.\nStep 2: STT = P5,000,000 x 0.1% = P5,000.\n\nDistractors: P30,000 applies the repealed 0.6% rate; P3,000 omits the domestic shares traded on a foreign stock exchange; P1,300 wrongly applies 0.1% to total net capital gain (P1,300,000).",
+    "difficulty": "easy",
+    "topic": "Percentage Taxes",
+    "reference": "NIRC Sec. 127 as amended by RA 12214 (CMEPA); RR 20-2025"
+  },
+  {
+    "id": "tax-117",
+    "category": "problem",
+    "question": "A domestic commercial bank reported the following Philippine-source receipts for a quarter in 2026: interest from loans with remaining maturity of 3 years, P4,000,000; interest from loans with remaining maturity of 8 years, P6,000,000; dividends from a domestic subsidiary, P1,000,000; and net trading gains on foreign currency, P2,000,000. How much Gross Receipts Tax (GRT) is due under NIRC Sec. 121?",
+    "options": [
+      "P360,000",
+      "P640,000",
+      "P400,000",
+      "P470,000"
+    ],
+    "answer": 2,
+    "explanation": "Under NIRC Sec. 121 (as amended by RA 9238 and RA 9337), Gross Receipts Tax (GRT) on banks applies as follows:\n- Interest/commissions/discounts from lending & financial leasing (remaining maturity <= 5 years): 5%\n  P4,000,000 x 5% = P200,000\n- Interest/commissions/discounts from lending & financial leasing (remaining maturity > 5 years): 1%\n  P6,000,000 x 1% = P60,000\n- Dividends and equity shares in net income of subsidiaries: 0%\n  P1,000,000 x 0% = P0\n- Royalties, rentals, profits from exchange, net trading gains, and all other gross income items: 7%\n  P2,000,000 x 7% = P140,000\n\nTotal GRT = P200,000 + P60,000 + P0 + P140,000 = P400,000.\n\nDistractors: P360,000 wrongly taxes net trading gains at 5%; P640,000 applies 5% to all P10,000,000 of loan interest; P470,000 wrongly taxes dividends at 7%.",
+    "difficulty": "hard",
+    "topic": "Percentage Taxes",
+    "reference": "NIRC Sec. 121 as amended by RA 9238 and RA 9337"
+  },
+  {
+    "id": "tax-118",
+    "category": "problem",
+    "question": "In Q1 2026, a VAT-registered supplier sold goods on 30-day credit for P500,000 (VAT-exclusive), separately billed the P60,000 VAT on the invoice, reported it in its Q1 2550Q and Summary List of Sales, and paid the VAT. The buyer defaulted when payment fell due in Q1 2026. In Q2 2026, the supplier had new VATable sales of P1,200,000 (VAT-exclusive) and creditable input VAT of P80,000, and did NOT claim the uncollected receivable as a bad-debt income tax deduction. Under NIRC Sec. 110(D) as added by EOPT, how much is its net VAT payable for Q2 2026?",
+    "options": [
+      "P4,000",
+      "P64,000",
+      "P84,000",
+      "P144,000"
+    ],
+    "answer": 0,
+    "explanation": "Under NIRC Sec. 110(D) (added by the EOPT Act, RA 11976; RR 3-2024), a VAT-registered seller may deduct the output VAT on uncollected credit receivables from its output VAT in the NEXT quarter after the agreed payment period lapses, provided the VAT was separately billed, declared in the SLS and 2550Q, paid, and not claimed as a bad-debt deduction under Sec. 34(E).\n\nStep 1: Q2 Gross Output VAT = P1,200,000 x 12% = P144,000.\nStep 2: Less Output VAT credit on Q1 uncollected receivable = (P60,000).\nStep 3: Net Output VAT = P144,000 - P60,000 = P84,000.\nStep 4: Less Q2 Creditable Input VAT = (P80,000).\nNet VAT payable = P84,000 - P80,000 = P4,000.\n\n(If the receivable is later collected, the P60,000 output VAT must be added back in the period of recovery.) Distractors: P64,000 ignores the Sec. 110(D) credit; P84,000 forgets input VAT; P144,000 is gross output VAT only.",
+    "difficulty": "medium",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
+    "reference": "NIRC Sec. 110(D) as added by RA 11976 (EOPT); RR 3-2024; RMC 65-2024"
+  },
+  {
+    "id": "tax-119",
+    "category": "problem",
+    "question": "In 2026, Makati Tech Corp., a VAT-registered domestic corporation, paid P1,500,000 (net of VAT) to CloudHost Inc., a Non-Resident Digital Service Provider (NRDSP) based in Singapore, for cloud hosting services consumed in the Philippines. Under RA 12023 and RR 3-2025, who remits the VAT, how much is remitted, and may Makati Tech Corp. claim it as input VAT?",
+    "options": [
+      "CloudHost Inc. remits P180,000 directly to the BIR; Makati Tech Corp. cannot claim input VAT",
+      "Makati Tech Corp. withholds and remits P180,000 via the reverse-charge mechanism, and may claim the P180,000 as creditable input VAT",
+      "Makati Tech Corp. withholds and remits P180,000 as final VAT, which is never creditable as input VAT",
+      "The transaction is 0% VAT because CloudHost Inc. is a nonresident foreign corporation"
+    ],
+    "answer": 1,
+    "explanation": "Under RA 12023 (VAT on Digital Services Act; RR 3-2025 and RR 14-2025, VAT collection effective June 2, 2025), digital services consumed in the Philippines are subject to 12% VAT:\n- B2B (buyer is VAT-registered): The reverse-charge mechanism applies under NIRC Sec. 114(C). The VAT-registered Philippine buyer (Makati Tech Corp.) withholds and remits the 12% VAT directly to the BIR (P1,500,000 x 12% = P180,000) within 10 days after the end of the month.\n- Input VAT credit: Because Makati Tech Corp. is VAT-registered and uses the service in its VATable business, the P180,000 withheld VAT is creditable as input VAT (whereas NRDSPs themselves cannot claim input VAT in B2C transactions).",
+    "difficulty": "hard",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
+    "reference": "NIRC Secs. 108-A and 114(C) as amended by RA 12023; RR 3-2025 & RR 14-2025"
+  },
+  {
+    "id": "tax-120",
+    "category": "problem",
+    "question": "Six months after Mr. Santos died in 2026, his heirs obtained an estate TIN and withdrew the entire balance of P1,600,000 from a joint 'and/or' bank account held equally by Mr. Santos and his surviving wife, without yet presenting an eCAR. Under NIRC Sec. 97 and RR 12-2018, how much final withholding tax must the bank withhold, and how is the withdrawn share treated in the estate tax return?",
+    "options": [
+      "P96,000 withheld; the P1,600,000 is still included in gross estate with a tax credit",
+      "P48,000 withheld; the P800,000 is still included in gross estate with a P48,000 tax credit",
+      "P48,000 withheld; the decedent's P800,000 share withdrawn is excluded from the gross estate",
+      "P0; withdrawal is completely prohibited until an eCAR is presented"
+    ],
+    "answer": 2,
+    "explanation": "Under NIRC Sec. 97 (as amended by TRAIN), RR 12-2018, and RMC 62-2018:\n1. Within one (1) year from the decedent's death, a bank may allow withdrawal from the decedent's deposit account without an eCAR, provided an estate TIN is submitted and the bank withholds a 6% final withholding tax.\n2. For a joint 'and/or' account, the 6% final tax applies ONLY to the decedent's share (with a sworn statement that the surviving co-depositor is still living).\n   Decedent's share = P1,600,000 x 1/2 = P800,000.\n   Final withholding tax = P800,000 x 6% = P48,000.\n3. Because the 6% tax is a FINAL tax, the decedent's P800,000 share withdrawn is EXCLUDED from the gross estate in the estate tax return.",
+    "difficulty": "hard",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 97 as amended by RA 10963; RR 12-2018; RMC 62-2018"
+  },
+  {
+    "id": "tax-121",
+    "category": "theory",
+    "question": "Which of the following statements regarding Philippine transfer taxes as of 2026 is CORRECT?",
+    "options": [
+      "Heirs of a decedent who died in 2021 may still avail of the Estate Tax Amnesty under RA 11956 until December 31, 2026",
+      "A Donor's Tax return is filed annually on April 15 of the following year, combining all gifts made during the calendar year",
+      "Under the TRAIN Law, a P10,000 dowry exemption still applies to gifts made on account of a child's marriage",
+      "A Donor's Tax return (BIR Form 1800) must be filed and paid within 30 days after the date each taxable gift is made, and the Estate Tax Amnesty under RA 11956 already expired on June 14, 2025"
+    ],
+    "answer": 3,
+    "explanation": "Under NIRC Sec. 103(B), the Donor's Tax return (BIR Form 1800) must be filed and paid within thirty (30) days after the date each gift is made (not annually on April 15), even though donor's tax is computed cumulatively per calendar year.\n\nFurthermore, the extended Estate Tax Amnesty under RA 11956 (covering decedents who died on or before May 31, 2022) expired on June 14, 2025, and the old P10,000 dowry exemption was repealed by TRAIN (RA 10963).",
+    "difficulty": "easy",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 103(B); RA 10963; RA 11956"
+  },
+  {
+    "id": "tax-122",
+    "category": "problem",
+    "question": "In 2026, Paolo, a rank-and-file private employee, received the following benefits in addition to his basic salary: rice subsidy of P3,000/month (P36,000/year); uniform and clothing allowance of P10,000/year; laundry allowance of P500/month (P6,000/year); 13th month pay of P75,000; and Christmas bonus of P20,000. Applying the updated 2026 de minimis ceilings under RR 29-2025 (effective January 6, 2026), how much of these benefits is TAXABLE compensation income?",
+    "options": [
+      "P22,400",
+      "P5,000",
+      "P9,200",
+      "P14,200"
+    ],
+    "answer": 3,
+    "explanation": "Step 1 - Compute excess de minimis benefits using RR 29-2025 ceilings (effective January 6, 2026):\n- Rice subsidy: actual P3,000/mo vs. ceiling P2,500/mo -> excess P500 x 12 = P6,000\n- Uniform & clothing: actual P10,000/yr vs. ceiling P8,000/yr -> excess = P2,000\n- Laundry allowance: actual P500/mo vs. ceiling P400/mo -> excess P100 x 12 = P1,200\nTotal excess de minimis = P6,000 + P2,000 + P1,200 = P9,200.\n\nStep 2 - Add excess de minimis to 13th month pay and other benefits, then deduct the P90,000 ceiling:\n- 13th month pay P75,000 + Christmas bonus P20,000 + excess de minimis P9,200 = P104,200\n- Less: exempt ceiling under Sec. 32(B)(7)(e) = (P90,000)\n- Taxable compensation from benefits = P14,200.\n\nDistractors: P22,400 uses the outdated pre-2026 ceilings (rice P2,000, uniform P7,000, laundry P300); P5,000 ignores excess de minimis; P9,200 reports only excess de minimis.",
+    "difficulty": "hard",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
+    "reference": "RR 2-98 as amended by RR 29-2025; NIRC Sec. 32(B)(7)(e)"
+  },
+  {
+    "id": "tax-123",
+    "category": "problem",
+    "question": "In October 2026, Sofia, a resident citizen, earned P100,000 interest income from her US dollar deposit under the expanded foreign currency deposit system (FCDU) in a Philippine bank, and realized a net capital gain of P400,000 from selling unlisted shares of a foreign corporation directly to a private buyer. Under the NIRC as amended by CMEPA (RA 12214), how much total final and capital gains tax applies to these two items?",
+    "options": [
+      "P80,000",
+      "P75,000",
+      "P20,000",
+      "P15,000"
+    ],
+    "answer": 0,
+    "explanation": "Effective July 1, 2025, CMEPA (RA 12214) harmonized passive income and capital gains rates:\n1. Resident FCDU interest income (NIRC Sec. 24(B)(1)): Raised from 15% to a uniform 20% final withholding tax.\n   FWT = P100,000 x 20% = P20,000.\n2. Unlisted shares of a FOREIGN corporation (NIRC Sec. 24(C)): CMEPA extended the flat 15% capital gains tax on net capital gains—previously limited to unlisted domestic shares—to unlisted shares of foreign corporations disposed of by resident citizens and domestic corporations.\n   CGT = P400,000 x 15% = P60,000.\n\nTotal final and capital gains tax = P20,000 + P60,000 = P80,000.\n\nDistractors: P75,000 uses the outdated 15% FCDU rate; P20,000 and P15,000 omit the 15% CGT on unlisted foreign shares.",
+    "difficulty": "medium",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
+    "reference": "NIRC Secs. 24(B)(1) and 24(C) as amended by RA 12214 (CMEPA)"
+  },
+  {
+    "id": "tax-124",
+    "category": "problem",
+    "question": "In 2026, Bayanihan Corp., a domestic corporation subject to the 25% regular corporate income tax rate, made qualified voluntary matching contributions of P600,000 to the Personal Equity and Retirement Account (PERA) accounts of ALL its employees, meeting every statutory limit under RR 22-2025. Before considering these PERA contributions, its taxable income was P10,000,000. How much total deduction may Bayanihan Corp. claim for its PERA contributions, and what is its resulting corporate income tax due?",
+    "options": [
+      "Deduction: P600,000; Tax due: P2,350,000",
+      "Deduction: P900,000; Tax due: P2,275,000",
+      "Deduction: P300,000; Tax due: P2,425,000",
+      "Deduction: P900,000; Tax due: P1,820,000"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 9 of CMEPA (RA 12214, amending RA 9505) and RR 22-2025 (effective July 1, 2025), a private employer that makes qualified matching contributions to the PERA accounts of ALL its employees is entitled to deduct its actual contribution PLUS an additional 50% deduction from gross income (and the contributions are exempt from compensation withholding tax).\n\nStep 1: Total PERA deduction = P600,000 + (50% x P600,000) = P600,000 + P300,000 = P900,000.\nStep 2: Net taxable income = P10,000,000 - P900,000 = P9,100,000.\nStep 3: RCIT at 25% = P9,100,000 x 25% = P2,275,000.\n\nDistractors: P600,000/P2,350,000 omits the 50% additional deduction; P300,000/P2,425,000 deducts only the 50% bonus; P1,820,000 wrongly applies the 20% MSME rate when taxable income exceeds P5,000,000.",
+    "difficulty": "hard",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
+    "reference": "RA 12214 (CMEPA) Sec. 9 amending RA 9505; RR 22-2025"
+  },
+  {
+    "id": "tax-125",
+    "category": "problem",
+    "question": "In 2026, Apex Corp., a BIR-designated Top Withholding Agent (TWA), made the following local payments (VAT-exclusive): P2,000,000 for wholesale purchase of pharmaceutical products directly from a local manufacturer; P1,000,000 for regular office supplies from a resident goods supplier; and P500,000 for IT maintenance services from a resident service supplier. Under RR 2-98 as amended by RR 24-2025, how much total Creditable Withholding Tax (CWT) must Apex Corp. withhold?",
+    "options": [
+      "P40,000",
+      "P35,000",
+      "P30,000",
+      "P25,000"
+    ],
+    "answer": 2,
+    "explanation": "Under RR 2-98 Sec. 2.57.2(I) as amended by RR 24-2025 (effective October 2025), Top Withholding Agents (TWAs) withhold CWT from resident suppliers at:\n- 0.5% (1/2%) on wholesale purchases from manufacturers or direct importers of motor vehicles/parts, pharmaceutical products/medicines, and solid/liquid fuels\n- 1% on regular local suppliers of goods\n- 2% on local suppliers of services\n\nCalculation:\n- Wholesale pharmaceuticals from manufacturer: P2,000,000 x 0.5% = P10,000\n- Regular office supplies (goods): P1,000,000 x 1% = P10,000\n- IT maintenance (services): P500,000 x 2% = P10,000\nTotal CWT = P10,000 + P10,000 + P10,000 = P30,000.\n\nDistractors: P40,000 applies the old 1% goods rate to wholesale pharmaceuticals; P35,000 applies 1% across all payments; P25,000 applies 0.5% to all goods.",
+    "difficulty": "medium",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "RR 2-98 Sec. 2.57.2(I) as amended by RR 24-2025"
+  },
+  {
+    "id": "tax-126",
+    "category": "theory",
+    "question": "Under BIR Revenue Regulations No. 6-2026 (issued October 2026, amending RR 7-2024 on EOPT invoicing requirements), how must applicable Creditable Withholding Tax (CWT) be presented on a seller's invoice?",
+    "options": [
+      "It must be omitted from the invoice and shown exclusively on BIR Form 2307",
+      "It must be combined with the 12% VAT line item as a single 'Total Taxes' figure",
+      "It applies only to Official Receipts issued by non-VAT service providers",
+      "It must be shown clearly as a separate line item (e.g., 'Less: Withholding Tax / CWT') on the invoice when applicable"
+    ],
+    "answer": 3,
+    "explanation": "RR 6-2026 (issued October 2026; clarified by RMC 112-2026) amended Sec. 6(B) of RR 7-2024 to mandate that when Creditable Withholding Tax (CWT) applies to a transaction, the amount of CWT must be shown clearly as a separate line item (e.g., 'Less: Withholding Tax / CWT') on the Invoice to reconcile net cash collectible with BIR Form 2307.\n\nUnder EOPT, Official Receipts are merely supplementary documents and VAT must always remain a separate line item.",
+    "difficulty": "easy",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "RR 7-2024 as amended by RR 6-2026; RMC 112-2026"
+  },
+  {
+    "id": "tax-127",
+    "category": "theory",
+    "question": "Under the Ease of Paying Taxes (EOPT) Act (RA 11976) and RR 7-2024, which statement accurately reflects the current BIR registration and invoicing rules?",
+    "options": [
+      "All registered taxpayers must still pay the P500 Annual Registration Fee every January 31 using BIR Form 0605",
+      "Official Receipts remain the sole primary proof to support input VAT on the purchase of services",
+      "The P500 Annual Registration Fee was abolished; an Invoice is now the primary commercial document for both goods and services, and non-VAT sellers must issue one for sales valued at P500 or more (VAT sellers regardless of amount)",
+      "Non-VAT sellers must issue a registered invoice only for single sales exceeding P3,000,000"
+    ],
+    "answer": 2,
+    "explanation": "The EOPT Act (RA 11976) and RR 7-2024 modernized BIR registration and invoicing:\n1. Abolished the P500 Annual Registration Fee (NIRC Sec. 236(B)).\n2. Made the Invoice the single primary commercial document supporting both sales of goods and sales of services (demoting Official Receipts to supplementary documents).\n3. Raised the mandatory invoicing threshold for non-VAT sellers from P100 to P500 (NIRC Sec. 237), while VAT-registered sellers must issue a VAT Invoice regardless of the transaction amount.",
+    "difficulty": "easy",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "NIRC Secs. 236(B) and 237 as amended by RA 11976 (EOPT); RR 7-2024"
+  },
+  {
+    "id": "tax-128",
+    "category": "theory",
+    "question": "Under Section 423 of the Customs Modernization and Tariff Act (RA 10863), an imported parcel for personal use arriving in the Philippines is free of customs duties and VAT as a de minimis importation if its FOB or FCA value per consignment does not exceed what amount?",
+    "options": [
+      "P10,000 (excluding excise-taxable articles such as tobacco, wines, and spirits)",
+      "P50,000 (including all excisable goods)",
+      "P100,000 (provided the importer is a Filipino citizen)",
+      "P500 (excluding international freight and insurance)"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 423 of the Customs Modernization and Tariff Act (CMTA, RA 10863) and CAO 02-2016, no customs duties and taxes (including import VAT) shall be collected on imported goods with a de minimis value of P10,000 or below (based on FOB or FCA value per consignment, excluding international freight and insurance).\n\nHowever, excise taxes still apply to excisable articles such as tobacco products, wines, and spirits, and regulated/prohibited goods still require agency clearances.",
+    "difficulty": "medium",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "RA 10863 (CMTA) Sec. 423; CAO 02-2016"
+  },
+  {
+    "id": "tax-129",
+    "category": "theory",
+    "question": "A VAT-registered exporter filed a timely administrative claim for refund of unutilized input VAT attributable to zero-rated sales within 2 years after the close of the taxable quarter. Under NIRC Sec. 112 as amended by the EOPT Act (RA 11976) and RR 5-2024, how does the BIR process the claim, and what is the taxpayer's judicial remedy if the BIR fails to act?",
+    "options": [
+      "All claims undergo mandatory full audit; the BIR has 180 days to decide, and the taxpayer may not appeal inaction to the CTA",
+      "Claims are classified as low-, medium-, or high-risk; the BIR has 90 days from complete document submission to decide, and the taxpayer may appeal to the CTA within 30 days from receipt of denial or from the expiration of the 90-day period in case of inaction",
+      "The BIR has 120 days to decide, and the taxpayer has 60 days from inaction to appeal to the Secretary of Finance",
+      "Low-risk claims are paid without any BIR review, while medium- and high-risk claims have a 2-year BIR processing period"
+    ],
+    "answer": 1,
+    "explanation": "Under NIRC Sec. 112(A) and (C) as amended by the EOPT Act (RA 11976) and RR 5-2024:\n1. Risk-based processing: VAT refund claims are classified into low-, medium-, and high-risk tiers based on claim amount, filing history, and tax compliance.\n2. Decision period: The BIR has ninety (90) days from the submission of complete supporting documents to grant or deny the claim.\n3. Judicial appeal: EOPT explicitly restored the taxpayer's right to appeal to the Court of Tax Appeals (CTA) within thirty (30) days from receipt of a full/partial denial OR from the expiration of the 90-day period in case of BIR inaction.\n\n(The 180-day CIR window applies to erroneously paid taxes under Secs. 204(C) and 229, not Sec. 112 VAT refunds.)",
+    "difficulty": "hard",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Sec. 112(A) and (C) as amended by RA 11976 (EOPT); RR 5-2024"
+  },
+  {
+    "id": "tax-130",
+    "category": "problem",
+    "question": "Mindanao Foods Corp. maintains its principal office in Makati City and its manufacturing factory in Laguna, with no separate branches or sales outlets elsewhere. In 2025, all sales were recorded in the Makati principal office totaling P10,000,000. Under Section 150 of the Local Government Code (RA 7160), how are these gross sales allocated for 2026 Local Business Tax purposes?",
+    "options": [
+      "Makati: P7,000,000; Laguna: P3,000,000",
+      "Makati: P10,000,000; Laguna: P0",
+      "Makati: P5,000,000; Laguna: P5,000,000",
+      "Makati: P3,000,000; Laguna: P7,000,000"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 150(b) of the Local Government Code (RA 7160), when a manufacturer, assembler, contractor, producer, or exporter maintains a factory, project office, plant, or plantation in a city or municipality different from its principal office (and has no separate branch or sales outlet making the sales), all sales recorded in the principal office are allocated as follows:\n- 30% taxable by the LGU where the PRINCIPAL OFFICE is located (Makati): P10,000,000 x 30% = P3,000,000.\n- 70% taxable by the LGU where the FACTORY/PLANT is located (Laguna): P10,000,000 x 70% = P7,000,000.\n\nDistractors: Makati P7,000,000 / Laguna P3,000,000 reverses the 30%/70% ratio; Makati P10,000,000 / Laguna P0 ignores the factory situs rule.",
+    "difficulty": "medium",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)",
+    "reference": "RA 7160 (Local Government Code) Sec. 150(b)"
   }
 ]
