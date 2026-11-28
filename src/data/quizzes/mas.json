@@ -370,18 +370,18 @@
   {
     "id": "mas-024",
     "category": "theory",
-    "question": "Before a CPA firm performs management advisory (non-assurance) services for an audit client, the firm should be satisfied that the client's management will:",
+    "question": "In a typical organization, which of the following functions is normally the responsibility of the CONTROLLER rather than the TREASURER?",
     "options": [
-      "Let the firm take custody of the client's assets during implementation",
-      "Allow the firm to approve and authorize the client's transactions",
-      "Make all management decisions and accept responsibility for the results of the services",
-      "Delegate the supervision of the client's employees to the firm's staff"
+      "Preparing budgets and internal reports that management uses for planning and control",
+      "Managing banking relationships and the investment of excess cash",
+      "Raising capital and handling credit and collections",
+      "Arranging the company's insurance coverage and short-term financing"
     ],
-    "answer": 2,
-    "explanation": "Under the Code of Ethics, a firm may provide non-assurance services to an audit client only if it does not assume management responsibilities. Management must:\n- designate a competent person to oversee the services,\n- evaluate the adequacy and results of the services,\n- make all decisions and accept responsibility for them.\n\nAuthorizing transactions, holding client assets, or supervising client employees are management responsibilities and would impair independence.",
+    "answer": 0,
+    "explanation": "Finance functions are commonly split between two staff positions:\n- Controller (the chief management accountant): planning for control (budgets), reporting and interpreting results, evaluating performance, tax administration, government reporting and protecting assets through internal control.\n- Treasurer (custodian of funds): providing capital, investor relations, short-term financing, banking and custody of funds, credit and collections, investments and insurance.\n\nBoth are STAFF positions that support line managers, who carry out the organization's main operations. Preparing budgets and internal reports is the controller's role; the other three options are treasury functions.",
     "difficulty": "medium",
     "topic": "Role and Scope of Management Advisory Services",
-    "reference": "Code of Ethics / Non-Assurance Services"
+    "reference": "Management Accounting: role of the controller and treasurer"
   },
   {
     "id": "mas-025",

@@ -413,7 +413,7 @@
     "explanation": "PSA 200 states that in exceptional circumstances the auditor may judge it necessary to depart from a relevant requirement. In that case the auditor shall perform alternative audit procedures to achieve the aim of that requirement. PSA 230 then requires the auditor to document how the alternative procedures achieve that aim and the reasons for the departure.\n\nThe need for departure is expected to arise only where the requirement is for a specific procedure that would be ineffective in the circumstances. It does not lead automatically to a disclaimer, and no AASC approval is needed.",
     "difficulty": "hard",
     "topic": "Philippine Standards on Auditing (PSA) Overview",
-    "reference": "PSA 200"
+    "reference": "PSA 200 / PSA 230"
   },
   {
     "id": "aud-027",
@@ -519,13 +519,13 @@
       "The senior may keep the shares as long as the amount is not material to the senior",
       "Nothing, since the shares were received by inheritance and not purchased",
       "The firm only needs to disclose the shareholding in the auditor's report",
-      "The senior must dispose of the entire direct financial interest as soon as practicable, or be removed from the audit team"
+      "The senior must dispose of the entire direct financial interest immediately, or be removed from the audit team"
     ],
     "answer": 3,
-    "explanation": "A member of the audit team shall not hold a direct financial interest in an audit client, regardless of materiality. When such an interest is received through inheritance, gift or merger, the Code requires that a direct financial interest be disposed of as soon as practicable (for an indirect interest, enough must be disposed of so it is no longer material). Alternatively, the individual can be removed from the audit team.\n\nThe way the shares were acquired does not remove the self-interest threat.",
+    "explanation": "A member of the audit team shall not hold a direct financial interest in an audit client, regardless of materiality. When such an interest is received through inheritance, gift or merger, the Code requires a member of the audit team to dispose of a direct financial interest immediately (R510.10(a)) (for an indirect interest, enough must be disposed of so it is no longer material). Alternatively, the individual can be removed from the audit team.\n\nThe way the shares were acquired does not remove the self-interest threat.",
     "difficulty": "medium",
     "topic": "Auditor's Professional Ethics & Responsibilities",
-    "reference": "Code of Ethics (Section 510, Financial Interests)"
+    "reference": "Code of Ethics (Section 510, Financial Interests, R510.4 and R510.10)"
   },
   {
     "id": "aud-034",
@@ -602,10 +602,10 @@
       "40%"
     ],
     "answer": 2,
-    "explanation": "TD = AR / (IR x CR x AP)\n= 0.05 / (1.00 x 0.50 x 0.40)\n= 0.05 / 0.20\n= 0.25 or 25%\n\nBecause analytical procedures already provide some assurance, the tests of details can be planned with a higher allowable risk (25%) than if no analytical procedures were relied upon (which would give 0.05 / 0.50 = 10%).",
+    "explanation": "TD = AR / (IR x CR x AP)\n= 0.05 / (1.00 x 0.50 x 0.40)\n= 0.05 / 0.20\n= 0.25 or 25%\n\nBecause analytical procedures already provide some assurance, the tests of details can be planned with a higher allowable risk (25%) than if no analytical procedures were relied upon (which would give 0.05 / 0.50 = 10%).\n\nNote: the PSAs state the audit risk model as AR = IR x CR x DR. The expanded model splits detection risk into analytical procedures risk (AP) and tests-of-details risk (TD) as a planning aid in audit sampling.",
     "difficulty": "hard",
     "topic": "Audit Planning, Risk Assessment, and Materiality",
-    "reference": "PSA 200 / PSA 330"
+    "reference": "Expanded audit risk model (AICPA Audit Sampling guide); PSA 200 / PSA 330 concepts"
   },
   {
     "id": "aud-039",
@@ -781,7 +781,7 @@
     "explanation": "In the TEST DATA approach, the auditor processes the auditor's own fictitious transactions through the CLIENT'S program and compares the results with expected results to test whether programmed controls work.\n\n- Parallel simulation: the auditor uses the auditor's OWN program to reprocess the client's ACTUAL data and compares results.\n- Integrated test facility: fictitious transactions are run against a dummy entity within the client's live system during normal processing.\n- Generalized audit software: packages used to extract and analyze client data files.",
     "difficulty": "medium",
     "topic": "Internal Control Evaluation and IT Environment Audits",
-    "reference": "PSA 315 (Revised 2019) / CAATs"
+    "reference": "PSA 330 / CAATs"
   },
   {
     "id": "aud-050",
