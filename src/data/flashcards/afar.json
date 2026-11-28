@@ -52,7 +52,7 @@
     "id": "fc-afar-008",
     "subjectCode": "AFAR",
     "question": "How are Net Free Assets and the unsecured recovery percentage computed in corporate liquidation?",
-    "answer": "Net Free Assets equal Free Assets plus excess realizable value of fully secured assets, minus priority liabilities. Recovery percentage equals Net Free Assets divided by total unsecured claims without priority.",
+    "answer": "Net Free Assets equal Free Assets plus excess realizable value of fully secured assets, minus priority liabilities. Recovery percentage equals Net Free Assets divided by total unsecured claims without priority (including unsecured portions of partially secured claims).",
     "topic": "Corporate Liquidation"
   },
   {
@@ -213,7 +213,7 @@
     "id": "fc-afar-031",
     "subjectCode": "AFAR",
     "question": "How are financial statements of a hyperinflationary foreign operation translated into a stable currency?",
-    "answer": "First restate the foreign operation's financial statements for inflation under PAS 29, then translate all amounts (assets, liabilities, equity, income, and expenses) at the closing rate at the latest reporting date.",
+    "answer": "First restate the foreign operation's financial statements for inflation under PAS 29, then translate all current-period amounts (assets, liabilities, equity, income and expenses) at the closing rate; comparatives in a non-hyperinflationary currency are not retranslated.",
     "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
   },
   {

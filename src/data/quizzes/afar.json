@@ -34,7 +34,7 @@
   {
     "id": "afar-003",
     "category": "problem",
-    "question": "On January 1, 2026, Alpha acquired 80% of Beta's outstanding ordinary shares for P800,000. At that date, Beta's net assets had a book value of P900,000. The fair value of Beta's assets and liabilities was equal to their book value, except for a building which was undervalued by P50,000 (remaining useful life of 5 years). NCI is valued at fair value (full goodwill method), and Alpha estimated Beta's total fair value of Beta's equity at P1,000,000 at acquisition date. What is the amount of Goodwill reported in the consolidated financial statements on January 1, 2026?",
+    "question": "On January 1, 2026, Alpha acquired 80% of Beta's outstanding ordinary shares for P800,000. At that date, Beta's net assets had a book value of P900,000. The fair value of Beta's assets and liabilities was equal to their book value, except for a building which was undervalued by P50,000 (remaining useful life of 5 years). NCI is valued at fair value (full goodwill method), and Alpha estimated the total fair value of Beta's equity at P1,000,000 at acquisition date. What is the amount of Goodwill reported in the consolidated financial statements on January 1, 2026?",
     "options": [
       "P50,000",
       "P100,000",
@@ -42,7 +42,7 @@
       "P200,000"
     ],
     "answer": 0,
-    "explanation": "Under the full goodwill method:\n\nGoodwill = Total Enterprise Value - Fair Value of Net Assets\n\n- Book Value of Net Assets = P900,000\n- Fair Value adjustment (undervalued building) = P50,000\n- Fair Value of beta's Net Identifiable Assets = P900,000 + P50,000 = P950,000\n- Enterprise Value (Fair value of consideration P800,000 + Fair value of NCI P200,000) = P1,000,000\n\nGoodwill = P1,000,000 - P950,000 = P50,000.",
+    "explanation": "Under the full goodwill method:\n\nGoodwill = Total Enterprise Value - Fair Value of Net Assets\n\n- Book Value of Net Assets = P900,000\n- Fair Value adjustment (undervalued building) = P50,000\n- Fair Value of Beta's Net Identifiable Assets = P900,000 + P50,000 = P950,000\n- Enterprise Value (Fair value of consideration P800,000 + Fair value of NCI P200,000) = P1,000,000\n\nGoodwill = P1,000,000 - P950,000 = P50,000.",
     "difficulty": "medium",
     "topic": "Business Combinations (PFRS 3)",
     "reference": "PFRS 3 / PFRS 10"
@@ -86,7 +86,7 @@
     "options": [
       "Immediately upon receipt of the cash",
       "Over the term of the franchise agreement",
-      "When the franchisor has satisfied all its initial performance obligations (e.g., site selection, training, equipment transfer)",
+      "As the franchisor satisfies each distinct performance obligation (e.g., site selection, training, equipment transfer) by transferring control to the franchisee",
       "Amortized over a standard 10-year period"
     ],
     "answer": 2,
@@ -204,8 +204,8 @@
     "answer": 3,
     "explanation": "Under PFRS 3, goodwill = Consideration transferred + NCI + Previously held interest - Fair value of identifiable net assets.\n\nFull goodwill (NCI at fair value):\nP4,000,000 + P1,000,000 - P4,500,000 = P500,000\n\nPartial goodwill (NCI at proportionate share):\nNCI = 20% x P4,500,000 = P900,000\nP4,000,000 + P900,000 - P4,500,000 = P400,000",
     "difficulty": "medium",
-    "topic": "Consolidated Financial Statements (PFRS 10)",
-    "reference": "PFRS 3 / PFRS 10"
+    "topic": "Business Combinations (PFRS 3)",
+    "reference": "PFRS 3.32"
   },
   {
     "id": "afar-014",
@@ -274,7 +274,7 @@
   {
     "id": "afar-018",
     "category": "problem",
-    "question": "A manufacturer uses a Just-In-Time (JIT) backflush costing system with two trigger points: purchase of raw materials (debited to Raw and In Process Inventory) and completion of finished goods. Standard cost per unit is P40 direct materials and P60 conversion cost. During October, with no beginning inventories, the company purchased P220,000 of raw materials, incurred P310,000 of actual conversion costs, completed 5,000 units, and sold 4,600 units. What is the ending balance of Raw and In Process (RIP) Inventory?",
+    "question": "A manufacturer uses a Just-In-Time (JIT) backflush costing system with three trigger points: purchase of raw materials (debited to Raw and In Process Inventory), completion of finished goods, and sale of finished goods. Standard cost per unit is P40 direct materials and P60 conversion cost. During October, with no beginning inventories, the company purchased P220,000 of raw materials, incurred P310,000 of actual conversion costs, completed 5,000 units, and sold 4,600 units. What is the ending balance of Raw and In Process (RIP) Inventory?",
     "options": [
       "P20,000",
       "P30,000",
@@ -1794,7 +1794,7 @@
   {
     "id": "afar-113",
     "category": "problem",
-    "question": "Makati Corp. established a sales agency in Pampanga by sending a P50,000 imprest working fund and P80,000 of display samples (4-year useful life, no salvage value, straight-line depreciation). During 2026, agency orders resulted in sales of P600,000 (cost of goods sold P360,000), cash collections of P520,000, and replenished agency operating expenses of P115,000. What is the net income of the Pampanga agency for 2026?",
+    "question": "On January 1, 2026, Makati Corp. established a sales agency in Pampanga by sending a P50,000 imprest working fund and P80,000 of display samples (4-year useful life, no salvage value, straight-line depreciation). During 2026, agency orders resulted in sales of P600,000 (cost of goods sold P360,000), cash collections of P520,000, and replenished agency operating expenses of P115,000. What is the net income of the Pampanga agency for 2026?",
     "options": [
       "P25,000",
       "P45,000",
@@ -2082,7 +2082,7 @@
   {
     "id": "afar-131",
     "category": "problem",
-    "question": "St. Claire Medical Center (a private not-for-profit hospital) recorded the following for 2026: gross patient service charges at established rates P12,000,000; contractual adjustments with PhilHealth and HMOs P2,200,000; charity care provided to indigent patients (measured at established rates, never expected to be collected) P800,000; and cafeteria and gift shop sales P350,000. What amount of net patient service revenue should the hospital report for 2026?",
+    "question": "St. Claire Medical Center (a private not-for-profit hospital) recorded the following for 2026: gross patient service charges at established rates P12,000,000 (which includes P800,000 of charity care provided to indigent patients, never expected to be collected); contractual adjustments with PhilHealth and HMOs P2,200,000; and cafeteria and gift shop sales P350,000. What amount of net patient service revenue should the hospital report for 2026?",
     "options": [
       "P9,000,000",
       "P9,350,000",
