@@ -6,6 +6,8 @@ import { PageWrapper } from '../../components/layout/PageWrapper';
 import { Button } from '../../components/common/Button';
 import { Card } from '../../components/common/Card';
 import { GameHeader } from '../../components/play/GameHeader';
+import { GameReview } from '../../components/play/GameReview';
+import type { ReviewItem } from '../../game/review';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { seededRandom, shuffleWith } from '../../game/random';
@@ -36,6 +38,8 @@ export const Match: React.FC = () => {
   const [meaning, setMeaning] = useState<string | null>(null);
   const [matched, setMatched] = useState<Set<string>>(new Set());
   const [wrong, setWrong] = useState(false);
+  /** term id -> meanings it was wrongly paired with (for the review) */
+  const [misses, setMisses] = useState<Record<string, string[]>>({});
   const [seconds, setSeconds] = useState(0);
   const [done, setDone] = useState(false);
   const [xp, setXp] = useState(0);
@@ -45,6 +49,7 @@ export const Match: React.FC = () => {
     setTerm(null);
     setMeaning(null);
     setMatched(new Set());
+    setMisses({});
     setDone(false);
     setSeconds(0);
     setXp(0);
@@ -75,6 +80,8 @@ export const Match: React.FC = () => {
       return;
     }
     setWrong(true);
+    const wrongMeaning = entries.find((e) => e.id === meaning)?.meaning ?? '';
+    setMisses((m) => ({ ...m, [term]: [...(m[term] ?? []), wrongMeaning] }));
     const t = setTimeout(() => {
       setWrong(false);
       setTerm(null);
@@ -134,6 +141,18 @@ export const Match: React.FC = () => {
             </p>
             <p className="text-sm text-slate-600 dark:text-slate-300">Time {fmt(seconds)}{best !== undefined ? ` · Best ${fmt(best)}` : ''}</p>
             <p className="font-display font-bold text-lg text-blue-600 dark:text-blue-400">+{xp} XP</p>
+            <GameReview
+              title="Review the pairs"
+              items={entries.map((e): ReviewItem => ({
+                id: e.id,
+                prompt: `${e.answer}: ${e.clue}`,
+                correct: !misses[e.id]?.length,
+                yourAnswer: misses[e.id]?.length ? `First paired with "${misses[e.id][0]}"` : 'Matched on the first try',
+                correctAnswer: e.meaning,
+                explanation: `${e.meaning} (${e.reference})`,
+                tag: e.subjectCode,
+              }))}
+            />
             <div className="flex justify-center gap-3 pt-2">
               <Button variant="accent" onClick={() => setRound((r) => r + 1)}>New round</Button>
               <Button variant="secondary" onClick={exit}>Back to Play</Button>

@@ -5,6 +5,8 @@ import { PageWrapper } from '../../components/layout/PageWrapper';
 import { Button } from '../../components/common/Button';
 import { Card } from '../../components/common/Card';
 import { GameHeader } from '../../components/play/GameHeader';
+import { GameReview } from '../../components/play/GameReview';
+import type { ReviewItem } from '../../game/review';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { shuffleWith } from '../../game/random';
@@ -32,6 +34,7 @@ export const Lightning: React.FC = () => {
   const [feedback, setFeedback] = useState<null | { correct: boolean; item: LightningItem }>(null);
   const [remaining, setRemaining] = useState(ROUND_MS);
   const [xp, setXp] = useState(0);
+  const [review, setReview] = useState<ReviewItem[]>([]);
   const lastTick = useRef(0);
   const finishedRef = useRef(false);
 
@@ -76,6 +79,7 @@ export const Lightning: React.FC = () => {
     setRemaining(ROUND_MS);
     setXp(0);
     finishedRef.current = false;
+    setReview([]);
     setPhase('play');
   };
 
@@ -88,6 +92,7 @@ export const Lightning: React.FC = () => {
     setScore(nextScore);
     setAnswered(nextAnswered);
     setFeedback({ correct, item });
+    setReview((r) => [...r, { id: item.id, prompt: item.statement, correct, yourAnswer: saidTrue ? 'True' : 'False', correctAnswer: item.isTrue ? 'True' : 'False', explanation: item.correction, tag: item.subjectCode }]);
     setTimeout(() => {
       setFeedback(null);
       if (pos + 1 >= deck.length) finish(nextScore, nextAnswered);
@@ -140,6 +145,7 @@ export const Lightning: React.FC = () => {
           <p className="font-display font-bold text-4xl text-slate-900 dark:text-slate-50">{score}</p>
           <p className="text-sm text-slate-600 dark:text-slate-300">correct out of {answered}{best !== undefined ? ` · best ${Math.max(best, score)}` : ''}</p>
           <p className="font-display font-bold text-xl text-blue-600 dark:text-blue-400">+{xp} XP</p>
+          <GameReview items={review} />
           <div className="flex justify-center gap-3 pt-2">
             <Button variant="accent" onClick={start}>Play again</Button>
             <Button variant="secondary" onClick={exit}>Back to Play</Button>

@@ -5,6 +5,7 @@ import { PageWrapper } from '../../components/layout/PageWrapper';
 import { Button } from '../../components/common/Button';
 import { Card } from '../../components/common/Card';
 import { GameHeader } from '../../components/play/GameHeader';
+import { GameReview } from '../../components/play/GameReview';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { generateCrossword, type PlacedWord } from '../../game/crossword';
@@ -56,6 +57,8 @@ export const Crossword: React.FC = () => {
   const [selected, setSelected] = useState(0);
   const [cursor, setCursor] = useState<string | null>(null);
   const [hints, setHints] = useState(0);
+  /** ids of words that had a letter revealed by a hint (for the review) */
+  const [hintedWords, setHintedWords] = useState<Set<string>>(new Set());
   const [done, setDone] = useState(false);
   const [xp, setXp] = useState(0);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -66,6 +69,7 @@ export const Crossword: React.FC = () => {
     setSelected(0);
     setCursor(puzzle.words[0] ? cellsOf(puzzle.words[0])[0] : null);
     setHints(0);
+    setHintedWords(new Set());
     setDone(false);
     setXp(0);
     startedAt.current = Date.now();
@@ -148,6 +152,7 @@ export const Crossword: React.FC = () => {
     const target = wordCells.find((k) => letters[k] !== solution(k));
     if (!target) return;
     setHints((h) => h + 1);
+    setHintedWords((s) => new Set(s).add(word.id));
     update({ ...letters, [target]: solution(target) });
     setCursor(target);
   };
@@ -234,6 +239,19 @@ export const Crossword: React.FC = () => {
               <CheckCircle2 className="w-5 h-5 text-green-600" aria-hidden />Puzzle solved{hints ? ` with ${hints} hint${hints > 1 ? 's' : ''}` : ' with no hints'}
             </p>
             <p className="font-display font-bold text-blue-600 dark:text-blue-400 mt-1">+{xp} XP</p>
+            <div className="mt-4">
+              <GameReview
+                title="Review the words"
+                items={puzzle.words.map((w) => ({
+                  id: `${w.id}-${w.dir}`,
+                  prompt: `${w.number} ${w.dir}: ${w.clue}`,
+                  correct: !hintedWords.has(w.id),
+                  yourAnswer: hintedWords.has(w.id) ? `${w.answer} (solved with a hint)` : `${w.answer} (solved on your own)`,
+                  correctAnswer: w.answer,
+                  explanation: GLOSSARY.find((g) => g.id === w.id)?.meaning,
+                }))}
+              />
+            </div>
             <Button className="mt-3" variant="accent" onClick={() => setSeed(`random:${subject}:${Date.now()}`)}>New puzzle</Button>
           </Card>
         )}

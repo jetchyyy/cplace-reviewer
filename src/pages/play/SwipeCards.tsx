@@ -6,6 +6,8 @@ import { PageWrapper } from '../../components/layout/PageWrapper';
 import { Button } from '../../components/common/Button';
 import { Card } from '../../components/common/Card';
 import { GameHeader } from '../../components/play/GameHeader';
+import { GameReview } from '../../components/play/GameReview';
+import type { ReviewItem } from '../../game/review';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { dueCardIds, loadSrs, reviewCard, saveSrs, type SrsState } from '../../game/srs';
@@ -44,6 +46,7 @@ export const SwipeCards: React.FC = () => {
   const [pos, setPos] = useState(0);
   const [revealed, setRevealed] = useState(false);
   const [gotCount, setGotCount] = useState(0);
+  const [sessionLog, setSessionLog] = useState<ReviewItem[]>([]);
   const [missions, setMissions] = useState<Mission[]>([]);
   const startedAt = useRef(Date.now());
   const logged = useRef(false);
@@ -73,6 +76,7 @@ export const SwipeCards: React.FC = () => {
     const r = record({ type: 'swipe_review', gotIt });
     if (r.completedMissions.length) setMissions((m) => [...m, ...r.completedMissions]);
     if (gotIt) setGotCount((n) => n + 1);
+    setSessionLog((l) => [...l, { id: card.id, prompt: card.prompt, correct: gotIt, yourAnswer: gotIt ? 'Got it' : 'Not yet', correctAnswer: card.answer, explanation: card.detail, tag: card.subject }]);
     setRevealed(false);
     setPos((p) => p + 1);
   };
@@ -110,6 +114,7 @@ export const SwipeCards: React.FC = () => {
           {missions.map((m) => (
             <p key={m.id} className="text-sm flex items-center justify-center gap-2 text-slate-700 dark:text-slate-200"><Target className="w-4 h-4 text-blue-600" aria-hidden />Mission complete: {m.label}</p>
           ))}
+          <GameReview items={sessionLog} title="Review this session's cards" />
           <Button className="mt-2" onClick={exit}>Back to Play</Button>
         </Card>
       </PageWrapper>

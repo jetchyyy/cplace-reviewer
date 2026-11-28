@@ -6,6 +6,8 @@ import { Button } from '../../components/common/Button';
 import { Card } from '../../components/common/Card';
 import { GameHeader } from '../../components/play/GameHeader';
 import { GameQuestion } from '../../components/play/GameQuestion';
+import { GameReview } from '../../components/play/GameReview';
+import type { ReviewItem } from '../../game/review';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { getPool, subjectOf } from '../../data/questionBank';
@@ -33,6 +35,7 @@ export const QuickRun: React.FC = () => {
   const [xp, setXp] = useState(0);
   const [missions, setMissions] = useState<Mission[]>([]);
   const [badges, setBadges] = useState<string[]>([]);
+  const [review, setReview] = useState<ReviewItem[]>([]);
   const startedAt = useRef(0);
 
   const exit = () => navigate(`/play${query}`);
@@ -53,11 +56,13 @@ export const QuickRun: React.FC = () => {
     setMissions([]);
     setBadges([]);
     startedAt.current = Date.now();
+    setReview([]);
     setPhase('play');
   };
 
   const onAnswered = (correct: boolean, chosenIdx: number) => {
     const q = questions[idx];
+    setReview((r) => [...r, { id: q.id, prompt: q.question, correct, yourAnswer: q.options[chosenIdx], correctAnswer: q.options[q.answer], explanation: q.explanation, tag: q.topic }]);
     const nextCombo = correct ? combo + 1 : 0;
     setCombo(nextCombo);
     setBestCombo((b) => Math.max(b, nextCombo));
@@ -135,6 +140,7 @@ export const QuickRun: React.FC = () => {
               ))}
             </ul>
           )}
+          <GameReview items={review} />
           <div className="flex justify-center gap-3 pt-2">
             <Button variant="accent" onClick={() => setPhase('setup')}>Play again</Button>
             <Button variant="secondary" onClick={exit}>Back to Play</Button>

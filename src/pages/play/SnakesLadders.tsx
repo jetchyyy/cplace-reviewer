@@ -7,6 +7,8 @@ import { Card } from '../../components/common/Card';
 import { Ody } from '../../components/common/Ody';
 import { GameHeader } from '../../components/play/GameHeader';
 import { GameQuestion } from '../../components/play/GameQuestion';
+import { GameReview } from '../../components/play/GameReview';
+import type { ReviewItem } from '../../game/review';
 import { SnlBoard } from '../../components/play/SnlBoard';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
@@ -50,6 +52,7 @@ export const SnakesLadders: React.FC = () => {
   const [pendingAnswered, setPendingAnswered] = useState<boolean | null>(null);
   const [odyStatus, setOdyStatus] = useState<string | null>(null);
   const [xpEarned, setXpEarned] = useState(0);
+  const [review, setReview] = useState<ReviewItem[]>([]);
   const startedAt = useRef(Date.now());
   const p1Stats = useRef({ answered: 0, correct: 0 });
   const winRecorded = useRef(false);
@@ -82,6 +85,7 @@ export const SnakesLadders: React.FC = () => {
     setXpEarned(0);
     startedAt.current = Date.now();
     p1Stats.current = { answered: 0, correct: 0 };
+    setReview([]);
     winRecorded.current = false;
     commitState(s);
   };
@@ -93,6 +97,7 @@ export const SnakesLadders: React.FC = () => {
     setXpEarned(0);
     startedAt.current = Date.now();
     p1Stats.current = { answered: 0, correct: 0 };
+    setReview([]);
     winRecorded.current = false;
     setState(saved);
   };
@@ -161,6 +166,21 @@ export const SnakesLadders: React.FC = () => {
   const handleAnswered = (correct: boolean, chosenIdx: number) => {
     if (!state?.pending) return;
     setPendingAnswered(correct);
+    // Every human player's question goes into the optional end-of-game review
+    const asked = questionById.get(state.pending.questionId);
+    if (asked) {
+      const who = state.players[state.turn]?.name ?? 'Player';
+      const where = state.pending.kind === 'ladder' ? 'ladder' : 'snake';
+      setReview((r) => [...r, {
+        id: `${asked.id}-${r.length}`,
+        prompt: asked.question,
+        correct,
+        yourAnswer: asked.options[chosenIdx],
+        correctAnswer: asked.options[asked.answer],
+        explanation: asked.explanation,
+        tag: state.mode === 'room' ? `${who} · ${where}` : where,
+      }]);
+    }
     // Only player 1 (the device owner) earns XP and logs mistakes
     if (state.turn === 0) {
       const q = questionById.get(state.pending.questionId);
@@ -338,6 +358,9 @@ export const SnakesLadders: React.FC = () => {
               {winnerPlayer.name} wins!
             </p>
             {xpEarned > 0 && <p className="font-display font-bold text-blue-600 dark:text-blue-400 mt-1">+{xpEarned} XP</p>}
+            <div className="mt-4">
+              <GameReview items={review} title={state.mode === 'room' ? "Review everyone's answers" : 'Review your answers'} />
+            </div>
             <div className="flex justify-center gap-3 mt-4">
               <Button variant="accent" onClick={() => setState(null)}>Play again</Button>
               <Button variant="secondary" onClick={exit}>Back to Play</Button>
