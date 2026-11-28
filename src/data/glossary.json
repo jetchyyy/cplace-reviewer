@@ -101,7 +101,7 @@
     "answer": "DEPLETION",
     "clue": "Allocation of the cost of a wasting natural resource",
     "meaning": "Systematic allocation of the cost of natural resources as they are extracted",
-    "reference": "PAS 16; PFRS 6"
+    "reference": "PFRS 6 (exploration & evaluation); PAS 8.10-12 (PAS 16.3(d) excludes minerals)"
   },
   {
     "id": "gl-far-014",
@@ -117,7 +117,7 @@
     "answer": "IMPAIRMENT",
     "clue": "Loss when carrying amount exceeds recoverable amount",
     "meaning": "Loss when an asset's carrying amount exceeds its recoverable amount",
-    "reference": "PAS 36.8"
+    "reference": "PAS 36.6, 8"
   },
   {
     "id": "gl-far-016",
@@ -139,7 +139,7 @@
     "id": "gl-far-018",
     "subjectCode": "FAR",
     "answer": "CONTINGENT",
-    "clue": "Possible obligation: disclosed, not recognized",
+    "clue": "Possible obligation, disclosed not recognized: ___ liability",
     "meaning": "Describes a possible obligation or asset that depends on uncertain future events",
     "reference": "PAS 37.10"
   },
@@ -211,7 +211,7 @@
     "id": "gl-far-027",
     "subjectCode": "FAR",
     "answer": "EFFECTIVE",
-    "clue": "Interest method using the rate that discounts cash flows to carrying amount",
+    "clue": "___ interest method: uses the rate discounting cash flows to carrying amount",
     "meaning": "Interest method using the rate that exactly discounts estimated future cash flows",
     "reference": "PFRS 9 Appendix A"
   },
@@ -388,7 +388,7 @@
     "subjectCode": "AFAR",
     "answer": "SPOILAGE",
     "clue": "Units not meeting standards, discarded or sold for salvage",
-    "meaning": "Defective units that are discarded or sold for salvage value",
+    "meaning": "Unacceptable units that are discarded or sold for salvage value (not reworked)",
     "reference": "Cost accounting"
   },
   {
@@ -451,8 +451,8 @@
     "id": "gl-afar-027",
     "subjectCode": "AFAR",
     "answer": "SUBSIDY",
-    "clue": "Account credited when an agency receives NCA from the National Government",
-    "meaning": "Account credited when an agency receives NCA from the National Government",
+    "clue": "Account credited on receipt of NCA: ___ from National Government",
+    "meaning": "Account credited when an agency receives NCA from National Government",
     "reference": "GAM for NGAs"
   },
   {
@@ -611,8 +611,8 @@
     "id": "gl-aud-017",
     "subjectCode": "AUD",
     "answer": "EMPHASIS",
-    "clue": "Paragraph on a properly disclosed matter fundamental to users",
-    "meaning": "Paragraph referring to a properly disclosed matter fundamental to understanding",
+    "clue": "___ of Matter: paragraph on a properly disclosed matter fundamental to users",
+    "meaning": "Paragraph on a disclosed matter fundamental to users' understanding",
     "reference": "PSA 706"
   },
   {
@@ -723,7 +723,7 @@
     "id": "gl-tax-001",
     "subjectCode": "TAX",
     "answer": "LEVY",
-    "clue": "To impose and collect a tax",
+    "clue": "Legislative act of imposing a tax",
     "meaning": "To impose a tax; also the act of imposing one",
     "reference": "Principles of taxation"
   },
@@ -796,16 +796,16 @@
     "subjectCode": "TAX",
     "answer": "MCIT",
     "clue": "2% of gross income, paid if higher than regular tax (abbr.)",
-    "meaning": "Minimum corporate income tax: 2% of gross income from the 4th year",
+    "meaning": "Minimum corporate income tax: 2% of gross income from 4th year after start",
     "reference": "NIRC Sec. 27(E)"
   },
   {
     "id": "gl-tax-011",
     "subjectCode": "TAX",
     "answer": "CREDITABLE",
-    "clue": "Withholding tax that can be deducted from income tax due",
+    "clue": "Withholding tax credited against income tax due",
     "meaning": "Describes withholding tax credited against the income tax due",
-    "reference": "RR 2-98"
+    "reference": "NIRC Sec. 57(B); RR 2-98"
   },
   {
     "id": "gl-tax-012",
@@ -851,9 +851,9 @@
     "id": "gl-tax-017",
     "subjectCode": "TAX",
     "answer": "SURCHARGE",
-    "clue": "25% civil penalty for late payment (50% if willful)",
-    "meaning": "Civil penalty of 25% (50% if willful) added to the tax due",
-    "reference": "NIRC Sec. 248"
+    "clue": "Civil penalty of 25% (10% micro/small; 50% fraud or willful non-filing)",
+    "meaning": "Civil penalty generally at 25% (10% micro/small; 50% willful non-filing/fraud)",
+    "reference": "NIRC Sec. 248; RA 11976 Sec. 45"
   },
   {
     "id": "gl-tax-018",
@@ -899,8 +899,8 @@
     "id": "gl-tax-023",
     "subjectCode": "TAX",
     "answer": "FRINGE",
-    "clue": "Benefit to managers taxed at 35% of grossed-up value",
-    "meaning": "Benefit to managerial or supervisory staff, taxed at 35% of grossed-up value",
+    "clue": "___ benefit: perk to managers taxed at 35% of grossed-up value",
+    "meaning": "Perk to managers/supervisors, generally taxed at 35% of grossed-up value",
     "reference": "NIRC Sec. 33"
   },
   {
@@ -909,7 +909,7 @@
     "answer": "DEMINIMIS",
     "clue": "Small-value employee benefits exempt from tax",
     "meaning": "Small-value employee benefits exempt from income and fringe benefit tax",
-    "reference": "RR 11-2018"
+    "reference": "NIRC Sec. 33(C)(4); RR 2-98 as amended by RR 29-2025"
   },
   {
     "id": "gl-tax-025",
@@ -1027,8 +1027,8 @@
     "id": "gl-rfbt-009",
     "subjectCode": "RFBT",
     "answer": "EARNEST",
-    "clue": "Money given as part of the price and proof of a perfected sale",
-    "meaning": "Money given as part of the price and as proof that the sale is perfected",
+    "clue": "___ money: given as part of the price and proof of a perfected sale",
+    "meaning": "Money given as part of the price and proof of perfection of a sale",
     "reference": "Civil Code Art. 1482"
   },
   {
@@ -1052,8 +1052,8 @@
     "subjectCode": "RFBT",
     "answer": "PLEDGE",
     "clue": "Security over movables delivered to the creditor",
-    "meaning": "Security over movables delivered to the creditor or a third person",
-    "reference": "Civil Code Arts. 2085, 2093"
+    "meaning": "Repealed Civil Code security over movables (replaced by RA 11057 / PPSA)",
+    "reference": "RA 11057 (PPSA) Secs. 12, 66 (repealing Civil Code Arts. 2093-2123)"
   },
   {
     "id": "gl-rfbt-013",
@@ -1117,7 +1117,7 @@
     "answer": "QUORUM",
     "clue": "Majority of the board needed to transact business",
     "meaning": "Minimum number of directors or members needed to transact business",
-    "reference": "RA 11232 Sec. 52"
+    "reference": "RA 11232 Secs. 51-52"
   },
   {
     "id": "gl-rfbt-021",
@@ -1149,15 +1149,15 @@
     "answer": "OPC",
     "clue": "Corporation with a single stockholder (abbr.)",
     "meaning": "One Person Corporation: a corporation with a single stockholder",
-    "reference": "RA 11232 Sec. 115"
+    "reference": "RA 11232 Sec. 116"
   },
   {
     "id": "gl-rfbt-025",
     "subjectCode": "RFBT",
     "answer": "SURPLUS",
-    "clue": "Cooperative earnings allocated under Art. 86: net ___",
-    "meaning": "Cooperative income less costs and expenses, allocated to funds and members",
-    "reference": "RA 9520 Art. 86"
+    "clue": "Cooperative excess savings allocated under Art. 86: net ___",
+    "meaning": "Cooperative excess of members' payments over costs (not profit), Art. 86",
+    "reference": "RA 9520 Arts. 85-86"
   },
   {
     "id": "gl-rfbt-026",
@@ -1172,8 +1172,8 @@
     "subjectCode": "RFBT",
     "answer": "COVERED",
     "clue": "Cash transaction over P500,000 in one banking day: ___ transaction",
-    "meaning": "Cash transaction over P500,000 within one banking day under AMLA",
-    "reference": "RA 9160 as amended"
+    "meaning": "Generally cash/monetary instrument over P500k/day under AMLA (P5M/P7.5M)",
+    "reference": "RA 9160 Sec. 3(b) as amended by RA 10927, RA 11521"
   },
   {
     "id": "gl-rfbt-028",
@@ -1235,7 +1235,7 @@
     "id": "gl-mas-005",
     "subjectCode": "MAS",
     "answer": "LEVERAGE",
-    "clue": "Operating ___: contribution margin over operating income",
+    "clue": "Degree of operating ___: contribution margin over operating income",
     "meaning": "Use of fixed costs that magnifies the effect of sales changes on income",
     "reference": "CVP analysis"
   },
@@ -1379,8 +1379,8 @@
     "id": "gl-mas-023",
     "subjectCode": "MAS",
     "answer": "BENCHMARK",
-    "clue": "Comparing performance with the best practices of others",
-    "meaning": "Comparing processes and results with best practices of leading organizations",
+    "clue": "To compare performance against the best practices of others",
+    "meaning": "To compare processes and results against leading organizations' best practices",
     "reference": "Strategic management"
   },
   {

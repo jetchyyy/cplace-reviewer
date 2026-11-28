@@ -26,7 +26,7 @@
   {
     "id": "lt-far-004",
     "subjectCode": "FAR",
-    "statement": "Research costs are always expensed under PAS 38.",
+    "statement": "Internally incurred research costs are always expensed under PAS 38.",
     "isTrue": true,
     "correction": "Expenditure on research is recognized as an expense when incurred.",
     "reference": "PAS 38.54"
@@ -242,7 +242,7 @@
   {
     "id": "lt-afar-001",
     "subjectCode": "AFAR",
-    "statement": "Without an agreement on sharing, partners share profits and losses according to their capital contributions.",
+    "statement": "Without an agreement on sharing, capitalist partners share profits and losses in proportion to their capital contributions.",
     "isTrue": true,
     "correction": "Capitalist partners share by contribution; an industrial partner gets a just and equitable share of profits.",
     "reference": "Civil Code Art. 1797"
@@ -517,7 +517,7 @@
     "statement": "Negative confirmations give less persuasive evidence than positive confirmations.",
     "isTrue": true,
     "correction": "A non-response to a negative request does not prove the balance is correct.",
-    "reference": "PSA 505 A23"
+    "reference": "PSA 505.15, A23"
   },
   {
     "id": "lt-aud-006",
@@ -557,7 +557,7 @@
     "statement": "An Emphasis of Matter paragraph modifies the auditor's opinion.",
     "isTrue": false,
     "correction": "It draws attention to a matter but does not modify the opinion.",
-    "reference": "PSA 706.8"
+    "reference": "PSA 706.8-9"
   },
   {
     "id": "lt-aud-011",
@@ -748,8 +748,8 @@
     "subjectCode": "TAX",
     "statement": "The regular corporate income tax rate for domestic corporations in 2026 is 30%.",
     "isTrue": false,
-    "correction": "It is 25%, or 20% for qualifying small corporations.",
-    "reference": "NIRC Sec. 27(A) as amended by RA 11534"
+    "correction": "It is 25%, or 20% for qualifying MSME domestic corporations and RBEs under the Enhanced Deductions Regime.",
+    "reference": "NIRC Sec. 27(A) as amended by RA 11534 and RA 12066"
   },
   {
     "id": "lt-tax-005",
@@ -780,7 +780,7 @@
     "subjectCode": "TAX",
     "statement": "Donations to relatives are exempt from donor's tax.",
     "isTrue": false,
-    "correction": "All donees are taxed at 6% on yearly gifts above P250,000.",
+    "correction": "Donor's tax is imposed on the donor at 6% of annual net gifts above P250,000, regardless of whether the donee is a relative or stranger (subject to Sec. 101 exemptions).",
     "reference": "NIRC Sec. 99"
   },
   {
@@ -789,7 +789,7 @@
     "statement": "The standard deduction for a citizen or resident decedent is P5,000,000.",
     "isTrue": true,
     "correction": "TRAIN raised it to P5,000,000.",
-    "reference": "NIRC Sec. 86(A)(4)"
+    "reference": "NIRC Sec. 86(A)(1)"
   },
   {
     "id": "lt-tax-010",
@@ -877,7 +877,7 @@
     "statement": "De minimis benefits are subject to the 35% fringe benefit tax.",
     "isTrue": false,
     "correction": "De minimis benefits are exempt.",
-    "reference": "NIRC Sec. 33(C); RR 11-2018"
+    "reference": "NIRC Sec. 33(C)(4); RR 2-98 as amended by RR 29-2025"
   },
   {
     "id": "lt-tax-021",
@@ -909,7 +909,7 @@
     "statement": "Local government units may impose income tax on individuals.",
     "isTrue": false,
     "correction": "LGUs cannot levy income tax except on banks and financial institutions.",
-    "reference": "RA 7160 Sec. 133(b)"
+    "reference": "RA 7160 Sec. 133(a)"
   },
   {
     "id": "lt-tax-025",
@@ -1044,16 +1044,16 @@
     "subjectCode": "RFBT",
     "statement": "Pactum commissorium is void.",
     "isTrue": true,
-    "correction": "The creditor cannot appropriate the thing pledged or mortgaged.",
-    "reference": "Civil Code Art. 2088"
+    "correction": "Under Art. 2088 (applicable to real estate mortgages), the creditor cannot automatically appropriate the mortgaged property upon default (movable collateral is now governed by RA 11057 / PPSA).",
+    "reference": "Civil Code Art. 2088; RA 11057 Secs. 54, 66"
   },
   {
     "id": "lt-rfbt-012",
     "subjectCode": "RFBT",
-    "statement": "In a pledge, the debtor keeps possession of the thing pledged.",
+    "statement": "Under the Personal Property Security Act (PPSA), a security interest over movable property can only be perfected by delivering possession to the creditor.",
     "isTrue": false,
-    "correction": "The thing pledged is delivered to the creditor or a third person.",
-    "reference": "Civil Code Art. 2093"
+    "correction": "Under the PPSA, a security interest may be perfected by notice registration (grantor keeps possession), possession or control.",
+    "reference": "RA 11057 (PPSA) Sec. 12"
   },
   {
     "id": "lt-rfbt-013",
@@ -1186,7 +1186,7 @@
   {
     "id": "lt-rfbt-029",
     "subjectCode": "RFBT",
-    "statement": "A buyer who paid at least two years of installments gets at least 50% of payments back on cancellation.",
+    "statement": "Under the Maceda Law, a residential real estate buyer who paid at least two years of installments gets at least 50% of total payments back on cancellation.",
     "isTrue": true,
     "correction": "The Maceda Law grants a cash surrender value of at least 50%.",
     "reference": "RA 6552 Sec. 3(b)"
