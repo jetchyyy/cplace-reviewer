@@ -2,8 +2,10 @@ import { describe, it, expect } from 'vitest';
 import { getPool, subjectOf, QUESTIONS_BY_SUBJECT } from './questionBank';
 
 describe('questionBank', () => {
-  it('holds 600 questions across six subjects', () => {
-    expect(getPool('ALL', 'all')).toHaveLength(600);
+  it('holds at least 600 questions across six subjects', () => {
+    const perSubject = Object.values(QUESTIONS_BY_SUBJECT).reduce((n, qs) => n + qs.length, 0);
+    expect(getPool('ALL', 'all')).toHaveLength(perSubject);
+    expect(perSubject).toBeGreaterThanOrEqual(600);
     expect(Object.keys(QUESTIONS_BY_SUBJECT).sort()).toEqual(['AFAR', 'AUD', 'FAR', 'MAS', 'RFBT', 'TAX']);
   });
   it('filters by subject and type', () => {
