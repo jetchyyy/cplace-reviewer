@@ -586,7 +586,7 @@
       "P120,000"
     ],
     "answer": 3,
-    "explanation": "Net capital gains from the sale of shares NOT traded through a stock exchange are subject to a final tax of 15% (TRAIN; retained by the Capital Markets Efficiency Promotion Act, RA 12214, effective July 1, 2025).\n\nSelling price P1,800,000\nLess: cost (P1,000,000)\nNet capital gain P800,000\nTax = P800,000 x 15% = P120,000\n\nDistractors:\n- P108,000: 6% of gross selling price (the rule for real property, not shares).\n- P75,000: pre-TRAIN 5%/10% rates.\n- P1,800: the 0.1% stock transaction tax, which applies only to shares sold through the local stock exchange.",
+    "explanation": "Net capital gains from the sale of shares NOT traded through a stock exchange are subject to a final tax of 15% (TRAIN; retained by the Capital Markets Efficiency Promotion Act, RA 12214, effective July 1, 2025).\n\nSelling price P1,800,000\nLess: cost (P1,000,000)\nNet capital gain P800,000\nTax = P800,000 x 15% = P120,000\n\nDistractors:\n- P108,000: 6% of gross selling price (the rule for real property, not shares).\n- P75,000: pre-TRAIN 5%/10% rates.\n- P1,800: the 0.1% stock transaction tax, which applies only to shares listed and traded through a local or foreign stock exchange (Sec. 127, as amended by RA 12214).",
     "difficulty": "hard",
     "topic": "Individual Income Taxation (Compensation, Self-Employed)",
     "reference": "NIRC Sec. 24(C) as amended by RA 12214 (CMEPA) / RA 10963"
@@ -706,7 +706,7 @@
   {
     "id": "tax-045",
     "category": "problem",
-    "question": "For 2026, a domestic corporation incurred interest expense of P500,000 on business loans. It also earned P200,000 interest income from bank deposits, which was subjected to final tax. How much interest expense is deductible?",
+    "question": "For 2026, a domestic corporation subject to the 25% regular corporate income tax rate incurred interest expense of P500,000 on business loans. It also earned P200,000 interest income from bank deposits, which was subjected to final tax. How much interest expense is deductible?",
     "options": [
       "P434,000",
       "P500,000",
@@ -714,10 +714,10 @@
       "P300,000"
     ],
     "answer": 2,
-    "explanation": "Under the interest arbitrage rule, the allowable interest expense is reduced by a percentage of the interest income subjected to final tax. Under CREATE (RA 11534), that percentage is 20% (reduced from 33%).\n\nInterest expense P500,000\nLess: 20% x P200,000 (P40,000)\nDeductible interest expense P460,000\n\nP434,000 uses the old 33% rate.",
+    "explanation": "Under the interest arbitrage rule, the allowable interest expense is reduced by a percentage of the interest income subjected to final tax. Under CREATE (RA 11534), that percentage is 20% (reduced from 33%).\n\nInterest expense P500,000\nLess: 20% x P200,000 (P40,000)\nDeductible interest expense P460,000\n\nP434,000 uses the old 33% rate.\n\nNote: for a corporation taxed at the 20% rate, the reduction is 0%, because its income tax rate equals the 20% final tax on interest (RR 5-2021).",
     "difficulty": "hard",
     "topic": "Corporate Income Taxation (Regular, MCIT, GIT)",
-    "reference": "NIRC Sec. 34(B)(1) as amended by RA 11534"
+    "reference": "NIRC Sec. 34(B)(1) as amended by RA 11534; RR 5-2021"
   },
   {
     "id": "tax-046",
@@ -850,7 +850,7 @@
   {
     "id": "tax-054",
     "category": "problem",
-    "question": "The estate of the late Mr. Cruz is under judicial settlement. In 2026 the estate earned gross income of P1,200,000 and incurred deductible expenses of P300,000. During the year, the administrator distributed P400,000 of the estate's income to an heir. What is the estate's taxable income (before any exemption)?",
+    "question": "The estate of the late Mr. Cruz is under judicial settlement. In 2026 the estate earned gross income of P1,200,000 and incurred deductible expenses of P300,000. During the year, the administrator distributed P400,000 of the estate's income to an heir. What is the estate's taxable income?",
     "options": [
       "P900,000",
       "P500,000",
@@ -866,7 +866,7 @@
   {
     "id": "tax-055",
     "category": "problem",
-    "question": "Rosa created two irrevocable trusts in favor of the same beneficiary, her son. In 2026 Trust A had taxable income of P400,000 and Trust B had P350,000. No exemption is claimed. How much income tax is due on the trusts together?",
+    "question": "Rosa created two irrevocable trusts in favor of the same beneficiary, her son. In 2026 Trust A had taxable income of P400,000 and Trust B had P350,000. How much income tax is due on the trusts together?",
     "options": [
       "P37,500",
       "P187,500",
@@ -874,10 +874,10 @@
       "P117,500"
     ],
     "answer": 2,
-    "explanation": "When a grantor creates two or more trusts in favor of the SAME beneficiary, the taxable income of all the trusts is CONSOLIDATED and the tax is computed on the combined income (to prevent splitting income to use lower brackets).\n\nConsolidated taxable income = P400,000 + P350,000 = P750,000\nTax: P22,500 + 20% x (P750,000 - P400,000) = P22,500 + P70,000 = P92,500\n\nThe tax is then shared by the trusts in proportion to their incomes. P37,500 computes the trusts separately, which is not allowed.",
+    "explanation": "When a grantor creates two or more trusts in favor of the SAME beneficiary, the taxable income of all the trusts is CONSOLIDATED and the tax is computed on the combined income (to prevent splitting income to use lower brackets).\n\nConsolidated taxable income = P400,000 + P350,000 = P750,000\nTax: P22,500 + 20% x (P750,000 - P400,000) = P22,500 + P70,000 = P92,500\n\nThe tax is then shared by the trusts in proportion to their incomes. P37,500 computes the trusts separately, which is not allowed.\n\n(The old P20,000 exemption for estates and trusts under Sec. 62 was repealed by the TRAIN Law, RA 10963.)",
     "difficulty": "hard",
     "topic": "Partnerships, Estates, and Trusts Taxation",
-    "reference": "NIRC Sec. 63"
+    "reference": "NIRC Sec. 60(C)(2)"
   },
   {
     "id": "tax-056",
@@ -893,7 +893,7 @@
     "explanation": "Where the grantor retains the power to revest in himself or herself title to the trust property (a revocable trust), the income of the trust is included in computing the taxable income of the GRANTOR.\n\nThe same rule applies when the income is held or may be distributed for the benefit of the grantor.",
     "difficulty": "medium",
     "topic": "Partnerships, Estates, and Trusts Taxation",
-    "reference": "NIRC Secs. 64 and 65"
+    "reference": "NIRC Secs. 63 and 64"
   },
   {
     "id": "tax-057",
@@ -1050,10 +1050,10 @@
       "P10,000,000"
     ],
     "answer": 2,
-    "explanation": "Under TRAIN, a person whose gross sales or receipts for the past 12 months, other than those exempt under Sec. 109, exceed P3,000,000 must register as a VAT taxpayer. P1,919,500 was the threshold before TRAIN.\n\nThose whose sales do not exceed P3,000,000 are VAT-exempt (Sec. 109(BB)) and, unless they elect 8%, pay the 3% percentage tax.",
+    "explanation": "Under TRAIN, a person whose gross sales or receipts for the past 12 months, other than those exempt under Sec. 109, exceed P3,000,000 must register as a VAT taxpayer. P1,919,500 was the threshold before TRAIN.\n\nThose whose sales do not exceed P3,000,000 are VAT-exempt (Sec. 109(1)(CC)) and, unless they elect 8%, pay the 3% percentage tax.",
     "difficulty": "easy",
     "topic": "Value-Added Tax (VAT) and Exemptions",
-    "reference": "NIRC Sec. 109(BB) and Sec. 236(G) / RA 10963"
+    "reference": "NIRC Sec. 109(1)(CC) and Sec. 236(G) / RA 10963"
   },
   {
     "id": "tax-067",
@@ -1146,7 +1146,7 @@
       "The services are subject to 3% percentage tax withheld by the subscriber's bank"
     ],
     "answer": 2,
-    "explanation": "RA 12023 (VAT on Digital Services Act) imposes 12% VAT on digital services consumed in the Philippines, including those supplied by nonresident digital service providers.\n\n- If the buyer is NOT VAT-registered (e.g. an individual consumer), the nonresident provider must register with the BIR and remit the VAT.\n- If the buyer is VAT-registered, the buyer withholds and remits the VAT (reverse charge).\n\nNonresident providers cannot claim input VAT. The VAT took effect for nonresident providers 120 days after the effectivity of RR 3-2025 (around June 2, 2025).",
+    "explanation": "RA 12023 (VAT on Digital Services Act) imposes 12% VAT on digital services consumed in the Philippines, including those supplied by nonresident digital service providers.\n\n- If the buyer is NOT VAT-registered (e.g. an individual consumer), the nonresident provider must register with the BIR and remit the VAT.\n- If the buyer is VAT-registered, the buyer withholds and remits the VAT (reverse charge).\n\nNonresident providers cannot claim input VAT. The VAT took effect for nonresident providers 120 days after the effectivity of RR 3-2025 (effective June 2, 2025).",
     "difficulty": "medium",
     "topic": "Value-Added Tax (VAT) and Exemptions",
     "reference": "RA 12023 (VAT on Digital Services Act) amending NIRC Title IV; RR 3-2025"
@@ -1154,7 +1154,7 @@
   {
     "id": "tax-073",
     "category": "problem",
-    "question": "A bus company transporting passengers by land (not VAT-registered) had gross receipts from passengers of P2,000,000 for the quarter. How much common carrier's tax is due?",
+    "question": "A bus company transporting passengers by land (not VAT-registered) had gross sales from passengers of P2,000,000 for the quarter. How much common carrier's tax is due?",
     "options": [
       "P60,000",
       "P240,000",
@@ -1162,10 +1162,10 @@
       "P40,000"
     ],
     "answer": 0,
-    "explanation": "Domestic carriers and keepers of garages transporting passengers by land are subject to a 3% percentage tax on their quarterly gross receipts (the transport of passengers by land is exempt from VAT under Sec. 109).\n\nCommon carrier's tax = P2,000,000 x 3% = P60,000",
+    "explanation": "Domestic carriers and keepers of garages transporting passengers by land are subject to a 3% percentage tax on their quarterly gross sales (the transport of passengers by land is exempt from VAT under Sec. 109).\n\nCommon carrier's tax = P2,000,000 x 3% = P60,000",
     "difficulty": "easy",
     "topic": "Percentage Taxes & Excise Regulations",
-    "reference": "NIRC Sec. 117"
+    "reference": "NIRC Sec. 117 as amended by RA 11976"
   },
   {
     "id": "tax-074",
@@ -1194,10 +1194,10 @@
       "P60,000"
     ],
     "answer": 1,
-    "explanation": "Excise tax on automobiles under TRAIN (rate applied to the whole net manufacturer's/importer's selling price):\n- Up to P600,000: 4%\n- Over P600,000 to P1,000,000: 10%\n- Over P1,000,000 to P4,000,000: 20%\n- Over P4,000,000: 50%\n\nHybrid vehicles pay 50% of the applicable rate; purely electric vehicles and pick-ups are exempt.\n\nRegular excise = P1,500,000 x 20% = P300,000\nHybrid = P300,000 x 50% = P150,000",
+    "explanation": "Excise tax on automobiles under TRAIN (rate applied to the whole net manufacturer's/importer's selling price):\n- Up to P600,000: 4%\n- Over P600,000 to P1,000,000: 10%\n- Over P1,000,000 to P4,000,000: 20%\n- Over P4,000,000: 50%\n\nHybrid vehicles pay 50% of the applicable rate; purely electric vehicles are exempt (pick-ups lost their exemption effective July 1, 2025 under RA 12214).\n\nRegular excise = P1,500,000 x 20% = P300,000\nHybrid = P300,000 x 50% = P150,000",
     "difficulty": "hard",
     "topic": "Percentage Taxes & Excise Regulations",
-    "reference": "NIRC Sec. 149 as amended by RA 10963"
+    "reference": "NIRC Sec. 149 as amended by RA 10963 and RA 12214"
   },
   {
     "id": "tax-076",
@@ -1234,7 +1234,7 @@
   {
     "id": "tax-078",
     "category": "theory",
-    "question": "What franchise tax rate applies to the gross receipts of a water utility company under the National Internal Revenue Code?",
+    "question": "What franchise tax rate applies to the gross sales of a water utility company under the National Internal Revenue Code?",
     "options": [
       "2%",
       "3%",
@@ -1242,10 +1242,10 @@
       "12% VAT only"
     ],
     "answer": 0,
-    "explanation": "Franchise grantees of gas and water utilities pay a 2% percentage (franchise) tax on gross receipts.\n\nRadio and television broadcasting companies with annual gross receipts not exceeding P10,000,000 pay 3% (they may opt for VAT). Other franchise grantees (e.g. electricity and telecoms) are subject to VAT.",
+    "explanation": "Franchise grantees of gas and water utilities pay a 2% percentage (franchise) tax on gross sales.\n\nRadio and television broadcasting companies with annual gross sales not exceeding P10,000,000 pay 3% (they may opt for VAT). Other franchise grantees (e.g. electricity and telecoms) are subject to VAT.",
     "difficulty": "medium",
     "topic": "Percentage Taxes & Excise Regulations",
-    "reference": "NIRC Sec. 119"
+    "reference": "NIRC Sec. 119 as amended by RA 11976"
   },
   {
     "id": "tax-079",
@@ -1258,10 +1258,10 @@
       "20% of gross receipts"
     ],
     "answer": 1,
-    "explanation": "Section 150-C (added by TRAIN) imposes a 5% excise tax on gross receipts, net of excise tax and VAT, from invasive cosmetic procedures, surgeries and body enhancements directed solely towards improving, altering or enhancing appearance.\n\nProcedures needed to correct deformities from congenital defects, trauma, disease, or tumors are not covered.",
+    "explanation": "Section 150-A (added by TRAIN) imposes a 5% excise tax on gross receipts, net of excise tax and VAT, from invasive cosmetic procedures, surgeries and body enhancements directed solely towards improving, altering or enhancing appearance.\n\nProcedures needed to correct deformities from congenital defects, trauma, disease, or tumors are not covered.",
     "difficulty": "medium",
     "topic": "Percentage Taxes & Excise Regulations",
-    "reference": "NIRC Sec. 150-C / RA 10963"
+    "reference": "NIRC Sec. 150-A / RA 10963"
   },
   {
     "id": "tax-080",
@@ -1350,14 +1350,14 @@
     "options": [
       "The company may still deduct the fees in full because the payee will report the income anyway",
       "Only the payee is liable for any tax due on the fees",
-      "The fees are not deductible unless the tax required to be withheld is shown to have been paid to the BIR, and the company is personally liable for the tax it failed to withhold",
+      "The fees remain deductible, because the EOPT Act repealed the rule that made deductibility depend on withholding, but the company is personally liable for the tax it failed to withhold, plus penalties",
       "The company is liable only for a fixed P1,000 compromise penalty"
     ],
     "answer": 2,
-    "explanation": "Two consequences follow from a failure to withhold:\n1. Under Sec. 34(K), an expense subject to withholding is deductible only if the tax required to be withheld has been paid to the BIR (subject to the remedies in RR 12-2013, such as paying the tax with penalties during audit).\n2. Under Sec. 251 and Sec. 58(C), the withholding agent who fails to withhold is personally liable for the tax not withheld, plus penalties.",
+    "explanation": "Two points apply to payments made in 2026:\n1. Deductibility: the former Sec. 34(K), which allowed a deduction only if the required withholding tax was paid to the BIR, was repealed by the Ease of Paying Taxes (EOPT) Act, RA 11976, effective January 22, 2024. Failure to withhold no longer, by itself, disallows an otherwise ordinary and necessary business expense.\n2. Liability: under Secs. 58(C) and 251, the withholding agent who fails to withhold is still personally liable for the tax not withheld, plus surcharges, interest and penalties.\n\nThe payee reporting the income does not remove the withholding agent's liability, and the penalty is not limited to a fixed compromise amount.",
     "difficulty": "hard",
     "topic": "Withholding Tax Systems (Expanded, Final, Creditable)",
-    "reference": "NIRC Secs. 34(K), 58(C) and 251; RR 12-2013"
+    "reference": "NIRC Secs. 58(C) and 251; RA 11976 (repealing NIRC Sec. 34(K)); RR 4-2024; RMC 60-2024"
   },
   {
     "id": "tax-086",
@@ -1450,7 +1450,7 @@
       "10%"
     ],
     "answer": 2,
-    "explanation": "CREATE MORE (RA 12066, effective December 2024) reduced the corporate income tax rate for registered business enterprises under the Enhanced Deductions Regime to 20% (from the regular 25%). It also raised the additional deduction for power expenses under EDR to 100%.\n\nThe 5% special corporate income tax on gross income earned is the alternative SCIT regime, not EDR. RBEs under EDR may also be subject to a local tax (RBELT) of not more than 2%, in lieu of all local taxes, fees and charges.",
+    "explanation": "CREATE MORE (RA 12066, effective November 28, 2024) reduced the corporate income tax rate for registered business enterprises under the Enhanced Deductions Regime to 20% (from the regular 25%). It also raised the additional deduction for power expenses under EDR to 100%.\n\nThe 5% special corporate income tax on gross income earned is the alternative SCIT regime, not EDR. RBEs under EDR may also be subject to a local tax (RBELT) of not more than 2% of gross income, in lieu of all local taxes, fees and charges.",
     "difficulty": "hard",
     "topic": "Local Government Taxation & Preferential Tax Rates",
     "reference": "NIRC Secs. 27(A) and 294 as amended by RA 12066"
@@ -1522,7 +1522,7 @@
   {
     "id": "tax-096",
     "category": "theory",
-    "question": "Once a tax has been validly assessed within the prescriptive period, within what period may the BIR collect it by distraint, levy or court proceeding?",
+    "question": "Once a tax has been validly assessed within the 10-year extraordinary prescriptive period (for example, for a false or fraudulent return or failure to file a return), within what period may the BIR collect it by distraint, levy or court proceeding?",
     "options": [
       "Three years following the assessment",
       "Ten years following the assessment",
@@ -1530,10 +1530,10 @@
       "There is no prescriptive period for collection"
     ],
     "answer": 2,
-    "explanation": "Under Sec. 222(c) of the NIRC, a tax assessed within the prescriptive period may be collected by distraint or levy or by a court proceeding within FIVE years following the assessment.",
+    "explanation": "Under Sec. 222(c) of the NIRC, a tax assessed within the period of limitation under Sec. 222(a) (false or fraudulent return, or failure to file) may be collected by distraint or levy or by a court proceeding within FIVE years following the assessment.\n\nThe Supreme Court has applied a different collection period to assessments issued within the ordinary 3-year period under Sec. 203, which is why this question specifies an extraordinary assessment.",
     "difficulty": "easy",
     "topic": "Tax Remedies, Assessment, and Judicial Appeals",
-    "reference": "NIRC Sec. 222(c)"
+    "reference": "NIRC Secs. 203 and 222(a), (c)"
   },
   {
     "id": "tax-097",
@@ -1543,13 +1543,13 @@
       "It may be filed directly with the Court of Tax Appeals within 5 years from payment",
       "It must be filed with the BIR within 3 years from payment",
       "The 2-year period runs from the date the taxpayer discovered the error",
-      "A written claim must first be filed with the CIR, and both the administrative claim and the court action must be made within 2 years from the date of payment"
+      "A written administrative claim must be filed with the CIR within 2 years from payment; the CIR has 180 days from submission of complete documents to decide, and the taxpayer may appeal to the CTA within 30 days from receipt of the denial or from the lapse of the 180-day period"
     ],
     "answer": 3,
-    "explanation": "Under Sec. 229 of the NIRC:\n1. No suit for refund may be filed in court unless a written claim was first filed with the Commissioner.\n2. The suit or proceeding must be filed within TWO YEARS from the date of payment of the tax, regardless of any supervening cause.\n\n(For income tax, the 2-year period generally starts from the filing of the final adjustment return. VAT refunds under Sec. 112 have their own rules.)",
+    "explanation": "Under Secs. 204(C) and 229 of the NIRC, as amended by the EOPT Act (RA 11976):\n1. A written claim for refund must first be filed with the Commissioner within TWO YEARS from the date of payment of the tax (for income tax, generally from the filing of the final adjustment return).\n2. The CIR has 180 days from the submission of complete supporting documents to decide the claim.\n3. If the claim is denied, or the CIR does not act within 180 days, the taxpayer may appeal to the Court of Tax Appeals within 30 days from receipt of the denial or from the lapse of the 180-day period, even if this falls beyond 2 years from payment.\n\nThe period does not run from discovery of the error, and the claim cannot be filed directly with the CTA. (VAT refunds under Sec. 112 have their own rules.)",
     "difficulty": "medium",
     "topic": "Tax Remedies, Assessment, and Judicial Appeals",
-    "reference": "NIRC Sec. 229"
+    "reference": "NIRC Secs. 204(C) and 229 as amended by RA 11976; RR 5-2024"
   },
   {
     "id": "tax-098",

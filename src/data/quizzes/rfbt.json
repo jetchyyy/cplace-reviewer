@@ -634,7 +634,7 @@
       "At the moment the contract is notarized"
     ],
     "answer": 2,
-    "explanation": "Sale is a consensual contract. Under Article 1475, it is perfected at the moment there is a meeting of minds upon the thing that is the object of the contract and upon the price. From then on, the parties may reciprocally demand performance. Delivery transfers ownership but is not needed for perfection, and notarization is needed only for certain purposes (e.g., registration or the Statute of Frauds for real property).",
+    "explanation": "Sale is a consensual contract. Under Article 1475, it is perfected at the moment there is a meeting of minds upon the thing that is the object of the contract and upon the price. From then on, the parties may reciprocally demand performance. Delivery transfers ownership but is not needed for perfection, and notarization is needed only for certain purposes (e.g., registration or binding third persons under Art. 1358; the Statute of Frauds under Art. 1403(2) requires only a writing, not notarization).",
     "difficulty": "easy",
     "topic": "Law on Sales (Art. 1458 - 1637)",
     "reference": "Civil Code Art. 1475"
@@ -706,15 +706,15 @@
   {
     "id": "rfbt-045",
     "category": "problem",
-    "question": "A buyer of a condominium unit on installment paid installments for 10 years, totalling P1,000,000, then defaulted. The seller validly cancelled the contract. Under the Maceda Law, how much cash surrender value must be refunded to the buyer?",
+    "question": "A buyer of a residential lot on installment paid installments for 16 years, totalling P1,600,000, then defaulted. The seller validly cancelled the contract. Under the Maceda Law, how much cash surrender value must be refunded to the buyer?",
     "options": [
-      "P500,000",
-      "P750,000",
-      "P900,000",
-      "P550,000"
+      "P1,440,000",
+      "P1,680,000",
+      "P800,000",
+      "P1,280,000"
     ],
-    "answer": 1,
-    "explanation": "Under Section 3(b) of RA 6552, a buyer who has paid at least two years of installments is entitled, upon cancellation, to a cash surrender value of 50% of the total payments made. After five years of installments, there is an additional 5% for every year, but the total may not exceed 90% of the payments.\n\nYears beyond 5 = 10 - 5 = 5 years, so 5 x 5% = 25%.\nRate = 50% + 25% = 75%.\nRefund = P1,000,000 x 75% = P750,000.\n\nCancellation takes effect only after 30 days from the buyer's receipt of a notarial notice of cancellation and full payment of the cash surrender value.",
+    "answer": 0,
+    "explanation": "Under Section 3(b) of RA 6552, a buyer who has paid at least two years of installments is entitled, upon cancellation, to a cash surrender value of 50% of total payments, plus 5% for every year of installments after the fifth year, but NOT MORE THAN 90% of total payments.\n\nYears beyond 5 = 16 - 5 = 11 years, so 11 x 5% = 55%.\nComputed rate = 50% + 55% = 105%, which exceeds the cap, so the rate is limited to 90%.\nRefund = P1,600,000 x 90% = P1,440,000.\n\nP1,680,000 ignores the 90% cap. P800,000 uses only the basic 50%. Cancellation takes effect only after 30 days from the buyer's receipt of a notarial notice of cancellation and full payment of the cash surrender value.",
     "difficulty": "hard",
     "topic": "Law on Sales (Art. 1458 - 1637)",
     "reference": "RA 6552 (Maceda Law) Sec. 3(b)"
@@ -801,7 +801,7 @@
   },
   {
     "id": "rfbt-051",
-    "category": "problem",
+    "category": "theory",
     "question": "Edna borrowed P100,000 from Fely and pledged her diamond ring as security. Edna failed to pay. Fely had the ring sold at a public auction for P80,000. The pledge contract states that Edna remains liable for any deficiency. How much more can Fely recover from Edna?",
     "options": [
       "P20,000",
@@ -1274,10 +1274,10 @@
       "None, because minors cannot be members of any cooperative"
     ],
     "answer": 1,
-    "explanation": "Under Article 26 of RA 9520, a cooperative organized by minors is considered a laboratory cooperative and must be affiliated with a registered cooperative, which guides it. Laboratory cooperatives are among the types listed in Article 23. They train young members in savings and cooperative values and practices. Regular primary cooperatives require members of legal age (Art. 10).",
+    "explanation": "Under Article 26 of RA 9520, a cooperative organized by minors is considered a laboratory cooperative and must be affiliated with a registered cooperative, which guides it. They train young members in savings and cooperative values and practices. Regular primary cooperatives require members of legal age (Art. 10).",
     "difficulty": "medium",
     "topic": "Cooperative Code of the Philippines (RA 9520)",
-    "reference": "RA 9520 Art. 23, 26"
+    "reference": "RA 9520 Art. 26"
   },
   {
     "id": "rfbt-081",
@@ -1581,7 +1581,7 @@
     "explanation": "PDIC insures deposits, such as savings, demand (checking) and time deposits, in banks operating in the Philippines. Investment products like UITFs, mutual funds, securities and other trust products are not deposits, so they are not covered by deposit insurance even if bought through a bank.",
     "difficulty": "easy",
     "topic": "Securities Regulation Code (SRC) & PDIC Charter",
-    "reference": "RA 3591 as amended, Sec. 3(f)"
+    "reference": "RA 3591 as amended (incl. RA 10846 and RA 11840), Sec. 5(g)"
   },
   {
     "id": "rfbt-100",
@@ -1597,6 +1597,6 @@
     "explanation": "The maximum deposit insurance coverage is P1,000,000 per depositor, per bank (effective March 15, 2025).\n\nIndividual accounts: P700,000 + P600,000 = P1,300,000, which is limited to P1,000,000.\n\nJoint accounts are insured separately from individual accounts, and the insured amount is divided equally among the co-depositors unless the documents provide otherwise. Juan's share of the joint account is P800,000 / 2 = P400,000.\n\nTotal insured for Juan = P1,000,000 + P400,000 = P1,400,000.",
     "difficulty": "hard",
     "topic": "Securities Regulation Code (SRC) & PDIC Charter",
-    "reference": "RA 3591 as amended by RA 10846; PDIC Board Res. (P1,000,000 coverage eff. March 15, 2025)"
+    "reference": "RA 3591 as amended by RA 10846 and RA 11840; PDIC maximum coverage of P1,000,000 effective March 15, 2025"
   }
 ]
