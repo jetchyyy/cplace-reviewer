@@ -26,6 +26,8 @@ describe('glossary.json', () => {
       expect(g.clue.length, g.id).toBeLessThanOrEqual(80);
       expect(g.meaning.length, g.id).toBeLessThanOrEqual(90);
       expect(g.clue.toUpperCase().includes(g.answer), g.id).toBe(false);
+      // the meaning is shown in Match, so it must not contain the term either
+      expect(new RegExp(`\\b${g.answer}\\b`, 'i').test(g.meaning), g.id).toBe(false);
       expect(g.reference.length, g.id).toBeGreaterThan(0);
     }
   });

@@ -396,7 +396,7 @@
     "subjectCode": "AFAR",
     "answer": "EQUIVALENT",
     "clue": "Partially completed units stated as whole units: ___ units",
-    "meaning": "Partially completed units expressed as an equivalent number of whole units",
+    "meaning": "Partially completed units restated as a number of whole units of work",
     "reference": "Process costing"
   },
   {
@@ -476,7 +476,7 @@
     "subjectCode": "AFAR",
     "answer": "BRANCH",
     "clue": "Unit whose books carry a Home Office reciprocal account",
-    "meaning": "Unit whose books carry a Home Office account reciprocal to Investment in Branch",
+    "meaning": "Unit whose books carry a Home Office account, reciprocal to the head office investment",
     "reference": "Home office and branch accounting"
   },
   {
@@ -772,7 +772,7 @@
     "subjectCode": "TAX",
     "answer": "DONOR",
     "clue": "Person who pays the 6% tax on gifts above P250,000",
-    "meaning": "The giver; liable for donor's tax on yearly gifts above P250,000",
+    "meaning": "The giver; liable for a 6% tax on yearly gifts above P250,000",
     "reference": "NIRC Sec. 99"
   },
   {
@@ -780,7 +780,7 @@
     "subjectCode": "TAX",
     "answer": "ESTATE",
     "clue": "Property left by a decedent, taxed at 6% of the net amount",
-    "meaning": "Property of a decedent; estate tax is 6% of the net estate",
+    "meaning": "A decedent's property; taxed at 6% of the net amount after deductions",
     "reference": "NIRC Sec. 84"
   },
   {
@@ -1100,7 +1100,7 @@
     "subjectCode": "RFBT",
     "answer": "LIMITED",
     "clue": "Partner liable only up to his capital contribution",
-    "meaning": "Partner whose liability is limited to his capital contribution",
+    "meaning": "Partner whose liability is capped at his capital contribution",
     "reference": "Civil Code Art. 1843"
   },
   {
@@ -1196,7 +1196,7 @@
     "subjectCode": "RFBT",
     "answer": "CONTROLLER",
     "clue": "Under the DPA, the one who decides how personal data is processed",
-    "meaning": "Personal information controller: decides collection and processing of data",
+    "meaning": "Person or body that decides the collection and processing of personal data",
     "reference": "RA 10173 Sec. 3(h)"
   },
   {
@@ -1228,7 +1228,7 @@
     "subjectCode": "MAS",
     "answer": "MARGIN",
     "clue": "Contribution ___: sales minus variable costs",
-    "meaning": "Contribution margin: sales less variable costs",
+    "meaning": "Sales less variable costs; available to cover fixed costs and profit",
     "reference": "CVP analysis"
   },
   {
@@ -1356,7 +1356,7 @@
     "subjectCode": "MAS",
     "answer": "SCORECARD",
     "clue": "Balanced ___: four perspectives of performance",
-    "meaning": "Balanced scorecard: financial, customer, internal process, learning and growth",
+    "meaning": "Balanced tool with financial, customer, internal process, learning and growth views",
     "reference": "Strategic management"
   },
   {
@@ -1404,7 +1404,7 @@
     "subjectCode": "MAS",
     "answer": "QUICK",
     "clue": "Acid-test ratio: ___ assets over current liabilities",
-    "meaning": "Quick ratio: cash, marketable securities and receivables over current liabilities",
+    "meaning": "Acid-test ratio: cash, marketable securities and receivables over current liabilities",
     "reference": "Financial statement analysis"
   },
   {

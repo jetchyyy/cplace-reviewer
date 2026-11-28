@@ -1,9 +1,188 @@
-import React from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
+import { motion, useReducedMotion } from 'framer-motion';
+import { Check, Timer, X } from 'lucide-react';
 import { PageWrapper } from '../../components/layout/PageWrapper';
+import { Button } from '../../components/common/Button';
+import { Card } from '../../components/common/Card';
+import { GameHeader } from '../../components/play/GameHeader';
+import { useGameProgress } from '../../hooks/useGameProgress';
+import { usePlayFilters } from '../../hooks/usePlayFilters';
+import { seededRandom, shuffleWith } from '../../game/random';
+import { recordStudyActivity } from '../../lib/activity';
+import glossaryRaw from '../../data/glossary.json';
+import type { GlossaryEntry } from '../../types';
 
-export const Match: React.FC = () => (
-  <PageWrapper>
-    <p className="text-sm text-slate-500 dark:text-slate-400">Coming soon.</p>
-  </PageWrapper>
-);
+const GLOSSARY = glossaryRaw as GlossaryEntry[];
+const PAIRS = 6;
+const fmt = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+
+export const Match: React.FC = () => {
+  const navigate = useNavigate();
+  const { subject, query } = usePlayFilters();
+  const { progress, record } = useGameProgress();
+  const reduceMotion = useReducedMotion();
+
+  const [round, setRound] = useState(0);
+  const entries = useMemo(() => {
+    const rng = seededRandom(`match:${subject}:${Date.now()}:${round}`);
+    const pool = GLOSSARY.filter((g) => subject === 'ALL' || g.subjectCode === subject);
+    return shuffleWith(rng, pool).slice(0, PAIRS);
+  }, [subject, round]);
+  const terms = useMemo(() => shuffleWith(Math.random, entries), [entries]);
+  const meanings = useMemo(() => shuffleWith(Math.random, entries), [entries]);
+
+  const [term, setTerm] = useState<string | null>(null);
+  const [meaning, setMeaning] = useState<string | null>(null);
+  const [matched, setMatched] = useState<Set<string>>(new Set());
+  const [wrong, setWrong] = useState(false);
+  const [seconds, setSeconds] = useState(0);
+  const [done, setDone] = useState(false);
+  const [xp, setXp] = useState(0);
+  const startedAt = useRef(Date.now());
+
+  useEffect(() => {
+    setTerm(null);
+    setMeaning(null);
+    setMatched(new Set());
+    setDone(false);
+    setSeconds(0);
+    setXp(0);
+    startedAt.current = Date.now();
+  }, [entries]);
+
+  useEffect(() => {
+    if (done) return;
+    const t = setInterval(() => setSeconds(Math.floor((Date.now() - startedAt.current) / 1000)), 500);
+    return () => clearInterval(t);
+  }, [done]);
+
+  useEffect(() => {
+    if (!term || !meaning) return;
+    if (term === meaning) {
+      const next = new Set(matched).add(term);
+      setMatched(next);
+      setTerm(null);
+      setMeaning(null);
+      if (next.size === entries.length) {
+        const secs = Math.max(1, Math.round((Date.now() - startedAt.current) / 1000));
+        setSeconds(secs);
+        setDone(true);
+        const r = record({ type: 'match_complete', subject, seconds: secs });
+        setXp(r.xpGained);
+        recordStudyActivity({ questionsAnswered: entries.length, correct: entries.length, seconds: secs });
+      }
+      return;
+    }
+    setWrong(true);
+    const t = setTimeout(() => {
+      setWrong(false);
+      setTerm(null);
+      setMeaning(null);
+    }, 700);
+    return () => clearTimeout(t);
+  }, [term, meaning]);
+
+  const exit = () => navigate(`/play${query}`);
+  const best = progress.best[`match:${subject}`];
+
+  if (entries.length < 2) {
+    return (
+      <PageWrapper>
+        <GameHeader title="Match" onExit={exit} />
+        <Card className="p-8 text-center max-w-md mx-auto">
+          <p className="font-semibold text-slate-800 dark:text-slate-100">Not enough terms for this subject yet.</p>
+          <Button className="mt-5" onClick={exit}>Back to Play</Button>
+        </Card>
+      </PageWrapper>
+    );
+  }
+
+  const tile = (id: string, selected: boolean) => {
+    const isMatched = matched.has(id);
+    const isWrong = wrong && selected;
+    return `w-full min-h-[52px] text-left rounded-xl border px-3 py-2.5 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 ${
+      isMatched
+        ? 'border-green-600/40 bg-green-50 text-green-800 dark:bg-green-950/30 dark:text-green-300'
+        : isWrong
+          ? 'border-red-500 bg-red-50 text-red-800 dark:bg-red-950/30 dark:text-red-300'
+          : selected
+            ? 'border-blue-500 bg-blue-50 text-slate-900 dark:bg-slate-800 dark:text-slate-50'
+            : 'border-slate-200 bg-white text-slate-800 hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-100'
+    }`;
+  };
+
+  const shake = (on: boolean) => (on && !reduceMotion ? { x: [0, -6, 6, -4, 4, 0] } : { x: 0 });
+
+  return (
+    <PageWrapper>
+      <div className="max-w-3xl w-full mx-auto">
+        <GameHeader
+          title="Match"
+          onExit={exit}
+          right={
+            <span className="inline-flex items-center gap-1 text-sm font-semibold tabular-nums text-slate-600 dark:text-slate-300" aria-label={`Time ${fmt(seconds)}`}>
+              <Timer className="w-4 h-4" aria-hidden />{fmt(seconds)}
+            </span>
+          }
+        />
+
+        {done ? (
+          <Card className="p-6 max-w-md mx-auto text-center space-y-3">
+            <p className="flex items-center justify-center gap-2 font-display font-bold text-xl text-slate-900 dark:text-slate-50">
+              <Check className="w-6 h-6 text-green-600" aria-hidden />All {entries.length} pairs matched
+            </p>
+            <p className="text-sm text-slate-600 dark:text-slate-300">Time {fmt(seconds)}{best !== undefined ? ` · Best ${fmt(best)}` : ''}</p>
+            <p className="font-display font-bold text-lg text-blue-600 dark:text-blue-400">+{xp} XP</p>
+            <div className="flex justify-center gap-3 pt-2">
+              <Button variant="accent" onClick={() => setRound((r) => r + 1)}>New round</Button>
+              <Button variant="secondary" onClick={exit}>Back to Play</Button>
+            </div>
+          </Card>
+        ) : (
+          <>
+            <p className="text-sm text-slate-600 dark:text-slate-300 mb-4">Tap a term, then its meaning.{best !== undefined ? ` Best time: ${fmt(best)}.` : ''}</p>
+            <div className="grid grid-cols-[2fr_3fr] gap-3">
+              <ul className="space-y-2" aria-label="Terms">
+                {terms.map((e) => (
+                  <li key={e.id}>
+                    <motion.button
+                      animate={shake(wrong && term === e.id)}
+                      transition={{ duration: 0.4 }}
+                      className={`${tile(e.id, term === e.id)} font-display font-bold tracking-wide`}
+                      disabled={matched.has(e.id) || wrong}
+                      aria-pressed={term === e.id}
+                      onClick={() => setTerm(term === e.id ? null : e.id)}
+                    >
+                      {matched.has(e.id) && <Check className="inline w-4 h-4 mr-1 -mt-0.5" aria-label="Matched" />}
+                      {e.answer}
+                    </motion.button>
+                  </li>
+                ))}
+              </ul>
+              <ul className="space-y-2" aria-label="Meanings">
+                {meanings.map((e) => (
+                  <li key={e.id}>
+                    <motion.button
+                      animate={shake(wrong && meaning === e.id)}
+                      transition={{ duration: 0.4 }}
+                      className={tile(e.id, meaning === e.id)}
+                      disabled={matched.has(e.id) || wrong}
+                      aria-pressed={meaning === e.id}
+                      onClick={() => setMeaning(meaning === e.id ? null : e.id)}
+                    >
+                      {matched.has(e.id) && <Check className="inline w-4 h-4 mr-1 -mt-0.5" aria-label="Matched" />}
+                      {wrong && meaning === e.id && <X className="inline w-4 h-4 mr-1 -mt-0.5" aria-label="Not a match" />}
+                      {e.meaning}
+                    </motion.button>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </>
+        )}
+      </div>
+    </PageWrapper>
+  );
+};
 export default Match;
