@@ -12,13 +12,13 @@
     "answer": 0,
     "explanation": "High-Low Method calculations:\n\n1. Variable Cost Rate = (Cost at High Activity - Cost at Low Activity) / (High Activity Level - Low Activity Level)\nVariable Cost Rate = (P28,000 - P13,000) / (4,000 hrs - 1,500 hrs) = P15,000 / 2,500 hrs = P6.00 per machine hour.\n\n2. Total Fixed Cost = Total Cost - (Variable Cost Rate * Activity Level)\nUsing high activity:\nFixed Cost = P28,000 - (P6.00 * 4,000 hrs) = P28,000 - P24,000 = P4,000.\nUsing low activity:\nFixed Cost = P13,000 - (P6.00 * 1,500 hrs) = P13,000 - P9,000 = P4,000.",
     "difficulty": "easy",
-    "topic": "Cost Behavior Analysis & Segregation (High-Low, Regression)",
-    "reference": "Management Advisory Services"
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing",
+    "reference": "High-Low Method (MS 1.2)"
   },
   {
     "id": "mas-002",
     "category": "problem",
-    "question": "Rizal Corporation manufactures and sells a single product. The selling price is P150 per unit, variable cost is P90 per unit, and total fixed costs are P600,000 per year. If the tax rate is 25%, how many units must Rizal Corporation sell to achieve an after-tax net income of P150,000?",
+    "question": "Rizal Corporation manufactures and sells a single product. The selling price is P150 per unit, variable cost is P90 per unit, and total fixed costs are P600,000 per year. If the tax rate is 25%, approximately how many units must Rizal Corporation sell to achieve an after-tax net income of P150,000?",
     "options": [
       "10,000 units",
       "12,500 units",
@@ -26,10 +26,10 @@
       "15,000 units"
     ],
     "answer": 2,
-    "explanation": "Step 1: Compute the required before-tax profit (Operating Income):\nBefore-tax Profit = Target After-tax Income / (1 - Tax Rate)\nBefore-tax Profit = P150,000 / (1 - 0.25) = P150,000 / 0.75 = P200,000.\n\nStep 2: Calculate target sales in units using the Breakeven/CVP formula:\nTarget Units = (Total Fixed Costs + Before-tax Target Profit) / Contribution Margin per unit\n- Contribution Margin per unit = Selling Price (P150) - Variable Cost (P90) = P60\nTarget Units = (P600,000 + P200,000) / P60 = P800,000 / P60 = 13,333.33 units (rounded to 13,333 units).",
+    "explanation": "Step 1: Compute the required before-tax profit (Operating Income):\nBefore-tax Profit = Target After-tax Income / (1 - Tax Rate)\nBefore-tax Profit = P150,000 / (1 - 0.25) = P150,000 / 0.75 = P200,000.\n\nStep 2: Calculate target sales in units using the CVP formula:\nTarget Units = (Total Fixed Costs + Before-tax Target Profit) / Contribution Margin per unit\n- Contribution Margin per unit = Selling Price (P150) - Variable Cost (P90) = P60\nTarget Units = (P600,000 + P200,000) / P60 = P800,000 / P60 = 13,333.33 units (approximately 13,333 units; note that selling 13,334 whole units is required to strictly earn at least P150,000 after tax).",
     "difficulty": "medium",
     "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven",
-    "reference": "Management Advisory Services"
+    "reference": "CVP Analysis (MS 1.2)"
   },
   {
     "id": "mas-003",
@@ -45,7 +45,7 @@
     "explanation": "Variance Calculations:\n\n1. **Labor Rate Variance** = Actual Hours * (Standard Rate - Actual Rate)\n- Actual Rate = P49,600 / 3,200 hours = P15.50/hour\n- Rate Variance = 3,200 * (P15.00 - P15.50) = P1,600 Unfavorable (Actual rate is higher than standard rate)\n\n2. **Labor Efficiency Variance** = Standard Rate * (Standard Hours Allowed - Actual Hours used)\n- Efficiency Variance = P15 * (3,000 - 3,200) = P3,000 Unfavorable (Actual hours used exceeded standard hours allowed).",
     "difficulty": "hard",
     "topic": "Standard Costing & Variance Analysis",
-    "reference": "Management Advisory Services"
+    "reference": "Labor Variances (MS 1.2)"
   },
   {
     "id": "mas-004",
@@ -60,8 +60,8 @@
     "answer": 0,
     "explanation": "1. **Net Present Value (NPV)**:\nNPV = PV of Cash Inflows - Initial Investment\nPV of Cash Inflows = P150,000 * 3.79079 = P568,618.50\nNPV = P568,618.50 - P500,000 = P68,618.50 (rounded to P68,619).\n\n2. **Payback Period**:\nPayback Period = Initial Investment / Annual Cash Inflow\nPayback Period = P500,000 / P150,000 = 3.33 years.",
     "difficulty": "medium",
-    "topic": "Capital Budgeting & Long-Term Investment Choices",
-    "reference": "Management Advisory Services"
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting (MS 2.4)"
   },
   {
     "id": "mas-005",
@@ -76,8 +76,8 @@
     "answer": 1,
     "explanation": "The main difference between the two costing methods lies in the treatment of Fixed Manufacturing Overhead (FMOH):\n- **Absorption Costing** treats FMOH as a product cost (included in inventory values).\n- **Variable Costing** treats FMOH as a period cost (expensed immediately).\n\nTherefore, when production is greater than sales (inventory increases), absorption costing defers a portion of FMOH in ending inventory, resulting in lower cost of goods sold and HIGHER net income compared to variable costing.",
     "difficulty": "medium",
-    "topic": "Cost Behavior Analysis & Segregation (High-Low, Regression)",
-    "reference": "Management Advisory Services"
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing",
+    "reference": "Absorption vs. Variable Costing (MS 1.2)"
   },
   {
     "id": "mas-006",
@@ -92,8 +92,8 @@
     "answer": 0,
     "explanation": "Calculations:\n\n1. **Return on Investment (ROI)** = Operating Income / Operating Assets\nROI = P300,000 / P2,000,000 = 15%.\n\n2. **Residual Income (RI)** = Operating Income - (Operating Assets * Minimum Required Rate of Return)\nRI = P300,000 - (P2,000,000 * 12%) = P300,000 - P240,000 = P60,000.",
     "difficulty": "easy",
-    "topic": "Responsibility Accounting, Decentralization & Transfer Pricing",
-    "reference": "Management Advisory Services"
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard",
+    "reference": "ROI & Residual Income (MS 1.3)"
   },
   {
     "id": "mas-007",
@@ -108,8 +108,8 @@
     "answer": 1,
     "explanation": "Relevant costing principles apply here (short-term decision making):\n- Relevant Revenue per unit = P15\n- Relevant Variable Cost per unit = P12 (base variable cost) + P1 (shipping cost) = P13\n- Incremental Margin per unit = P15 - P13 = P2\n\nTotal increase in Net Income = 5,000 units * P2 = P10,000 increase. (Fixed costs are irrelevant as they do not change).",
     "difficulty": "medium",
-    "topic": "Relevant Costing & Short-Term Non-Routine Decisions",
-    "reference": "Management Advisory Services"
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Relevant Costing (MS 1.4)"
   },
   {
     "id": "mas-008",
@@ -124,8 +124,8 @@
     "answer": 1,
     "explanation": "The Balanced Scorecard evaluates performance through four interrelated perspectives:\n1. **Financial Perspective** (How do we look to shareholders?)\n2. **Customer Perspective** (How do customers see us?)\n3. **Internal Business Processes** (What must we excel at?)\n4. **Learning and Growth** (How can we continue to improve and create value?)",
     "difficulty": "easy",
-    "topic": "Strategic Management (Balanced Scorecard, Just-In-Time)",
-    "reference": "Management Advisory Services"
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard",
+    "reference": "Balanced Scorecard (MS 1.3)"
   },
   {
     "id": "mas-009",
@@ -140,8 +140,8 @@
     "answer": 1,
     "explanation": "Calculations:\n- Current Ratio = Current Assets (CA) / Current Liabilities (CL) = 2.5 -> CA = 2.5 * P200,000 = P500,000\n- Quick Ratio = Quick Assets (QA) / CL = 1.5 -> QA = 1.5 * P200,000 = P300,000\n\nSince inventory is the only difference between current assets and quick assets:\nInventory = CA - QA = P500,000 - P300,000 = P200,000.",
     "difficulty": "easy",
-    "topic": "Financial Statement Analysis & Ratio Interpretation",
-    "reference": "Management Advisory Services"
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Liquidity Ratios (MS 2.2)"
   },
   {
     "id": "mas-010",
@@ -156,24 +156,24 @@
     "answer": 2,
     "explanation": "Activity-Based Costing (ABC) refines costing systems by identifying individual activities as cost objects. It accumulates costs in multiple activity cost pools and uses specific cost drivers (non-volume-based drivers like setups, inspections, or orders) to allocate overhead. This prevents product cross-subsidization and is highly useful in service and complex manufacturing systems.",
     "difficulty": "medium",
-    "topic": "Strategic Management (Balanced Scorecard, Just-In-Time)",
-    "reference": "Management Advisory Services"
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)",
+    "reference": "Activity-Based Costing (MS 1.2)"
   },
   {
     "id": "mas-011",
     "category": "theory",
-    "question": "A CPA firm provides management advisory services to one of its audit clients. Which of the following activities would MOST likely impair the firm's independence?",
+    "question": "Under the IMA Statement of Ethical Professional Practice, a management accountant who declines an expensive gift from a vendor that could appear to influence supplier selection is upholding the ethical standard of:",
     "options": [
-      "Recommending improvements to the client's internal controls",
-      "Analyzing alternative courses of action for management",
-      "Making the final decision on which system the client will implement",
-      "Preparing a feasibility study for management's review"
+      "Competence",
+      "Confidentiality",
+      "Integrity",
+      "Credibility"
     ],
     "answer": 2,
-    "explanation": "When performing MAS engagements, the practitioner serves as an ADVISOR. Management remains responsible for all decisions. Assuming management responsibilities, such as making final decisions, authorizing transactions, or implementing systems on management's behalf, creates self-review and management participation threats that impair independence.\n\nProviding analysis, recommendations, and feasibility studies is acceptable, as long as management makes the decision.",
+    "explanation": "The IMA Statement of Ethical Professional Practice sets four standards: Competence, Confidentiality, Integrity, and Credibility.\n\n- **Integrity** requires management accountants to mitigate actual conflicts of interest, avoid apparent conflicts of interest, and refrain from engaging in or supporting any activity (such as accepting gifts or favors that could bias judgment) that would prejudice their ability to carry out duties ethically or discredit the profession.\n- Competence relates to maintaining professional skills and performing duties per standards; Confidentiality protects non-public information; Credibility requires fair, objective communication and full disclosure.",
     "difficulty": "easy",
-    "topic": "Role and Scope of Management Advisory Services",
-    "reference": "Code of Ethics / MAS Practice Standards"
+    "topic": "Management Accounting: Objectives, Role & Ethics",
+    "reference": "IMA Statement of Ethical Professional Practice (MS 1.1)"
   },
   {
     "id": "mas-012",
@@ -220,7 +220,7 @@
     "answer": 2,
     "explanation": "Production budget:\nBudgeted sales: 10,000\nAdd: Desired ending finished goods: 2,000\nTotal units needed: 12,000\nLess: Beginning finished goods: (1,500)\nRequired production: 10,500 units",
     "difficulty": "easy",
-    "topic": "Master Budgeting & Operational Planning",
+    "topic": "Master & Flexible Budgeting",
     "reference": "Master Budgeting"
   },
   {
@@ -236,7 +236,7 @@
     "answer": 2,
     "explanation": "March collections:\n- From March sales: P600,000 x 60% = P360,000\n- From February sales: P500,000 x 30% = P150,000\n- From January sales: P400,000 x 8% = P32,000\nTotal = P542,000\n\nThe 2% uncollectible portion is never collected and is excluded from the cash budget.",
     "difficulty": "medium",
-    "topic": "Master Budgeting & Operational Planning",
+    "topic": "Master & Flexible Budgeting",
     "reference": "Cash Budgeting"
   },
   {
@@ -268,7 +268,7 @@
     "answer": 1,
     "explanation": "Residual income = Operating income - (Average operating assets x Minimum required return)\n= P600,000 - (P4,000,000 x 12%)\n= P600,000 - P480,000\n= P120,000\n\nFor reference, ROI = P600,000 / P4,000,000 = 15%.\n\nUnlike ROI, residual income encourages managers to accept any project earning more than the minimum rate, which reduces suboptimization.",
     "difficulty": "medium",
-    "topic": "Responsibility Accounting, Decentralization & Transfer Pricing",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard",
     "reference": "Performance Measurement"
   },
   {
@@ -284,7 +284,7 @@
     "answer": 1,
     "explanation": "Relevant cost to MAKE (avoidable costs only):\nDirect materials: P20\nDirect labor: P15\nVariable overhead: P10\nAvoidable fixed overhead (P12 - P8): P4\nTotal relevant cost per unit: P49\n\nCost to BUY: P52 per unit\n\nBuying costs P3 more per unit: P3 x 10,000 = P30,000 DECREASE in income.\n\nThe company should continue making the part. The P8 unavoidable allocated overhead is irrelevant.",
     "difficulty": "hard",
-    "topic": "Relevant Costing & Short-Term Non-Routine Decisions",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
     "reference": "Relevant Costing"
   },
   {
@@ -300,7 +300,7 @@
     "answer": 0,
     "explanation": "PV of cash inflows = P300,000 x 3.7908 = P1,137,240\nLess: Initial investment = P1,200,000\nNPV = P(62,760)\n\nSince NPV is negative, the project should be REJECTED because it earns less than the required 10% return.\n\nFor reference, the payback period = P1,200,000 / P300,000 = 4 years.",
     "difficulty": "medium",
-    "topic": "Capital Budgeting & Long-Term Investment Choices",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
     "reference": "Capital Budgeting"
   },
   {
@@ -316,40 +316,40 @@
     "answer": 0,
     "explanation": "Quick assets = Cash + Marketable securities + Receivables\n= Current assets - Inventory - Prepaid expenses\n= P1,500,000 - P400,000 - P50,000\n= P1,050,000\n\nQuick ratio = P1,050,000 / P600,000 = 1.75\n\nFor reference, the current ratio = P1,500,000 / P600,000 = 2.50.",
     "difficulty": "easy",
-    "topic": "Financial Statement Analysis & Ratio Interpretation",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
     "reference": "Financial Statement Analysis"
   },
   {
     "id": "mas-021",
     "category": "theory",
-    "question": "Management advisory services rendered by a CPA are primarily intended to:",
+    "question": "Within a typical corporate organizational structure, how are the positions of the controller and the treasurer classified?",
     "options": [
-      "Express an opinion on the fairness of the client's financial statements",
-      "Prepare and file the client's income tax returns",
-      "Detect and report fraud committed by the client's employees",
-      "Help the client improve the use of its capabilities and resources to achieve its objectives"
+      "Both are line positions with direct authority over production and sales operations",
+      "The controller is a line position, whereas the treasurer is a staff position",
+      "The treasurer is a line position, whereas the controller is a staff position",
+      "Both are staff positions that advise and support line managers in achieving organizational objectives"
     ],
     "answer": 3,
-    "explanation": "MAS (consulting) work is advisory. Its objective is to help management improve the use of the entity's capabilities and resources so it can reach its objectives.\n\n- Expressing an opinion on financial statements is an audit (assurance) service.\n- Fraud detection is not the primary purpose of MAS.\n- Tax return preparation is a tax service, not MAS.",
+    "explanation": "Organizational roles are divided into line and staff positions:\n- **Line positions** (e.g., production, operations, and sales managers) hold direct command over the organization's core revenue-generating activities.\n- **Staff positions** (e.g., the controller, treasurer, and internal auditors) provide specialized advice, financial data, and support services to line managers without exercising direct authority over core operations.\n\nBoth the controller and the treasurer are staff positions reporting typically to the Chief Financial Officer (CFO).",
     "difficulty": "easy",
-    "topic": "Role and Scope of Management Advisory Services",
-    "reference": "Nature of MAS"
+    "topic": "Management Accounting: Objectives, Role & Ethics",
+    "reference": "Management Accounting Roles: Line vs. Staff (MS 1.1)"
   },
   {
     "id": "mas-022",
     "category": "theory",
-    "question": "In the first phase of a typical MAS engagement, the practitioner conducts a preliminary survey of the client's problem and reaches an understanding with the client on the objectives, scope, approach, timing and fees of the engagement. This phase is called:",
+    "question": "Which statement BEST describes the relationship among financial accounting, management accounting, and cost accounting?",
     "options": [
-      "Engagement execution",
-      "Engagement reporting",
-      "Engagement negotiation",
-      "Post-engagement evaluation"
+      "Cost accounting serves only external financial reporting and has no role in management decisions",
+      "Cost accounting accumulates and analyzes cost data used by both financial accounting (inventory valuation and cost of goods sold) and management accounting (planning, control, and decision-making)",
+      "Management accounting is a subset of financial accounting and must strictly follow PFRS for all internal reports",
+      "Financial accounting and management accounting rely on completely unrelated underlying transaction records"
     ],
-    "answer": 2,
-    "explanation": "A MAS engagement generally moves through these phases:\n1. Engagement negotiation - preliminary survey, defining the problem, and agreeing on objectives, scope, approach, timing and fees (often documented in an engagement proposal or letter).\n2. Engagement execution - gathering and analysing data and developing recommendations.\n3. Engagement reporting - presenting findings and recommendations to the client.\n4. Post-engagement follow-up or evaluation.\n\nThe activities described happen before any fieldwork, so they belong to engagement negotiation.",
+    "answer": 1,
+    "explanation": "Cost accounting bridges financial accounting and management accounting:\n- For **financial accounting**, cost accounting supplies product cost measurements needed to value inventories on the statement of financial position and determine cost of goods sold on the income statement under PFRS.\n- For **management accounting**, cost accounting provides detailed cost behavior, budgeting, variance, and relevant cost information for internal planning, control, and decision-making.\n\nBoth branches draw from the same underlying accounting information system, though management accounting is not bound by PFRS.",
     "difficulty": "medium",
-    "topic": "Role and Scope of Management Advisory Services",
-    "reference": "MAS Engagement Process"
+    "topic": "Management Accounting: Objectives, Role & Ethics",
+    "reference": "Scope of Management & Cost Accounting (MS 1.1)"
   },
   {
     "id": "mas-023",
@@ -364,7 +364,7 @@
     "answer": 1,
     "explanation": "Management accounting serves INTERNAL users (managers). Its reports:\n- are not required to follow PFRS,\n- stress relevance, timeliness and future orientation (budgets, forecasts),\n- often report by segment, product or responsibility center.\n\nFinancial accounting serves external users, must follow PFRS, and focuses on historical, verifiable data.",
     "difficulty": "easy",
-    "topic": "Role and Scope of Management Advisory Services",
+    "topic": "Management Accounting: Objectives, Role & Ethics",
     "reference": "Management vs. Financial Accounting"
   },
   {
@@ -380,7 +380,7 @@
     "answer": 0,
     "explanation": "Finance functions are commonly split between two staff positions:\n- Controller (the chief management accountant): planning for control (budgets), reporting and interpreting results, evaluating performance, tax administration, government reporting and protecting assets through internal control.\n- Treasurer (custodian of funds): providing capital, investor relations, short-term financing, banking and custody of funds, credit and collections, investments and insurance.\n\nBoth are STAFF positions that support line managers, who carry out the organization's main operations. Preparing budgets and internal reports is the controller's role; the other three options are treasury functions.",
     "difficulty": "medium",
-    "topic": "Role and Scope of Management Advisory Services",
+    "topic": "Management Accounting: Objectives, Role & Ethics",
     "reference": "Management Accounting: role of the controller and treasurer"
   },
   {
@@ -396,7 +396,7 @@
     "answer": 3,
     "explanation": "Controlling means measuring actual performance, comparing it with plans or standards (such as budgets), and taking corrective action.\n\n- Planning sets goals and how to reach them (e.g., preparing the budget).\n- Organizing arranges people and resources.\n- Directing (leading) oversees day-to-day activities.",
     "difficulty": "easy",
-    "topic": "Role and Scope of Management Advisory Services",
+    "topic": "Management Accounting: Objectives, Role & Ethics",
     "reference": "Management Functions"
   },
   {
@@ -412,24 +412,24 @@
     "answer": 1,
     "explanation": "The four IMA standards are Competence, Confidentiality, Integrity and Credibility.\n\nCredibility requires the management accountant to:\n- communicate information fairly and objectively,\n- disclose all relevant information that could influence an intended user's understanding,\n- report delays or deficiencies in information, timeliness, processing or internal controls.\n\nConfidentiality covers keeping information private; Integrity covers avoiding conflicts of interest and discrediting acts; Competence covers keeping skills up to date and performing duties properly.",
     "difficulty": "medium",
-    "topic": "Role and Scope of Management Advisory Services",
+    "topic": "Management Accounting: Objectives, Role & Ethics",
     "reference": "IMA Statement of Ethical Professional Practice"
   },
   {
     "id": "mas-027",
     "category": "theory",
-    "question": "A practitioner gives a client informal, mostly verbal advice within a short time frame, based largely on the practitioner's existing knowledge of the client and the matter. Under the consulting services standards, this type of service is classified as a(n):",
+    "question": "A management accountant discovers that her immediate supervisor, the division controller, is deliberately understating accrued expenses to meet quarterly earnings targets. If the company has no formal whistleblowing policy addressing this situation, what is the MOST appropriate next step under the IMA Statement of Ethical Professional Practice?",
     "options": [
-      "Advisory service",
-      "Consultation",
-      "Implementation service",
-      "Transaction service"
+      "Report the understatement immediately to the press and external regulators",
+      "Escalate the issue to the next higher managerial level above the division controller (such as the CFO or audit committee)",
+      "Remain silent to comply with the ethical standard of Confidentiality",
+      "Record the improper adjustment and resign without notifying anyone in the company"
     ],
     "answer": 1,
-    "explanation": "Consulting services are commonly classified as:\n- Consultations - counsel given in a short time frame, often verbal, based mostly on the practitioner's existing knowledge (e.g., reviewing and commenting on a client's business plan).\n- Advisory services - developing findings, conclusions and recommendations after study (e.g., an operational review).\n- Implementation services - putting an action plan into effect (e.g., installing a system).\n- Transaction services - services relating to a specific client transaction (e.g., a merger or acquisition).\n\nShort, informal advice from existing knowledge is a consultation.",
+    "explanation": "Under the IMA Statement of Ethical Professional Practice (Resolving Ethical Issues):\n1. Follow the organization's established policies for resolving ethical conflicts.\n2. If those policies do not resolve the conflict, discuss the issue with the immediate supervisor—EXCEPT when the immediate supervisor appears to be involved. In that case, present the issue to the next higher managerial level (e.g., CFO, CEO, audit committee, or board of directors).\n3. Communicating confidential information to external parties (such as the media) is generally inappropriate unless legally prescribed.\n\nEscalating to the next higher level above the involved supervisor is the proper step.",
     "difficulty": "hard",
-    "topic": "Role and Scope of Management Advisory Services",
-    "reference": "Types of Consulting Services"
+    "topic": "Management Accounting: Objectives, Role & Ethics",
+    "reference": "IMA Ethical Conflict Resolution (MS 1.1)"
   },
   {
     "id": "mas-028",
@@ -444,7 +444,7 @@
     "answer": 3,
     "explanation": "Within the relevant range:\n- Total fixed cost stays the same, so fixed cost PER UNIT decreases as more units share it.\n- Variable cost per unit stays the same, so TOTAL variable cost rises in proportion to volume.\n\nOnly 'fixed cost per unit decreases' is correct.",
     "difficulty": "easy",
-    "topic": "Cost Behavior Analysis & Segregation (High-Low, Regression)",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing",
     "reference": "Cost Behavior"
   },
   {
@@ -460,7 +460,7 @@
     "answer": 3,
     "explanation": "In the cost equation Y = a + bX:\n- a (intercept) estimates fixed cost,\n- b (slope) estimates variable cost per unit of activity.\n\nR-squared (0 to 1) tells how much of the variation in cost (Y) is explained by the activity (X). An R-squared close to 1 means the activity base is a good cost driver. The average size of estimation errors is measured by the standard error of the estimate, not R-squared.",
     "difficulty": "medium",
-    "topic": "Cost Behavior Analysis & Segregation (High-Low, Regression)",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing",
     "reference": "Least-Squares Regression"
   },
   {
@@ -476,7 +476,7 @@
     "answer": 1,
     "explanation": "Step 1: Variable rate (b)\nb = [n(Sum XY) - (Sum X)(Sum Y)] / [n(Sum X squared) - (Sum X)^2]\nNumerator = 5(132,000,000) - 3,000(200,000) = 660,000,000 - 600,000,000 = 60,000,000\nDenominator = 5(2,000,000) - 3,000^2 = 10,000,000 - 9,000,000 = 1,000,000\nb = 60,000,000 / 1,000,000 = P60 per machine hour\n\nStep 2: Fixed cost (a)\na = (Sum Y - b x Sum X) / n = (P200,000 - P60 x 3,000) / 5 = P20,000 / 5 = P4,000\n\nStep 3: Estimate at 700 hours\nY = P4,000 + P60(700) = P4,000 + P42,000 = P46,000\n\nP42,000 omits fixed cost; P46,667 wrongly uses the average cost per hour (P200,000 / 3,000 x 700); P40,000 is just the average monthly cost.",
     "difficulty": "hard",
-    "topic": "Cost Behavior Analysis & Segregation (High-Low, Regression)",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing",
     "reference": "Least-Squares Regression"
   },
   {
@@ -492,7 +492,7 @@
     "answer": 1,
     "explanation": "Step 1: Fixed overhead per unit = P200,000 / 10,000 units produced = P20\n\nStep 2: Increase in inventory = 10,000 - 8,000 = 2,000 units\n\nStep 3: Fixed overhead deferred in ending inventory under absorption costing = 2,000 x P20 = P40,000\n\nStep 4: Since production exceeded sales, absorption costing income is higher:\nAbsorption net income = P150,000 + P40,000 = P190,000\n\nP110,000 subtracts the difference instead of adding it; P350,000 adds back all fixed overhead.",
     "difficulty": "medium",
-    "topic": "Cost Behavior Analysis & Segregation (High-Low, Regression)",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing",
     "reference": "Absorption vs. Variable Costing"
   },
   {
@@ -508,7 +508,7 @@
     "answer": 1,
     "explanation": "Under variable costing, product cost includes only VARIABLE MANUFACTURING costs:\nDirect materials: P30\nDirect labor: P20\nVariable manufacturing overhead: P10\nUnit product cost: P60\n\nVariable selling expense (P5) is a period cost, not a product cost.\nFixed overhead per unit (P400,000 / 20,000 = P20) is a product cost only under absorption costing (P60 + P20 = P80).",
     "difficulty": "easy",
-    "topic": "Cost Behavior Analysis & Segregation (High-Low, Regression)",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing",
     "reference": "Variable Costing"
   },
   {
@@ -524,7 +524,7 @@
     "answer": 0,
     "explanation": "The high and low points are chosen by ACTIVITY level, not by cost.\nHigh: April, 9,000 units, P94,000\nLow: March, 4,000 units, P70,000\n\nStep 1: Variable rate = (P94,000 - P70,000) / (9,000 - 4,000) = P24,000 / 5,000 = P4.80 per unit\n\nStep 2: Fixed cost = P94,000 - (P4.80 x 9,000) = P94,000 - P43,200 = P50,800\nCheck with low point: P70,000 - (P4.80 x 4,000) = P50,800\n\nStep 3: Cost at 8,000 units = P50,800 + (P4.80 x 8,000) = P50,800 + P38,400 = P89,200\n\nP87,500 results from wrongly using the highest and lowest COSTS (April and January). P38,400 is only the variable portion.",
     "difficulty": "hard",
-    "topic": "Cost Behavior Analysis & Segregation (High-Low, Regression)",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing",
     "reference": "High-Low Method"
   },
   {
@@ -684,7 +684,7 @@
     "answer": 0,
     "explanation": "The sales budget is prepared first because almost every other budget depends on expected sales:\n- the production budget uses budgeted unit sales,\n- materials, labor and overhead budgets depend on production,\n- the cash budget depends on expected collections from sales.\n\nThe budgeted financial statements are prepared last.",
     "difficulty": "easy",
-    "topic": "Master Budgeting & Operational Planning",
+    "topic": "Master & Flexible Budgeting",
     "reference": "Master Budget"
   },
   {
@@ -700,7 +700,7 @@
     "answer": 0,
     "explanation": "A flexible budget adjusts budgeted costs to the ACTUAL level of activity (or shows several levels within the relevant range). This allows a fair comparison of actual costs with what costs should have been at that activity level.\n\n- A continuous (rolling) budget adds a new period as one ends.\n- Zero-based budgeting justifies spending from zero.\n- A static budget is prepared for one level of activity only.",
     "difficulty": "medium",
-    "topic": "Master Budgeting & Operational Planning",
+    "topic": "Master & Flexible Budgeting",
     "reference": "Flexible Budgeting"
   },
   {
@@ -716,7 +716,7 @@
     "answer": 3,
     "explanation": "Zero-based budgeting (ZBB) starts every budget at zero. Each activity and expenditure must be justified as though it were new, which helps eliminate wasteful spending.\n\n- Incremental budgeting adjusts the prior period's budget up or down.\n- Continuous budgeting keeps a fixed horizon (e.g., 12 months) by adding a new period as one ends.\n- Participative budgeting involves the managers who will carry out the budget in preparing it.",
     "difficulty": "medium",
-    "topic": "Master Budgeting & Operational Planning",
+    "topic": "Master & Flexible Budgeting",
     "reference": "Budgeting Approaches"
   },
   {
@@ -732,7 +732,7 @@
     "answer": 3,
     "explanation": "Step 1: Materials needed for July production = 8,000 units x 3 kg = 24,000 kg\n\nStep 2: Desired ending inventory (July 31) = 20% x (9,000 x 3 kg) = 20% x 27,000 = 5,400 kg\n\nStep 3: Beginning inventory (July 1) = 20% x 24,000 kg = 4,800 kg\n\nStep 4: Purchases in kg\nNeeded for production: 24,000\nAdd desired ending inventory: 5,400\nTotal needed: 29,400\nLess beginning inventory: (4,800)\nPurchases: 24,600 kg\n\nStep 5: Cost of purchases = 24,600 x P12 = P295,200\n\nP288,000 ignores inventory changes; P352,800 forgets to subtract beginning inventory; P280,800 reverses beginning and ending inventory.",
     "difficulty": "medium",
-    "topic": "Master Budgeting & Operational Planning",
+    "topic": "Master & Flexible Budgeting",
     "reference": "Direct Materials Purchases Budget"
   },
   {
@@ -748,7 +748,7 @@
     "answer": 1,
     "explanation": "Step 1: Cash available\nBeginning cash: P50,000\nAdd collections: P420,000\nTotal available: P470,000\n\nStep 2: Cash disbursements\nPayment for March purchases (40% x P300,000): P120,000\nPayment for April purchases (60% x P350,000): P210,000\nCash operating expenses (P140,000 - P20,000 depreciation): P120,000\nEquipment: P60,000\nTotal disbursements: P510,000\n\nStep 3: Cash excess (deficiency) = P470,000 - P510,000 = P(40,000)\n\nStep 4: Borrowing needed = Deficiency + Minimum balance = P40,000 + P40,000 = P80,000 (already a multiple of P10,000)\n\nDepreciation is a non-cash expense and is excluded. P40,000 covers the deficiency but ignores the minimum balance; P100,000 wrongly includes depreciation or pays all April purchases in April.",
     "difficulty": "hard",
-    "topic": "Master Budgeting & Operational Planning",
+    "topic": "Master & Flexible Budgeting",
     "reference": "Cash Budget"
   },
   {
@@ -764,7 +764,7 @@
     "answer": 3,
     "explanation": "Step 1: Direct labor hours needed = 12,000 units x 1.5 hours = 18,000 hours\n\nStep 2: Budgeted direct labor cost = 18,000 hours x P80 = P1,440,000\n\nP960,000 = 12,000 x P80 (forgets the 1.5 hours per unit).",
     "difficulty": "easy",
-    "topic": "Master Budgeting & Operational Planning",
+    "topic": "Master & Flexible Budgeting",
     "reference": "Direct Labor Budget"
   },
   {
@@ -780,7 +780,7 @@
     "answer": 3,
     "explanation": "Step 1: EOQ = square root of (2 x Annual demand x Cost per order / Carrying cost per unit)\n= square root of (2 x 36,000 x P250 / P8)\n= square root of 2,250,000\n= 1,500 units\n\nStep 2: Annual ordering cost = (36,000 / 1,500) x P250 = 24 orders x P250 = P6,000\n\nStep 3: Annual carrying cost = (1,500 / 2) x P8 = 750 x P8 = P6,000\n\nStep 4: Total = P6,000 + P6,000 = P12,000\n\nAt the EOQ, ordering cost equals carrying cost. P6,000 counts only one of the two costs; 750 units is the average inventory, not the order size.",
     "difficulty": "medium",
-    "topic": "Master Budgeting & Operational Planning",
+    "topic": "Working Capital Management & Short-Term Financing",
     "reference": "Inventory Management (EOQ)"
   },
   {
@@ -796,7 +796,7 @@
     "answer": 2,
     "explanation": "Step 1: Maximum usage during lead time = 260 units x 8 days = 2,080 units\n\nStep 2: Normal usage during lead time = 200 units x 6 days = 1,200 units\n\nStep 3: Safety stock = 2,080 - 1,200 = 880 units\n\nStep 4: Reorder point = Normal lead-time usage + Safety stock = 1,200 + 880 = 2,080 units\n\n360 / 1,560 ignores the longer lead time; 400 / 1,600 ignores the higher daily usage; 2,960 adds the safety stock twice.",
     "difficulty": "hard",
-    "topic": "Master Budgeting & Operational Planning",
+    "topic": "Working Capital Management & Short-Term Financing",
     "reference": "Inventory Management (Safety Stock)"
   },
   {
@@ -956,7 +956,7 @@
     "answer": 2,
     "explanation": "Types of responsibility centers:\n- Cost center: responsible for costs only.\n- Revenue center: responsible for revenues only.\n- Profit center: responsible for revenues and costs (profit).\n- Investment center: responsible for revenues, costs AND invested capital; evaluated using ROI, residual income or EVA.",
     "difficulty": "easy",
-    "topic": "Responsibility Accounting, Decentralization & Transfer Pricing",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard",
     "reference": "Responsibility Centers"
   },
   {
@@ -972,7 +972,7 @@
     "answer": 2,
     "explanation": "General rule: Minimum transfer price = Variable (outlay) cost per unit + Opportunity cost per unit.\n\nWith idle capacity, no outside sales are lost, so the opportunity cost is zero. The minimum price the selling division should accept is its variable cost per unit; any price above that adds to its contribution margin.\n\nWhen the seller is at full capacity, the opportunity cost is the contribution margin lost on outside sales, which usually pushes the minimum price up to market price less any savings.",
     "difficulty": "medium",
-    "topic": "Responsibility Accounting, Decentralization & Transfer Pricing",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard",
     "reference": "Transfer Pricing"
   },
   {
@@ -988,7 +988,7 @@
     "answer": 2,
     "explanation": "A manager should be evaluated only on items he or she can control:\n- Controllable margin (contribution margin less controllable fixed costs) evaluates the MANAGER.\n- Segment margin (after all traceable fixed costs, including those the manager cannot control, such as depreciation on facilities decided by top management) evaluates the SEGMENT as an investment.\n- Allocated common costs should not be used for either, because they would remain even if the segment were dropped.",
     "difficulty": "hard",
-    "topic": "Responsibility Accounting, Decentralization & Transfer Pricing",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard",
     "reference": "Segment Reporting"
   },
   {
@@ -1004,7 +1004,7 @@
     "answer": 3,
     "explanation": "Minimum transfer price = Variable cost on the internal sale + Opportunity cost\n\nStep 1: Variable cost on internal sale = P65 (the P5 selling cost is avoided)\n\nStep 2: Opportunity cost (full capacity, so an outside sale is lost) = Contribution margin on outside sale\n= P120 - P70 = P50\n\nStep 3: Minimum transfer price = P65 + P50 = P115\n\nAlternatively: Market price P120 - Avoidable selling cost P5 = P115.",
     "difficulty": "medium",
-    "topic": "Responsibility Accounting, Decentralization & Transfer Pricing",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard",
     "reference": "Transfer Pricing"
   },
   {
@@ -1020,7 +1020,7 @@
     "answer": 1,
     "explanation": "Step 1: Current position\nROI = P800,000 / P4,000,000 = 20%\nRI = P800,000 - (12% x P4,000,000) = P800,000 - P480,000 = P320,000\n\nStep 2: With the project\nOperating income = P800,000 + P150,000 = P950,000\nOperating assets = P4,000,000 + P1,000,000 = P5,000,000\nROI = P950,000 / P5,000,000 = 19%\nRI = P950,000 - (12% x P5,000,000) = P950,000 - P600,000 = P350,000\n\nStep 3: Effect: ROI falls from 20% to 19%, but RI rises by P30,000.\n\nThe project earns 15%, above the 12% minimum, so it benefits the company. A manager judged on ROI may reject it (suboptimisation); residual income encourages acceptance.",
     "difficulty": "hard",
-    "topic": "Responsibility Accounting, Decentralization & Transfer Pricing",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard",
     "reference": "ROI vs. Residual Income"
   },
   {
@@ -1036,13 +1036,13 @@
     "answer": 1,
     "explanation": "Step 1: Profit margin = Operating income / Sales = P400,000 / P5,000,000 = 8%\n\nStep 2: Asset turnover = Sales / Average operating assets = P5,000,000 / P2,000,000 = 2.5 times\n\nStep 3: ROI = Margin x Turnover = 8% x 2.5 = 20%\nCheck: P400,000 / P2,000,000 = 20%\n\nTurnover of 0.4 inverts the formula (assets / sales).",
     "difficulty": "easy",
-    "topic": "Responsibility Accounting, Decentralization & Transfer Pricing",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard",
     "reference": "Return on Investment (DuPont)"
   },
   {
     "id": "mas-066",
     "category": "problem",
-    "question": "Palawan Division has operating income before tax of P1,000,000, total assets of P6,000,000 and current liabilities of P1,000,000. The income tax rate is 30% and the company's weighted average cost of capital is 10%. What is the division's economic value added (EVA)?",
+    "question": "Palawan Division has operating income before tax of P1,000,000, total assets of P6,000,000 and non-interest-bearing current liabilities of P1,000,000. The income tax rate is 30% and the company's weighted average cost of capital is 10%. What is the division's economic value added (EVA)?",
     "options": [
       "P200,000",
       "P400,000",
@@ -1050,9 +1050,9 @@
       "P100,000"
     ],
     "answer": 0,
-    "explanation": "Step 1: Net operating profit after tax (NOPAT) = P1,000,000 x (1 - 0.30) = P700,000\n\nStep 2: Invested capital = Total assets - Current liabilities = P6,000,000 - P1,000,000 = P5,000,000\n\nStep 3: Capital charge = P5,000,000 x 10% = P500,000\n\nStep 4: EVA = NOPAT - Capital charge = P700,000 - P500,000 = P200,000\n\nP100,000 uses total assets as invested capital; P500,000 uses pre-tax income; P400,000 makes both errors.",
+    "explanation": "Step 1: Net operating profit after tax (NOPAT) = P1,000,000 x (1 - 0.30) = P700,000\n\nStep 2: Invested capital = Total assets - Non-interest-bearing current liabilities = P6,000,000 - P1,000,000 = P5,000,000\n\nStep 3: Capital charge = P5,000,000 x 10% = P500,000\n\nStep 4: EVA = NOPAT - Capital charge = P700,000 - P500,000 = P200,000\n\nP100,000 uses total assets as invested capital; P500,000 uses pre-tax income; P400,000 makes both errors.",
     "difficulty": "medium",
-    "topic": "Responsibility Accounting, Decentralization & Transfer Pricing",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard",
     "reference": "Economic Value Added"
   },
   {
@@ -1068,7 +1068,7 @@
     "answer": 2,
     "explanation": "The book value of old equipment is a SUNK cost: it comes from a past purchase and no decision now can change it. Sunk costs are always irrelevant.\n\nRelevant items in a replacement decision are future costs and revenues that differ between alternatives, such as the cost of the new machine, the disposal value of the old machine, and differences in operating costs. (When income taxes are considered, the tax effect of a loss or gain on disposal can be relevant, but the book value itself is still sunk.)",
     "difficulty": "easy",
-    "topic": "Relevant Costing & Short-Term Non-Routine Decisions",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
     "reference": "Relevant Costing"
   },
   {
@@ -1084,7 +1084,7 @@
     "answer": 0,
     "explanation": "When one resource limits output, profit is maximised by ranking products by CONTRIBUTION MARGIN PER UNIT OF THE CONSTRAINED RESOURCE (e.g., CM per machine hour), then producing in that order until the resource is used up or demand is met.\n\nA product with a high CM per unit may use so much of the scarce resource that it earns less per hour than another product.",
     "difficulty": "medium",
-    "topic": "Relevant Costing & Short-Term Non-Routine Decisions",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
     "reference": "Constrained Resources"
   },
   {
@@ -1100,7 +1100,7 @@
     "answer": 3,
     "explanation": "Joint costs are incurred before the split-off point and are the same whatever is decided afterwards, so they are irrelevant (sunk) to the sell-or-process-further decision.\n\nDecision rule: Process further if Incremental revenue (sales value after processing - sales value at split-off) is greater than the separable costs of further processing.",
     "difficulty": "medium",
-    "topic": "Relevant Costing & Short-Term Non-Routine Decisions",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
     "reference": "Sell or Process Further"
   },
   {
@@ -1116,7 +1116,7 @@
     "answer": 0,
     "explanation": "Step 1: CM per machine hour\nX: P60 / 3 = P20 per hour\nY: P40 / 1.5 = P26.67 per hour\nY has priority.\n\nStep 2: Produce Y up to demand\n3,000 units x 1.5 hours = 4,500 hours\nRemaining hours = 9,000 - 4,500 = 4,500\n\nStep 3: Use remaining hours on X\n4,500 / 3 = 1,500 units (within demand of 2,000)\n\nStep 4: Total CM\nY: 3,000 x P40 = P120,000\nX: 1,500 x P60 = P90,000\nTotal = P210,000\n\nP200,000 results from giving priority to X because of its higher CM per unit. P240,000 and P180,000 ignore the demand limits.",
     "difficulty": "hard",
-    "topic": "Relevant Costing & Short-Term Non-Routine Decisions",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
     "reference": "Scarce Resource Product Mix"
   },
   {
@@ -1132,7 +1132,7 @@
     "answer": 3,
     "explanation": "Step 1: Contribution margin lost = P500,000 - P300,000 = P200,000\n\nStep 2: Fixed costs avoided = P120,000\n\nStep 3: Net effect = P120,000 - P200,000 = P(80,000)\nOperating income DECREASES by P80,000.\n\nThe P130,000 of allocated common costs will continue and simply be charged to other lines. The line should be kept because its segment margin (P200,000 - P120,000 = P80,000) is positive.",
     "difficulty": "medium",
-    "topic": "Relevant Costing & Short-Term Non-Routine Decisions",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
     "reference": "Dropping a Product Line"
   },
   {
@@ -1148,7 +1148,7 @@
     "answer": 2,
     "explanation": "Step 1: Relevant cost to MAKE per unit\nDirect materials: P12\nDirect labor: P8\nVariable overhead: P5\nAvoidable fixed overhead (40% x P10): P4\nTotal: P29\n\nStep 2: Total relevant cost to make\n20,000 x P29 = P580,000\nAdd rent income given up (opportunity cost): P50,000\nTotal: P630,000\n\nStep 3: Total cost to BUY = 20,000 x P31 = P620,000\n\nStep 4: Buying saves P630,000 - P620,000 = P10,000.\n\n'Make by P40,000' ignores the rental opportunity; P80,000 and P130,000 wrongly include the unavoidable fixed overhead.",
     "difficulty": "hard",
-    "topic": "Relevant Costing & Short-Term Non-Routine Decisions",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
     "reference": "Make or Buy"
   },
   {
@@ -1164,7 +1164,7 @@
     "answer": 0,
     "explanation": "Step 1: Incremental revenue per unit = P45 - P30 = P15\n\nStep 2: Incremental (separable) cost per unit = P12\n\nStep 3: Incremental profit per unit = P15 - P12 = P3\n\nStep 4: Total = 5,000 x P3 = P15,000 increase, so process further.\n\nThe P10 joint cost is irrelevant because it is incurred whichever option is chosen. Including it gives the wrong P35,000 answer. P75,000 counts only the incremental revenue.",
     "difficulty": "easy",
-    "topic": "Relevant Costing & Short-Term Non-Routine Decisions",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
     "reference": "Sell or Process Further"
   },
   {
@@ -1180,7 +1180,7 @@
     "answer": 1,
     "explanation": "Step 1: Contribution margin from the special order = 8,000 x (P62 - P50) = P96,000\n\nStep 2: Less contribution margin lost on regular sales\nUnits given up = (45,000 + 8,000) - 50,000 = 3,000\nLost CM = 3,000 x (P80 - P50) = P(90,000)\n\nStep 3: Less special setup cost = P(10,000)\n\nStep 4: Net effect = P96,000 - P90,000 - P10,000 = P(4,000)\nOperating income DECREASES by P4,000, so the order should be rejected.\n\nP6,000 ignores the setup cost; P86,000 ignores the lost regular sales.",
     "difficulty": "hard",
-    "topic": "Relevant Costing & Short-Term Non-Routine Decisions",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
     "reference": "Special Order (Full Capacity)"
   },
   {
@@ -1196,7 +1196,7 @@
     "answer": 3,
     "explanation": "Step 1: Desired profit = 15% x P2,000,000 = P300,000\n\nStep 2: Markup on absorption cost\n= (Desired profit + Selling and administrative expenses) / (Units x Absorption cost per unit)\n= (P300,000 + P400,000) / (50,000 x P60)\n= P700,000 / P3,000,000 = 23.33%\n\nStep 3: Selling price = P60 x 1.2333 = P74\nCheck: P60 + (P700,000 / 50,000 = P14) = P74\n\nP66 omits selling and administrative expenses; P68 omits the desired profit; P69 wrongly applies the 15% return to unit cost.",
     "difficulty": "medium",
-    "topic": "Relevant Costing & Short-Term Non-Routine Decisions",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
     "reference": "Pricing Decisions"
   },
   {
@@ -1212,7 +1212,7 @@
     "answer": 0,
     "explanation": "Reinvestment assumptions:\n- NPV assumes cash inflows are reinvested at the cost of capital (required rate of return).\n- IRR assumes cash inflows are reinvested at the project's own IRR, which may be unrealistically high.\n\nNPV also measures the peso increase in shareholder wealth directly, so it is preferred when rankings conflict. Both methods consider the time value of money.",
     "difficulty": "medium",
-    "topic": "Capital Budgeting & Long-Term Investment Choices",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
     "reference": "Capital Budgeting Methods"
   },
   {
@@ -1228,7 +1228,7 @@
     "answer": 2,
     "explanation": "Payback period = time needed to recover the initial investment from cash inflows.\n\nWeaknesses:\n- It ignores cash flows received after the payback period (so it ignores total profitability).\n- The basic method ignores the time value of money.\n\nIt is easy to compute, uses cash flows (not accounting income), and does not need a discount rate. It is useful as a rough measure of liquidity and risk.",
     "difficulty": "easy",
-    "topic": "Capital Budgeting & Long-Term Investment Choices",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
     "reference": "Payback Period"
   },
   {
@@ -1244,7 +1244,7 @@
     "answer": 3,
     "explanation": "Interest expense reduces taxable income, so the true cost of debt to the company is lower:\nAfter-tax cost of debt = Pre-tax cost x (1 - Tax rate)\n\nPreferred dividends are distributions of after-tax profit and are not deductible, so there is no tax saving to adjust for:\nCost of preferred stock = Preferred dividend / Net issue price",
     "difficulty": "medium",
-    "topic": "Capital Budgeting & Long-Term Investment Choices",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
     "reference": "Cost of Capital"
   },
   {
@@ -1260,7 +1260,7 @@
     "answer": 3,
     "explanation": "After-tax cost of debt = Pre-tax cost x (1 - Tax rate)\n= 10% x (1 - 0.30)\n= 7.0%\n\n3.0% is only the tax saving (10% x 30%); 13.0% adds the tax instead of deducting the tax saving.",
     "difficulty": "easy",
-    "topic": "Capital Budgeting & Long-Term Investment Choices",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
     "reference": "Cost of Debt"
   },
   {
@@ -1276,7 +1276,7 @@
     "answer": 1,
     "explanation": "Step 1: After-tax cost of debt = 10% x (1 - 0.30) = 7%\n\nStep 2: Weighted costs\nDebt: 40% x 7% = 2.80%\nPreferred stock: 10% x 11% = 1.10%\nCommon equity: 50% x 15% = 7.50%\nWACC = 11.40%\n\n12.6% uses the pre-tax cost of debt; 11.07% wrongly applies the tax adjustment to preferred stock as well; 11.0% is a simple, unweighted average.",
     "difficulty": "medium",
-    "topic": "Capital Budgeting & Long-Term Investment Choices",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
     "reference": "Weighted Average Cost of Capital"
   },
   {
@@ -1292,7 +1292,7 @@
     "answer": 0,
     "explanation": "Step 1: Next year's dividend (D1) = P4.00 x 1.05 = P4.20\n\nStep 2: Cost of equity = D1 / Price + g\n= P4.20 / P70 + 5%\n= 6.00% + 5.00%\n= 11.00%\n\n10.71% wrongly uses the dividend just paid (P4.00 / P70 + 5%); 6.00% omits the growth rate.",
     "difficulty": "medium",
-    "topic": "Capital Budgeting & Long-Term Investment Choices",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
     "reference": "Cost of Equity (Dividend Growth Model)"
   },
   {
@@ -1308,7 +1308,7 @@
     "answer": 3,
     "explanation": "Step 1: Annual depreciation = P1,000,000 / 5 = P200,000\n\nStep 2: Annual after-tax cash flow\nAfter-tax cash operating income = P350,000 x (1 - 0.30) = P245,000\nDepreciation tax shield = P200,000 x 30% = P60,000\nAnnual after-tax cash flow = P305,000\n\nStep 3: Present value of inflows\nAnnual cash flows: P305,000 x 3.6048 = P1,099,464\nRecovery of working capital: P100,000 x 0.5674 = P56,740\nTotal PV of inflows = P1,156,204\n\nStep 4: Initial investment = Machine P1,000,000 + Working capital P100,000 = P1,100,000\n\nStep 5: NPV = P1,156,204 - P1,100,000 = P56,204\n\nP99,464 ignores working capital entirely; P(536) includes the working capital outflow but forgets its recovery; P(160,084) ignores the depreciation tax shield.",
     "difficulty": "hard",
-    "topic": "Capital Budgeting & Long-Term Investment Choices",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
     "reference": "Net Present Value with Taxes"
   },
   {
@@ -1324,7 +1324,7 @@
     "answer": 2,
     "explanation": "For even cash flows, IRR is the rate whose annuity factor equals:\nInvestment / Annual cash inflow = P1,081,440 / P300,000 = 3.6048\n\nThe 5-period annuity factor of 3.6048 corresponds to 12%, so IRR = 12%.\n\nCheck: P300,000 x 3.6048 = P1,081,440, giving NPV of zero at 12%.",
     "difficulty": "easy",
-    "topic": "Capital Budgeting & Long-Term Investment Choices",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
     "reference": "Internal Rate of Return"
   },
   {
@@ -1340,7 +1340,7 @@
     "answer": 0,
     "explanation": "Step 1: Annual depreciation = (P600,000 - P60,000) / 6 = P90,000\n\nStep 2: Annual net income = Cash inflow - Depreciation = P150,000 - P90,000 = P60,000\n\nStep 3: Average investment = (Initial cost + Salvage value) / 2 = (P600,000 + P60,000) / 2 = P330,000\n\nStep 4: ARR = P60,000 / P330,000 = 18.18%\n\n10.00% uses the initial investment (P60,000 / P600,000); 25.00% uses cash flow instead of income (P150,000 / P600,000); 20.00% ignores salvage value in the average investment (P60,000 / P300,000).",
     "difficulty": "hard",
-    "topic": "Capital Budgeting & Long-Term Investment Choices",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
     "reference": "Accounting Rate of Return"
   },
   {
@@ -1356,7 +1356,7 @@
     "answer": 0,
     "explanation": "Times interest earned = Earnings before interest and taxes / Interest expense\n\nIt shows how many times operating earnings cover interest charges. It is a solvency (debt-paying ability) measure, used together with the debt ratio and debt-to-equity ratio.\n\nLiquidity is measured by the current and quick ratios; efficiency by turnover ratios.",
     "difficulty": "easy",
-    "topic": "Financial Statement Analysis & Ratio Interpretation",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
     "reference": "Solvency Ratios"
   },
   {
@@ -1372,7 +1372,7 @@
     "answer": 2,
     "explanation": "Example: Current assets P200,000; current liabilities P100,000 (ratio 2:1; working capital P100,000).\nPay P50,000 of payables:\nCurrent assets = P150,000; current liabilities = P50,000\nCurrent ratio = 3:1 (increases)\nWorking capital = P100,000 (unchanged)\n\nRule: When the current ratio is above 1, an equal decrease in current assets and current liabilities increases the ratio; working capital is unchanged because both sides drop by the same amount.",
     "difficulty": "medium",
-    "topic": "Financial Statement Analysis & Ratio Interpretation",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
     "reference": "Effect of Transactions on Ratios"
   },
   {
@@ -1388,7 +1388,7 @@
     "answer": 2,
     "explanation": "Working capital financing policies:\n- Maturity matching (hedging): temporary (seasonal) current assets financed with short-term debt; permanent current assets and fixed assets financed with long-term sources.\n- Aggressive: some permanent assets are also financed with short-term debt. This lowers financing cost but increases refinancing and liquidity risk.\n- Conservative: long-term sources finance permanent assets and part of the seasonal needs, which is safer but more costly.",
     "difficulty": "medium",
-    "topic": "Financial Statement Analysis & Ratio Interpretation",
+    "topic": "Working Capital Management & Short-Term Financing",
     "reference": "Working Capital Financing Policy"
   },
   {
@@ -1404,7 +1404,7 @@
     "answer": 0,
     "explanation": "Step 1: Days sales in receivables = P1,250,000 / (P9,125,000 / 365) = P1,250,000 / P25,000 = 50 days\n\nStep 2: Days in inventory = P1,000,000 / (P7,300,000 / 365) = P1,000,000 / P20,000 = 50 days\n\nStep 3: Days payables outstanding = P600,000 / (P7,300,000 / 365) = P600,000 / P20,000 = 30 days\n\nStep 4: Operating cycle = 50 + 50 = 100 days\nCash conversion cycle = Operating cycle - Payables period = 100 - 30 = 70 days\n\n100 days is the operating cycle; 130 days adds the payables period instead of subtracting it.",
     "difficulty": "medium",
-    "topic": "Financial Statement Analysis & Ratio Interpretation",
+    "topic": "Working Capital Management & Short-Term Financing",
     "reference": "Cash Conversion Cycle"
   },
   {
@@ -1420,7 +1420,7 @@
     "answer": 2,
     "explanation": "Approximate annual cost of forgoing the discount\n= [Discount % / (100% - Discount %)] x [360 / (Credit period - Discount period)]\n\nStep 1: Cost for the extra 20 days = 2 / 98 = 2.0408%\n\nStep 2: Number of 20-day periods in a year = 360 / (30 - 10) = 18\n\nStep 3: Annual cost = 2.0408% x 18 = 36.73%\n\n36.00% uses 2% instead of 2/98 (the discount should be compared with the net amount actually owed); 24.49% divides by the full 30-day credit period instead of the 20 extra days; 2.04% is the cost for one 20-day period only.",
     "difficulty": "hard",
-    "topic": "Financial Statement Analysis & Ratio Interpretation",
+    "topic": "Working Capital Management & Short-Term Financing",
     "reference": "Cost of Trade Credit"
   },
   {
@@ -1436,7 +1436,7 @@
     "answer": 0,
     "explanation": "Step 1: Degree of operating leverage (DOL) = CM / EBIT = P6,000,000 / P2,000,000 = 3.0\n\nStep 2: Degree of financial leverage (DFL) = EBIT / (EBIT - Interest) = P2,000,000 / P1,500,000 = 1.333\n\nStep 3: Degree of total (combined) leverage (DTL) = DOL x DFL = 3.0 x 1.333 = 4.0\n(Also: CM / (EBIT - Interest) = P6,000,000 / P1,500,000 = 4.0)\n\nStep 4: % change in EPS = DTL x % change in sales = 4.0 x 10% = 40%\n\n30% applies only operating leverage; 13.33% applies only financial leverage; 43.33% adds the degrees instead of multiplying them.",
     "difficulty": "hard",
-    "topic": "Financial Statement Analysis & Ratio Interpretation",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
     "reference": "Operating, Financial and Total Leverage"
   },
   {
@@ -1452,7 +1452,7 @@
     "answer": 2,
     "explanation": "Step 1: Cost of goods sold = P6,000,000 x (1 - 0.40) = P3,600,000\n\nStep 2: Average inventory = (P500,000 + P700,000) / 2 = P600,000\n\nStep 3: Inventory turnover = P3,600,000 / P600,000 = 6.0 times\n\nStep 4: Days in inventory = 360 / 6.0 = 60 days\n\n10.0 times wrongly uses sales instead of cost of goods sold; 5.14 and 7.2 times use only ending or only beginning inventory.",
     "difficulty": "easy",
-    "topic": "Financial Statement Analysis & Ratio Interpretation",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
     "reference": "Inventory Turnover"
   },
   {
@@ -1468,7 +1468,7 @@
     "answer": 2,
     "explanation": "Step 1: Return on assets = Net profit margin x Asset turnover = 5% x 2.0 = 10%\n\nStep 2: Equity = 100% - 60% = 40% of total assets\nEquity multiplier = Total assets / Equity = 1 / 0.40 = 2.5\n\nStep 3: Return on equity = ROA x Equity multiplier = 10% x 2.5 = 25%\n\n10% is ROA only; 16.67% wrongly uses 1 / 0.60 as the equity multiplier; 6% multiplies ROA by the debt ratio.",
     "difficulty": "hard",
-    "topic": "Financial Statement Analysis & Ratio Interpretation",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
     "reference": "DuPont Analysis (Return on Equity)"
   },
   {
@@ -1484,7 +1484,7 @@
     "answer": 1,
     "explanation": "JIT is a demand-pull system: each stage produces only what the next stage (and ultimately the customer) needs, when it is needed.\n\nFeatures of JIT:\n- minimal inventories (inventory is viewed as waste that hides problems),\n- small batches and reduced setup times,\n- few, reliable suppliers with frequent deliveries,\n- emphasis on quality, since there is no buffer stock to cover defects.",
     "difficulty": "easy",
-    "topic": "Strategic Management (Balanced Scorecard, Just-In-Time)",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)",
     "reference": "Just-In-Time"
   },
   {
@@ -1500,7 +1500,7 @@
     "answer": 3,
     "explanation": "Typical balanced scorecard measures:\n- Financial: ROI, residual income, EVA, sales growth.\n- Customer: customer satisfaction, retention rate, market share.\n- Internal business process: manufacturing cycle efficiency, defect rate, throughput time, on-time delivery.\n- Learning and growth: employee training hours, employee satisfaction and turnover, information system availability.\n\nManufacturing cycle efficiency measures how well internal processes work.",
     "difficulty": "medium",
-    "topic": "Strategic Management (Balanced Scorecard, Just-In-Time)",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard",
     "reference": "Balanced Scorecard"
   },
   {
@@ -1516,7 +1516,7 @@
     "answer": 0,
     "explanation": "Cost of quality categories:\n- Prevention costs: incurred to stop defects from happening (quality training, supplier certification, quality engineering, preventive maintenance).\n- Appraisal costs: incurred to detect defects (inspection and testing of materials and products).\n- Internal failure costs: defects found before delivery (scrap, rework, downtime).\n- External failure costs: defects found after delivery (warranty repairs, returns, lost sales).",
     "difficulty": "easy",
-    "topic": "Strategic Management (Balanced Scorecard, Just-In-Time)",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)",
     "reference": "Cost of Quality"
   },
   {
@@ -1532,7 +1532,7 @@
     "answer": 1,
     "explanation": "The theory of constraints treats only direct materials as truly variable in the short run. Therefore:\nThroughput contribution = Sales revenue - Direct materials cost\n\nDirect labor and overhead are treated as operating costs that do not change in the short run. Managers aim to increase throughput contribution by relieving the bottleneck (constraint), while controlling investment (inventory) and operating costs.",
     "difficulty": "hard",
-    "topic": "Strategic Management (Balanced Scorecard, Just-In-Time)",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)",
     "reference": "Theory of Constraints"
   },
   {
@@ -1548,7 +1548,7 @@
     "answer": 1,
     "explanation": "Target costing is market-driven:\nTarget cost = Target (market) selling price - Desired profit\n\nThe company then designs the product and processes so that the cost does not exceed the target cost. It is applied mainly at the design and development stage, where most of a product's costs are committed. This is the reverse of cost-plus pricing, which starts with cost and adds a markup.",
     "difficulty": "medium",
-    "topic": "Strategic Management (Balanced Scorecard, Just-In-Time)",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)",
     "reference": "Target Costing"
   },
   {
@@ -1564,7 +1564,7 @@
     "answer": 0,
     "explanation": "- Target costing focuses on the design and development stage: the product is designed so its cost meets the allowable (target) cost derived from the market price.\n- Kaizen costing focuses on the manufacturing (production) stage: it seeks continuous, incremental improvements and cost reductions in existing products and processes, often driven by workers' suggestions.\n\nBoth are used in manufacturing and service settings, and neither is a cost-plus pricing method.",
     "difficulty": "hard",
-    "topic": "Strategic Management (Balanced Scorecard, Just-In-Time)",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)",
     "reference": "Kaizen Costing"
   },
   {
@@ -1580,7 +1580,7 @@
     "answer": 0,
     "explanation": "Step 1: Throughput (manufacturing cycle) time = Process + Inspection + Move + Queue\n= 2.0 + 0.5 + 1.0 + 4.5 = 8.0 days\n\nStep 2: MCE = Value-added time / Throughput time\nOnly processing time adds value.\nMCE = 2.0 / 8.0 = 25%\n\nThis means 75% of the time is non-value-added. 57.14% wrongly leaves out queue time (2.0 / 3.5); 33.33% divides value-added time by non-value-added time only (2.0 / 6.0).",
     "difficulty": "medium",
-    "topic": "Strategic Management (Balanced Scorecard, Just-In-Time)",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)",
     "reference": "Manufacturing Cycle Efficiency"
   },
   {
@@ -1596,7 +1596,583 @@
     "answer": 3,
     "explanation": "Step 1: Target cost per unit = Selling price - Desired profit\n= P1,500 - (20% x P1,500) = P1,500 - P300 = P1,200\n\nStep 2: Required cost reduction per unit = Current cost - Target cost = P1,350 - P1,200 = P150\n\nStep 3: Total required cost reduction = P150 x 10,000 units = P1,500,000\n\nP1,000,000 wrongly treats the 20% as a markup on cost (target cost P1,500 / 1.20 = P1,250); P3,000,000 is the total desired profit; P150,000 confuses the per-unit reduction with the total.",
     "difficulty": "hard",
-    "topic": "Strategic Management (Balanced Scorecard, Just-In-Time)",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)",
     "reference": "Target Costing"
+  },
+  {
+    "id": "mas-101",
+    "category": "theory",
+    "question": "In a linear programming model formulated to maximize total contribution margin subject to limited resource constraints, where does the optimal solution always lie (assuming a bounded feasible region exists)?",
+    "options": [
+      "At the exact midpoint of the feasible region",
+      "At one of the corner points (extreme points) of the feasible region",
+      "At the origin where all decision variables equal zero",
+      "Outside the feasible region where all constraints are exceeded"
+    ],
+    "answer": 1,
+    "explanation": "A fundamental theorem of linear programming states that if a bounded feasible region exists, the optimal value of a linear objective function always occurs at one or more corner points (vertices / extreme points) of the feasible region.\n\nTherefore, under the graphical method, managers only need to evaluate the objective function at each corner point of the feasible polygon to identify the maximum or minimum.",
+    "difficulty": "easy",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Linear Programming (MS 1.4)"
+  },
+  {
+    "id": "mas-102",
+    "category": "problem",
+    "question": "Pampanga Woodworks manufactures chairs (X) and tables (Y). Contribution margins are P300 per chair and P500 per table. Monthly production is subject to two linear constraints:\n- Carpentry hours: 2X + 4Y <= 160\n- Finishing hours: 3X + 2Y <= 120\n- Non-negativity: X >= 0, Y >= 0\nWhat is the maximum total contribution margin Pampanga Woodworks can earn per month?",
+    "options": [
+      "P12,000",
+      "P20,000",
+      "P21,000",
+      "P24,000"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Identify the corner points of the feasible region.\n- Origin: (0, 0)\n- Y-intercept (set X = 0): Carpentry allows Y = 160 / 4 = 40; Finishing allows Y = 120 / 2 = 60. Binding corner is (0, 40).\n- X-intercept (set Y = 0): Carpentry allows X = 160 / 2 = 80; Finishing allows X = 120 / 3 = 40. Binding corner is (40, 0).\n- Intersection of 2X + 4Y = 160 and 3X + 2Y = 120:\n  Multiply the second equation by 2: 6X + 4Y = 240.\n  Subtract the first equation: 4X = 80 -> X = 20.\n  Substitute X = 20 into 2(20) + 4Y = 160 -> 4Y = 120 -> Y = 30.\n  Intersection corner is (20, 30).\n\nStep 2: Evaluate Objective Function CM = P300X + P500Y at each corner:\n- (0, 0): P0\n- (0, 40): 0 + 40(P500) = P20,000\n- (40, 0): 40(P300) + 0 = P12,000\n- (20, 30): 20(P300) + 30(P500) = P6,000 + P15,000 = P21,000\n\nMaximum total contribution margin is P21,000 at 20 chairs and 30 tables.",
+    "difficulty": "hard",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Linear Programming: Corner-Point Method (MS 1.4)"
+  },
+  {
+    "id": "mas-103",
+    "category": "theory",
+    "question": "In linear programming sensitivity analysis, what does a positive shadow price (dual value) for a direct labor-hour constraint represent?",
+    "options": [
+      "The number of unused slack labor hours remaining at the optimal solution",
+      "The total fixed cost incurred to operate the production department",
+      "The maximum additional amount the firm should be willing to pay for one more labor hour, within the relevant range",
+      "The minimum unit selling price required to break even on the product"
+    ],
+    "answer": 2,
+    "explanation": "A shadow price (dual value) measures the change in the optimal objective function value (e.g., total contribution margin) resulting from a one-unit increase in the right-hand side of a binding constraint, holding all other parameters constant within the relevant range.\n\n- A binding (scarce) constraint has zero slack and a positive shadow price, indicating the maximum premium above normal cost the firm would pay for an extra unit of that resource.\n- A non-binding constraint has unused slack and a shadow price of zero.",
+    "difficulty": "medium",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Linear Programming: Shadow Price (MS 1.4)"
+  },
+  {
+    "id": "mas-104",
+    "category": "problem",
+    "question": "Cebu Bakery decides each morning whether to bake 100 or 200 loaves of bread. Daily demand probabilities and profit payoffs are:\n- Low demand (40% probability): Baking 100 loaves yields P1,500; baking 200 loaves yields P800.\n- High demand (60% probability): Baking 100 loaves yields P1,500; baking 200 loaves yields P2,800.\nWhat is the Expected Value of Perfect Information (EVPI)?",
+    "options": [
+      "P280",
+      "P500",
+      "P780",
+      "P2,280"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Compute Expected Value (EV) of each action without perfect information:\n- EV(Bake 100) = (0.40 x P1,500) + (0.60 x P1,500) = P600 + P900 = P1,500\n- EV(Bake 200) = (0.40 x P800) + (0.60 x P2,800) = P320 + P1,680 = P2,000\nBest action without perfect information: Bake 200 loaves (EV = P2,000).\n\nStep 2: Compute Expected Value with Perfect Information (EVwPI):\n- If Low demand occurs (40%), choose best payoff = P1,500\n- If High demand occurs (60%), choose best payoff = P2,800\nEVwPI = (0.40 x P1,500) + (0.60 x P2,800) = P600 + P1,680 = P2,280\n\nStep 3: EVPI = EVwPI - Best EV without perfect information\nEVPI = P2,280 - P2,000 = P280\n\nCheck via Expected Opportunity Loss (EOL) of baking 200: 0.40 x (P1,500 - P800) + 0.60 x P0 = P280.",
+    "difficulty": "hard",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Probability & EVPI (MS 1.4)"
+  },
+  {
+    "id": "mas-105",
+    "category": "problem",
+    "question": "Davao Aerospace produces a specialized drone frame subject to an 80% cumulative average-time learning curve. The first unit requires 100 direct labor hours. How many TOTAL direct labor hours are required to produce 4 units, and how many INCREMENTAL hours are required for units 2 through 4?",
+    "options": [
+      "Total: 320 hours; Incremental (units 2-4): 220 hours",
+      "Total: 256 hours; Incremental (units 2-4): 96 hours",
+      "Total: 204.8 hours; Incremental (units 2-4): 104.8 hours",
+      "Total: 256 hours; Incremental (units 2-4): 156 hours"
+    ],
+    "answer": 3,
+    "explanation": "Under an 80% cumulative average-time learning curve, the cumulative average time per unit drops to 80% of its previous level each time cumulative production doubles:\n\nStep 1: Cumulative average time per unit\n- 1 unit: 100 hours -> Total time = 1 x 100 = 100 hours\n- 2 units (first doubling): 100 x 80% = 80 hours -> Total time = 2 x 80 = 160 hours\n- 4 units (second doubling): 80 x 80% = 64 hours -> Total time = 4 x 64 = 256 hours\n\nStep 2: Incremental time for units 2 through 4\nIncremental hours = Total time for 4 units - Time for unit 1 = 256 - 100 = 156 hours.\n\n96 hours is the incremental time for units 3 and 4 only (256 - 160); 320 hours applies only one doubling (4 x 80).",
+    "difficulty": "hard",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Learning Curve Analysis (MS 1.4)"
+  },
+  {
+    "id": "mas-106",
+    "category": "problem",
+    "question": "Using PERT (Program Evaluation and Review Technique), Activity M on a project's critical path has the following duration estimates: optimistic time = 4 days, most likely time = 7 days, and pessimistic time = 16 days. What is the expected time for Activity M?",
+    "options": [
+      "7.0 days",
+      "8.0 days",
+      "9.0 days",
+      "10.0 days"
+    ],
+    "answer": 1,
+    "explanation": "Under PERT, expected activity time (t_e) is a weighted average that gives four times as much weight to the most likely estimate:\n\nt_e = (t_o + 4t_m + t_p) / 6\n= [4 + 4(7) + 16] / 6\n= (4 + 28 + 16) / 6\n= 48 / 6 = 8.0 days\n\n9.0 days is the unweighted arithmetic mean [(4 + 7 + 16) / 3]; 7.0 days is simply the most likely time; 10.0 days averages only the optimistic and pessimistic times.",
+    "difficulty": "medium",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "PERT/CPM Network Analysis (MS 1.4)"
+  },
+  {
+    "id": "mas-107",
+    "category": "theory",
+    "question": "Why is maximizing shareholder wealth (common share market price) regarded as superior to maximizing short-term accounting profit as the primary goal of financial management?",
+    "options": [
+      "Shareholder wealth maximization ignores cash flows and relies solely on historical book values",
+      "Shareholder wealth maximization accounts for the timing of cash flows, the time value of money, and risk",
+      "Accounting profit maximization is prohibited under Philippine Financial Reporting Standards",
+      "Shareholder wealth maximization eliminates the need for corporate governance and internal controls"
+    ],
+    "answer": 1,
+    "explanation": "Accounting profit maximization is a short-term measure that can be distorted by accounting choices and ignores both the timing of cash flows and the level of risk assumed to generate earnings.\n\nShareholder wealth maximization (maximizing the market price per share) reflects the present value of all expected future cash flows discounted at a risk-adjusted required rate of return, thereby incorporating cash flow timing, the time value of money, and risk.",
+    "difficulty": "easy",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Objectives of Financial Management (MS 2.1)"
+  },
+  {
+    "id": "mas-108",
+    "category": "theory",
+    "question": "In corporate financial management, the agency problem arises primarily from:",
+    "options": [
+      "Differences between accounting income and taxable income reported to the BIR",
+      "Legal requirements to distribute fixed dividends to common shareholders every quarter",
+      "Potential conflicts of interest between shareholders (principals) and managers (agents) when ownership is separated from control",
+      "Exchange rate volatility affecting multinational corporations"
+    ],
+    "answer": 2,
+    "explanation": "In a corporation, shareholders (principals) hire professional managers (agents) to operate the business on their behalf. The agency problem occurs when managers pursue personal goals (such as excessive perquisites, empire building, or avoiding risky positive-NPV projects) instead of maximizing shareholder wealth.\n\nCompanies incur agency costs—such as monitoring (audits), board oversight, and performance-based compensation—to align managerial incentives with shareholder interests.",
+    "difficulty": "medium",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Agency Problem & Corporate Governance (MS 2.1)"
+  },
+  {
+    "id": "mas-109",
+    "category": "theory",
+    "question": "Determining the appropriate mix of long-term corporate bonds and common equity to fund a factory expansion is an example of which core financial management decision?",
+    "options": [
+      "Financing (capital structure) decision",
+      "Capital budgeting (investment) decision",
+      "Working capital management decision",
+      "Cost variance control decision"
+    ],
+    "answer": 0,
+    "explanation": "Financial managers make three primary types of long-term and short-term decisions:\n- **Financing (capital structure) decision**: choosing how to raise capital (debt vs. equity mix) to fund the firm's operations and investments.\n- **Capital budgeting (investment) decision**: selecting long-term productive assets and projects.\n- **Working capital management decision**: managing short-term assets (cash, receivables, inventory) and short-term liabilities.\n\nSelecting between bonds and common stock is a financing decision.",
+    "difficulty": "easy",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Scope of Financial Management (MS 2.1)"
+  },
+  {
+    "id": "mas-110",
+    "category": "problem",
+    "question": "Batangas Manufacturing operates at full capacity with current sales of P10,000,000. Assets that vary spontaneously with sales total P6,000,000, and spontaneous liabilities (accounts payable and accruals) total P2,000,000. Sales are projected to grow by 20% next year. The firm expects a net profit margin of 5% and a dividend payout ratio of 40%. Using the Additional Funds Needed (AFN) equation, what is the external financing needed next year?",
+    "options": [
+      "P500,000",
+      "P560,000",
+      "P840,000",
+      "P440,000"
+    ],
+    "answer": 3,
+    "explanation": "AFN = (A* / S0) x Delta S - (L* / S0) x Delta S - M(S1)(1 - d)\n\nStep 1: Projected sales change and next year's sales\nDelta S = 20% x P10,000,000 = P2,000,000\nS1 = P10,000,000 + P2,000,000 = P12,000,000\n\nStep 2: Required increase in assets\n(P6,000,000 / P10,000,000) x P2,000,000 = 0.60 x P2,000,000 = P1,200,000\n\nStep 3: Spontaneous increase in liabilities\n(P2,000,000 / P10,000,000) x P2,000,000 = 0.20 x P2,000,000 = P400,000\n\nStep 4: Addition to retained earnings\nProjected Net Income = 5% x P12,000,000 = P600,000\nRetention ratio (1 - d) = 1 - 0.40 = 60%\nRetained earnings addition = P600,000 x 60% = P360,000\n\nStep 5: AFN = P1,200,000 - P400,000 - P360,000 = P440,000\n\nP560,000 wrongly uses the 40% payout ratio instead of the 60% retention ratio; P500,000 applies the profit margin to current sales instead of projected sales; P840,000 ignores spontaneous liabilities.",
+    "difficulty": "hard",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Forecasting: AFN (MS 2.2)"
+  },
+  {
+    "id": "mas-111",
+    "category": "problem",
+    "question": "Iloilo Distributors currently has annual credit sales of P12,000,000. Management is considering relaxing its credit standards, which is expected to generate P3,000,000 in additional annual credit sales. On these new sales only, the average collection period will be 60 days and bad debt losses are estimated at 4%. Variable costs are 70% of sales, and carrying cost is measured on the variable-cost investment in receivables at a 12% pre-tax required return (360-day year). What is the net annual pre-tax benefit of relaxing credit standards?",
+    "options": [
+      "P720,000",
+      "P738,000",
+      "P780,000",
+      "P858,000"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Incremental contribution margin\nCM ratio = 100% - 70% = 30%\nIncremental CM = P3,000,000 x 30% = P900,000\n\nStep 2: Incremental bad debt expense\nBad debts = P3,000,000 x 4% = P120,000\n\nStep 3: Carrying cost of additional receivables\nAverage additional receivables = P3,000,000 x (60 / 360) = P500,000\nVariable-cost investment in receivables = P500,000 x 70% = P350,000\nOpportunity (carrying) cost = P350,000 x 12% = P42,000\n\nStep 4: Net pre-tax benefit\nP900,000 - P120,000 - P42,000 = P738,000\n\nP720,000 computes carrying cost on full sales value of receivables (P500,000 x 12% = P60,000); P780,000 ignores carrying cost; P858,000 ignores bad debts.",
+    "difficulty": "hard",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Receivables Management: Credit Policy (MS 2.3)"
+  },
+  {
+    "id": "mas-112",
+    "category": "problem",
+    "question": "Bacolod Trading secures a P1,000,000 one-year bank loan at a stated annual interest rate of 10%. The loan is discounted (interest is deducted in advance), and the bank requires a 15% compensating balance that the company does not otherwise maintain. What is the effective annual interest rate on this loan?",
+    "options": [
+      "10.00%",
+      "11.11%",
+      "11.76%",
+      "13.33%"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Annual interest cost = P1,000,000 x 10% = P100,000\n\nStep 2: Compensating balance required = P1,000,000 x 15% = P150,000\n\nStep 3: Net usable loan proceeds\n= Face value - Discounted interest - Compensating balance\n= P1,000,000 - P100,000 - P150,000 = P750,000\n\nStep 4: Effective annual interest rate\n= Interest / Net usable proceeds\n= P100,000 / P750,000 = 13.33%\n\nShortcut: Stated rate / (1 - Stated rate - Compensating balance %) = 10% / (1 - 0.10 - 0.15) = 10% / 75% = 13.33%.\n11.11% reflects only the advance interest discount; 11.76% reflects only the compensating balance.",
+    "difficulty": "hard",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Short-Term Bank Financing (MS 2.3)"
+  },
+  {
+    "id": "mas-113",
+    "category": "problem",
+    "question": "Cavite Retail collects an average of P2,000,000 per day from customers. A commercial bank offers a lockbox service that will reduce collection float by 3 days for an annual fee of P360,000. Excess cash can be invested in short-term marketable securities earning 8% per year. What is the net annual pre-tax benefit (or cost) of adopting the lockbox system?",
+    "options": [
+      "Net annual benefit of P120,000",
+      "Net annual benefit of P480,000",
+      "Net annual cost of P200,000",
+      "Net annual benefit of P5,640,000"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Cash freed up by reducing float\nFreed cash = Daily collections x Days saved = P2,000,000 x 3 days = P6,000,000\n\nStep 2: Annual return earned on freed cash\nAnnual return = P6,000,000 x 8% = P480,000\n\nStep 3: Net annual pre-tax benefit\nAnnual return - Annual lockbox fee = P480,000 - P360,000 = P120,000 net benefit.\n\nP480,000 omits the lockbox fee; P200,000 net cost uses only 1 day of float reduction (P160,000 - P360,000); P5,640,000 wrongly treats the freed cash principal as annual income.",
+    "difficulty": "medium",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Cash & Float Management (MS 2.3)"
+  },
+  {
+    "id": "mas-114",
+    "category": "theory",
+    "question": "Which statement BEST distinguishes factoring of accounts receivable from pledging accounts receivable as a source of short-term financing?",
+    "options": [
+      "Pledging transfers legal title to the receivables to the lender, whereas factoring leaves ownership with the borrower",
+      "Factoring involves the outright sale of accounts receivable to a financial institution, whereas pledging uses receivables as collateral for a loan while the firm retains ownership",
+      "Factoring is restricted exclusively to publicly listed companies, whereas pledging is available only to partnerships",
+      "Pledging eliminates the need to record debt on the balance sheet, whereas factoring always creates long-term debt"
+    ],
+    "answer": 1,
+    "explanation": "Both factoring and pledging use accounts receivable to raise short-term cash, but they differ in ownership:\n- **Factoring** is the outright sale of accounts receivable to a factor (often on a non-recourse basis where the factor assumes credit risk and collects directly from customers).\n- **Pledging (assigning)** uses accounts receivable as collateral to secure a short-term loan; the borrowing firm retains title to the receivables, continues collecting from customers, and remains liable for the loan.",
+    "difficulty": "medium",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Short-Term Financing: Factoring vs. Pledging (MS 2.3)"
+  },
+  {
+    "id": "mas-115",
+    "category": "problem",
+    "question": "The risk-free rate on Philippine Treasury bills is 5%, and the expected return on the market portfolio is 11%. If Taguig Tech Corporation has a beta of 1.25, what is its required rate of return on common equity using the Capital Asset Pricing Model (CAPM)?",
+    "options": [
+      "11.25%",
+      "12.50%",
+      "13.75%",
+      "18.75%"
+    ],
+    "answer": 1,
+    "explanation": "CAPM formula: k_e = R_f + Beta x (R_m - R_f)\n\nStep 1: Market risk premium = R_m - R_f = 11% - 5% = 6%\n\nStep 2: Required return = 5% + (1.25 x 6%) = 5% + 7.50% = 12.50%\n\n13.75% multiplies beta by the total market return (1.25 x 11%) and omits the risk-free rate; 18.75% forgets to subtract the risk-free rate from the market return (5% + 1.25 x 11%).",
+    "difficulty": "easy",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Capital Asset Pricing Model (MS 2.5)"
+  },
+  {
+    "id": "mas-116",
+    "category": "theory",
+    "question": "In modern portfolio theory, which type of risk CANNOT be eliminated through diversification and is measured by a stock's beta (β)?",
+    "options": [
+      "Unsystematic (company-specific) risk",
+      "Default risk unique to a single customer",
+      "Systematic (market) risk",
+      "Operational risk caused by a single factory breakdown"
+    ],
+    "answer": 2,
+    "explanation": "Total investment risk consists of two components:\n- **Unsystematic (diversifiable / firm-specific) risk**: arises from company-specific events (strikes, lawsuits, factory breakdowns) and can be virtually eliminated by holding a well-diversified portfolio.\n- **Systematic (non-diversifiable / market) risk**: arises from broad macroeconomic factors (interest rates, inflation, recessions) affecting all firms. It cannot be diversified away and is measured by beta (β).",
+    "difficulty": "easy",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Risk, Diversification & Beta (MS 2.5)"
+  },
+  {
+    "id": "mas-117",
+    "category": "problem",
+    "question": "A financial manager is comparing the standalone relative risk of two mutually exclusive projects:\n- Project Alpha: expected return = 12%; standard deviation = 6%\n- Project Beta: expected return = 20%; standard deviation = 8%\nUsing the coefficient of variation (CV), which project has LOWER risk per unit of expected return, and what is its CV?",
+    "options": [
+      "Project Alpha; CV = 0.50",
+      "Project Beta; CV = 0.40",
+      "Project Alpha; CV = 2.00",
+      "Project Beta; CV = 2.50"
+    ],
+    "answer": 1,
+    "explanation": "The coefficient of variation (CV) standardizes risk when comparing projects with different expected returns:\nCV = Standard Deviation / Expected Return\n\n- Project Alpha: CV = 6% / 12% = 0.50\n- Project Beta: CV = 8% / 20% = 0.40\n\nA lower CV indicates less risk per unit of expected return. Even though Project Beta has a higher absolute standard deviation (8% vs. 6%), it has lower relative risk (CV = 0.40).\n2.00 and 2.50 invert the formula (Expected Return / Standard Deviation).",
+    "difficulty": "medium",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Standalone Risk & Coefficient of Variation (MS 2.5)"
+  },
+  {
+    "id": "mas-118",
+    "category": "problem",
+    "question": "Mindoro Power Corporation plans to issue new common shares at a current market price of P100 per share, incurring flotation costs equal to 5% of the issue price. Next year's expected dividend (D1) is P5.70 per share, and dividends are expected to grow at a constant 6% per year. What is the cost of NEW common equity?",
+    "options": [
+      "6.00%",
+      "11.70%",
+      "12.00%",
+      "12.36%"
+    ],
+    "answer": 2,
+    "explanation": "Cost of new common equity with flotation costs:\nk_e = [D1 / (P0 x (1 - F))] + g\n\nStep 1: Net issue price per share = P100 x (1 - 0.05) = P95.00\n\nStep 2: Dividend yield on net proceeds = P5.70 / P95.00 = 6.00%\n\nStep 3: Cost of new common equity = 6.00% + 6.00% = 12.00%\n\n11.70% ignores flotation costs (cost of retained earnings: P5.70 / P100 + 6%); 6.00% omits the growth rate; 12.36% erroneously multiplies D1 by 1.06 when D1 is already next year's expected dividend.",
+    "difficulty": "medium",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Cost of New Common Equity (MS 2.6)"
+  },
+  {
+    "id": "mas-119",
+    "category": "problem",
+    "question": "Cebu Holdings needs P10,000,000 to finance an expansion and is comparing two financing plans (corporate income tax rate = 25%):\n- Plan A (All-Equity): Issue 200,000 new common shares at P50 each, bringing total shares to 500,000 with zero debt.\n- Plan B (Debt Financing): Issue P10,000,000 of 10% bonds, keeping total common shares at 300,000.\nAt what level of EBIT will both plans yield the exact same earnings per share (the EBIT-EPS indifference point)?",
+    "options": [
+      "P1,500,000",
+      "P2,000,000",
+      "P2,500,000",
+      "P3,000,000"
+    ],
+    "answer": 2,
+    "explanation": "At the EBIT-EPS indifference point, EPS under Plan A equals EPS under Plan B:\n[(EBIT - I_A)(1 - t)] / Shares_A = [(EBIT - I_B)(1 - t)] / Shares_B\n\nStep 1: Interest under Plan B = P10,000,000 x 10% = P1,000,000; Interest under Plan A = P0.\n\nStep 2: Set EPS equations equal (the factor (1 - 0.25) cancels from both sides):\nEBIT / 500,000 = (EBIT - P1,000,000) / 300,000\n3(EBIT) = 5(EBIT - P1,000,000)\n3(EBIT) = 5(EBIT) - P5,000,000\n2(EBIT) = P5,000,000\nEBIT = P2,500,000\n\nCheck at EBIT = P2,500,000:\n- Plan A: (P2,500,000 x 0.75) / 500,000 = P1,875,000 / 500,000 = P3.75 per share\n- Plan B: [(P2,500,000 - P1,000,000) x 0.75] / 300,000 = P1,125,000 / 300,000 = P3.75 per share.",
+    "difficulty": "hard",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Capital Structure: EBIT-EPS Analysis (MS 2.6)"
+  },
+  {
+    "id": "mas-120",
+    "category": "theory",
+    "question": "Under the residual dividend model, how does a corporation determine its annual cash dividend payout to common shareholders?",
+    "options": [
+      "It pays a fixed peso dividend per share every year regardless of earnings or investment needs",
+      "It funds all acceptable (positive-NPV) capital projects first using retained earnings in line with its target capital structure, and distributes only leftover earnings as dividends",
+      "It distributes 100% of net income as dividends and issues new common shares to finance every capital project",
+      "It sets its payout ratio solely to match the average dividend yield of competing firms"
+    ],
+    "answer": 1,
+    "explanation": "Because issuing new common equity incurs flotation costs, retained earnings are cheaper than new external equity. Under the **residual dividend model**, a firm:\n1. Determines its optimal capital budget (positive-NPV projects).\n2. Determines the equity portion needed to maintain its target capital structure.\n3. Uses retained earnings first to meet that equity requirement.\n4. Pays dividends ONLY if earnings remain (\"residual\") after funding all profitable investments.",
+    "difficulty": "hard",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Dividend Policy (MS 2.6)"
+  },
+  {
+    "id": "mas-121",
+    "category": "theory",
+    "question": "Which of the following financial instruments is traded in the MONEY market rather than the capital market?",
+    "options": [
+      "91-day Philippine Treasury bills",
+      "10-year corporate bonds",
+      "Common shares listed on the Philippine Stock Exchange",
+      "Perpetual preferred shares"
+    ],
+    "answer": 0,
+    "explanation": "Financial markets are classified by security maturity:\n- **Money markets** trade short-term, highly liquid debt securities with maturities of one year or less (e.g., 91-day, 182-day, and 364-day Treasury bills, commercial paper, repurchase agreements, and certificates of deposit).\n- **Capital markets** trade long-term debt (maturities over one year, such as corporate and government bonds) and equity securities (common and preferred stock).",
+    "difficulty": "easy",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Money vs. Capital Markets (MS 2.7)"
+  },
+  {
+    "id": "mas-122",
+    "category": "theory",
+    "question": "An individual investor purchases 1,000 existing common shares of a listed Philippine bank from another investor through a licensed broker on the Philippine Stock Exchange (PSE). This transaction occurs in the:",
+    "options": [
+      "Primary market, and the issuing bank receives the cash proceeds",
+      "Money market, because listed shares can be converted to cash quickly",
+      "Primary market, because a licensed stockbroker acts as intermediary",
+      "Secondary market, and the issuing bank does not receive new cash proceeds from the trade"
+    ],
+    "answer": 3,
+    "explanation": "- **Primary market**: markets where corporations or governments issue NEW securities (such as in an Initial Public Offering or follow-on offering) and directly receive the net cash proceeds.\n- **Secondary market**: markets (such as the Philippine Stock Exchange) where previously issued securities are traded among investors. The secondary market provides liquidity and price discovery, but the issuing corporation receives no new funds from investor-to-investor trades.",
+    "difficulty": "easy",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Primary vs. Secondary Markets (MS 2.7)"
+  },
+  {
+    "id": "mas-123",
+    "category": "theory",
+    "question": "Which statement accurately describes the Philippine Stock Exchange (PSE) and its benchmark index, the PSEi?",
+    "options": [
+      "The PSE is regulated by the Bureau of Internal Revenue, and the PSEi tracks all Philippine government Treasury bonds",
+      "The PSE is the national stock exchange regulated by the Securities and Exchange Commission (SEC), and the PSEi tracks 30 of the largest and most liquid listed companies selected using free-float market capitalization and liquidity criteria",
+      "The PSE only conducts Initial Public Offerings (IPOs) and prohibits secondary trading among retail investors",
+      "The PSEi is an equally weighted average of every domestic corporation registered with the SEC, whether listed or privately held"
+    ],
+    "answer": 1,
+    "explanation": "The **Philippine Stock Exchange (PSE)** is the Philippines' sole stock exchange, supervised and regulated by the **Securities and Exchange Commission (SEC)** under the Securities Regulation Code (RA 8799).\n\nThe **PSE Composite Index (PSEi)** is the main benchmark index of the Philippine equity market, composed of **30** selected listed companies that meet strict eligibility criteria including public float (free-float market capitalization), liquidity, and financial performance.",
+    "difficulty": "medium",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Philippine Stock Exchange & PSEi (MS 2.7)"
+  },
+  {
+    "id": "mas-124",
+    "category": "problem",
+    "question": "An investor purchases a 90-day Treasury bill with a face value of P100,000 for P98,000 and holds it to maturity. Using a 360-day year, what is the annualized simple yield based on the purchase price (money market yield)?",
+    "options": [
+      "2.00%",
+      "2.04%",
+      "8.00%",
+      "8.16%"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Peso return = Face value - Purchase price = P100,000 - P98,000 = P2,000\n\nStep 2: 90-day holding period yield = Return / Purchase price\n= P2,000 / P98,000 = 2.0408%\n\nStep 3: Annualized simple (money market) yield\n= (P2,000 / P98,000) x (360 / 90)\n= 2.0408% x 4 = 8.16%\n\n8.00% is the bank discount yield [(P2,000 / P100,000) x (360 / 90)], which divides by face value instead of purchase price; 2.04% and 2.00% are 90-day unannualized rates.",
+    "difficulty": "medium",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Money Market Instruments: Treasury Bills (MS 2.7)"
+  },
+  {
+    "id": "mas-125",
+    "category": "problem",
+    "question": "Luzon Infrastructure Corporation issued 5-year bonds with a face value of P1,000,000 and an annual coupon rate of 8%, paying interest once a year. Similar-risk bonds currently yield 10% in the market.\nPresent value factors at 10% for 5 periods:\n- PV of 1 = 0.6209\n- PV of an ordinary annuity of 1 = 3.7908\nWhat is the current market price of the bonds, and are they trading at a discount or a premium?",
+    "options": [
+      "P924,164; trading at a discount",
+      "P1,000,000; trading at par",
+      "P1,075,836; trading at a premium",
+      "P903,264; trading at a discount"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Annual coupon payment = P1,000,000 x 8% = P80,000\n\nStep 2: Present value of coupon payments (discounted at the 10% market yield)\n= P80,000 x 3.7908 = P303,264\n\nStep 3: Present value of face value at maturity\n= P1,000,000 x 0.6209 = P620,900\n\nStep 4: Current bond price = P303,264 + P620,900 = P924,164\n\nBecause the bond's coupon rate (8%) is lower than the prevailing market yield (10%), investors pay less than face value—the bond trades at a **discount** of P75,836. Bond prices move inversely to market interest rates.",
+    "difficulty": "hard",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Capital Markets: Bond Valuation (MS 2.7)"
+  },
+  {
+    "id": "mas-126",
+    "category": "theory",
+    "question": "Under the semi-strong form of the Efficient Market Hypothesis (EMH), which of the following conclusions is TRUE?",
+    "options": [
+      "Investors can consistently earn abnormal returns by analyzing historical stock price charts (technical analysis)",
+      "Stock prices already incorporate all publicly available information, so fundamental analysis of published financial statements cannot consistently produce abnormal returns",
+      "Stock prices already incorporate all public and non-public (inside) information, so even corporate insiders cannot earn abnormal returns",
+      "Stock prices do not react to public earnings announcements or central bank rate decisions"
+    ],
+    "answer": 1,
+    "explanation": "The three forms of the Efficient Market Hypothesis (EMH) define what information is reflected in current security prices:\n- **Weak form**: prices reflect all historical trading data (past prices and volumes); technical analysis cannot consistently beat the market.\n- **Semi-strong form**: prices rapidly reflect all **publicly available** information (financial statements, earnings releases, economic news); neither technical nor fundamental analysis can consistently yield abnormal returns, though non-public inside information still could.\n- **Strong form**: prices reflect all information, both public and private (inside).",
+    "difficulty": "hard",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Efficient Market Hypothesis (MS 2.7)"
+  },
+  {
+    "id": "mas-127",
+    "category": "problem",
+    "question": "When a specialty café raises the price of its signature beverage from P80 to P100, weekly quantity demanded falls from 600 cups to 400 cups. Using the midpoint (arc) elasticity method, what is the absolute value of the price elasticity of demand, and how did weekly total revenue change?",
+    "options": [
+      "1.80 (elastic); total revenue decreased by P8,000",
+      "1.33 (elastic); total revenue decreased by P8,000",
+      "0.56 (inelastic); total revenue increased by P8,000",
+      "1.80 (elastic); total revenue increased by P8,000"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Percentage change in quantity (midpoint method)\nAverage Q = (600 + 400) / 2 = 500\n%Delta Q = (400 - 600) / 500 = -200 / 500 = -40.00%\n\nStep 2: Percentage change in price (midpoint method)\nAverage P = (P80 + P100) / 2 = P90\n%Delta P = (P100 - P80) / P90 = P20 / P90 = 22.22% (2/9)\n\nStep 3: Price elasticity of demand\n|E_d| = |%Delta Q / %Delta P| = 0.40 / (2 / 9) = 1.80 (elastic, since |E_d| > 1)\n\nStep 4: Total revenue impact\nInitial TR = P80 x 600 = P48,000\nNew TR = P100 x 400 = P40,000\nChange = P40,000 - P48,000 = P8,000 decrease.\n\nWhen demand is elastic (|E_d| > 1), a price increase reduces total revenue. 1.33 uses the initial-point formula instead of the midpoint formula; 0.56 inverts the ratio.",
+    "difficulty": "medium",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Microeconomics: Price Elasticity of Demand (MS 3.2)"
+  },
+  {
+    "id": "mas-128",
+    "category": "theory",
+    "question": "If the cross-price elasticity of demand between Good X and Good Y is +1.4, and the income elasticity of demand for Good X is -0.5, how are Goods X and Y classified?",
+    "options": [
+      "Goods X and Y are complements, and Good X is a normal good",
+      "Goods X and Y are substitutes, and Good X is a normal good",
+      "Goods X and Y are substitutes, and Good X is an inferior good",
+      "Goods X and Y are unrelated, and Good X is a luxury good"
+    ],
+    "answer": 2,
+    "explanation": "- **Cross-price elasticity** measures how demand for Good X responds to a change in the price of Good Y:\n  - Positive (> 0): **Substitutes** (a price hike in Y increases demand for X).\n  - Negative (< 0): **Complements** (a price hike in Y decreases demand for X).\n- **Income elasticity** measures how demand for Good X responds to consumer income changes:\n  - Positive (> 0): **Normal good** (demand rises with income; > 1 indicates a luxury).\n  - Negative (< 0): **Inferior good** (demand falls as income rises).\n\nThus, +1.4 indicates substitutes and -0.5 indicates an inferior good.",
+    "difficulty": "easy",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Microeconomics: Cross & Income Elasticity (MS 3.2)"
+  },
+  {
+    "id": "mas-129",
+    "category": "theory",
+    "question": "In a competitive market for rice, a sharp increase in the cost of fertilizer paid by farmers (holding all other factors constant) will result in:",
+    "options": [
+      "A rightward shift of the supply curve, lowering equilibrium price and increasing equilibrium quantity",
+      "A leftward shift of the supply curve, raising equilibrium price and lowering equilibrium quantity",
+      "A movement downward along the existing supply curve with no change in equilibrium price",
+      "A rightward shift of the demand curve, raising both equilibrium price and quantity"
+    ],
+    "answer": 1,
+    "explanation": "Input costs (such as fertilizer) are a non-price determinant of **supply**. When input costs rise, production becomes less profitable at every price, causing the entire supply curve to shift **leftward** (decrease in supply).\n\nWith demand unchanged, a leftward shift in supply creates a shortage at the old price, pushing the equilibrium price **up** and reducing the equilibrium quantity **down**.",
+    "difficulty": "easy",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Microeconomics: Supply & Demand Equilibrium (MS 3.2)"
+  },
+  {
+    "id": "mas-130",
+    "category": "theory",
+    "question": "Which statement correctly pairs a market structure with its defining feature AND states the short-run shutdown rule for a perfectly competitive firm?",
+    "options": [
+      "Perfect competition: few interdependent sellers with high barriers to entry; shut down when Price < Average Total Cost (ATC)",
+      "Monopolistic competition: single seller with no close substitutes; shut down when Marginal Revenue < Average Fixed Cost (AFC)",
+      "Oligopoly: few interdependent firms with significant barriers to entry; shut down in the short run when Price < Average Variable Cost (AVC)",
+      "Monopoly: many small firms acting as price takers; shut down when Total Revenue < Total Fixed Cost"
+    ],
+    "answer": 2,
+    "explanation": "Key market structures:\n- **Perfect competition**: many firms, identical products, price takers, free entry/exit.\n- **Monopolistic competition**: many firms, differentiated products, low barriers.\n- **Oligopoly**: few large, mutually interdependent firms with high barriers to entry.\n- **Monopoly**: single seller with no close substitutes and blocked entry.\n\n**Short-run shutdown rule**: A firm continues operating in the short run as long as Price >= Average Variable Cost (AVC), because any excess above AVC contributes toward fixed costs. If **Price < AVC**, shutting down minimizes losses to fixed costs.",
+    "difficulty": "medium",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Microeconomics: Market Structures & Shutdown Rule (MS 3.2)"
+  },
+  {
+    "id": "mas-131",
+    "category": "theory",
+    "question": "Which of the following statements regarding short-run production and cost curves is CORRECT?",
+    "options": [
+      "The marginal cost (MC) curve intersects both the average variable cost (AVC) curve and the average total cost (ATC) curve at their respective minimum points",
+      "Average fixed cost (AFC) rises continuously as production volume increases",
+      "The law of diminishing marginal returns operates only in the long run when all factors of production are variable",
+      "Whenever marginal cost is below average total cost, average total cost must be rising"
+    ],
+    "answer": 0,
+    "explanation": "The mathematical relationship between marginal and average values dictates that:\n- When MC < AVC (or ATC), the average curve is pulled **downward**.\n- When MC > AVC (or ATC), the average curve is pulled **upward**.\n- Therefore, the upward-sloping **MC curve intersects both AVC and ATC at their exact minimum points**.\n\nAFC falls continuously as fixed cost is spread over more units; the law of diminishing marginal returns is a **short-run** phenomenon (at least one fixed input).",
+    "difficulty": "hard",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Microeconomics: Production & Cost Functions (MS 3.2)"
+  },
+  {
+    "id": "mas-132",
+    "category": "problem",
+    "question": "An economy reports the following national income accounts data for the year (in billions of pesos):\n- Personal consumption expenditures (C): P14,000\n- Gross private domestic investment (I): P4,500\n- Government consumption and gross investment (G): P3,500\n- Exports of goods and services (X): P5,000\n- Imports of goods and services (M): P6,200\nUsing the expenditure approach, what is the country's Gross Domestic Product (GDP)?",
+    "options": [
+      "P22,000 billion",
+      "P23,200 billion",
+      "P33,200 billion",
+      "P20,800 billion"
+    ],
+    "answer": 3,
+    "explanation": "Under the expenditure approach:\nGDP = C + I + G + (X - M)\n\nStep 1: Domestic spending (C + I + G)\n= P14,000 + P4,500 + P3,500 = P22,000 billion\n\nStep 2: Net exports (X - M)\n= P5,000 - P6,200 = -P1,200 billion (trade deficit)\n\nStep 3: GDP = P22,000 - P1,200 = P20,800 billion\n\nImports are subtracted because they represent spending on foreign-produced goods already embedded in C, I, or G. P22,000 billion omits net exports; P33,200 billion wrongly adds imports instead of subtracting them.",
+    "difficulty": "easy",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Macroeconomics: National Income Accounting (MS 3.1)"
+  },
+  {
+    "id": "mas-133",
+    "category": "problem",
+    "question": "A country's nominal GDP increased from P20,000 billion in Year 1 (the base year, GDP deflator = 100) to P23,100 billion in Year 2, when the GDP deflator rose to 110. What is the Real GDP in Year 2, and what was the real GDP growth rate from Year 1 to Year 2?",
+    "options": [
+      "P21,000 billion; 5.0%",
+      "P23,100 billion; 15.5%",
+      "P21,000 billion; 10.0%",
+      "P20,790 billion; 3.95%"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Compute Real GDP for Year 2\nReal GDP = Nominal GDP / (GDP Deflator / 100)\n= P23,100 billion / (110 / 100) = P23,100 / 1.10 = P21,000 billion\n\nStep 2: Real GDP in Year 1 (base year, deflator = 100) = P20,000 billion\n\nStep 3: Real GDP growth rate\n= (P21,000 - P20,000) / P20,000 = P1,000 / P20,000 = 5.0%\n\n15.5% is the nominal GDP growth rate (which includes inflation); 10.0% is the inflation rate measured by the GDP deflator; P20,790 billion wrongly multiplies by 0.90 instead of dividing by 1.10.",
+    "difficulty": "medium",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Macroeconomics: Real GDP & Inflation (MS 3.1)"
+  },
+  {
+    "id": "mas-134",
+    "category": "theory",
+    "question": "Workers who lose their jobs during an economic recession because overall spending in the economy declines are experiencing which type of unemployment, and what type of inflation results from a sudden surge in global oil and energy prices?",
+    "options": [
+      "Frictional unemployment; demand-pull inflation",
+      "Cyclical unemployment; cost-push inflation",
+      "Structural unemployment; demand-pull inflation",
+      "Frictional unemployment; cost-push inflation"
+    ],
+    "answer": 1,
+    "explanation": "- **Unemployment types**:\n  - *Frictional*: temporary job-search transitions between jobs.\n  - *Structural*: long-term mismatch between workers' skills/location and available jobs.\n  - *Cyclical*: job losses directly caused by downturns in the business cycle (recessions).\n- **Inflation types**:\n  - *Demand-pull*: aggregate demand grows faster than the economy's productive capacity.\n  - *Cost-push*: rising production input costs (such as oil, wages, or raw materials) shift aggregate supply leftward and push prices up.",
+    "difficulty": "easy",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Macroeconomics: Unemployment & Inflation (MS 3.1)"
+  },
+  {
+    "id": "mas-135",
+    "category": "theory",
+    "question": "To combat rising inflation by curbing aggregate demand, which set of CONTRACTIONARY monetary policy tools would a central bank such as the Bangko Sentral ng Pilipinas (BSP) use?",
+    "options": [
+      "Cut the policy interest rate, lower the reserve requirement ratio, and purchase government securities in open market operations",
+      "Raise personal income tax rates and reduce national government infrastructure spending",
+      "Raise the policy interest rate, increase the reserve requirement ratio, and sell government securities in open market operations",
+      "Raise the policy interest rate, lower the reserve requirement ratio, and purchase government securities in open market operations"
+    ],
+    "answer": 2,
+    "explanation": "Monetary policy is conducted by the central bank (BSP in the Philippines) to control the money supply and interest rates. To fight inflation (**contractionary / tight monetary policy**), the central bank:\n1. **Raises the policy interest rate** (making borrowing costlier),\n2. **Increases the reserve requirement ratio** (reducing funds banks can lend), and\n3. **Sells government securities** in open market operations (absorbing cash/liquidity from the banking system).\n\nChanging taxes and government spending is **fiscal policy** (executed by Congress and the Department of Finance/Executive branch), not monetary policy.",
+    "difficulty": "medium",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Macroeconomics: Monetary Policy & BSP (MS 3.1)"
+  },
+  {
+    "id": "mas-136",
+    "category": "problem",
+    "question": "In a simplified closed economy with no income taxes, households have a marginal propensity to consume (MPC) of 0.80. If the government increases public infrastructure spending by P50 billion while holding taxes constant, what is the total expected increase in equilibrium GDP according to the simple spending multiplier?",
+    "options": [
+      "P40 billion",
+      "P62.5 billion",
+      "P200 billion",
+      "P250 billion"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Compute the simple government spending multiplier\nSpending Multiplier = 1 / (1 - MPC) = 1 / MPS\n= 1 / (1 - 0.80) = 1 / 0.20 = 5\n\nStep 2: Total change in equilibrium GDP\nDelta GDP = Spending Multiplier x Delta G\n= 5 x P50 billion = P250 billion\n\nP200 billion uses the lump-sum tax multiplier magnitude [MPC / (1 - MPC) = 4]; P40 billion multiplies by 0.80; P62.5 billion divides by 0.80.",
+    "difficulty": "hard",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Macroeconomics: Fiscal Policy & Multiplier (MS 3.1)"
   }
 ]

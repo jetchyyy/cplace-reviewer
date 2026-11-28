@@ -3,14 +3,280 @@
     "id": "fc-011",
     "subjectCode": "MAS",
     "question": "How do you compute the Breakeven Point in Sales Pesos using CVP concepts?",
-    "answer": "Breakeven Sales = Total Fixed Costs / Contribution Margin (CM) Ratio,\nwhere CM Ratio = (Selling Price - Variable Cost) / Selling Price.",
-    "topic": "CVP Analysis"
+    "answer": "Breakeven Sales = Total Fixed Costs / Contribution Margin (CM) Ratio, where CM Ratio = (Selling Price - Variable Cost per Unit) / Selling Price.",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
   },
   {
     "id": "fc-012",
     "subjectCode": "MAS",
     "question": "Explain the difference in treatment of fixed manufacturing overhead between Variable and Absorption Costing.",
     "answer": "Variable costing treats fixed manufacturing overhead as a period cost (expensed in full immediately). Absorption costing treats it as a product cost (capitalized in inventory and expensed when sold).",
-    "topic": "Costing Methods"
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "fc-mas-003",
+    "subjectCode": "MAS",
+    "question": "Distinguish the primary roles of the Controller and the Treasurer.",
+    "answer": "The Controller oversees accounting, budgeting, internal reporting, tax administration, and internal control. The Treasurer manages cash custody, banking, capital raising, investments, credit and collections, and insurance. Both are staff positions.",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "fc-mas-004",
+    "subjectCode": "MAS",
+    "question": "What are the four overarching ethical standards in the IMA Statement of Ethical Professional Practice?",
+    "answer": "Competence (maintain professional skills), Confidentiality (protect non-public information), Integrity (avoid conflicts of interest and discreditable acts), and Credibility (communicate fairly, objectively, and disclose relevant information).",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "fc-mas-005",
+    "subjectCode": "MAS",
+    "question": "State the High-Low Method formulas and how the high and low points are selected.",
+    "answer": "Select the highest and lowest activity levels (not costs). Variable rate b = (Cost at high - Cost at low) / (High activity - Low activity). Fixed cost a = Total Cost - (b x Activity).",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "fc-mas-006",
+    "subjectCode": "MAS",
+    "question": "In linear cost regression Y = a + bX, what do a, b, and R-squared represent, and how do Absorption and Variable income differ?",
+    "answer": "a is fixed cost, b is variable cost per activity unit, and R-squared (0 to 1) is cost variation explained by X. Absorption income exceeds variable income when production > sales by (Change in Inventory x FMOH/unit).",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "fc-mas-007",
+    "subjectCode": "MAS",
+    "question": "Give the formulas for Target After-Tax Profit Units and Multi-Product Breakeven.",
+    "answer": "Target Units = [Fixed Costs + After-Tax Profit / (1 - t)] / CM per unit. Multi-product breakeven divides Fixed Costs by weighted-average package CM (or weighted-average CM ratio for peso sales) assuming a constant sales mix.",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "fc-mas-008",
+    "subjectCode": "MAS",
+    "question": "Define Margin of Safety (MOS) and its relationship to Degree of Operating Leverage (DOL).",
+    "answer": "MOS = Expected or Actual Sales - Breakeven Sales; MOS Ratio = MOS / Sales. DOL = Contribution Margin / Operating Income = 1 / MOS Ratio. Lower MOS implies higher operating leverage and earnings volatility.",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "fc-mas-009",
+    "subjectCode": "MAS",
+    "question": "State the Production Budget and Direct Materials Purchases Budget formulas.",
+    "answer": "Units to Produce = Budgeted Sales + Ending FG - Beginning FG. DM Purchases = Production Needs + Desired Ending DM - Beginning DM. The master budget always begins with the Sales Budget.",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "fc-mas-010",
+    "subjectCode": "MAS",
+    "question": "Distinguish a Static Budget, Flexible Budget, Rolling Budget, and Zero-Based Budget (ZBB).",
+    "answer": "Static is fixed at one planned volume. Flexible adjusts budgeted costs to actual activity for performance evaluation. Rolling (continuous) adds a new period as one ends. ZBB justifies every expense from zero each cycle.",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "fc-mas-011",
+    "subjectCode": "MAS",
+    "question": "State the Direct Materials Price and Quantity variance formulas (price recognized at purchase).",
+    "answer": "DM Price Variance = Actual Quantity Purchased x (Actual Price - Standard Price). DM Quantity Variance = Standard Price x (Actual Quantity Used - Standard Quantity Allowed for actual output). Positive (actual > standard) is unfavorable.",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "fc-mas-012",
+    "subjectCode": "MAS",
+    "question": "State the Direct Labor Rate and Efficiency variance formulas.",
+    "answer": "DL Rate Variance = Actual Hours x (Actual Rate - Standard Rate). DL Efficiency Variance = Standard Rate x (Actual Hours - Standard Hours Allowed for actual output). Unfavorable when actual exceeds standard.",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "fc-mas-013",
+    "subjectCode": "MAS",
+    "question": "State the Fixed Overhead Spending (Budget) and Volume variance formulas.",
+    "answer": "FOH Spending = Actual FOH - Budgeted FOH. FOH Volume = Budgeted FOH - (Standard Hours Allowed x Standard FOH Rate). Volume variance measures capacity utilization, not spending control.",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "fc-mas-014",
+    "subjectCode": "MAS",
+    "question": "Differentiate Activity-Based Costing (ABC) from traditional volume-based costing.",
+    "answer": "Traditional costing allocates overhead using one or few volume drivers (e.g., labor hours), causing cross-subsidization. ABC groups costs into activity pools (unit, batch, product, facility levels) and assigns overhead using specific activity drivers.",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "fc-mas-015",
+    "subjectCode": "MAS",
+    "question": "Contrast Target Costing and Kaizen Costing.",
+    "answer": "Target Costing (Target Market Price - Desired Profit) drives cost reduction during the product design stage. Kaizen Costing seeks small, continuous incremental cost reductions during the manufacturing and production stage.",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "fc-mas-016",
+    "subjectCode": "MAS",
+    "question": "Define Throughput Contribution (TOC), Manufacturing Cycle Efficiency (MCE), and the four Cost of Quality categories.",
+    "answer": "Throughput = Sales - Direct Materials. MCE = Processing Time / (Process + Inspect + Move + Wait). Quality costs: Prevention (training), Appraisal (inspection), Internal Failure (rework/scrap), and External Failure (warranties/returns).",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "fc-mas-017",
+    "subjectCode": "MAS",
+    "question": "State the formulas for ROI (DuPont), Residual Income (RI), and Economic Value Added (EVA).",
+    "answer": "ROI = (Operating Income / Sales) x (Sales / Avg. Operating Assets). RI = Operating Income - (Operating Assets x Min. Return). EVA = NOPAT - [(Total Assets - Non-Interest-Bearing Current Liabilities) x WACC].",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "fc-mas-018",
+    "subjectCode": "MAS",
+    "question": "What is the general Minimum Transfer Price rule for internal divisional sales?",
+    "answer": "Minimum Transfer Price = Incremental Outlay (Variable) Cost + Opportunity Cost (Lost CM on Outside Sales). With idle capacity, opportunity cost is zero; at full capacity, minimum price equals market price less avoidable selling costs.",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "fc-mas-019",
+    "subjectCode": "MAS",
+    "question": "Name the four Balanced Scorecard perspectives and distinguish Controllable Margin from Segment Margin.",
+    "answer": "Perspectives: Financial, Customer, Internal Business Processes, and Learning & Growth. Controllable Margin (CM minus controllable fixed costs) evaluates the manager; Segment Margin (CM minus all traceable fixed costs) evaluates the segment.",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "fc-mas-020",
+    "subjectCode": "MAS",
+    "question": "What makes a cost relevant in short-term decisions, and how are sunk and opportunity costs treated?",
+    "answer": "A relevant cost is a future cost that differs between alternatives. Sunk costs (past costs like old book value or pre-split-off joint costs) are always irrelevant. Opportunity costs (forgone benefits) are always relevant.",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "fc-mas-021",
+    "subjectCode": "MAS",
+    "question": "State the decision rules for Constrained Resources, Sell-or-Process-Further, and Special Orders.",
+    "answer": "Scarce resource: prioritize highest CM per unit of constrained resource. Process further: if Incremental Revenue > Separable Cost. Special order: accept if incremental revenue exceeds incremental variable/setup costs plus any lost regular CM.",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "fc-mas-022",
+    "subjectCode": "MAS",
+    "question": "Define Linear Programming (LP) corner points, Shadow Price, and Expected Value of Perfect Information (EVPI).",
+    "answer": "LP optimal solutions lie at feasible-region corner points; shadow price is the value of one extra unit of a binding constraint. EVPI = Expected Value with Perfect Information - Best Expected Value without Perfect Information.",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "fc-mas-023",
+    "subjectCode": "MAS",
+    "question": "State the PERT Expected Time formula, Critical Path definition, and Learning Curve rule.",
+    "answer": "PERT t_e = (t_o + 4t_m + t_p) / 6. The Critical Path is the longest path through a project network (zero slack). Under a learning curve, cumulative average time per unit drops by a fixed percentage whenever output doubles.",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "fc-mas-024",
+    "subjectCode": "MAS",
+    "question": "What is the primary goal of Financial Management, and what is the Agency Problem?",
+    "answer": "Primary goal: maximize shareholder wealth (share price), incorporating cash flow timing and risk—unlike short-term profit maximization. The agency problem is the conflict between shareholders (principals) and managers (agents), mitigated by governance and incentives.",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "fc-mas-025",
+    "subjectCode": "MAS",
+    "question": "State the 3-Step DuPont ROE formula and the Quick (Acid-Test) Ratio.",
+    "answer": "ROE = Net Profit Margin x Total Asset Turnover x Equity Multiplier (Total Assets / Equity). Quick Ratio = (Cash + Marketable Securities + Net Receivables) / Current Liabilities (excludes inventory and prepaids).",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "fc-mas-026",
+    "subjectCode": "MAS",
+    "question": "State the Additional Funds Needed (AFN) and Free Cash Flow (FCF) formulas.",
+    "answer": "AFN = (A*/S0)DeltaS - (L*/S0)DeltaS - M(S1)(1 - d), where A* = spontaneous assets, L* = spontaneous liabilities, M = profit margin, and d = payout ratio. FCF = Operating Cash Flow - Capital Expenditures.",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "fc-mas-027",
+    "subjectCode": "MAS",
+    "question": "State the Operating Cycle and Cash Conversion Cycle (CCC) formulas.",
+    "answer": "Operating Cycle = Days Inventory Outstanding (DIO) + Days Sales Outstanding (DSO). CCC = DIO + DSO - Days Payables Outstanding (DPO). A shorter CCC lowers external working capital financing needs.",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "fc-mas-028",
+    "subjectCode": "MAS",
+    "question": "State the Economic Order Quantity (EOQ), Reorder Point (ROP), and Safety Stock formulas.",
+    "answer": "EOQ = sqrt(2DO / C), where D = annual demand, O = ordering cost, C = annual carrying cost per unit. At EOQ, ordering cost equals carrying cost. ROP = (Normal Daily Usage x Lead Time) + Safety Stock.",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "fc-mas-029",
+    "subjectCode": "MAS",
+    "question": "State the Approximate Annual Cost of Forgoing a Trade Discount and compare Working Capital Financing Policies.",
+    "answer": "Cost = [Discount% / (100% - Discount%)] x [360 / (Credit Period - Discount Period)]. Hedging matches asset lives to debt maturity; Aggressive funds permanent current assets with short-term debt; Conservative funds seasonal needs long-term.",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "fc-mas-030",
+    "subjectCode": "MAS",
+    "question": "How do you compute Annual After-Tax Operating Cash Flow and Net Present Value (NPV)?",
+    "answer": "After-Tax Cash Flow = [Pre-Tax Cash Inflow x (1 - t)] + (Depreciation x t). NPV = PV of Cash Inflows - Initial Net Investment. Accept if NPV >= 0; NPV is preferred over IRR for mutually exclusive projects.",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "fc-mas-031",
+    "subjectCode": "MAS",
+    "question": "Compare IRR, Profitability Index (PI), Payback Period, and Accounting Rate of Return (ARR).",
+    "answer": "IRR: discount rate where NPV = 0. PI: PV of Inflows / Initial Investment (for capital rationing). Payback: years to recover cost (ignores TVM and post-payback cash flows). ARR: Avg. Annual Net Income / Initial or Avg. Investment.",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "fc-mas-032",
+    "subjectCode": "MAS",
+    "question": "State the Capital Asset Pricing Model (CAPM) and distinguish Systematic vs. Unsystematic Risk.",
+    "answer": "k_e = R_f + Beta x (R_m - R_f). Unsystematic (diversifiable) risk is firm-specific and eliminated through diversification. Systematic (market) risk, measured by beta, cannot be diversified away and determines required return.",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "fc-mas-033",
+    "subjectCode": "MAS",
+    "question": "State the formulas for DOL, DFL, and Degree of Total Leverage (DTL).",
+    "answer": "DOL = CM / EBIT. DFL = EBIT / [EBIT - Interest - Preferred Dividends / (1 - t)]. DTL = DOL x DFL = %Change in EPS / %Change in Sales.",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "fc-mas-034",
+    "subjectCode": "MAS",
+    "question": "State the After-Tax Cost of Debt, Preferred Stock, Gordon Growth Cost of Equity, and WACC formulas.",
+    "answer": "After-tax k_d = k_d(1 - t); k_p = D_p / Net Issue Price; k_e = (D1 / P0) + g (use P0(1 - F) for new equity with flotation cost F). WACC = w_d k_d(1 - t) + w_p k_p + w_e k_e.",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "fc-mas-035",
+    "subjectCode": "MAS",
+    "question": "Distinguish Money Markets vs. Capital Markets and Primary vs. Secondary Markets.",
+    "answer": "Money markets trade short-term (<= 1 year) debt (T-bills, commercial paper); Capital markets trade long-term debt and equity. Primary markets issue new securities (IPOs) to raise firm capital; Secondary markets (PSE) trade existing securities among investors.",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "fc-mas-036",
+    "subjectCode": "MAS",
+    "question": "What are the Philippine Stock Exchange (PSE), PSEi, and the three forms of the Efficient Market Hypothesis (EMH)?",
+    "answer": "The PSE is the Philippines' stock exchange (regulated by the SEC); the PSEi tracks its 30 largest, most liquid listed firms. EMH forms: Weak (past prices), Semi-strong (all public info), and Strong (public + inside info).",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "fc-mas-037",
+    "subjectCode": "MAS",
+    "question": "State the Expenditure Approach to GDP and distinguish Fiscal Policy from Monetary Policy.",
+    "answer": "GDP = C + I + G + (X - M). Fiscal policy (government) adjusts taxation and public spending. Monetary policy (central bank / BSP) manages money supply and interest rates via policy rates, reserve requirements, and open-market operations.",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "fc-mas-038",
+    "subjectCode": "MAS",
+    "question": "Distinguish Demand-Pull vs. Cost-Push Inflation and the three main Types of Unemployment.",
+    "answer": "Demand-pull stems from excess aggregate demand; Cost-push stems from rising production input costs. Unemployment types: Frictional (job-search transitions), Structural (skills or industry mismatch), and Cyclical (economic downturns/recessions).",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "fc-mas-039",
+    "subjectCode": "MAS",
+    "question": "State the Price Elasticity of Demand (E_d) revenue rule and distinguish Substitute vs. Complement cross-elasticity.",
+    "answer": "If |E_d| > 1 (elastic), a price cut raises total revenue; if |E_d| < 1 (inelastic), a price hike raises total revenue. Positive cross-price elasticity indicates substitutes; negative cross-price elasticity indicates complements.",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "fc-mas-040",
+    "subjectCode": "MAS",
+    "question": "Compare the four Market Structures and state the universal Profit-Maximization and Short-Run Shutdown rules.",
+    "answer": "Perfect Competition (many price takers), Monopolistic Competition (differentiated products), Oligopoly (few interdependent firms), Monopoly (single seller). Maximize profit where MR = MC; shut down in the short run if Price < Average Variable Cost (AVC).",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
   }
 ]
