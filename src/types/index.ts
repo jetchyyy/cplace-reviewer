@@ -1,3 +1,6 @@
+export type SubjectCode = 'FAR' | 'AFAR' | 'AUD' | 'TAX' | 'RFBT' | 'MAS';
+export const SUBJECT_CODES: SubjectCode[] = ['FAR', 'AFAR', 'AUD', 'TAX', 'RFBT', 'MAS'];
+
 /** Theory = concepts and rules; problem = computations, entries and adjustments. */
 export type QuestionCategory = 'theory' | 'problem';
 
