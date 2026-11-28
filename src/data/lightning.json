@@ -549,7 +549,7 @@
     "statement": "A disclaimer is issued when possible effects of a scope limitation are material and pervasive.",
     "isTrue": true,
     "correction": "Material and pervasive inability to obtain evidence leads to a disclaimer.",
-    "reference": "PSA 705.9"
+    "reference": "PSA 705 (Revised).9"
   },
   {
     "id": "lt-aud-010",
@@ -557,14 +557,14 @@
     "statement": "An Emphasis of Matter paragraph modifies the auditor's opinion.",
     "isTrue": false,
     "correction": "It draws attention to a matter but does not modify the opinion.",
-    "reference": "PSA 706.8-9"
+    "reference": "PSA 706 (Revised).8-9"
   },
   {
     "id": "lt-aud-011",
     "subjectCode": "AUD",
-    "statement": "Key audit matters must be communicated in auditor's reports on listed entities.",
+    "statement": "Key audit matters must be communicated in auditor's reports on publicly traded (listed) entities.",
     "isTrue": true,
-    "correction": "PSA 701 applies to audits of listed entities.",
+    "correction": "PSA 701 applies to publicly traded entities, the term replacing \"listed entities\" for periods beginning on or after December 15, 2026.",
     "reference": "PSA 701.5"
   },
   {
@@ -668,13 +668,13 @@
     "subjectCode": "AUD",
     "statement": "General IT controls apply only to a single application such as payroll.",
     "isTrue": false,
-    "correction": "Application controls are specific; general controls cover the whole IT environment.",
+    "correction": "Information processing (application) controls are specific; general IT controls cover the whole IT environment.",
     "reference": "PSA 315 (Revised 2019)"
   },
   {
     "id": "lt-aud-025",
     "subjectCode": "AUD",
-    "statement": "Check digits are an example of an input application control.",
+    "statement": "Check digits are an example of an information processing (application) control over input.",
     "isTrue": true,
     "correction": "They validate codes such as account numbers on entry.",
     "reference": "IT controls"
@@ -682,10 +682,10 @@
   {
     "id": "lt-aud-026",
     "subjectCode": "AUD",
-    "statement": "Under PSA 700, only listed-entity reports put the Opinion section first.",
+    "statement": "Under PSA 700 (Revised), only reports on publicly traded entities put the Opinion section first.",
     "isTrue": false,
     "correction": "PSA 700 requires the Opinion section first in all auditor's reports.",
-    "reference": "PSA 700.23"
+    "reference": "PSA 700 (Revised), para. 23"
   },
   {
     "id": "lt-aud-027",

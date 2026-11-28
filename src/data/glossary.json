@@ -589,7 +589,7 @@
     "answer": "ADVERSE",
     "clue": "Opinion when misstatements are material and pervasive",
     "meaning": "Opinion expressed when misstatements are both material and pervasive",
-    "reference": "PSA 705.8"
+    "reference": "PSA 705 (Revised).8"
   },
   {
     "id": "gl-aud-015",
@@ -597,7 +597,7 @@
     "answer": "DISCLAIMER",
     "clue": "No opinion due to a pervasive inability to obtain evidence",
     "meaning": "Not expressing an opinion due to a possibly pervasive inability to get evidence",
-    "reference": "PSA 705.9"
+    "reference": "PSA 705 (Revised).9"
   },
   {
     "id": "gl-aud-016",
@@ -605,7 +605,7 @@
     "answer": "QUALIFIED",
     "clue": "Opinion when effects are material but not pervasive",
     "meaning": "Opinion expressed when effects are material but not pervasive",
-    "reference": "PSA 705.7"
+    "reference": "PSA 705 (Revised).7"
   },
   {
     "id": "gl-aud-017",
@@ -613,13 +613,13 @@
     "answer": "EMPHASIS",
     "clue": "___ of Matter: paragraph on a properly disclosed matter fundamental to users",
     "meaning": "Paragraph on a disclosed matter fundamental to users' understanding",
-    "reference": "PSA 706"
+    "reference": "PSA 706 (Revised)"
   },
   {
     "id": "gl-aud-018",
     "subjectCode": "AUD",
     "answer": "KAM",
-    "clue": "Most significant matters reported for listed entities (abbr.)",
+    "clue": "Most significant matters reported for publicly traded entities (abbr.)",
     "meaning": "Key audit matters: matters of most significance in the current audit",
     "reference": "PSA 701"
   },
@@ -653,7 +653,7 @@
     "answer": "PERVASIVE",
     "clue": "Effects not confined to specific elements of the statements",
     "meaning": "Effects not confined to specific elements, or fundamental to understanding",
-    "reference": "PSA 705.5"
+    "reference": "PSA 705 (Revised).5"
   },
   {
     "id": "gl-aud-023",

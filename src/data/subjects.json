@@ -54,19 +54,23 @@
     "code": "AUD",
     "difficulty": "Hard",
     "studyTime": "130 Hours",
-    "description": "Combines theory of auditing (professional ethics, standards, risk models) and auditing problems (substantive testing of accounting balances).",
+    "description": "Theory on auditing and attestation services and auditing practice: ethics and quality management, risk-based audits, internal control and IT, evidence and sampling, audits of the business cycles, reporting, and other assurance services.",
     "iconName": "FileText",
     "coverage": [
-      "Philippine Standards on Auditing (PSA) Overview",
-      "Auditor's Professional Ethics & Responsibilities",
-      "Audit Planning, Risk Assessment, and Materiality",
-      "Internal Control Evaluation and IT Environment Audits",
-      "Audit Evidence, Substantive Procedures, and Sampling",
+      "Fundamentals of Auditing and Assurance Services",
+      "Governance, Professional Ethics, and Quality Management",
+      "Audit Planning, Client Acceptance, Risk Assessment, and Materiality",
+      "Understanding the Entity and Internal Control Evaluation",
+      "Auditing in a Computerized Information Systems (CIS) Environment",
+      "Audit Evidence, Substantive Procedures, Documentation, and Sampling",
       "Audit of Cash and Cash Equivalents",
-      "Audit of Receivables & Sales Transactions",
-      "Audit of Inventories & Cost of Sales",
-      "Audit of Property, Plant, Equipment & Investments",
-      "Auditor's Reports & Modifying Opinions (PSA 700/705)"
+      "Audit of Receivables and Revenue Cycle (Order-to-Cash)",
+      "Audit of Inventories, Purchases, and Cost of Sales",
+      "Audit of PPE, Intangibles, and Investments",
+      "Audit of Liabilities, Payroll, and Equity",
+      "Completing the Audit and Post-Audit Responsibilities",
+      "Auditor's Reports, Modifying Opinions, and Communication",
+      "Other Assurance, Attestation, and Related Services"
     ]
   },
   {
