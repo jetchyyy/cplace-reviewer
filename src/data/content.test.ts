@@ -1,0 +1,54 @@
+import { describe, it, expect } from 'vitest';
+import glossaryRaw from './glossary.json';
+import lightningRaw from './lightning.json';
+import { SUBJECT_CODES, type GlossaryEntry, type LightningItem } from '../types';
+
+const glossary = glossaryRaw as GlossaryEntry[];
+const lightning = lightningRaw as LightningItem[];
+
+describe('glossary.json', () => {
+  it('has unique, well-formed ids', () => {
+    expect(new Set(glossary.map((g) => g.id)).size).toBe(glossary.length);
+    for (const g of glossary) expect(g.id).toMatch(new RegExp(`^gl-${g.subjectCode.toLowerCase()}-\\d{3}$`));
+  });
+  it('has at least 25 entries per subject', () => {
+    for (const s of SUBJECT_CODES) expect(glossary.filter((g) => g.subjectCode === s).length).toBeGreaterThanOrEqual(25);
+  });
+  it('uses single-word answers of 3-10 capital letters, unique within a subject', () => {
+    for (const g of glossary) expect(g.answer, g.id).toMatch(/^[A-Z]{3,10}$/);
+    for (const s of SUBJECT_CODES) {
+      const answers = glossary.filter((g) => g.subjectCode === s).map((g) => g.answer);
+      expect(new Set(answers).size, s).toBe(answers.length);
+    }
+  });
+  it('keeps clues and meanings short, and clues never give away the answer', () => {
+    for (const g of glossary) {
+      expect(g.clue.length, g.id).toBeLessThanOrEqual(80);
+      expect(g.meaning.length, g.id).toBeLessThanOrEqual(90);
+      expect(g.clue.toUpperCase().includes(g.answer), g.id).toBe(false);
+      expect(g.reference.length, g.id).toBeGreaterThan(0);
+    }
+  });
+});
+
+describe('lightning.json', () => {
+  it('has unique, well-formed ids and all fields', () => {
+    expect(new Set(lightning.map((l) => l.id)).size).toBe(lightning.length);
+    for (const l of lightning) {
+      expect(l.id).toMatch(new RegExp(`^lt-${l.subjectCode.toLowerCase()}-\\d{3}$`));
+      expect(typeof l.isTrue).toBe('boolean');
+      expect(l.statement.length).toBeGreaterThan(10);
+      expect(l.correction.length).toBeGreaterThan(10);
+      expect(l.reference.length).toBeGreaterThan(0);
+    }
+  });
+  it('has at least 25 statements per subject with 35-65% true', () => {
+    for (const s of SUBJECT_CODES) {
+      const items = lightning.filter((l) => l.subjectCode === s);
+      expect(items.length, s).toBeGreaterThanOrEqual(25);
+      const share = items.filter((l) => l.isTrue).length / items.length;
+      expect(share, s).toBeGreaterThanOrEqual(0.35);
+      expect(share, s).toBeLessThanOrEqual(0.65);
+    }
+  });
+});

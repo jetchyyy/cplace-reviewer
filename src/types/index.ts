@@ -99,3 +99,21 @@ export interface MockExamResult {
   timeSpent: number;
   timestamp: number;
 }
+
+export interface GlossaryEntry {
+  id: string; // gl-far-001
+  subjectCode: SubjectCode;
+  answer: string; // one word, A-Z, 3-10 letters
+  clue: string;
+  meaning: string;
+  reference: string;
+}
+
+export interface LightningItem {
+  id: string; // lt-tax-001
+  subjectCode: SubjectCode;
+  statement: string;
+  isTrue: boolean;
+  correction: string;
+  reference: string;
+}
