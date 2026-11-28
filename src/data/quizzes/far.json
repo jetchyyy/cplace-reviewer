@@ -41,8 +41,8 @@
       "P260,000",
       "P270,000"
     ],
-    "answer": 2,
-    "explanation": "Net Realizable Value (NRV) is defined as Estimated Selling Price minus Estimated Costs of Completion and Disposal.\nLet us compute LCNRV item-by-item:\n\n- Item X: Cost P120,000 vs. NRV P110,000 (P150,000 - P40,000) -> Lower is P110,000\n- Item Y: Cost P85,000 vs. NRV P80,000 (P90,000 - P10,000) -> Lower is P80,000\n- Item Z: Cost P65,000 vs. NRV P70,000 (P80,000 - P10,000) -> Lower is P65,000\n\nTotal Inventory Value = P110,000 + P80,000 + P65,000 = P260,000.",
+    "answer": 1,
+    "explanation": "Net Realizable Value (NRV) is defined as Estimated Selling Price minus Estimated Costs of Completion and Disposal.\nLet us compute LCNRV item-by-item:\n\n- Item X: Cost P120,000 vs. NRV P110,000 (P150,000 - P40,000) -> Lower is P110,000\n- Item Y: Cost P85,000 vs. NRV P80,000 (P90,000 - P10,000) -> Lower is P80,000\n- Item Z: Cost P65,000 vs. NRV P70,000 (P80,000 - P10,000) -> Lower is P65,000\n\nTotal Inventory Value = P110,000 + P80,000 + P65,000 = P255,000.",
     "difficulty": "easy",
     "topic": "Inventories",
     "reference": "PAS 2"

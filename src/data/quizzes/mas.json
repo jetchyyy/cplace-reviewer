@@ -41,14 +41,6 @@
       "Rate Variance: P1,600 Favorable; Efficiency Variance: P3,000 Favorable",
       "Rate Variance: P1,600 Unfavorable; Efficiency Variance: P3,000 Unfavorable"
     ],
-    "answer": 0,
-    "explanation": "Variance Calculations:\n\n1. **Direct Labor Rate Variance** = Actual Hours * (Standard Rate - Actual Rate)\n- Actual Rate = Actual Cost / Actual Hours = P49,600 / 3,200 hrs = P15.50 per hour.\n- Rate Variance = 3,200 hrs * (P15.00 - P15.50) = P1,600 Unfavorable (since we paid more than standard). Wait, let's look at the options. Option A says 'Rate Variance: P1,600 Favorable; Efficiency Variance: P3,000 Unfavorable'. Wait, is it Favorable or Unfavorable? Let's check: Actual cost is P49,600. Standard cost for actual hours = 3,200 hrs * P15 = P48,000. So we spent P49,600, which is P1,600 MORE than standard. That is indeed an Unfavorable rate variance.\nLet's calculate **Labor Efficiency Variance** = Standard Rate * (Standard Hours - Actual Hours)\n- Efficiency Variance = P15 * (3,000 hrs - 3,200 hrs) = -P3,000, which is P3,000 Unfavorable (we spent 200 hours more than standard).\nWait! In our option list, Option D has 'Rate Variance: P1,600 Unfavorable; Efficiency Variance: P3,000 Unfavorable'. So Option D is the correct option! Let's set the answer to 3 (which is index 3, i.e. Option D). Let's edit the answer to 3.",
-    "options": [
-      "Rate Variance: P1,600 Favorable; Efficiency Variance: P3,000 Unfavorable",
-      "Rate Variance: P1,600 Unfavorable; Efficiency Variance: P3,000 Favorable",
-      "Rate Variance: P1,600 Favorable; Efficiency Variance: P3,000 Favorable",
-      "Rate Variance: P1,600 Unfavorable; Efficiency Variance: P3,000 Unfavorable"
-    ],
     "answer": 3,
     "explanation": "Variance Calculations:\n\n1. **Labor Rate Variance** = Actual Hours * (Standard Rate - Actual Rate)\n- Actual Rate = P49,600 / 3,200 hours = P15.50/hour\n- Rate Variance = 3,200 * (P15.00 - P15.50) = P1,600 Unfavorable (Actual rate is higher than standard rate)\n\n2. **Labor Efficiency Variance** = Standard Rate * (Standard Hours Allowed - Actual Hours used)\n- Efficiency Variance = P15 * (3,000 - 3,200) = P3,000 Unfavorable (Actual hours used exceeded standard hours allowed).",
     "difficulty": "hard",

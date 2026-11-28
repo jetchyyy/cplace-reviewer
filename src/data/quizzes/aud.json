@@ -29,7 +29,7 @@
     "explanation": "Audit Risk Formula: Audit Risk (AR) = Inherent Risk (IR) * Control Risk (CR) * Detection Risk (DR).\nTo keep overall Audit Risk at an acceptably low level, if IR and CR are assessed as high (meaning Risk of Material Misstatement is high), the auditor must set Detection Risk (DR) to a low level. A lower planned detection risk means the auditor must perform more rigorous substantive testing, thereby gathering more persuasive and extensive audit evidence.",
     "difficulty": "medium",
     "topic": "Audit Planning, Risk Assessment, and Materiality",
-    "reference": "PSA 315 / PSA 320"
+    "reference": "PSA 200 / PSA 315 / PSA 330"
   },
   {
     "id": "aud-003",
@@ -50,7 +50,7 @@
   {
     "id": "aud-004",
     "category": "theory",
-    "question": "Which of the following situations would most likely lead to an auditor expressing a Qualified Opinion or Adverse Opinion under PSA 705?",
+    "question": "Which of the following situations would most likely lead to an auditor expressing an Adverse Opinion under PSA 705?",
     "options": [
       "The auditor is unable to obtain sufficient appropriate audit evidence due to a limitation imposed by the client",
       "The financial statements contain a material misstatement that is not pervasive to the statements",
@@ -58,10 +58,10 @@
       "An extreme uncertainty exists regarding the entity's ability to continue as a going concern, which is fully disclosed"
     ],
     "answer": 2,
-    "explanation": "According to PSA 705:\n- **Qualified Opinion** is expressed when the auditor, having obtained sufficient appropriate audit evidence, concludes that misstatements, individually or in the aggregate, are material but NOT pervasive to the financial statements.\n- **Adverse Opinion** is expressed when misstatements are both material AND pervasive.\n- A scope limitation (inability to obtain evidence) leads to a Qualified or Disclaimer of Opinion.",
+    "explanation": "According to PSA 705:\n- **Qualified Opinion** is expressed when the auditor, having obtained sufficient appropriate audit evidence, concludes that misstatements, individually or in the aggregate, are material but NOT pervasive to the financial statements.\n- **Adverse Opinion** is expressed when misstatements are both material AND pervasive.\n- A scope limitation (inability to obtain evidence) leads to a Qualified or Disclaimer of Opinion.\n\nOnly a misstatement that is both material and pervasive leads to an Adverse Opinion. A material but not pervasive misstatement, or a material scope limitation that is not pervasive, leads to a Qualified Opinion; a pervasive scope limitation leads to a Disclaimer.",
     "difficulty": "medium",
     "topic": "Auditor's Reports & Modifying Opinions (PSA 700/705)",
-    "reference": "PSA 705"
+    "reference": "PSA 705 (Revised)"
   },
   {
     "id": "aud-005",
@@ -119,7 +119,7 @@
       "Reconciling bank accounts monthly",
       "Preparing an aging of accounts receivable",
       "Comparing daily cash receipts journal entries with the details on duplicate deposit slips",
-      "Mating customer purchase orders with bills of lading"
+      "Matching customer purchase orders with bills of lading"
     ],
     "answer": 2,
     "explanation": "Lapping is an accounting fraud technique where an employee steals cash receipts from customer A and covers the shortage by applying cash receipts from customer B. To detect lapping, auditors check if cash receipts are credited to the correct accounts. Comparing the daily cash receipts journal with duplicate deposit slips (which show individual check and cash breakdowns) detects differences in payment timing and source.",

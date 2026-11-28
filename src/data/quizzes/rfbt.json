@@ -25,11 +25,11 @@
       "P45,000",
       "P30,000"
     ],
-    "answer": 2,
-    "explanation": "Step 1: In a solidary obligation, each debtor is liable for the entire debt. The total debt is P90,000. Since there are three debtors (A, B, C) and no specific shares are stated, their internal shares are equal (P30,000 each).\n\nStep 2: X releases A from his share of the obligation. A's share is P30,000. The remaining joint debt is P60,000 (P90,000 - P30,000).\n\nStep 3: B becomes insolvent. Under Article 1217 of the Civil Code, the insolvency of one solidary debtor must be absorbed by the other co-debtors (A and C) in proportion to their shares. Even though A was released from the joint debt to X, A is still responsible internally to contribute his share of B's insolvency. B's share is P30,000, which must be split between A and C (P15,000 each).\n\nStep 4: The amount X can collect from C is C's share (P30,000) plus C's portion of B's insolvency (P15,000) = P45,000. (C can later seek reimbursement from A for A's P15,000 share of B's insolvency).",
+    "answer": 1,
+    "explanation": "Step 1: In a solidary obligation, the creditor may collect the entire debt from any one of the debtors (Art. 1216). Internally, with no shares stated, A, B and C each bear P30,000.\n\nStep 2: X remits A's share of P30,000. This reduces the debt to P60,000, for which B and C remain SOLIDARILY liable to X (Art. 1215).\n\nStep 3: Because B and C are solidary debtors of the remaining P60,000, X can collect the full P60,000 from C. B's insolvency does not reduce what X may demand from C.\n\nStep 4: The insolvency of B is settled internally after payment. B's P30,000 share is borne by the other co-debtors in proportion to their shares (Art. 1217), so C may recover P15,000 from A. Under Art. 1219, A's release by the creditor does not free A from this responsibility to co-debtors. C's net burden is therefore P45,000, but the amount X can collect from C is P60,000.",
     "difficulty": "hard",
     "topic": "Law on Obligations (Art. 1156 - 1304)",
-    "reference": "Civil Code Art. 1217"
+    "reference": "Civil Code Arts. 1215, 1216, 1217, 1219"
   },
   {
     "id": "rfbt-003",
@@ -58,7 +58,7 @@
       "Minimum of 15 incorporators; Paid-up capital must be at least P250,000"
     ],
     "answer": 2,
-    "explanation": "Under the Revised Corporation Code (RA 11232):\n1. Incorporators can be any person, partnership, association, or corporation, singly or jointly. Thus, a single person can form a One Person Corporation (OPC).\n2. The 25%-25% subscription and paid-up capital requirements under the old code were repealed. Corporations are no longer required to have a minimum authorized capital stock, unless required by special law (e.g., banks, insurance companies).",
+    "explanation": "Under the Revised Corporation Code (RA 11232):\n1. Incorporators can be any person, partnership, association, or corporation, singly or jointly. Thus, a single person can form a One Person Corporation (OPC).\n2. The 25%-25% subscription and paid-up capital requirements under the old code were repealed for initial incorporation (though still required for increases in authorized capital stock under Sec. 37). Corporations are no longer required to have a minimum authorized capital stock, unless required by special law (e.g., banks, insurance companies).",
     "difficulty": "medium",
     "topic": "Revised Corporation Code (RA 11232)",
     "reference": "Revised Corporation Code Sec. 10 / Sec. 12"
@@ -138,10 +138,10 @@
       "There is no limit to share capital ownership"
     ],
     "answer": 0,
-    "explanation": "Under Section 73 of the Cooperative Code (RA 9520), no member of a cooperative other than a cooperative itself shall own or hold more than ten percent (10%) of the share capital of the cooperative. This ensures democratic control and prevents individual domination.",
+    "explanation": "Under Article 73 of the Cooperative Code (RA 9520), no member of a cooperative other than a cooperative itself shall own or hold more than ten percent (10%) of the share capital of the cooperative. This ensures democratic control and prevents individual domination.",
     "difficulty": "easy",
     "topic": "Cooperative Code of the Philippines (RA 9520)",
-    "reference": "RA 9520 Section 73"
+    "reference": "RA 9520 Article 73"
   },
   {
     "id": "rfbt-010",
@@ -314,9 +314,9 @@
       "P2,000,000"
     ],
     "answer": 2,
-    "explanation": "The PDIC, exercising its authority under its Charter (RA 3591, as amended by RA 10846), increased the maximum deposit insurance coverage from P500,000 to P1,000,000 per depositor, per bank, effective March 15, 2025.\n\nCoverage applies to the total of all deposit accounts of a depositor in the same bank, in the same right and capacity. Joint accounts are covered separately from individual accounts.",
+    "explanation": "The PDIC, exercising its authority under its Charter (RA 3591, as amended by RA 11840, which allows the PDIC Board to adjust the maximum coverage), increased the maximum deposit insurance coverage from P500,000 to P1,000,000 per depositor, per bank, effective March 15, 2025.\n\nCoverage applies to the total of all deposit accounts of a depositor in the same bank, in the same right and capacity. Joint accounts are covered separately from individual accounts.",
     "difficulty": "medium",
     "topic": "Securities Regulation Code (SRC) & PDIC Charter",
-    "reference": "RA 3591 as amended by RA 10846"
+    "reference": "RA 3591 as amended by RA 11840"
   }
 ]
