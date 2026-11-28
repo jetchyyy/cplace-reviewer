@@ -26,10 +26,10 @@
       "P180,000; The 8% tax rate is applied to the combined net income"
     ],
     "answer": 2,
-    "explanation": "Mixed income earners (those receiving compensation and business/professional income simultaneously) are taxed as follows under the TRAIN Law and EOPT Act:\n- Compensation Income is always subject to the graduated tax rates.\n- Business/Professional Income can be subject to the 8% income tax rate on gross sales, provided gross sales do not exceed the VAT threshold (P3,000,000).\n- Critical Rule: Under the 8% option, a mixed income earner is NOT allowed the P250,000 deduction against business income. The P250,000 deduction is already applied in the graduated rate schedule for compensation income.\n\nCalculation:\nBusiness Tax = Gross Business Sales (P1,500,000) x 8% = P120,000. (The regular graduated tax will be computed separately for the P800,000 compensation income.)",
+    "explanation": "Mixed income earners (those receiving compensation and business/professional income simultaneously) are taxed as follows under the TRAIN Law:\n- Compensation Income is always subject to the graduated tax rates.\n- Business/Professional Income can be subject to the 8% income tax rate on gross sales, provided gross sales do not exceed the VAT threshold (P3,000,000).\n- Critical Rule: Under the 8% option, a mixed income earner is NOT allowed the P250,000 deduction against business income. The P250,000 deduction is already applied in the graduated rate schedule for compensation income.\n\nCalculation:\nBusiness Tax = Gross Business Sales (P1,500,000) x 8% = P120,000. (The regular graduated tax will be computed separately for the P800,000 compensation income.)",
     "difficulty": "hard",
     "topic": "Individual Income Taxation (Compensation, Business & Passive)",
-    "reference": "NIRC Sec. 24(A)(2) as amended by RA 10963 and RA 11976"
+    "reference": "NIRC Sec. 24(A)(2) as amended by RA 10963; RR 8-2018"
   },
   {
     "id": "tax-003",
@@ -82,7 +82,7 @@
   {
     "id": "tax-006",
     "category": "theory",
-    "question": "Under Philippine tax rules, a taxpayer receives a Final Assessment Notice (FAN) from the BIR on June 1, 2026. The taxpayer wants to dispute the assessment. What is the period allowed for filing an administrative protest, and what is the period for submitting supporting documents?",
+    "question": "Under Philippine tax rules, a taxpayer receives a Final Assessment Notice (FAN) from the BIR on June 1, 2026. The taxpayer wants to dispute the assessment by filing a request for reinvestigation. What is the period allowed for filing an administrative protest, and what is the period for submitting supporting documents?",
     "options": [
       "30 days to protest; 60 days from filing the protest to submit supporting documents",
       "15 days to protest; 30 days from filing to submit supporting documents",
@@ -274,15 +274,15 @@
   {
     "id": "tax-018",
     "category": "theory",
-    "question": "After filing an administrative protest in the form of a request for reinvestigation against a Final Assessment Notice (FAN/FLD), within how many days must the taxpayer submit all relevant supporting documents?",
+    "question": "Under Section 228 of the NIRC, a Preliminary Assessment Notice (PAN) is generally required before a final assessment is issued. In which of the following cases is a PAN NOT required?",
     "options": [
-      "30 days from receipt of the FAN",
-      "60 days from the filing of the protest",
-      "180 days from the filing of the protest",
-      "30 days from the filing of the protest"
+      "A deficiency arising from a mathematical error in the computation of the tax as appearing on the face of the return",
+      "A deficiency arising from expenses disallowed during a field audit",
+      "A deficiency arising from undeclared sales discovered through third-party information",
+      "A deficiency arising from input VAT disallowed for lack of valid invoices"
     ],
-    "answer": 1,
-    "explanation": "Under Section 228 of the NIRC:\n1. The protest must be filed within 30 days from receipt of the assessment.\n2. Relevant supporting documents must be submitted within 60 days from the filing of the protest. Otherwise, the assessment becomes final.\n3. The CIR has 180 days from submission of documents to act on the protest.\n4. The taxpayer may appeal to the CTA within 30 days from receipt of the adverse decision or from the lapse of the 180-day period.\n\nThe 60-day period for submitting documents applies to a request for REINVESTIGATION. For a request for reconsideration (no new evidence), the 180-day period runs from the filing of the protest (RR 18-2013).",
+    "answer": 0,
+    "explanation": "Section 228 lists cases where the taxpayer need not first be informed of the findings through a PAN, including when:\n(a) the deficiency results from a mathematical error in the computation of the tax as appearing on the face of the return;\n(b) there is a discrepancy between the tax withheld and the amount actually remitted by the withholding agent;\n(c) a taxpayer who opted to claim a refund or tax credit of excess creditable withholding tax for a period also carried it over and applied it against the tax due for the next quarters;\n(d) excise tax was not paid on excisable articles; or\n(e) an article locally purchased or imported by an exempt person was sold, traded or transferred to non-exempt persons.\n\nDisallowed expenses, undeclared sales and disallowed input VAT found in an audit are ordinary audit findings, so due process requires a PAN first (RR 18-2013).",
     "difficulty": "medium",
     "topic": "Tax Remedies, Assessment & Judicial Appeals",
     "reference": "NIRC Sec. 228; RR 18-2013"
@@ -506,10 +506,10 @@
       "P172,000"
     ],
     "answer": 1,
-    "explanation": "Under the 8% option (NIRC Sec. 24(A)(2)(b) as amended by RA 11976), the tax base is gross sales PLUS other non-operating income, less P250,000 for a purely self-employed individual.\n\nGross sales P2,400,000\nAdd: non-operating income P100,000\nTotal P2,500,000\nLess: amount exempt (P250,000)\nTax base P2,250,000\nIncome tax = P2,250,000 x 8% = P180,000\n\nThe 8% tax is in lieu of the graduated income tax AND the 3% percentage tax.",
+    "explanation": "Under the 8% option (NIRC Sec. 24(A)(2)(b) as amended by RA 10963), the tax base is gross sales PLUS other non-operating income, less P250,000 for a purely self-employed individual.\n\nGross sales P2,400,000\nAdd: non-operating income P100,000\nTotal P2,500,000\nLess: amount exempt (P250,000)\nTax base P2,250,000\nIncome tax = P2,250,000 x 8% = P180,000\n\nThe 8% tax is in lieu of the graduated income tax AND the 3% percentage tax.",
     "difficulty": "medium",
     "topic": "Individual Income Taxation (Compensation, Business & Passive)",
-    "reference": "NIRC Sec. 24(A)(2)(b) as amended by RA 10963 and RA 11976; RR 8-2018"
+    "reference": "NIRC Sec. 24(A)(2)(b) as amended by RA 10963; RR 8-2018"
   },
   {
     "id": "tax-033",
@@ -522,10 +522,10 @@
       "P140,000"
     ],
     "answer": 1,
-    "explanation": "For INDIVIDUALS, the OSD is 40% of GROSS SALES (not gross income) under NIRC Sec. 34(L) as amended by RA 11976. Cost of sales is not separately deducted.\n\nGross sales P2,000,000\nLess: OSD (40% x P2,000,000) (P800,000)\nTaxable income P1,200,000\n\nTax: P102,500 + 25% x (P1,200,000 - P800,000) = P102,500 + P100,000 = P202,500\n\nCommon errors:\n- P86,500: OSD computed on gross income (the rule for corporations).\n- P82,500: itemized deductions used instead.\n- P140,000: the 8% option, which he did not elect.",
+    "explanation": "For INDIVIDUALS, the OSD is 40% of GROSS SALES (not gross income) under NIRC Sec. 34(L). Cost of sales is not separately deducted.\n\nGross sales P2,000,000\nLess: OSD (40% x P2,000,000) (P800,000)\nTaxable income P1,200,000\n\nTax: P102,500 + 25% x (P1,200,000 - P800,000) = P102,500 + P100,000 = P202,500\n\nCommon errors:\n- P86,500: OSD computed on gross income (the rule for corporations).\n- P82,500: itemized deductions used instead.\n- P140,000: the 8% option, which he did not elect.",
     "difficulty": "hard",
     "topic": "Individual Income Taxation (Compensation, Business & Passive)",
-    "reference": "NIRC Sec. 34(L) and Sec. 24(A)(2)(a) as amended by RA 11976; RR 16-2008"
+    "reference": "NIRC Sec. 34(L) and Sec. 24(A)(2)(a) as amended by RA 10963; RR 16-2008"
   },
   {
     "id": "tax-034",
@@ -653,7 +653,7 @@
     "explanation": "The 8% option is NOT available because gross sales exceed the P3,000,000 VAT threshold. She is taxed at the graduated rates.\n\nGross sales P4,000,000\nLess: itemized deductions (P1,000,000)\nTaxable income P3,000,000\n\nTax: P402,500 + 30% x (P3,000,000 - P2,000,000) = P402,500 + P300,000 = P702,500\n\nDistractors: P300,000 (8% option, not allowed); P522,500 (OSD, which she did not choose); P810,000 (2018-2022 rate table).",
     "difficulty": "medium",
     "topic": "Individual Income Taxation (Compensation, Business & Passive)",
-    "reference": "NIRC Sec. 24(A)(2)(a) and (b) as amended by RA 10963 and RA 11976"
+    "reference": "NIRC Sec. 24(A)(2)(a) and (b) as amended by RA 10963"
   },
   {
     "id": "tax-042",
@@ -813,7 +813,7 @@
     "explanation": "A GPP is not taxed as an entity; partners pay tax on their distributive share at the graduated rates. A GPP partner cannot use the 8% option on her share.\n\nGPP net income = P5,000,000 - P2,000,000 = P3,000,000\nBea's share (50%) = P1,500,000\nTax: P102,500 + 25% x (P1,500,000 - P800,000) = P102,500 + P175,000 = P277,500\n\nDistractors: P750,000 taxes the GPP itself at 25%; P180,000 wrongly applies the 8% option; P340,000 uses the 2018-2022 rate table.",
     "difficulty": "hard",
     "topic": "Partnerships, Estates & Trusts Taxation",
-    "reference": "NIRC Sec. 26 as amended by RA 11976; RR 8-2018"
+    "reference": "NIRC Sec. 26; RR 8-2018"
   },
   {
     "id": "tax-052",
@@ -1338,7 +1338,7 @@
       "P16,000"
     ],
     "answer": 2,
-    "explanation": "RR 16-2023, as amended by RR 5-2025 (effective February 2025), requires e-marketplace operators and digital financial services providers to withhold 0.5% (1/2%) creditable withholding tax on gross remittances to online sellers or merchants (formerly expressed as 1% of one-half of gross remittances). Sellers whose annual gross remittances do not exceed P500,000 remain exempt upon submitting a sworn declaration.\n\nWithholding tax = P800,000 x 0.5% = P4,000\n\nP8,000 wrongly applies 1% to the full remittance.",
+    "explanation": "RR 16-2023, as amended by RR 5-2025 (issued February 27, 2025; effective March 2025), requires e-marketplace operators and digital financial services providers to withhold 0.5% (1/2%) creditable withholding tax on gross remittances to online sellers or merchants (formerly expressed as 1% of one-half of gross remittances). Sellers whose annual gross remittances do not exceed P500,000 remain exempt upon submitting a sworn declaration.\n\nWithholding tax = P800,000 x 0.5% = P4,000\n\nP8,000 wrongly applies 1% to the full remittance.",
     "difficulty": "hard",
     "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
     "reference": "RR 2-98 as amended by RR 16-2023 and RR 5-2025; RMC 8-2024"
@@ -1501,7 +1501,7 @@
     "explanation": "The EOPT Act classifies taxpayers as micro (gross sales below P3,000,000), small (P3,000,000 to below P20,000,000), medium, and large. For MICRO and SMALL taxpayers, it reduced:\n- the surcharge from 25% to 10%,\n- the interest to 50% of the regular rate (6% instead of 12%), and\n- the compromise penalty for certain invoicing violations by at least 50%.\n\nThe 50% surcharge for willful neglect or fraud is not reduced.",
     "difficulty": "medium",
     "topic": "Tax Remedies, Assessment & Judicial Appeals",
-    "reference": "NIRC Secs. 248 and 249 as amended by RA 11976; RR 6-2024"
+    "reference": "RA 11976 Sec. 45; NIRC Secs. 248 and 249; RR 6-2024"
   },
   {
     "id": "tax-095",
@@ -1690,10 +1690,10 @@
       "Failure to pay DST renders the loan contract void ab initio and unenforceable even if the DST is later paid"
     ],
     "answer": 2,
-    "explanation": "Three core DST rules under Title VII of the NIRC apply:\n1. Liability (Sec. 173): Parties are jointly and severally liable; whenever one party is exempt from DST, the other party who is NOT exempt is directly liable for the full tax.\n2. Filing and payment deadline (Sec. 200): Generally within five (5) days after the close of the month when the taxable document was made, signed, issued, accepted, or transferred (here, August 5, 2026).\n3. Effect of failure to stamp (Sec. 201): Failure to pay DST does NOT render a contract void; however, the unstamped instrument cannot be recorded, notarized, or admitted in evidence in any court until the requisite DST and penalties are paid.",
+    "explanation": "Three core DST rules under Title VII of the NIRC apply:\n1. Liability (Sec. 173): Parties are jointly and severally liable; whenever one party is exempt from DST, the other party who is NOT exempt is directly liable for the full tax.\n2. Filing and payment deadline (NIRC Sec. 200(B) as implemented by RR 6-2001 and RMC 67-2024): Generally within five (5) days after the close of the month when the taxable document was made, signed, issued, accepted, or transferred (here, August 5, 2026).\n3. Effect of failure to stamp (Sec. 201): Failure to pay DST does NOT render a contract void; however, the unstamped instrument cannot be recorded, notarized, or admitted in evidence in any court until the requisite DST and penalties are paid.",
     "difficulty": "easy",
     "topic": "Documentary Stamp Tax (DST)",
-    "reference": "NIRC Secs. 173, 200 and 201"
+    "reference": "NIRC Secs. 173, 200(B) and 201; RR 6-2001; RMC 67-2024"
   },
   {
     "id": "tax-107",
@@ -1732,16 +1732,16 @@
     "category": "problem",
     "question": "In 2026, Sierra Mining Corp., a large-scale metallic mining contractor operating OUTSIDE a mineral reservation, extracted metallic minerals with an actual market value of gross output of P100,000,000. Its net income margin from mining operations was 25%. Under NIRC Sec. 151 and RA 12253 (Enhanced Fiscal Regime for Large-Scale Metallic Mining Act), what are its excise tax on mineral products and its margin-based royalty payable to the BIR?",
     "options": [
-      "Excise tax: P4,000,000; Royalty: P2,000,000",
+      "Excise tax: P4,000,000; Royalty: P500,000",
       "Excise tax: P4,000,000; Royalty: P5,000,000",
-      "Excise tax: P0; Royalty: P2,000,000",
-      "Excise tax: P4,000,000; Royalty: P1,000,000"
+      "Excise tax: P0; Royalty: P500,000",
+      "Excise tax: P4,000,000; Royalty: P2,000,000"
     ],
     "answer": 0,
-    "explanation": "Under RA 12253 (Enhanced Fiscal Regime for Large-Scale Metallic Mining Act, signed September 2025, effective 2026):\n1. Excise tax: The 4% excise tax on the actual market value of gross output of mineral products (NIRC Sec. 151) is RETAINED regardless of profitability.\n   Excise tax = P100,000,000 x 4% = P4,000,000.\n2. Margin-based royalty outside mineral reservations (collected by the BIR): 0.1% floor if margin <= 0%; 1% (>0% to 15%); 2% (>15% to 30%); 3% (>30% to 45%); 4% (>45% to 60%); 5% (>60%).\n   At a 25% margin (>15% to 30% tier), the royalty rate is 2%.\n   Royalty = P100,000,000 x 2% = P2,000,000.\n\nDistractors: P5,000,000 applies the 5% flat royalty for operations INSIDE a mineral reservation; P0 wrongly assumes the 4% excise tax was abolished; P1,000,000 uses the 1% tier.",
+    "explanation": "Under RA 12253 (Enhanced Fiscal Regime for Large-Scale Metallic Mining Act), which inserted NIRC Sec. 151-A:\n1. Excise tax: the 4% excise tax on the actual market value of gross output of mineral products (NIRC Sec. 151) is retained regardless of profitability.\n   Excise tax = P100,000,000 x 4% = P4,000,000.\n2. Margin-based royalty OUTSIDE mineral reservations is imposed on INCOME from metallic mining operations (Sec. 151-A(A)(2)), at rates from 1% to 5% depending on the margin (a 0.1% floor of gross output applies when the margin is zero or negative). At a 25% margin, the rate is 2%.\n   Income from mining operations = P100,000,000 x 25% = P25,000,000\n   Royalty = P25,000,000 x 2% = P500,000.\n\nDistractors: P2,000,000 wrongly applies the 2% rate to gross output; P5,000,000 applies the 5% royalty on gross output that is for operations INSIDE a mineral reservation; P0 excise wrongly assumes the 4% excise tax was abolished.",
     "difficulty": "hard",
     "topic": "Excise Taxes",
-    "reference": "NIRC Sec. 151; RA 12253 (Enhanced Fiscal Regime for Large-Scale Metallic Mining Act)"
+    "reference": "NIRC Secs. 151 and 151-A; RA 12253; RMC 93-2026"
   },
   {
     "id": "tax-110",
@@ -1770,10 +1770,10 @@
       "LGUs may impose an RBE Local Tax (RBELT) of up to 2% of gross income on RBEs under ITH or EDR (in lieu of all local taxes, fees, and charges), and RBE VAT zero-rating on local purchases now uses the broader 'directly attributable' standard covering janitorial, security, financial, consultancy, and administrative services"
     ],
     "answer": 3,
-    "explanation": "CREATE MORE (RA 12066, effective November 28, 2024; RR 9-2025) introduced two major incentive enhancements for RBEs:\n1. RBE Local Tax (RBELT): LGUs may enact an ordinance imposing RBELT at not more than 2% of gross income on RBEs enjoying ITH or EDR, in lieu of all local taxes, fees, and charges. RBEs under the 5% SCIT are NOT subject to RBELT because SCIT is already in lieu of all national and local taxes.\n2. Broadened VAT zero-rating/exemption: Replaces the restrictive 'directly and exclusively used' standard with 'directly attributable' to the registered project or activity, explicitly covering janitorial, security, financial, consultancy, marketing, HR, legal, and accounting services.",
+    "explanation": "CREATE MORE (RA 12066, effective November 28, 2024; RR 10-2025 and DOF-DILG JMC No. 01-2026) introduced two major incentive enhancements for RBEs:\n1. RBE Local Tax (RBELT): LGUs may enact an ordinance imposing RBELT at not more than 2% of gross income on RBEs enjoying ITH or EDR, in lieu of all local taxes, fees, and charges. RBEs under the 5% SCIT are NOT subject to RBELT because SCIT is already in lieu of all national and local taxes.\n2. Broadened VAT zero-rating/exemption: Replaces the restrictive 'directly and exclusively used' standard with 'directly attributable' to the registered project or activity, explicitly covering janitorial, security, financial, consultancy, marketing, HR, legal, and accounting services.",
     "difficulty": "medium",
     "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)",
-    "reference": "NIRC Secs. 294 and 295 as amended by RA 12066 (CREATE MORE); RR 9-2025"
+    "reference": "NIRC Secs. 294(F) and 295 as amended by RA 12066 (CREATE MORE); RR 10-2025; DOF-DILG JMC No. 01-2026"
   },
   {
     "id": "tax-112",
