@@ -1,0 +1,17 @@
+[
+  {
+    "id": "fc-005",
+    "subjectCode": "AUD",
+    "question": "Define the Audit Risk Model equation and its components.",
+    "answer": "AR = IR * CR * DR.\nAR (Audit Risk): Risk of inappropriate opinion.\nIR (Inherent Risk): Susceptibility to material misstatement assuming no internal controls.\nCR (Control Risk): Risk that controls fail to prevent/detect misstatements.\nDR (Detection Risk): Risk that auditor procedures fail to detect misstatements.",
+    "topic": "Audit Planning"
+  },
+  {
+    "id": "fc-006",
+    "subjectCode": "AUD",
+    "question": "Under PSA 505, when can an auditor use negative confirmation requests?",
+    "options": null,
+    "answer": "Only when: (1) RMM is low, (2) population contains large number of small homogeneous balances, (3) expected error rate is low, and (4) auditor expects respondents will not disregard requests.",
+    "topic": "Audit Evidence"
+  }
+]

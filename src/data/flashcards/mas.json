@@ -1,0 +1,16 @@
+[
+  {
+    "id": "fc-011",
+    "subjectCode": "MAS",
+    "question": "How do you compute the Breakeven Point in Sales Pesos using CVP concepts?",
+    "answer": "Breakeven Sales = Total Fixed Costs / Contribution Margin (CM) Ratio,\nwhere CM Ratio = (Selling Price - Variable Cost) / Selling Price.",
+    "topic": "CVP Analysis"
+  },
+  {
+    "id": "fc-012",
+    "subjectCode": "MAS",
+    "question": "Explain the difference in treatment of fixed manufacturing overhead between Variable and Absorption Costing.",
+    "answer": "Variable costing treats fixed manufacturing overhead as a period cost (expensed in full immediately). Absorption costing treats it as a product cost (capitalized in inventory and expensed when sold).",
+    "topic": "Costing Methods"
+  }
+]

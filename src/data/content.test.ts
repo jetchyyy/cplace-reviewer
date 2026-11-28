@@ -54,3 +54,17 @@ describe('lightning.json', () => {
     }
   });
 });
+
+import { FLASHCARDS } from './flashcards';
+
+describe('flashcards', () => {
+  it('has unique ids and complete cards for known subjects', () => {
+    expect(new Set(FLASHCARDS.map((f) => f.id)).size).toBe(FLASHCARDS.length);
+    for (const f of FLASHCARDS) {
+      expect(SUBJECT_CODES as string[]).toContain(f.subjectCode);
+      expect(f.question.length, f.id).toBeGreaterThan(5);
+      expect(f.answer.length, f.id).toBeGreaterThan(2);
+      expect(f.topic.length, f.id).toBeGreaterThan(0);
+    }
+  });
+});

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "fc-007",
+    "subjectCode": "TAX",
+    "question": "What is the flat income tax rate available to self-employed individuals under the TRAIN Law, and the threshold?",
+    "answer": "8% on gross sales/receipts (and other non-operating income) in excess of P250,000, available only if gross sales/receipts do not exceed the VAT threshold of P3,000,000.",
+    "topic": "Individual Income Tax"
+  },
+  {
+    "id": "fc-008",
+    "subjectCode": "TAX",
+    "question": "Under the CREATE Law, what is the default RCIT rate for domestic corporations in general and for MSMEs?",
+    "answer": "General domestic corporations: 25% RCIT.\nMSMEs (taxable income <= P5M AND total assets excluding land <= P100M): 20% RCIT.",
+    "topic": "Corporate Income Tax"
+  }
+]

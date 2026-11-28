@@ -5,7 +5,7 @@ import { PageWrapper } from '../components/layout/PageWrapper';
 import { Button } from '../components/common/Button';
 import { Card } from '../components/common/Card';
 import { Flashcard } from '../components/cards/Flashcard';
-import flashcardsData from '../data/flashcards.json';
+import flashcardsData from '../data/flashcards';
 import { Flashcard as FlashcardType, Bookmark } from '../types';
 import { useLocalStorage } from '../hooks/useLocalStorage';
 import { shuffleArray } from '../lib/utils';
