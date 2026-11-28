@@ -4,13 +4,279 @@
     "subjectCode": "FAR",
     "question": "What is the accounting definition of Net Realizable Value (NRV) under PAS 2?",
     "answer": "NRV is the estimated selling price in the ordinary course of business less the estimated costs of completion and the estimated costs necessary to make the sale.",
-    "topic": "Inventories"
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
   },
   {
     "id": "fc-002",
     "subjectCode": "FAR",
     "question": "Explain the difference between a change in accounting policy and a change in accounting estimate under PAS 8.",
-    "answer": "A change in accounting policy is accounted for retroactively (revising prior periods), whereas a change in accounting estimate is accounted for prospectively (affecting the current and future periods only).",
-    "topic": "Accounting Estimates & Policies"
+    "answer": "A change in accounting policy follows the new PFRS's transitional provisions, or is applied retrospectively (adjusting opening equity and comparatives) if voluntary or without transitional rules. A change in accounting estimate is applied prospectively (current and future periods only).",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "fc-far-003",
+    "subjectCode": "FAR",
+    "question": "What is the FSRSC, and what BOA resolution renamed it from FRSC?",
+    "answer": "The Financial and Sustainability Reporting Standards Council (FSRSC) is the Philippines' accounting and sustainability standard-setting body, renamed from FRSC under BOA Resolution No. 44, Series of 2022 to adopt IFRS Sustainability Disclosure Standards alongside PFRS.",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "fc-far-004",
+    "subjectCode": "FAR",
+    "question": "What is the primary role of the Philippine Interpretations Committee (PIC)?",
+    "answer": "Created by the FSRSC, the PIC assists in establishing and improving Philippine financial reporting standards by issuing implementation guidance (PIC Q&As) on PFRS and Philippine-specific accounting issues not explicitly addressed by IFRIC.",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "fc-far-005",
+    "subjectCode": "FAR",
+    "question": "What is the BOA \"6-month rule\" for new accounting standards in the CPALE, and what are the four sectors of practice under RA 9298?",
+    "answer": "New standards are examinable in CPALE only if in effect for at least six months by exam date (unless BOA advises otherwise). The four RA 9298 sectors are Public Accountancy, Commerce and Industry, Education/Academe, and Government.",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "fc-far-006",
+    "subjectCode": "FAR",
+    "question": "Under the 2018 Conceptual Framework, distinguish fundamental from enhancing qualitative characteristics.",
+    "answer": "Fundamental characteristics are relevance and faithful representation (complete, neutral, free from error; neutrality is supported by prudence). Enhancing characteristics are comparability, verifiability, timeliness, and understandability.",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "fc-far-007",
+    "subjectCode": "FAR",
+    "question": "How does the 2018 Conceptual Framework define an asset and a liability?",
+    "answer": "An asset is a present economic resource controlled by the entity from past events. A liability is a present obligation to transfer an economic resource from past events that the entity has no practical ability to avoid.",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "fc-far-008",
+    "subjectCode": "FAR",
+    "question": "Which adjusting entries are normally reversed at the start of the next accounting period?",
+    "answer": "All accruals (accrued expenses and accrued income) and deferrals initially recorded in nominal accounts (prepaid expenses debited to expense; unearned revenues credited to income). Depreciation, amortization, and bad debts are not reversed.",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "fc-far-009",
+    "subjectCode": "FAR",
+    "question": "Under amended PAS 1, how does a year-end loan covenant breach with a post-year-end waiver affect liability classification?",
+    "answer": "The liability is classified as current because the entity lacked a right to defer settlement for at least 12 months at the reporting date. A waiver granted after year-end is a non-adjusting event disclosed in the notes.",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "fc-far-010",
+    "subjectCode": "FAR",
+    "question": "Under PAS 7, how are demand bank overdrafts and significant non-cash investing/financing transactions treated?",
+    "answer": "Bank overdrafts repayable on demand forming an integral part of cash management are a component of cash and cash equivalents. Significant non-cash investing and financing transactions are excluded from the statement of cash flows and disclosed in the notes.",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "fc-far-011",
+    "subjectCode": "FAR",
+    "question": "When does a short-term investment qualify as a cash equivalent under PAS 7?",
+    "answer": "When it is short-term, highly liquid, readily convertible to known cash amounts, subject to insignificant value-change risk, and normally matures within three months or less from the date of acquisition (not from the reporting date).",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "fc-far-012",
+    "subjectCode": "FAR",
+    "question": "In a bank reconciliation, which items adjust the bank balance vs. the book balance?",
+    "answer": "Bank balance: add deposits in transit, deduct outstanding checks (excluding certified checks), adjust bank errors. Book balance: add credit memos, deduct debit memos (service charges, NSF checks), adjust book errors. Only book items require adjusting entries.",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "fc-far-013",
+    "subjectCode": "FAR",
+    "question": "Under PFRS 9, how are debt financial assets classified and how does the 3-stage ECL model work?",
+    "answer": "Hold-to-collect + SPPI = Amortized Cost; hold-to-collect-and-sell + SPPI = FVOCI (recycled on sale); others = FVPL. Stage 1 uses 12-month ECL (gross interest); Stage 2 uses lifetime ECL (gross interest); Stage 3 uses lifetime ECL (net interest).",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "fc-far-014",
+    "subjectCode": "FAR",
+    "question": "Under PAS 28, when is significant influence presumed and how does the equity method record profit and dividends?",
+    "answer": "Holding 20% or more of voting power presumes significant influence. Under the equity method, record the investment at cost, increase it for the investor's adjusted share of profit, and decrease it for dividends received.",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "fc-far-015",
+    "subjectCode": "FAR",
+    "question": "What inventory cost formulas are permitted under PAS 2, and what is the ceiling on reversing an NRV write-down?",
+    "answer": "Permitted: specific identification, FIFO, and weighted average (LIFO is prohibited). NRV write-downs are reversed when conditions recover, limited to the original write-down (never above original cost), reducing inventory expense in profit or loss.",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "fc-far-016",
+    "subjectCode": "FAR",
+    "question": "Under amended PAS 16, how are proceeds from selling samples produced while testing PPE before intended use accounted for?",
+    "answer": "Recognize both the sales proceeds and the related cost of producing those samples (measured under PAS 2) in profit or loss. Entities are prohibited from deducting those proceeds from the cost of the PPE item.",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "fc-far-017",
+    "subjectCode": "FAR",
+    "question": "Under PAS 20, what are the two acceptable ways to present a government grant related to an asset?",
+    "answer": "Either (1) recognize the grant as deferred income amortized systematically to profit or loss over the asset's useful life, or (2) deduct the grant directly from the asset's carrying amount, reducing future depreciation expense.",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "fc-far-018",
+    "subjectCode": "FAR",
+    "question": "How are capitalizable borrowing costs computed for specific vs. general borrowings under PAS 23?",
+    "answer": "Specific borrowings: actual borrowing costs incurred less temporary investment income on unused funds. General borrowings: weighted-average accumulated expenditures times weighted-average capitalization rate, capped at actual general borrowing costs incurred.",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "fc-far-019",
+    "subjectCode": "FAR",
+    "question": "How does measurement differ between the fair value model and the cost model for Investment Property under PAS 40?",
+    "answer": "Under the fair value model, investment property is remeasured to fair value each period with gains or losses in profit or loss, and no depreciation is recorded. Under the cost model, it is depreciated less impairment under PAS 16.",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "fc-far-020",
+    "subjectCode": "FAR",
+    "question": "How are biological assets, agricultural produce at harvest, and bearer plants measured under PAS 41 and PAS 16?",
+    "answer": "Biological assets (other than bearer plants) and agricultural produce at harvest are measured at fair value less costs to sell, with changes in profit or loss. Bearer plants (e.g., fruit trees) are accounted for as PPE under PAS 16.",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "fc-far-021",
+    "subjectCode": "FAR",
+    "question": "Distinguish accounting for research vs. development costs and finite vs. indefinite-life intangibles under PAS 38.",
+    "answer": "Research is always expensed; development is capitalized only after all six feasibility/resource criteria are met. Finite-life intangibles are amortized (presumed zero residual value); indefinite-life intangibles are not amortized but tested annually for impairment.",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "fc-far-022",
+    "subjectCode": "FAR",
+    "question": "How is a cash-generating unit (CGU) impairment loss allocated under PAS 36?",
+    "answer": "Allocate CGU impairment first to reduce goodwill to zero (never reversed), then pro rata to other assets based on carrying amounts, without reducing any asset below the highest of fair value less disposal costs, value in use, or zero.",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "fc-far-023",
+    "subjectCode": "FAR",
+    "question": "How are non-current assets held for sale measured and depreciated under PFRS 5?",
+    "answer": "Measure at the lower of carrying amount and fair value less costs to sell, and cease depreciation immediately. Subsequent increases in fair value less costs to sell are recognized as gains up to cumulative impairment losses previously recognized.",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "fc-far-024",
+    "subjectCode": "FAR",
+    "question": "How are bonds payable measured initially and subsequently under PFRS 9, and how are bond issue costs treated?",
+    "answer": "Measured initially at fair value minus directly attributable transaction costs (bond issue costs reduce initial carrying amount, raising the effective interest rate), and subsequently at amortized cost using the effective interest method unless designated at FVPL.",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "fc-far-025",
+    "subjectCode": "FAR",
+    "question": "How does an issuer split the proceeds of a compound financial instrument (e.g., convertible bonds) under PAS 32?",
+    "answer": "Measure the liability component first at the fair value of similar non-convertible debt (PV of cash flows at the market rate without conversion). Allocate the residual proceeds to the equity component, which is never remeasured.",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "fc-far-026",
+    "subjectCode": "FAR",
+    "question": "What is the PFRS 9 \"10% test\" for debt modification, and when may electronic payments derecognize a liability early?",
+    "answer": "A modification is substantial (extinguishment) if PV of new cash flows at the original effective rate differs by at least 10% from the old carrying amount. Electronic payments derecognize early only if non-cancellable, cash is inaccessible, and settlement risk is insignificant.",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "fc-far-027",
+    "subjectCode": "FAR",
+    "question": "What are the three recognition criteria for a provision under PAS 37, and how is a continuous equal-probability range measured?",
+    "answer": "Recognize a provision when there is (1) a present legal or constructive obligation from a past event, (2) a probable (>50%) outflow of resources, and (3) a reliable estimate. For a continuous equally likely range, use the midpoint.",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "fc-far-028",
+    "subjectCode": "FAR",
+    "question": "Under amended PAS 37, what costs are included in the \"cost of fulfilling a contract\" when assessing an onerous contract?",
+    "answer": "Both incremental costs of fulfilling the contract (such as direct labor and materials) and an allocation of other directly related costs (such as depreciation of PPE used to fulfill the contract). General administrative overhead is excluded.",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "fc-far-029",
+    "subjectCode": "FAR",
+    "question": "Contrast accounting for contingent liabilities, contingent assets, and virtually certain reimbursements under PAS 37.",
+    "answer": "Contingent liabilities are disclosed (unless remote), never recognized. Contingent assets are disclosed if probable and recognized only when virtually certain. Virtually certain reimbursements are recognized as a separate asset (not offset on the SFP, capped at the provision).",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "fc-far-030",
+    "subjectCode": "FAR",
+    "question": "Under PAS 32, how are share issue costs and treasury share transactions accounted for?",
+    "answer": "Share issue costs are deducted from equity (charged to share premium), net of tax. Treasury shares are deducted from total equity at cost; no gain or loss is ever recognized in profit or loss on purchase, reissue, or retirement.",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "fc-far-031",
+    "subjectCode": "FAR",
+    "question": "How is total equity allocated between preference and ordinary shares when computing Book Value Per Share (BVPS)?",
+    "answer": "Deduct preference equity (liquidation value or par, plus dividends in arrears if cumulative and current-year dividend, plus participation share if participating) from total equity. Divide remaining ordinary equity by ordinary shares outstanding (excluding treasury shares).",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "fc-far-032",
+    "subjectCode": "FAR",
+    "question": "Under PAS 33, how are share splits/bonus issues and dilutive share options treated in EPS?",
+    "answer": "Share splits and bonus issues (share dividends) are adjusted retrospectively to the start of the earliest period presented, even if occurring after year-end before authorization. Dilutive share options use the treasury share method at average market price.",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "fc-far-033",
+    "subjectCode": "FAR",
+    "question": "Contrast measurement of equity-settled vs. cash-settled employee share-based payments under PFRS 2.",
+    "answer": "Equity-settled awards are measured at grant-date fair value (not remeasured for fair value changes) and expensed over the vesting period with a credit to equity. Cash-settled awards create a liability remeasured to fair value each reporting date through profit or loss.",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "fc-far-034",
+    "subjectCode": "FAR",
+    "question": "Under PFRS 16, how does a lessee account for leases, and what are the two optional recognition exemptions?",
+    "answer": "Lessees use a single model, recognizing a lease liability (PV of unpaid payments) and right-of-use asset (liability + initial direct costs + prepayments + restoration costs - incentives). Optional exemptions: short-term leases (<=12 months, no purchase option) and low-value assets.",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "fc-far-035",
+    "subjectCode": "FAR",
+    "question": "Under amended PAS 12, how are deferred taxes measured, and what applies to leases and decommissioning obligations?",
+    "answer": "Deferred taxes use enacted or substantively enacted future tax rates and are never discounted. The initial recognition exemption does not apply to single transactions creating equal taxable and deductible temporary differences (e.g., leases), so both DTA and DTL are recognized.",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "fc-far-036",
+    "subjectCode": "FAR",
+    "question": "Under PAS 19, which defined benefit plan components go to profit or loss vs. other comprehensive income (OCI)?",
+    "answer": "Current service cost, past service cost, settlement gains/losses, and net interest on the net defined benefit liability/asset (at the discount rate) go to profit or loss. Remeasurements (actuarial gains/losses and actual vs. interest return on plan assets) go to OCI, never recycled.",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "fc-far-037",
+    "subjectCode": "FAR",
+    "question": "What are the PFRS 8 quantitative thresholds for reportable operating segments, and how is interim income tax computed under PAS 34?",
+    "answer": "Under PFRS 8, report segments meeting >=10% of combined revenue, greater of total segment profits or losses, or combined assets (and >=75% external revenue total). Under PAS 34, interim income tax uses the estimated weighted-average annual effective tax rate.",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "fc-far-038",
+    "subjectCode": "FAR",
+    "question": "What are the Philippine reporting tiers under Revised SRC Rule 68 and the 2026 SEC audit threshold?",
+    "answer": "Large/Publicly Accountable (>P350M assets or >P250M liabilities): Full PFRS. Medium (>P100M-P350M assets or >P100M-P250M liabilities): PFRS for SMEs. Small (>P3M-P100M): Small Entities. Micro (<=P3M): income-tax basis or Small Entities. SEC MC 4 s. 2026 sets mandatory AFS audit at >P3,000,000.",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "fc-far-039",
+    "subjectCode": "FAR",
+    "question": "Name four key measurement differences between PFRS for SMEs (current 2015/2016 edition) and Full PFRS.",
+    "answer": "Under PFRS for SMEs: (1) all borrowing costs are expensed; (2) all research and development costs are expensed; (3) goodwill and all intangibles are amortized (max 10 years if useful life cannot be reliably estimated); and (4) no held-for-sale classification.",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "fc-far-040",
+    "subjectCode": "FAR",
+    "question": "What major simplifications are available under PFRS for Small Entities compared to Full PFRS?",
+    "answer": "Under PFRS for Small Entities, entities may choose the taxes payable method (no deferred taxes), lessees expense all lease payments straight-line without recognizing ROU assets or lease liabilities, and all borrowing costs and R&D costs are expensed as incurred.",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
   }
 ]
