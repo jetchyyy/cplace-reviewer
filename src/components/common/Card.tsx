@@ -16,7 +16,7 @@ export const Card: React.FC<CardProps> = ({
   const borderColors = {
     none: "border-transparent",
     slate: "border-slate-100 dark:border-slate-800",
-    accent: "border-teal-500/20 dark:border-teal-500/10",
+    accent: "border-blue-500/25 dark:border-blue-500/20",
     success: "border-green-500/20 dark:border-green-500/10",
     danger: "border-red-500/20 dark:border-red-500/10"
   };

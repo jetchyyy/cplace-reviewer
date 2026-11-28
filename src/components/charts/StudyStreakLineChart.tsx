@@ -27,28 +27,28 @@ export const StudyStreakLineChart: React.FC<StudyStreakLineChartProps> = ({ data
       >
         <defs>
           <linearGradient id="colorMinutes" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="5%" stopColor="#2563EB" stopOpacity={0.2} />
-            <stop offset="95%" stopColor="#2563EB" stopOpacity={0} />
+            <stop offset="5%" stopColor="#FF6F07" stopOpacity={0.2} />
+            <stop offset="95%" stopColor="#FF6F07" stopOpacity={0} />
           </linearGradient>
         </defs>
-        <CartesianGrid stroke="#f1f5f9" vertical={false} />
+        <CartesianGrid stroke="#EFEDE7" vertical={false} />
         <XAxis
           dataKey="day"
-          tick={{ fill: '#94a3b8', fontSize: 10, fontWeight: 700 }}
+          tick={{ fill: '#8792A3', fontSize: 10, fontWeight: 700 }}
           axisLine={false}
           tickLine={false}
         />
         <YAxis
-          tick={{ fill: '#94a3b8', fontSize: 10 }}
+          tick={{ fill: '#8792A3', fontSize: 10 }}
           axisLine={false}
           tickLine={false}
         />
         <Tooltip
           contentStyle={{
-            backgroundColor: '#1e293b',
+            backgroundColor: '#152839',
             border: 'none',
             borderRadius: '8px',
-            color: '#f8fafc',
+            color: '#F9F8F3',
             fontSize: '11px',
             fontWeight: 'bold',
           }}
@@ -57,7 +57,7 @@ export const StudyStreakLineChart: React.FC<StudyStreakLineChartProps> = ({ data
           type="monotone"
           dataKey="minutes"
           name="Minutes Studied"
-          stroke="#2563EB"
+          stroke="#FF6F07"
           strokeWidth={2}
           fillOpacity={1}
           fill="url(#colorMinutes)"

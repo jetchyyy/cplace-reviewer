@@ -1,6 +1,7 @@
 [
   {
     "id": "far-001",
+    "category": "problem",
     "question": "On December 31, 2026, Rizal Company had the following cash balances: Cash in bank - current account, P1,500,000; Cash in bank - payroll account, P500,000; Cash on hand (includes a customer post-dated check of P50,000), P250,000; Cash in bank - restricted for plant acquisition (to be paid in June 2027), P1,000,000; Three-month treasury bill maturing on February 15, 2027, P800,000. What amount should Rizal Company report as Cash and Cash Equivalents in its statement of financial position as of December 31, 2026?",
     "options": [
       "P2,200,000",
@@ -16,6 +17,7 @@
   },
   {
     "id": "far-002",
+    "category": "problem",
     "question": "Manila Corporation uses the allowance method to account for uncollectible accounts. During 2026, Manila wrote off P35,000 of accounts receivable as definitely uncollectible. In addition, Manila recovered P8,000 from an account previously written off. At December 31, 2026, Manila performed an aging of accounts receivable and estimated that P60,000 would be uncollectible. If the Allowance for Doubtful Accounts had a credit balance of P20,000 on January 1, 2026, what was the Bad Debt Expense for the year 2026?",
     "options": [
       "P33,000",
@@ -31,6 +33,7 @@
   },
   {
     "id": "far-003",
+    "category": "problem",
     "question": "Bonifacio Inc. valued its inventory at Cost or Net Realizable Value (LCNRV), applied on an item-by-item basis. At year-end, the company had three inventory items with the following details:\nItem X: Cost P120,000; Selling Price P150,000; Estimated completion/disposal cost P40,000.\nItem Y: Cost P85,000; Selling Price P90,000; Estimated completion/disposal cost P10,000.\nItem Z: Cost P65,000; Selling Price P80,000; Estimated completion/disposal cost P10,000.\nWhat total amount should Bonifacio report as its year-end inventory?",
     "options": [
       "P245,000",
@@ -46,6 +49,7 @@
   },
   {
     "id": "far-004",
+    "category": "problem",
     "question": "On January 1, 2025, Katipunan Company purchased a machinery for P2,400,000. The machinery has an estimated useful life of 8 years and a residual value of P200,000. Katipunan uses the double-declining balance method for depreciation. On January 1, 2026, the company decided to switch to the straight-line depreciation method due to a change in the expected pattern of economic benefits. Residual value remained unchanged. What is the depreciation expense of Katipunan Company for the year ended December 31, 2026?",
     "options": [
       "P228,571",
@@ -61,6 +65,7 @@
   },
   {
     "id": "far-005",
+    "category": "theory",
     "question": "An entity owns a building that is leased out to an affiliate under an operating lease. The affiliate uses the building as its warehouse. In the entity's individual financial statements, how should this building be classified? And how should it be classified in the group's consolidated financial statements?",
     "options": [
       "Individual: Investment Property; Consolidated: Property, Plant, and Equipment",
@@ -76,6 +81,7 @@
   },
   {
     "id": "far-006",
+    "category": "problem",
     "question": "On January 1, 2026, Aguinaldo Corp. issued P5,000,000 of 10% term bonds at a yield of 12%. Interest is payable annually on December 31. The bonds mature in 5 years on December 31, 2030. The present value factors at 12% for 5 periods are: PV of 1 = 0.56743; PV of ordinary annuity of 1 = 3.60478. What is the initial carrying value of the bonds on January 1, 2026, and the interest expense for 2026?",
     "options": [
       "Carrying Value: P4,639,540; Interest Expense: P556,745",
@@ -91,6 +97,7 @@
   },
   {
     "id": "far-007",
+    "category": "theory",
     "question": "Under PFRS 15, which of the following is NOT one of the five steps required to recognize revenue from contracts with customers?",
     "options": [
       "Identify the contract with a customer",
@@ -106,6 +113,7 @@
   },
   {
     "id": "far-008",
+    "category": "problem",
     "question": "Quezon Corp. reports a profit before tax of P1,000,000 for 2026. The tax rate is 25%. In computing taxable income, the following items were identified: Interest income on government bonds (tax-exempt) of P100,000; Entertainment and representation expense (permanently non-deductible) of P50,000; Excess tax depreciation over accounting depreciation (temporary difference) of P150,000. What is the current tax expense and the deferred tax expense for 2026?",
     "options": [
       "Current Tax: P200,000; Deferred Tax: P37,500",
@@ -121,6 +129,7 @@
   },
   {
     "id": "far-009",
+    "category": "theory",
     "question": "Which of the following is classified as an adjusting event after the reporting period under PAS 10?",
     "options": [
       "A major business combination occurring after the reporting period",
@@ -136,6 +145,7 @@
   },
   {
     "id": "far-010",
+    "category": "problem",
     "question": "Jacinto Corporation had 100,000 ordinary shares outstanding on January 1, 2026. On May 1, the corporation issued 12,000 shares. On September 1, the corporation purchased 6,000 treasury shares. On November 1, a 2-for-1 stock split was declared and distributed. What is the weighted average number of ordinary shares to be used in calculating basic earnings per share for the year ended December 31, 2026?",
     "options": [
       "106,000 shares",
@@ -148,5 +158,165 @@
     "difficulty": "medium",
     "topic": "Shareholders' Equity & Earnings Per Share",
     "reference": "PAS 33"
+  },
+  {
+    "id": "far-011",
+    "category": "problem",
+    "question": "At year-end, Bulacan Trading has inventory with a cost of P500,000. The estimated selling price is P520,000, estimated costs to complete are P40,000, and estimated costs to sell are P30,000. What amount of inventory write-down should be recognized?",
+    "options": [
+      "P0",
+      "P20,000",
+      "P50,000",
+      "P70,000"
+    ],
+    "answer": 2,
+    "explanation": "Under PAS 2, inventories are measured at the lower of cost and net realizable value (NRV).\n\nNRV = Estimated selling price - Costs to complete - Costs to sell\nNRV = P520,000 - P40,000 - P30,000 = P450,000\n\nSince NRV (P450,000) is lower than cost (P500,000), the write-down is P500,000 - P450,000 = P50,000.",
+    "difficulty": "easy",
+    "topic": "Inventories",
+    "reference": "PAS 2"
+  },
+  {
+    "id": "far-012",
+    "category": "problem",
+    "question": "On January 1, 2025, Cebu Corp. acquired equipment costing P1,200,000 with an estimated residual value of P200,000 and a useful life of 4 years. Using the sum-of-the-years'-digits method, what is the depreciation expense for 2026?",
+    "options": [
+      "P250,000",
+      "P300,000",
+      "P360,000",
+      "P400,000"
+    ],
+    "answer": 1,
+    "explanation": "Depreciable amount = P1,200,000 - P200,000 = P1,000,000\nSum of years' digits (4 years) = 4 + 3 + 2 + 1 = 10\n\n2025 (Year 1): P1,000,000 x 4/10 = P400,000\n2026 (Year 2): P1,000,000 x 3/10 = P300,000",
+    "difficulty": "medium",
+    "topic": "Property, Plant, and Equipment",
+    "reference": "PAS 16"
+  },
+  {
+    "id": "far-013",
+    "category": "problem",
+    "question": "During 2026, Davao Tech incurred the following costs: research on new materials, P300,000; development costs before technical feasibility was established, P200,000; development costs after all PAS 38 recognition criteria were met, P500,000; and legal fees to register a resulting patent, P50,000. What amount should be capitalized as an intangible asset?",
+    "options": [
+      "P500,000",
+      "P550,000",
+      "P750,000",
+      "P1,050,000"
+    ],
+    "answer": 1,
+    "explanation": "Under PAS 38:\n- Research costs are always expensed: P300,000 expensed.\n- Development costs are capitalized only once ALL recognition criteria (technical feasibility, intention and ability to complete, probable future benefits, etc.) are met. Costs before that point are expensed: P200,000 expensed.\n- Development costs after criteria are met: P500,000 capitalized.\n- Directly attributable costs such as legal registration fees: P50,000 capitalized.\n\nTotal capitalized = P500,000 + P50,000 = P550,000.",
+    "difficulty": "medium",
+    "topic": "Intangibles (PAS 38) & Goodwill",
+    "reference": "PAS 38"
+  },
+  {
+    "id": "far-014",
+    "category": "problem",
+    "question": "On January 1, 2026, Iloilo Company issued 5-year bonds with a face amount of P1,000,000 and a 10% nominal interest rate payable annually every December 31. The bonds were issued at P927,880 to yield an effective rate of 12%. Using the effective interest method, what is the interest expense for 2026?",
+    "options": [
+      "P92,788",
+      "P100,000",
+      "P111,346",
+      "P120,000"
+    ],
+    "answer": 2,
+    "explanation": "Under the effective interest method (PFRS 9), interest expense = Carrying amount at the beginning of the period x Effective rate.\n\nInterest expense = P927,880 x 12% = P111,346 (rounded)\nCash interest paid = P1,000,000 x 10% = P100,000\nDiscount amortization = P111,346 - P100,000 = P11,346\n\nCarrying amount on Dec. 31, 2026 = P927,880 + P11,346 = P939,226.",
+    "difficulty": "medium",
+    "topic": "Liabilities",
+    "reference": "PFRS 9"
+  },
+  {
+    "id": "far-015",
+    "category": "problem",
+    "question": "Pampanga Inc. is a defendant in a lawsuit. Legal counsel believes it is probable that the company will lose, with a loss anywhere between P1,000,000 and P3,000,000, and each amount in the range equally likely. What amount should be recognized as a provision?",
+    "options": [
+      "P0, disclose only",
+      "P1,000,000",
+      "P2,000,000",
+      "P3,000,000"
+    ],
+    "answer": 2,
+    "explanation": "Under PAS 37, a provision is recognized when an outflow is probable and can be reliably estimated. When there is a continuous range of possible outcomes and each point in the range is as likely as any other, the MIDPOINT of the range is used.\n\nProvision = (P1,000,000 + P3,000,000) / 2 = P2,000,000.\n\nNote: Under US GAAP, the minimum would be used, but PFRS requires the midpoint.",
+    "difficulty": "easy",
+    "topic": "Liabilities",
+    "reference": "PAS 37"
+  },
+  {
+    "id": "far-016",
+    "category": "problem",
+    "question": "Laguna Corp. reported net income of P5,000,000 for 2026. It has 200,000 cumulative 10% preference shares with P10 par (no dividends declared during the year). Ordinary shares outstanding: January 1, 1,000,000 shares; April 1, issued 200,000 shares; October 1, reacquired 120,000 treasury shares. What is basic earnings per share?",
+    "options": [
+      "P4.00",
+      "P4.17",
+      "P4.29",
+      "P4.46"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Income attributable to ordinary shareholders\nFor cumulative preference shares, one year's dividend is deducted whether or not declared.\nPreference dividend = 200,000 x P10 x 10% = P200,000\nIncome to ordinary = P5,000,000 - P200,000 = P4,800,000\n\nStep 2: Weighted average ordinary shares\n- Jan 1: 1,000,000 x 12/12 = 1,000,000\n- Apr 1 issuance: 200,000 x 9/12 = 150,000\n- Oct 1 treasury: (120,000) x 3/12 = (30,000)\nWeighted average = 1,120,000\n\nBasic EPS = P4,800,000 / 1,120,000 = P4.29",
+    "difficulty": "hard",
+    "topic": "Shareholders' Equity & Earnings Per Share",
+    "reference": "PAS 33"
+  },
+  {
+    "id": "far-017",
+    "category": "problem",
+    "question": "In 2026, Batangas Co. bought 100,000 ordinary shares of another company at P50 per share and paid transaction costs of P50,000. It irrevocably elected to measure the investment at fair value through other comprehensive income (FVOCI). At year-end, the shares had a fair value of P55 per share. What unrealized gain is recognized in OCI for 2026?",
+    "options": [
+      "P0",
+      "P450,000",
+      "P500,000",
+      "P550,000"
+    ],
+    "answer": 1,
+    "explanation": "Under PFRS 9, financial assets at FVOCI are initially measured at fair value PLUS transaction costs.\n\nInitial carrying amount = (100,000 x P50) + P50,000 = P5,050,000\nFair value at year-end = 100,000 x P55 = P5,500,000\nUnrealized gain in OCI = P5,500,000 - P5,050,000 = P450,000\n\nFor equity investments at FVOCI, this gain is never recycled to profit or loss.",
+    "difficulty": "medium",
+    "topic": "Financial Instruments (PFRS 9) & Investments",
+    "reference": "PFRS 9"
+  },
+  {
+    "id": "far-018",
+    "category": "problem",
+    "question": "On January 1, 2026, Quezon Corp. leased equipment for 5 years with annual payments of P500,000 payable every December 31. The interest rate implicit in the lease is 10% (PV of ordinary annuity of 1 for 5 periods at 10% = 3.7908). Quezon paid initial direct costs of P50,000. What is the initial cost of the right-of-use asset?",
+    "options": [
+      "P1,895,400",
+      "P1,945,400",
+      "P2,450,000",
+      "P2,500,000"
+    ],
+    "answer": 1,
+    "explanation": "Under PFRS 16, the lease liability is the present value of the unpaid lease payments:\nLease liability = P500,000 x 3.7908 = P1,895,400\n\nThe right-of-use asset = Lease liability + Lease payments made at or before commencement + Initial direct costs + Restoration costs - Lease incentives received\nROU asset = P1,895,400 + P50,000 = P1,945,400",
+    "difficulty": "medium",
+    "topic": "Leases & Revenue",
+    "reference": "PFRS 16"
+  },
+  {
+    "id": "far-019",
+    "category": "problem",
+    "question": "At December 31, 2026, the carrying amount of Rizal Corp.'s equipment exceeds its tax base by P800,000 because of accelerated tax depreciation. The income tax rate is 25%. What should be reported in the statement of financial position related to this difference?",
+    "options": [
+      "Deferred tax asset of P200,000",
+      "Deferred tax liability of P200,000",
+      "Deferred tax liability of P800,000",
+      "Current tax payable of P200,000"
+    ],
+    "answer": 1,
+    "explanation": "Under PAS 12, when the carrying amount of an asset exceeds its tax base, a TAXABLE temporary difference arises, since future taxable income will be higher when the asset is recovered.\n\nDeferred tax liability = P800,000 x 25% = P200,000.",
+    "difficulty": "easy",
+    "topic": "Income Taxes & Employee Benefits",
+    "reference": "PAS 12"
+  },
+  {
+    "id": "far-020",
+    "category": "theory",
+    "question": "Under the Conceptual Framework for Financial Reporting, which are the FUNDAMENTAL qualitative characteristics of useful financial information?",
+    "options": [
+      "Comparability and verifiability",
+      "Relevance and faithful representation",
+      "Timeliness and understandability",
+      "Materiality and prudence"
+    ],
+    "answer": 1,
+    "explanation": "The Conceptual Framework identifies two FUNDAMENTAL qualitative characteristics:\n1. Relevance (which includes predictive value, confirmatory value, and materiality)\n2. Faithful representation (complete, neutral, and free from error)\n\nThe ENHANCING qualitative characteristics are comparability, verifiability, timeliness, and understandability.",
+    "difficulty": "easy",
+    "topic": "Conceptual Framework & Presentation",
+    "reference": "Conceptual Framework (2018)"
   }
 ]

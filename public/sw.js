@@ -1,10 +1,11 @@
-const CACHE_NAME = 'cpale-reviewer-v1';
+const CACHE_NAME = 'cpale-reviewer-v2';
 const ASSETS = [
   '/',
   '/index.html',
   '/favicon.svg',
   '/icons.svg',
-  '/Odysseylogo.jpg',
+  '/icons/icon-192.png',
+  '/icons/icon-512.png',
   '/src/main.tsx',
   '/src/App.tsx'
 ];

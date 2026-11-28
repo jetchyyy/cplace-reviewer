@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { AlertCircle, Trash2, ArrowRight, BookOpen, Check, HelpCircle } from 'lucide-react';
 import { PageWrapper } from '../components/layout/PageWrapper';
+import { Ody } from '../components/common/Ody';
 import { Card } from '../components/common/Card';
 import { Button } from '../components/common/Button';
 import { AnswerOption } from '../components/quiz/AnswerOption';
@@ -121,9 +122,9 @@ export const Mistakes: React.FC = () => {
 
       {filteredMistakes.length === 0 ? (
         <Card className="p-8 text-center max-w-md mx-auto">
-          <Check className="w-12 h-12 text-green-500 bg-green-50 dark:bg-green-950/20 p-2.5 rounded-full mx-auto mb-4" />
+          <Ody expression="celebrate" size={120} className="mx-auto mb-4" />
           <p className="text-sm font-bold text-slate-700 dark:text-slate-200">Zero mistakes logged!</p>
-          <p className="text-xs text-slate-400 mt-1">Excellent work. Keep practicing to maintain a clean record.</p>
+          <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">Excellent work. Keep practicing to maintain a clean record.</p>
         </Card>
       ) : (
         <div className="space-y-6 max-w-3xl mx-auto">

@@ -3,6 +3,7 @@ import { Bookmark, HelpCircle } from 'lucide-react';
 import { Question } from '../../types';
 import { AnswerOption } from './AnswerOption';
 import { Card } from '../common/Card';
+import { CATEGORY_LABELS } from '../../lib/questionCategory';
 
 interface QuestionCardProps {
   question: Question;
@@ -28,7 +29,18 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
       <Card className="p-6 relative overflow-hidden">
         {/* Topic Header & Bookmark */}
         <div className="flex justify-between items-center mb-4">
-          <div className="flex items-center gap-1.5 text-[11px] font-bold text-slate-400 uppercase tracking-wider">
+          <div className="flex flex-wrap items-center gap-1.5 text-[11px] font-bold text-slate-400 uppercase tracking-wider">
+            {question.category && (
+              <span
+                className={
+                  question.category === 'problem'
+                    ? 'px-2 py-0.5 rounded bg-blue-50 text-blue-600 dark:bg-blue-950/30 dark:text-blue-400'
+                    : 'px-2 py-0.5 rounded bg-teal-50 text-teal-600 dark:bg-teal-950/30 dark:text-teal-300'
+                }
+              >
+                {CATEGORY_LABELS[question.category]}
+              </span>
+            )}
             <span className="bg-slate-50 dark:bg-slate-800 px-2 py-0.5 rounded text-slate-500 dark:text-slate-400">
               {question.topic}
             </span>

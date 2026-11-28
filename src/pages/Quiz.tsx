@@ -10,6 +10,7 @@ import { QuestionCard } from '../components/quiz/QuestionCard';
 import { ScoreModal } from '../components/quiz/ScoreModal';
 import { useQuiz } from '../hooks/useQuiz';
 import { shuffleArray } from '../lib/utils';
+import { QUESTION_TYPE_LABELS, filterByQuestionType, parseQuestionType } from '../lib/questionCategory';
 import { Question } from '../types';
 
 import farData from '../data/quizzes/far.json';
@@ -34,12 +35,15 @@ export const Quiz: React.FC = () => {
   const [subjectId, setSubjectId] = useState('');
   const [quizQuestions, setQuizQuestions] = useState<Question[]>([]);
   const [isReady, setIsReady] = useState(false);
+  const questionType = parseQuestionType(searchParams.get('type'));
 
   useEffect(() => {
     const sub = searchParams.get('subject') || 'far';
     setSubjectId(sub);
 
-    const fullPool = questionsMap[sub] || farData;
+    const subjectPool = questionsMap[sub] || (farData as Question[]);
+    const filtered = filterByQuestionType(subjectPool, questionType);
+    const fullPool = filtered.length > 0 ? filtered : subjectPool;
     // For normal quiz, select 10 randomized questions
     const shuffled = shuffleArray(fullPool);
     const selected = shuffled.slice(0, 10).map(q => {
@@ -60,7 +64,7 @@ export const Quiz: React.FC = () => {
 
     setQuizQuestions(selected);
     setIsReady(true);
-  }, [searchParams]);
+  }, [searchParams, questionType]);
 
   // Hook to handle states
   const {
@@ -114,9 +118,16 @@ export const Quiz: React.FC = () => {
           <span>Exit Quiz</span>
         </button>
 
-        {!isFinished && (
-          <Timer time={timeSpent} isCountdown={false} />
-        )}
+        <div className="flex items-center gap-3">
+          {questionType !== 'all' && (
+            <span className="text-[10px] font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/30 px-2.5 py-1 rounded-lg">
+              {QUESTION_TYPE_LABELS[questionType]}
+            </span>
+          )}
+          {!isFinished && (
+            <Timer time={timeSpent} isCountdown={false} />
+          )}
+        </div>
       </div>
 
       {isFinished ? (

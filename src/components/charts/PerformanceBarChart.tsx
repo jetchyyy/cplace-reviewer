@@ -27,24 +27,24 @@ export const PerformanceBarChart: React.FC<PerformanceBarChartProps> = ({ data }
         data={data}
         margin={{ top: 10, right: 10, left: -25, bottom: 0 }}
       >
-        <CartesianGrid stroke="#f1f5f9" vertical={false} />
+        <CartesianGrid stroke="#EFEDE7" vertical={false} />
         <XAxis
           dataKey="subject"
-          tick={{ fill: '#94a3b8', fontSize: 10, fontWeight: 700 }}
+          tick={{ fill: '#8792A3', fontSize: 10, fontWeight: 700 }}
           axisLine={false}
           tickLine={false}
         />
         <YAxis
-          tick={{ fill: '#94a3b8', fontSize: 10 }}
+          tick={{ fill: '#8792A3', fontSize: 10 }}
           axisLine={false}
           tickLine={false}
         />
         <Tooltip
           contentStyle={{
-            backgroundColor: '#1e293b',
+            backgroundColor: '#152839',
             border: 'none',
             borderRadius: '8px',
-            color: '#f8fafc',
+            color: '#F9F8F3',
             fontSize: '11px',
             fontWeight: 'bold',
           }}

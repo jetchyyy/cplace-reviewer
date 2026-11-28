@@ -1,6 +1,7 @@
 [
   {
     "id": "afar-001",
+    "category": "problem",
     "question": "A and B formed a partnership on March 1, 2026. A contributed cash of P300,000 and machinery with a book value of P200,000 and fair value of P250,000. B contributed land with a book value of P400,000 and fair value of P600,000. The partnership agreed to assume B's mortgage on the land amounting to P100,000. The partners agreed to share profits and losses in a 6:4 ratio. What is B's initial capital credit upon partnership formation?",
     "options": [
       "P400,000",
@@ -16,6 +17,7 @@
   },
   {
     "id": "afar-002",
+    "category": "problem",
     "question": "The partnership of X, Y, and Z is in the process of liquidation. The partners' capital balances before liquidation are X: P80,000, Y: P90,000, Z: P30,000. They share profits and losses in a 5:3:2 ratio. Non-cash assets with a book value of P150,000 are sold for P50,000. Liquidation expenses of P10,000 are paid. If Partner Z is personally insolvent, what is the total cash distribution to Partner X?",
     "options": [
       "P18,750",
@@ -33,6 +35,7 @@
   },
   {
     "id": "afar-003",
+    "category": "problem",
     "question": "On January 1, 2026, Alpha acquired 80% of Beta's outstanding ordinary shares for P800,000. At that date, Beta's net assets had a book value of P900,000. The fair value of Beta's assets and liabilities was equal to their book value, except for a building which was undervalued by P50,000 (remaining useful life of 5 years). NCI is valued at fair value (full goodwill method), and Alpha estimated Beta's total enterprise value at P1,000,000 at acquisition date. What is the amount of Goodwill reported in the consolidated financial statements on January 1, 2026?",
     "options": [
       "P50,000",
@@ -48,6 +51,7 @@
   },
   {
     "id": "afar-004",
+    "category": "theory",
     "question": "In cost accounting, how are abnormal spoilage and normal spoilage treated under process costing?",
     "options": [
       "Abnormal: Period cost (expensed); Normal: Product cost (inventoriable)",
@@ -63,6 +67,7 @@
   },
   {
     "id": "afar-005",
+    "category": "problem",
     "question": "On October 15, 2026, a Philippine exporter sold merchandise to a US buyer for US$10,000, payment to be received on January 15, 2027. The spot exchange rates were:\n- October 15, 2026: $1 = P56.20\n- December 31, 2026: $1 = P56.80\n- January 15, 2027: $1 = P56.50\nWhat is the foreign exchange gain/loss to be recognized in profit or loss for the year ended December 31, 2026?",
     "options": [
       "P6,000 loss",
@@ -78,6 +83,7 @@
   },
   {
     "id": "afar-006",
+    "category": "theory",
     "question": "A franchise contract requires the franchisee to pay an initial non-refundable franchise fee of P1,500,000 upon signing. The franchisor agrees to assist in site selection, train employees, and supply customized equipment. Under PFRS 15, when should the franchisor recognize the initial franchise fee as revenue?",
     "options": [
       "Immediately upon receipt of the cash",
@@ -93,6 +99,7 @@
   },
   {
     "id": "afar-007",
+    "category": "theory",
     "question": "Under PFRS 11, joint arrangements are classified into two types: Joint Operations and Joint Ventures. What is the key distinction in accounting treatments for these two arrangements?",
     "options": [
       "Joint Operations are accounted for using the Equity Method; Joint Ventures recognize assets/liabilities proportionally",
@@ -108,6 +115,7 @@
   },
   {
     "id": "afar-008",
+    "category": "problem",
     "question": "During 2026, a government agency received a cash allotment from the DBM amounting to P10,000,000, and NCA (Notice of Cash Allocation) of P9,500,000. The agency incurred obligations for operating expenses amounting to P9,000,000 and paid P8,500,000 of these obligations. Under the GAM for NGAs, what journal entry is made to record the receipt of the NCA?",
     "options": [
       "Debit Cash-Modified Disbursement System (MDS), Regular P9,500,000; Credit Subsidy from National Government P9,500,000",
@@ -123,6 +131,7 @@
   },
   {
     "id": "afar-009",
+    "category": "theory",
     "question": "In business combinations, how should acquisition-related costs (such as finder's fees, advisory, legal, accounting, and valuation services) be accounted for by the acquirer under PFRS 3?",
     "options": [
       "Capitalized as part of the cost of the acquisition (Goodwill)",
@@ -138,6 +147,7 @@
   },
   {
     "id": "afar-010",
+    "category": "problem",
     "question": "Partners A, B, and C have capital balances of P200,000, P150,000, and P100,000 respectively, and share profits in a 5:3:2 ratio. Partner C decides to retire. The partners agree that C's interest is worth P120,000. The partners agree to adjust asset values to fair value, which reveals land is undervalued by P50,000. If the bonus method is used to record C's retirement, what will be A's capital balance after C's retirement?",
     "options": [
       "P210,000",
@@ -150,5 +160,165 @@
     "difficulty": "hard",
     "topic": "Partnership Formation, Operation, Dissolution, and Liquidation",
     "reference": "Civil Code Art. 1837"
+  },
+  {
+    "id": "afar-011",
+    "category": "problem",
+    "question": "Partners A and B have capital balances of P300,000 and P200,000, respectively. Their agreement provides for 10% interest on capital, annual salaries of P60,000 for A and P40,000 for B, and the remainder divided equally. If partnership net income is P200,000, what is A's total share?",
+    "options": [
+      "P85,000",
+      "P100,000",
+      "P115,000",
+      "P120,000"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Interest on capital\n- A: P300,000 x 10% = P30,000\n- B: P200,000 x 10% = P20,000\n\nStep 2: Salaries\n- A: P60,000\n- B: P40,000\n\nStep 3: Remainder = P200,000 - P50,000 - P100,000 = P50,000, divided equally = P25,000 each\n\nA's total share = P30,000 + P60,000 + P25,000 = P115,000\n(B's share = P20,000 + P40,000 + P25,000 = P85,000)",
+    "difficulty": "medium",
+    "topic": "Partnership Formation, Operation, Dissolution, and Liquidation",
+    "reference": "Partnership Accounting"
+  },
+  {
+    "id": "afar-012",
+    "category": "problem",
+    "question": "An insolvent corporation's statement of affairs shows: assets pledged to fully secured creditors, realizable value P400,000 (secured liabilities P300,000); assets pledged to partially secured creditors, realizable value P150,000 (liabilities P200,000); free assets, P350,000; liabilities with priority (unpaid taxes and wages), P50,000; and unsecured creditors without priority, P600,000. What is the estimated percentage of recovery for unsecured creditors?",
+    "options": [
+      "53.85%",
+      "61.54%",
+      "66.67%",
+      "69.23%"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Net free assets available to unsecured creditors\n- Free assets: P350,000\n- Excess from fully secured assets: P400,000 - P300,000 = P100,000\n- Less: Liabilities with priority: (P50,000)\nNet free assets = P400,000\n\nStep 2: Total unsecured claims without priority\n- Unsecured creditors: P600,000\n- Unsecured portion of partially secured: P200,000 - P150,000 = P50,000\nTotal = P650,000\n\nEstimated recovery % = P400,000 / P650,000 = 61.54%",
+    "difficulty": "hard",
+    "topic": "Corporate Liquidation & Insolvency Procedures",
+    "reference": "Corporate Liquidation"
+  },
+  {
+    "id": "afar-013",
+    "category": "problem",
+    "question": "Parent Co. acquired 80% of Sub Co. for P4,000,000. On the acquisition date, the fair value of the non-controlling interest (NCI) was P1,000,000, and Sub Co.'s identifiable net assets had a fair value of P4,500,000. If NCI is measured at fair value, how much goodwill is recognized?",
+    "options": [
+      "P0",
+      "P100,000",
+      "P400,000",
+      "P500,000"
+    ],
+    "answer": 3,
+    "explanation": "Under PFRS 3, goodwill = Consideration transferred + NCI + Previously held interest - Fair value of identifiable net assets.\n\nFull goodwill (NCI at fair value):\nP4,000,000 + P1,000,000 - P4,500,000 = P500,000\n\nPartial goodwill (NCI at proportionate share):\nNCI = 20% x P4,500,000 = P900,000\nP4,000,000 + P900,000 - P4,500,000 = P400,000",
+    "difficulty": "medium",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 3 / PFRS 10"
+  },
+  {
+    "id": "afar-014",
+    "category": "problem",
+    "question": "During 2026, Parent Co. sold merchandise to its subsidiary for P1,000,000 at a markup of 25% on cost. At year-end, 40% of these goods remained in the subsidiary's inventory. What amount of unrealized profit should be eliminated in the consolidated financial statements?",
+    "options": [
+      "P80,000",
+      "P100,000",
+      "P200,000",
+      "P250,000"
+    ],
+    "answer": 0,
+    "explanation": "Goods remaining in ending inventory = P1,000,000 x 40% = P400,000\n\nA markup of 25% on COST means gross profit is 25/125 (or 20%) of the SELLING price.\n\nUnrealized profit = P400,000 x 25/125 = P80,000\n\nThis unrealized profit is eliminated from consolidated inventory and cost of sales (downstream sale, so it is fully charged to the parent).",
+    "difficulty": "medium",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10"
+  },
+  {
+    "id": "afar-015",
+    "category": "problem",
+    "question": "On November 1, 2026, a Philippine company purchased inventory from a US supplier for $10,000, payable on February 1, 2027. Exchange rates: November 1, 2026, P56.00; December 31, 2026, P58.00; February 1, 2027, P57.00. What foreign exchange gain or loss is recognized in 2026?",
+    "options": [
+      "P10,000 gain",
+      "P10,000 loss",
+      "P20,000 gain",
+      "P20,000 loss"
+    ],
+    "answer": 3,
+    "explanation": "Under PAS 21, monetary items (such as accounts payable in foreign currency) are translated at the closing rate at each reporting date.\n\nPayable at Nov 1: $10,000 x P56 = P560,000\nPayable at Dec 31: $10,000 x P58 = P580,000\n\nThe peso amount of the liability increased by P20,000, which is a foreign exchange LOSS of P20,000 in 2026.\n(In 2027, the company recognizes a P10,000 gain when it settles at P57.)",
+    "difficulty": "medium",
+    "topic": "Foreign Currency Transactions and Translation (PAS 21)",
+    "reference": "PAS 21"
+  },
+  {
+    "id": "afar-016",
+    "category": "problem",
+    "question": "On January 1, 2026, Investor Co. acquired 30% of Associate Co.'s ordinary shares for P3,000,000, giving it significant influence. For 2026, Associate Co. reported net income of P1,000,000 and declared dividends of P400,000. What is the carrying amount of the investment on December 31, 2026?",
+    "options": [
+      "P3,000,000",
+      "P3,120,000",
+      "P3,180,000",
+      "P3,300,000"
+    ],
+    "answer": 2,
+    "explanation": "Under the equity method (PAS 28):\n\nCost: P3,000,000\nAdd: Share in net income (P1,000,000 x 30%): P300,000\nLess: Share in dividends (P400,000 x 30%): (P120,000)\nCarrying amount: P3,180,000\n\nDividends received reduce the carrying amount; they are not income under the equity method.",
+    "difficulty": "easy",
+    "topic": "Joint Arrangements (PFRS 11) & Associate Investments",
+    "reference": "PAS 28"
+  },
+  {
+    "id": "afar-017",
+    "category": "problem",
+    "question": "A company uses process costing. Beginning work in process had 2,000 units (60% complete as to conversion). During the period, 10,000 units were started. Ending work in process had 3,000 units (40% complete as to conversion). Materials are added at the start; conversion costs are incurred evenly. What are the equivalent units for conversion costs under the WEIGHTED AVERAGE method?",
+    "options": [
+      "9,000",
+      "10,200",
+      "10,800",
+      "12,000"
+    ],
+    "answer": 1,
+    "explanation": "Units completed and transferred out = 2,000 + 10,000 - 3,000 = 9,000 units\n\nWeighted average (conversion):\n- Completed and transferred: 9,000 x 100% = 9,000\n- Ending WIP: 3,000 x 40% = 1,200\nTotal EUP = 10,200\n\nFor comparison, FIFO (conversion):\n- Beginning WIP to complete: 2,000 x 40% = 800\n- Started and completed: 7,000\n- Ending WIP: 1,200\nTotal EUP = 9,000",
+    "difficulty": "medium",
+    "topic": "Cost Accounting (Job-Order, Process, and Activity-Based Costing)",
+    "reference": "Cost Accounting"
+  },
+  {
+    "id": "afar-018",
+    "category": "problem",
+    "question": "A company purchased and used 4,800 kg of materials at an actual cost of P22 per kg. The standard price is P20 per kg, and the standard quantity allowed for the actual output is 4,500 kg. What is the materials quantity (usage) variance?",
+    "options": [
+      "P4,000 favorable",
+      "P6,000 unfavorable",
+      "P6,600 unfavorable",
+      "P9,600 unfavorable"
+    ],
+    "answer": 1,
+    "explanation": "Materials quantity variance = (Actual quantity - Standard quantity allowed) x Standard price\n= (4,800 - 4,500) x P20\n= 300 x P20 = P6,000 Unfavorable\n\nFor reference, the materials price variance = (P22 - P20) x 4,800 = P9,600 Unfavorable.",
+    "difficulty": "medium",
+    "topic": "Standard Costing & Variance Analysis",
+    "reference": "Standard Costing"
+  },
+  {
+    "id": "afar-019",
+    "category": "theory",
+    "question": "In Philippine government accounting, what is the authorization issued by the Department of Budget and Management (DBM) to an agency that allows it to incur obligations for specified amounts within the legislative appropriation?",
+    "options": [
+      "Appropriation",
+      "Allotment",
+      "Obligation",
+      "Notice of Cash Allocation (NCA)"
+    ],
+    "answer": 1,
+    "explanation": "Under the Government Accounting Manual (GAM):\n- Appropriation: authorization made by LAW (e.g., GAA) for paying obligations.\n- Allotment: authorization issued by the DBM to an agency to INCUR obligations within the appropriation.\n- Obligation: a commitment by the agency to pay a sum of money.\n- Notice of Cash Allocation (NCA): cash authority issued by the DBM to central, regional, and provincial offices to PAY their maturing obligations.",
+    "difficulty": "easy",
+    "topic": "Nonprofit Organizations & Government Accounting",
+    "reference": "Government Accounting Manual (GAM)"
+  },
+  {
+    "id": "afar-020",
+    "category": "problem",
+    "question": "In 2026, a contractor signed a fixed-price construction contract for P10,000,000. Revenue is recognized over time using the cost-to-cost input method. Costs incurred in 2026 were P3,000,000, and estimated total contract costs are P8,000,000. What gross profit should be recognized in 2026?",
+    "options": [
+      "P600,000",
+      "P750,000",
+      "P2,000,000",
+      "P3,750,000"
+    ],
+    "answer": 1,
+    "explanation": "Under PFRS 15, revenue recognized over time is based on the progress toward complete satisfaction of the performance obligation.\n\nPercentage of completion = P3,000,000 / P8,000,000 = 37.5%\nRevenue recognized = P10,000,000 x 37.5% = P3,750,000\nLess: Costs incurred = P3,000,000\nGross profit = P750,000\n\n(Equivalently: Total expected gross profit P2,000,000 x 37.5% = P750,000.)",
+    "difficulty": "medium",
+    "topic": "Revenue from Contracts with Customers (PFRS 15) - Special Cases",
+    "reference": "PFRS 15"
   }
 ]

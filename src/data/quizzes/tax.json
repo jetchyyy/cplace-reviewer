@@ -1,6 +1,7 @@
 [
   {
     "id": "tax-001",
+    "category": "theory",
     "question": "Which of the following is NOT an inherent limitation of the state's power to tax?",
     "options": [
       "Taxes must be levied for public purposes only",
@@ -16,6 +17,7 @@
   },
   {
     "id": "tax-002",
+    "category": "problem",
     "question": "For the taxable year 2026, Juan, a resident citizen, had a compensation income of P800,000. He also earned a business income of P1,500,000 with associated business expenses of P600,000. What is his tax liability if he opts for the 8% flat income tax rate, and what are the conditions for this option?",
     "options": [
       "P120,000; Only available if total gross sales/receipts exceed P3,000,000",
@@ -39,6 +41,7 @@
   },
   {
     "id": "tax-003",
+    "category": "theory",
     "question": "Under the CREATE Law (RA 11534), what is the regular Corporate Income Tax (RCIT) rate for domestic corporations in general, and what is the rate for micro, small, and medium corporations (MSMEs)?",
     "options": [
       "General: 30%; MSMEs: 25%",
@@ -54,6 +57,7 @@
   },
   {
     "id": "tax-004",
+    "category": "problem",
     "question": "Mr. Aguinaldo died leaving a gross estate valued at P15,000,000. He is survived by his wife. The estate includes their family home valued at P12,000,000, which is conjugal property. Under the TRAIN Law, what is the maximum deduction allowed for the Family Home, and what is the Standard Deduction for a resident citizen decedent?",
     "options": [
       "Family Home: P10,000,000; Standard Deduction: P5,000,000",
@@ -69,6 +73,7 @@
   },
   {
     "id": "tax-005",
+    "category": "theory",
     "question": "Which of the following transaction categories is exempt from the 12% Value-Added Tax (VAT) in the Philippines?",
     "options": [
       "Sale of raw agricultural food products in their original state",
@@ -84,6 +89,7 @@
   },
   {
     "id": "tax-006",
+    "category": "theory",
     "question": "Under Philippine tax rules, a taxpayer receives a Final Assessment Notice (FAN) from the BIR on June 1, 2026. The taxpayer wants to dispute the assessment. What is the period allowed for filing an administrative protest, and what is the period for submitting supporting documents?",
     "options": [
       "30 days to protest; 60 days from filing the protest to submit supporting documents",
@@ -99,6 +105,7 @@
   },
   {
     "id": "tax-007",
+    "category": "theory",
     "question": "Katipunan Corporation, a domestic corporation, received P100,000 cash dividends from Manila Corp. (another domestic corporation) and P50,000 cash dividends from Tokyo Ltd. (a foreign corporation). Which dividends are subject to tax, and what tax applies to Katipunan Corporation?",
     "options": [
       "Both are tax-exempt",
@@ -114,6 +121,7 @@
   },
   {
     "id": "tax-008",
+    "category": "theory",
     "question": "A donor made a donation of P500,000 to his sister on her wedding day, and P300,000 to the Philippine Red Cross. Under the TRAIN Law, what is the donor's tax rate, and what deductions or exemptions apply to these donations?",
     "options": [
       "Donor's tax is 6% on net gifts exceeding P250,000; the donation to the Red Cross is fully exempt/deductible",
@@ -129,6 +137,7 @@
   },
   {
     "id": "tax-009",
+    "category": "theory",
     "question": "Which of the following is correct regarding the filing and payment of the quarterly Value-Added Tax (VAT) in the Philippines under the TRAIN Law?",
     "options": [
       "Taxpayers must file and pay VAT monthly using Form 2550M",
@@ -144,6 +153,7 @@
   },
   {
     "id": "tax-010",
+    "category": "theory",
     "question": "An individual taxpayer is auditing his records for 2026. He received P50,000 interest income from a bank deposit in BDO, P20,000 interest from a long-term trust deposit (holding period of 6 years) in Metrobank, and P30,000 royalties from a book he published. What withholding taxes were deducted from these incomes?",
     "options": [
       "BDO: 20% final tax; Metrobank: 0% exempt; Royalties: 10% final tax",
@@ -156,5 +166,165 @@
     "difficulty": "hard",
     "topic": "Withholding Tax Systems (Expanded, Final, Creditable)",
     "reference": "NIRC Sec. 24(B)"
+  },
+  {
+    "id": "tax-011",
+    "category": "problem",
+    "question": "For taxable year 2026, a domestic corporation had taxable income of P4,000,000. Its total assets, excluding the land on which its office stands, amount to P80,000,000. What is its regular corporate income tax?",
+    "options": [
+      "P800,000",
+      "P1,000,000",
+      "P80,000",
+      "P1,200,000"
+    ],
+    "answer": 0,
+    "explanation": "Under the CREATE Act (RA 11534), domestic corporations with:\n- Net taxable income not exceeding P5,000,000, AND\n- Total assets not exceeding P100,000,000 (excluding the land on which the business office, plant, and equipment are situated)\nare subject to a reduced 20% corporate income tax rate. All others are taxed at 25%.\n\nBoth conditions are met, so:\nIncome tax = P4,000,000 x 20% = P800,000",
+    "difficulty": "easy",
+    "topic": "Corporate Income Taxation (Regular, MCIT, GIT)",
+    "reference": "NIRC Sec. 27(A) / RA 11534"
+  },
+  {
+    "id": "tax-012",
+    "category": "problem",
+    "question": "A domestic corporation in its 6th year of operations reported gross income of P10,000,000 and taxable income of P300,000 for 2026. Its total assets exceed P100,000,000. How much income tax is due?",
+    "options": [
+      "P60,000",
+      "P75,000",
+      "P200,000",
+      "P275,000"
+    ],
+    "answer": 2,
+    "explanation": "Compare the regular corporate income tax (RCIT) with the minimum corporate income tax (MCIT), and pay whichever is HIGHER.\n\nRCIT = P300,000 x 25% = P75,000\nMCIT = Gross income P10,000,000 x 2% = P200,000\n\nThe MCIT applies beginning the 4th taxable year after the commencement of business. The temporary 1% MCIT rate under CREATE expired on June 30, 2023, and the rate reverted to 2%.\n\nTax due = P200,000. The P125,000 excess of MCIT over RCIT can be carried forward as a credit against RCIT for the next 3 years.",
+    "difficulty": "medium",
+    "topic": "Corporate Income Taxation (Regular, MCIT, GIT)",
+    "reference": "NIRC Sec. 27(E)"
+  },
+  {
+    "id": "tax-013",
+    "category": "problem",
+    "question": "Mario, a single resident citizen, died in 2026. His gross estate of P15,000,000 includes his family home valued at P6,000,000. Claims against the estate amount to P1,000,000. What is the estate tax due?",
+    "options": [
+      "P180,000",
+      "P240,000",
+      "P540,000",
+      "P600,000"
+    ],
+    "answer": 0,
+    "explanation": "Under the TRAIN Law (RA 10963):\n\nGross estate: P15,000,000\nLess: Deductions\n- Claims against the estate: P1,000,000\n- Standard deduction: P5,000,000\n- Family home (actual value, up to P10,000,000): P6,000,000\nNet taxable estate: P3,000,000\n\nEstate tax = P3,000,000 x 6% = P180,000",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax and Donor's Tax)",
+    "reference": "NIRC Sec. 84 & 86 / RA 10963"
+  },
+  {
+    "id": "tax-014",
+    "category": "problem",
+    "question": "In 2026, Ana donated P1,000,000 cash to a close friend. This is her only donation for the year. How much donor's tax is due?",
+    "options": [
+      "P0",
+      "P45,000",
+      "P60,000",
+      "P300,000"
+    ],
+    "answer": 1,
+    "explanation": "Under the TRAIN Law, donor's tax is a flat 6% on total gifts in excess of P250,000 made during the calendar year. This applies regardless of whether the donee is a relative or a stranger.\n\nDonor's tax = (P1,000,000 - P250,000) x 6% = P45,000",
+    "difficulty": "easy",
+    "topic": "Transfer Taxes (Estate Tax and Donor's Tax)",
+    "reference": "NIRC Sec. 99 / RA 10963"
+  },
+  {
+    "id": "tax-015",
+    "category": "problem",
+    "question": "A VAT-registered trader had sales of P2,000,000 (exclusive of VAT) for the quarter. Its purchases of goods from VAT-registered suppliers amounted to P1,200,000 (exclusive of VAT). What is the VAT payable for the quarter?",
+    "options": [
+      "P96,000",
+      "P144,000",
+      "P240,000",
+      "P384,000"
+    ],
+    "answer": 0,
+    "explanation": "Output VAT = P2,000,000 x 12% = P240,000\nInput VAT = P1,200,000 x 12% = P144,000\nVAT payable = P240,000 - P144,000 = P96,000",
+    "difficulty": "easy",
+    "topic": "Value-Added Tax (VAT) and Exemptions",
+    "reference": "NIRC Sec. 106 & 110"
+  },
+  {
+    "id": "tax-016",
+    "category": "problem",
+    "question": "A non-VAT-registered self-employed individual, whose annual gross sales do not exceed P3,000,000 and who did NOT elect the 8% income tax option, had quarterly gross sales of P1,800,000 in 2026. What is the percentage tax due for the quarter?",
+    "options": [
+      "P18,000",
+      "P36,000",
+      "P54,000",
+      "P216,000"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 116 of the NIRC, non-VAT taxpayers whose gross sales or receipts do not exceed the P3,000,000 VAT threshold are subject to percentage tax. The temporary 1% rate under CREATE applied only from July 1, 2020 to June 30, 2023. The rate reverted to 3% starting July 1, 2023.\n\nPercentage tax = P1,800,000 x 3% = P54,000\n\nNote: Individuals who elect the 8% income tax option are exempt from the 3% percentage tax.",
+    "difficulty": "easy",
+    "topic": "Percentage Taxes & Excise Regulations",
+    "reference": "NIRC Sec. 116"
+  },
+  {
+    "id": "tax-017",
+    "category": "problem",
+    "question": "A resident citizen earned P50,000 of interest income from a peso savings deposit in a Philippine bank. How much final withholding tax will the bank withhold?",
+    "options": [
+      "P0",
+      "P7,500",
+      "P10,000",
+      "P12,500"
+    ],
+    "answer": 2,
+    "explanation": "Interest income from Philippine currency bank deposits (including deposit substitutes and trust funds) earned by individuals is subject to a 20% final withholding tax.\n\nFinal tax = P50,000 x 20% = P10,000\n\nThis income is no longer included in the taxpayer's gross income for regular income tax purposes.",
+    "difficulty": "easy",
+    "topic": "Withholding Tax Systems (Expanded, Final, Creditable)",
+    "reference": "NIRC Sec. 24(B)(1)"
+  },
+  {
+    "id": "tax-018",
+    "category": "theory",
+    "question": "After filing an administrative protest against a Final Assessment Notice (FAN/FLD), within how many days must the taxpayer submit all relevant supporting documents?",
+    "options": [
+      "30 days from receipt of the FAN",
+      "60 days from the filing of the protest",
+      "180 days from the filing of the protest",
+      "30 days from the filing of the protest"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 228 of the NIRC:\n1. The protest must be filed within 30 days from receipt of the assessment.\n2. Relevant supporting documents must be submitted within 60 days from the filing of the protest. Otherwise, the assessment becomes final.\n3. The CIR has 180 days from submission of documents to act on the protest.\n4. The taxpayer may appeal to the CTA within 30 days from receipt of the adverse decision or from the lapse of the 180-day period.",
+    "difficulty": "medium",
+    "topic": "Tax Remedies, Assessment, and Judicial Appeals",
+    "reference": "NIRC Sec. 228"
+  },
+  {
+    "id": "tax-019",
+    "category": "theory",
+    "question": "How is a General Professional Partnership (GPP), such as a partnership of CPAs formed solely to practice their profession, treated for income tax purposes?",
+    "options": [
+      "Taxed as a corporation at 25%",
+      "Exempt from income tax; partners are taxed on their distributive shares",
+      "Subject to 8% tax on gross receipts",
+      "Subject to 10% final tax on net income"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 26 of the NIRC, a General Professional Partnership is NOT subject to income tax as an entity. It is still required to file an information return. The partners are liable for income tax in their separate and individual capacities on their distributive share of the GPP's net income, whether actually distributed or not.\n\nThe distributive share is subject to creditable withholding tax. Business partnerships (non-GPP), on the other hand, are taxed as corporations.",
+    "difficulty": "medium",
+    "topic": "Partnerships, Estates, and Trusts Taxation",
+    "reference": "NIRC Sec. 26"
+  },
+  {
+    "id": "tax-020",
+    "category": "theory",
+    "question": "Under the Local Government Code, what is the MAXIMUM rate of basic real property tax that a city or a municipality within Metro Manila may impose?",
+    "options": [
+      "1% of assessed value",
+      "2% of assessed value",
+      "3% of assessed value",
+      "5% of assessed value"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 233 of the Local Government Code (RA 7160):\n- Provinces: not exceeding 1% of the assessed value of real property\n- Cities and municipalities within Metro Manila: not exceeding 2% of the assessed value\n\nAn additional 1% levy for the Special Education Fund (SEF) may also be imposed (Sec. 235).",
+    "difficulty": "medium",
+    "topic": "Local Government Taxation & Preferential Tax Rates",
+    "reference": "RA 7160 Sec. 233"
   }
 ]

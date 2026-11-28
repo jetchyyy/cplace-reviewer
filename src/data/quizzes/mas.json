@@ -1,6 +1,7 @@
 [
   {
     "id": "mas-001",
+    "category": "problem",
     "question": "A company wants to segregate the mixed costs of its maintenance department. Over the past six months, the following data was collected:\n- Highest month: 4,000 machine hours, cost P28,000\n- Lowest month: 1,500 machine hours, cost P13,000\nUsing the High-Low method, what is the variable cost rate per machine hour, and the total fixed cost per month?",
     "options": [
       "Variable: P6.00/hour; Fixed: P4,000/month",
@@ -16,6 +17,7 @@
   },
   {
     "id": "mas-002",
+    "category": "problem",
     "question": "Rizal Corporation manufactures and sells a single product. The selling price is P150 per unit, variable cost is P90 per unit, and total fixed costs are P600,000 per year. If the tax rate is 25%, how many units must Rizal Corporation sell to achieve an after-tax net income of P150,000?",
     "options": [
       "10,000 units",
@@ -31,6 +33,7 @@
   },
   {
     "id": "mas-003",
+    "category": "problem",
     "question": "Aguinaldo Company uses a standard costing system. The standard direct labor rate is P15 per hour. During May, the company used 3,200 direct labor hours and incurred actual direct labor cost of P49,600. The standard hours allowed for the actual output were 3,000 hours. What are the Direct Labor Rate Variance and the Direct Labor Efficiency Variance?",
     "options": [
       "Rate Variance: P1,600 Favorable; Efficiency Variance: P3,000 Unfavorable",
@@ -54,6 +57,7 @@
   },
   {
     "id": "mas-004",
+    "category": "problem",
     "question": "A company is considering investing in a machine costing P500,000. The machine will generate annual net cash inflows of P150,000 for 5 years. The salvage value is P0. The company's required rate of return is 10%. The present value factors of an ordinary annuity of 1 at 10% for 5 periods is 3.79079. What is the Net Present Value (NPV) and the Payback Period of the investment?",
     "options": [
       "NPV: P68,619; Payback: 3.33 years",
@@ -69,6 +73,7 @@
   },
   {
     "id": "mas-005",
+    "category": "theory",
     "question": "Which of the following is correct regarding the difference between Absorption Costing and Variable Costing in measuring net income?",
     "options": [
       "Absorption costing treats fixed manufacturing overhead as a period cost, while variable costing treats it as a product cost",
@@ -84,6 +89,7 @@
   },
   {
     "id": "mas-006",
+    "category": "problem",
     "question": "A division of Bonifacio Inc. has an opportunity cost of capital of 12%. The division has operating assets of P2,000,000 and generates an operating income of P300,000. What is the division's Return on Investment (ROI) and Residual Income (RI)?",
     "options": [
       "ROI: 15%; RI: P60,000",
@@ -99,6 +105,7 @@
   },
   {
     "id": "mas-007",
+    "category": "problem",
     "question": "Katipunan Corporation currently sells a product for P20 per unit. Variable cost is P12 per unit. The company is considering a special order from a foreign distributor for 5,000 units at P15 per unit. The company has excess capacity to produce the order, and no additional fixed costs will be incurred. However, a shipping cost of P1 per unit will apply to this order. What is the financial impact of accepting this special order?",
     "options": [
       "Net Income will decrease by P25,000",
@@ -114,6 +121,7 @@
   },
   {
     "id": "mas-008",
+    "category": "theory",
     "question": "Under the Balanced Scorecard framework developed by Kaplan and Norton, what are the four standard perspectives used to evaluate organizational performance?",
     "options": [
       "Assets, Liabilities, Equity, Net Income",
@@ -129,6 +137,7 @@
   },
   {
     "id": "mas-009",
+    "category": "problem",
     "question": "Rizal Corporation has a current ratio of 2.5:1, quick ratio of 1.5:1, and cash ratio of 0.5:1. The company has current liabilities of P200,000. If inventory is the only asset that makes up the difference between current assets and quick assets, what is the value of inventory held by Rizal Corporation?",
     "options": [
       "P100,000",
@@ -144,6 +153,7 @@
   },
   {
     "id": "mas-010",
+    "category": "theory",
     "question": "Which of the following is correct regarding Activity-Based Costing (ABC) compared to traditional volume-based costing systems?",
     "options": [
       "ABC allocates manufacturing overhead based on a single plant-wide rate",
@@ -156,5 +166,165 @@
     "difficulty": "medium",
     "topic": "Cost Accounting (Job-Order, Process, and Activity-Based Costing)",
     "reference": "Management Advisory Services"
+  },
+  {
+    "id": "mas-011",
+    "category": "theory",
+    "question": "A CPA firm provides management advisory services to one of its audit clients. Which of the following activities would MOST likely impair the firm's independence?",
+    "options": [
+      "Recommending improvements to the client's internal controls",
+      "Analyzing alternative courses of action for management",
+      "Making the final decision on which system the client will implement",
+      "Preparing a feasibility study for management's review"
+    ],
+    "answer": 2,
+    "explanation": "When performing MAS engagements, the practitioner serves as an ADVISOR. Management remains responsible for all decisions. Assuming management responsibilities, such as making final decisions, authorizing transactions, or implementing systems on management's behalf, creates self-review and management participation threats that impair independence.\n\nProviding analysis, recommendations, and feasibility studies is acceptable, as long as management makes the decision.",
+    "difficulty": "easy",
+    "topic": "Role and Scope of Management Advisory Services",
+    "reference": "Code of Ethics / MAS Practice Standards"
+  },
+  {
+    "id": "mas-012",
+    "category": "problem",
+    "question": "A product sells for P100 per unit with variable costs of P60 per unit. Total fixed costs are P400,000. How many units must be sold to earn a target profit of P200,000?",
+    "options": [
+      "10,000 units",
+      "12,500 units",
+      "15,000 units",
+      "20,000 units"
+    ],
+    "answer": 2,
+    "explanation": "Contribution margin per unit = P100 - P60 = P40\n\nRequired units = (Fixed costs + Target profit) / CM per unit\n= (P400,000 + P200,000) / P40\n= 15,000 units\n\nBreakeven units (for reference) = P400,000 / P40 = 10,000 units.",
+    "difficulty": "easy",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven",
+    "reference": "CVP Analysis"
+  },
+  {
+    "id": "mas-013",
+    "category": "problem",
+    "question": "A company's actual sales are P1,000,000, and its breakeven sales are P750,000. What is its degree of operating leverage?",
+    "options": [
+      "1.33",
+      "2.50",
+      "4.00",
+      "7.50"
+    ],
+    "answer": 2,
+    "explanation": "Margin of safety = P1,000,000 - P750,000 = P250,000\nMargin of safety ratio = P250,000 / P1,000,000 = 25%\n\nDegree of operating leverage (DOL) = 1 / Margin of safety ratio\n= 1 / 0.25 = 4.00\n\nThis means that a 10% increase in sales would increase operating income by 40%.",
+    "difficulty": "medium",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven",
+    "reference": "CVP Analysis"
+  },
+  {
+    "id": "mas-014",
+    "category": "problem",
+    "question": "Budgeted sales for the next quarter are 10,000 units. The company wants an ending finished goods inventory of 2,000 units, and its beginning finished goods inventory is 1,500 units. How many units must be produced?",
+    "options": [
+      "9,500 units",
+      "10,000 units",
+      "10,500 units",
+      "12,000 units"
+    ],
+    "answer": 2,
+    "explanation": "Production budget:\nBudgeted sales: 10,000\nAdd: Desired ending finished goods: 2,000\nTotal units needed: 12,000\nLess: Beginning finished goods: (1,500)\nRequired production: 10,500 units",
+    "difficulty": "easy",
+    "topic": "Master Budgeting & Operational Planning",
+    "reference": "Master Budgeting"
+  },
+  {
+    "id": "mas-015",
+    "category": "problem",
+    "question": "Budgeted credit sales are: January, P400,000; February, P500,000; March, P600,000. Collections are expected as follows: 60% in the month of sale, 30% in the following month, 8% in the second month after sale, and 2% uncollectible. What are the expected cash collections in March?",
+    "options": [
+      "P510,000",
+      "P532,000",
+      "P542,000",
+      "P600,000"
+    ],
+    "answer": 2,
+    "explanation": "March collections:\n- From March sales: P600,000 x 60% = P360,000\n- From February sales: P500,000 x 30% = P150,000\n- From January sales: P400,000 x 8% = P32,000\nTotal = P542,000\n\nThe 2% uncollectible portion is never collected and is excluded from the cash budget.",
+    "difficulty": "medium",
+    "topic": "Master Budgeting & Operational Planning",
+    "reference": "Cash Budgeting"
+  },
+  {
+    "id": "mas-016",
+    "category": "problem",
+    "question": "Workers worked 2,100 actual hours at an actual rate of P52 per hour. The standard rate is P50 per hour, and 2,000 standard hours are allowed for the actual output. What is the labor efficiency variance?",
+    "options": [
+      "P4,200 unfavorable",
+      "P5,000 unfavorable",
+      "P5,200 unfavorable",
+      "P9,200 unfavorable"
+    ],
+    "answer": 1,
+    "explanation": "Labor efficiency variance = (Actual hours - Standard hours allowed) x Standard rate\n= (2,100 - 2,000) x P50\n= P5,000 Unfavorable\n\nFor reference:\nLabor rate variance = (P52 - P50) x 2,100 = P4,200 Unfavorable\nTotal labor variance = P9,200 Unfavorable",
+    "difficulty": "medium",
+    "topic": "Standard Costing & Variance Analysis",
+    "reference": "Standard Costing"
+  },
+  {
+    "id": "mas-017",
+    "category": "problem",
+    "question": "A division reported operating income of P600,000 on average operating assets of P4,000,000. The company's minimum required rate of return is 12%. What is the division's residual income?",
+    "options": [
+      "P72,000",
+      "P120,000",
+      "P480,000",
+      "P600,000"
+    ],
+    "answer": 1,
+    "explanation": "Residual income = Operating income - (Average operating assets x Minimum required return)\n= P600,000 - (P4,000,000 x 12%)\n= P600,000 - P480,000\n= P120,000\n\nFor reference, ROI = P600,000 / P4,000,000 = 15%.\n\nUnlike ROI, residual income encourages managers to accept any project earning more than the minimum rate, which reduces suboptimization.",
+    "difficulty": "medium",
+    "topic": "Responsibility Accounting, Decentralization & Transfer Pricing",
+    "reference": "Performance Measurement"
+  },
+  {
+    "id": "mas-018",
+    "category": "problem",
+    "question": "A company makes 10,000 units of a part each year at the following unit costs: direct materials P20, direct labor P15, variable overhead P10, and fixed overhead P12. Of the fixed overhead, P8 per unit is allocated common cost that will continue even if the part is bought. An outside supplier offers the part at P52 per unit. What is the effect on income of BUYING the part instead of making it?",
+    "options": [
+      "P30,000 increase",
+      "P30,000 decrease",
+      "P50,000 increase",
+      "P70,000 decrease"
+    ],
+    "answer": 1,
+    "explanation": "Relevant cost to MAKE (avoidable costs only):\nDirect materials: P20\nDirect labor: P15\nVariable overhead: P10\nAvoidable fixed overhead (P12 - P8): P4\nTotal relevant cost per unit: P49\n\nCost to BUY: P52 per unit\n\nBuying costs P3 more per unit: P3 x 10,000 = P30,000 DECREASE in income.\n\nThe company should continue making the part. The P8 unavoidable allocated overhead is irrelevant.",
+    "difficulty": "hard",
+    "topic": "Relevant Costing & Short-Term Non-Routine Decisions",
+    "reference": "Relevant Costing"
+  },
+  {
+    "id": "mas-019",
+    "category": "problem",
+    "question": "A project requires an initial investment of P1,200,000 and will generate annual net cash inflows of P300,000 for 5 years, with no salvage value. The required rate of return is 10% (PV of ordinary annuity of 1 for 5 periods at 10% = 3.7908). What is the project's net present value?",
+    "options": [
+      "P(62,760)",
+      "P62,760",
+      "P300,000",
+      "P(300,000)"
+    ],
+    "answer": 0,
+    "explanation": "PV of cash inflows = P300,000 x 3.7908 = P1,137,240\nLess: Initial investment = P1,200,000\nNPV = P(62,760)\n\nSince NPV is negative, the project should be REJECTED because it earns less than the required 10% return.\n\nFor reference, the payback period = P1,200,000 / P300,000 = 4 years.",
+    "difficulty": "medium",
+    "topic": "Capital Budgeting & Long-Term Investment Choices",
+    "reference": "Capital Budgeting"
+  },
+  {
+    "id": "mas-020",
+    "category": "problem",
+    "question": "A company has current assets of P1,500,000, consisting of cash, marketable securities, receivables, inventory of P400,000, and prepaid expenses of P50,000. Current liabilities total P600,000. What is the quick (acid-test) ratio?",
+    "options": [
+      "1.75",
+      "1.83",
+      "2.42",
+      "2.50"
+    ],
+    "answer": 0,
+    "explanation": "Quick assets = Cash + Marketable securities + Receivables\n= Current assets - Inventory - Prepaid expenses\n= P1,500,000 - P400,000 - P50,000\n= P1,050,000\n\nQuick ratio = P1,050,000 / P600,000 = 1.75\n\nFor reference, the current ratio = P1,500,000 / P600,000 = 2.50.",
+    "difficulty": "easy",
+    "topic": "Financial Statement Analysis & Ratio Interpretation",
+    "reference": "Financial Statement Analysis"
   }
 ]

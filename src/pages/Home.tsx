@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import { PageWrapper } from '../components/layout/PageWrapper';
 import { Card } from '../components/common/Card';
+import { Ody } from '../components/common/Ody';
 import { Button } from '../components/common/Button';
 import { StatisticsCard } from '../components/cards/StatisticsCard';
 import { SubjectCard } from '../components/cards/SubjectCard';
@@ -83,40 +84,35 @@ export const Home: React.FC = () => {
   return (
     <PageWrapper>
       {/* Hero Welcome Banner */}
-      <div className="relative overflow-hidden bg-gradient-to-r from-slate-900 via-slate-800 to-blue-900 rounded-3xl p-6 md:p-10 text-white mb-8 shadow-lg shadow-blue-950/15">
+      <div className="relative overflow-hidden bg-navy rounded-3xl p-6 md:p-10 text-warm-white mb-8 ring-1 ring-slate-800 flex items-center gap-8">
         <div className="relative z-10 max-w-2xl text-left">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-500/20 text-blue-300 font-extrabold text-[10px] uppercase tracking-wider mb-4 border border-blue-400/20">
+          <Ody expression="happy" size={88} panel className="flex w-fit md:hidden mb-4" />
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-500/15 text-blue-400 font-semibold text-[10px] uppercase tracking-[0.12em] mb-4 border border-blue-500/30">
             🇵🇭 Philippine CPALE Prep
           </span>
-          <h2 className="font-display font-black text-3xl md:text-4xl tracking-tight leading-tight mb-2">
+          <h2 className="font-display font-bold text-3xl md:text-4xl tracking-tight leading-tight mb-2">
             Your Gateway to Becoming a Certified Public Accountant
           </h2>
-          <p className="text-xs md:text-sm text-slate-300 font-medium leading-relaxed mb-6">
+          <p className="text-xs md:text-sm text-mist font-medium leading-relaxed mb-6">
             Practice board-exam style questions, memorize codal provisions, identify weak areas, and master computations in a distraction-free, professional environment.
           </p>
           <div className="flex flex-wrap gap-3">
-            <Button variant="primary" onClick={() => navigate('/subjects')} className="shadow-none">
+            <Button variant="accent" onClick={() => navigate('/subjects')}>
               Browse Course Subjects
               <ArrowRight className="w-4 h-4 ml-2" />
             </Button>
             <Button
               variant="ghost"
               onClick={() => navigate('/about-cpa')}
-              className="text-white hover:bg-white/10"
+              className="text-warm-white hover:bg-white/10 dark:text-warm-white"
             >
               Learn about CPALE
             </Button>
           </div>
         </div>
         
-        {/* Abstract Background Design Grid */}
-        <div className="absolute right-0 top-0 h-full w-1/3 opacity-10 pointer-events-none hidden md:block">
-          <div className="grid grid-cols-4 gap-2 transform -rotate-12 translate-x-12 translate-y-4">
-            {Array.from({ length: 16 }).map((_, i) => (
-              <div key={i} className="h-16 bg-white rounded-lg"></div>
-            ))}
-          </div>
-        </div>
+        {/* Ody welcomes the user (Happy, on a warm-white panel because the hero is navy) */}
+        <Ody expression="happy" size={150} panel className="hidden md:inline-flex shrink-0 ml-auto" />
       </div>
 
       {/* Main Stats Grid */}

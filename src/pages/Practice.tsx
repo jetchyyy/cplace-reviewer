@@ -8,6 +8,7 @@ import { ProgressBar } from '../components/quiz/ProgressBar';
 import { QuestionCard } from '../components/quiz/QuestionCard';
 import { useQuiz } from '../hooks/useQuiz';
 import { shuffleArray } from '../lib/utils';
+import { QUESTION_TYPE_LABELS, filterByQuestionType, parseQuestionType } from '../lib/questionCategory';
 import { Question } from '../types';
 
 import farData from '../data/quizzes/far.json';
@@ -33,12 +34,15 @@ export const Practice: React.FC = () => {
   const [practiceQuestions, setPracticeQuestions] = useState<Question[]>([]);
   const [isReady, setIsReady] = useState(false);
   const [checked, setChecked] = useState<Record<number, boolean>>({});
+  const questionType = parseQuestionType(searchParams.get('type'));
 
   useEffect(() => {
     const sub = searchParams.get('subject') || 'far';
     setSubjectId(sub);
 
-    const fullPool = questionsMap[sub] || farData;
+    const subjectPool = questionsMap[sub] || (farData as Question[]);
+    const filtered = filterByQuestionType(subjectPool, questionType);
+    const fullPool = filtered.length > 0 ? filtered : subjectPool;
     // Practice mode shuffles the entire pool for endless studying
     const shuffled = shuffleArray(fullPool).map(q => {
       // Safe option shuffling keeping correct answer in sync
@@ -55,7 +59,7 @@ export const Practice: React.FC = () => {
 
     setPracticeQuestions(shuffled);
     setIsReady(true);
-  }, [searchParams]);
+  }, [searchParams, questionType]);
 
   const {
     currentIdx,
@@ -116,7 +120,7 @@ export const Practice: React.FC = () => {
         </button>
 
         <span className="text-[10px] font-bold text-teal-600 bg-teal-50 dark:bg-teal-950/20 px-3 py-1.5 rounded-xl border border-teal-200/50 select-none uppercase tracking-wider">
-          Practice Mode &bull; Graded: {score} Correct
+          Practice Mode{questionType !== 'all' && <> &bull; {QUESTION_TYPE_LABELS[questionType]}</>} &bull; Graded: {score} Correct
         </span>
       </div>
 

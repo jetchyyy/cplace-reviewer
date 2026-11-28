@@ -16,12 +16,32 @@ import { Breadcrumb } from '../components/common/Breadcrumb';
 import { Card } from '../components/common/Card';
 import { Button } from '../components/common/Button';
 import subjectsData from '../data/subjects.json';
-import { Subject, QuizSession } from '../types';
+import farData from '../data/quizzes/far.json';
+import afarData from '../data/quizzes/afar.json';
+import audData from '../data/quizzes/aud.json';
+import taxData from '../data/quizzes/tax.json';
+import rfbtData from '../data/quizzes/rfbt.json';
+import masData from '../data/quizzes/mas.json';
+import { useLocalStorage } from '../hooks/useLocalStorage';
+import { QUESTION_TYPE_LABELS, QuestionTypeFilter, filterByQuestionType } from '../lib/questionCategory';
+import { Subject, QuizSession, Question } from '../types';
+
+const questionsMap: Record<string, Question[]> = {
+  far: farData as Question[],
+  afar: afarData as Question[],
+  aud: audData as Question[],
+  tax: taxData as Question[],
+  rfbt: rfbtData as Question[],
+  mas: masData as Question[],
+};
+
+const QUESTION_TYPES: QuestionTypeFilter[] = ['all', 'theory', 'problem'];
 
 export const Subjects: React.FC = () => {
   const [searchParams] = useSearchParams();
   const navigate = useNavigate();
   const [selectedSubject, setSelectedSubject] = useState<Subject | null>(null);
+  const [questionType, setQuestionType] = useLocalStorage<QuestionTypeFilter>('cpa-question-type', 'all');
   const [subjectProgress, setSubjectProgress] = useState<Record<string, { progress: number; avgScore: number }>>({});
 
   useEffect(() => {
@@ -64,11 +84,11 @@ export const Subjects: React.FC = () => {
   };
 
   const handleStartPractice = (code: string) => {
-    navigate(`/practice?subject=${code.toLowerCase()}`);
+    navigate(`/practice?subject=${code.toLowerCase()}${questionType !== 'all' ? `&type=${questionType}` : ''}`);
   };
 
   const handleStartQuiz = (code: string) => {
-    navigate(`/quiz?subject=${code.toLowerCase()}`);
+    navigate(`/quiz?subject=${code.toLowerCase()}${questionType !== 'all' ? `&type=${questionType}` : ''}`);
   };
 
   const handleStartFlashcards = (code: string) => {
@@ -237,6 +257,37 @@ export const Subjects: React.FC = () => {
               Study Actions
             </h4>
 
+            {/* Question type: theory vs problem solving */}
+            <div className="space-y-2">
+              <span className="block text-[10px] font-semibold uppercase tracking-[0.12em] text-slate-500 dark:text-slate-400">
+                Question Type
+              </span>
+              <div role="radiogroup" aria-label="Question type" className="grid grid-cols-3 gap-1 p-1 rounded-xl bg-slate-100 dark:bg-slate-800">
+                {QUESTION_TYPES.map((t) => {
+                  const pool = questionsMap[selectedSubject.id] ?? [];
+                  const count = filterByQuestionType(pool, t).length;
+                  const active = questionType === t;
+                  return (
+                    <button
+                      key={t}
+                      role="radio"
+                      aria-checked={active}
+                      disabled={count === 0}
+                      onClick={() => setQuestionType(t)}
+                      className={`px-1.5 py-2 rounded-lg text-[11px] font-semibold leading-tight transition-colors disabled:opacity-40 disabled:cursor-not-allowed ${
+                        active
+                          ? 'bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-50 shadow-sm ring-1 ring-blue-500/40'
+                          : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'
+                      }`}
+                    >
+                      {QUESTION_TYPE_LABELS[t]}
+                      <span className="block text-[10px] font-medium text-slate-500 dark:text-slate-400">{count} Qs</span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
             {/* Launch Practice */}
             <div className="space-y-2">
               <Button
@@ -264,7 +315,7 @@ export const Subjects: React.FC = () => {
                 Start Graded Quiz
               </Button>
               <p className="text-[10px] text-slate-400 font-medium text-center">
-                Timed 10-item quiz, score reports, logged stats.
+                Timed {Math.min(10, filterByQuestionType(questionsMap[selectedSubject.id] ?? [], questionType).length || 10)}-item quiz, score reports, logged stats.
               </p>
             </div>
 

@@ -13,6 +13,7 @@ import {
   Scale
 } from 'lucide-react';
 import { cn } from '../../lib/utils';
+import { BrandMark } from '../common/BrandMark';
 
 interface SidebarProps {
   className?: string;
@@ -41,14 +42,12 @@ export const Sidebar: React.FC<SidebarProps> = ({ className, onClose, streak = 0
     >
       {/* Brand Header */}
       <div className="flex items-center gap-3 px-6 py-6 border-b border-slate-50 dark:border-slate-800/50">
-        <div className="flex items-center justify-center w-10 h-10 rounded-xl bg-blue-600 text-white font-bold text-lg shadow-md shadow-blue-500/20">
-          ₱
-        </div>
+        <BrandMark variant="monogram" height={32} className="shrink-0" />
         <div>
           <h1 className="font-display font-bold text-base leading-tight tracking-tight text-slate-900 dark:text-white">
             CPALE Review
           </h1>
-          <p className="text-xs text-slate-400 font-medium">Philippines Reviewer</p>
+          <p className="text-xs text-slate-500 dark:text-slate-400 font-medium">Philippines Reviewer</p>
         </div>
       </div>
 
@@ -78,7 +77,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ className, onClose, streak = 0
                 cn(
                   "flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all duration-200 group",
                   isActive
-                    ? "bg-blue-50 dark:bg-blue-950/30 text-blue-600 dark:text-blue-400 shadow-sm shadow-blue-500/5"
+                    ? "bg-blue-50 dark:bg-slate-800 text-blue-600 dark:text-blue-400 shadow-[inset_3px_0_0_var(--color-voyage)]"
                     : "text-slate-500 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800/50 hover:text-slate-800 dark:hover:text-slate-200"
                 )
               }
@@ -91,8 +90,10 @@ export const Sidebar: React.FC<SidebarProps> = ({ className, onClose, streak = 0
       </nav>
 
       {/* Footer Info */}
-      <div className="p-4 border-t border-slate-50 dark:border-slate-800/50 text-center">
-        <p className="text-[10px] text-slate-400 font-medium">
+      <div className="p-4 border-t border-slate-100 dark:border-slate-800/50 flex flex-col items-center gap-2">
+        <span className="text-[10px] uppercase tracking-[0.12em] font-semibold text-slate-500 dark:text-slate-400">Built by</span>
+        <BrandMark variant="stacked" height={56} />
+        <p className="text-[10px] text-slate-500 dark:text-slate-400 font-medium mt-1">
           CPA Reviewer v1.0.0
         </p>
       </div>

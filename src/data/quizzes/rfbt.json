@@ -1,6 +1,7 @@
 [
   {
     "id": "rfbt-001",
+    "category": "theory",
     "question": "Under the Law on Obligations, which of the following is NOT one of the sources of obligations under Article 1157 of the Civil Code of the Philippines?",
     "options": [
       "Law",
@@ -16,6 +17,7 @@
   },
   {
     "id": "rfbt-002",
+    "category": "problem",
     "question": "A, B, and C are solidary debtors of X in the amount of P90,000. X releases A from his share of the obligation. If B becomes insolvent and cannot pay any amount, how much can X collect from C?",
     "options": [
       "P90,000",
@@ -31,6 +33,7 @@
   },
   {
     "id": "rfbt-003",
+    "category": "theory",
     "question": "A sold his car to B for P500,000 under a written contract. B made a down payment of P100,000, with the balance to be paid in four equal monthly installments. The contract contains a provision that A retains ownership of the car until B pays the purchase price in full. What type of contract is this, and is this provision valid?",
     "options": [
       "Contract of Sale; The provision is void because delivery transfers ownership",
@@ -46,6 +49,7 @@
   },
   {
     "id": "rfbt-004",
+    "category": "theory",
     "question": "Under the Revised Corporation Code of the Philippines (RA 11232), which of the following is correct regarding the minimum number of incorporators and the capital requirements for forming a domestic corporation?",
     "options": [
       "Minimum of 5 incorporators; Minimum authorized capital of P1,000,000",
@@ -61,6 +65,7 @@
   },
   {
     "id": "rfbt-005",
+    "category": "theory",
     "question": "Under the law on Credit Transactions, what is 'pactum commissorium', and what is its legal status in the Philippines?",
     "options": [
       "A stipulation allowing the debtor to pay in installments; Valid",
@@ -76,6 +81,7 @@
   },
   {
     "id": "rfbt-006",
+    "category": "theory",
     "question": "Under the Bouncing Checks Law (Batas Pambansa Bilang 22), what constitutes prima facie evidence of knowledge of insufficiency of funds or credit at the time the check was issued?",
     "options": [
       "The check is returned unpaid by the bank",
@@ -91,6 +97,7 @@
   },
   {
     "id": "rfbt-007",
+    "category": "theory",
     "question": "Under the Law on Partnerships, which of the following acts is NOT within the authority of a managing partner and requires the consent of all partners?",
     "options": [
       "Purchasing office supplies for the partnership",
@@ -106,6 +113,7 @@
   },
   {
     "id": "rfbt-008",
+    "category": "theory",
     "question": "What is the threshold amount of cash transaction that triggers a 'covered transaction report' (CTR) by covered institutions to the Anti-Money Laundering Council (AMLC) under the Anti-Money Laundering Act (AMLA)?",
     "options": [
       "A transaction in cash or other equivalent monetary instrument exceeding P500,000 within one banking day",
@@ -121,6 +129,7 @@
   },
   {
     "id": "rfbt-009",
+    "category": "theory",
     "question": "Under the Philippine Cooperative Code (RA 9520), what is the maximum limit of share capital that any single member of a cooperative may own or hold?",
     "options": [
       "No member shall own more than 10% of the share capital of the cooperative",
@@ -136,6 +145,7 @@
   },
   {
     "id": "rfbt-010",
+    "category": "theory",
     "question": "Under the law on Contracts, which of the following contracts is UNENFORCEABLE under the Statute of Frauds (Article 1403 of the Civil Code) if not made in writing?",
     "options": [
       "An agreement that by its terms is not to be performed within a year from the making thereof",
@@ -148,5 +158,165 @@
     "difficulty": "hard",
     "topic": "Law on Contracts (Art. 1305 - 1422)",
     "reference": "Civil Code Art. 1403"
+  },
+  {
+    "id": "rfbt-011",
+    "category": "theory",
+    "question": "A, B, and C are SOLIDARY debtors of X for P90,000. On the due date, how much may X demand from A alone?",
+    "options": [
+      "P30,000",
+      "P45,000",
+      "P60,000",
+      "P90,000"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 1216 of the Civil Code, the creditor may proceed against any one, some, or all of the solidary debtors simultaneously, for the ENTIRE obligation.\n\nX may demand the full P90,000 from A. A, after paying, may then seek reimbursement from B and C for their shares (P30,000 each) under Article 1217.",
+    "difficulty": "easy",
+    "topic": "Law on Obligations (Art. 1156 - 1304)",
+    "reference": "Civil Code Art. 1207, 1216, 1217"
+  },
+  {
+    "id": "rfbt-012",
+    "category": "theory",
+    "question": "An action to annul a contract on the ground that consent was obtained through FRAUD must be brought within:",
+    "options": [
+      "4 years from the time the contract was executed",
+      "4 years from the discovery of the fraud",
+      "10 years from the discovery of the fraud",
+      "The action is imprescriptible"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 1391 of the Civil Code, an action for annulment of a voidable contract prescribes in FOUR years, counted:\n- In cases of intimidation, violence, or undue influence: from the time the defect of consent ceases\n- In cases of mistake or fraud: from the time of DISCOVERY\n- For contracts entered into by minors or incapacitated persons: from the time the guardianship ceases\n\nBy contrast, an action to declare a void contract inexistent does not prescribe (Art. 1410).",
+    "difficulty": "medium",
+    "topic": "Law on Contracts (Art. 1305 - 1422)",
+    "reference": "Civil Code Art. 1390, 1391"
+  },
+  {
+    "id": "rfbt-013",
+    "category": "theory",
+    "question": "Under the Statute of Frauds, which of the following agreements is UNENFORCEABLE if made only orally?",
+    "options": [
+      "A sale of a cellphone for P450 to be delivered tomorrow",
+      "A sale of a parcel of land for P2,000,000",
+      "A one-month lease of a car",
+      "A loan of P10,000 already delivered to the borrower"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 1403(2) of the Civil Code, the following must be in writing to be enforceable, among others:\n- Agreements not to be performed within one year from their making\n- Special promises to answer for the debt of another\n- Agreements made in consideration of marriage, other than mutual promises to marry\n- Sales of goods or chattels at a price of P500 or more (unless there is partial delivery or payment)\n- Leases for more than one year, and sales of real property or any interest therein\n- Representations as to the credit of a third person\n\nAn oral sale of land is therefore unenforceable. The Statute of Frauds also does not apply to contracts that are already fully executed.",
+    "difficulty": "easy",
+    "topic": "Law on Contracts (Art. 1305 - 1422)",
+    "reference": "Civil Code Art. 1403(2)"
+  },
+  {
+    "id": "rfbt-014",
+    "category": "problem",
+    "question": "A buyer of a residential lot on installment has paid installments for 6 years, totaling P600,000, and then defaults. Under the Maceda Law (RA 6552), if the seller cancels the contract, how much cash surrender value must be refunded to the buyer?",
+    "options": [
+      "P300,000",
+      "P330,000",
+      "P360,000",
+      "P540,000"
+    ],
+    "answer": 1,
+    "explanation": "Under RA 6552, a buyer who has paid at least 2 years of installments is entitled, upon cancellation, to a cash surrender value equal to:\n- 50% of the total payments made, PLUS\n- 5% for every year AFTER 5 years of installments,\n- but not more than 90% of total payments.\n\nFor 6 years: 50% + 5% (for the 6th year) = 55%\nRefund = P600,000 x 55% = P330,000\n\nThe buyer is also entitled to a grace period of one month for every year of installments paid.",
+    "difficulty": "hard",
+    "topic": "Law on Sales (Art. 1458 - 1637)",
+    "reference": "RA 6552 (Maceda Law)"
+  },
+  {
+    "id": "rfbt-015",
+    "category": "theory",
+    "question": "In a contract of pledge, the parties stipulated that if the debtor fails to pay on maturity, the creditor automatically becomes the owner of the pledged thing. This stipulation is:",
+    "options": [
+      "Valid, because the parties freely agreed to it",
+      "Voidable at the option of the debtor",
+      "Void, because it constitutes pactum commissorium",
+      "Unenforceable unless in a public instrument"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 2088 of the Civil Code, the creditor cannot appropriate the things given by way of pledge or mortgage, or dispose of them. Any stipulation to the contrary is NULL AND VOID. This prohibited stipulation is called pactum commissorium.\n\nThe proper remedy of the creditor is to foreclose the pledge through a public auction (Art. 2112). The pledge itself remains valid; only the stipulation is void.",
+    "difficulty": "medium",
+    "topic": "Credit Transactions (Pledge, Mortgage, Antichresis)",
+    "reference": "Civil Code Art. 2088"
+  },
+  {
+    "id": "rfbt-016",
+    "category": "theory",
+    "question": "Under the Civil Code, a limited partner becomes liable as a GENERAL partner when he or she:",
+    "options": [
+      "Lends money to the partnership",
+      "Inspects the partnership books",
+      "Takes part in the control of the business",
+      "Receives a share of the profits"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 1848 of the Civil Code, a limited partner shall not become liable as a general partner unless, in addition to the exercise of their rights and powers as a limited partner, they take part in the CONTROL of the business.\n\nA limited partner may lend money to the partnership, inspect its books, and receive a share of the profits without losing limited liability (Arts. 1851, 1854).\n\nA limited partner whose surname appears in the partnership name is also liable as a general partner, unless it is also the surname of a general partner (Art. 1846).",
+    "difficulty": "medium",
+    "topic": "Law on Partnerships (Art. 1767 - 1867)",
+    "reference": "Civil Code Art. 1848"
+  },
+  {
+    "id": "rfbt-017",
+    "category": "theory",
+    "question": "Under the Revised Corporation Code (RA 11232), what is the term of existence of a corporation?",
+    "options": [
+      "50 years, renewable for another 50 years",
+      "25 years from the date of incorporation",
+      "Perpetual, unless the articles of incorporation provide otherwise",
+      "As determined by the SEC upon registration"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 11 of the Revised Corporation Code, a corporation shall have PERPETUAL existence unless its articles of incorporation provide otherwise.\n\nCorporations with certificates of incorporation issued before the effectivity of the RCC (February 23, 2019), and which continue to exist, are also deemed to have perpetual existence, unless a majority of their stockholders vote otherwise and notify the SEC.",
+    "difficulty": "easy",
+    "topic": "Revised Corporation Code (RA 11232)",
+    "reference": "RA 11232 Sec. 11"
+  },
+  {
+    "id": "rfbt-018",
+    "category": "theory",
+    "question": "Under the Intellectual Property Code of the Philippines, what is the term of a patent for an invention?",
+    "options": [
+      "10 years from the date of grant",
+      "20 years from the filing date of the application",
+      "50 years from the date of grant",
+      "The lifetime of the inventor plus 50 years"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 54 of RA 8293 (IP Code), the term of a patent is 20 years from the FILING DATE of the application.\n\nOther terms to remember:\n- Utility model: 7 years from filing date, non-renewable\n- Industrial design: 5 years from filing date, renewable for two further 5-year periods\n- Trademark: 10 years, renewable for periods of 10 years\n- Copyright (generally): lifetime of the author plus 50 years after death",
+    "difficulty": "medium",
+    "topic": "Intellectual Property Code & Data Privacy Act",
+    "reference": "RA 8293 Sec. 54"
+  },
+  {
+    "id": "rfbt-019",
+    "category": "theory",
+    "question": "Under the Data Privacy Act of 2012 (RA 10173), which of the following is NOT classified as sensitive personal information?",
+    "options": [
+      "An individual's health records",
+      "An individual's religious affiliation",
+      "An individual's SSS number",
+      "An individual's name and business email address"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 3(l) of RA 10173, SENSITIVE personal information includes information about an individual's:\n- Race, ethnic origin, marital status, age, color, and religious, philosophical, or political affiliations\n- Health, education, genetic or sexual life, and proceedings for any offense committed or alleged\n- Government-issued identifiers peculiar to an individual (e.g., SSS, TIN, passport numbers, health records)\n- Information classified by law or executive order as confidential\n\nA name and business email address are ordinary personal information, not sensitive personal information.",
+    "difficulty": "easy",
+    "topic": "Intellectual Property Code & Data Privacy Act",
+    "reference": "RA 10173 Sec. 3(l)"
+  },
+  {
+    "id": "rfbt-020",
+    "category": "theory",
+    "question": "Effective March 15, 2025, what is the maximum deposit insurance coverage provided by the Philippine Deposit Insurance Corporation (PDIC) per depositor, per bank?",
+    "options": [
+      "P250,000",
+      "P500,000",
+      "P1,000,000",
+      "P2,000,000"
+    ],
+    "answer": 2,
+    "explanation": "The PDIC, exercising its authority under its Charter (RA 3591, as amended by RA 10846), increased the maximum deposit insurance coverage from P500,000 to P1,000,000 per depositor, per bank, effective March 15, 2025.\n\nCoverage applies to the total of all deposit accounts of a depositor in the same bank, in the same right and capacity. Joint accounts are covered separately from individual accounts.",
+    "difficulty": "medium",
+    "topic": "Securities Regulation Code (SRC) & PDIC Charter",
+    "reference": "RA 3591 as amended by RA 10846"
   }
 ]

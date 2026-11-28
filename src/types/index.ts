@@ -1,3 +1,6 @@
+/** Theory = concepts and rules; problem = computations, entries and adjustments. */
+export type QuestionCategory = 'theory' | 'problem';
+
 export interface Question {
   id: string;
   question: string;
@@ -7,6 +10,7 @@ export interface Question {
   difficulty: 'easy' | 'medium' | 'hard';
   topic: string;
   reference: string; // E.g., "PFRS 15", "NIRC Sec. 24"
+  category: QuestionCategory;
 }
 
 export interface Subject {

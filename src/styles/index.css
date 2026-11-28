@@ -1,8 +1,86 @@
 @import "tailwindcss";
 
+/* Tailwind v4 ignores darkMode in tailwind.config.js; make dark: follow the .dark class on <html> */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face { font-family: 'Poppins'; font-style: normal; font-weight: 500; font-display: swap; src: url('../assets/fonts/poppins-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Poppins'; font-style: normal; font-weight: 600; font-display: swap; src: url('../assets/fonts/poppins-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Poppins'; font-style: normal; font-weight: 700; font-display: swap; src: url('../assets/fonts/poppins-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Poppins'; font-style: normal; font-weight: 800; font-display: swap; src: url('../assets/fonts/poppins-latin-800-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url('../assets/fonts/inter-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 500; font-display: swap; src: url('../assets/fonts/inter-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url('../assets/fonts/inter-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 700; font-display: swap; src: url('../assets/fonts/inter-latin-700-normal.woff2') format('woff2'); }
+
+/* ------------------------------------------------------------------
+   Odyssey Brand Bible v1.0 theme
+   Navy #152839 · Voyage Orange #FF6F07 · Warm White #F9F8F3
+   Ember #B8470A (orange text on light) · Slate #45546A · Mist #DCE1E8
+   Tailwind's slate/blue/teal scales are remapped so existing classes
+   pick up the brand without touching every component:
+   - slate -> brand neutrals (Warm White ... Odyssey Navy)
+   - blue  -> brand orange; 600 is Ember so text/white-on-fill stays AA
+   - teal  -> navy steel (secondary accent)
+   ------------------------------------------------------------------ */
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, Arial, sans-serif;
+  --font-display: 'Poppins', 'Inter', system-ui, sans-serif;
+
+  --color-navy: #152839;
+  --color-voyage: #FF6F07;
+  --color-ember: #B8470A;
+  --color-warm-white: #F9F8F3;
+  --color-sand: #ECE7DE;
+  --color-mist: #DCE1E8;
+
+  --color-slate-50: #F9F8F3;
+  --color-slate-100: #EFEDE7;
+  --color-slate-200: #DCE1E8;
+  --color-slate-300: #B6BFCB;
+  --color-slate-400: #8792A3;
+  --color-slate-500: #5F6A7C;
+  --color-slate-600: #45546A;
+  --color-slate-700: #34445A;
+  --color-slate-800: #22374B;
+  --color-slate-850: #1B2F42;
+  --color-slate-900: #152839;
+  --color-slate-950: #0C1A26;
+
+  --color-blue-50: #FFF4EB;
+  --color-blue-100: #FFE6D2;
+  --color-blue-200: #FFCBA3;
+  --color-blue-300: #FFA766;
+  --color-blue-400: #FF8A2A;
+  --color-blue-500: #FF6F07;
+  --color-blue-600: #B8470A;
+  --color-blue-700: #963A08;
+  --color-blue-800: #742D07;
+  --color-blue-900: #4F1F05;
+  --color-blue-950: #2B1103;
+
+  --color-orange-500: #FF6F07;
+  --color-orange-600: #B8470A;
+
+  --color-teal-50: #EEF1F5;
+  --color-teal-100: #DCE1E8;
+  --color-teal-200: #BAC4D1;
+  --color-teal-300: #A9B8CB;
+  --color-teal-400: #8597AE;
+  --color-teal-500: #5D7290;
+  --color-teal-600: #3D5574;
+  --color-teal-700: #2B415D;
+  --color-teal-800: #1F3349;
+  --color-teal-900: #172A3D;
+  --color-teal-950: #0F1E2C;
+}
+
 @layer base {
   body {
-    @apply bg-slate-50 text-slate-800 antialiased selection:bg-blue-100 dark:bg-slate-950 dark:text-slate-100;
+    @apply bg-slate-50 text-slate-900 font-sans antialiased selection:bg-blue-100 dark:bg-slate-950 dark:text-slate-50;
+    letter-spacing: -0.01em;
+  }
+  h1, h2, h3, h4, .font-display {
+    letter-spacing: -0.02em;
   }
 }
 

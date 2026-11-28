@@ -1,17 +1,18 @@
 import React from 'react';
 import { HelpCircle, Scale, Award, Info, FileText, CheckCircle2, AlertCircle } from 'lucide-react';
 import { PageWrapper } from '../components/layout/PageWrapper';
+import { Ody } from '../components/common/Ody';
 import { Card } from '../components/common/Card';
 
 export const AboutCPA: React.FC = () => {
   const faqs = [
     {
       q: "What is the passing grade requirement for the CPALE?",
-      a: "To pass the Philippine Certified Public Accountant Licensure Examination (CPALE), a candidate must obtain a general average of at least seventy-five percent (75%), with no grade lower than sixty percent (60%) in any given subject. If a candidate gets 75% average but receives below 60% in a subject, they are considered 'conditional' and must retake that subject in a subsequent exam."
+      a: "To pass the Philippine Certified Public Accountant Licensure Examination (CPALE), a candidate must obtain a general average of at least seventy-five percent (75%), with no grade lower than sixty-five percent (65%) in any given subject. If a candidate obtains a grade of 75% or above in the majority of subjects but fails to reach a 75% general average, they are considered 'conditional' and must retake the subjects where they scored below 75%."
     },
     {
       q: "What happens if a candidate obtains a 'Conditional' status?",
-      a: "A conditional candidate must take a removal examination in the subject/s where they got a grade below 60% within two (2) years from the preceding examination. If they fail to take or pass the removal exam within this period, they must retake the entire board exam."
+      a: "A conditional candidate must retake the subject/s where they got a grade below 75% within two (2) years from the preceding examination. If they fail to take or pass those subjects within this period, they must retake all subjects of the board exam."
     },
     {
       q: "Who is eligible to take the CPALE?",
@@ -81,21 +82,21 @@ export const AboutCPA: React.FC = () => {
                 <CheckCircle2 className="w-5 h-5 text-green-500 shrink-0 mt-0.5" />
                 <div>
                   <h4 className="text-xs font-bold text-slate-700 dark:text-slate-200">PASS (Passed Status)</h4>
-                  <p className="text-[11px] text-slate-500 leading-relaxed">General Average &gt;= 75% AND no grade below 60% in any subject.</p>
+                  <p className="text-[11px] text-slate-500 leading-relaxed">General Average &gt;= 75% AND no grade below 65% in any subject.</p>
                 </div>
               </div>
               <div className="flex gap-3">
                 <Info className="w-5 h-5 text-amber-500 shrink-0 mt-0.5" />
                 <div>
                   <h4 className="text-xs font-bold text-slate-700 dark:text-slate-200">CONDITIONAL (Conditional Status)</h4>
-                  <p className="text-[11px] text-slate-500 leading-relaxed">General Average &gt;= 75% but obtained a grade below 60% in one or more subjects. Must retake those subjects within 2 years.</p>
+                  <p className="text-[11px] text-slate-500 leading-relaxed">General Average &lt; 75%, but obtained 75% or higher in the majority of subjects. Must retake the subjects graded below 75% within 2 years.</p>
                 </div>
               </div>
               <div className="flex gap-3">
                 <AlertCircle className="w-5 h-5 text-red-500 shrink-0 mt-0.5" />
                 <div>
                   <h4 className="text-xs font-bold text-slate-700 dark:text-slate-200">FAILED (Failed Status)</h4>
-                  <p className="text-[11px] text-slate-500 leading-relaxed">General Average &lt; 75%, regardless of individual subject scores.</p>
+                  <p className="text-[11px] text-slate-500 leading-relaxed">Does not meet the passing or conditional requirements, e.g., General Average &lt; 75% without a 75% grade in the majority of subjects.</p>
                 </div>
               </div>
             </div>
@@ -105,10 +106,13 @@ export const AboutCPA: React.FC = () => {
 
         {/* Right Column (FAQ list) */}
         <div className="space-y-6">
-          <h3 className="font-display font-bold text-base text-slate-800 dark:text-slate-100 mb-2 flex items-center gap-2">
-            <HelpCircle className="w-5 h-5 text-blue-600" />
-            Frequently Asked Questions
-          </h3>
+          <div className="flex items-end gap-3 mb-2">
+            <Ody expression="thinking" size={72} />
+            <h3 className="font-display font-bold text-base text-slate-800 dark:text-slate-100 flex items-center gap-2 pb-2">
+              <HelpCircle className="w-5 h-5 text-blue-600 dark:text-blue-400" />
+              Frequently Asked Questions
+            </h3>
+          </div>
 
           {faqs.map((faq, idx) => (
             <Card key={idx} className="p-5">

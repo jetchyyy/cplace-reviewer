@@ -53,14 +53,14 @@ export const Navbar: React.FC<NavbarProps> = ({ onMenuClick, streak = 0 }) => {
 
         {/* Quick User Avatar */}
         <div className="flex items-center gap-2 pl-2 border-l border-slate-100 dark:border-slate-800">
-          <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-blue-600 to-teal-500 flex items-center justify-center text-white text-xs font-bold font-display shadow-sm">
+          <div className="w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center text-slate-900 text-xs font-bold font-display">
             PH
           </div>
           <div className="hidden sm:block text-left">
             <p className="text-xs font-bold text-slate-700 dark:text-slate-200 leading-tight">
               Candidate CPA
             </p>
-            <p className="text-[10px] text-slate-400 font-medium">Batch 2026</p>
+            <p className="text-[10px] text-slate-500 dark:text-slate-400 font-medium">Batch 2026</p>
           </div>
         </div>
       </div>
