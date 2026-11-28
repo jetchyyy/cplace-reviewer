@@ -108,7 +108,7 @@
     "id": "fc-rfbt-016",
     "subjectCode": "RFBT",
     "question": "Under SEC MC No. 4 (s. 2026), which corporations must submit Audited Financial Statements (AFS)?",
-    "answer": "Stock and non-stock corporations (including OPCs) with total assets or total liabilities exceeding P3,000,000 (replacing the old P600,000 threshold). Those at or below P3,000,000 may file unaudited financial statements with a sworn Statement of Management's Responsibility.",
+    "answer": "Stock and non-stock corporations (including OPCs) with total assets or total liabilities exceeding P3,000,000 (replacing the old P600,000 threshold). Those at or below P3,000,000 (unless vested with public interest) may file unaudited financial statements with a sworn Statement of Management's Responsibility.",
     "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
   },
   {
@@ -255,7 +255,7 @@
     "id": "fc-rfbt-037",
     "subjectCode": "RFBT",
     "question": "What law repealed RA 9184, and what is MEARB in Philippine government procurement?",
-    "answer": "RA 12009 (New Government Procurement Act, 2024) repealed RA 9184, expanding principles to 8 and introducing MEARB (Most Economically Advantageous and Responsive Bid), which evaluates both quality/technical merit and price.",
+    "answer": "RA 12009 (New Government Procurement Act, 2024) repealed RA 9184, expanding principles to 8 and introducing MEARB (Most Economically Advantageous Responsive Bid), which evaluates both quality/technical merit and price.",
     "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
   },
   {
@@ -276,7 +276,7 @@
     "id": "fc-rfbt-040",
     "subjectCode": "RFBT",
     "question": "State the 2025–2026 mandatory contribution rates for SSS (RA 11199), PhilHealth (RA 11223), and Pag-IBIG (RA 9679).",
-    "answer": "SSS: 15% (10% employer, 5% employee) on MSC of P5,000–P35,000. PhilHealth: 5% (2.5% each) on P10,000 floor to P100,000 ceiling. Pag-IBIG: 2% employee + 2% employer capped at P10,000 MFS (max P200 each).",
+    "answer": "SSS: 15% (10% employer, 5% employee) on MSC of P5,000–P35,000. PhilHealth: 5% (2.5% each) on P10,000 floor to P100,000 ceiling. Pag-IBIG: 2% employee (1% if salary is P1,500 or less) + 2% employer capped at P10,000 MFS (max P200 each).",
     "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
   }
 ]

@@ -194,18 +194,18 @@
   {
     "id": "rfbt-013",
     "category": "theory",
-    "question": "Under the Statute of Frauds, which of the following agreements is UNENFORCEABLE if made only orally?",
+    "question": "Ana orally agreed to sell her lot to Ben for P2,000,000. Ben paid P500,000, which Ana accepted and receipted, and Ben took possession of the lot. Ana later refuses to execute a deed of sale, invoking the Statute of Frauds. What is the status of the oral sale?",
     "options": [
-      "A sale of a cellphone for P450 to be delivered tomorrow",
-      "A sale of a parcel of land for P2,000,000",
-      "A one-month lease of a car",
-      "A loan of P10,000 already delivered to the borrower"
+      "It is enforceable, because the Statute of Frauds applies only to executory contracts and the contract was partially executed",
+      "It is unenforceable, because every sale of land must be in a public instrument",
+      "It is void, because the sale was not in writing",
+      "It is voidable at the option of the seller"
     ],
-    "answer": 1,
-    "explanation": "Under Article 1403(2) of the Civil Code, the following must be in writing to be enforceable, among others:\n- Agreements not to be performed within one year from their making\n- Special promises to answer for the debt of another\n- Agreements made in consideration of marriage, other than mutual promises to marry\n- Sales of goods or chattels at a price of P500 or more (unless there is partial delivery or payment)\n- Leases for more than one year, and sales of real property or any interest therein\n- Representations as to the credit of a third person\n\nAn oral sale of land is therefore unenforceable. The Statute of Frauds also does not apply to contracts that are already fully executed.",
+    "answer": 0,
+    "explanation": "The Statute of Frauds (Art. 1403(2)) makes certain oral contracts, including sales of real property, unenforceable by action. It applies only to EXECUTORY contracts. Where the contract has been totally or partially executed, as here (partial payment accepted and possession delivered), it is taken out of the Statute of Frauds, and failure to object to oral evidence or acceptance of benefits ratifies it (Art. 1405).\n\nThe sale is not void: an oral sale of land is valid between the parties (Art. 1358 form requirements are for convenience). The parties may compel each other to execute the public instrument (Art. 1357).",
     "difficulty": "easy",
     "topic": "Law on Contracts (Civil Code Arts. 1305–1422)",
-    "reference": "Civil Code Art. 1403(2)"
+    "reference": "Civil Code Arts. 1357, 1403(2), 1405"
   },
   {
     "id": "rfbt-014",
@@ -226,18 +226,18 @@
   {
     "id": "rfbt-015",
     "category": "theory",
-    "question": "In a contract of real estate mortgage, the parties stipulated that if the debtor fails to pay on maturity, the creditor automatically becomes the owner of the mortgaged land. This stipulation is:",
+    "question": "After the debtor's default, a secured creditor with a perfected PPSA security interest in a delivery truck sends the debtor and other secured creditors a written proposal to keep the truck in full satisfaction of the secured obligation. Under the Personal Property Security Act, what is the rule?",
     "options": [
-      "Valid, because the parties freely agreed to it",
-      "Voidable at the option of the debtor",
-      "Void, because it constitutes pactum commissorium",
-      "Unenforceable unless in a public instrument"
+      "The creditor may retain the equipment in full satisfaction of the debt if no written objection is received within 20 days after the proposal is sent",
+      "The equipment automatically becomes the creditor's property on default under the security agreement",
+      "The creditor must always sell the equipment at a public auction",
+      "The creditor may retain the equipment only with a court order"
     ],
-    "answer": 2,
-    "explanation": "Under Article 2088 of the Civil Code—which remains fully in force for real estate mortgages under PPSA IRR Sec. 9.01(a)(ii)—the creditor cannot appropriate the mortgaged property or dispose of it upon default. Any stipulation to the contrary (pactum commissorium) is NULL AND VOID, though the mortgage itself remains valid. The proper remedy is judicial foreclosure (Rule 68) or extrajudicial foreclosure (Act No. 3135). Note: Civil Code pledge (Arts. 2093–2123) was repealed by RA 11057 (PPSA Sec. 66(b)); for movable collateral, post-default disposition may be public or private (Sec. 49) and retention requires a written post-default proposal and consent/no objection (Sec. 54).",
+    "answer": 0,
+    "explanation": "Under Section 54 of RA 11057, after default the secured creditor may propose to take the collateral in full or partial satisfaction of the secured obligation by sending a written proposal to the grantor, other secured creditors and certain other persons. For FULL satisfaction, the creditor may retain the collateral unless a written objection is received within 20 days after the proposal is sent. For PARTIAL satisfaction, the grantor's affirmative written consent is required.\n\nAn automatic transfer of ownership on default agreed in advance is not allowed; post-default retention follows the Sec. 54 procedure. Public auction is not mandatory, since disposition may be public or private (Sec. 49), and no court order is required.",
     "difficulty": "medium",
     "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)",
-    "reference": "Civil Code Art. 2088; Act No. 3135; RA 11057 Secs. 49, 54, 66(b); PPSA IRR Sec. 9.01(a)(ii)"
+    "reference": "RA 11057 (PPSA) Secs. 49, 54"
   },
   {
     "id": "rfbt-016",
@@ -1658,10 +1658,10 @@
       "Metro Bank, because a security interest in a deposit account held by the deposit-taking institution itself has priority over competing interests perfected by registration"
     ],
     "answer": 3,
-    "explanation": "Under Section 18(b) of RA 11057, a security interest in a deposit account perfected by control has priority over a conflicting security interest perfected by any other method (such as registration). Specifically, a security interest in a deposit account with respect to which the secured creditor is the deposit-taking institution itself has priority over a competing security interest perfected by registration or even a control agreement.",
+    "explanation": "Under Section 18(a) of RA 11057, a security interest in a deposit account perfected by control has priority over a conflicting security interest perfected by any other method (such as registration). Specifically, a security interest in a deposit account with respect to which the secured creditor is the deposit-taking institution itself has priority over a competing security interest perfected by registration or even a control agreement.",
     "difficulty": "hard",
     "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)",
-    "reference": "RA 11057 (PPSA) Sec. 18"
+    "reference": "RA 11057 (PPSA) Sec. 18(a)"
   },
   {
     "id": "rfbt-105",
@@ -1687,10 +1687,10 @@
       "The creditor may dispose of the collateral only through a judicial public auction conducted by a sheriff",
       "The creditor may dispose of the collateral via public or private sale, lease, or license in a commercially reasonable manner, or propose in writing to retain it in full or partial satisfaction of the debt subject to notice and consent/absence of objection",
       "The creditor automatically becomes owner of the equipment upon default without sending any notice",
-      "The creditor cannot take possession extrajudicially even if it can be done without breach of the peace"
+      "The creditor cannot take possession extrajudicially even if the security agreement so provides and it can be done without breach of the peace"
     ],
     "answer": 1,
-    "explanation": "Under RA 11057, after default a secured creditor may take possession without judicial process if done without breach of the peace (Sec. 47), dispose of the collateral by public or private sale, lease, or license in a commercially reasonable manner (Sec. 49), or propose in writing to retain the collateral in total or partial satisfaction of the secured obligation (Sec. 54, subject to notice and absence of objection within 20 days for total satisfaction or written consent for partial satisfaction).",
+    "explanation": "Under RA 11057, after default a secured creditor may take possession without judicial process if the security agreement so stipulates and it can be done without breach of the peace (Sec. 47(a)), dispose of the collateral by public or private sale, lease, or license in a commercially reasonable manner (Sec. 49), or propose in writing to retain the collateral in total or partial satisfaction of the secured obligation (Sec. 54, subject to notice and absence of objection within 20 days for total satisfaction or written consent for partial satisfaction).",
     "difficulty": "medium",
     "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)",
     "reference": "RA 11057 (PPSA) Secs. 47, 49, 54"
@@ -2594,7 +2594,7 @@
   {
     "id": "rfbt-163",
     "category": "theory",
-    "question": "Under Sections 20 and 21 of the Electronic Commerce Act (RA 8792), unless otherwise agreed between the originator and the addressee, when does the dispatch of an electronic data message occur?",
+    "question": "Under Sections 21 and 22 of the Electronic Commerce Act (RA 8792), unless otherwise agreed between the originator and the addressee, when does the dispatch of an electronic data message occur?",
     "options": [
       "When the originator clicks \"Save Draft\" on his own computer",
       "Only when the addressee physically opens and reads the email",
@@ -2602,10 +2602,10 @@
       "24 hours after the message is sent"
     ],
     "answer": 2,
-    "explanation": "Under Section 20 of RA 8792, unless otherwise agreed, the dispatch of an electronic data message or electronic document occurs when it enters an information system outside the control of the originator. Under Section 21, receipt occurs when the message enters the designated information system (or, if sent to a non-designated system, when it is retrieved by the addressee).",
+    "explanation": "Under Section 21 of RA 8792, unless otherwise agreed, the dispatch of an electronic data message or electronic document occurs when it enters an information system outside the control of the originator. Under Section 22, receipt occurs when the message enters the designated information system (or, if sent to a non-designated system, when it is retrieved by the addressee). Section 20 deals with agreements on acknowledgement of receipt.",
     "difficulty": "medium",
     "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)",
-    "reference": "RA 8792 Secs. 20, 21"
+    "reference": "RA 8792 Secs. 21, 22"
   },
   {
     "id": "rfbt-164",
@@ -2628,13 +2628,13 @@
     "category": "theory",
     "question": "Under the Internet Transactions Act of 2023 (RA 11967), when does an e-marketplace or digital platform incur SOLIDARY liability (rather than merely subsidiary liability) with an online merchant toward an injured consumer?",
     "options": [
-      "When the e-marketplace or digital platform fails, after notice, to act expeditiously to remove or disable access to goods or services appearing on its platform that are prohibited by law, immediately injurious, unsafe, or dangerous",
+      "When the e-marketplace or digital platform fails, after notice, to act expeditiously to remove or disable access to goods or services appearing on its platform that are prohibited by law, imminently injurious, unsafe, or dangerous",
       "In every single defective product complaint, even if the platform exercised ordinary diligence and had no prior notice",
       "Whenever an online merchant ships an order one day late",
       "Never; digital platforms are completely immune from all civil and administrative liability"
     ],
     "answer": 0,
-    "explanation": "RA 11967 distinguishes three tiers of liability: (1) Primary liability rests on the online merchant/e-retailer (Sec. 25); (2) Subsidiary liability attaches to the e-marketplace/digital platform if it fails to exercise ordinary diligence in complying with Secs. 21–22, fails after notice to act on IP infringement/takedown orders, or fails to provide contact details of a foreign merchant without Philippine presence (Sec. 26); and (3) SOLIDARY liability attaches to the e-marketplace/digital platform under Section 27 if it fails, after notice, to act expeditiously to remove or disable access to goods or services that are prohibited by law, immediately injurious, unsafe, or dangerous.",
+    "explanation": "RA 11967 distinguishes three tiers of liability: (1) Primary liability rests on the online merchant/e-retailer (Sec. 25); (2) Subsidiary liability attaches to the e-marketplace/digital platform if it fails to exercise ordinary diligence in complying with Secs. 21–22, fails after notice to act on IP infringement/takedown orders, or fails to provide contact details of a foreign merchant without Philippine presence (Sec. 26); and (3) SOLIDARY liability attaches to the e-marketplace/digital platform under Section 27 if it fails, after notice, to act expeditiously to remove or disable access to goods or services that are prohibited by law, imminently injurious, unsafe, or dangerous.",
     "difficulty": "hard",
     "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)",
     "reference": "RA 11967 Secs. 25, 26, 27"
@@ -2797,12 +2797,12 @@
     "explanation": "Republic Act No. 12009, the New Government Procurement Act (NGPA), signed on July 20, 2024 (effective August 13, 2024, with IRR issued in February 2025), expressly repealed and replaced RA 9184. It expanded the governing principles of public procurement from five (Transparency, Competitiveness, Efficiency, Accountability, Public Monitoring) to eight by adding Proportionality, Sustainability, and Professionalism, and modernized procurement via the PhilGEPS eMarketplace.",
     "difficulty": "easy",
     "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
-    "reference": "RA 12009 (New Government Procurement Act) Secs. 3, 117"
+    "reference": "RA 12009 (New Government Procurement Act) Secs. 3, 115"
   },
   {
     "id": "rfbt-176",
     "category": "theory",
-    "question": "Under the New Government Procurement Act (RA 12009), what is the key innovation of the \"Most Economically Advantageous and Responsive Bid\" (MEARB) award criterion for Goods and Infrastructure Projects?",
+    "question": "Under the New Government Procurement Act (RA 12009), what is the key innovation of the \"Most Economically Advantageous Responsive Bid\" (MEARB) award criterion for Goods and Infrastructure Projects?",
     "options": [
       "It requires awarding the contract solely to the bidder with the absolute lowest price regardless of quality",
       "It restricts bidding exclusively to foreign state-owned enterprises",
@@ -2810,10 +2810,10 @@
       "It adopts a value-for-money approach that evaluates BOTH qualitative/technical merit (including functionality and sustainability) and financial/price proposals using a predetermined quality-price ratio"
     ],
     "answer": 3,
-    "explanation": "Under RA 12009 (NGPA), the introduction of the Most Economically Advantageous and Responsive Bid (MEARB) shifts procurement away from an exclusive focus on the Lowest Calculated Responsive Bid (LCRB). Under MEARB, procuring entities evaluate technical/quality criteria first (e.g., functionality, durability, lifecycle cost, and green/sustainable procurement features) and combine them with the financial proposal using a predetermined quality-price ratio to achieve the best overall value for money.",
+    "explanation": "Under RA 12009 (NGPA), the introduction of the Most Economically Advantageous Responsive Bid (MEARB) shifts procurement away from an exclusive focus on the Lowest Calculated Responsive Bid (LCRB). Under MEARB, procuring entities evaluate technical/quality criteria first (e.g., functionality, durability, lifecycle cost, and green/sustainable procurement features) and combine them with the financial proposal using a predetermined quality-price ratio to achieve the best overall value for money.",
     "difficulty": "medium",
     "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
-    "reference": "RA 12009 (NGPA)"
+    "reference": "RA 12009 (NGPA) Secs. 47, 49, 63"
   },
   {
     "id": "rfbt-177",
@@ -2834,18 +2834,18 @@
   {
     "id": "rfbt-178",
     "category": "theory",
-    "question": "Under Section 11 of the New Government Procurement Act (RA 12009), what is the required composition of a Procuring Entity’s Bids and Awards Committee (BAC)?",
+    "question": "Under Section 41 of the New Government Procurement Act (RA 12009), what is the required composition of a Procuring Entity’s Bids and Awards Committee (BAC)?",
     "options": [
       "Three (3) to five (5) members, chaired by the Head of the Procuring Entity (HoPE)",
-      "At least five (5) but not more than seven (7) members designated by the HoPE, chaired by at least a third-ranking permanent official other than the HoPE, serving a renewable 1-year term",
+      "Five (5) or seven (7) members designated by the HoPE, chaired by at least a third-ranking permanent official other than the HoPE, serving a renewable 1-year term",
       "Exactly nine (9) members elected by the registered PhilGEPS suppliers",
       "At least ten (10) members appointed solely by the Commission on Audit"
     ],
     "answer": 1,
-    "explanation": "Under Section 11 of RA 12009, each BAC shall be composed of at least five (5) but not more than seven (7) members designated by the Head of the Procuring Entity (HoPE), chaired by at least a third-ranking permanent official of the procuring entity other than the HoPE (the HoPE as approving authority cannot sit on the BAC to preserve checks and balances). BAC members serve a fixed term of one (1) year, renewable at the HoPE’s discretion.",
+    "explanation": "Under Section 41 of RA 12009, each BAC shall have five (5) or seven (7) members designated by the Head of the Procuring Entity (HoPE), chaired by at least a third-ranking permanent official of the procuring entity other than the HoPE (the HoPE, as approving authority, cannot sit on the BAC). Members serve a one (1) year term, renewable up to three (3) consecutive terms unless otherwise allowed by the HoPE. Section 11 of RA 12009 deals with technical specifications, not the BAC.",
     "difficulty": "medium",
     "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
-    "reference": "RA 12009 Sec. 11"
+    "reference": "RA 12009 Sec. 41"
   },
   {
     "id": "rfbt-179",
