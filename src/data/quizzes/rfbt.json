@@ -3562,10 +3562,10 @@
       "Diana and Elmer each retain ownership of their house and lot and car, with only the usufruct passing to the partnership"
     ],
     "answer": 3,
-    "explanation": "Under Article 1785, a universal partnership of profits comprises all that the partners may acquire by their industry or work during the existence of the partnership. Movable or immovable property which each of the partners may possess at the time of the celebration of the contract shall continue to pertain exclusively to each, only the usufruct passing to the partnership. This differs from a universal partnership of all present property, where the property belonging to each partner becomes common property (Art. 1778).",
+    "explanation": "Under Article 1780, a universal partnership of profits comprises all that the partners may acquire by their industry or work during the existence of the partnership. Movable or immovable property which each of the partners may possess at the time of the celebration of the contract shall continue to pertain exclusively to each, only the usufruct passing to the partnership. This differs from a universal partnership of all present property, where the property belonging to each partner becomes common property (Art. 1778).",
     "difficulty": "medium",
     "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)",
-    "reference": "Civil Code Art. 1785"
+    "reference": "Civil Code Art. 1780"
   },
   {
     "id": "rfbt-224",
@@ -3757,20 +3757,20 @@
     "explanation": "Under RA 9520, the general assembly, composed of the members who are entitled to vote, is the highest policy-making body of the cooperative. Among its exclusive powers are to determine and approve amendments to the articles and bylaws, to elect or appoint the members of the board of directors and remove them for cause, and to approve developmental plans of the cooperative. The board of directors manages the affairs of the cooperative, while the CDA is the registering and regulatory government agency.",
     "difficulty": "easy",
     "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
-    "reference": "RA 9520 Arts. 34, 35"
+    "reference": "RA 9520 Arts. 32, 33"
   },
   {
     "id": "rfbt-236",
     "category": "theory",
     "question": "Under RA 9520, what limits apply to the term of office of a member of a cooperative's board of directors?",
     "options": [
-      "A term fixed in the bylaws not exceeding two years, and no director may serve for more than three consecutive terms",
+      "A term of two (2) years, holding office until successors are elected and qualified or removed for cause; any limit on consecutive terms is left to the bylaws",
       "A term of one year, with no limit on the number of consecutive terms",
       "A term not exceeding three years, and no director may serve for more than two consecutive terms",
       "A term of five years, renewable once"
     ],
     "answer": 0,
-    "explanation": "Under RA 9520, the board of directors is composed of not less than five nor more than fifteen members elected by the general assembly for a term fixed in the bylaws but not exceeding two (2) years, and they hold office until their successors are duly elected and qualified, or until duly removed. However, no director shall serve for more than three (3) consecutive terms.",
+    "explanation": "Under RA 9520 Art. 37, the board of directors is composed of not less than five nor more than fifteen members elected by the general assembly for a term of two (2) years, and they hold office until their successors are duly elected and qualified, or until duly removed for cause. RA 9520 does not carry over the old RA 6938 statutory limit of three consecutive terms; any term limit is left to the cooperative's bylaws.",
     "difficulty": "medium",
     "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
     "reference": "RA 9520 Art. 37"
@@ -3802,10 +3802,10 @@
       "Laboratory cooperative"
     ],
     "answer": 2,
-    "explanation": "Under Article 24 of RA 9520, in terms of membership, cooperatives are categorized as: (1) primary, whose members are natural persons; (2) secondary, whose members are primary cooperatives; and (3) tertiary, whose members are secondary cooperatives. A laboratory cooperative is composed of minors and is attached to a duly registered cooperative.",
+    "explanation": "Under Article 23 of RA 9520, in terms of membership, cooperatives are categorized as: (1) primary, whose members are natural persons; (2) secondary, whose members are primary cooperatives; and (3) tertiary, whose members are secondary cooperatives. A laboratory cooperative is composed of minors and is attached to a duly registered cooperative.",
     "difficulty": "easy",
     "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
-    "reference": "RA 9520 Art. 24"
+    "reference": "RA 9520 Art. 23"
   },
   {
     "id": "rfbt-239",
@@ -3946,10 +3946,10 @@
       "Yes, because the insurer is not exonerated by the mere negligence of the insured"
     ],
     "answer": 3,
-    "explanation": "Under Section 87, an insurer is not liable for a loss caused by the wilful act or through the connivance of the insured; but he is not exonerated by the negligence of the insured, or of the insurance agents or others. Wilma was merely negligent and did not willfully cause the fire, so the loss is covered.",
+    "explanation": "Under Section 89, an insurer is not liable for a loss caused by the wilful act or through the connivance of the insured; but he is not exonerated by the negligence of the insured, or of the insurance agents or others. Wilma was merely negligent and did not willfully cause the fire, so the loss is covered.",
     "difficulty": "easy",
     "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
-    "reference": "PD 1460 / RA 10607 Sec. 87"
+    "reference": "RA 10607 Sec. 89 (formerly PD 1460 Sec. 87)"
   },
   {
     "id": "rfbt-248",
@@ -4602,7 +4602,7 @@
       "Only after the SEC issues an order of delinquency"
     ],
     "answer": 0,
-    "explanation": "Under Section 66 of RA 11232, payment of any unpaid subscription shall be made on the date specified in the subscription contract or on the date stated in the call made by the board. Failure to pay on that date renders the entire balance due and payable and makes the stockholder liable for interest at the legal rate on such balance, unless a different rate is prescribed in the bylaws. If within thirty (30) days from the said date no payment is made, all stocks covered by the subscription shall thereupon become delinquent and shall be subject to sale as provided in the Code, unless the board orders otherwise.",
+    "explanation": "Under Section 66 of RA 11232, payment of any unpaid subscription shall be made on the date specified in the subscription contract or on the date stated in the call made by the board. Failure to pay on that date renders the entire balance due and payable and makes the stockholder liable for interest at the legal rate on such balance, unless a different rate is provided in the subscription contract. If within thirty (30) days from the said date no payment is made, all stocks covered by the subscription shall thereupon become delinquent and shall be subject to sale as provided in the Code, unless the board orders otherwise.",
     "difficulty": "medium",
     "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
     "reference": "RA 11232 Sec. 66"
@@ -4741,7 +4741,7 @@
     "question": "Nu Corp. will enter into a contract under which Xi Corp. will manage Nu Corp.'s entire business. Stockholders owning more than one-third of Xi Corp.'s outstanding capital stock also own more than one-third of Nu Corp.'s. Under Section 43 of the Revised Corporation Code, which statement is CORRECT?",
     "options": [
       "Only the board of Nu Corp. needs to approve, and the contract may run for any period",
-      "The contract must be approved by the boards of both corporations and by the stockholders of the managed corporation (Nu) owning at least two-thirds of its outstanding capital stock, and no single term may exceed five years",
+      "The contract must be approved by the boards of both corporations, by stockholders owning at least a majority of the outstanding capital stock of the managing corporation (Xi), and by stockholders of the managed corporation (Nu) owning at least two-thirds of its outstanding capital stock entitled to vote, and no single term may exceed five years",
       "The contract requires only a majority vote of the stockholders of Xi Corp., and may last up to 25 years",
       "Management contracts between corporations with common stockholders are prohibited"
     ],
@@ -4786,7 +4786,7 @@
   {
     "id": "rfbt-300",
     "category": "theory",
-    "question": "A dissenting stockholder of Rho Corp. validly exercised his appraisal right, and the fair value of his shares was determined. Rho Corp., however, has no unrestricted retained earnings. Under Section 82 of the Revised Corporation Code, may it pay him?",
+    "question": "A dissenting stockholder of Rho Corp. validly exercised his appraisal right, and the fair value of his shares was determined. Rho Corp., however, has no unrestricted retained earnings. Under Section 81 of the Revised Corporation Code, may it pay him?",
     "options": [
       "No, because no payment shall be made to any dissenting stockholder unless the corporation has unrestricted retained earnings in its books to cover the payment",
       "Yes, out of its paid-in capital",
@@ -4794,10 +4794,10 @@
       "No, and the stockholder's appraisal right is permanently extinguished"
     ],
     "answer": 0,
-    "explanation": "Under Section 82 of RA 11232, no payment shall be made to any dissenting stockholder unless the corporation has unrestricted retained earnings in its books to cover such payment. This protects creditors under the trust fund doctrine. Upon payment by the corporation of the agreed or awarded price, the stockholder shall forthwith transfer the shares to the corporation.",
+    "explanation": "Under Section 81 of RA 11232, no payment shall be made to any dissenting stockholder unless the corporation has unrestricted retained earnings in its books to cover such payment. This protects creditors under the trust fund doctrine. Upon payment by the corporation of the agreed or awarded price, the stockholder shall forthwith transfer the shares to the corporation.",
     "difficulty": "medium",
     "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
-    "reference": "RA 11232 Sec. 82"
+    "reference": "RA 11232 Sec. 81"
   },
   {
     "id": "rfbt-301",
@@ -4818,7 +4818,7 @@
   {
     "id": "rfbt-302",
     "category": "theory",
-    "question": "After a dissenting stockholder of Tau Corp. made his demand for payment, the corporation declared cash dividends. Under Section 83 of the Revised Corporation Code, what is the status of his rights during the appraisal process?",
+    "question": "After a dissenting stockholder of Tau Corp. made his demand for payment, the corporation declared cash dividends. Under Section 82 of the Revised Corporation Code, what is the status of his rights during the appraisal process?",
     "options": [
       "He retains all rights, including voting and dividends, until payment",
       "He loses all rights permanently from the moment he votes against the action",
@@ -4826,15 +4826,15 @@
       "He may vote but may not receive dividends"
     ],
     "answer": 2,
-    "explanation": "Under Section 83 of RA 11232, from the time of demand for payment of the fair value of a stockholder's shares until either the abandonment of the corporate action involved or the payment of the shares, all rights accruing to the shares, including voting and dividend rights, shall be suspended, except the right of the stockholder to receive payment of the fair value. If the dissenting stockholder is not paid within thirty (30) days after the award, his voting and dividend rights shall immediately be restored.",
+    "explanation": "Under Section 82 of RA 11232, from the time of demand for payment of the fair value of a stockholder's shares until either the abandonment of the corporate action involved or the payment of the shares, all rights accruing to the shares, including voting and dividend rights, shall be suspended, except the right of the stockholder to receive payment of the fair value. If the dissenting stockholder is not paid within thirty (30) days after the award, his voting and dividend rights shall immediately be restored.",
     "difficulty": "medium",
     "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
-    "reference": "RA 11232 Sec. 83"
+    "reference": "RA 11232 Sec. 82"
   },
   {
     "id": "rfbt-303",
     "category": "theory",
-    "question": "After making a valid demand for payment under his appraisal right, a dissenting stockholder of Upsilon Corp. changed his mind and wants to withdraw his demand and remain a stockholder. Under Section 84 of the Revised Corporation Code, may he do so?",
+    "question": "After making a valid demand for payment under his appraisal right, a dissenting stockholder of Upsilon Corp. changed his mind and wants to withdraw his demand and remain a stockholder. Under Section 83 of the Revised Corporation Code, may he do so?",
     "options": [
       "Yes, at any time before payment, without the corporation's consent",
       "No, a demand for payment can never be withdrawn",
@@ -4842,10 +4842,10 @@
       "Only if the corporation consents to the withdrawal"
     ],
     "answer": 3,
-    "explanation": "Under Section 84 of RA 11232, no demand for payment may be withdrawn unless the corporation consents thereto. If the demand is withdrawn with the corporation's consent, or if the proposed corporate action is abandoned or rescinded by the corporation or disapproved by the SEC where its approval is necessary, or if the SEC determines that the stockholder is not entitled to the appraisal right, then his right to be paid the fair value shall cease, his status as a stockholder shall be restored, and all dividend distributions that would have accrued on the shares shall be paid to him.",
+    "explanation": "Under Section 83 of RA 11232, no demand for payment may be withdrawn unless the corporation consents thereto. If the demand is withdrawn with the corporation's consent, or if the proposed corporate action is abandoned or rescinded by the corporation or disapproved by the SEC where its approval is necessary, or if the SEC determines that the stockholder is not entitled to the appraisal right, then his right to be paid the fair value shall cease, his status as a stockholder shall be restored, and all dividend distributions that would have accrued on the shares shall be paid to him.",
     "difficulty": "hard",
     "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
-    "reference": "RA 11232 Sec. 84"
+    "reference": "RA 11232 Sec. 83"
   },
   {
     "id": "rfbt-304",
@@ -4866,18 +4866,18 @@
   {
     "id": "rfbt-305",
     "category": "theory",
-    "question": "What stockholder approval is required for a plan of merger under Section 77 of the Revised Corporation Code, for stock corporations?",
+    "question": "What stockholder approval is required for a plan of merger under Section 76 of the Revised Corporation Code, for stock corporations?",
     "options": [
       "A majority of the outstanding capital stock of the surviving corporation only",
-      "The affirmative vote of stockholders representing at least two-thirds of the outstanding capital stock of EACH constituent corporation, at separate meetings with at least 21 days' notice",
+      "The affirmative vote of stockholders representing at least two-thirds of the outstanding capital stock of EACH constituent corporation, at separate meetings duly called with notice under Section 49",
       "Two-thirds of the combined outstanding capital stock of all constituent corporations at a joint meeting",
       "No stockholder approval is required once the boards approve"
     ],
     "answer": 1,
-    "explanation": "Under Section 77 of RA 11232, upon approval by a majority vote of each board of directors of the constituent corporations, the plan of merger or consolidation shall be submitted for approval by the stockholders of each constituent corporation at separate corporate meetings duly called for the purpose. Notice of such meetings shall be given at least twenty-one (21) days prior to the meeting. The affirmative vote of stockholders representing at least two-thirds of the outstanding capital stock of each corporation, in the case of stock corporations, is necessary. Dissenting stockholders may exercise their appraisal right.",
+    "explanation": "Under Section 76 of RA 11232, upon approval by a majority vote of each board of directors of the constituent corporations, the plan of merger or consolidation shall be submitted for approval by the stockholders of each constituent corporation at separate corporate meetings duly called for the purpose. Notice of such meetings is given as provided in Section 49 (at least 21 days for regular meetings and at least one week for special meetings, unless the bylaws provide otherwise). The affirmative vote of stockholders representing at least two-thirds of the outstanding capital stock of each corporation, in the case of stock corporations, is necessary. Dissenting stockholders may exercise their appraisal right.",
     "difficulty": "medium",
     "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
-    "reference": "RA 11232 Sec. 77"
+    "reference": "RA 11232 Sec. 76"
   },
   {
     "id": "rfbt-306",
@@ -4933,12 +4933,12 @@
     "question": "Under Section 91 of the Revised Corporation Code, which statement about the board of trustees of a nonstock corporation (other than an educational or religious corporation) is CORRECT?",
     "options": [
       "The board may not exceed fifteen trustees, each serving a one-year term",
-      "The board may have more than fifteen trustees as fixed in the articles or bylaws, and the trustees are classified so that the terms of one-third expire every year, each trustee serving a three-year term",
+      "The number of trustees is fixed in the articles of incorporation or bylaws, which may or may not be more than fifteen, and they hold office for not more than three years until their successors are elected and qualified",
       "The board must have exactly eleven trustees, each serving a two-year term",
       "Trustees serve for life unless removed for cause"
     ],
     "answer": 1,
-    "explanation": "Under Section 91 of RA 11232, unless otherwise provided in the articles or bylaws, members may elect the board of trustees, which may be more than fifteen (15) in number as fixed in the articles of incorporation or bylaws. The trustees shall, as soon as organized, classify themselves so that the term of office of one-third of their number shall expire every year, and subsequent elections of one-third of the board shall be held annually. Trustees so elected shall have a term of three (3) years.",
+    "explanation": "Under Section 91 of RA 11232, the number of trustees shall be fixed in the articles of incorporation or bylaws, which may or may not be more than fifteen (15). They hold office for not more than three (3) years until their successors are elected and qualified. The Revised Corporation Code dropped the old BP 68 rule requiring trustees to classify themselves so that one-third of the terms expire every year.",
     "difficulty": "hard",
     "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
     "reference": "RA 11232 Sec. 91"
@@ -5090,15 +5090,15 @@
   {
     "id": "rfbt-319",
     "category": "theory",
-    "question": "Under Section 18 of the Securities Regulation Code, a person who acquires beneficial ownership of more than five percent (5%) of a class of equity securities of a registered or listed company must file a report within what period?",
+    "question": "Under Section 18 of the Securities Regulation Code, a person who acquires beneficial ownership of more than five percent (5%) of a class of equity securities of a registered or listed company must file a report within what statutory default period under Section 18.1?",
     "options": [
       "Within thirty (30) days after such acquisition",
-      "Within five (5) days after such acquisition",
+      "Within fifteen (15) days after such acquisition",
       "Within ninety (90) days after the end of the fiscal year",
       "Within ten (10) days after such acquisition"
     ],
     "answer": 3,
-    "explanation": "Under Section 18.1 of RA 8799, every person who acquires directly or indirectly the beneficial ownership of more than five percent (5%) of such class of equity security shall, within ten (10) days after such acquisition or such reasonable time as fixed by the SEC, submit to the issuer, to the exchange where the security is traded, and to the SEC a sworn statement containing the required information, such as his background, the source of funds, and the purpose of the acquisition.",
+    "explanation": "Under Section 18.1 of RA 8799, every person who acquires directly or indirectly the beneficial ownership of more than five percent (5%) of such class of equity security shall, within ten (10) days after such acquisition or such reasonable time as fixed by the SEC, submit to the issuer, to the exchange where the security is traded, and to the SEC a sworn statement containing the required information, such as his background, the source of funds, and the purpose of the acquisition. Ten days is the statutory default; the SEC may fix a different reasonable period in the SRC Implementing Rules (Rule 18.1, SEC Form 18-A).",
     "difficulty": "easy",
     "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
     "reference": "RA 8799 Sec. 18.1"
