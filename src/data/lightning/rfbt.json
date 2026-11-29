@@ -268,5 +268,491 @@
     "correction": "It must be in writing to be enforceable.",
     "reference": "Civil Code Art. 1403(2)(a)",
     "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
+  },
+  {
+    "id": "lt-rfbt-031",
+    "subjectCode": "RFBT",
+    "statement": "A debtor is automatically in legal delay the moment the due date passes without demand.",
+    "isTrue": false,
+    "correction": "Generally, judicial or extrajudicial demand by the creditor is required to put the debtor in delay.",
+    "reference": "Civil Code Art. 1169",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
+  },
+  {
+    "id": "lt-rfbt-032",
+    "subjectCode": "RFBT",
+    "statement": "Dacion en pago extinguishes a debt when property is alienated to the creditor to satisfy a money debt.",
+    "isTrue": true,
+    "correction": "Dation in payment is governed by the law of sales and extinguishes the debt to the extent agreed.",
+    "reference": "Civil Code Art. 1245",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
+  },
+  {
+    "id": "lt-rfbt-033",
+    "subjectCode": "RFBT",
+    "statement": "A stipulation pour autrui allows a third party to demand fulfillment if acceptance is communicated before revocation.",
+    "isTrue": true,
+    "correction": "A third person may demand a clearly conferred favor once acceptance is communicated before revocation.",
+    "reference": "Civil Code Art. 1311",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
+  },
+  {
+    "id": "lt-rfbt-034",
+    "subjectCode": "RFBT",
+    "statement": "Under the Recto Law, the seller's remedies upon default in an installment sale of personal property are cumulative.",
+    "isTrue": false,
+    "correction": "The remedies under Art. 1484 are alternative; exercising one excludes the others.",
+    "reference": "Civil Code Art. 1484",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
+  },
+  {
+    "id": "lt-rfbt-035",
+    "subjectCode": "RFBT",
+    "statement": "When the same immovable property is sold to two different buyers in good faith, the first possessor always prevails over the first registrant.",
+    "isTrue": false,
+    "correction": "For immovables, the first registrant in good faith prevails over the first possessor.",
+    "reference": "Civil Code Art. 1544",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
+  },
+  {
+    "id": "lt-rfbt-036",
+    "subjectCode": "RFBT",
+    "statement": "Under the Maceda Law, a residential realty buyer who has paid less than two years of installments gets a grace period of at least 60 days.",
+    "isTrue": true,
+    "correction": "RA 6552 Sec. 4 grants a grace period of not less than 60 days when payments are under two years.",
+    "reference": "RA 6552 Sec. 4",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
+  },
+  {
+    "id": "lt-rfbt-037",
+    "subjectCode": "RFBT",
+    "statement": "In a contract of antichresis, an oral agreement on the principal and interest is valid and enforceable.",
+    "isTrue": false,
+    "correction": "The principal and interest in antichresis must be specified in writing, or the contract is void.",
+    "reference": "Civil Code Art. 2134",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
+  },
+  {
+    "id": "lt-rfbt-038",
+    "subjectCode": "RFBT",
+    "statement": "A partnership where immovable property is contributed is void unless a signed inventory is attached to a public instrument.",
+    "isTrue": true,
+    "correction": "Under Art. 1773, failure to execute a public instrument with a signed inventory renders it void.",
+    "reference": "Civil Code Arts. 1771, 1773",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)"
+  },
+  {
+    "id": "lt-rfbt-039",
+    "subjectCode": "RFBT",
+    "statement": "An industrial partner may freely engage in another business of a different kind without the partnership's permission.",
+    "isTrue": false,
+    "correction": "An industrial partner cannot engage in any business for himself unless expressly permitted.",
+    "reference": "Civil Code Art. 1789",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)"
+  },
+  {
+    "id": "lt-rfbt-040",
+    "subjectCode": "RFBT",
+    "statement": "A stipulation excluding one or more partners from any share in the profits or losses is void.",
+    "isTrue": true,
+    "correction": "Such a pactum leonina is void under Art. 1799 (except exempting an industrial partner from losses).",
+    "reference": "Civil Code Art. 1799",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)"
+  },
+  {
+    "id": "lt-rfbt-041",
+    "subjectCode": "RFBT",
+    "statement": "The dissolution of a partnership immediately terminates its juridical personality.",
+    "isTrue": false,
+    "correction": "Dissolution does not terminate the partnership; it continues until winding up is completed.",
+    "reference": "Civil Code Art. 1829",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)"
+  },
+  {
+    "id": "lt-rfbt-042",
+    "subjectCode": "RFBT",
+    "statement": "Under the Revised Corporation Code, stock corporations are no longer required to have a minimum capital stock unless special laws provide otherwise.",
+    "isTrue": true,
+    "correction": "RA 11232 Sec. 12 removed the 25% subscription and 25% paid-up minimum capital requirement.",
+    "reference": "RA 11232 Sec. 12",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
+  },
+  {
+    "id": "lt-rfbt-043",
+    "subjectCode": "RFBT",
+    "statement": "Under the Securities Regulation Code, non-exempt securities may be sold to the public first and registered with the SEC within 30 days after sale.",
+    "isTrue": false,
+    "correction": "Non-exempt securities cannot be sold or offered for sale without prior SEC registration.",
+    "reference": "RA 8799 Sec. 8.1",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
+  },
+  {
+    "id": "lt-rfbt-044",
+    "subjectCode": "RFBT",
+    "statement": "In a primary cooperative, each member has only one vote regardless of the amount of share capital held.",
+    "isTrue": true,
+    "correction": "Art. 36 enforces democratic control with one member, one vote in primary cooperatives.",
+    "reference": "RA 9520 Art. 36",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)"
+  },
+  {
+    "id": "lt-rfbt-045",
+    "subjectCode": "RFBT",
+    "statement": "An individual member of a primary cooperative may own up to 25% of its share capital.",
+    "isTrue": false,
+    "correction": "No member of a primary cooperative other than a cooperative may own more than 10% of its share capital.",
+    "reference": "RA 9520 Art. 73",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)"
+  },
+  {
+    "id": "lt-rfbt-046",
+    "subjectCode": "RFBT",
+    "statement": "In property insurance, insurable interest must exist both when the policy takes effect and when the loss occurs.",
+    "isTrue": true,
+    "correction": "Sec. 19 requires insurable interest in property at both inception and time of loss.",
+    "reference": "RA 10607 Sec. 19",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)"
+  },
+  {
+    "id": "lt-rfbt-047",
+    "subjectCode": "RFBT",
+    "statement": "Under the Insurance Code, unintentional concealment of a material fact does not entitle the insurer to rescind the policy.",
+    "isTrue": false,
+    "correction": "Concealment, whether intentional or unintentional, entitles the injured party to rescind.",
+    "reference": "RA 10607 Sec. 27",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)"
+  },
+  {
+    "id": "lt-rfbt-048",
+    "subjectCode": "RFBT",
+    "statement": "After a life insurance policy has been in force during the insured's lifetime for two years, the insurer cannot contest it for concealment or misrepresentation.",
+    "isTrue": true,
+    "correction": "The two-year incontestability clause under Sec. 48 bars rescission after two years in force.",
+    "reference": "RA 10607 Sec. 48",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)"
+  },
+  {
+    "id": "lt-rfbt-049",
+    "subjectCode": "RFBT",
+    "statement": "A Commencement Order in court-supervised rehabilitation includes a Stay Order suspending actions to enforce claims against the debtor.",
+    "isTrue": true,
+    "correction": "Sec. 16 mandates that the Commencement Order includes a Stay or Suspension Order.",
+    "reference": "RA 10142 Sec. 16",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "lt-rfbt-050",
+    "subjectCode": "RFBT",
+    "statement": "Suspension of payments under FRIA is available to insolvent corporations whose liabilities exceed their assets.",
+    "isTrue": false,
+    "correction": "Suspension of payments applies to an individual debtor with sufficient assets to cover all debts.",
+    "reference": "RA 10142 Sec. 94",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "lt-rfbt-051",
+    "subjectCode": "RFBT",
+    "statement": "Under FRIA, a court may confirm a rehabilitation plan despite creditor objections under the cram-down rule if statutory conditions are met.",
+    "isTrue": true,
+    "correction": "Sec. 64 empowers the court to confirm a plan over objections when creditors recover more than in liquidation.",
+    "reference": "RA 10142 Sec. 64",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "lt-rfbt-052",
+    "subjectCode": "RFBT",
+    "statement": "Banks, insurance companies, and pre-need companies are covered as debtors under FRIA.",
+    "isTrue": false,
+    "correction": "Sec. 5 expressly excludes banks, insurance companies, pre-need companies, and government agencies.",
+    "reference": "RA 10142 Sec. 5",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "lt-rfbt-053",
+    "subjectCode": "RFBT",
+    "statement": "A pre-negotiated rehabilitation plan must be endorsed by creditors holding at least two-thirds of total liabilities.",
+    "isTrue": true,
+    "correction": "Sec. 76 requires approval of at least 2/3 of total liabilities, including over 50% each of secured and unsecured claims.",
+    "reference": "RA 10142 Sec. 76",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "lt-rfbt-054",
+    "subjectCode": "RFBT",
+    "statement": "An out-of-court restructuring agreement under FRIA binds all creditors once approved by a simple majority of total liabilities.",
+    "isTrue": false,
+    "correction": "It requires approval of the debtor, at least 67% of secured, 75% of unsecured, and 85% of total liabilities.",
+    "reference": "RA 10142 Sec. 84",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "lt-rfbt-055",
+    "subjectCode": "RFBT",
+    "statement": "Under RA 6426, foreign currency deposits are generally exempt from attachment, garnishment, or court order except with the depositor's written permission or overriding statutes like AMLA.",
+    "isTrue": true,
+    "correction": "RA 6426 Sec. 8 makes foreign currency deposits strictly confidential and exempt from garnishment.",
+    "reference": "RA 6426 Sec. 8",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "lt-rfbt-056",
+    "subjectCode": "RFBT",
+    "statement": "Failure of a creditor to provide the written disclosure required by the Truth in Lending Act renders the loan contract void.",
+    "isTrue": false,
+    "correction": "The loan remains valid and enforceable, though the creditor faces civil and criminal penalties.",
+    "reference": "RA 3765 Sec. 6",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "lt-rfbt-057",
+    "subjectCode": "RFBT",
+    "statement": "Under PDIC rules, a joint account held by natural persons is insured separately from individually owned deposit accounts.",
+    "isTrue": true,
+    "correction": "Joint accounts are insured separately from single accounts, divided equally among co-owners unless stated otherwise.",
+    "reference": "RA 3591 as amended by RA 11840",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "lt-rfbt-058",
+    "subjectCode": "RFBT",
+    "statement": "Under the Bank Secrecy Law (RA 1405), a depositor's oral permission is sufficient to allow examination of a peso bank deposit.",
+    "isTrue": false,
+    "correction": "RA 1405 Sec. 2 requires written permission of the depositor, not oral consent.",
+    "reference": "RA 1405 Sec. 2",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "lt-rfbt-059",
+    "subjectCode": "RFBT",
+    "statement": "Suspicious transactions must be reported to the AMLC regardless of the amount involved.",
+    "isTrue": true,
+    "correction": "STRs have no peso threshold and must be filed within the next working day from establishing suspicion.",
+    "reference": "RA 9160 Sec. 9(c) as amended",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "lt-rfbt-060",
+    "subjectCode": "RFBT",
+    "statement": "A Regional Trial Court may issue an ex parte AMLA freeze order upon verified petition of the AMLC.",
+    "isTrue": false,
+    "correction": "Only the Court of Appeals may issue an AMLA freeze order, effective immediately for 20 days (up to 6 months).",
+    "reference": "RA 9160 Sec. 10 as amended",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "lt-rfbt-061",
+    "subjectCode": "RFBT",
+    "statement": "Real estate developers and brokers are covered persons under AMLA for single cash transactions exceeding P7,500,000.",
+    "isTrue": true,
+    "correction": "RA 11521 added real estate developers and brokers with a P7,500,000 single cash transaction threshold.",
+    "reference": "RA 9160 Secs. 3(a)-(b) as amended by RA 11521",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "lt-rfbt-062",
+    "subjectCode": "RFBT",
+    "statement": "Under AMLA, covered institutions are required to keep customer identification and transaction records for only two years.",
+    "isTrue": false,
+    "correction": "Records must be safely stored for five years from the date of the transaction or account closure.",
+    "reference": "RA 9160 Sec. 9(b)",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "lt-rfbt-063",
+    "subjectCode": "RFBT",
+    "statement": "Under the AMLA safe harbor provision, covered persons reporting suspicious transactions in good faith are exempt from administrative, criminal, or civil liability.",
+    "isTrue": true,
+    "correction": "Sec. 9(c) shields good-faith reporters from liability for disclosing covered or suspicious transactions.",
+    "reference": "RA 9160 Sec. 9(c)",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "lt-rfbt-064",
+    "subjectCode": "RFBT",
+    "statement": "A trademark registration under the Intellectual Property Code lasts for 20 years and cannot be renewed.",
+    "isTrue": false,
+    "correction": "Trademark registration lasts 10 years and may be renewed for consecutive 10-year periods.",
+    "reference": "RA 8293 Secs. 145-146",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "lt-rfbt-065",
+    "subjectCode": "RFBT",
+    "statement": "Under the Electronic Commerce Act, an electronic document has the same legal effect and enforceability as a paper document.",
+    "isTrue": true,
+    "correction": "RA 8792 Sec. 7 grants functional equivalence and legal recognition to electronic documents.",
+    "reference": "RA 8792 Sec. 7",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "lt-rfbt-066",
+    "subjectCode": "RFBT",
+    "statement": "Under the Internet Transactions Act (RA 11967), an e-marketplace can never be held solidarily liable with an online merchant.",
+    "isTrue": false,
+    "correction": "It is solidarily liable if, after notice, it fails to act expeditiously to remove illegal or unsafe goods.",
+    "reference": "RA 11967 Sec. 27",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "lt-rfbt-067",
+    "subjectCode": "RFBT",
+    "statement": "Under the Consumer Act, retail consumer products must carry a price tag and cannot be sold at a price higher than stated on it.",
+    "isTrue": true,
+    "correction": "RA 7394 Arts. 81-83 require visible price tags and prohibit selling above the tagged price.",
+    "reference": "RA 7394 Arts. 81-83",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "lt-rfbt-068",
+    "subjectCode": "RFBT",
+    "statement": "Under the Consumer Act, a deceptive sales act violates the law only if committed before the sale is consummated.",
+    "isTrue": false,
+    "correction": "A deceptive sales act violates Art. 50 whether committed before, during, or after the transaction.",
+    "reference": "RA 7394 Art. 50",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "lt-rfbt-069",
+    "subjectCode": "RFBT",
+    "statement": "Under the Philippine Competition Act, price fixing and bid rigging between competitors are prohibited per se.",
+    "isTrue": true,
+    "correction": "RA 10667 Sec. 14(a) declares horizontal price fixing and bid rigging illegal per se.",
+    "reference": "RA 10667 Sec. 14(a)",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "lt-rfbt-070",
+    "subjectCode": "RFBT",
+    "statement": "Holding a dominant market share of 50% or more is automatically illegal under the Philippine Competition Act.",
+    "isTrue": false,
+    "correction": "Dominance itself is not illegal; only the abuse of a dominant position is prohibited.",
+    "reference": "RA 10667 Secs. 15, 27",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "lt-rfbt-071",
+    "subjectCode": "RFBT",
+    "statement": "Chain distribution plans or pyramid sales schemes are prohibited in the sale of consumer products under the Consumer Act.",
+    "isTrue": true,
+    "correction": "RA 7394 Art. 53 expressly forbids employing chain distribution plans or pyramid schemes.",
+    "reference": "RA 7394 Art. 53",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "lt-rfbt-072",
+    "subjectCode": "RFBT",
+    "statement": "Mergers and acquisitions meeting Philippine Competition Commission thresholds may be consummated first and notified to the PCC afterward.",
+    "isTrue": false,
+    "correction": "Covered M&As require compulsory prior notification to the PCC before consummation.",
+    "reference": "RA 10667 Sec. 17",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "lt-rfbt-073",
+    "subjectCode": "RFBT",
+    "statement": "Republic Act No. 12009 (New Government Procurement Act) repealed and replaced RA 9184 as the primary Philippine public procurement law.",
+    "isTrue": true,
+    "correction": "RA 12009 Sec. 115 repealed RA 9184 to modernize Philippine government procurement.",
+    "reference": "RA 12009 Sec. 115",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "lt-rfbt-074",
+    "subjectCode": "RFBT",
+    "statement": "Under RA 12009, government agencies are no longer required to use competitive bidding as a primary mode of procurement.",
+    "isTrue": false,
+    "correction": "Competitive bidding remains the primary mode unless another statutory mode is justified.",
+    "reference": "RA 12009 Secs. 26-27",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "lt-rfbt-075",
+    "subjectCode": "RFBT",
+    "statement": "Under RA 12009, bidders in government procurement must disclose their ultimate beneficial ownership to prevent conflicts of interest.",
+    "isTrue": true,
+    "correction": "RA 12009 Sec. 82 requires bidders to declare their ultimate beneficial ownership.",
+    "reference": "RA 12009 Sec. 82",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "lt-rfbt-076",
+    "subjectCode": "RFBT",
+    "statement": "Under the Ease of Doing Business Act (RA 11032), simple government transactions must be processed within seven working days.",
+    "isTrue": false,
+    "correction": "Simple transactions have a maximum of 3 working days; complex is 7; highly technical is 20.",
+    "reference": "RA 11032 Sec. 9",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "lt-rfbt-077",
+    "subjectCode": "RFBT",
+    "statement": "Under RA 11032, a complete application with paid fees that is not acted upon within the prescribed period is deemed automatically approved.",
+    "isTrue": true,
+    "correction": "Sec. 10 provides automatic approval or extension when agencies miss prescribed deadlines.",
+    "reference": "RA 11032 Sec. 10",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "lt-rfbt-078",
+    "subjectCode": "RFBT",
+    "statement": "The Zero-Contact Policy under RA 11032 prohibits applicants from ever submitting documents to a government office in person.",
+    "isTrue": false,
+    "correction": "It bars public officers from having contact with applicants except during preliminary assessment of documents.",
+    "reference": "RA 11032 Sec. 7",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "lt-rfbt-079",
+    "subjectCode": "RFBT",
+    "statement": "Under the Labor Code, employees working between 10:00 PM and 6:00 AM are entitled to a night shift differential of at least 10% of their regular wage.",
+    "isTrue": true,
+    "correction": "Labor Code Art. 86 grants at least a 10% night shift differential for work from 10:00 PM to 6:00 AM.",
+    "reference": "Labor Code Art. 86",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
+  },
+  {
+    "id": "lt-rfbt-080",
+    "subjectCode": "RFBT",
+    "statement": "Probationary employment may generally last up to one year before an employee becomes regular.",
+    "isTrue": false,
+    "correction": "Probationary employment generally shall not exceed six months from the date the employee started working.",
+    "reference": "Labor Code Art. 296 [281]",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
+  },
+  {
+    "id": "lt-rfbt-081",
+    "subjectCode": "RFBT",
+    "statement": "Rank-and-file employees who worked at least one month during the calendar year are entitled to 13th month pay.",
+    "isTrue": true,
+    "correction": "PD 851 mandates 13th month pay for rank-and-file employees with at least one month of service in the calendar year.",
+    "reference": "PD 851",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
+  },
+  {
+    "id": "lt-rfbt-082",
+    "subjectCode": "RFBT",
+    "statement": "Under the Social Security Act of 2018 (RA 11199), SSS coverage for land-based Overseas Filipino Workers is strictly voluntary.",
+    "isTrue": false,
+    "correction": "RA 11199 Sec. 9-B made SSS coverage compulsory for both land-based and sea-based OFWs up to age 60.",
+    "reference": "RA 11199 Sec. 9-B",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
+  },
+  {
+    "id": "lt-rfbt-083",
+    "subjectCode": "RFBT",
+    "statement": "Under RA 11199, an involuntarily separated SSS member who meets contribution requirements may claim an unemployment benefit of 50% of AMSC for up to two months.",
+    "isTrue": true,
+    "correction": "Sec. 14-B grants unemployment cash benefit equal to 50% of AMSC for a maximum of 2 months, once every 3 years.",
+    "reference": "RA 11199 Sec. 14-B",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
+  },
+  {
+    "id": "lt-rfbt-084",
+    "subjectCode": "RFBT",
+    "statement": "Under the Expanded Maternity Leave Law (RA 11210), paid maternity leave is limited to a female worker's first four deliveries.",
+    "isTrue": false,
+    "correction": "RA 11210 removed the four-delivery cap; maternity leave applies to every instance of pregnancy.",
+    "reference": "RA 11210 Sec. 3",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
   }
 ]
