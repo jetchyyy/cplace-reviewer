@@ -773,7 +773,7 @@
     "id": "fc-mas-111",
     "subjectCode": "MAS",
     "question": "When should a company continue operating rather than shut down temporarily?",
-    "answer": "Keep operating while the contribution margin exceeds the fixed costs that shutdown would avoid (plus any shutdown/start-up costs). Unavoidable fixed costs are irrelevant.",
+    "answer": "Keep operating while the contribution margin exceeds the avoidable fixed costs minus any shutdown/start-up costs (the net cost saved by shutting down). Unavoidable fixed costs are irrelevant.",
     "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
   },
   {

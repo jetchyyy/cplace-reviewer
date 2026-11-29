@@ -3914,7 +3914,7 @@
       "Sales revenue exceeds total fixed costs, whether or not they are avoidable"
     ],
     "answer": 1,
-    "explanation": "Unavoidable fixed costs continue whether the plant operates or not, so they are irrelevant. The firm should keep operating if the contribution margin it earns is larger than the fixed costs (plus any shutdown and start-up costs) it could save by closing. Requiring revenue to cover all costs, including unavoidable or allocated fixed costs, would close plants that still reduce losses. Book value is a sunk cost.",
+    "explanation": "Unavoidable fixed costs continue whether the plant operates or not, so they are irrelevant. The firm should keep operating if the contribution margin it earns is larger than the avoidable fixed costs minus any shutdown and start-up costs (the net cost saved by closing). Requiring revenue to cover all costs, including unavoidable or allocated fixed costs, would close plants that still reduce losses. Book value is a sunk cost.",
     "difficulty": "medium",
     "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
     "reference": "Relevant Costing & Pricing Decisions (MS 1.4)"
@@ -4183,10 +4183,10 @@
       "15.00% increase",
       "115.00% increase",
       "13.04% increase",
-      "87.00% increase"
+      "86.96% increase"
     ],
     "answer": 0,
-    "explanation": "Percentage change = (current year - base year) / base year = (P9,200,000 - P8,000,000) / P8,000,000 = P1,200,000 / P8,000,000 = 15.00% increase.\n13.04% divides the change by the current-year amount instead of the base year. 115% is the trend index (2025 as a percentage of 2024), not the change. 87% (8.0 / 9.2) is the base year as a percentage of the current year.",
+    "explanation": "Percentage change = (current year - base year) / base year = (P9,200,000 - P8,000,000) / P8,000,000 = P1,200,000 / P8,000,000 = 15.00% increase.\n13.04% divides the change by the current-year amount instead of the base year. 115% is the trend index (2025 as a percentage of 2024), not the change. 86.96% (8.0 / 9.2) is the base year as a percentage of the current year.",
     "difficulty": "easy",
     "topic": "Financial Management Fundamentals & Financial Statement Analysis",
     "reference": "Financial Statement Analysis (MS 2.2)"
@@ -4311,10 +4311,10 @@
       "P300,000",
       "P428,571",
       "P700,000",
-      "P295,890"
+      "P309,589"
     ],
     "answer": 0,
-    "explanation": "Daily credit sales = P7,200,000 / 360 = P20,000.\nCurrent collection period = P1,000,000 / P20,000 = 50 days.\nNew receivables = 35 x P20,000 = P700,000, so cash released = P1,000,000 - P700,000 = P300,000 (or 15 days x P20,000).\nP700,000 is the new receivable balance, not the cash released. P295,890 uses a 365-day year despite the 360-day instruction. P428,571 wrongly computes P1,000,000 x 15 / 35.",
+    "explanation": "Daily credit sales = P7,200,000 / 360 = P20,000.\nCurrent collection period = P1,000,000 / P20,000 = 50 days.\nNew receivables = 35 x P20,000 = P700,000, so cash released = P1,000,000 - P700,000 = P300,000 (or 15 days x P20,000).\nP700,000 is the new receivable balance, not the cash released. P309,589 uses a 365-day year despite the 360-day instruction (P1,000,000 - 35 x P7,200,000 / 365). P428,571 wrongly computes P1,000,000 x 15 / 35.",
     "difficulty": "medium",
     "topic": "Financial Management Fundamentals & Financial Statement Analysis",
     "reference": "Financial Statement Analysis (MS 2.2)"
@@ -4362,7 +4362,7 @@
       "Dividend yield 12.5%; payout ratio 40.0%"
     ],
     "answer": 1,
-    "explanation": "Dividend yield = DPS / market price = P3.00 / P60 = 5.0%.\nPayout ratio = DPS / EPS = P3.00 / P7.50 = 40.0%.\n12.5% is the earnings yield (EPS / price). 250% inverts the payout ratio (EPS / DPS). The last option swaps the two ratios.",
+    "explanation": "Dividend yield = DPS / market price = P3.00 / P60 = 5.0%.\nPayout ratio = DPS / EPS = P3.00 / P7.50 = 40.0%.\n12.5% is the earnings yield (EPS / price). 250% inverts the payout ratio (EPS / DPS). 40.0% dividend yield and 5.0% payout ratio swaps the two ratios.",
     "difficulty": "easy",
     "topic": "Financial Management Fundamentals & Financial Statement Analysis",
     "reference": "Financial Statement Analysis (MS 2.2)"
