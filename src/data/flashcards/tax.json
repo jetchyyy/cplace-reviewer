@@ -726,5 +726,418 @@
     "question": "How are gifts of community property and encumbered property treated for donor's tax?",
     "answer": "Community or conjugal property donated by both spouses: each is a donor of one-half (each with a P250,000 exemption); if only the husband signs, he is the sole donor. An encumbrance assumed by the donee is deducted from the value of the gift.",
     "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "fc-tax-105",
+    "subjectCode": "TAX",
+    "question": "What are the four transactions deemed sale under NIRC Sec. 106(B), and what is the tax base?",
+    "answer": "(1) Transfer or use of goods meant for sale or business, outside the course of business; (2) distribution to shareholders or creditors; (3) consignment not sold within 60 days; (4) retirement or cessation, as to inventory on hand. Base: market value (RR 16-2005).",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "fc-tax-106",
+    "subjectCode": "TAX",
+    "question": "How do zero-rated and VAT-exempt sales differ in their input VAT treatment?",
+    "answer": "Zero-rated: 0% output VAT, and the related input VAT may be credited or refunded (Sec. 112(A), 2 years from close of quarter). Exempt: no output VAT and no credit or refund of input VAT, which becomes part of cost.",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "fc-tax-107",
+    "subjectCode": "TAX",
+    "question": "What is the tax base of VAT on importation under NIRC Sec. 107(A)?",
+    "answer": "Total value used by the Bureau of Customs to compute customs duties, plus customs duties, excise taxes and other charges before release (landed cost plus excise taxes if duties are based on quantity). Paid by the importer, in business or not, before release.",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "fc-tax-108",
+    "subjectCode": "TAX",
+    "question": "When is a lease of residential units VAT-exempt under TRAIN and RR 13-2018?",
+    "answer": "Monthly rent per unit of P15,000 or less: VAT-exempt regardless of total rentals. Over P15,000 per unit: exempt if the yearly total from those units alone is P3,000,000 or less, but then subject to 3% percentage tax. Otherwise 12% VAT.",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "fc-tax-109",
+    "subjectCode": "TAX",
+    "question": "Which digital services does RA 12023 cover, and when must a nonresident digital service provider (NRDSP) register?",
+    "answer": "Digital services consumed in the Philippines, such as online search engines, online marketplaces, cloud services, online media and advertising, online platforms and digital goods. An NRDSP registers if its gross sales exceed P3,000,000 in the past or next 12 months.",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "fc-tax-110",
+    "subjectCode": "TAX",
+    "question": "What can a VAT-registered taxpayer do with input VAT that exceeds output VAT?",
+    "answer": "Carry the excess over to the following quarter(s) (Sec. 110(B)). Input VAT on zero-rated sales may instead be refunded or turned into a TCC if claimed within 2 years after the close of the quarter of sale (Sec. 112(A)).",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "fc-tax-111",
+    "subjectCode": "TAX",
+    "question": "What invoicing rules did EOPT (RA 11976) set for VAT-registered sellers?",
+    "answer": "The invoice is the only primary evidence for sales of both goods and services. A VAT invoice is required for every sale regardless of amount, with VAT shown separately. Official receipts are only supplementary.",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "fc-tax-112",
+    "subjectCode": "TAX",
+    "question": "How are transport services treated for business tax purposes?",
+    "answer": "Land transport of passengers: 3% common carrier's tax (Sec. 117). Land transport of cargo, and domestic air or sea transport of passengers or cargo: 12% VAT. Domestic air or sea transport from the Philippines to a foreign country: 0% VAT (Sec. 108(B)).",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "fc-tax-113",
+    "subjectCode": "TAX",
+    "question": "How is the excise tax on distilled spirits computed under RA 11467?",
+    "answer": "22% ad valorem on net retail price, plus a specific tax per proof liter: P59.00 in 2023, up 6% a year from 2024 (about P70.27 for 2026). Proof liters = liters x proof / 100.",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "fc-tax-114",
+    "subjectCode": "TAX",
+    "question": "How did RA 11346 schedule the cigarette excise tax?",
+    "answer": "P45 (2020), P50 (2021), P55 (2022) and P60 per pack (2023); then up 5% every year from January 1, 2024 (about P69.46 per pack for 2026).",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "fc-tax-115",
+    "subjectCode": "TAX",
+    "question": "What are the TRAIN excise rates on major petroleum products from 2020 onward?",
+    "answer": "Gasoline P10.00/L; diesel P6.00/L; kerosene P5.00/L; LPG P3.00/kg; bunker fuel oil P6.00/L; aviation turbo jet fuel P4.00/L (NIRC Sec. 148).",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "fc-tax-116",
+    "subjectCode": "TAX",
+    "question": "How are the TRAIN automobile excise brackets applied?",
+    "answer": "The bracket's rate (4%, 10%, 20% or 50%) applies to the WHOLE net manufacturer's or importer's selling price. It is not layered. Hybrids pay 50% of the rate, and purely electric vehicles are exempt.",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "fc-tax-117",
+    "subjectCode": "TAX",
+    "question": "What excise tax applies to jewelry, perfumes and yachts?",
+    "answer": "20% of the wholesale price or the value of importation, net of excise tax and VAT (NIRC Sec. 150, non-essential goods).",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "fc-tax-118",
+    "subjectCode": "TAX",
+    "question": "Which cosmetic procedures are outside the 5% excise tax of Sec. 150-B?",
+    "answer": "Procedures that correct deformities from congenital or developmental defects, accidents or trauma, or disfiguring diseases, tumors, viruses or infections, and cases covered by the National Health Insurance Program.",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "fc-tax-119",
+    "subjectCode": "TAX",
+    "question": "Which beverages are exempt from the sweetened beverage excise tax?",
+    "answer": "Milk products, 100% natural fruit and vegetable juices, meal replacement and medically indicated beverages, ground and instant coffee, and drinks sweetened purely with coconut sap sugar or purely with steviol glycosides (Sec. 150-A).",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "fc-tax-120",
+    "subjectCode": "TAX",
+    "question": "What are the excise taxes on coal, nonmetallic minerals and indigenous petroleum?",
+    "answer": "Coal and coke: P150 per metric ton (from 2020). Nonmetallic minerals, quarry resources and metallic minerals: 4% of actual market value of gross output. Indigenous petroleum: 6% of fair international market price (Sec. 151).",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "fc-tax-121",
+    "subjectCode": "TAX",
+    "question": "What is a proof liter?",
+    "answer": "A liter of proof spirits, i.e., spirits at 100 proof (50% alcohol by volume). Proof liters = actual liters x proof / 100, so 1 liter at 80 proof = 0.8 proof liter.",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "fc-tax-122",
+    "subjectCode": "TAX",
+    "question": "What do excise taxes cover, and when are they paid (NIRC Secs. 129-131)?",
+    "answer": "Goods made in the Philippines for domestic sale or consumption, and imported goods. Domestic products: paid by the manufacturer or producer before removal from the place of production. Imports: paid by the importer before release from customs.",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "fc-tax-123",
+    "subjectCode": "TAX",
+    "question": "Who pays the 3% percentage tax under Sec. 116, and who is exempt?",
+    "answer": "Non-VAT-registered persons whose gross sales do not exceed P3,000,000 (VAT-exempt under Sec. 109(1)): 3% of quarterly gross sales. Exempt: cooperatives, self-employed and professionals with yearly gross sales of P500,000 or less, and 8% income tax electees.",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "fc-tax-124",
+    "subjectCode": "TAX",
+    "question": "What does the 3% common carrier's tax under Sec. 117 cover?",
+    "answer": "Domestic land carriers of passengers (except bancas and animal-drawn two-wheeled vehicles), cars for rent driven by the lessee, transportation contractors and garage keepers. Land cargo transport and domestic air or sea transport are subject to VAT instead.",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "fc-tax-125",
+    "subjectCode": "TAX",
+    "question": "How are international air carriers and shipping lines taxed under Sec. 118?",
+    "answer": "3% on receipts from transporting CARGO from the Philippines to another country (RA 10378). Passenger revenue is not covered. Carriers still pay 2.5% Gross Philippine Billings income tax.",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "fc-tax-126",
+    "subjectCode": "TAX",
+    "question": "What are the franchise tax rates under Sec. 119?",
+    "answer": "Radio and TV broadcasters with prior-year gross sales of P10,000,000 or less: 3% (may opt for VAT). Gas and water utilities: 2%. Broadcasters above P10,000,000 pay 12% VAT.",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "fc-tax-127",
+    "subjectCode": "TAX",
+    "question": "What is the overseas communications tax under Sec. 120, and who is exempt?",
+    "answer": "10% of the amount paid for overseas calls or messages originating in the Philippines, paid by the person paying for the service. Exempt: the government, diplomatic services, international organizations under treaties, and news services.",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "fc-tax-128",
+    "subjectCode": "TAX",
+    "question": "What are the gross receipts tax rates for banks and quasi-banks under Sec. 121?",
+    "answer": "Interest, commissions and discounts from lending: 5% (remaining maturity of 5 years or less) or 1% (more than 5 years). Dividends and equity shares in net income of subsidiaries: 0%. Royalties, rentals, net trading gains and other income: 7%.",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "fc-tax-129",
+    "subjectCode": "TAX",
+    "question": "What are the rates for non-bank financial intermediaries without quasi-banking functions under Sec. 122?",
+    "answer": "Interest, commissions and discounts from lending, and financial lease income: 5% (remaining maturity of 5 years or less) or 1% (more than 5 years). All other items of gross income: 5%.",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "fc-tax-130",
+    "subjectCode": "TAX",
+    "question": "What percentage taxes apply to premiums paid to unlicensed foreign insurers under Sec. 124?",
+    "answer": "Licensed agents placing policies with foreign insurers not authorized in the Philippines: 4% of premiums. Property owners who insure directly with such insurers: 5% of premiums.",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "fc-tax-131",
+    "subjectCode": "TAX",
+    "question": "What are the NIRC amusement tax rates under Sec. 125, and what is included in gross receipts?",
+    "answer": "Boxing exhibitions 10%; professional basketball 15%; cockpits, cabarets and night or day clubs 18%; jai-alai and racetracks 30%. Gross receipts include TV, radio and motion picture rights.",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "fc-tax-132",
+    "subjectCode": "TAX",
+    "question": "When are quarterly percentage tax returns (Form 2551Q) due?",
+    "answer": "Within 25 days after the end of each taxable quarter (Sec. 128(A)). Under EOPT, they may be filed electronically or manually with any authorized agent bank, RDO or tax software provider.",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "fc-tax-133",
+    "subjectCode": "TAX",
+    "question": "How is DST computed on a lease of real property under Sec. 194?",
+    "answer": "P6.00 for the first P2,000 of annual rent, plus P2.00 for every P1,000 (or fraction) above P2,000, multiplied by each year of the lease term.",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "fc-tax-134",
+    "subjectCode": "TAX",
+    "question": "How is DST computed on a mortgage under Sec. 195?",
+    "answer": "P40 if the amount secured does not exceed P5,000, plus P20 for every additional P5,000 (or fraction). The debt instrument it secures pays its own DST under Sec. 179.",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "fc-tax-135",
+    "subjectCode": "TAX",
+    "question": "What is the DST schedule for life insurance policies under Sec. 183 (TRAIN)?",
+    "answer": "On the amount of insurance: P100,000 or less exempt; to P300,000: P20; to P500,000: P50; to P750,000: P100; to P1,000,000: P150; over P1,000,000: P200.",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "fc-tax-136",
+    "subjectCode": "TAX",
+    "question": "What DST applies to non-life insurance policies under Sec. 184?",
+    "answer": "P0.50 on each P4.00 of premium charged, i.e., 12.5% of the premium. This covers fire, marine, inland and other non-life insurance.",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "fc-tax-137",
+    "subjectCode": "TAX",
+    "question": "What DST applies to bills of exchange, drafts and letters of credit (Secs. 180-182)?",
+    "answer": "P0.60 on each P200 (or fraction) of the face value (TRAIN doubled the old P0.30 rate).",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "fc-tax-138",
+    "subjectCode": "TAX",
+    "question": "What fixed DST applies to certificates under Sec. 188?",
+    "answer": "P30.00 on each certificate of damages, or certificate or document issued by a customs officer, marine surveyor, notary public or other official (raised from P15 by TRAIN).",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "fc-tax-139",
+    "subjectCode": "TAX",
+    "question": "What does Sec. 198 say about assignments and renewals?",
+    "answer": "Each assignment or transfer of a mortgage, lease or insurance policy, and each renewal or continuance of an agreement, contract, charter or evidence of debt, pays DST at the same rate as the original instrument.",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "fc-tax-140",
+    "subjectCode": "TAX",
+    "question": "Which installment loans for personal use are exempt from DST under Sec. 199?",
+    "answer": "Loan agreements or promissory notes totaling P250,000 or less, signed by an individual to buy on installment a house, lot, motor vehicle, appliance or furniture for personal or family use (not for business, resale, barter or hire).",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "fc-tax-141",
+    "subjectCode": "TAX",
+    "question": "If a loan agreement and a promissory note are signed for the same loan, how many DSTs are due?",
+    "answer": "Only one: Sec. 179 imposes DST on either the loan agreement or the promissory note. A separate mortgage still pays its own DST under Sec. 195.",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "fc-tax-142",
+    "subjectCode": "TAX",
+    "question": "What kind of tax is DST, and when does it arise?",
+    "answer": "An excise tax on the privilege of doing certain transactions through documents. It arises when the document is made, signed, issued, accepted or transferred, if the obligation arises from Philippine sources or the property is in the Philippines (Sec. 173).",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "fc-tax-143",
+    "subjectCode": "TAX",
+    "question": "Name key items LGUs may NOT tax under Sec. 133 of the Local Government Code.",
+    "answer": "Income tax (except on banks and financial institutions), DST, estate and donor's taxes, customs duties, goods in transit, NIRC excise and petroleum taxes, VAT or percentage taxes on sales (unless the Code allows), exported products, BMBEs and cooperatives, and the national government.",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "fc-tax-144",
+    "subjectCode": "TAX",
+    "question": "What are the maximum municipal retailer's tax rates under Sec. 143(d)?",
+    "answer": "2% of preceding-year gross sales up to P400,000, and 1% on the excess. Cities may charge up to 50% more (Sec. 151). Barangays exclusively tax retailers with gross sales of P50,000 or less (cities) or P30,000 or less (municipalities), at up to 1%.",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "fc-tax-145",
+    "subjectCode": "TAX",
+    "question": "How do city tax rates compare with provincial or municipal rates under Sec. 151?",
+    "answer": "A city may levy the taxes, fees and charges that provinces or municipalities may impose, and its rates may exceed the provincial or municipal maximums by up to 50%, except the professional and amusement taxes.",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "fc-tax-146",
+    "subjectCode": "TAX",
+    "question": "What is the professional tax under Sec. 139?",
+    "answer": "Up to P300 a year, levied by the province, on professionals who passed a government licensure exam. Paid on or before January 31 where the professional practices or keeps the principal office. Government-employed professionals are exempt.",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "fc-tax-147",
+    "subjectCode": "TAX",
+    "question": "What is the local tax on transfer of real property ownership (Sec. 135)?",
+    "answer": "Up to 50% of 1% (cities: up to 75% of 1%) of the consideration or fair market value, whichever is higher. Paid by the seller, donor or transferor within 60 days from execution of the deed or from death.",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "fc-tax-148",
+    "subjectCode": "TAX",
+    "question": "How is the community tax of corporations computed (Sec. 158)?",
+    "answer": "P500 basic, plus P2 per P5,000 of assessed value of Philippine real property and P2 per P5,000 of preceding-year Philippine gross receipts. The additional tax is capped at P10,000 (total maximum P10,500).",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "fc-tax-149",
+    "subjectCode": "TAX",
+    "question": "Which properties are exempt from real property tax under Sec. 234?",
+    "answer": "Property of the Republic or its political subdivisions (unless a taxable person has beneficial use); churches, convents, charitable institutions and property actually, directly and exclusively used for religious, charitable or educational purposes; certain water and power GOCC machinery; registered cooperatives; and pollution-control equipment.",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "fc-tax-150",
+    "subjectCode": "TAX",
+    "question": "How do you contest real property tax?",
+    "answer": "Tax paid: pay under protest, then protest with the treasurer within 30 days from payment; the treasurer decides within 60 days (Sec. 252). Assessment: appeal to the Local Board of Assessment Appeals within 60 days from notice (Sec. 226).",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "fc-tax-151",
+    "subjectCode": "TAX",
+    "question": "How is a local tax ordinance challenged under Sec. 187?",
+    "answer": "Appeal to the Secretary of Justice within 30 days from effectivity; the Secretary decides within 60 days. The ordinance and tax collection are not suspended. Then go to court within 30 days from the decision or the lapse of the 60 days.",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "fc-tax-152",
+    "subjectCode": "TAX",
+    "question": "What is the period to claim a refund of local taxes (Sec. 196)?",
+    "answer": "A written claim must first be filed with the local treasurer, and any refund case must be started within 2 years from payment of the tax or from the date the taxpayer became entitled to the refund or credit.",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "fc-tax-153",
+    "subjectCode": "TAX",
+    "question": "What are the maximum assessment levels for land and the advance-payment discount on RPT?",
+    "answer": "Land (Sec. 218): residential 20%; agricultural 40%; commercial, industrial and mineral 50%. Advance payment of basic RPT and SEF may earn a discount of up to 20% of the annual tax due (Sec. 251).",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "fc-tax-154",
+    "subjectCode": "TAX",
+    "question": "What does the CREATE income tax holiday (ITH) cover?",
+    "answer": "4 to 7 years (depending on location and industry tier) of exemption from income tax on income from the REGISTERED activity only. Non-registered income, final taxes on passive income, and withholding duties are not covered.",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "fc-tax-155",
+    "subjectCode": "TAX",
+    "question": "How is gross income earned (GIE) computed for the 5% SCIT?",
+    "answer": "Gross sales or revenues from the registered activity, net of sales discounts, returns and allowances, minus cost of sales or direct costs. Operating expenses are not deducted. SCIT = 5% of GIE, in lieu of all national and local taxes.",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "fc-tax-156",
+    "subjectCode": "TAX",
+    "question": "List the EDR enhanced deductions under CREATE as expanded by CREATE MORE.",
+    "answer": "Additional depreciation (10% buildings, 20% machinery); +50% direct labor; +100% R&D; +100% training; +50% domestic input; +100% power (was 50%); +50% trade fairs and missions; reinvestment allowance; enhanced NOLCO. Tax rate: 20%.",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "fc-tax-157",
+    "subjectCode": "TAX",
+    "question": "What transitory rule did CREATE give enterprises already enjoying the 5% tax on gross income?",
+    "answer": "They may keep the 5% tax on gross income earned for 10 years from CREATE's effectivity. Enterprises with only an ITH may finish its remaining period.",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "fc-tax-158",
+    "subjectCode": "TAX",
+    "question": "How are ROHQs taxed after CREATE?",
+    "answer": "The preferential 10% ROHQ rate ended. From January 1, 2022, ROHQs pay the regular 25% corporate income tax of resident foreign corporations.",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "fc-tax-159",
+    "subjectCode": "TAX",
+    "question": "Which businesses are excluded from BMBE registration, and what labor rule applies to BMBEs?",
+    "answer": "Excluded: services by licensed professionals (lawyers, CPAs, doctors, etc.). BMBEs are exempt from the Minimum Wage Law, but employees keep social security and health care benefits (RA 9178).",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "fc-tax-160",
+    "subjectCode": "TAX",
+    "question": "What are the conditions for the senior citizen utility discount under RA 9994?",
+    "answer": "At least 5% off monthly electricity and water bills if the meters are in the senior's name and monthly use does not exceed 100 kWh and 30 cubic meters. Granted per household.",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "fc-tax-161",
+    "subjectCode": "TAX",
+    "question": "Can a senior citizen combine the 20% discount with a store promo, and which seniors are exempt from income tax?",
+    "answer": "No. The senior chooses the higher of the promo or the 20% discount. Senior citizens who are minimum wage earners are exempt from income tax (RA 9994 Sec. 4).",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "fc-tax-162",
+    "subjectCode": "TAX",
+    "question": "What is a permanent establishment (PE) under tax treaties, and why does it matter?",
+    "answer": "A fixed place of business, a qualifying construction site, or service activity beyond the treaty's day threshold (often 183 days). A treaty enterprise's business profits are taxable in the Philippines only if attributable to a PE here.",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "fc-tax-163",
+    "subjectCode": "TAX",
+    "question": "What did CIR v. Deutsche Bank (2013) and RMO 14-2021 establish about claiming treaty rates?",
+    "answer": "Not filing a TTRA in advance does not forfeit treaty benefits (pacta sunt servanda). Under RMO 14-2021, the withholding agent may apply treaty rates based on the TRC and Form 0901 and then file a request for confirmation. If regular rates were withheld, the excess is refunded through a TTRA.",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
   }
 ]
