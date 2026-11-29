@@ -5230,5 +5230,1301 @@
     "difficulty": "medium",
     "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
     "reference": "RA 11232 Sec. 28"
+  },
+  {
+    "id": "rfbt-328",
+    "category": "theory",
+    "question": "Under FRIA (RA 10142), when is a debtor considered \"insolvent\"?",
+    "options": [
+      "When it is generally unable to pay its liabilities as they fall due in the ordinary course of business, or has liabilities that are greater than its assets",
+      "Only when a court has declared it bankrupt after a full trial on the merits",
+      "Only when its liabilities exceed its assets by at least 50%",
+      "When it has incurred net losses for three consecutive fiscal years"
+    ],
+    "answer": 0,
+    "explanation": "Section 4 of RA 10142 defines insolvency as the financial condition of a debtor that is generally unable to pay its or his liabilities as they fall due in the ordinary course of business or has liabilities that are greater than its or his assets. Either test (cash-flow or balance-sheet) is enough; no prior court declaration, loss history, or percentage excess is required.",
+    "difficulty": "easy",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
+    "reference": "RA 10142 Sec. 4"
+  },
+  {
+    "id": "rfbt-329",
+    "category": "theory",
+    "question": "Under FRIA (RA 10142), \"rehabilitation\" refers to the restoration of the debtor to a condition of successful operation and solvency, if it is shown that:",
+    "options": [
+      "Its stockholders are willing to infuse new capital equal to at least 25% of its total liabilities",
+      "Its continued operation is economically feasible and its creditors can recover more, by way of the present value of payments projected in the plan, if the debtor continues as a going concern than if it is immediately liquidated",
+      "All of its creditors unanimously consent to a moratorium on payments",
+      "Its assets exceed its liabilities at the time the petition is filed"
+    ],
+    "answer": 1,
+    "explanation": "Section 4 of RA 10142 defines rehabilitation as the restoration of the debtor to a condition of successful operation and solvency, if it is shown that its continuance of operation is economically feasible and its creditors can recover by way of the present value of payments projected in the plan, more if the debtor continues as a going concern than if it is immediately liquidated. Fresh capital or unanimous creditor consent is not a statutory requisite.",
+    "difficulty": "easy",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
+    "reference": "RA 10142 Sec. 4"
+  },
+  {
+    "id": "rfbt-330",
+    "category": "theory",
+    "question": "Which of the following entities may NOT avail of rehabilitation or liquidation under FRIA (RA 10142) because it is excluded from the definition of \"debtor\"?",
+    "options": [
+      "A sole proprietorship engaged in retail trade",
+      "A registered general partnership",
+      "A pre-need company",
+      "A stock corporation engaged in manufacturing"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 4 of RA 10142, \"debtor\" refers to a sole proprietorship duly registered with the DTI, a partnership duly registered with the SEC, a corporation duly organized and existing under Philippine laws, or an individual debtor who has become insolvent. It expressly excludes banks, insurance companies, pre-need companies, and national and local government agencies or units, which are governed by their own special laws and regulators.",
+    "difficulty": "easy",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
+    "reference": "RA 10142 Sec. 4"
+  },
+  {
+    "id": "rfbt-331",
+    "category": "theory",
+    "question": "Under Section 12 of FRIA (RA 10142), what corporate approvals are required before an insolvent stock corporation may file a petition for VOLUNTARY court-supervised rehabilitation?",
+    "options": [
+      "Approval by a majority of the board of directors alone",
+      "Approval by stockholders representing a majority of the outstanding capital stock, without need of board action",
+      "Unanimous approval of the board and of all stockholders",
+      "Approval by a majority of the board of directors and authorization by stockholders representing at least two-thirds (2/3) of the outstanding capital stock in a meeting duly called for the purpose"
+    ],
+    "answer": 3,
+    "explanation": "Section 12 of RA 10142 provides that, in the case of a corporation, the petition shall be approved by a majority vote of the board of directors or trustees and authorized by the vote of stockholders representing at least two-thirds (2/3) of the outstanding capital stock (or at least 2/3 of the members for a nonstock corporation) in a stockholders' or members' meeting duly called for the purpose. For a sole proprietorship, the owner approves; for a partnership, a majority of the partners.",
+    "difficulty": "medium",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
+    "reference": "RA 10142 Sec. 12"
+  },
+  {
+    "id": "rfbt-332",
+    "category": "theory",
+    "question": "Under Section 16 of FRIA (RA 10142), if the court finds a petition for rehabilitation sufficient in form and substance, within what period must it issue a Commencement Order?",
+    "options": [
+      "Within five (5) working days from the filing of the petition",
+      "Within fifteen (15) calendar days from the filing of the petition",
+      "Within thirty (30) days from the initial hearing",
+      "Within ten (10) working days from publication of the petition"
+    ],
+    "answer": 0,
+    "explanation": "Section 16 of RA 10142 requires the court, if it finds the petition sufficient in form and substance, to issue a Commencement Order within five (5) working days from the filing of the petition. The Commencement Order, among others, appoints the rehabilitation receiver and includes a Stay or Suspension Order.",
+    "difficulty": "medium",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
+    "reference": "RA 10142 Sec. 16"
+  },
+  {
+    "id": "rfbt-333",
+    "category": "theory",
+    "question": "After the commencement date of rehabilitation proceedings against Omega Corp., Bank P, one of Omega's creditors, applied Omega's P2,000,000 deposit against Omega's past-due loan with Bank P. What is the status of the set-off under FRIA (RA 10142)?",
+    "options": [
+      "It is valid, because legal compensation takes place by operation of law under the Civil Code",
+      "It is null and void, because the Commencement Order serves as the legal basis for rendering void any set-off after the commencement date of any debt owed to the debtor by its creditors",
+      "It is valid, provided Bank P notifies the rehabilitation receiver within 30 days",
+      "It is voidable only at the instance of Omega's stockholders"
+    ],
+    "answer": 1,
+    "explanation": "Section 17(c) of RA 10142 provides that the Commencement Order shall serve as the legal basis for rendering null and void any set-off after the commencement date of any debt owed to the debtor by any of the debtor's creditors. The rule preserves the debtor's assets and ensures equality among creditors during rehabilitation; Civil Code compensation yields to this special law.",
+    "difficulty": "hard",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
+    "reference": "RA 10142 Sec. 17(c)"
+  },
+  {
+    "id": "rfbt-334",
+    "category": "theory",
+    "question": "Under FRIA (RA 10142), a transaction entered into by the debtor BEFORE the commencement date may be rescinded or declared null and void on what ground?",
+    "options": [
+      "That it was not approved by the rehabilitation receiver",
+      "That it was entered into within one (1) year before the filing of any lawsuit against the debtor",
+      "That it was executed with intent to defraud a creditor or creditors, or constitutes undue preference of creditors",
+      "That it was not registered with the Securities and Exchange Commission"
+    ],
+    "answer": 2,
+    "explanation": "Section 58 of RA 10142 allows the rescission or nullity of any transaction occurring prior to the commencement date, entered into by the debtor or involving its funds or assets, on the ground that it was executed with intent to defraud a creditor or creditors or constitutes undue preference of creditors. The law sets out circumstances (e.g., unreasonably inadequate consideration, transfers to related parties) that give rise to a disputable presumption of such fraudulent design.",
+    "difficulty": "medium",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
+    "reference": "RA 10142 Sec. 58"
+  },
+  {
+    "id": "rfbt-335",
+    "category": "theory",
+    "question": "Under FRIA (RA 10142), the rehabilitation court may confirm a rehabilitation plan despite its rejection by creditors (\"cram-down\") if, among other requisites, which of the following is present?",
+    "options": [
+      "The plan is approved by the debtor's board of directors and the SEC",
+      "The objecting creditors hold less than 10% of the debtor's total liabilities",
+      "The debtor posts a bond equal to the total claims of the objecting creditors",
+      "The shareholders, owners or partners of the juridical debtor lose at least their controlling interest as a result of the plan, and the plan would likely give the objecting class compensation with a net present value greater than what it would receive in liquidation"
+    ],
+    "answer": 3,
+    "explanation": "RA 10142 allows the court to confirm a rejected plan if: (a) the plan complies with the requirements of the Act; (b) the rehabilitation receiver recommends its confirmation; (c) the shareholders, owners or partners of the juridical debtor lose at least their controlling interest as a result of the plan; and (d) the plan would likely provide the objecting class of creditors with compensation having a net present value greater than what they would receive if the debtor were liquidated. This protects dissenters while preventing a hold-out from blocking a feasible plan.",
+    "difficulty": "hard",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
+    "reference": "RA 10142 (creditor approval and cram-down provisions)"
+  },
+  {
+    "id": "rfbt-336",
+    "category": "problem",
+    "question": "In the court-supervised rehabilitation of Kappa Corp., the class of unsecured creditors holds total claims of P60,000,000. Creditors holding P32,000,000 of those claims vote in favor of the rehabilitation plan, while creditors holding P28,000,000 vote against it. Under FRIA (RA 10142), has this class approved the plan?",
+    "options": [
+      "Yes, because members of the class holding more than 50% of the total claims of the class (P32,000,000 of P60,000,000, or about 53.3%) voted in favor",
+      "No, because approval requires creditors holding at least two-thirds (P40,000,000) of the claims of the class",
+      "No, because approval requires creditors holding at least 75% (P45,000,000) of the claims of the class",
+      "No, because the plan must be approved unanimously by every creditor in the class"
+    ],
+    "answer": 0,
+    "explanation": "Under RA 10142, a rehabilitation plan is deemed approved by a class of creditors if members of that class holding more than fifty percent (50%) of the total claims of the class vote in favor of it. Here, P32,000,000 / P60,000,000 = 53.3%, which exceeds 50%, so the unsecured class has approved the plan. (The 2/3 and 85%-type thresholds apply to other procedures, such as pre-negotiated rehabilitation and out-of-court restructuring.)",
+    "difficulty": "medium",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
+    "reference": "RA 10142 (creditor approval of rehabilitation plan)"
+  },
+  {
+    "id": "rfbt-337",
+    "category": "problem",
+    "question": "Sigma Corp. has a subscribed capital stock of P8,000,000. Three of its unpaid creditors, whose claims total P1,500,000, wish to file a petition for INVOLUNTARY LIQUIDATION against Sigma under Section 91 of FRIA (RA 10142). May they file the petition?",
+    "options": [
+      "Yes, because their aggregate claims exceed P1,000,000",
+      "No, because their aggregate claims must be at least P2,000,000 (25% of the subscribed capital stock), which is higher than P1,000,000",
+      "Yes, because any three creditors may file regardless of the amount of their claims",
+      "No, because involuntary liquidation may be filed only by creditors holding at least 50% of the debtor's total liabilities"
+    ],
+    "answer": 1,
+    "explanation": "Section 91 of RA 10142 allows three (3) or more creditors to file a petition for involuntary liquidation of a juridical debtor if the aggregate of their claims is at least P1,000,000 or at least 25% of the subscribed capital stock or partners' contributions, whichever is higher. 25% x P8,000,000 = P2,000,000, which is higher than P1,000,000. Since the petitioners' claims total only P1,500,000, the threshold is not met.",
+    "difficulty": "medium",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
+    "reference": "RA 10142 Sec. 91"
+  },
+  {
+    "id": "rfbt-338",
+    "category": "problem",
+    "question": "Ramon, an individual debtor whose property is sufficient to cover all his debts but who foresees that he cannot pay them when they fall due, filed a petition for suspension of payments. His total liabilities stated in the petition are P9,000,000. At the creditors' meeting, 12 creditors voted: 9 of them, holding claims of P6,000,000, voted for his proposed agreement. Under FRIA (RA 10142), is the proposed agreement approved?",
+    "options": [
+      "No, because the claims of the approving creditors must be at least 75% of total liabilities (P6,750,000)",
+      "No, because a suspension of payments requires the unanimous approval of all creditors",
+      "Yes, because at least two-thirds of the creditors voting (9 of 12) united on the proposal and their claims (P6,000,000) amount to at least three-fifths of the total liabilities (P5,400,000)",
+      "Yes, but only because a simple majority (7 of 12) of the creditors voting approved it, regardless of the amount of their claims"
+    ],
+    "answer": 2,
+    "explanation": "Under the suspension-of-payments provisions of RA 10142 (individual debtors), the proposed agreement is deemed approved if (a) two-thirds (2/3) of the creditors voting unite upon the same proposition, and (b) the claims represented by that majority amount to at least three-fifths (3/5) of the total liabilities of the debtor stated in the petition. Here, 9/12 = 75% (at least 2/3), and P6,000,000 is at least 3/5 x P9,000,000 = P5,400,000. Both requisites are met.",
+    "difficulty": "hard",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
+    "reference": "RA 10142 (Suspension of Payments, Chapter V)"
+  },
+  {
+    "id": "rfbt-339",
+    "category": "theory",
+    "question": "Under Section 113 of FRIA (RA 10142), which of the following is an effect of a Liquidation Order on a juridical debtor?",
+    "options": [
+      "The debtor continues to exist, and its board of directors retains control of its assets until all creditors are paid",
+      "All contracts of the debtor automatically remain in force until their stated expiry dates",
+      "Unsecured creditors may continue to file separate collection suits in any court of their choice",
+      "The debtor is deemed dissolved, legal title to and control of its non-exempt assets vest in the liquidator, and its contracts are deemed terminated or breached unless the liquidator, within 90 days from assuming office, declares otherwise and the other party agrees"
+    ],
+    "answer": 3,
+    "explanation": "Section 113 of RA 10142 provides that upon issuance of the Liquidation Order: (a) the juridical debtor is deemed dissolved and its corporate or juridical existence terminated; (b) legal title to and control of all its assets, except those exempt from execution, vest in the liquidator (or the court pending appointment); (c) all contracts are deemed terminated and/or breached unless the liquidator, within 90 days from assuming office, declares otherwise and the contracting party agrees; (d) no separate action for collection of an unsecured claim is allowed; and (e) no foreclosure proceeding is allowed for 180 days.",
+    "difficulty": "easy",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
+    "reference": "RA 10142 Sec. 113"
+  },
+  {
+    "id": "rfbt-340",
+    "category": "problem",
+    "question": "Ana maintains a P800,000 savings deposit and a P500,000 time deposit in her own name at Bank A, and a P900,000 savings deposit in her own name at Bank B, an entirely separate bank. Both banks are ordered closed in 2026. Under the PDIC Charter as amended (maximum deposit insurance coverage of P1,000,000 per depositor, per bank), how much is Ana's total insured deposit?",
+    "options": [
+      "P1,900,000",
+      "P1,000,000",
+      "P2,200,000",
+      "P1,300,000"
+    ],
+    "answer": 0,
+    "explanation": "Deposit insurance coverage is computed per depositor, per bank, with all deposits held in the same right and capacity in the same bank added together. Bank A: P800,000 + P500,000 = P1,300,000, capped at P1,000,000. Bank B: P900,000 (below the cap). Total insured = P1,000,000 + P900,000 = P1,900,000. The P1,000,000 maximum applies separately to each bank, not to the depositor's total across all banks.",
+    "difficulty": "medium",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
+    "reference": "RA 3591 as amended by RA 9576 and RA 11840"
+  },
+  {
+    "id": "rfbt-341",
+    "category": "problem",
+    "question": "Ben has a P700,000 savings account at the Makati branch and a P600,000 time deposit at the Cebu branch of the same closed bank, both in his name alone. What is Ben's insured deposit under the PDIC Charter as amended (MDIC of P1,000,000)?",
+    "options": [
+      "P1,300,000",
+      "P1,000,000",
+      "P2,000,000",
+      "P700,000"
+    ],
+    "answer": 1,
+    "explanation": "Deposits maintained by a depositor in the same right and capacity in the same bank are added together, regardless of the branch where they are maintained. P700,000 + P600,000 = P1,300,000, which exceeds the maximum deposit insurance coverage, so the insured deposit is P1,000,000. Branches are not separate banks for deposit insurance purposes.",
+    "difficulty": "easy",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
+    "reference": "RA 3591 as amended (per depositor, per bank aggregation)"
+  },
+  {
+    "id": "rfbt-342",
+    "category": "problem",
+    "question": "When Bank Z was closed, Carlo had a P1,100,000 savings deposit with it and an outstanding PAST-DUE loan of P400,000 owed to the same bank. Under the PDIC Charter as amended, how much will PDIC pay Carlo as insured deposit?",
+    "options": [
+      "P1,000,000",
+      "P1,100,000",
+      "P700,000",
+      "P600,000"
+    ],
+    "answer": 2,
+    "explanation": "Under RA 3591 as amended, an \"insured deposit\" is the amount due to a bona fide depositor for legitimate deposits in an insured bank, net of any obligation of the depositor to the insured bank as of the date of closure, but not to exceed the maximum deposit insurance coverage. Net deposit = P1,100,000 - P400,000 = P700,000, which is below the P1,000,000 cap, so PDIC pays P700,000. (Applying the cap first and then deducting the loan, which yields P600,000, is incorrect.)",
+    "difficulty": "hard",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
+    "reference": "RA 3591 as amended (definition of insured deposit)"
+  },
+  {
+    "id": "rfbt-343",
+    "category": "theory",
+    "question": "Under the PDIC Charter as amended, which of the following will NOT be paid deposit insurance by PDIC?",
+    "options": [
+      "A peso savings account of a natural person in a closed rural bank",
+      "A foreign currency deposit of a resident in a closed universal bank",
+      "A joint account of spouses in a closed thrift bank",
+      "Deposit accounts that are fictitious or fraudulent, or that constitute or emanate from unsafe and unsound banking practices, as determined by PDIC"
+    ],
+    "answer": 3,
+    "explanation": "RA 3591, as amended by RA 9576, provides that PDIC shall not pay deposit insurance for, among others: investment products (bonds, securities, trust accounts); deposit accounts or transactions which are fictitious or fraudulent; deposit accounts or transactions constituting or emanating from unsafe and unsound banking practices, as determined by PDIC in consultation with the BSP; and deposits determined to be proceeds of an unlawful activity under the AMLA. Ordinary peso, foreign currency, and joint deposits are insured.",
+    "difficulty": "medium",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
+    "reference": "RA 3591 as amended by RA 9576"
+  },
+  {
+    "id": "rfbt-344",
+    "category": "problem",
+    "question": "Dina issued a P150,000 check that was dishonored for insufficiency of funds, and she was convicted of one count of violating BP 22. If the court imposes a FINE instead of imprisonment, what is the range of the fine that may be imposed?",
+    "options": [
+      "Not less than P150,000 but not more than P200,000",
+      "Not less than P150,000 but not more than P300,000",
+      "Not less than P75,000 but not more than P150,000",
+      "Not less than P30,000 but not more than P200,000"
+    ],
+    "answer": 0,
+    "explanation": "Section 1 of BP 22 penalizes the offense with imprisonment of not less than 30 days but not more than one year, or a fine of not less than but not more than double the amount of the check, which fine shall in no case exceed P200,000, or both. Double the check is P300,000, but the fine is capped at P200,000. Hence the fine ranges from P150,000 (the amount of the check) to P200,000.",
+    "difficulty": "medium",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
+    "reference": "BP 22 Sec. 1"
+  },
+  {
+    "id": "rfbt-345",
+    "category": "problem",
+    "question": "Ernie's check was dishonored for insufficiency of funds, and he received written notice of dishonor on Monday. Assuming no holidays intervene, until when may Ernie pay the holder the amount of the check (or make arrangements for its payment in full by the drawee) so that the prima facie presumption of knowledge of insufficient funds will not arise under BP 22?",
+    "options": [
+      "Until Wednesday of the same week, the third banking day after receipt",
+      "Until the following Monday, which is the fifth banking day after receipt of the notice",
+      "Until the 15th calendar day after receipt of the notice",
+      "Until 30 days after receipt of the notice"
+    ],
+    "answer": 1,
+    "explanation": "Section 2 of BP 22 provides that the prima facie presumption of knowledge of insufficient funds does not arise if the maker or drawer pays the holder the amount due, or makes arrangements for payment in full by the drawee, within five (5) banking days after receiving notice that the check has not been paid. Counting from Monday: Tuesday (1), Wednesday (2), Thursday (3), Friday (4), and the following Monday (5).",
+    "difficulty": "medium",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
+    "reference": "BP 22 Sec. 2"
+  },
+  {
+    "id": "rfbt-346",
+    "category": "theory",
+    "question": "Fely issued a check with sufficient funds, but before the payee could encash it, she ordered the drawee bank to stop payment WITHOUT any valid reason. She also lacked sufficient funds when the check was presented. Is she liable under BP 22?",
+    "options": [
+      "No, because a stop-payment order is a complete defense under BP 22",
+      "No, because BP 22 punishes only checks dishonored for \"account closed\"",
+      "Yes, because BP 22 covers a check that would have been dishonored for insufficiency of funds had the drawer not, without valid reason, ordered the bank to stop payment",
+      "Yes, but only if the payee also proves deceit that induced the transaction"
+    ],
+    "answer": 2,
+    "explanation": "Section 1 of BP 22 punishes any person who makes or draws and issues a check knowing at the time of issue that he does not have sufficient funds, which check is subsequently dishonored for insufficiency of funds or credit, \"or would have been dishonored for the same reason had not the drawer, without any valid reason, ordered the bank to stop payment.\" Deceit is not an element of BP 22, which is malum prohibitum.",
+    "difficulty": "easy",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
+    "reference": "BP 22 Sec. 1"
+  },
+  {
+    "id": "rfbt-347",
+    "category": "theory",
+    "question": "Within what period does a violation of BP 22 prescribe?",
+    "options": [
+      "One (1) year from dishonor of the check",
+      "Ten (10) years, as in actions upon a written contract",
+      "Twenty (20) years, as for afflictive penalties under the Revised Penal Code",
+      "Four (4) years, under Act No. 3326, since BP 22 is punishable by imprisonment of not more than one year"
+    ],
+    "answer": 3,
+    "explanation": "BP 22 is a special law that does not provide its own prescriptive period, so Act No. 3326 applies. Under Act No. 3326, offenses punished by imprisonment for more than one month but less than two years prescribe in four (4) years. Since BP 22 imposes imprisonment of 30 days to one year, violations prescribe in four years, as consistently held by the Supreme Court.",
+    "difficulty": "hard",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
+    "reference": "Act No. 3326 Sec. 1; BP 22"
+  },
+  {
+    "id": "rfbt-348",
+    "category": "theory",
+    "question": "Under Section 2 of RA 1405 (Law on Secrecy of Bank Deposits), in which of the following situations may a peso bank deposit be examined even WITHOUT the depositor's written consent?",
+    "options": [
+      "In a civil case where the money deposited is itself the subject matter of the litigation",
+      "In any civil case for collection of a sum of money against the depositor",
+      "Upon written request of a private credit bureau",
+      "Upon request of the depositor's employer investigating a disciplinary charge"
+    ],
+    "answer": 0,
+    "explanation": "Section 2 of RA 1405 allows examination of deposits: (1) upon written permission of the depositor; (2) in cases of impeachment; (3) upon order of a competent court in cases of bribery or dereliction of duty of public officials; and (4) in cases where the money deposited or invested is the subject matter of the litigation. An ordinary collection suit does not make the deposit itself the subject matter of litigation.",
+    "difficulty": "medium",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
+    "reference": "RA 1405 Sec. 2"
+  },
+  {
+    "id": "rfbt-349",
+    "category": "theory",
+    "question": "Under Section 6(F) of the National Internal Revenue Code, as amended, the Commissioner of Internal Revenue may inquire into the bank deposits of which of the following, notwithstanding RA 1405?",
+    "options": [
+      "Any taxpayer under regular audit by the BIR, without need of waiver",
+      "A decedent, to determine the gross estate; and a taxpayer who applied for a compromise of tax liability by reason of financial incapacity (with a written waiver)",
+      "Any person whose income tax return shows a net loss",
+      "Any corporation that failed to file its audited financial statements on time"
+    ],
+    "answer": 1,
+    "explanation": "Section 6(F) of the NIRC authorizes the Commissioner to inquire into the bank deposits of (1) a decedent, to determine his gross estate; and (2) any taxpayer who has filed an application for compromise of tax liability under Section 204(A)(2) by reason of financial incapacity, whose application is not considered unless he waives in writing his privilege under RA 1405 or other laws. RA 10021 further allows inquiry upon request of a foreign tax authority under an international tax convention.",
+    "difficulty": "medium",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
+    "reference": "NIRC Sec. 6(F); RA 1405"
+  },
+  {
+    "id": "rfbt-350",
+    "category": "theory",
+    "question": "A judgment creditor obtained a writ of execution and garnished the judgment debtor's peso savings deposit. The bank refused to disclose whether the debtor had a deposit, invoking RA 1405. Is the bank's refusal proper?",
+    "options": [
+      "Yes, because deposits may be disclosed only upon the depositor's written permission",
+      "Yes, because only the Court of Appeals may order disclosure of peso deposits",
+      "No, because garnishment of a deposit to satisfy a final judgment does not constitute the examination or inquiry prohibited by RA 1405",
+      "No, but only if the deposit is a foreign currency deposit"
+    ],
+    "answer": 2,
+    "explanation": "In China Banking Corp. v. Ortega, the Supreme Court held that the prohibition in RA 1405 against examination of or inquiry into bank deposits does not preclude the garnishment of deposits for the satisfaction of a judgment. The bank, as garnishee, may be required to disclose whether the judgment debtor has a deposit so that it can be applied to the judgment. (The rule differs for foreign currency deposits, which are exempt from garnishment under RA 6426.)",
+    "difficulty": "hard",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
+    "reference": "RA 1405; China Banking Corp. v. Ortega"
+  },
+  {
+    "id": "rfbt-351",
+    "category": "theory",
+    "question": "Under Section 8 of the Foreign Currency Deposit Act (RA 6426), as amended, foreign currency deposits may be examined or inquired into by any person, government official, bureau or office ONLY:",
+    "options": [
+      "Upon order of any Regional Trial Court in a civil case",
+      "Upon request of the Bureau of Internal Revenue for any tax audit",
+      "In cases of impeachment or bribery of public officials, as under RA 1405",
+      "Upon the written permission of the depositor (subject to the exceptions later provided by special laws such as the AMLA)"
+    ],
+    "answer": 3,
+    "explanation": "Section 8 of RA 6426 declares all foreign currency deposits absolutely confidential, and they may not be examined, inquired or looked into by any person, government official, bureau or office except upon the written permission of the depositor. The RA 1405 exceptions (impeachment, bribery, subject matter of litigation) do not apply. Later special laws, notably the AMLA (RA 9160, as amended), created additional exceptions.",
+    "difficulty": "easy",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
+    "reference": "RA 6426 Sec. 8"
+  },
+  {
+    "id": "rfbt-352",
+    "category": "problem",
+    "question": "A car dealer sold a vehicle on installment under these terms: cash price P500,000; down payment P100,000; registration and documentary fees paid to the government (not incident to the extension of credit) P10,000; and interest and service charges incident to the extension of credit P60,000. Under the Truth in Lending Act (RA 3765), what are the \"amount to be financed\" and the \"finance charge\"?",
+    "options": [
+      "Amount to be financed: P410,000; finance charge: P60,000",
+      "Amount to be financed: P400,000; finance charge: P70,000",
+      "Amount to be financed: P470,000; finance charge: P60,000",
+      "Amount to be financed: P500,000; finance charge: P70,000"
+    ],
+    "answer": 0,
+    "explanation": "Section 4 of RA 3765 requires disclosure of (1) the cash price, (2) the down payment, (3) the difference between them, (4) charges individually itemized which are paid or to be paid in connection with the transaction but which are not incident to the extension of credit, (5) the total amount to be financed, (6) the finance charge, and (7) the finance charge as a simple annual rate. Amount to be financed = (P500,000 - P100,000) + P10,000 = P410,000. The finance charge consists of charges incident to the extension of credit: P60,000.",
+    "difficulty": "medium",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
+    "reference": "RA 3765 Secs. 3 and 4"
+  },
+  {
+    "id": "rfbt-353",
+    "category": "problem",
+    "question": "Lender X extended a P200,000 loan payable in a single payment at the end of one year. It charged interest of P16,000 and a service fee of P4,000, both incident to the extension of credit. Under the Truth in Lending Act (RA 3765), what simple annual rate must be disclosed?",
+    "options": [
+      "8%",
+      "10%",
+      "2%",
+      "12%"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 4 of RA 3765, the creditor must disclose the percentage that the finance charge bears to the total amount to be financed, expressed as a simple annual rate on the outstanding unpaid balance. The finance charge includes interest, fees, service charges and other charges incident to the extension of credit: P16,000 + P4,000 = P20,000. P20,000 / P200,000 for one year = 10%. Disclosing only the 8% interest rate would understate the true cost of credit.",
+    "difficulty": "easy",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
+    "reference": "RA 3765 Secs. 3 and 4"
+  },
+  {
+    "id": "rfbt-354",
+    "category": "theory",
+    "question": "Under Section 6 of the Truth in Lending Act (RA 3765), which of the following statements is CORRECT?",
+    "options": [
+      "A credit contract without the required disclosure statement is void ab initio",
+      "The debtor's civil action for the penalty may be filed within five (5) years from the violation",
+      "A creditor's failure to make the required disclosure does not affect the validity or enforceability of the credit contract",
+      "Willful violation is punishable only by a fine not exceeding P2,000"
+    ],
+    "answer": 2,
+    "explanation": "Section 6 of RA 3765 provides that no punishment or penalty provided in the Act shall in any way affect the validity or enforceability of any contract or transaction. The civil action for the penalty (P100 or twice the finance charge, but not more than P2,000) must be brought within one (1) year from the date of the violation. Willful violators face a fine of P1,000 to P5,000, or imprisonment of 6 months to 1 year, or both.",
+    "difficulty": "medium",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
+    "reference": "RA 3765 Sec. 6"
+  },
+  {
+    "id": "rfbt-355",
+    "category": "theory",
+    "question": "What criminal penalty may be imposed on a person who WILLFULLY violates the Truth in Lending Act (RA 3765)?",
+    "options": [
+      "A fine equal to double the finance charge, but not more than P200,000",
+      "Imprisonment of 30 days to 1 year, or a fine not exceeding P200,000",
+      "Imprisonment of 6 years and 1 day to 12 years, with no option of a fine",
+      "A fine of not less than P1,000 nor more than P5,000, or imprisonment of not less than 6 months nor more than 1 year, or both"
+    ],
+    "answer": 3,
+    "explanation": "Section 6(b) of RA 3765 provides that any person who willfully violates any provision of the Act or any regulation issued under it shall be fined not less than P1,000 nor more than P5,000, or imprisoned for not less than 6 months nor more than 1 year, or both. This is separate from the civil liability to the debtor under Section 6(a). The \"30 days to 1 year / P200,000 cap\" penalty belongs to BP 22.",
+    "difficulty": "easy",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
+    "reference": "RA 3765 Sec. 6(b)"
+  },
+  {
+    "id": "rfbt-356",
+    "category": "problem",
+    "question": "On one day, a licensed casino records the following cash transactions: Player A buys chips with P4,800,000 in cash; Player B buys chips with P5,300,000 in cash. Neither transaction appears suspicious. Under the AMLA as amended by RA 10927, which transaction must be reported as a covered transaction?",
+    "options": [
+      "Only Player B's P5,300,000 transaction",
+      "Both transactions, because each exceeds P500,000",
+      "Only Player A's transaction, because casino cash transactions above P1,000,000 are covered",
+      "Neither, because casinos are not covered persons under the AMLA"
+    ],
+    "answer": 0,
+    "explanation": "RA 10927 made casinos (including internet and ship-based casinos) covered persons with respect to casino cash transactions related to their gaming operations. For casinos, a covered transaction is a single casino cash transaction involving an amount in excess of P5,000,000 or its equivalent in other currency. Player B's P5,300,000 exceeds the threshold; Player A's P4,800,000 does not (the general P500,000 threshold applies to banks and other financial institutions, not casino cash transactions).",
+    "difficulty": "medium",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)",
+    "reference": "RA 9160 Sec. 3 as amended by RA 10927"
+  },
+  {
+    "id": "rfbt-357",
+    "category": "problem",
+    "question": "For five consecutive banking days, a client with a declared monthly income of P40,000 deposits P490,000 in cash into his savings account each day, with no apparent business purpose. Under the AMLA, what is the bank's reporting obligation?",
+    "options": [
+      "The bank must file a covered transaction report for the total of P2,450,000, but no suspicious transaction report",
+      "No covered transaction report is required since no single banking day exceeds P500,000, but the bank must file a suspicious transaction report",
+      "The bank has no reporting obligation because each deposit is below the threshold",
+      "The bank must freeze the account immediately without a court order"
+    ],
+    "answer": 1,
+    "explanation": "Under RA 9160 as amended, a covered transaction is a cash transaction involving a total amount in excess of P500,000 within one banking day, so no day here triggers a CTR. However, a suspicious transaction is reportable regardless of amount, including where the amount involved is not commensurate with the client's business or financial capacity, there is no underlying legal or economic justification, or the transaction is structured to avoid being reported. Banks cannot freeze accounts on their own; freeze orders are issued by the Court of Appeals upon AMLC petition.",
+    "difficulty": "medium",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)",
+    "reference": "RA 9160 Sec. 3(b), 3(b-1), 9(c)"
+  },
+  {
+    "id": "rfbt-358",
+    "category": "problem",
+    "question": "Which of the following single cash transactions must be reported to the AMLC as a COVERED transaction?",
+    "options": [
+      "A bank client's cash deposit of P450,000",
+      "A casino patron's purchase of chips for P4,500,000 in cash",
+      "A jewelry dealer's sale of diamonds to a customer for P1,500,000 in cash",
+      "A real estate developer's receipt of P7,000,000 in cash from a condominium buyer"
+    ],
+    "answer": 2,
+    "explanation": "Thresholds under the AMLA as amended: banks and other financial institutions, cash transactions in excess of P500,000 within one banking day; dealers in precious metals and stones (jewelry dealers), cash transactions in excess of P1,000,000 (RA 10365); casinos, single casino cash transactions in excess of P5,000,000 (RA 10927); real estate developers and brokers, single cash transactions in excess of P7,500,000 (RA 11521). Only the P1,500,000 jewelry sale exceeds its applicable threshold.",
+    "difficulty": "hard",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)",
+    "reference": "RA 9160 Sec. 3 as amended by RA 10365, RA 10927 and RA 11521"
+  },
+  {
+    "id": "rfbt-359",
+    "category": "problem",
+    "question": "Xavier was convicted of money laundering under Section 4(a) of the AMLA for transacting P10,000,000 in proceeds of an unlawful activity, knowing their illicit origin. Under Section 14 of RA 9160, as amended by RA 10365, what is the range of the penalty?",
+    "options": [
+      "Imprisonment of 4 to 7 years and a fine of not less than P1,500,000 but not more than P10,000,000",
+      "Imprisonment of 7 to 14 years and a fine of not less than P10,000,000 but not more than P30,000,000",
+      "Imprisonment of 6 months to 4 years or a fine of P100,000 to P500,000",
+      "Imprisonment of 7 to 14 years and a fine of not less than P3,000,000 but not more than P20,000,000"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 14(a) of RA 9160 as amended by RA 10365, persons convicted under Section 4(a) to (d) suffer imprisonment of seven (7) to fourteen (14) years and a fine of not less than P3,000,000 but not more than twice the value of the monetary instrument or property involved. Twice P10,000,000 = P20,000,000. The 6-months-to-4-years penalty applies to failure to disclose or file a CTR/STR under the last paragraph of Section 4.",
+    "difficulty": "hard",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)",
+    "reference": "RA 9160 Sec. 14(a) as amended by RA 10365"
+  },
+  {
+    "id": "rfbt-360",
+    "category": "theory",
+    "question": "Which of the following is NOT an \"unlawful activity\" (predicate offense) under the AMLA, as amended?",
+    "options": [
+      "Simple slander",
+      "Kidnapping for ransom",
+      "Plunder under RA 7080",
+      "Violation of the Comprehensive Dangerous Drugs Act"
+    ],
+    "answer": 0,
+    "explanation": "Section 3(i) of RA 9160 as amended enumerates the predicate crimes, including kidnapping for ransom, violations of the Comprehensive Dangerous Drugs Act, graft and corruption, plunder, robbery and extortion, jueteng, piracy, qualified theft, swindling, smuggling, e-commerce violations, hijacking and terrorism, fraudulent securities practices, human trafficking, environmental crimes, tax evasion above P25,000,000 (RA 11521), and others. Simple slander is not among them.",
+    "difficulty": "easy",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)",
+    "reference": "RA 9160 Sec. 3(i) as amended"
+  },
+  {
+    "id": "rfbt-361",
+    "category": "theory",
+    "question": "RA 11521 (2021) expanded the list of covered persons under the AMLA to include which of the following?",
+    "options": [
+      "All sari-sari stores and market vendors",
+      "Real estate developers and brokers, and offshore gaming operators and their service providers",
+      "Lawyers and accountants in all professional engagements, including litigation",
+      "Barangay officials who issue barangay clearances"
+    ],
+    "answer": 1,
+    "explanation": "RA 11521 amended Section 3(a) of the AMLA to add as covered persons real estate developers and brokers (for single cash transactions in excess of P7,500,000) and offshore gaming operators, as well as their service providers, supervised, accredited or regulated by PAGCOR or any government agency. Lawyers and accountants are covered only when performing specified activities (e.g., managing client money), not when giving legal advice or acting as independent professionals in litigation.",
+    "difficulty": "easy",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)",
+    "reference": "RA 9160 Sec. 3(a) as amended by RA 11521"
+  },
+  {
+    "id": "rfbt-362",
+    "category": "theory",
+    "question": "Under Section 11 of the AMLA, as amended by RA 10167, how does the AMLC obtain authority to inquire into a particular bank deposit related to an unlawful activity (outside the cases where no court order is needed)?",
+    "options": [
+      "By a petition with notice and hearing before the Regional Trial Court where the bank is located",
+      "By a written request to the Monetary Board, which may grant it within 30 days",
+      "By an ex parte application with the Court of Appeals, which must act on the application within 24 hours from filing, upon a showing of probable cause",
+      "By securing the written consent of the depositor"
+    ],
+    "answer": 2,
+    "explanation": "RA 10167 amended Section 11 so that the AMLC may inquire into or examine any particular deposit or investment, including related accounts, upon order of a competent court based on an ex parte application, when it has been established that there is probable cause that the deposits are related to an unlawful activity or money laundering. The Court of Appeals shall act on the application within twenty-four (24) hours from filing. No notice to the account holder is required.",
+    "difficulty": "medium",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)",
+    "reference": "RA 9160 Sec. 11 as amended by RA 10167"
+  },
+  {
+    "id": "rfbt-363",
+    "category": "theory",
+    "question": "Which statement about civil forfeiture under the AMLA is CORRECT?",
+    "options": [
+      "It may be filed only after the account holder has been convicted of money laundering",
+      "It is filed directly with the Supreme Court and requires proof beyond reasonable doubt",
+      "It is an administrative proceeding decided by the BSP Monetary Board",
+      "It is filed by the AMLC through the Office of the Solicitor General in the Regional Trial Court, and may proceed independently of any criminal prosecution for money laundering"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 12 of RA 9160 as amended and the Rule of Procedure in Cases of Civil Forfeiture (A.M. No. 05-11-04-SC), when there is a determination that monetary instruments or property are related to an unlawful activity or money laundering, the AMLC, through the OSG, files a verified petition for civil forfeiture with the Regional Trial Court. It is an action in rem, independent of the criminal case, and is decided on preponderance of evidence.",
+    "difficulty": "medium",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)",
+    "reference": "RA 9160 Sec. 12; A.M. No. 05-11-04-SC"
+  },
+  {
+    "id": "rfbt-364",
+    "category": "theory",
+    "question": "Under Section 16 of the AMLA (Prohibition Against Political Harassment), which of the following is prohibited?",
+    "options": [
+      "Filing a money laundering case against, or freezing, attaching or forfeiting the assets of, a candidate for an electoral office to his prejudice during an election period",
+      "Filing a money laundering case against any incumbent public official at any time",
+      "Reporting covered transactions of politically exposed persons to the AMLC",
+      "Conducting customer due diligence on candidates for public office"
+    ],
+    "answer": 0,
+    "explanation": "Section 16 of RA 9160 provides that the Act shall not be used for political persecution or harassment, or as an instrument to hamper competition in trade and commerce, and that no case for money laundering may be filed against, and no assets shall be frozen, attached or forfeited to the prejudice of, a candidate for an electoral office during an election period. Reporting and due diligence obligations on politically exposed persons continue to apply.",
+    "difficulty": "medium",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)",
+    "reference": "RA 9160 Sec. 16"
+  },
+  {
+    "id": "rfbt-365",
+    "category": "theory",
+    "question": "Who compose the Anti-Money Laundering Council (AMLC) under Section 7 of RA 9160?",
+    "options": [
+      "The Secretary of Justice as Chairperson, with the Ombudsman and the Solicitor General as members",
+      "The Governor of the Bangko Sentral ng Pilipinas as Chairperson, with the Commissioner of the Insurance Commission and the Chairperson of the Securities and Exchange Commission as members",
+      "The Secretary of Finance as Chairperson, with the BIR Commissioner and the Customs Commissioner as members",
+      "The Chief Justice as Chairperson, with two Associate Justices of the Court of Appeals as members"
+    ],
+    "answer": 1,
+    "explanation": "Section 7 of RA 9160 created the AMLC, composed of the Governor of the BSP as chairman, and the Commissioner of the Insurance Commission and the Chairman of the SEC as members. The AMLC acts unanimously in the discharge of its functions and is assisted by a Secretariat.",
+    "difficulty": "easy",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)",
+    "reference": "RA 9160 Sec. 7"
+  },
+  {
+    "id": "rfbt-366",
+    "category": "theory",
+    "question": "Under Section 9(a) of the AMLA on customer identification, which of the following accounts is ALLOWED, provided the true identity of the customer is established?",
+    "options": [
+      "Anonymous accounts",
+      "Accounts under fictitious names",
+      "Peso and foreign currency non-checking numbered accounts",
+      "Checking accounts identified only by a number, with the customer's identity unknown to the bank"
+    ],
+    "answer": 2,
+    "explanation": "Section 9(a) of RA 9160 requires covered persons to establish and record the true identity of their clients based on official documents. Anonymous accounts, accounts under fictitious names, and all other similar accounts are absolutely prohibited. Peso and foreign currency non-checking numbered accounts are allowed, provided the true identity of the customers is established in conformity with BSP requirements.",
+    "difficulty": "hard",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)",
+    "reference": "RA 9160 Sec. 9(a)"
+  },
+  {
+    "id": "rfbt-367",
+    "category": "theory",
+    "question": "Under the AMLA, as amended by RA 10365, an offense committed abroad may qualify as an \"unlawful activity\" if:",
+    "options": [
+      "It is punishable by death in the foreign country",
+      "The offender is a Filipino citizen, regardless of the nature of the offense",
+      "The foreign country has first convicted the offender of money laundering",
+      "It is a felony or offense of a nature similar to the enumerated unlawful activities and is punishable under the penal laws of the other country"
+    ],
+    "answer": 3,
+    "explanation": "RA 10365 added to Section 3(i) of RA 9160 \"felonies or offenses of a nature similar to the aforementioned unlawful activities that are punishable under the penal laws of other countries.\" This allows proceeds of foreign predicate crimes laundered through the Philippines to be reached, consistent with international AML standards.",
+    "difficulty": "medium",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)",
+    "reference": "RA 9160 Sec. 3(i) as amended by RA 10365"
+  },
+  {
+    "id": "rfbt-368",
+    "category": "theory",
+    "question": "Which of the following powers was granted to the AMLC by RA 11521?",
+    "options": [
+      "To implement targeted financial sanctions, including those relating to the proliferation of weapons of mass destruction and its financing",
+      "To issue freeze orders on its own authority in all money laundering cases for up to six months",
+      "To convict and imprison money launderers in administrative proceedings",
+      "To order the closure of banks that fail to file covered transaction reports"
+    ],
+    "answer": 0,
+    "explanation": "RA 11521 strengthened the AMLC by, among others, authorizing it to implement targeted financial sanctions (TFS), including those relating to the proliferation of weapons of mass destruction and its financing, and expanding its investigative powers. Freeze orders in money laundering cases are still issued by the Court of Appeals; criminal conviction is for the courts; bank closure is a Monetary Board power under the New Central Bank Act.",
+    "difficulty": "hard",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)",
+    "reference": "RA 11521"
+  },
+  {
+    "id": "rfbt-369",
+    "category": "theory",
+    "question": "In cases involving terrorism financing (RA 10168, in relation to the Anti-Terrorism Act, RA 11479), how may property or funds be frozen?",
+    "options": [
+      "Only the Supreme Court may freeze the property, after notice and hearing",
+      "The AMLC itself may issue an ex parte freeze order effective for up to 20 days, extendible by the Court of Appeals up to 6 months",
+      "The bank may freeze the account on its own for one year",
+      "The Regional Trial Court may freeze the property only after the owner's conviction"
+    ],
+    "answer": 1,
+    "explanation": "Unlike ordinary money laundering cases (where the Court of Appeals issues the freeze order), in terrorism financing cases RA 10168 and RA 11479 authorize the AMLC, on its own initiative or at the request of the Anti-Terrorism Council, to issue an ex parte order to freeze without delay property or funds related to terrorism financing. The freeze order is effective for not more than 20 days, extendible by the Court of Appeals for a period not exceeding six months.",
+    "difficulty": "medium",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)",
+    "reference": "RA 10168 Sec. 11; RA 11479 Sec. 36"
+  },
+  {
+    "id": "rfbt-370",
+    "category": "theory",
+    "question": "What are the three basic preventive obligations imposed by the AMLA on covered persons?",
+    "options": [
+      "Tax withholding, payroll reporting, and inventory counting",
+      "Capital build-up, dividend declaration, and loan-loss provisioning",
+      "Customer identification (know-your-customer), record keeping, and reporting of covered and suspicious transactions",
+      "Deposit insurance assessment, interest disclosure, and dormant-account escheat"
+    ],
+    "answer": 2,
+    "explanation": "Section 9 of RA 9160 imposes on covered persons the duties of (a) customer identification and due diligence, (b) record keeping for at least five years, and (c) reporting covered and suspicious transactions to the AMLC, while keeping such reports confidential (no tipping off).",
+    "difficulty": "easy",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)",
+    "reference": "RA 9160 Sec. 9"
+  },
+  {
+    "id": "rfbt-371",
+    "category": "theory",
+    "question": "Which of the following is NOT a covered person under the AMLA, as amended?",
+    "options": [
+      "A pawnshop supervised by the BSP",
+      "An insurance company supervised by the Insurance Commission",
+      "A securities dealer supervised by the SEC",
+      "A manufacturer that sells its goods on credit to distributors"
+    ],
+    "answer": 3,
+    "explanation": "Covered persons under Section 3(a) of RA 9160, as amended, include banks, quasi-banks, pawnshops, money changers, remittance and transfer companies and other entities supervised by the BSP; insurance companies, pre-need companies and similar entities supervised by the Insurance Commission; securities dealers, brokers and other entities supervised by the SEC; and designated non-financial businesses (jewelry dealers, company service providers, casinos, real estate developers and brokers, and certain professionals). An ordinary manufacturer is not a covered person.",
+    "difficulty": "easy",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)",
+    "reference": "RA 9160 Sec. 3(a) as amended"
+  },
+  {
+    "id": "rfbt-372",
+    "category": "theory",
+    "question": "Under the IP Code (RA 8293), how long does a trademark registration remain in force, and what must the registrant file to keep it from being removed from the Register?",
+    "options": [
+      "Ten (10) years, renewable for periods of ten (10) years; the registrant must file a declaration of actual use within one (1) year from the fifth anniversary of the registration",
+      "Twenty (20) years from filing, non-renewable; no declaration of use is required after registration",
+      "Five (5) years, renewable twice; a declaration of use must be filed every year",
+      "For the life of the owner plus fifty (50) years; no declaration of use is required"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 145 of RA 8293, a certificate of registration remains in force for ten (10) years, renewable for periods of ten (10) years (Section 146). The registrant must file a declaration of actual use and evidence thereof within one (1) year from the fifth anniversary of the registration; otherwise the mark shall be removed from the Register. This is separate from the declaration of actual use due within three (3) years from the filing date of the application (Section 124.2).",
+    "difficulty": "medium",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)",
+    "reference": "RA 8293 Secs. 124.2, 145, 146"
+  },
+  {
+    "id": "rfbt-373",
+    "category": "problem",
+    "question": "Novelist Lito, the sole author of a novel, died on August 15, 2000. Under the IP Code (RA 8293), until when are the economic rights in the novel protected?",
+    "options": [
+      "Until August 15, 2050",
+      "Until December 31, 2050",
+      "Until December 31, 2020",
+      "Until August 15, 2070"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 213.1 of RA 8293, copyright in a literary work subsists during the life of the author and for fifty (50) years after his death. Under Section 214, the term is computed from the first day of January of the year following the death of the author. Counting 50 years from January 1, 2001, protection ends on December 31, 2050.",
+    "difficulty": "medium",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)",
+    "reference": "RA 8293 Secs. 213.1, 214"
+  },
+  {
+    "id": "rfbt-374",
+    "category": "problem",
+    "question": "Under the IP Code (RA 8293), what is the MAXIMUM total period of protection for (1) a registered industrial design and (2) a registered utility model?",
+    "options": [
+      "(1) 10 years, renewable indefinitely; (2) 20 years, non-renewable",
+      "(1) 5 years, non-renewable; (2) 10 years, renewable once",
+      "(1) 15 years (5 years, renewable for two consecutive 5-year periods); (2) 7 years, without renewal",
+      "(1) 20 years; (2) 15 years"
+    ],
+    "answer": 2,
+    "explanation": "Section 118 of RA 8293 provides that the registration of an industrial design is for five (5) years from the filing date, renewable for not more than two (2) consecutive periods of five (5) years each, for a maximum of 5 + 5 + 5 = 15 years. Under Section 109.3, a utility model registration expires seven (7) years after the filing date, without any possibility of renewal. Invention patents last 20 years from filing.",
+    "difficulty": "medium",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)",
+    "reference": "RA 8293 Secs. 109.3, 118"
+  },
+  {
+    "id": "rfbt-375",
+    "category": "theory",
+    "question": "Under Section 185 of the IP Code (RA 8293), which of the following is NOT one of the factors considered in determining whether the use of a copyrighted work is \"fair use\"?",
+    "options": [
+      "The purpose and character of the use, including whether it is commercial or for non-profit educational purposes",
+      "The amount and substantiality of the portion used in relation to the work as a whole",
+      "The effect of the use upon the potential market for or value of the copyrighted work",
+      "Whether the user is a Filipino citizen"
+    ],
+    "answer": 3,
+    "explanation": "Section 185.1 of RA 8293 lists four factors for fair use: (a) the purpose and character of the use, including whether such use is of a commercial nature or for non-profit educational purposes; (b) the nature of the copyrighted work; (c) the amount and substantiality of the portion used in relation to the work as a whole; and (d) the effect of the use upon the potential market for or value of the work. The user's citizenship is irrelevant.",
+    "difficulty": "easy",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)",
+    "reference": "RA 8293 Sec. 185"
+  },
+  {
+    "id": "rfbt-376",
+    "category": "theory",
+    "question": "How does trademark INFRINGEMENT (Sec. 155) differ from UNFAIR COMPETITION (Sec. 168) under the IP Code (RA 8293)?",
+    "options": [
+      "Infringement requires a registered mark and does not require fraudulent intent, while unfair competition does not require registration but requires fraudulent intent to pass off one's goods as those of another",
+      "Both require prior registration of the mark with the IPOPHL",
+      "Infringement requires fraudulent intent, while unfair competition is a strict-liability offense",
+      "Unfair competition applies only to patents, while infringement applies only to trademarks"
+    ],
+    "answer": 0,
+    "explanation": "Trademark infringement under Section 155 of RA 8293 is the unauthorized use of a registered mark (or colorable imitation) likely to cause confusion; registration is a prerequisite and fraudulent intent is not essential. Unfair competition under Section 168 is the passing off of one's goods or business as those of another who has acquired goodwill, whether or not the mark is registered; fraudulent intent is essential. Jurisprudence consistently draws these distinctions.",
+    "difficulty": "hard",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)",
+    "reference": "RA 8293 Secs. 155, 168"
+  },
+  {
+    "id": "rfbt-377",
+    "category": "problem",
+    "question": "Inventor Mara published a full description of her invention in a scientific journal on March 1, 2025, and filed her patent application with the IPOPHL on January 10, 2026. Does her own prior publication destroy the novelty of her invention under the IP Code (RA 8293)?",
+    "options": [
+      "Yes, because any publication before the filing date destroys novelty",
+      "No, because a disclosure by the inventor within twelve (12) months preceding the filing date does not prejudice the application",
+      "No, because novelty is determined only by publications made in the Philippines by third persons",
+      "Yes, because the grace period is only six (6) months"
+    ],
+    "answer": 1,
+    "explanation": "Section 25.1 of RA 8293 provides that the disclosure of information contained in the application during the twelve (12) months preceding the filing date or priority date shall not prejudice the applicant on the ground of lack of novelty if the disclosure was made by the inventor (among others). March 1, 2025 to January 10, 2026 is about 10 months, within the 12-month grace period. Patentability still requires novelty, inventive step and industrial applicability (Section 21).",
+    "difficulty": "medium",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)",
+    "reference": "RA 8293 Secs. 21, 25"
+  },
+  {
+    "id": "rfbt-378",
+    "category": "theory",
+    "question": "Bistro Corp. commissioned and paid freelance artist Jun to create a logo. Their contract is silent on copyright. Under Section 178.4 of the IP Code (RA 8293), who owns the work and the copyright?",
+    "options": [
+      "Bistro Corp. owns both the work and the copyright because it paid for it",
+      "Jun owns both the work and the copyright, and Bistro Corp. acquires nothing",
+      "Bistro Corp. owns the work (the logo itself), but the copyright remains with Jun, absent a written stipulation to the contrary",
+      "The work and the copyright are co-owned equally by Bistro Corp. and Jun"
+    ],
+    "answer": 2,
+    "explanation": "Section 178.4 of RA 8293 provides that in the case of a work commissioned by a person other than an employer of the author, who pays for it and the work is made in pursuance of the commission, the person who commissioned the work shall have ownership of the work, but the copyright thereto shall remain with the creator, unless there is a written stipulation to the contrary. By contrast, a work created by an employee as part of regular duties belongs to the employer (Section 178.3).",
+    "difficulty": "hard",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)",
+    "reference": "RA 8293 Sec. 178.4"
+  },
+  {
+    "id": "rfbt-379",
+    "category": "theory",
+    "question": "A bank collects and verifies a new client's personal information because the AMLA requires customer identification. Under Section 12 of the Data Privacy Act (RA 10173), on what lawful criterion is this processing based, even without the client's consent?",
+    "options": [
+      "Processing necessary to protect the vital interests of the data subject, including life and health",
+      "Processing for journalistic or artistic purposes",
+      "Processing based on the bank's general right to manage its business",
+      "Processing necessary for compliance with a legal obligation to which the personal information controller is subject"
+    ],
+    "answer": 3,
+    "explanation": "Section 12 of RA 10173 permits processing of personal information if at least one condition exists: (a) consent; (b) processing necessary for a contract with the data subject; (c) compliance with a legal obligation of the controller; (d) protection of vital interests of the data subject; (e) response to a national emergency or public order; or (f) legitimate interests of the controller or third party, unless overridden by the data subject's fundamental rights. KYC required by the AMLA is processing to comply with a legal obligation.",
+    "difficulty": "medium",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)",
+    "reference": "RA 10173 Sec. 12"
+  },
+  {
+    "id": "rfbt-380",
+    "category": "theory",
+    "question": "Under Section 25 of the Data Privacy Act (RA 10173), what is the penalty for unauthorized processing of SENSITIVE personal information?",
+    "options": [
+      "Imprisonment of three (3) to six (6) years and a fine of not less than P500,000 but not more than P4,000,000",
+      "Imprisonment of one (1) to three (3) years and a fine of not less than P500,000 but not more than P2,000,000",
+      "Imprisonment of six (6) months to one (1) year or a fine not exceeding P200,000",
+      "A fine of P1,000 to P5,000 only"
+    ],
+    "answer": 0,
+    "explanation": "Section 25 of RA 10173 penalizes unauthorized processing of personal information with imprisonment of one (1) to three (3) years and a fine of P500,000 to P2,000,000, and unauthorized processing of sensitive personal information with imprisonment of three (3) to six (6) years and a fine of P500,000 to P4,000,000. The heavier penalty reflects the greater harm from misuse of sensitive data (e.g., health, government IDs).",
+    "difficulty": "hard",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)",
+    "reference": "RA 10173 Sec. 25"
+  },
+  {
+    "id": "rfbt-381",
+    "category": "theory",
+    "question": "Under Section 4 of the Data Privacy Act (RA 10173), which of the following is NOT covered by the Act (to the minimum extent necessary)?",
+    "options": [
+      "The home address and mobile number of a private-sector employee kept in an employer's HR file",
+      "Information about a government officer or employee that relates to his position or functions, such as his title, office address and salary range",
+      "The medical records of patients kept by a private hospital",
+      "The customer database of an online retailer"
+    ],
+    "answer": 1,
+    "explanation": "Section 4 of RA 10173 provides that the Act does not apply to, among others, information about any individual who is or was an officer or employee of a government institution that relates to his position or functions (title, business address and office telephone, classification, salary range, responsibilities), information about contractors performing services for the government, discretionary benefits of a financial nature, personal information processed for journalistic, artistic, literary or research purposes, and information necessary for public authorities' functions. Private employee, patient and customer data are covered.",
+    "difficulty": "medium",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)",
+    "reference": "RA 10173 Sec. 4"
+  },
+  {
+    "id": "rfbt-382",
+    "category": "theory",
+    "question": "Which government body administers and implements the Data Privacy Act of 2012 (RA 10173) and monitors compliance with international data protection standards?",
+    "options": [
+      "The Department of Information and Communications Technology's Cybercrime Investigation and Coordinating Center",
+      "The National Telecommunications Commission",
+      "The National Privacy Commission (NPC)",
+      "The Intellectual Property Office of the Philippines"
+    ],
+    "answer": 2,
+    "explanation": "Section 7 of RA 10173 creates the National Privacy Commission, an independent body attached to the DICT, which is mandated to administer and implement the Act, monitor and ensure compliance with international standards for data protection, receive complaints, and impose sanctions such as compliance and enforcement orders.",
+    "difficulty": "easy",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)",
+    "reference": "RA 10173 Sec. 7"
+  },
+  {
+    "id": "rfbt-383",
+    "category": "theory",
+    "question": "The Internet Transactions Act of 2023 (RA 11967) created which office to oversee and regulate internet transactions involving goods and services?",
+    "options": [
+      "The Online Commerce Division of the Bangko Sentral ng Pilipinas",
+      "The Internet Transactions Commission under the Office of the President",
+      "The Digital Markets Office of the Philippine Competition Commission",
+      "The E-Commerce Bureau under the Department of Trade and Industry"
+    ],
+    "answer": 3,
+    "explanation": "RA 11967 created the E-Commerce Bureau under the DTI to, among others, develop policies on internet transactions, monitor online businesses, maintain an Online Business Database, and act on consumer complaints involving online transactions, in coordination with other agencies such as the BSP, SEC and NPC.",
+    "difficulty": "easy",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)",
+    "reference": "RA 11967"
+  },
+  {
+    "id": "rfbt-384",
+    "category": "theory",
+    "question": "Under Section 30 of the Electronic Commerce Act (RA 8792), a service provider that merely provides access to an electronic data message is generally NOT civilly or criminally liable for third-party material, PROVIDED that, among others:",
+    "options": [
+      "It has no actual knowledge that the material is unlawful (and is unaware of facts making this apparent), does not knowingly receive a financial benefit directly attributable to the unlawful activity, and does not itself commit infringement",
+      "It registers with the SEC as a service provider",
+      "It encrypts all electronic data messages passing through its system",
+      "It obtains the written consent of the National Privacy Commission"
+    ],
+    "answer": 0,
+    "explanation": "Section 30 of RA 8792 exempts a service provider that merely provides access from civil or criminal liability founded on the obligations of parties to an electronic data message or on the making, publication, dissemination or distribution of the material, provided that it (i) has no actual knowledge, or is not aware of facts from which it is apparent, that the material is unlawful; (ii) does not knowingly receive a financial benefit directly attributable to the unlawful activity; and (iii) does not directly commit any infringement or other unlawful act.",
+    "difficulty": "medium",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)",
+    "reference": "RA 8792 Sec. 30"
+  },
+  {
+    "id": "rfbt-385",
+    "category": "theory",
+    "question": "Under Article 67 of the Consumer Act of the Philippines (RA 7394), what is the duration of the IMPLIED warranty on new consumer products?",
+    "options": [
+      "Exactly six (6) months from delivery, without exception",
+      "Not less than sixty (60) days nor more than one (1) year following the sale",
+      "Not less than one (1) year nor more than five (5) years following the sale",
+      "Thirty (30) days from delivery, extendible by agreement"
+    ],
+    "answer": 1,
+    "explanation": "Article 67 of RA 7394 provides that every sale of consumer products is accompanied by implied warranties under the Civil Code, and that the duration of the implied warranty shall be not less than sixty (60) days nor more than one (1) year following the sale of new consumer products.",
+    "difficulty": "medium",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)",
+    "reference": "RA 7394 Art. 67"
+  },
+  {
+    "id": "rfbt-386",
+    "category": "theory",
+    "question": "Under the Consumer Act (RA 7394), a scheme in which participants pay for the right to recruit others and receive compensation primarily from the recruitment of new participants rather than from the sale of goods to consumers is:",
+    "options": [
+      "A lawful multi-level marketing arrangement, as long as it is registered with the DTI",
+      "A valid franchise agreement governed by the Civil Code",
+      "A prohibited chain distribution plan or pyramid sales scheme",
+      "A permissible sales promotion if a DTI permit is secured"
+    ],
+    "answer": 2,
+    "explanation": "Article 53 of RA 7394 prohibits chain distribution plans or pyramid sales schemes, in which participants receive compensation mainly for recruiting other participants rather than for sales of products to ultimate consumers. Such schemes are considered deceptive sales acts and practices.",
+    "difficulty": "easy",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)",
+    "reference": "RA 7394 Art. 53"
+  },
+  {
+    "id": "rfbt-387",
+    "category": "theory",
+    "question": "A consumer was injured by an exploding pressure cooker due to a manufacturing defect. Under Article 97 of the Consumer Act (RA 7394), which of the following is a valid defense of the manufacturer?",
+    "options": [
+      "That the manufacturer exercised the diligence of a good father of a family in manufacturing the product",
+      "That the consumer bought the product from a retailer, not directly from the manufacturer",
+      "That the product's warranty card was not returned to the manufacturer",
+      "That the consumer or a third party is solely at fault"
+    ],
+    "answer": 3,
+    "explanation": "Article 97 of RA 7394 makes the manufacturer, producer and importer liable for redress, independently of fault, for damages caused to consumers by defects in their products. Because liability is strict, diligence is no defense. The manufacturer is not liable only if it proves that (a) it did not place the product on the market; (b) although it placed the product on the market, the defect does not exist; or (c) the consumer or a third party is solely at fault.",
+    "difficulty": "medium",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)",
+    "reference": "RA 7394 Art. 97"
+  },
+  {
+    "id": "rfbt-388",
+    "category": "problem",
+    "question": "Dexter bought a brand-new car. Eight months after delivery, with the odometer at 21,000 km, a nonconformity in the engine appeared for the first time. May he invoke his rights under the Philippine Lemon Law (RA 10642)?",
+    "options": [
+      "No, because the Lemon Law rights period of 12 months or 20,000 km, whichever comes first, already ended when the car reached 20,000 km",
+      "Yes, because the 12-month period from delivery has not yet expired",
+      "Yes, because the Lemon Law has no mileage limit",
+      "No, because the Lemon Law covers only vehicles bought on installment"
+    ],
+    "answer": 0,
+    "explanation": "Section 4 of RA 10642 defines the Lemon Law rights period as twelve (12) months from the date of original delivery to the consumer, or the first twenty thousand (20,000) kilometers of operation after such delivery, whichever comes first. The 20,000-km limit was reached before the 12 months expired, so the rights period had lapsed when the nonconformity first appeared. Dexter may still pursue warranty rights under the Consumer Act and the Civil Code.",
+    "difficulty": "easy",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)",
+    "reference": "RA 10642 Sec. 4"
+  },
+  {
+    "id": "rfbt-389",
+    "category": "theory",
+    "question": "Under Section 29 of the Philippine Competition Act (RA 10667), what are the statutory base administrative fines for entering into prohibited anti-competitive agreements or abusing a dominant position (before the PCC's periodic adjustment)?",
+    "options": [
+      "First offense: up to P5,000,000; second offense: up to P10,000,000",
+      "First offense: up to P100,000,000; second offense: not less than P100,000,000 but not more than P250,000,000",
+      "A fine equal to double the value of the transaction, without limit",
+      "First offense: P50,000,000 to P250,000,000, with mandatory imprisonment"
+    ],
+    "answer": 1,
+    "explanation": "Section 29 of RA 10667 sets administrative fines of up to P100 million for a first offense and P100 million to P250 million for a second offense, which the PCC adjusts under the law to account for inflation (currently, as adjusted by the PCC). Separately, Section 30 imposes criminal penalties for per se cartel agreements under Section 14(a) and (b): imprisonment of 2 to 7 years and a fine of P50 million to P250 million.",
+    "difficulty": "hard",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)",
+    "reference": "RA 10667 Secs. 29, 30"
+  },
+  {
+    "id": "rfbt-390",
+    "category": "problem",
+    "question": "In the relevant market for industrial adhesives, Firm A holds a 52% market share, Firm B 30%, and Firm C 18%. Under the Philippine Competition Act (RA 10667), which statement is CORRECT?",
+    "options": [
+      "Firm A automatically violates the Act because its market share exceeds 50%",
+      "No firm is presumed dominant because the threshold is 75%",
+      "Firm A is rebuttably presumed to have a dominant position, but it violates the Act only if it abuses that dominant position",
+      "Firms A and B are jointly presumed dominant and must divest their excess shares"
+    ],
+    "answer": 2,
+    "explanation": "Section 27 of RA 10667 provides a rebuttable presumption of market dominant position if an entity's market share in the relevant market is at least fifty percent (50%), unless a new threshold is set by the PCC. Holding a dominant position is not itself unlawful; what Section 27 prohibits is the abuse of that position (e.g., predatory pricing, imposing barriers to entry, unjustified price discrimination) to substantially prevent, restrict or lessen competition.",
+    "difficulty": "medium",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)",
+    "reference": "RA 10667 Sec. 27"
+  },
+  {
+    "id": "rfbt-391",
+    "category": "theory",
+    "question": "Under Section 35 of the Philippine Competition Act (RA 10667), what does the Leniency Program offer?",
+    "options": [
+      "Automatic approval of a merger that was not notified to the PCC",
+      "Exemption from all taxes for firms with a market share below 50%",
+      "Permission for competitors to fix prices during a declared state of calamity",
+      "Immunity from suit or a reduction of fines to a party that voluntarily reports and cooperates in the investigation of a cartel or anti-competitive agreement, subject to statutory conditions"
+    ],
+    "answer": 3,
+    "explanation": "Section 35 of RA 10667 directs the PCC to adopt a Leniency Program under which immunity from suit or a reduction of any fine is granted to participants in anti-competitive agreements under Section 14(a) and (b) who voluntarily disclose information regarding the agreement and cooperate fully, subject to conditions (e.g., the PCC has not yet received information from another source, the applicant was not the instigator, and it terminates its participation).",
+    "difficulty": "medium",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)",
+    "reference": "RA 10667 Sec. 35"
+  },
+  {
+    "id": "rfbt-392",
+    "category": "theory",
+    "question": "Under Section 17 of the Philippine Competition Act (RA 10667), what is the maximum total period for the PCC's review of a notified merger or acquisition, and what happens if the PCC fails to act within it?",
+    "options": [
+      "Ninety (90) days from initial notification (an initial 30-day review plus up to 60 more days if further information is required); if the PCC does not act within that period, the transaction is deemed approved",
+      "One (1) year; if the PCC fails to act, the transaction is deemed disapproved",
+      "Fifteen (15) days; the parties may then consummate only with Office of the President approval",
+      "There is no maximum period; the parties must wait for an express PCC decision"
+    ],
+    "answer": 0,
+    "explanation": "Section 17 of RA 10667 gives the PCC 30 days from notification to decide whether further review is needed; if more information is requested, an additional 60-day period applies, but in no case shall the total review period exceed ninety (90) days from initial notification. If the PCC fails to act within that period, the agreement is deemed approved and the parties may consummate it. Parties may not consummate during the review period.",
+    "difficulty": "hard",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)",
+    "reference": "RA 10667 Sec. 17"
+  },
+  {
+    "id": "rfbt-393",
+    "category": "theory",
+    "question": "Which agency was created by the Ease of Doing Business and Efficient Government Service Delivery Act (RA 11032) to implement and oversee national policy on anti-red tape and ease of doing business, and to which office is it attached?",
+    "options": [
+      "The Civil Service Commission, attached to the Department of Budget and Management",
+      "The Anti-Red Tape Authority (ARTA), attached to the Office of the President",
+      "The Office of the Ombudsman, attached to the Department of Justice",
+      "The Government Procurement Policy Board, attached to the Department of Trade and Industry"
+    ],
+    "answer": 1,
+    "explanation": "Section 17 of RA 11032 created the Anti-Red Tape Authority (ARTA), attached to the Office of the President, to implement and oversee a national policy on anti-red tape and ease of doing business, monitor compliance by agencies, and initiate investigations of violations. The Civil Service Commission retains its role on administrative cases involving government employees under the Act.",
+    "difficulty": "easy",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
+    "reference": "RA 11032 Sec. 17"
+  },
+  {
+    "id": "rfbt-394",
+    "category": "theory",
+    "question": "Under Section 6 of RA 11032, every government agency must set up a Citizen's Charter. Which of the following is NOT required to be stated in the Citizen's Charter?",
+    "options": [
+      "A comprehensive and uniform checklist of requirements for each type of application or request",
+      "The maximum time to complete the process and the person or office responsible for each step",
+      "The names of private fixers authorized to assist applicants",
+      "The amount of fees, if necessary, and the procedure for filing complaints"
+    ],
+    "answer": 2,
+    "explanation": "Section 6 of RA 11032 requires agencies to set up their most current Citizen's Charter in the form of information billboards, which must include, among others: a checklist of requirements; the procedure to obtain the service; the person or office responsible for each step; the maximum time to conclude the process; documents to be presented; fees; and the procedure for filing complaints. Fixers are prohibited, and fixing is a punishable offense under the Act.",
+    "difficulty": "easy",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
+    "reference": "RA 11032 Sec. 6"
+  },
+  {
+    "id": "rfbt-395",
+    "category": "problem",
+    "question": "A government agency's Citizen's Charter classifies a business license application as \"highly technical.\" Under Section 9 of RA 11032, what is the longest total processing period the agency may lawfully take, and what must it do to use it?",
+    "options": [
+      "Twenty (20) working days, with no possibility of extension",
+      "Sixty (60) working days, after two extensions of 20 days each, without need of notice",
+      "Thirty (30) calendar days, extendible as often as needed upon approval of the agency head",
+      "Forty (40) working days: the 20-working-day period may be extended only once for the same number of days, with prior written notice to the applicant stating the reasons, before the original period lapses"
+    ],
+    "answer": 3,
+    "explanation": "Section 9(b) of RA 11032 sets maximum processing times of 3 working days (simple), 7 working days (complex) and 20 working days (highly technical). The maximum period may be extended only once for the same number of days, which shall be indicated in the Citizen's Charter, and the agency must notify the applicant in writing of the reason for and the final date of release before the prescribed time lapses. Hence 20 + 20 = 40 working days at most.",
+    "difficulty": "medium",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
+    "reference": "RA 11032 Sec. 9(b)"
+  },
+  {
+    "id": "rfbt-396",
+    "category": "problem",
+    "question": "A government employee was found administratively liable for failing to act on an application within the prescribed period under RA 11032. It was his FIRST offense, and fixing was not involved. A year later, he committed the same violation again. Under Section 21 of RA 11032, what penalties apply to the first and second offenses, respectively?",
+    "options": [
+      "First: six (6) months suspension; Second: dismissal, perpetual disqualification from public office, forfeiture of retirement benefits, and imprisonment of 1 to 6 years with a fine of P500,000 to P2,000,000",
+      "First: reprimand; Second: three (3) months suspension",
+      "First: dismissal from service; Second: imprisonment of 6 to 12 years",
+      "First: fine of P10,000; Second: fine of P50,000, without administrative liability"
+    ],
+    "answer": 0,
+    "explanation": "Section 21 of RA 11032 provides: (a) First offense: administrative liability with six (6) months suspension (except for fixing or collusion with fixers, which is penalized as under the second offense); (b) Second offense: administrative and criminal liability of dismissal from the service, perpetual disqualification from holding public office, forfeiture of retirement benefits, and imprisonment of one (1) to six (6) years with a fine of not less than P500,000 but not more than P2,000,000.",
+    "difficulty": "hard",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
+    "reference": "RA 11032 Sec. 21"
+  },
+  {
+    "id": "rfbt-397",
+    "category": "theory",
+    "question": "Under RA 11032, which online facility serves as a central system to receive business-related applications and permits (e.g., business name registration, SEC registration, LGU permits) so that applicants need not visit multiple agencies?",
+    "options": [
+      "The PhilGEPS eMarketplace, managed by the Procurement Service-DBM",
+      "The Central Business Portal (CBP), established and managed by the DICT",
+      "The eFPS system of the Bureau of Internal Revenue",
+      "The Online Business Database of the DTI E-Commerce Bureau"
+    ],
+    "answer": 1,
+    "explanation": "RA 11032 mandates the DICT to establish, operate and maintain a Central Business Portal (CBP) that serves as a central system to receive applications and capture application data for business-related transactions, linking agencies involved in business registration and permits. It works with the Philippine Business Databank to let agencies verify business information without requiring repeated submission of documents.",
+    "difficulty": "medium",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
+    "reference": "RA 11032"
+  },
+  {
+    "id": "rfbt-398",
+    "category": "problem",
+    "question": "A procuring entity conducted competitive bidding for a project with an Approved Budget for the Contract (ABC) of P10,000,000, using the lowest calculated responsive bid as the award criterion. The bids were: Bidder A, P9,200,000 (failed post-qualification); Bidder B, P9,500,000 (passed post-qualification); Bidder C, P10,400,000. Under the New Government Procurement Act (RA 12009), to whom should the contract be awarded?",
+    "options": [
+      "Bidder A, because it submitted the lowest bid",
+      "Bidder C, because the procuring entity may exceed the ABC by up to 10%",
+      "Bidder B, because Bidder A failed post-qualification and Bidder C's bid exceeds the ABC, which is the ceiling for acceptable bids",
+      "No one; a failure of bidding must be declared whenever the lowest bidder fails post-qualification"
+    ],
+    "answer": 2,
+    "explanation": "Under RA 12009, the ABC is the upper limit or ceiling for acceptable bids, so bids exceeding it (Bidder C) are rejected. When the bidder with the lowest calculated bid fails post-qualification, the BAC proceeds to post-qualify the bidder with the next lowest calculated bid, and so on. Bidder B is the next lowest and passed post-qualification, so its bid is the lowest calculated responsive bid and is recommended for award.",
+    "difficulty": "medium",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
+    "reference": "RA 12009 (competitive bidding; ABC as ceiling)"
+  },
+  {
+    "id": "rfbt-399",
+    "category": "theory",
+    "question": "Which of the following is a transparency measure introduced by the New Government Procurement Act (RA 12009)?",
+    "options": [
+      "Abolishing the use of the Philippine Government Electronic Procurement System (PhilGEPS)",
+      "Prohibiting observers from attending Bids and Awards Committee proceedings",
+      "Allowing procuring entities to keep bid results confidential indefinitely",
+      "Requiring prospective bidders to disclose their beneficial ownership information"
+    ],
+    "answer": 3,
+    "explanation": "RA 12009 strengthened transparency in public procurement through measures such as the mandatory disclosure of beneficial ownership information of bidders, the publication of procurement information through PhilGEPS (which remains the single portal for government procurement), and the participation of observers in procurement proceedings. These aim to expose conflicts of interest and prevent dummy or related bidders.",
+    "difficulty": "medium",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
+    "reference": "RA 12009"
+  },
+  {
+    "id": "rfbt-400",
+    "category": "theory",
+    "question": "Under the New Government Procurement Act (RA 12009), what is the role of the PhilGEPS eMarketplace?",
+    "options": [
+      "It is an online platform within PhilGEPS through which procuring entities may directly purchase common-use supplies and other goods and services from the Procurement Service and registered suppliers",
+      "It is the court where losing bidders file protests against award decisions",
+      "It is a private auction site where government agencies sell surplus property to the public",
+      "It replaces competitive bidding as the default mode for all infrastructure projects"
+    ],
+    "answer": 0,
+    "explanation": "RA 12009 retains PhilGEPS as the single portal and official source of information on government procurement and expands the PhilGEPS eMarketplace, through which procuring entities may procure common-use supplies, equipment and other goods and services online, including through the Procurement Service of the DBM, to streamline purchases. Competitive bidding remains the default mode of procurement.",
+    "difficulty": "easy",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
+    "reference": "RA 12009"
+  },
+  {
+    "id": "rfbt-401",
+    "category": "problem",
+    "question": "Rosa, earning a monthly salary of P30,000, was validly terminated due to REDUNDANCY after 7 years and 7 months of service. Under Article 298 of the Labor Code (as renumbered), how much is her minimum separation pay?",
+    "options": [
+      "P210,000",
+      "P240,000",
+      "P120,000",
+      "P30,000"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 298 (formerly Art. 283) of the Labor Code, an employee terminated due to redundancy or installation of labor-saving devices is entitled to separation pay equivalent to at least one (1) month pay or at least one (1) month pay for every year of service, whichever is higher. A fraction of at least six (6) months is considered one whole year, so 7 years and 7 months = 8 years. P30,000 x 8 = P240,000.",
+    "difficulty": "medium",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)",
+    "reference": "Labor Code Art. 298 (formerly Art. 283)"
+  },
+  {
+    "id": "rfbt-402",
+    "category": "problem",
+    "question": "Mario, earning a monthly salary of P20,000, was validly terminated due to RETRENCHMENT to prevent losses after 5 years and 4 months of service. Under Article 298 of the Labor Code (as renumbered), how much is his minimum separation pay?",
+    "options": [
+      "P60,000",
+      "P100,000",
+      "P50,000",
+      "P20,000"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 298 of the Labor Code, for retrenchment to prevent losses (and closure not due to serious business losses), separation pay is one (1) month pay or at least one-half (1/2) month pay for every year of service, whichever is higher, with a fraction of at least six (6) months counted as one whole year. The 4-month fraction is disregarded, so years of service = 5. One-half month pay x 5 = P10,000 x 5 = P50,000, which is higher than one month pay (P20,000).",
+    "difficulty": "medium",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)",
+    "reference": "Labor Code Art. 298 (formerly Art. 283)"
+  },
+  {
+    "id": "rfbt-403",
+    "category": "problem",
+    "question": "Lorna, aged 60, retired after 20 years of service with a private employer that has no retirement plan and employs more than 10 workers. Her daily rate is P1,000. Under Article 302 of the Labor Code (as amended by RA 7641), how much is her minimum retirement pay?",
+    "options": [
+      "P300,000",
+      "P600,000",
+      "P400,000",
+      "P450,000"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 302 (formerly Art. 287) of the Labor Code, as amended by RA 7641, an employee aged 60 to 65 who has served at least five (5) years is entitled to retirement pay of at least one-half (1/2) month salary for every year of service. \"One-half month salary\" means 15 days plus 1/12 of the 13th month pay (2.5 days) plus the cash equivalent of not more than 5 days of service incentive leave, or 22.5 days. P1,000 x 22.5 days x 20 years = P450,000. (Using 15 days only would give P300,000.)",
+    "difficulty": "hard",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)",
+    "reference": "Labor Code Art. 302 (formerly Art. 287); RA 7641"
+  },
+  {
+    "id": "rfbt-404",
+    "category": "problem",
+    "question": "Joel, a rank-and-file employee with a daily rate of P700, worked his regular 8 hours on a REGULAR holiday (e.g., Independence Day). The day was not his rest day. How much is his pay for that day?",
+    "options": [
+      "P1,400",
+      "P700",
+      "P910",
+      "P1,050"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 94 of the Labor Code and its implementing rules, an employee who works on a regular holiday is entitled to 200% of his regular daily wage for the first 8 hours: P700 x 200% = P1,400. If the day were a special non-working day, he would receive 130% (P910). If he did not work on the regular holiday, he would still receive 100% (P700).",
+    "difficulty": "easy",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)",
+    "reference": "Labor Code Art. 94"
+  },
+  {
+    "id": "rfbt-405",
+    "category": "theory",
+    "question": "Which of the following is NOT a just cause for termination by the employer under Article 297 of the Labor Code (as renumbered)?",
+    "options": [
+      "Serious misconduct or willful disobedience of lawful orders in connection with the employee's work",
+      "Redundancy of the employee's position",
+      "Gross and habitual neglect of duties",
+      "Fraud or willful breach of the trust reposed by the employer"
+    ],
+    "answer": 1,
+    "explanation": "Article 297 (formerly Art. 282) lists the just causes, which are attributable to the employee's fault: serious misconduct or willful disobedience; gross and habitual neglect of duties; fraud or willful breach of trust; commission of a crime against the employer, his family or representative; and analogous causes. Redundancy is an AUTHORIZED cause under Article 298, which entitles the employee to separation pay.",
+    "difficulty": "easy",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)",
+    "reference": "Labor Code Arts. 297, 298"
+  },
+  {
+    "id": "rfbt-406",
+    "category": "theory",
+    "question": "Under the Expanded Maternity Leave Law (RA 11210), as implemented by the SSS, how many days of paid maternity leave is a female SSS member entitled to for a live childbirth (regardless of mode of delivery), and what contribution requirement applies?",
+    "options": [
+      "60 days for normal delivery and 78 days for caesarean delivery; at least 36 monthly contributions",
+      "120 days; at least 120 monthly contributions",
+      "105 days (plus 15 more days if she is a solo parent); she must have paid at least three (3) monthly contributions in the 12-month period immediately before the semester of childbirth",
+      "45 days; no contribution requirement"
+    ],
+    "answer": 2,
+    "explanation": "RA 11210 grants 105 days of paid maternity leave for live childbirth, regardless of the mode of delivery, with an additional 15 days for solo parents, and 60 days for miscarriage or emergency termination of pregnancy. To qualify for the SSS maternity benefit, the member must have paid at least three (3) monthly contributions within the 12-month period immediately preceding the semester of her childbirth or miscarriage. The 60/78-day rule was the old law.",
+    "difficulty": "medium",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)",
+    "reference": "RA 11210; RA 11199"
+  },
+  {
+    "id": "rfbt-407",
+    "category": "theory",
+    "question": "Under the Social Security Act of 2018 (RA 11199), when is a member entitled to a MONTHLY retirement pension?",
+    "options": [
+      "Upon reaching age 55, regardless of the number of contributions paid",
+      "Upon reaching age 60, even if still employed, provided at least 36 monthly contributions were paid",
+      "Only upon reaching age 70 with at least 240 monthly contributions",
+      "Upon reaching age 60 and being separated from employment (or ceasing self-employment), or upon reaching age 65, provided the member has paid at least 120 monthly contributions before the semester of retirement"
+    ],
+    "answer": 3,
+    "explanation": "Under RA 11199, a member who has paid at least 120 monthly contributions prior to the semester of retirement, and who (a) has reached age 60 and is already separated from employment or has ceased to be self-employed, or (b) has reached age 65, is entitled to a monthly pension for as long as he lives. A member who does not have 120 monthly contributions receives a lump sum benefit instead (and may continue paying to qualify for a pension).",
+    "difficulty": "medium",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)",
+    "reference": "RA 11199 (retirement benefits)"
+  },
+  {
+    "id": "rfbt-408",
+    "category": "problem",
+    "question": "An employer failed to remit P10,000 of SSS contributions on the due date and remitted them three (3) months late. Under Section 22(a) of the Social Security Act of 2018 (RA 11199), how much is the penalty for late remittance?",
+    "options": [
+      "P600, at 2% per month from the date the contributions fell due until paid",
+      "P900, at 3% per month",
+      "P300, at 1% per month",
+      "P1,500, at 5% per month"
+    ],
+    "answer": 0,
+    "explanation": "Section 22(a) of RA 11199 provides that an employer who fails to remit contributions on time shall pay, in addition to the unpaid contributions, a penalty of two percent (2%) per month from the date the contribution falls due until paid. RA 11199 lowered the former 3% monthly penalty. P10,000 x 2% x 3 months = P600.",
+    "difficulty": "hard",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)",
+    "reference": "RA 11199 Sec. 22(a)"
   }
 ]

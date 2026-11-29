@@ -4094,5 +4094,1141 @@
     "difficulty": "hard",
     "topic": "Separate Financial Statements (PAS 27)",
     "reference": "PAS 27.11; PAS 28.18"
+  },
+  {
+    "id": "afar-257",
+    "category": "problem",
+    "question": "Parent Co. owned 80% of Sub Co. On December 31, 2026, the consolidated financial statements carried Sub's identifiable net assets at P4,500,000, goodwill from the acquisition at P500,000, and non-controlling interest (NCI) at P1,000,000. On that date, Parent sold a 60% interest in Sub for P5,200,000 cash and lost control. The retained 20% interest (which gives Parent significant influence) had a fair value of P1,700,000. Sub has no amounts in other comprehensive income. What gain on loss of control should Parent recognize in consolidated profit or loss?",
+    "options": [
+      "P1,200,000",
+      "P1,900,000",
+      "P2,900,000",
+      "P2,200,000"
+    ],
+    "answer": 2,
+    "explanation": "On loss of control, the parent derecognizes the subsidiary's assets (including goodwill) and the NCI, and recognizes the consideration received and the retained interest at fair value; the difference is a gain or loss in profit or loss.\n\nConsideration received P5,200,000 + fair value of retained interest P1,700,000 + NCI derecognized P1,000,000 = P7,900,000\nLess: net assets P4,500,000 + goodwill P500,000 = P5,000,000\nGain = P2,900,000\n\nP1,200,000 ignores the fair value of the retained 20% interest. P1,900,000 fails to derecognize the NCI (adds back nothing for the NCI's share). P2,200,000 compares the sale price only with 60/80 of the parent's share of carrying amounts (P4,000,000 x 60/80 = P3,000,000), ignoring the remeasurement of the retained interest.",
+    "difficulty": "medium",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10.25, B97-B99"
+  },
+  {
+    "id": "afar-258",
+    "category": "problem",
+    "question": "Parent Co. owns 90% of Sub Co. NCI is measured at fair value, and Sub's identifiable net assets plus goodwill in the consolidated statements total P6,000,000. On July 1, 2026, Parent sold a 10% interest in Sub to outside investors for P750,000 cash, keeping 80% and control. How should the sale be reflected in the consolidated financial statements?",
+    "options": [
+      "No gain in profit or loss; NCI increases by P600,000 and equity attributable to owners of the parent increases by P150,000",
+      "Gain on sale of P150,000 in profit or loss; NCI increases by P600,000",
+      "No gain in profit or loss; NCI increases by P750,000",
+      "Gain on sale of P750,000 in profit or loss; NCI is unchanged"
+    ],
+    "answer": 0,
+    "explanation": "A decrease in a parent's ownership interest that does not result in loss of control is an equity transaction (transaction with owners in their capacity as owners). NCI is adjusted for the change in relative interests: 10% x P6,000,000 = P600,000. The difference between the consideration received (P750,000) and the NCI adjustment (P600,000), P150,000, is recognized directly in equity attributable to owners of the parent.\n\nRecording P150,000 as a gain in profit or loss is the treatment for loss of control, not for a sale that keeps control. Crediting NCI for the full P750,000 ignores that NCI is measured by its share of the subsidiary's carrying amounts. Recognizing the full P750,000 as a gain treats the proceeds as income and never adjusts NCI.",
+    "difficulty": "easy",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10.23, B96"
+  },
+  {
+    "id": "afar-259",
+    "category": "problem",
+    "question": "Parent Co. owns 75% of Sub Co. On January 1, 2026, Sub sold equipment with a carrying amount of P300,000 to Parent for P420,000. The equipment has a remaining useful life of 4 years with no residual value (straight-line). For 2026, Parent's separate net income from its own operations (excluding dividends from Sub) was P2,000,000, and Sub reported net income of P800,000, which includes the gain on the equipment sale. There are no fair value adjustments or goodwill impairment. What is the 2026 consolidated net income attributable to owners of the parent?",
+    "options": [
+      "P2,710,000",
+      "P2,600,000",
+      "P2,510,000",
+      "P2,532,500"
+    ],
+    "answer": 3,
+    "explanation": "The sale is UPSTREAM (subsidiary to parent), so the unrealized gain adjusts Sub's net income and is shared with NCI.\n\nUnrealized gain = P420,000 - P300,000 = P120,000; realized through depreciation in 2026 = P120,000 / 4 = P30,000.\nSub's adjusted net income = P800,000 - P120,000 + P30,000 = P710,000\nAttributable to parent = P2,000,000 + 75% x P710,000 = P2,532,500\n(NCI = 25% x P710,000 = P177,500.)\n\nP2,710,000 is total consolidated net income before deducting the NCI share. P2,600,000 adds 75% of Sub's reported income without eliminating the intragroup gain. P2,510,000 eliminates the full gain but forgets the P30,000 realized through 2026 depreciation (75% x P680,000).",
+    "difficulty": "hard",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10.B86(c), B94"
+  },
+  {
+    "id": "afar-260",
+    "category": "problem",
+    "question": "Parent Co. acquired 80% of Sub Co. on January 1, 2026 and measured NCI at FAIR VALUE. Sub is a separate cash-generating unit. For 2026, Sub reported net income of P600,000. Amortization of the fair value adjustment on Sub's equipment for 2026 is P50,000, and goodwill (all relating to Sub) was impaired by P100,000 at year-end. What is the NCI's share in 2026 consolidated net income?",
+    "options": [
+      "P110,000",
+      "P90,000",
+      "P120,000",
+      "P100,000"
+    ],
+    "answer": 1,
+    "explanation": "When NCI is measured at fair value, goodwill includes the NCI's portion, so a goodwill impairment loss is allocated between the parent and NCI on the same basis as profit or loss (80%/20%).\n\nNCI share = 20% x (P600,000 - P50,000 - P100,000) = 20% x P450,000 = P90,000\n\nP110,000 does not charge any impairment to NCI (correct only if NCI were measured at the proportionate share of net assets). P120,000 ignores both the amortization and the impairment. P100,000 charges the impairment but omits the fair value amortization.",
+    "difficulty": "medium",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10.B94; PAS 36 Appendix C (C6)"
+  },
+  {
+    "id": "afar-261",
+    "category": "problem",
+    "question": "For 2026, Parent Co. reported cost of goods sold of P3,000,000 and its 100%-owned subsidiary reported cost of goods sold of P1,800,000. During 2026, Parent sold merchandise to the subsidiary for P600,000 at a markup of 20% on COST. At December 31, 2026, one-fourth of these goods remained in the subsidiary's inventory. There were no intragroup goods in beginning inventory. What amount of cost of goods sold should be reported in the 2026 consolidated statement of profit or loss?",
+    "options": [
+      "P4,200,000",
+      "P4,175,000",
+      "P4,230,000",
+      "P4,225,000"
+    ],
+    "answer": 3,
+    "explanation": "Eliminate the intragroup sale from cost of goods sold, then add back the unrealized profit in ending inventory (because ending inventory is reduced to cost to the group, which increases cost of goods sold).\n\nUnrealized profit = P600,000 x 1/4 x 20/120 = P25,000\nConsolidated COGS = P3,000,000 + P1,800,000 - P600,000 + P25,000 = P4,225,000\n\nP4,200,000 eliminates the intragroup purchase but ignores the unrealized profit in ending inventory. P4,175,000 deducts the unrealized profit instead of adding it. P4,230,000 computes unrealized profit as 20% of the selling price (P150,000 x 20% = P30,000) instead of 20/120.",
+    "difficulty": "medium",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10.B86(c)"
+  },
+  {
+    "id": "afar-262",
+    "category": "theory",
+    "question": "Under PFRS 10, how should a parent that qualifies as an INVESTMENT ENTITY account for its investments in subsidiaries in its financial statements?",
+    "options": [
+      "Measure them at fair value through profit or loss in accordance with PFRS 9, except subsidiaries that are not themselves investment entities and mainly provide services relating to the investment entity's investment activities, which are consolidated",
+      "Consolidate all subsidiaries line by line, as any other parent",
+      "Measure all subsidiaries at cost, with dividends recognized in profit or loss",
+      "Account for all subsidiaries using the equity method under PAS 28"
+    ],
+    "answer": 0,
+    "explanation": "PFRS 10.31 provides an exception to consolidation: an investment entity shall not consolidate its subsidiaries but shall measure its investment in a subsidiary at fair value through profit or loss in accordance with PFRS 9. Under PFRS 10.32, a subsidiary that is not itself an investment entity and whose main purpose is to provide services relating to the investment entity's investment activities is still consolidated.\n\nLine-by-line consolidation of all subsidiaries ignores the exception. Cost and the equity method are measurement options in SEPARATE financial statements (PAS 27.10), not the investment-entity requirement.",
+    "difficulty": "easy",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10.31-32"
+  },
+  {
+    "id": "afar-263",
+    "category": "theory",
+    "question": "Parent Co. has a December 31 year-end. Its subsidiary has a September 30 year-end and it is impracticable for the subsidiary to prepare additional financial statements as of December 31. Under PFRS 10, which statement is correct?",
+    "options": [
+      "The subsidiary must be excluded from consolidation because its reporting date differs from the parent's",
+      "The subsidiary's September 30 financial statements may be used without any adjustment, since any difference up to six months is acceptable",
+      "The subsidiary's September 30 financial statements may be used, adjusted for the effects of significant transactions or events between September 30 and December 31, because the difference does not exceed three months",
+      "The parent must change its own reporting date to September 30 to match the subsidiary"
+    ],
+    "answer": 2,
+    "explanation": "PFRS 10.B92 requires the parent and subsidiaries to have the same reporting date; if not, the subsidiary prepares additional financial information as of the parent's date unless impracticable. PFRS 10.B93 then allows use of the subsidiary's most recent financial statements adjusted for significant transactions or events between the two dates, provided the difference is no more than three months.\n\nA different reporting date is never a ground for excluding a subsidiary. Using unadjusted statements, or a six-month gap, is not permitted. The parent is not required to change its own reporting date.",
+    "difficulty": "medium",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10.B92-B93"
+  },
+  {
+    "id": "afar-264",
+    "category": "theory",
+    "question": "Investor A holds 40% of the voting shares of Investee B and also holds share warrants that would give it an additional 20% of the votes. Under PFRS 10, when are these potential voting rights considered in assessing whether Investor A has power over Investee B?",
+    "options": [
+      "Always, regardless of exercise price or the period in which they can be exercised",
+      "Never; only currently held voting shares are considered",
+      "Only when the warrants are exercised before the end of the reporting period",
+      "Only when they are substantive, meaning the holder has the practical ability to exercise them when decisions about the relevant activities need to be made"
+    ],
+    "answer": 3,
+    "explanation": "PFRS 10.B47 states that potential voting rights are considered only if they are substantive. Per PFRS 10.B22-B23, a right is substantive when the holder has the practical ability to exercise it; factors include whether the exercise price creates a barrier (e.g., deeply out of the money) and whether the rights are exercisable when decisions about relevant activities need to be made.\n\nConsidering them always overstates power when barriers exist; ignoring them entirely or waiting until exercise misses that PFRS 10 assesses power based on rights, not only current holdings.",
+    "difficulty": "medium",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10.B22-B23, B47"
+  },
+  {
+    "id": "afar-265",
+    "category": "theory",
+    "question": "Sub Co. (70%-owned by Parent Co.) incurred heavy losses, and the losses attributable to the non-controlling interest now exceed the NCI's carrying amount. Under PFRS 10, how is the excess loss attributable to the NCI treated?",
+    "options": [
+      "It is still attributed to the NCI even if this results in the NCI having a deficit balance",
+      "It is absorbed by the parent once the NCI balance reaches zero",
+      "It is deferred and offset against the NCI's share of future profits, with NCI kept at zero",
+      "It is recognized as a liability of the parent to the NCI"
+    ],
+    "answer": 0,
+    "explanation": "PFRS 10.B94 requires an entity to attribute total comprehensive income to the owners of the parent and to the non-controlling interests even if this results in the non-controlling interests having a deficit balance.\n\nCharging the excess to the parent (stopping NCI at zero) was the old pre-2009 approach and is no longer allowed. There is no deferral mechanism, and the NCI's share of losses does not create a liability of the parent.",
+    "difficulty": "medium",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10.B94"
+  },
+  {
+    "id": "afar-266",
+    "category": "problem",
+    "question": "On January 1, 2026, Fixed Co. issued a P10,000,000, 8% fixed-rate bond at par and simultaneously entered into an interest rate swap to receive 8% fixed and pay a variable rate on a notional amount of P10,000,000. The swap is designated and qualifies as a FAIR VALUE HEDGE of the bond's interest rate risk. By December 31, 2026, market interest rates had fallen; the swap's fair value increased to a P120,000 asset, and the fair value of the bond attributable to interest rate risk increased by exactly P120,000. Ignoring the periodic interest settlements, what is the net effect of these fair value changes on 2026 profit or loss?",
+    "options": [
+      "P120,000 gain",
+      "P120,000 loss",
+      "P0",
+      "P240,000 gain"
+    ],
+    "answer": 2,
+    "explanation": "In a fair value hedge, the gain or loss on the hedging instrument is recognized in profit or loss, and the hedged item's carrying amount is adjusted for the hedging gain or loss attributable to the hedged risk, also in profit or loss.\n\nSwap: Dr Derivative asset P120,000 / Cr Gain P120,000\nBond: Dr Loss P120,000 / Cr Bonds payable P120,000\nNet effect = P0 (perfectly effective hedge).\n\nP120,000 gain recognizes only the swap and fails to adjust the hedged bond. P120,000 loss recognizes only the bond adjustment. P240,000 gain adds the two amounts as if both were gains.",
+    "difficulty": "easy",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)",
+    "reference": "PFRS 9.6.5.8"
+  },
+  {
+    "id": "afar-267",
+    "category": "problem",
+    "question": "Ace Corp. designated a forward contract as a CASH FLOW HEDGE of a highly probable forecast purchase. At December 31, 2026, the cumulative gain on the forward contract since inception was P180,000, while the cumulative change in the present value of the expected cash flows of the hedged forecast transaction (the hypothetical derivative) was P160,000. How much should Ace recognize in profit or loss for 2026 as hedge ineffectiveness?",
+    "options": [
+      "P0",
+      "P180,000 gain",
+      "P160,000 gain",
+      "P20,000 gain"
+    ],
+    "answer": 3,
+    "explanation": "PFRS 9.6.5.11 requires the cash flow hedge reserve to be the LOWER of (i) the cumulative gain or loss on the hedging instrument (P180,000) and (ii) the cumulative change in fair value (present value) of the hedged item (P160,000). The reserve is P160,000; the remaining P20,000 gain is ineffectiveness recognized in profit or loss.\n\nP0 would be correct only if the hedge were perfectly effective or 'under-hedged' (instrument change smaller than hedged-item change). P180,000 treats the whole gain as profit or loss as if undesignated. P160,000 is the amount that goes to OCI, not to profit or loss.",
+    "difficulty": "medium",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)",
+    "reference": "PFRS 9.6.5.11(a)-(c)"
+  },
+  {
+    "id": "afar-268",
+    "category": "problem",
+    "question": "On November 1, 2026, Grain Corp. held 10,000 sacks of rice inventory carried at cost of P500 per sack. To hedge against a decline in its fair value, Grain sold futures contracts for 10,000 sacks and designated them as a FAIR VALUE HEDGE of the inventory (hedged risk: changes in the spot price). Prices were:\n- November 1, 2026: spot P520; futures P525\n- December 31, 2026: spot P480; futures P486\nAt what amount should the inventory be carried on December 31, 2026?",
+    "options": [
+      "P5,000,000",
+      "P4,600,000",
+      "P4,800,000",
+      "P4,610,000"
+    ],
+    "answer": 1,
+    "explanation": "In a fair value hedge, the hedged item's carrying amount is adjusted for the change in its fair value attributable to the hedged risk since designation, with the adjustment in profit or loss.\n\nFair value change of inventory = 10,000 x (P520 - P480) = P400,000 decrease\nCarrying amount = P5,000,000 - P400,000 = P4,600,000\n(Futures gain = 10,000 x (P525 - P486) = P390,000; net loss P10,000 is ineffectiveness.)\n\nP5,000,000 ignores the hedge adjustment and leaves inventory at cost. P4,800,000 writes the inventory to full fair value (10,000 x P480), but only the change since designation (from P520) is the hedge adjustment. P4,610,000 adjusts the inventory by the futures gain instead of the hedged item's own fair value change.",
+    "difficulty": "hard",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)",
+    "reference": "PFRS 9.6.5.8(b)"
+  },
+  {
+    "id": "afar-269",
+    "category": "problem",
+    "question": "Exporter Inc. had a US$50,000 account receivable from a sale recorded on November 15, 2026. On December 1, 2026, when the spot rate was P56.20 = $1, it entered into a 60-day forward contract to SELL US$50,000 at P56.40 = $1. The forward is NOT designated as a hedge. On December 31, 2026, the spot rate was P55.80 = $1 and the forward rate for contracts maturing on January 30, 2027 was P55.90 = $1. Ignoring discounting, what is the net effect on Exporter's December 2026 profit or loss of remeasuring the receivable and the forward contract?",
+    "options": [
+      "P25,000 net gain",
+      "P20,000 net loss",
+      "P5,000 net gain",
+      "P10,000 net gain"
+    ],
+    "answer": 2,
+    "explanation": "Receivable (monetary item, remeasured at the spot rate): $50,000 x (P56.20 - P55.80) = P20,000 foreign exchange loss.\nForward to sell (derivative at fair value, based on the forward rate for the remaining term): $50,000 x (P56.40 - P55.90) = P25,000 gain.\nNet = P25,000 - P20,000 = P5,000 net gain.\n\nP25,000 recognizes only the forward and ignores the receivable loss. P20,000 loss recognizes only the receivable. P10,000 net gain values the forward using the spot rate ($50,000 x (P56.40 - P55.80) = P30,000) instead of the forward rate for the remaining period.",
+    "difficulty": "medium",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)",
+    "reference": "PFRS 9.4.1.4 and Appendix A (held for trading); PAS 21.23, 28"
+  },
+  {
+    "id": "afar-270",
+    "category": "problem",
+    "question": "On November 1, 2026, Buyer Co. paid a premium of P40,000 for a call option to BUY US$100,000 at P56.00 = $1 (spot rate on that date: P56.00), maturing March 31, 2027. It designated only the INTRINSIC VALUE of the option as a cash flow hedge of a highly probable forecast inventory purchase of US$100,000 on March 31, 2027 (fully effective). On December 31, 2026, the spot rate was P56.70 = $1 and the option's fair value was P85,000. Assume the option's actual time value equals the aligned time value. Under PFRS 9, what total amount is recognized in other comprehensive income for 2026?",
+    "options": [
+      "P45,000",
+      "P70,000",
+      "P95,000",
+      "P0"
+    ],
+    "answer": 0,
+    "explanation": "Intrinsic value at December 31 = $100,000 x (P56.70 - P56.00) = P70,000 (initially P0) -> cash flow hedge reserve (OCI).\nTime value: P40,000 at inception -> P85,000 - P70,000 = P15,000 at year-end, a change of (P25,000). Under PFRS 9.6.5.15, when only intrinsic value is designated, the change in the time value of an option hedging a transaction-related item is recognized in OCI (cost of hedging reserve) to the extent it relates to the hedged item.\nTotal OCI = P70,000 - P25,000 = P45,000 (equal to the option's total fair value change, P85,000 - P40,000).\n\nP70,000 recognizes only the intrinsic value in OCI and sends the time value decline to profit or loss, the old PAS 39 treatment. P95,000 adds the time-value decline instead of deducting it. P0 treats the option as undesignated, with all changes in profit or loss.",
+    "difficulty": "hard",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)",
+    "reference": "PFRS 9.6.2.4(a), 6.5.11, 6.5.15"
+  },
+  {
+    "id": "afar-271",
+    "category": "problem",
+    "question": "PH Holdings has a net investment of US$800,000 in a US subsidiary whose functional currency is the US dollar. It borrowed US$1,000,000 and designated US$800,000 of the loan as a hedge of its net investment in the subsidiary (fully effective). During 2026, the peso weakened from P55.00 to P56.00 = $1. How is the foreign exchange loss on the US$1,000,000 loan reported in the 2026 consolidated financial statements?",
+    "options": [
+      "P1,000,000 in other comprehensive income",
+      "P800,000 in other comprehensive income (foreign currency translation reserve) and P200,000 in profit or loss",
+      "P1,000,000 in profit or loss",
+      "P200,000 in other comprehensive income and P800,000 in profit or loss"
+    ],
+    "answer": 1,
+    "explanation": "For a hedge of a net investment in a foreign operation, the effective portion of the gain or loss on the hedging instrument is recognized in OCI and accumulated with the translation reserve, offsetting the translation gain on the net investment. Only US$800,000 is designated: $800,000 x (P56 - P55) = P800,000 in OCI. The undesignated US$200,000 is an ordinary foreign currency monetary liability whose exchange loss is recognized in profit or loss under PAS 21.28: $200,000 x P1 = P200,000.\n\nPutting the whole P1,000,000 in OCI treats the undesignated portion as hedged. Putting it all in profit or loss ignores the hedge designation. The last choice reverses the designated and undesignated amounts.",
+    "difficulty": "medium",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)",
+    "reference": "PFRS 9.6.5.13; PAS 21.28"
+  },
+  {
+    "id": "afar-272",
+    "category": "theory",
+    "question": "An entity invests in a bond whose principal repayment is indexed to a stock market index. The bond is a financial ASSET within the scope of PFRS 9. How is the embedded equity-index feature accounted for?",
+    "options": [
+      "It is separated and accounted for as a stand-alone derivative at fair value, with the host bond at amortized cost",
+      "It is separated only if the entity elects the fair value option",
+      "It is ignored, and the bond is measured at amortized cost",
+      "It is not separated; the entire hybrid instrument is assessed for classification and, because its cash flows are not solely payments of principal and interest, it is measured at fair value through profit or loss"
+    ],
+    "answer": 3,
+    "explanation": "Under PFRS 9.4.3.2, if a hybrid contract contains a host that is an asset within the scope of PFRS 9, the classification requirements of PFRS 9.4.1.1-4.1.5 are applied to the ENTIRE hybrid contract; embedded derivatives are not bifurcated. An equity-indexed principal fails the SPPI test, so the whole bond is measured at FVPL.\n\nBifurcation (separating the derivative from the host) applies only to hosts that are NOT financial assets in PFRS 9's scope, such as financial liabilities or non-financial contracts (PFRS 9.4.3.3). Ignoring the feature and using amortized cost would contradict the SPPI requirement.",
+    "difficulty": "medium",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)",
+    "reference": "PFRS 9.4.3.2, 4.1.2"
+  },
+  {
+    "id": "afar-273",
+    "category": "theory",
+    "question": "Under PFRS 9, which of the following is a hedge-effectiveness requirement for a hedging relationship to qualify for hedge accounting?",
+    "options": [
+      "The hedge must be expected to be highly effective within a range of 80% to 125%, tested retrospectively each period",
+      "The hedging instrument must be an exchange-traded derivative",
+      "An economic relationship exists between the hedged item and the hedging instrument, credit risk does not dominate the value changes, and the hedge ratio reflects the quantities actually used for risk management",
+      "The hedge must result in no ineffectiveness being recognized in profit or loss"
+    ],
+    "answer": 2,
+    "explanation": "PFRS 9.6.4.1(c) sets three effectiveness requirements: (i) an economic relationship between the hedged item and the hedging instrument; (ii) the effect of credit risk does not dominate the value changes resulting from that economic relationship; and (iii) the hedge ratio is the same as that resulting from the quantities actually used for risk management.\n\nThe 80%-125% bright-line test was a PAS 39 requirement that PFRS 9 removed. Over-the-counter derivatives (forwards, swaps) can be hedging instruments. Ineffectiveness is permitted; it is simply measured and recognized in profit or loss.",
+    "difficulty": "easy",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)",
+    "reference": "PFRS 9.6.4.1(c)"
+  },
+  {
+    "id": "afar-274",
+    "category": "theory",
+    "question": "Under PFRS 9, may an entity voluntarily discontinue (de-designate) hedge accounting for a hedging relationship that still meets the risk management objective and all qualifying criteria?",
+    "options": [
+      "Yes; an entity may revoke the designation at any time, as permitted under PAS 39",
+      "Yes, but only at the end of an annual reporting period",
+      "No; once designated, hedge accounting continues until the hedged item is derecognized, even if the instrument is sold",
+      "No; hedge accounting is discontinued prospectively only when the relationship (after any rebalancing) ceases to meet the qualifying criteria, such as when the risk management objective changes or the instrument expires or is sold"
+    ],
+    "answer": 3,
+    "explanation": "PFRS 9.6.5.6 requires an entity to discontinue hedge accounting prospectively only when the hedging relationship (or part of it), after taking into account any rebalancing, ceases to meet the qualifying criteria, including when the hedging instrument expires or is sold, terminated or exercised. Because discontinuation is required ONLY in those cases, voluntary de-designation of a relationship that still meets its risk management objective is not permitted (see the application guidance on discontinuation in PFRS 9.B6.5.22-B6.5.28).\n\nFree revocation was allowed under PAS 39 but was removed by PFRS 9. There is no year-end-only option. Continuing hedge accounting after the instrument is sold is wrong because the relationship no longer qualifies.",
+    "difficulty": "medium",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)",
+    "reference": "PFRS 9.6.5.6, B6.5.22-B6.5.28"
+  },
+  {
+    "id": "afar-275",
+    "category": "theory",
+    "question": "In a FAIR VALUE HEDGE of an unrecognized FIRM COMMITMENT to acquire equipment, how is the cumulative change in the fair value of the firm commitment attributable to the hedged risk accounted for?",
+    "options": [
+      "It is recognized as an asset or liability with a corresponding gain or loss in profit or loss, and it adjusts the initial carrying amount of the equipment when the commitment is fulfilled",
+      "It is not recognized because firm commitments are executory contracts",
+      "It is recognized in other comprehensive income and reclassified to profit or loss as the equipment is depreciated",
+      "It is disclosed only in the notes until the equipment is delivered"
+    ],
+    "answer": 0,
+    "explanation": "PFRS 9.6.5.9 states that when an unrecognized firm commitment is designated as a hedged item, the subsequent cumulative change in its fair value attributable to the hedged risk is recognized as an asset or liability with a corresponding gain or loss in profit or loss. PFRS 9.6.5.9 further requires that, when the entity acquires the asset, its initial carrying amount is adjusted to include that cumulative change.\n\nNon-recognition applies only to unhedged executory contracts. OCI deferral is cash flow hedge accounting, not fair value hedge accounting. Mere disclosure is not hedge accounting.",
+    "difficulty": "easy",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)",
+    "reference": "PFRS 9.6.5.8-6.5.9"
+  },
+  {
+    "id": "afar-276",
+    "category": "theory",
+    "question": "An entity has a P300,000 credit balance in its cash flow hedge reserve from a forward contract hedging a forecast sale. Management now concludes that the forecast sale is NO LONGER EXPECTED TO OCCUR. Under PFRS 9, how is the P300,000 treated?",
+    "options": [
+      "It remains in equity until the forward contract's original maturity date",
+      "It is immediately reclassified from the cash flow hedge reserve to profit or loss as a reclassification adjustment",
+      "It is transferred directly to retained earnings without passing through profit or loss",
+      "It remains in the reserve because the forecast transaction might still occur"
+    ],
+    "answer": 1,
+    "explanation": "PFRS 9.6.5.12(b): if the hedged future cash flows are no longer expected to occur, the amount accumulated in the cash flow hedge reserve is immediately reclassified to profit or loss as a reclassification adjustment. (If the cash flows are still EXPECTED to occur, even though no longer highly probable, the amount stays in the reserve until they occur, under PFRS 9.6.5.12(a).)\n\nHolding the amount in equity until maturity, or because the transaction 'might' still occur, applies only when the flows are still expected. Transferring to retained earnings bypasses the required reclassification.",
+    "difficulty": "medium",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)",
+    "reference": "PFRS 9.6.5.12"
+  },
+  {
+    "id": "afar-277",
+    "category": "problem",
+    "question": "On January 1, 2026, a Philippine parent acquired 100% of a foreign subsidiary whose functional currency is the FC, recognizing goodwill of FC200,000. Exchange rates: January 1, 2026, P10.00 = FC1; 2026 average, P10.50 = FC1; December 31, 2026, P11.00 = FC1. Goodwill is not impaired. At what amount should goodwill be presented in the December 31, 2026 consolidated statement of financial position (presentation currency: Philippine peso)?",
+    "options": [
+      "P2,000,000",
+      "P2,100,000",
+      "P200,000",
+      "P2,200,000"
+    ],
+    "answer": 3,
+    "explanation": "PAS 21.47 requires goodwill (and fair value adjustments) arising on the acquisition of a foreign operation to be treated as assets of the foreign operation, expressed in its functional currency and translated at the CLOSING rate.\n\nFC200,000 x P11.00 = P2,200,000; the P200,000 increase from the acquisition-date amount (FC200,000 x P10.00 = P2,000,000) is a translation difference in OCI.\n\nP2,000,000 keeps goodwill at the historical rate, as if it were an asset of the parent. P2,100,000 uses the average rate, which applies to income and expenses, not to assets. P200,000 is only the translation difference recognized in OCI, not the goodwill balance.",
+    "difficulty": "medium",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)",
+    "reference": "PAS 21.39(a), 47"
+  },
+  {
+    "id": "afar-278",
+    "category": "theory",
+    "question": "A Philippine parent sells its ENTIRE interest in a foreign subsidiary. Since acquisition, cumulative translation gains of P3,000,000 have been recognized in OCI and accumulated in a separate component of equity. Under PAS 21, how is this P3,000,000 treated on disposal?",
+    "options": [
+      "It is reclassified from equity to profit or loss (as a reclassification adjustment) when the gain or loss on disposal is recognized",
+      "It is transferred directly to retained earnings without affecting profit or loss",
+      "It remains in equity indefinitely as a permanent translation reserve",
+      "It is reversed against the carrying amount of the investment before computing the gain or loss, with no effect on profit or loss"
+    ],
+    "answer": 0,
+    "explanation": "PAS 21.48 requires that, on disposal of a foreign operation, the cumulative amount of exchange differences relating to it, recognized in OCI and accumulated in a separate component of equity, be reclassified from equity to profit or loss when the gain or loss on disposal is recognized. (For a partial disposal of a subsidiary WITHOUT loss of control, the proportionate share is instead re-attributed to NCI under PAS 21.48C.)\n\nTransfer directly to retained earnings is the treatment for items that are never recycled, such as revaluation surplus. Leaving the reserve in equity or netting it outside profit or loss ignores the PAS 21.48 recycling requirement.",
+    "difficulty": "medium",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)",
+    "reference": "PAS 21.48, 48C"
+  },
+  {
+    "id": "afar-279",
+    "category": "theory",
+    "question": "Because of a change in its underlying transactions and pricing, a Philippine entity's functional currency changed from the Philippine peso to the US dollar on July 1, 2026. Under PAS 21, how is the change accounted for?",
+    "options": [
+      "Retrospectively, as a change in accounting policy under PAS 8, restating all prior periods",
+      "Retrospectively, as a correction of a prior-period error",
+      "Prospectively from the date of change: all items are translated into the new functional currency using the exchange rate at the date of change, and the resulting amounts for non-monetary items become their historical cost",
+      "Prospectively, but only monetary items are translated at the date-of-change rate, while non-monetary items keep their peso amounts"
+    ],
+    "answer": 2,
+    "explanation": "PAS 21.35 requires a change in functional currency to be accounted for prospectively from the date of the change. PAS 21.37 explains that the entity translates all items into the new functional currency using the exchange rate at the date of the change, and the resulting translated amounts for non-monetary items are treated as their historical cost.\n\nA change in functional currency reflects a change in underlying circumstances, so it is neither a change in accounting policy nor an error requiring restatement. Translating only monetary items would leave non-monetary items measured in the old currency.",
+    "difficulty": "easy",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)",
+    "reference": "PAS 21.35-37"
+  },
+  {
+    "id": "afar-280",
+    "category": "problem",
+    "question": "In December 2026, Bayanihan Foundation (a private not-for-profit organization) received unconditional written pledges totaling P1,000,000, collectible in 2027. Donors did not restrict the purpose of the gifts, and nothing indicates the donors intended them to support 2026 activities. Based on experience, 5% of pledges prove uncollectible. Ignoring discounting, how should the pledges be reported in the 2026 statement of activities?",
+    "options": [
+      "P1,000,000 contribution revenue without donor restrictions",
+      "P950,000 contribution revenue without donor restrictions",
+      "P950,000 contribution revenue with donor restrictions",
+      "No revenue until the pledges are collected in 2027"
+    ],
+    "answer": 2,
+    "explanation": "Unconditional promises to give are recognized as contribution revenue when received, measured at fair value, which reflects expected collectibility: P1,000,000 x 95% = P950,000 (receivable of P1,000,000 less allowance of P50,000). Because the amounts are not collectible until a future period, they carry an IMPLIED TIME RESTRICTION and are reported as net assets with donor restrictions, unless the donor clearly intended support for current activities.\n\nReporting P1,000,000 without donor restrictions ignores both the allowance and the implied time restriction. P950,000 without donor restrictions applies the allowance but ignores the time restriction. Waiting for collection applies cash-basis thinking; unconditional pledges are recognized when made.",
+    "difficulty": "easy",
+    "topic": "Not-for-Profit Organizations",
+    "reference": "FASB ASC 958-605 (unconditional promises to give); 958-605-45-5"
+  },
+  {
+    "id": "afar-281",
+    "category": "problem",
+    "question": "On October 1, 2026, a foundation promised Kalinga Shelter (a private not-for-profit organization) P2,000,000, but ONLY IF the shelter completes a new dormitory and obtains its occupancy permit by June 30, 2027; otherwise the foundation has no obligation to pay and any advance must be returned. In December 2026, the foundation advanced P500,000. At December 31, 2026, construction was still in progress. How should Kalinga Shelter report the promise and the advance at December 31, 2026?",
+    "options": [
+      "No contribution revenue; the P500,000 advance is reported as a refundable advance (liability)",
+      "P2,000,000 contribution revenue with donor restrictions and a P1,500,000 receivable",
+      "P500,000 contribution revenue with donor restrictions",
+      "P500,000 contribution revenue without donor restrictions, with the remaining P1,500,000 disclosed"
+    ],
+    "answer": 0,
+    "explanation": "The promise has both a BARRIER (completing the dormitory and obtaining the permit) and a RIGHT OF RETURN/RELEASE, so it is a CONDITIONAL contribution. Conditional promises are not recognized as revenue until the barrier is overcome. Cash received before then is a refundable advance (liability).\n\nRecognizing P2,000,000 treats the promise as unconditional and merely restricted. Recognizing P500,000 as revenue (with or without donor restrictions) treats the cash receipt itself as the trigger, but revenue depends on the condition being met, not on cash.",
+    "difficulty": "medium",
+    "topic": "Not-for-Profit Organizations",
+    "reference": "ASU 2018-08; FASB ASC 958-605 (conditional contributions)"
+  },
+  {
+    "id": "afar-282",
+    "category": "problem",
+    "question": "Mabuhay Community Services (a private not-for-profit organization) reported the following for 2026:\n- Contributions without donor restrictions: P2,000,000\n- Contributions restricted by donors for a feeding program: P500,000\n- Program service fees: P800,000\n- Investment income restricted by donors for scholarships: P150,000\n- Net assets released from restrictions (feeding program spending): P400,000\n- Program services expenses: P2,300,000\n- Management and general expenses: P500,000\n- Fundraising expenses: P300,000\nWhat is the change in net assets WITHOUT donor restrictions for 2026?",
+    "options": [
+      "P300,000 decrease",
+      "P350,000 increase",
+      "P750,000 increase",
+      "P100,000 increase"
+    ],
+    "answer": 3,
+    "explanation": "Without donor restrictions: contributions P2,000,000 + program fees P800,000 + releases from restrictions P400,000 - program expenses P2,300,000 - management and general P500,000 - fundraising P300,000 = P100,000 increase. All expenses are reported in the without-donor-restrictions class; restricted contributions and restricted investment income go to the with-donor-restrictions class.\n\nA P300,000 decrease omits the P400,000 releases, which reclassify restricted resources into the without-restrictions class when the restriction is met. P350,000 is the change in TOTAL net assets (adds the P250,000 net increase with donor restrictions: P500,000 + P150,000 - P400,000). P750,000 wrongly adds the restricted contributions and restricted investment income to the without-restrictions class.",
+    "difficulty": "medium",
+    "topic": "Not-for-Profit Organizations",
+    "reference": "ASU 2016-14; FASB ASC 958-225-45"
+  },
+  {
+    "id": "afar-283",
+    "category": "problem",
+    "question": "On January 2, 2026, a donor gave Northridge College (a private not-for-profit organization) P5,000,000 to be held in perpetuity, with the investment income to be used only for student scholarships. During 2026, the endowment earned P300,000 of interest and dividends, and the college appropriated and spent P180,000 of it on scholarships. There were no other restricted net assets. What amount of net assets WITH donor restrictions should Northridge report at December 31, 2026?",
+    "options": [
+      "P5,120,000",
+      "P5,000,000",
+      "P5,300,000",
+      "P4,820,000"
+    ],
+    "answer": 0,
+    "explanation": "The P5,000,000 perpetual endowment is net assets with donor restrictions. Earnings on a donor-restricted endowment are also with donor restrictions (purpose-restricted for scholarships) until appropriated and spent; spending P180,000 for scholarships releases that amount to net assets without donor restrictions.\n\nP5,000,000 + P300,000 - P180,000 = P5,120,000\n\nP5,000,000 treats the income as unrestricted. P5,300,000 fails to record the release when scholarships were paid. P4,820,000 treats the income as unrestricted but still charges the scholarship spending against the restricted endowment corpus.",
+    "difficulty": "hard",
+    "topic": "Not-for-Profit Organizations",
+    "reference": "ASU 2016-14; FASB ASC 958-205-45 (endowments)"
+  },
+  {
+    "id": "afar-284",
+    "category": "theory",
+    "question": "Under FASB ASU 2016-14 (ASC 958), which statement about the reporting of expenses by a not-for-profit organization is correct?",
+    "options": [
+      "Only voluntary health and welfare organizations must report expenses by function",
+      "Expenses may be reported in either the with-donor-restrictions or the without-donor-restrictions class, depending on the funding source",
+      "Expenses must be reported only by nature (salaries, rent, depreciation); functional classification is optional",
+      "All not-for-profit organizations must present an analysis of expenses by both nature and function, either on the face of the statement of activities, in a separate statement, or in the notes"
+    ],
+    "answer": 3,
+    "explanation": "ASU 2016-14 extended to ALL not-for-profit organizations the requirement (previously only for voluntary health and welfare organizations) to present an analysis of expenses by function and nature, in one location: on the face of the statement of activities, as a separate statement, or in the notes. Expenses are always reported as decreases in net assets WITHOUT donor restrictions.\n\nLimiting the requirement to VHWOs is the pre-2016 rule. Reporting expenses in the restricted class is not permitted; restricted resources are first released, then expenses are reported without donor restrictions. Functional classification (program, management and general, fundraising) is required, not optional.",
+    "difficulty": "easy",
+    "topic": "Not-for-Profit Organizations",
+    "reference": "ASU 2016-14; FASB ASC 958-720-45"
+  },
+  {
+    "id": "afar-285",
+    "category": "theory",
+    "question": "A not-for-profit organization received a donor-restricted gift for a specific program and spent it fully on that program in the SAME reporting period. Under ASC 958, how may the gift be reported?",
+    "options": [
+      "It must always be reported first as with donor restrictions and then as a release, with no alternative",
+      "It must be reported as a liability until the end of the reporting period",
+      "It may be reported as support without donor restrictions, provided the organization adopts this policy consistently, applies it to all such gifts, and discloses it",
+      "It may be reported as a reduction of program expenses rather than as revenue"
+    ],
+    "answer": 2,
+    "explanation": "ASC 958 permits a not-for-profit organization to report donor-restricted contributions whose restrictions are met in the same reporting period as support within net assets without donor restrictions, provided it reports consistently from period to period and discloses its accounting policy.\n\nThe gross approach (record as restricted, then release) is also acceptable, but it is not the only method. A restricted gift is not a liability (unless conditional), and contributions are reported as revenue or support, not netted against expenses.",
+    "difficulty": "medium",
+    "topic": "Not-for-Profit Organizations",
+    "reference": "FASB ASC 958-605-45-4"
+  },
+  {
+    "id": "afar-286",
+    "category": "theory",
+    "question": "A donor gave a not-for-profit organization cash restricted for the purchase of a building, without specifying how long the building must be used. Following ASU 2016-14, when are the net assets released from donor restrictions?",
+    "options": [
+      "When the building is acquired and placed in service",
+      "Gradually over the building's useful life as it is depreciated",
+      "When the cash is received from the donor",
+      "When the building is fully depreciated or sold"
+    ],
+    "answer": 0,
+    "explanation": "ASU 2016-14 requires the PLACED-IN-SERVICE approach for reporting the expiration of restrictions on gifts of cash (or other assets) to be used to acquire or construct a long-lived asset, absent explicit donor stipulations. The restriction expires when the asset is placed in service, and the net assets are then reclassified to net assets without donor restrictions.\n\nReleasing over the useful life was an option before ASU 2016-14 (implying a time restriction) and is now permitted only if the donor explicitly stipulates how long the asset must be used. Releasing on receipt ignores the purpose restriction. Waiting until full depreciation or sale has no basis in ASC 958.",
+    "difficulty": "medium",
+    "topic": "Not-for-Profit Organizations",
+    "reference": "ASU 2016-14 (placed-in-service approach); FASB ASC 958-605"
+  },
+  {
+    "id": "afar-287",
+    "category": "theory",
+    "question": "A not-for-profit museum receives donated works of art that it adds to its collection. The items are held for public exhibition, protected and preserved, and its policy requires that proceeds from any sale be used to acquire other collection items or for the direct care of existing collections. Under ASC 958, which accounting treatment is PERMITTED?",
+    "options": [
+      "The museum must recognize the items as contribution revenue and PPE at fair value and depreciate them",
+      "The museum may choose not to recognize (capitalize) the donated collection items, provided it discloses its collections and the policy for use of sale proceeds",
+      "The museum must recognize the items as inventory at fair value",
+      "The museum must recognize the items as a liability because they are held in trust for the public"
+    ],
+    "answer": 1,
+    "explanation": "Under ASC 958-360, contributed collection items that meet the definition of a collection (held for public exhibition, education or research in furtherance of public service; protected, kept unencumbered, cared for and preserved; and subject to a policy that proceeds from sales are used to acquire other items or for direct care, as broadened by ASU 2019-03) need not be recognized as revenues or assets. The organization may capitalize them, capitalize prospectively, or not capitalize, with disclosures.\n\nThere is no requirement to capitalize and depreciate collections (works of art are generally not depreciated). They are not held for sale as inventory, and receipt of a collection item does not create a liability.",
+    "difficulty": "medium",
+    "topic": "Not-for-Profit Organizations",
+    "reference": "FASB ASC 958-360; ASU 2019-03"
+  },
+  {
+    "id": "afar-288",
+    "category": "theory",
+    "question": "A not-for-profit organization receives P1,000,000 from a corporate donor with instructions to transfer the full amount to a specified flood-relief beneficiary. The organization has no variance power and is acting only as an agent. How should it record the receipt?",
+    "options": [
+      "As contribution revenue with donor restrictions, released when paid to the beneficiary",
+      "As contribution revenue without donor restrictions, with a matching program expense when paid",
+      "As a deferred revenue amortized over the relief period",
+      "As an asset and a liability to the specified beneficiary, not as contribution revenue"
+    ],
+    "answer": 3,
+    "explanation": "When a recipient organization accepts assets from a donor and agrees to transfer them to a specified third-party beneficiary, acting as an agent, trustee or intermediary without variance power, it reports the assets received and a corresponding LIABILITY to the beneficiary. It does not recognize contribution revenue because the resources are not its own.\n\nRecording revenue (restricted or unrestricted) is correct only when the organization has variance power or is the actual donee. Deferred revenue is not used because the organization will not earn the amount.",
+    "difficulty": "easy",
+    "topic": "Not-for-Profit Organizations",
+    "reference": "FASB ASC 958-605 (transfers through an agent, trustee or intermediary)"
+  },
+  {
+    "id": "afar-289",
+    "category": "problem",
+    "question": "A national government agency that makes its approved budget publicly available had an original appropriation of P80,000,000 for 2026. During the year, it received a supplemental appropriation of P6,000,000 and, with proper authority, realigned P2,000,000 from Maintenance and Other Operating Expenses to Capital Outlay within its own budget. Actual obligations, on the same basis as the budget, totaled P81,500,000. In the Statement of Comparison of Budget and Actual Amounts, what is the difference between the FINAL budget and the actual amounts?",
+    "options": [
+      "P1,500,000 (actual higher than budget)",
+      "P6,000,000 (final budget higher)",
+      "P4,500,000 (final budget higher)",
+      "P2,500,000 (final budget higher)"
+    ],
+    "answer": 2,
+    "explanation": "Final budget = original P80,000,000 + supplemental appropriation P6,000,000 = P86,000,000. A realignment within the agency's budget moves amounts between expense classes but does not change the total. Difference = P86,000,000 - P81,500,000 = P4,500,000.\n\nIPSAS 24 requires the comparison to present the original and final budget amounts and the actual amounts on a comparable basis.\n\nP1,500,000 compares actual with the ORIGINAL budget. P6,000,000 is the difference between the original and final budgets, not between budget and actual. P2,500,000 wrongly treats the realignment as a reduction of the total budget.",
+    "difficulty": "medium",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)",
+    "reference": "IPSAS 24.14"
+  },
+  {
+    "id": "afar-290",
+    "category": "problem",
+    "question": "During 2026, a national government agency purchased office supplies for P500,000, which were delivered and recorded in its inventory accounts under the perpetual system required by the GAM. Supplies costing P420,000 were issued to end-user offices through Requisition and Issue Slips (RIS), and the year-end physical count agreed with the records. What amounts should be reported for 2026?",
+    "options": [
+      "Supplies expense P500,000; inventory P0",
+      "Supplies expense P80,000; inventory P420,000",
+      "Supplies expense P0; inventory P500,000, because expense is recognized only when the supplies are fully consumed by year-end count",
+      "Supplies expense P420,000; inventory P80,000"
+    ],
+    "answer": 3,
+    "explanation": "Under the GAM for NGAs, inventories are accounted for using the perpetual inventory system: purchases are debited to the inventory account, and the expense is recognized when the supplies are issued (based on the RIS/Report of Supplies and Materials Issued). Issued P420,000 -> Supplies expense; remaining P500,000 - P420,000 = P80,000 -> inventory.\n\nExpensing the full P500,000 is the purchases (expense) method, not the perpetual system. Reporting P80,000 as expense reverses the issued and unissued amounts. Deferring all expense until the year-end count ignores the issuances recorded during the year.",
+    "difficulty": "easy",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)",
+    "reference": "GAM for NGAs Vol. I (Inventory Accounting); IPSAS 12"
+  },
+  {
+    "id": "afar-291",
+    "category": "theory",
+    "question": "Under PPSAS/IPSAS 1 as applied by national government agencies, which of the following is a component of a complete set of general purpose financial statements?",
+    "options": [
+      "Statement of Comparison of Budget and Actual Amounts (when the approved budget is made publicly available)",
+      "Statement of Allotments, Obligations and Balances prepared on a cash basis only",
+      "Statement of Retained Earnings",
+      "Statement of Comprehensive Income with earnings per share"
+    ],
+    "answer": 0,
+    "explanation": "IPSAS 1.21 lists a complete set of financial statements: (a) statement of financial position; (b) statement of financial performance; (c) statement of changes in net assets/equity; (d) cash flow statement; (e) when the entity makes its approved budget publicly available, a comparison of budget and actual amounts (separate statement or budget column); and (f) notes. The GAM for NGAs adopts this set, with the Statement of Comparison of Budget and Actual Amounts as a separate statement.\n\nBudget registries and SAAODB-type reports are budgetary accountability reports, not part of the general purpose financial statements. Retained earnings and EPS are private-sector concepts; public sector entities report net assets/equity.",
+    "difficulty": "medium",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)",
+    "reference": "IPSAS 1.21; IPSAS 24.14"
+  },
+  {
+    "id": "afar-292",
+    "category": "theory",
+    "question": "Under the Government Accounting Manual (GAM) for national government agencies, books of accounts and financial statements are maintained by FUND CLUSTER. Which fund cluster code refers to the Regular Agency Fund (appropriations under the General Appropriations Act for the agency's regular operations)?",
+    "options": [
+      "01",
+      "05",
+      "07",
+      "02"
+    ],
+    "answer": 0,
+    "explanation": "The fund cluster coding adopted for NGAs groups funds as: 01 - Regular Agency Fund; 02 - Foreign Assisted Projects Fund; 03 - Special Account-Locally Funded/Domestic Grants Fund; 04 - Special Account-Foreign Assisted/Foreign Grants Fund; 05 - Internally Generated Funds; 06 - Business Related Funds; 07 - Trust Receipts. Each fund cluster has its own set of books and financial statements.\n\n05 is for Internally Generated Funds, 07 for Trust Receipts, and 02 for Foreign Assisted Projects.",
+    "difficulty": "easy",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)",
+    "reference": "GAM for NGAs Vol. I (Fund Clusters); COA-DBM fund cluster coding"
+  },
+  {
+    "id": "afar-293",
+    "category": "problem",
+    "question": "Under a service concession within the scope of IFRIC 12, Luzon Water Corp. built a water treatment plant during 2026 at a cost of P500,000,000; the fair value of the construction services was P550,000,000. The government grantor will pay Luzon Water a fixed P100,000,000 at the end of each year from 2027, regardless of usage, of which P20,000,000 relates to operation services (at fair value) performed each year. The financial asset is measured at amortized cost with an effective interest rate of 9%. Luzon Water performed the 2027 operation services and received the first P100,000,000 on December 31, 2027. What is the carrying amount of the financial asset for construction services at December 31, 2027?",
+    "options": [
+      "P499,500,000",
+      "P470,000,000",
+      "P519,500,000",
+      "P599,500,000"
+    ],
+    "answer": 2,
+    "explanation": "The operator has an unconditional contractual right to receive cash from the grantor, so it recognizes a financial asset (IFRIC 12.16), initially at the fair value of the construction services, P550,000,000.\n\n2027 interest income: P550,000,000 x 9% = P49,500,000\nOf the P100,000,000 received, P20,000,000 is consideration for the 2027 operation services (recognized as revenue under PFRS 15, IFRIC 12.13 and 20), leaving P80,000,000 as collection of the construction financial asset.\nCarrying amount = P550,000,000 + P49,500,000 - P80,000,000 = P519,500,000\n\nP499,500,000 applies the whole P100,000,000 against the construction asset, ignoring the operation-services portion. P470,000,000 omits the effective interest accretion. P599,500,000 accretes interest but records no collection.",
+    "difficulty": "hard",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)",
+    "reference": "IFRIC 12.13, 16, 20, 23-25"
+  },
+  {
+    "id": "afar-294",
+    "category": "problem",
+    "question": "Under an IFRIC 12 tollway concession (intangible asset model), Southway Corp. must resurface the road every 5 years to keep it in a specified condition. The next resurfacing, at the end of Year 5, is estimated to cost P50,000,000, and wear occurs evenly with road usage. Ignoring discounting, how should Southway account for the resurfacing obligation in Year 1?",
+    "options": [
+      "Recognize a provision of P50,000,000 in full at the start of the concession",
+      "Recognize nothing in Year 1; expense the P50,000,000 when the resurfacing is performed in Year 5",
+      "Recognize a provision and expense of P10,000,000 under PAS 37",
+      "Capitalize P50,000,000 as an addition to the intangible asset in Year 1"
+    ],
+    "answer": 2,
+    "explanation": "IFRIC 12.21 requires contractual obligations to maintain or restore the infrastructure (other than any upgrade element) to be recognized and measured under PAS 37. The obligation to resurface arises progressively as the road is used, so the provision builds up over the 5-year cycle: P50,000,000 / 5 = P10,000,000 per year (before discounting).\n\nRecognizing P50,000,000 at the start overstates the present obligation, since the wear that creates it has not yet occurred. Waiting until Year 5 ignores the present obligation arising from past use. Resurfacing to maintain the road's condition is not an upgrade that earns additional revenue, so it is not capitalized.",
+    "difficulty": "medium",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)",
+    "reference": "IFRIC 12.21; PAS 37.14"
+  },
+  {
+    "id": "afar-295",
+    "category": "problem",
+    "question": "On October 1, 2027, Island Insurance issued a group of one-year property insurance contracts and received premiums of P1,200,000. It applies the Premium Allocation Approach (PAA) under PFRS 17 and elects to expense insurance acquisition cash flows of P60,000 as incurred. Coverage is provided evenly over time, and the group is not onerous. What is the liability for remaining coverage (LRC) at December 31, 2027?",
+    "options": [
+      "P1,200,000",
+      "P840,000",
+      "P300,000",
+      "P900,000"
+    ],
+    "answer": 3,
+    "explanation": "Under the PAA, the LRC on initial recognition equals premiums received (less acquisition cash flows, unless the entity elects to expense them for coverage periods of one year or less, PFRS 17.59(a)). Insurance revenue is recognized based on the passage of time: P1,200,000 x 3/12 = P300,000.\nLRC = P1,200,000 - P300,000 = P900,000\n\nP1,200,000 fails to recognize any insurance revenue for October-December. P840,000 also deducts the P60,000 acquisition cash flows that the entity elected to expense. P300,000 is the insurance revenue for 2027, not the liability remaining.",
+    "difficulty": "easy",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)",
+    "reference": "PFRS 17.53, 55, 59(a), B126"
+  },
+  {
+    "id": "afar-296",
+    "category": "problem",
+    "question": "A group of insurance contracts measured under PFRS 17's General Measurement Model had an opening contractual service margin (CSM) of P200,000 on January 1, 2028. During 2028: interest accreted on the CSM at the locked-in rate of 5% (on the opening balance); the present value of future cash outflows relating to FUTURE service decreased by P30,000 (a favorable change); and coverage units provided in 2028 were 25, with 75 coverage units expected in future periods. How much of the CSM should be recognized in 2028 insurance revenue?",
+    "options": [
+      "P60,000",
+      "P50,000",
+      "P52,500",
+      "P57,500"
+    ],
+    "answer": 0,
+    "explanation": "PFRS 17.44 adjusts the CSM before releasing it for services provided in the period:\nOpening P200,000 + interest accretion (5% x P200,000) P10,000 + favorable change relating to future service P30,000 = P240,000\nRelease = P240,000 x 25/(25 + 75) = P60,000; closing CSM P180,000.\n\nP50,000 applies 25% to the opening balance only. P52,500 includes interest but ignores the change in estimates relating to future service. P57,500 includes the change in estimates but omits interest accretion.",
+    "difficulty": "hard",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)",
+    "reference": "PFRS 17.44, B119"
+  },
+  {
+    "id": "afar-297",
+    "category": "theory",
+    "question": "Under PFRS 17, how must an insurer divide a portfolio of insurance contracts on initial recognition (level of aggregation)?",
+    "options": [
+      "Into two groups only: profitable and onerous contracts, regardless of issue date",
+      "By individual contract, with no grouping permitted",
+      "By product line only, with contracts of all issue years combined",
+      "Into at least three groups (contracts onerous at initial recognition; contracts with no significant possibility of becoming onerous; and the remaining contracts), with no group containing contracts issued more than one year apart"
+    ],
+    "answer": 3,
+    "explanation": "PFRS 17.16 requires a portfolio (contracts subject to similar risks and managed together, PFRS 17.14) to be divided into a minimum of three groups: onerous at initial recognition, no significant possibility of becoming onerous subsequently, and the remaining contracts. PFRS 17.22 prohibits including contracts issued more than one year apart in the same group (annual cohorts).\n\nTwo groups omit the 'no significant possibility of becoming onerous' group. Individual-contract measurement is not required (an entity may form groups of single contracts, but grouping is the requirement). Combining all issue years violates the annual cohort rule.",
+    "difficulty": "easy",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)",
+    "reference": "PFRS 17.14, 16, 22"
+  },
+  {
+    "id": "afar-298",
+    "category": "theory",
+    "question": "Under PFRS 17's General Measurement Model, a group of contracts is ONEROUS at initial recognition because the fulfilment cash flows are a net outflow. How is this reported?",
+    "options": [
+      "A negative CSM is recognized and amortized over the coverage period",
+      "The net outflow is deferred and recognized as coverage units are provided",
+      "A loss is recognized immediately in profit or loss, the CSM is zero, and a loss component of the liability for remaining coverage is established",
+      "The net outflow is recognized in other comprehensive income until claims are paid"
+    ],
+    "answer": 2,
+    "explanation": "PFRS 17.47 requires an entity to recognize a loss in profit or loss for the net outflow of an onerous group on initial recognition, so that the carrying amount of the liability equals the fulfilment cash flows and the CSM is zero. PFRS 17.49 requires the entity to establish (or increase) a loss component of the liability for remaining coverage.\n\nThe CSM can never be negative; it represents unearned profit only. Deferring the loss or recognizing it in OCI would defer recognition of a loss that PFRS 17 requires immediately.",
+    "difficulty": "medium",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)",
+    "reference": "PFRS 17.47-49"
+  },
+  {
+    "id": "afar-299",
+    "category": "theory",
+    "question": "When is the Variable Fee Approach (VFA) required under PFRS 17?",
+    "options": [
+      "For insurance contracts with direct participation features, where the policyholder participates in a share of a clearly identified pool of underlying items, expects to receive a substantial share of their fair value returns, and a substantial proportion of the amounts paid vary with those underlying items",
+      "For all short-duration contracts with coverage of one year or less",
+      "For reinsurance contracts held",
+      "For any contract with a discretionary participation feature, regardless of whether returns are linked to underlying items"
+    ],
+    "answer": 0,
+    "explanation": "PFRS 17.45 and B101 require the VFA for insurance contracts with direct participation features, defined by three conditions: (a) the contract specifies that the policyholder participates in a share of a clearly identified pool of underlying items; (b) the entity expects to pay the policyholder an amount equal to a substantial share of the fair value returns on the underlying items; and (c) a substantial proportion of any change in the amounts to be paid is expected to vary with the change in fair value of the underlying items.\n\nShort-duration contracts may use the PAA, a simplification. Reinsurance contracts held cannot be measured under the VFA (PFRS 17.B109). A discretionary participation feature alone does not meet the B101 conditions.",
+    "difficulty": "medium",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)",
+    "reference": "PFRS 17.45, B101, B109"
+  },
+  {
+    "id": "afar-300",
+    "category": "theory",
+    "question": "Which condition must be met for a public-to-private service concession arrangement to fall within the scope of IFRIC 12?",
+    "options": [
+      "The operator legally owns the infrastructure throughout and after the concession term",
+      "The operator sets the tariffs freely based on market conditions",
+      "The grantor guarantees a minimum return to the operator in all cases",
+      "The grantor controls or regulates what services the operator must provide, to whom, and at what price, AND controls any significant residual interest in the infrastructure at the end of the term"
+    ],
+    "answer": 3,
+    "explanation": "IFRIC 12.5 applies to arrangements where (a) the grantor controls or regulates what services the operator must provide with the infrastructure, to whom it must provide them, and at what price; and (b) the grantor controls, through ownership, beneficial entitlement or otherwise, any significant residual interest in the infrastructure at the end of the term.\n\nOperator ownership with no residual grantor control, or free pricing by the operator, takes the arrangement outside IFRIC 12 (it may then be PPE or a lease). A guaranteed minimum return affects whether the operator recognizes a financial asset, not whether IFRIC 12 applies.",
+    "difficulty": "medium",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)",
+    "reference": "Philippine Interpretation IFRIC 12.5"
+  },
+  {
+    "id": "afar-301",
+    "category": "theory",
+    "question": "Under IFRIC 12, an operator builds a toll bridge and is paid partly by a grantor-guaranteed minimum amount and partly by tolls collected from users in excess of that minimum. How does the operator recognize the consideration for construction services?",
+    "options": [
+      "It recognizes only an intangible asset because users pay tolls",
+      "It recognizes only a financial asset because a minimum is guaranteed",
+      "It recognizes a financial asset to the extent of the unconditional guaranteed amount and an intangible asset for the remainder (bifurcated model)",
+      "It recognizes the bridge as property, plant and equipment"
+    ],
+    "answer": 2,
+    "explanation": "IFRIC 12.18 states that if the operator is paid for construction services partly by a financial asset (an unconditional right to receive cash from or at the direction of the grantor, including guaranteed shortfalls) and partly by an intangible asset (a right to charge users), each component is accounted for separately. The financial asset is measured first (at the guaranteed amount's fair value), and the remainder of the consideration is the intangible asset.\n\nRecognizing only one asset ignores the mixed nature of the consideration. The bridge is not the operator's PPE because the operator does not control the infrastructure (IFRIC 12.11).",
+    "difficulty": "medium",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)",
+    "reference": "IFRIC 12.11, 15-18"
+  },
+  {
+    "id": "afar-302",
+    "category": "problem",
+    "question": "The Mixing Department of Tagaytay Foods uses FIFO process costing. Data for May 2026: beginning work in process 3,000 units (40% complete as to conversion); units started 17,000; ending work in process 5,000 units (60% complete as to conversion). Conversion costs incurred in May were P504,000. What is the FIFO conversion cost per equivalent unit?",
+    "options": [
+      "P28.00",
+      "P31.11",
+      "P30.00",
+      "P26.81"
+    ],
+    "answer": 2,
+    "explanation": "Units completed = 3,000 + 17,000 - 5,000 = 15,000; started and completed = 15,000 - 3,000 = 12,000.\nFIFO conversion EUP:\n- To complete beginning WIP: 3,000 x 60% = 1,800\n- Started and completed: 12,000\n- Ending WIP: 5,000 x 60% = 3,000\nTotal = 16,800; cost per EUP = P504,000 / 16,800 = P30.00\n\nP28.00 uses weighted-average EUP (18,000 = 15,000 completed + 3,000) with only current costs. P31.11 uses the 40% already done on beginning WIP (1,200) instead of the 60% needed to complete it. P26.81 counts ending WIP as fully complete (5,000).",
+    "difficulty": "medium",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Process Costing) - FIFO method"
+  },
+  {
+    "id": "afar-303",
+    "category": "problem",
+    "question": "Department 1 of Batangas Plastics uses FIFO process costing; materials are added at the start and conversion occurs evenly. Beginning work in process: 2,000 units, 30% converted, with costs of P58,000. Started during June 2026: 10,000 units. Ending work in process: 1,500 units, 40% converted. June costs: materials P250,000; conversion P199,500. What is the total cost of units completed and transferred out in June?",
+    "options": [
+      "P432,000",
+      "P462,000",
+      "P507,500",
+      "P458,600"
+    ],
+    "answer": 3,
+    "explanation": "Completed = 2,000 + 10,000 - 1,500 = 10,500; started and completed = 8,500.\nEUP (FIFO): materials = 0 (beginning WIP already has materials) + 8,500 + 1,500 = 10,000 -> P250,000 / 10,000 = P25.00\nConversion = 2,000 x 70% + 8,500 + 1,500 x 40% = 10,500 -> P199,500 / 10,500 = P19.00\nTransferred out:\n- Beginning WIP cost P58,000\n- Cost to complete beginning WIP: 1,400 x P19 = P26,600\n- Started and completed: 8,500 x P44 = P374,000\nTotal = P458,600 (ending WIP = P48,900; total costs P507,500 reconcile).\n\nP432,000 omits the conversion cost to complete beginning WIP. P462,000 prices all 10,500 completed units at the current P44 and ignores the actual beginning WIP cost. P507,500 transfers all costs and leaves nothing in ending WIP.",
+    "difficulty": "hard",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Process Costing) - FIFO method"
+  },
+  {
+    "id": "afar-304",
+    "category": "problem",
+    "question": "Department 2 of Laguna Textiles received 10,000 units from Department 1 at a transferred-in cost of P285,000. Normal lost units of 500 occurred at the START of Department 2's process (the method of neglect is used, so lost units are excluded from equivalent units). During the month, 8,000 units were completed and transferred to finished goods, and 1,500 units remained in ending work in process, 40% converted. Department 2's conversion costs were P172,000. There was no beginning work in process. What is the cost of the units transferred to finished goods?",
+    "options": [
+      "P400,000",
+      "P388,000",
+      "P457,000",
+      "P240,000"
+    ],
+    "answer": 0,
+    "explanation": "Under the method of neglect, normal lost units are left out of EUP, so their cost is absorbed by the good units through a higher unit cost.\nTransferred-in EUP = 8,000 + 1,500 = 9,500 -> P285,000 / 9,500 = P30.00 (up from P28.50)\nConversion EUP = 8,000 + 1,500 x 40% = 8,600 -> P172,000 / 8,600 = P20.00\nTransferred to FG = 8,000 x (P30 + P20) = P400,000 (ending WIP P57,000).\n\nP388,000 includes the 500 lost units in transferred-in EUP (P285,000 / 10,000 = P28.50), so the lost units' cost is never reassigned to good units. P457,000 transfers all costs and ignores ending WIP. P240,000 includes only the transferred-in cost and omits Department 2's conversion cost.",
+    "difficulty": "hard",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Process Costing) - lost units and transferred-in costs"
+  },
+  {
+    "id": "afar-305",
+    "category": "problem",
+    "question": "Joint processing costs of P600,000 produce 20,000 units of Product A (sales value at split-off P36 per unit) and 40,000 units of Product B (sales value at split-off P12 per unit). Using the SALES VALUE AT SPLIT-OFF method, how much joint cost is allocated to Product A?",
+    "options": [
+      "P200,000",
+      "P300,000",
+      "P360,000",
+      "P240,000"
+    ],
+    "answer": 2,
+    "explanation": "Sales value at split-off: A = 20,000 x P36 = P720,000; B = 40,000 x P12 = P480,000; total P1,200,000.\nA's share = P600,000 x P720,000/P1,200,000 = P360,000\n\nP200,000 uses the physical units method (20,000/60,000). P300,000 splits the joint cost equally. P240,000 is Product B's allocation.",
+    "difficulty": "easy",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Joint Products - sales value at split-off)"
+  },
+  {
+    "id": "afar-306",
+    "category": "problem",
+    "question": "Product Y, a joint product, can be sold at split-off for P25 per unit or processed further at an additional cost of P80,000 and sold for P35 per unit. A batch yields 10,000 units of Y, and P150,000 of joint cost is allocated to Y. What should the company do, and what is the effect on profit?",
+    "options": [
+      "Sell at split-off; processing further reduces profit by P130,000",
+      "Process further; profit increases by P120,000",
+      "Process further; profit increases by P100,000",
+      "Process further; profit increases by P20,000"
+    ],
+    "answer": 3,
+    "explanation": "Only incremental amounts matter; the joint cost is incurred either way and is irrelevant.\nIncremental revenue = 10,000 x (P35 - P25) = P100,000\nIncremental cost = P80,000\nIncremental profit = P20,000 -> process further.\n\nThe 'P130,000 reduction' deducts the P150,000 allocated joint cost from the P20,000 incremental profit. P120,000 is the total profit of Y if processed further (P350,000 - P80,000 - P150,000), not the increase versus selling at split-off. P100,000 ignores the further processing cost.",
+    "difficulty": "easy",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Joint Products - sell or process further)"
+  },
+  {
+    "id": "afar-307",
+    "category": "problem",
+    "question": "A joint process costing P500,000 produced 10,000 units of main product M and 2,000 units of by-product B. B sells for P15 per unit after further processing and selling costs of P3 per unit. The company recognizes by-products at the time of PRODUCTION by deducting their net realizable value from the joint cost of the main product. During the period, 8,000 units of M were sold at P80 per unit; there was no beginning inventory. What is the gross profit on product M?",
+    "options": [
+      "P240,000",
+      "P264,000",
+      "P259,200",
+      "P164,000"
+    ],
+    "answer": 2,
+    "explanation": "NRV of by-product = 2,000 x (P15 - P3) = P24,000\nCost assigned to M = P500,000 - P24,000 = P476,000 (P47.60 per unit)\nCOGS = 8,000 x P47.60 = P380,800\nGross profit = P640,000 - P380,800 = P259,200\n\nP240,000 ignores the by-product entirely (COGS = 8,000 x P50). P264,000 treats the by-product NRV as other income added to gross profit (the sale-date method) instead of reducing inventory cost, so part of the benefit stays in M's ending inventory under the required method. P164,000 charges all of M's cost to COGS, ignoring the 2,000 units in ending inventory.",
+    "difficulty": "hard",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (By-products - production method)"
+  },
+  {
+    "id": "afar-308",
+    "category": "problem",
+    "question": "Cebu Metalworks makes Product X (1,000 units; 2,000 direct labor hours; 30 setups; 3,000 machine hours) and Product Z (4,000 units; 8,000 direct labor hours; 10 setups; 9,000 machine hours). Overhead is P1,200,000: setup costs P480,000 and machining costs P720,000. Currently, overhead is applied using a plantwide rate per direct labor hour. Under activity-based costing (setups by number of setups; machining by machine hours), what is the overhead cost per unit of Product X?",
+    "options": [
+      "P240.00",
+      "P300.00",
+      "P276.00",
+      "P540.00"
+    ],
+    "answer": 3,
+    "explanation": "Activity rates: setups P480,000 / 40 = P12,000 per setup; machining P720,000 / 12,000 MH = P60 per MH.\nX overhead = 30 x P12,000 + 3,000 x P60 = P360,000 + P180,000 = P540,000 -> P540.00 per unit.\n\nP240.00 is the traditional cost (P1,200,000 / 10,000 DLH = P120 x 2,000 DLH / 1,000 units). P300.00 is only the amount by which the traditional system undercosts X per unit. P276.00 allocates setup costs by units produced (P480,000 x 1,000/5,000 = P96,000) instead of by number of setups.",
+    "difficulty": "medium",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Activity-Based Costing)"
+  },
+  {
+    "id": "afar-309",
+    "category": "problem",
+    "question": "Davao Electronics uses backflush costing with TWO trigger points: the purchase of materials (debited to Raw and In-Process Inventory) and the SALE of finished goods (no Finished Goods account is used). In 2026, it purchased materials of P500,000 and incurred conversion costs of P300,000. It completed 10,000 units and sold 9,500 units. Standard costs per unit are materials P48 and conversion P30. There were no beginning inventories. What is the ending balance of Raw and In-Process Inventory?",
+    "options": [
+      "P44,000",
+      "P20,000",
+      "P59,000",
+      "P0"
+    ],
+    "answer": 0,
+    "explanation": "With sale as the second trigger, standard costs are backflushed only for units SOLD. Materials for the 500 completed-but-unsold units remain in Raw and In-Process (RIP).\nRIP = P500,000 - 9,500 x P48 = P44,000\nConversion costs are charged to Conversion Costs Control and applied to Cost of Goods Sold (9,500 x P30), not to RIP.\n\nP20,000 backflushes materials for all 10,000 completed units, which is the result when completion (not sale) is the trigger. P59,000 adds conversion cost for the 500 unsold units (500 x P30 = P15,000) to RIP. P0 assumes all purchased materials were charged out.",
+    "difficulty": "hard",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Backflush / JIT Costing)"
+  },
+  {
+    "id": "afar-310",
+    "category": "problem",
+    "question": "Service departments S1 (cost P140,000) and S2 (cost P90,000) support production departments P1 and P2. S1 provides 30% of its services to S2, 40% to P1, and 30% to P2. S2 provides 10% to S1, 50% to P1, and 40% to P2. Using the DIRECT method, what total service department cost is allocated to P1?",
+    "options": [
+      "P129,333",
+      "P101,000",
+      "P130,000",
+      "P230,000"
+    ],
+    "answer": 2,
+    "explanation": "The direct method ignores services between service departments and allocates using only production-department proportions.\nS1 to P1: P140,000 x 40/70 = P80,000\nS2 to P1: P90,000 x 50/90 = P50,000\nTotal = P130,000\n\nP129,333 is the step-down result (S1 first: P56,000 + (P90,000 + P42,000) x 5/9). P101,000 applies the gross percentages (40% and 50%) without re-basing to production departments, leaving costs unallocated. P230,000 assigns all service costs to P1.",
+    "difficulty": "easy",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Service Cost Allocation - direct method)"
+  },
+  {
+    "id": "afar-311",
+    "category": "problem",
+    "question": "Job 301 at Pampanga Furniture (1,000 chairs) has accumulated total manufacturing costs of P200,000 (P200 per chair). Final inspection found 50 chairs spoiled; they can be sold for P60 each. The spoilage is NORMAL and attributable to the exacting production process in general (not to Job 301's specifications), and the predetermined overhead rate includes an allowance for normal spoilage. What is the unit cost of the good chairs in Job 301?",
+    "options": [
+      "P207.37",
+      "P210.53",
+      "P197.00",
+      "P200.00"
+    ],
+    "answer": 3,
+    "explanation": "When normal spoilage is common to all jobs, the spoiled units are removed from the job at full cost: Spoiled goods inventory 50 x P60 = P3,000; Factory overhead control 50 x (P200 - P60) = P7,000; credit Work in Process P10,000. The good units keep their cost: (P200,000 - P10,000) / 950 = P200.00.\n\nP207.37 is the treatment for spoilage attributable to the SPECIFIC job: only the P3,000 disposal value is credited, (P200,000 - P3,000) / 950. P210.53 credits nothing and spreads P200,000 over 950 good units. P197.00 credits only the disposal value but divides by all 1,000 units, including the spoiled ones.",
+    "difficulty": "medium",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Job-Order Costing - spoilage)"
+  },
+  {
+    "id": "afar-312",
+    "category": "problem",
+    "question": "Rizal Manufacturing uses normal costing and applies factory overhead at 150% of direct labor cost. Data for 2026: raw materials (all direct), January 1 P80,000; purchases P520,000; raw materials, December 31 P60,000; direct labor P400,000; work in process, January 1 P120,000; work in process, December 31 P150,000. What is the cost of goods manufactured?",
+    "options": [
+      "P1,510,000",
+      "P1,540,000",
+      "P1,490,000",
+      "P910,000"
+    ],
+    "answer": 0,
+    "explanation": "Direct materials used = P80,000 + P520,000 - P60,000 = P540,000\nApplied overhead = 150% x P400,000 = P600,000\nTotal manufacturing cost = P540,000 + P400,000 + P600,000 = P1,540,000\nCOGM = P1,540,000 + P120,000 - P150,000 = P1,510,000\n\nP1,540,000 is total manufacturing cost, ignoring the change in work in process. P1,490,000 uses purchases (P520,000) instead of materials used. P910,000 omits applied overhead.",
+    "difficulty": "easy",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Cost of Goods Manufactured; normal costing)"
+  },
+  {
+    "id": "afar-313",
+    "category": "problem",
+    "question": "Quezon Corp. uses normal costing. For 2026, applied factory overhead was P800,000 and actual overhead was P860,000. The applied overhead in the year-end balances was: work in process P80,000; finished goods P120,000; cost of goods sold P600,000. Before adjustment, total balances were: work in process P300,000; finished goods P500,000; cost of goods sold P2,500,000. The difference is material and is prorated based on the APPLIED OVERHEAD in each account. What is the adjusted cost of goods sold?",
+    "options": [
+      "P2,560,000",
+      "P2,545,455",
+      "P2,545,000",
+      "P2,440,000"
+    ],
+    "answer": 2,
+    "explanation": "Underapplied overhead = P860,000 - P800,000 = P60,000.\nShare to COGS = P60,000 x P600,000/P800,000 = P45,000\nAdjusted COGS = P2,500,000 + P45,000 = P2,545,000\n\nP2,560,000 closes the entire underapplied amount to COGS (acceptable only if immaterial). P2,545,455 prorates on total ending balances (P2,500,000/P3,300,000) rather than on applied overhead. P2,440,000 treats the variance as overapplied and deducts it.",
+    "difficulty": "hard",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Normal costing - disposition of under/overapplied overhead)"
+  },
+  {
+    "id": "afar-314",
+    "category": "problem",
+    "question": "In the Finishing Department of Iloilo Beverages, materials (bottles) are added at the END of the process. Under weighted-average process costing, May 2026 data: beginning work in process 1,000 units (50% converted); units started 10,000; units completed 9,000; ending work in process 2,000 units (70% converted). Materials costs for the month (beginning WIP had none) were P270,000. What is the materials cost per equivalent unit?",
+    "options": [
+      "P24.55",
+      "P25.96",
+      "P27.00",
+      "P30.00"
+    ],
+    "answer": 3,
+    "explanation": "Because materials are added only at the end, ending work in process (70% converted) has received NO materials. Materials EUP = 9,000 completed + 0 = 9,000. Cost per EUP = P270,000 / 9,000 = P30.00.\n\nP24.55 treats ending WIP as having 100% materials (11,000 EUP), as if materials were added at the start. P25.96 applies the 70% conversion stage to materials (10,400 EUP). P27.00 divides by units started (10,000).",
+    "difficulty": "easy",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Process Costing) - weighted average"
+  },
+  {
+    "id": "afar-315",
+    "category": "problem",
+    "question": "Joint costs of P450,000 produce Products M and N, both processed further. M's final sales value is P600,000 after separable costs of P100,000; N's final sales value is P400,000 after separable costs of P150,000. Using the CONSTANT GROSS-MARGIN PERCENTAGE NRV method, how much joint cost is allocated to Product M?",
+    "options": [
+      "P300,000",
+      "P270,000",
+      "P320,000",
+      "P420,000"
+    ],
+    "answer": 2,
+    "explanation": "Overall gross margin = P1,000,000 - (P450,000 + P250,000) = P300,000 -> 30% of sales.\nM: sales P600,000 - gross margin 30% (P180,000) = total cost P420,000 - separable P100,000 = joint cost P320,000.\n(N: P400,000 - P120,000 - P150,000 = P130,000; total P450,000.)\n\nP300,000 uses the NRV method (P500,000/P750,000). P270,000 uses relative final sales values (60%). P420,000 is M's total cost (joint plus separable), not the joint cost allocated.",
+    "difficulty": "hard",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Joint Products - constant gross-margin percentage method)"
+  },
+  {
+    "id": "afar-316",
+    "category": "problem",
+    "question": "Bulacan Precision has two production departments. Department A (machine-intensive) has budgeted overhead of P600,000, 20,000 machine hours and 10,000 direct labor hours, and applies overhead per machine hour. Department B (labor-intensive) has budgeted overhead of P400,000 and 40,000 direct labor hours, and applies overhead per direct labor hour. Job 77 used 50 machine hours and 20 direct labor hours in A, and 10 machine hours and 60 direct labor hours in B. Using DEPARTMENTAL rates, how much overhead is applied to Job 77?",
+    "options": [
+      "P2,100",
+      "P1,600",
+      "P1,800",
+      "P2,600"
+    ],
+    "answer": 0,
+    "explanation": "Department A rate = P600,000 / 20,000 MH = P30 per MH; Department B rate = P400,000 / 40,000 DLH = P10 per DLH.\nJob 77 = 50 MH x P30 + 60 DLH x P10 = P1,500 + P600 = P2,100\n\nP1,600 uses a plantwide rate (P1,000,000 / 50,000 DLH = P20 x 80 DLH). P1,800 applies Department A's overhead on direct labor hours (P600,000 / 10,000 DLH = P60 x 20). P2,600 applies both departmental rates to the job's total hours (60 MH x P30 + 80 DLH x P10).",
+    "difficulty": "medium",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Job-Order Costing - departmental overhead rates)"
+  },
+  {
+    "id": "afar-317",
+    "category": "problem",
+    "question": "Department 2 of Pangasinan Chemicals uses weighted-average process costing. Materials are added when the process is 50% complete; conversion occurs evenly. Beginning work in process: 2,000 units, 30% converted (transferred-in cost P62,000; conversion cost P9,000; no materials yet). During the month, 18,000 units were received from Department 1 (transferred-in cost P558,000); materials cost P300,000 and conversion cost P331,400 were incurred. 16,000 units were completed; ending work in process is 4,000 units, 60% converted. What is the cost of ending work in process?",
+    "options": [
+      "P168,400",
+      "P104,400",
+      "P154,800",
+      "P228,400"
+    ],
+    "answer": 3,
+    "explanation": "EUP (weighted average):\n- Transferred-in: 16,000 + 4,000 = 20,000 -> (P62,000 + P558,000) / 20,000 = P31.00\n- Materials (ending WIP at 60% has passed the 50% point): 16,000 + 4,000 = 20,000 -> P300,000 / 20,000 = P15.00\n- Conversion: 16,000 + 4,000 x 60% = 18,400 -> (P9,000 + P331,400) / 18,400 = P18.50\nEnding WIP = 4,000 x P31 + 4,000 x P15 + 2,400 x P18.50 = P124,000 + P60,000 + P44,400 = P228,400\n\nP168,400 omits materials, as if ending WIP had not yet reached the 50% point. P104,400 omits the transferred-in cost, which is always 100% complete in the receiving department. P154,800 applies the 60% conversion stage to all cost elements.",
+    "difficulty": "hard",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Process Costing) - weighted average with transferred-in costs"
+  },
+  {
+    "id": "afar-318",
+    "category": "theory",
+    "question": "In the activity-based costing hierarchy, which of the following is a FACILITY-SUSTAINING (facility-level) cost?",
+    "options": [
+      "Machine setup costs for each production run",
+      "Direct materials used in each unit",
+      "Depreciation and insurance of the factory building",
+      "Engineering costs of maintaining a product's design"
+    ],
+    "answer": 2,
+    "explanation": "Facility-sustaining costs support the organization's general manufacturing process and cannot be traced to specific units, batches or products, such as factory building depreciation, property insurance and plant management salaries.\n\nSetup costs are batch-level (they vary with the number of production runs). Direct materials are unit-level. Maintaining a product's design is product-sustaining (product-level).",
+    "difficulty": "easy",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Activity-Based Costing - cost hierarchy)"
+  },
+  {
+    "id": "afar-319",
+    "category": "theory",
+    "question": "Backflush costing is MOST appropriate for a company that:",
+    "options": [
+      "Carries large and fluctuating work-in-process inventories",
+      "Needs a detailed audit trail of the cost of each unit at each stage of production",
+      "Has long production cycles for custom orders",
+      "Uses just-in-time production with low and stable inventory levels, short production cycles, and reliable standard costs"
+    ],
+    "answer": 3,
+    "explanation": "Backflush costing omits recording some or all journal entries for the stages from purchase to sale and works backward using standard costs at trigger points. It is suitable when inventories are minimal (as in JIT), production cycles are short and standard costs are reliable, because the costs of skipped stages are then insignificant.\n\nLarge or fluctuating WIP would be misstated if not tracked. A detailed audit trail is the main WEAKNESS of backflush costing. Long-cycle custom orders call for job-order costing.",
+    "difficulty": "hard",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Backflush / JIT Costing)"
+  },
+  {
+    "id": "afar-320",
+    "category": "theory",
+    "question": "Process costing is MOST appropriate for which type of production?",
+    "options": [
+      "Continuous mass production of homogeneous units, such as cement, flour or bottled beverages",
+      "Custom construction of yachts built to customer specifications",
+      "Audit engagements of a professional services firm",
+      "Printing jobs with distinct customer orders"
+    ],
+    "answer": 0,
+    "explanation": "Process costing accumulates costs by department or process and averages them over large numbers of identical (homogeneous) units, making it suitable for continuous mass production such as cement, chemicals, flour milling and beverages.\n\nCustom yachts, audit engagements and distinct printing orders are separately identifiable jobs, for which job-order costing is used.",
+    "difficulty": "easy",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Process Costing)"
+  },
+  {
+    "id": "afar-321",
+    "category": "theory",
+    "question": "In job-order costing, scrap from a production run has a small sales value. If the scrap is attributable to a SPECIFIC job, how is its sales value usually recorded when sold?",
+    "options": [
+      "As a credit to Factory Overhead Control, spreading the benefit to all jobs",
+      "As an addition to Spoiled Goods Inventory",
+      "As a credit to Work in Process for that job, reducing the job's cost",
+      "As a debit to Loss from Abnormal Spoilage"
+    ],
+    "answer": 2,
+    "explanation": "When scrap can be traced to a specific job (for example, because of that job's special specifications), its sales value reduces that job's cost (Dr Cash/Receivable, Cr Work in Process - Job X). When scrap is common to all jobs, the sales value is credited to Factory Overhead Control (or reported as other income if immaterial).\n\nCrediting Factory Overhead Control is for scrap common to all jobs. Spoiled Goods Inventory is used for spoiled units, not scrap. Scrap is not a loss from abnormal spoilage; it reduces cost.",
+    "difficulty": "hard",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Job-Order Costing - scrap)"
+  },
+  {
+    "id": "afar-322",
+    "category": "theory",
+    "question": "Why is the allocation of joint costs NOT relevant when deciding whether to sell a joint product at split-off or process it further?",
+    "options": [
+      "Joint costs are always allocated using physical units, which do not reflect value",
+      "Joint costs are period costs that are expensed immediately",
+      "Joint costs are included only when the product is a by-product",
+      "Joint costs are incurred regardless of the decision, so they are sunk for that decision; only incremental revenues and incremental separable costs matter"
+    ],
+    "answer": 3,
+    "explanation": "At the split-off point, joint costs have already been incurred and do not change whether a product is sold at split-off or processed further. The decision rule is to process further if incremental revenue exceeds incremental (separable) cost. Joint cost allocation is needed for inventory costing and financial reporting, not for this decision.\n\nJoint costs can be allocated by several methods (physical units, sales value at split-off, NRV, constant gross margin). They are product costs, not period costs. The by-product statement has no basis.",
+    "difficulty": "medium",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Joint Products - decision relevance)"
+  },
+  {
+    "id": "afar-323",
+    "category": "theory",
+    "question": "Under which condition do the weighted-average and FIFO methods of process costing produce the SAME cost per equivalent unit?",
+    "options": [
+      "When there is no ending work in process inventory",
+      "When there is no beginning work in process inventory",
+      "When materials are added at the start of the process",
+      "When all units started are completed during the period"
+    ],
+    "answer": 1,
+    "explanation": "The two methods differ only in how they treat beginning work in process: weighted average combines its costs and work with the current period's, while FIFO separates them. With no beginning WIP, both methods have the same equivalent units and the same costs, so they give identical unit costs.\n\nWith beginning WIP present, the methods still differ even if there is no ending WIP, materials are added at the start, or all units started are completed.",
+    "difficulty": "easy",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Process Costing) - weighted average vs. FIFO"
+  },
+  {
+    "id": "afar-324",
+    "category": "theory",
+    "question": "In joint product costing, the SPLIT-OFF POINT is:",
+    "options": [
+      "The point in the production process at which joint products become separately identifiable",
+      "The point at which by-products are sold",
+      "The point at which separable costs begin to be allocated using physical units",
+      "The end of the accounting period, when joint costs are allocated"
+    ],
+    "answer": 0,
+    "explanation": "The split-off point is the juncture in a joint production process where two or more products become separately identifiable. Costs incurred before it are joint costs; costs incurred after it are separable costs traced to each product.\n\nBy-products are sold later, and their sale does not define split-off. Separable costs are traced, not allocated. Split-off is a production event, not a reporting date.",
+    "difficulty": "easy",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Joint Products)"
+  },
+  {
+    "id": "afar-325",
+    "category": "theory",
+    "question": "Compared with the direct and step-down methods, which statement about the RECIPROCAL method of allocating service department costs is correct?",
+    "options": [
+      "It ignores services between service departments, which makes it the simplest method",
+      "It allocates more total service cost to production departments than the other methods",
+      "It fully recognizes the services that service departments provide to each other, making it the most theoretically accurate method, although total costs allocated to production departments are the same under all three methods",
+      "It recognizes only one-way services between service departments, starting with the department that serves the most others"
+    ],
+    "answer": 2,
+    "explanation": "The reciprocal method solves simultaneous equations so that each service department's total (reciprocal) cost includes its share of the other service departments' costs. It fully reflects mutual services, which makes it the most theoretically accurate. In all three methods, the total amount ultimately assigned to production departments equals the total service department costs; only the distribution among production departments changes.\n\nIgnoring inter-service-department services describes the direct method. One-way recognition in a sequence describes the step-down method. No method allocates more than the total costs incurred.",
+    "difficulty": "hard",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Service Cost Allocation)"
+  },
+  {
+    "id": "afar-326",
+    "category": "theory",
+    "question": "In designing an activity-based costing system, what is the MOST important criterion for selecting a cost driver for an activity cost pool?",
+    "options": [
+      "The driver that assigns the most cost to high-volume products",
+      "The driver that is also used to allocate costs under the traditional plantwide rate",
+      "The driver that yields the lowest overhead rate",
+      "A cause-and-effect relationship between the driver and the costs in the pool, such as the number of purchase orders for purchasing costs"
+    ],
+    "answer": 3,
+    "explanation": "An activity cost driver should be the factor that causes the activity's costs to change, so costs are assigned to products in proportion to the resources they actually consume. For a purchasing activity, the number of purchase orders processed is a typical cause-and-effect driver.\n\nChoosing drivers to favor high-volume products, to match the traditional volume-based base, or to minimize the rate defeats the purpose of ABC, which is to correct the distortions of volume-based allocation.",
+    "difficulty": "medium",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Activity-Based Costing - cost drivers)"
+  },
+  {
+    "id": "afar-327",
+    "category": "theory",
+    "question": "Under process costing, inspection takes place at the END of the process and spoilage is NORMAL. Ending work in process is 70% complete. How is the cost of normal spoilage assigned?",
+    "options": [
+      "Only to the good units completed and transferred out, because ending work in process has not yet reached the inspection point",
+      "Proportionately to units completed and ending work in process based on equivalent units",
+      "To a Loss from Spoilage account as a period expense",
+      "Only to ending work in process"
+    ],
+    "answer": 0,
+    "explanation": "Normal spoilage is a product cost of the good units that have passed the inspection point. When inspection occurs at the end of the process, only units completed have passed it, so the entire cost of normal spoilage is added to the cost of good units transferred out; ending work in process (70%) receives none.\n\nAllocating to ending WIP would be appropriate only if WIP had passed the inspection point. Recognizing a period loss is the treatment for ABNORMAL spoilage.",
+    "difficulty": "hard",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Process Costing) - spoilage"
   }
 ]

@@ -712,5 +712,467 @@
     "question": "Under the equity method in separate FS, how are dividends and investee OCI treated?",
     "answer": "Dividends reduce the investment carrying amount; the investor's share of investee OCI is recognized in its OCI and increases (or decreases) the investment.",
     "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "fc-afar-103",
+    "subjectCode": "AFAR",
+    "question": "Under PFRS 10, what three things must a parent do in consolidation procedures (PFRS 10.B86)?",
+    "answer": "(a) Combine like items of assets, liabilities, equity, income, expenses and cash flows; (b) offset the parent's investment against its share of the subsidiary's equity; (c) eliminate intragroup balances, transactions and unrealized profits or losses in full.",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "fc-afar-104",
+    "subjectCode": "AFAR",
+    "question": "Under PFRS 10, when does a parent begin and stop consolidating a subsidiary?",
+    "answer": "From the date the investor obtains control until the date it ceases to control the subsidiary (PFRS 10.20).",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "fc-afar-105",
+    "subjectCode": "AFAR",
+    "question": "On loss of control under PFRS 10, how is the gain or loss computed?",
+    "answer": "Fair value of consideration received + fair value of any retained interest + carrying amount of NCI derecognized, less carrying amount of the subsidiary's net assets (including goodwill); amounts in OCI are reclassified or transferred as if the assets were disposed of (PFRS 10.B98-B99).",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "fc-afar-106",
+    "subjectCode": "AFAR",
+    "question": "Under PFRS 10, how is an intragroup sale of depreciable equipment at a gain handled in years after the sale?",
+    "answer": "Eliminate the remaining unrealized gain and reduce the excess depreciation each year; the gain is realized through depreciation over the asset's remaining life (upstream sales affect NCI; downstream sales do not).",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "fc-afar-107",
+    "subjectCode": "AFAR",
+    "question": "What is a 'de facto agent' under PFRS 10?",
+    "answer": "A party that acts on the investor's behalf because of its relationship with the investor (e.g., related parties or a party that cannot sell its interest without the investor's approval); the investor considers that party's decision-making rights with its own when assessing control (PFRS 10.B74-B75).",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "fc-afar-108",
+    "subjectCode": "AFAR",
+    "question": "Under PFRS 10, what is an investment entity's required treatment of its subsidiaries?",
+    "answer": "Measure them at fair value through profit or loss under PFRS 9 instead of consolidating, except subsidiaries that provide investment-related services, which are consolidated (PFRS 10.31-32).",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "fc-afar-109",
+    "subjectCode": "AFAR",
+    "question": "How is a goodwill impairment loss allocated when NCI is measured at fair value?",
+    "answer": "Between the parent and NCI on the same basis as profit or loss is allocated (PAS 36 Appendix C); under the proportionate-share method, the recognized goodwill is the parent's only, so the impairment is charged to the parent.",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "fc-afar-110",
+    "subjectCode": "AFAR",
+    "question": "Under PFRS 10, how are intragroup bonds acquired from outsiders treated in consolidation?",
+    "answer": "They are treated as retired: the difference between the bonds' carrying amount and the price paid is a constructive gain or loss on extinguishment recognized in consolidated profit or loss; intragroup interest income/expense and the investment/payable are eliminated.",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "fc-afar-111",
+    "subjectCode": "AFAR",
+    "question": "Under PFRS 10, may the reporting dates of a parent and subsidiary differ?",
+    "answer": "Only if impracticable to prepare additional statements; the subsidiary's statements are then adjusted for significant transactions, and the difference must be no more than three months (PFRS 10.B92-B93).",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "fc-afar-112",
+    "subjectCode": "AFAR",
+    "question": "Under PFRS 9, what are the three types of hedging relationships?",
+    "answer": "Fair value hedge, cash flow hedge, and hedge of a net investment in a foreign operation (PFRS 9.6.5.2).",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "fc-afar-113",
+    "subjectCode": "AFAR",
+    "question": "What are the three hedge effectiveness requirements under PFRS 9.6.4.1(c)?",
+    "answer": "(1) An economic relationship exists between the hedged item and hedging instrument; (2) credit risk does not dominate the value changes; (3) the hedge ratio matches the quantities actually used for risk management. The 80%-125% test no longer applies.",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "fc-afar-114",
+    "subjectCode": "AFAR",
+    "question": "Under PFRS 9, how is the cash flow hedge reserve measured?",
+    "answer": "At the lower of the cumulative gain or loss on the hedging instrument and the cumulative change in fair value (present value) of the hedged item since inception; any excess on the instrument is ineffectiveness in profit or loss (PFRS 9.6.5.11).",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "fc-afar-115",
+    "subjectCode": "AFAR",
+    "question": "In a cash flow hedge of a forecast purchase of inventory, what happens to the cash flow hedge reserve when the inventory is purchased?",
+    "answer": "It is removed from the reserve and included directly in the initial cost of the inventory (basis adjustment); this is not a reclassification adjustment and does not affect OCI (PFRS 9.6.5.11(d)(i)).",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "fc-afar-116",
+    "subjectCode": "AFAR",
+    "question": "How may a hedge of the foreign currency risk of a firm commitment be accounted for under PFRS 9?",
+    "answer": "Either as a fair value hedge or as a cash flow hedge (PFRS 9.6.5.4).",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "fc-afar-117",
+    "subjectCode": "AFAR",
+    "question": "How is an undesignated (economic hedge) forward contract accounted for?",
+    "answer": "As a derivative at fair value through profit or loss; its gains and losses are recognized in profit or loss and often offset exchange differences on the related foreign currency monetary item.",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "fc-afar-118",
+    "subjectCode": "AFAR",
+    "question": "When is an embedded derivative separated from its host contract under PFRS 9?",
+    "answer": "Only when the host is NOT a financial asset in PFRS 9's scope, its economic characteristics are not closely related to the host's, a separate instrument with the same terms would be a derivative, and the hybrid is not measured at FVPL (PFRS 9.4.3.3).",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "fc-afar-119",
+    "subjectCode": "AFAR",
+    "question": "Under PFRS 9, what happens to amounts in the cash flow hedge reserve when hedge accounting is discontinued?",
+    "answer": "If the hedged cash flows are still expected to occur, the amount stays in the reserve until they occur; if they are no longer expected to occur, it is reclassified to profit or loss immediately (PFRS 9.6.5.12).",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "fc-afar-120",
+    "subjectCode": "AFAR",
+    "question": "What are the components of an option's fair value, and which may be designated as a hedging instrument?",
+    "answer": "Intrinsic value and time value. An entity may designate only the intrinsic value; changes in the excluded time value are then deferred in OCI as a cost of hedging (PFRS 9.6.2.4(a), 6.5.15).",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "fc-afar-121",
+    "subjectCode": "AFAR",
+    "question": "Under PAS 21, what is the difference between functional currency and presentation currency?",
+    "answer": "Functional currency is the currency of the primary economic environment in which the entity operates; presentation currency is the currency in which the financial statements are presented (PAS 21.8).",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "fc-afar-122",
+    "subjectCode": "AFAR",
+    "question": "Under PAS 21, at what rate is a foreign currency transaction initially recorded?",
+    "answer": "At the spot exchange rate at the date of the transaction; an average rate for a period may be used if rates do not fluctuate significantly (PAS 21.21-22).",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "fc-afar-123",
+    "subjectCode": "AFAR",
+    "question": "Under PAS 21, where are exchange differences on settlement or retranslation of monetary items recognized?",
+    "answer": "In profit or loss in the period they arise (PAS 21.28), except those on a monetary item forming part of a net investment in a foreign operation, which go to OCI in the consolidated statements (PAS 21.32).",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "fc-afar-124",
+    "subjectCode": "AFAR",
+    "question": "Under IFRIC 22, what is the date of the transaction for an advance payment or receipt in foreign currency?",
+    "answer": "The date the entity initially recognizes the non-monetary prepayment asset or deferred income liability; the related asset, expense or income is recorded at that date's rate.",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "fc-afar-125",
+    "subjectCode": "AFAR",
+    "question": "How is goodwill arising on the acquisition of a foreign operation translated under PAS 21?",
+    "answer": "It is treated as an asset of the foreign operation and translated at the closing rate; the resulting difference goes to OCI (PAS 21.47).",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "fc-afar-126",
+    "subjectCode": "AFAR",
+    "question": "On disposal of a foreign operation, what happens to the cumulative translation differences in equity?",
+    "answer": "They are reclassified from equity to profit or loss when the gain or loss on disposal is recognized (PAS 21.48).",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "fc-afar-127",
+    "subjectCode": "AFAR",
+    "question": "How is a change in functional currency accounted for under PAS 21?",
+    "answer": "Prospectively from the date of change, translating all items at the exchange rate at that date; translated amounts of non-monetary items become their historical cost (PAS 21.35-37).",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "fc-afar-128",
+    "subjectCode": "AFAR",
+    "question": "Under PAS 29, which items are NOT restated in a hyperinflationary entity's statement of financial position at the reporting date?",
+    "answer": "Monetary items (and items already carried at current amounts), because they are already expressed in the measuring unit current at the reporting date (PAS 29.12).",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "fc-afar-129",
+    "subjectCode": "AFAR",
+    "question": "Under PAS 29, where is the gain or loss on the net monetary position reported?",
+    "answer": "In profit or loss; holding net monetary ASSETS in hyperinflation produces a purchasing power LOSS, and net monetary LIABILITIES produce a GAIN (PAS 29.9, 28).",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "fc-afar-130",
+    "subjectCode": "AFAR",
+    "question": "What are the required financial statements of a not-for-profit organization under ASC 958?",
+    "answer": "Statement of financial position, statement of activities, statement of cash flows, and an analysis of expenses by nature and function (on the face of a statement, a separate statement, or the notes), plus notes.",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "fc-afar-131",
+    "subjectCode": "AFAR",
+    "question": "How is an unconditional pledge collectible in a future period reported by a not-for-profit organization?",
+    "answer": "As contribution revenue when the promise is received, measured net of estimated uncollectibles (and discounted if long-term), in net assets WITH donor restrictions because of the implied time restriction.",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "fc-afar-132",
+    "subjectCode": "AFAR",
+    "question": "How does a not-for-profit organization report a donated long-lived asset (e.g., equipment) received with no donor stipulation on its use?",
+    "answer": "As contribution revenue without donor restrictions, measured at the asset's fair value at the date of the gift; depreciation is then reported as an expense.",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "fc-afar-133",
+    "subjectCode": "AFAR",
+    "question": "In which net asset class are a not-for-profit organization's expenses reported?",
+    "answer": "Always in net assets without donor restrictions; restricted resources are first reclassified through 'net assets released from restrictions'.",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "fc-afar-134",
+    "subjectCode": "AFAR",
+    "question": "When are contributed (volunteer) services recognized by a not-for-profit organization?",
+    "answer": "When they create or enhance non-financial assets, or require specialized skills, are provided by individuals with those skills, and would typically be purchased if not donated (ASC 958-605-25-16).",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "fc-afar-135",
+    "subjectCode": "AFAR",
+    "question": "Under ASU 2016-14, when do restrictions on gifts for acquiring long-lived assets expire, absent donor stipulations?",
+    "answer": "When the asset is placed in service (placed-in-service approach).",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "fc-afar-136",
+    "subjectCode": "AFAR",
+    "question": "How are investment earnings on a donor-restricted endowment classified until appropriated for spending?",
+    "answer": "As net assets with donor restrictions; they are released to net assets without donor restrictions when appropriated and spent for the specified purpose.",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "fc-afar-137",
+    "subjectCode": "AFAR",
+    "question": "How should a not-for-profit organization record resources received as an agent for a specified beneficiary without variance power?",
+    "answer": "As an asset and a liability to the beneficiary, not as contribution revenue.",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "fc-afar-138",
+    "subjectCode": "AFAR",
+    "question": "How do not-for-profit hospitals report charity care?",
+    "answer": "Not as revenue; charity care is excluded from patient service revenue (no expectation of collection) and disclosed, including its cost.",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "fc-afar-139",
+    "subjectCode": "AFAR",
+    "question": "What are the three functional expense classifications commonly used by not-for-profit organizations?",
+    "answer": "Program services, management and general, and fundraising (management and general and fundraising together are supporting services).",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "fc-afar-140",
+    "subjectCode": "AFAR",
+    "question": "Under the GAM for NGAs, what is a Notice of Cash Allocation (NCA)?",
+    "answer": "A cash authority issued by the DBM to an agency specifying the maximum amount it may withdraw from its MDS account to pay obligations; it is recorded as Cash-MDS, Regular / Subsidy from National Government.",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "fc-afar-141",
+    "subjectCode": "AFAR",
+    "question": "Under the GAM, what happens to the unused NCA at year-end?",
+    "answer": "It lapses and reverts: Debit Subsidy from National Government; Credit Cash-Modified Disbursement System (MDS), Regular.",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "fc-afar-142",
+    "subjectCode": "AFAR",
+    "question": "What are the main budgetary registries under the GAM for NGAs?",
+    "answer": "Registries of Appropriations and Allotments (RAPAL), Allotments, Obligations and Disbursements (RAOD), and similar registries for budget utilization; they record budgetary transactions without journal entries.",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "fc-afar-143",
+    "subjectCode": "AFAR",
+    "question": "What document records an obligation against an allotment in an NGA?",
+    "answer": "The Obligation Request and Status (ORS), or the Budget Utilization Request and Status (BURS) for certain funds, recorded in the RAOD.",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "fc-afar-144",
+    "subjectCode": "AFAR",
+    "question": "What is the complete set of financial statements of an NGA under PPSAS/IPSAS 1?",
+    "answer": "Statement of Financial Position, Statement of Financial Performance, Statement of Changes in Net Assets/Equity, Statement of Cash Flows, Statement of Comparison of Budget and Actual Amounts, and Notes.",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "fc-afar-145",
+    "subjectCode": "AFAR",
+    "question": "How are inventories accounted for by NGAs under the GAM?",
+    "answer": "Using the perpetual inventory system; purchases are debited to inventory and expense is recognized upon issuance based on the Requisition and Issue Slip (RIS).",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "fc-afar-146",
+    "subjectCode": "AFAR",
+    "question": "Under the GAM, what minimum residual value is used for PPE depreciation?",
+    "answer": "5% of cost, with the straight-line method.",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "fc-afar-147",
+    "subjectCode": "AFAR",
+    "question": "What fund cluster code denotes the Regular Agency Fund under the GAM?",
+    "answer": "01 (others include 02 Foreign Assisted Projects, 05 Internally Generated Funds, 06 Business Related Funds, 07 Trust Receipts).",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "fc-afar-148",
+    "subjectCode": "AFAR",
+    "question": "Under IPSAS 24, on what basis are actual amounts presented in the budget comparison statement?",
+    "answer": "On the same (comparable) basis as the budget; differences from the accrual-basis financial statements are reconciled in the notes.",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "fc-afar-149",
+    "subjectCode": "AFAR",
+    "question": "Under the GAM, how is the remittance of taxes withheld through a Tax Remittance Advice (TRA) recorded?",
+    "answer": "(1) Debit Cash-Tax Remittance Advice, credit Subsidy from National Government (constructive receipt of NCA); (2) debit Due to BIR, credit Cash-Tax Remittance Advice (constructive remittance).",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "fc-afar-150",
+    "subjectCode": "AFAR",
+    "question": "Compare actual, normal and standard costing.",
+    "answer": "Actual: actual DM, DL and actual overhead. Normal: actual DM and DL, overhead applied at a predetermined rate x actual inputs. Standard: all three at standard prices x standard quantities allowed for actual output.",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "fc-afar-151",
+    "subjectCode": "AFAR",
+    "question": "How is the predetermined overhead rate computed, and how is applied overhead measured?",
+    "answer": "Rate = budgeted overhead / budgeted activity (e.g., DLH or machine hours); applied overhead = rate x actual activity. Actual minus applied = under- (over-) applied overhead.",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "fc-afar-152",
+    "subjectCode": "AFAR",
+    "question": "In job-order costing, how are normal spoilage costs treated when common to all jobs vs. attributable to a specific job?",
+    "answer": "Common to all jobs: net cost of spoilage charged to Factory Overhead Control (the rate includes it). Specific job: only disposal value is credited to that job; the net cost stays in the job. Abnormal spoilage: loss in profit or loss.",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "fc-afar-153",
+    "subjectCode": "AFAR",
+    "question": "What are the four levels of the ABC cost hierarchy?",
+    "answer": "Unit-level (each unit), batch-level (each batch, e.g., setups), product-sustaining (each product line, e.g., design), and facility-sustaining (the whole plant, e.g., building depreciation).",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "fc-afar-154",
+    "subjectCode": "AFAR",
+    "question": "Name the four common methods of allocating joint costs.",
+    "answer": "Physical units, sales value at split-off, net realizable value (NRV), and constant gross-margin percentage NRV.",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "fc-afar-155",
+    "subjectCode": "AFAR",
+    "question": "What are the two general approaches to accounting for by-products?",
+    "answer": "Production (asset recognition) method: by-product NRV is recognized when produced, usually deducted from joint cost. Sale method: no value is assigned until sold; proceeds are reported as other income, sales, or a reduction of cost of sales.",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "fc-afar-156",
+    "subjectCode": "AFAR",
+    "question": "What is the decision rule for selling a joint product at split-off or processing it further?",
+    "answer": "Process further if incremental revenue exceeds incremental separable costs; allocated joint costs are irrelevant (sunk).",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "fc-afar-157",
+    "subjectCode": "AFAR",
+    "question": "What is the 'method of neglect' for normal lost units in process costing?",
+    "answer": "Normal lost units are excluded from equivalent units, so their cost is automatically spread over the good units (higher unit cost).",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "fc-afar-158",
+    "subjectCode": "AFAR",
+    "question": "In process costing, to which units is the cost of normal spoilage assigned?",
+    "answer": "To good units that have passed the inspection point: only completed units if inspection is at the end; both completed units and ending WIP if WIP has passed the inspection point.",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "fc-afar-159",
+    "subjectCode": "AFAR",
+    "question": "Under PFRS 17, what are the components of the fulfilment cash flows?",
+    "answer": "Estimates of future cash flows, an adjustment for the time value of money and financial risks (discounting), and a risk adjustment for non-financial risk (PFRS 17.32).",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "fc-afar-160",
+    "subjectCode": "AFAR",
+    "question": "What does the contractual service margin (CSM) represent under PFRS 17?",
+    "answer": "The unearned profit the entity will recognize as it provides insurance contract services in the future (PFRS 17.38).",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "fc-afar-161",
+    "subjectCode": "AFAR",
+    "question": "Under PFRS 17's GMM, what adjusts the CSM each period for contracts without direct participation features?",
+    "answer": "New contracts added, interest accreted at locked-in rates, changes in fulfilment cash flows relating to future service, currency exchange differences, and release to insurance revenue based on coverage units (PFRS 17.44).",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "fc-afar-162",
+    "subjectCode": "AFAR",
+    "question": "How is the CSM released to profit or loss under PFRS 17?",
+    "answer": "Based on coverage units: allocate the CSM (after other adjustments) equally to each coverage unit provided in the period and expected in the future (PFRS 17.B119).",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "fc-afar-163",
+    "subjectCode": "AFAR",
+    "question": "When may an entity use the Premium Allocation Approach (PAA) under PFRS 17?",
+    "answer": "When the coverage period of each contract in the group is one year or less, or the PAA would produce a measurement not materially different from the GMM (PFRS 17.53).",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "fc-afar-164",
+    "subjectCode": "AFAR",
+    "question": "Under PFRS 17, what is the 'loss component'?",
+    "answer": "The portion of the liability for remaining coverage that tracks losses recognized on onerous groups; it determines amounts excluded from insurance revenue when reversed (PFRS 17.49-50).",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "fc-afar-165",
+    "subjectCode": "AFAR",
+    "question": "What are the two parts of the insurance contract liability under PFRS 17?",
+    "answer": "The liability for remaining coverage (LRC), for future service, and the liability for incurred claims (LIC), for past service, i.e., claims incurred not yet paid (PFRS 17.40).",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "fc-afar-166",
+    "subjectCode": "AFAR",
+    "question": "Under IFRIC 12, how is revenue for construction or upgrade services recognized?",
+    "answer": "Under PFRS 15, generally over time as the services are performed; the consideration is a financial asset, an intangible asset, or both.",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "fc-afar-167",
+    "subjectCode": "AFAR",
+    "question": "Under IFRIC 12, how are borrowing costs during construction treated?",
+    "answer": "Expensed as incurred unless the operator has a contractual right to receive an intangible asset, in which case they are capitalized during construction under PAS 23 (IFRIC 12.22).",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "fc-afar-168",
+    "subjectCode": "AFAR",
+    "question": "Under IFRIC 12, how are contractual obligations to maintain or restore the infrastructure accounted for?",
+    "answer": "As provisions under PAS 37 (best estimate of the expenditure to settle the present obligation), except any upgrade element, which is a construction service (IFRIC 12.21).",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
   }
 ]

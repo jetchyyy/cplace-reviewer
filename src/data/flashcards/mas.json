@@ -768,5 +768,474 @@
     "question": "How does using net book value vs. gross book value affect ROI?",
     "answer": "With net book value, ROI rises as assets depreciate even with no improvement, which may discourage replacing old assets. Gross book value reduces this effect.",
     "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "fc-mas-111",
+    "subjectCode": "MAS",
+    "question": "When should a company continue operating rather than shut down temporarily?",
+    "answer": "Keep operating while the contribution margin exceeds the fixed costs that shutdown would avoid (plus any shutdown/start-up costs). Unavoidable fixed costs are irrelevant.",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "fc-mas-112",
+    "subjectCode": "MAS",
+    "question": "How is the markup on variable cost computed under variable-cost-plus pricing?",
+    "answer": "Target price = (total variable cost + total fixed costs + desired profit) / units. Markup % = (target price - variable cost per unit) / variable cost per unit.",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "fc-mas-113",
+    "subjectCode": "MAS",
+    "question": "What are the two components of a time-and-material price?",
+    "answer": "Time charge per labor hour = wage + labor-related overhead + profit per hour. Material charge = invoice cost x (1 + material loading %), where loading % = handling/storage costs / annual parts cost + profit margin.",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "fc-mas-114",
+    "subjectCode": "MAS",
+    "question": "Distinguish the Maximax, Maximin, and Minimax Regret decision criteria.",
+    "answer": "Maximax (optimistic): pick the highest best-case payoff. Maximin (pessimistic): pick the highest worst-case payoff. Minimax regret: pick the alternative with the smallest maximum opportunity loss. None uses probabilities.",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "fc-mas-115",
+    "subjectCode": "MAS",
+    "question": "How is the Expected Value of Perfect Information (EVPI) computed?",
+    "answer": "EVPI = expected value with perfect information (probability-weighted best payoff in each state) - expected value of the best alternative without information. It is the most a decision maker should pay for perfect information.",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "fc-mas-116",
+    "subjectCode": "MAS",
+    "question": "How do you compute the probability of finishing a PERT project by a target date?",
+    "answer": "Project variance = sum of the variances of critical-path activities, where each variance = ((b - a)/6)^2. z = (target time - expected project time) / standard deviation; read the probability from the normal table.",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "fc-mas-117",
+    "subjectCode": "MAS",
+    "question": "What is the rule for crashing a project at least cost?",
+    "answer": "Crash only critical-path activities, one period at a time, choosing the cheapest crash cost per period; recheck for new critical paths, and when several paths are critical, shorten all of them together at least combined cost.",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "fc-mas-118",
+    "subjectCode": "MAS",
+    "question": "What is the relevant cost of materials already in stock for a special job?",
+    "answer": "If regularly used: current replacement cost. If not regularly used and would be sold or scrapped: its resale/disposal value (opportunity cost). Historical cost is sunk and irrelevant.",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "fc-mas-119",
+    "subjectCode": "MAS",
+    "question": "Distinguish Price Skimming from Penetration Pricing.",
+    "answer": "Skimming: high introductory price for an innovative product, lowered over time. Penetration: low initial price to gain market share quickly and discourage competitors.",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "fc-mas-120",
+    "subjectCode": "MAS",
+    "question": "Distinguish the duties of the Treasurer and the Controller.",
+    "answer": "Treasurer: cash management, banking and investor relations, credit and collections, raising funds. Controller: accounting records, financial reporting, cost accounting, budgets, internal reports, taxes.",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "fc-mas-121",
+    "subjectCode": "MAS",
+    "question": "Distinguish Horizontal Analysis from Vertical Analysis.",
+    "answer": "Horizontal (trend): compares an item across periods as a peso or % change from the base year. Vertical (common-size): states each item as a % of a base in the same period (net sales or total assets).",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "fc-mas-122",
+    "subjectCode": "MAS",
+    "question": "State the gross profit variance analysis formulas.",
+    "answer": "Sales price var = (AP - BP) x AQ. Cost price var = (AC - BC) x AQ. Sales volume var = (AQ - BQ) x BP. Cost volume var = (AQ - BQ) x BC. Net volume var = (AQ - BQ) x budgeted GP per unit.",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "fc-mas-123",
+    "subjectCode": "MAS",
+    "question": "How is the Equity Multiplier computed, and how does it link ROA to ROE?",
+    "answer": "Equity multiplier = total assets / equity = 1 / (1 - debt ratio) = 1 + D/E. ROE = ROA x equity multiplier.",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "fc-mas-124",
+    "subjectCode": "MAS",
+    "question": "What is the Sustainable Growth Rate?",
+    "answer": "g = ROE x retention ratio (1 - payout). The maximum growth without new equity while keeping the D/E ratio, margin, asset turnover and payout constant.",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "fc-mas-125",
+    "subjectCode": "MAS",
+    "question": "How is Book Value per Common Share computed when there is preferred stock?",
+    "answer": "(Total equity - preferred claim) / common shares outstanding. Preferred claim = liquidation (or call) value, or par if none, + dividends in arrears on cumulative preferred.",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "fc-mas-126",
+    "subjectCode": "MAS",
+    "question": "Which adjustments convert net income to operating cash flow under the indirect method?",
+    "answer": "Add non-cash expenses (depreciation, amortization) and losses; deduct gains. Deduct increases and add decreases in current operating assets; add increases and deduct decreases in current operating liabilities.",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "fc-mas-127",
+    "subjectCode": "MAS",
+    "question": "What does Quality of Earnings refer to?",
+    "answer": "How well reported earnings reflect sustainable, cash-backed performance. High quality: operating cash flow tracks net income, conservative policies, few one-time items. Income persistently above CFO is a warning sign.",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "fc-mas-128",
+    "subjectCode": "MAS",
+    "question": "State the P/E ratio, Dividend Yield, Dividend Payout, and Market-to-Book formulas.",
+    "answer": "P/E = market price / EPS. Dividend yield = DPS / market price. Payout = DPS / EPS. Market-to-book = market price / book value per share.",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "fc-mas-129",
+    "subjectCode": "MAS",
+    "question": "What are the main decisions of financial management?",
+    "answer": "Investment (capital budgeting and asset mix), financing (debt-equity mix and sources of funds), and dividend (payout vs. retention) decisions, plus working capital management, all aimed at maximizing shareholder wealth.",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "fc-mas-130",
+    "subjectCode": "MAS",
+    "question": "State the Baumol optimal cash balance formula and its total cost.",
+    "answer": "C* = sqrt(2TF / k), where T = annual cash needed, F = cost per transaction, k = opportunity interest rate. Total cost = (C/2) x k + (T/C) x F; at C* the two parts are equal.",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "fc-mas-131",
+    "subjectCode": "MAS",
+    "question": "Describe the Miller-Orr cash management model.",
+    "answer": "Cash moves randomly between a lower and upper limit. Return point = lower limit + spread/3; upper limit = lower limit + spread. At the upper limit buy securities, at the lower limit sell securities, each time restoring the return point.",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "fc-mas-132",
+    "subjectCode": "MAS",
+    "question": "What are the Five C's of Credit?",
+    "answer": "Character (willingness to pay), Capacity (ability to pay from cash flow), Capital (net worth), Collateral (assets pledged), Conditions (economic and industry environment).",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "fc-mas-133",
+    "subjectCode": "MAS",
+    "question": "How do you evaluate a change in cash discount or credit terms?",
+    "answer": "Compare the incremental cost of discounts with savings in the carrying cost of receivables (change in AR x variable cost ratio x cost of funds), bad debt and collection costs, plus any change in contribution margin. Adopt if the net effect is positive.",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "fc-mas-134",
+    "subjectCode": "MAS",
+    "question": "How is the effective rate of a loan with a compensating balance computed?",
+    "answer": "Effective rate = interest / (loan - compensating balance) = stated rate / (1 - CB%), assuming the firm would not otherwise keep that balance. If also discounted, deduct interest from usable funds too.",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "fc-mas-135",
+    "subjectCode": "MAS",
+    "question": "How do you decide whether to accept a quantity discount on inventory purchases?",
+    "answer": "Compare total annual cost (purchases + ordering + carrying) at the EOQ with the total cost at the discount quantity. Accept if the discount saved exceeds the net increase in ordering and carrying costs.",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "fc-mas-136",
+    "subjectCode": "MAS",
+    "question": "State the effective annual cost of forgoing a trade discount with compounding.",
+    "answer": "EAR = (1 + d/(1 - d))^(365/(credit period - discount period)) - 1, where d = discount rate. Higher than the simple approximate cost.",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "fc-mas-137",
+    "subjectCode": "MAS",
+    "question": "Distinguish Collection Float, Disbursement Float, and Net Float.",
+    "answer": "Collection float: delay before customer payments become available funds. Disbursement float: delay before the firm's checks clear its account. Net float = disbursement float - collection float.",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "fc-mas-138",
+    "subjectCode": "MAS",
+    "question": "Describe the ABC inventory control approach.",
+    "answer": "Classify items by annual peso usage: A = few items, high value, tight control; B = moderate; C = many items, low value, simple controls.",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "fc-mas-139",
+    "subjectCode": "MAS",
+    "question": "What items make up the Net Initial Investment in a replacement project?",
+    "answer": "Cost of new asset + installation/freight + increase in net working capital - proceeds from sale of old asset -/+ tax savings on loss (or + tax on gain) from the sale.",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "fc-mas-140",
+    "subjectCode": "MAS",
+    "question": "What makes up the Terminal (final-year) cash flow of a project?",
+    "answer": "Final-year after-tax operating cash flow + after-tax salvage value (salvage - tax on gain or + tax savings on loss vs. book value) + recovery of net working capital (not taxed).",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "fc-mas-141",
+    "subjectCode": "MAS",
+    "question": "How is the Depreciation Tax Shield computed, and why does it matter?",
+    "answer": "Tax shield = depreciation x tax rate. Depreciation is non-cash, but it lowers taxes, so after-tax CF = cash savings x (1 - t) + depreciation x t.",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "fc-mas-142",
+    "subjectCode": "MAS",
+    "question": "Define Discounted Payback and Bailout Payback.",
+    "answer": "Discounted payback: time until cumulative PV of inflows equals the investment. Bailout payback: time until cumulative cash inflows plus the asset's salvage value at that date equal the investment.",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "fc-mas-143",
+    "subjectCode": "MAS",
+    "question": "How is the Modified IRR (MIRR) computed?",
+    "answer": "Compound inflows to the end of the project at the cost of capital (terminal value), discount outflows to time 0 at the cost of capital; MIRR = (TV / PV of outflows)^(1/n) - 1. It gives a single rate and assumes reinvestment at the cost of capital.",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "fc-mas-144",
+    "subjectCode": "MAS",
+    "question": "How should projects be chosen under Capital Rationing?",
+    "answer": "Choose the combination of projects that fits the budget and gives the highest total NPV. Ranking by profitability index works for divisible projects but may fail when projects are indivisible.",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "fc-mas-145",
+    "subjectCode": "MAS",
+    "question": "How are Sunk Costs, Opportunity Costs, and Externalities treated in project cash flows?",
+    "answer": "Sunk costs: excluded. Opportunity costs (e.g., after-tax market value of owned land used): included. Externalities such as erosion/cannibalization of existing sales: included. Financing costs: excluded (captured in the discount rate).",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "fc-mas-146",
+    "subjectCode": "MAS",
+    "question": "When do multiple IRRs occur, and what should be used instead?",
+    "answer": "When cash flows change sign more than once (non-normal flows, e.g., -, +, -). Use NPV or MIRR instead.",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "fc-mas-147",
+    "subjectCode": "MAS",
+    "question": "What is the Equivalent Annual Annuity (EAA) method?",
+    "answer": "EAA = NPV / PV annuity factor for the project's life at the cost of capital. Used to compare repeatable mutually exclusive projects with unequal lives; choose the higher EAA.",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "fc-mas-148",
+    "subjectCode": "MAS",
+    "question": "Distinguish Sensitivity Analysis, Scenario Analysis, and Monte Carlo Simulation.",
+    "answer": "Sensitivity: change one variable at a time. Scenario: change several variables together (best, base, worst). Simulation: many random draws from input probability distributions to get a distribution of NPVs.",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "fc-mas-149",
+    "subjectCode": "MAS",
+    "question": "How do you compute a Portfolio Beta and its CAPM required return?",
+    "answer": "Portfolio beta = weighted average of the individual betas (weights = proportion of investment). Required return = Rf + beta_p x (Rm - Rf).",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "fc-mas-150",
+    "subjectCode": "MAS",
+    "question": "How is DFL computed when the firm has preferred stock?",
+    "answer": "DFL = EBIT / [EBIT - Interest - Preferred dividends / (1 - t)]. Preferred dividends are grossed up because they are paid from after-tax income.",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "fc-mas-151",
+    "subjectCode": "MAS",
+    "question": "What is a Break Point in the Marginal Cost of Capital (MCC) schedule?",
+    "answer": "Break point = amount of a lower-cost capital source available (e.g., retained earnings) / that source's weight in the target structure. Beyond it, the WACC rises (e.g., new shares with flotation costs).",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "fc-mas-152",
+    "subjectCode": "MAS",
+    "question": "How is the cost of new preferred stock computed?",
+    "answer": "kp = annual preferred dividend / net issue price (price - flotation costs). No tax adjustment, because preferred dividends are not tax-deductible.",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "fc-mas-153",
+    "subjectCode": "MAS",
+    "question": "What is the Bond-Yield-Plus-Risk-Premium approach to the cost of equity?",
+    "answer": "ks = the firm's own pre-tax bond yield + a judgmental risk premium (commonly 3 to 5 percentage points). A rough check on CAPM and DCF estimates.",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "fc-mas-154",
+    "subjectCode": "MAS",
+    "question": "Should WACC use book-value or market-value weights?",
+    "answer": "Preferably target or market-value weights, because they reflect what investors currently require on the firm's capital; book values are historical.",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "fc-mas-155",
+    "subjectCode": "MAS",
+    "question": "Summarize the Modigliani-Miller propositions.",
+    "answer": "No taxes: firm value and WACC are independent of capital structure; cost of equity rises linearly with D/E. With corporate taxes: VL = VU + T x D, so debt adds value through the interest tax shield. Trade-off theory adds financial distress costs.",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "fc-mas-156",
+    "subjectCode": "MAS",
+    "question": "Distinguish Business Risk from Financial Risk.",
+    "answer": "Business risk: variability of EBIT from demand, prices, input costs and operating leverage. Financial risk: extra variability of EPS and insolvency risk from debt and preferred stock (financial leverage).",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "fc-mas-157",
+    "subjectCode": "MAS",
+    "question": "Summarize the main dividend policy theories.",
+    "answer": "MM irrelevance: payout does not affect value. Bird-in-the-hand (Gordon-Lintner): investors value certain dividends more, so higher payout raises value. Tax preference: low payout preferred when capital gains are taxed less. Also: signaling (information content) and clientele effects.",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "fc-mas-158",
+    "subjectCode": "MAS",
+    "question": "What is the role of the SEC under the Securities Regulation Code (RA 8799)?",
+    "answer": "The SEC registers securities before public offer or sale (unless exempt), regulates issuers, brokers/dealers and exchanges such as the PSE, and enforces disclosure and anti-fraud rules.",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "fc-mas-159",
+    "subjectCode": "MAS",
+    "question": "What is the legal basis and primary objective of the BSP?",
+    "answer": "The Bangko Sentral ng Pilipinas is the central bank under RA 7653 (New Central Bank Act), as amended by RA 11211. Price stability is a primary objective; it also supervises banks and oversees the payments system.",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "fc-mas-160",
+    "subjectCode": "MAS",
+    "question": "Distinguish Firm Commitment from Best-Efforts underwriting.",
+    "answer": "Firm commitment: the underwriter buys the whole issue and bears the risk of unsold securities. Best efforts: the underwriter acts as agent only; the issuer bears the risk of unsold securities.",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "fc-mas-161",
+    "subjectCode": "MAS",
+    "question": "What are the three ways funds are transferred from savers to borrowers?",
+    "answer": "1) Direct transfer (business sells securities directly to savers). 2) Through an investment bank (underwriting). 3) Indirect transfer through a financial intermediary (bank, insurer, fund) that creates its own claims.",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "fc-mas-162",
+    "subjectCode": "MAS",
+    "question": "Distinguish Forwards, Futures, and Options.",
+    "answer": "Forward: customized OTC obligation, settled at maturity. Futures: standardized, exchange-traded obligation, marked to market daily via a clearinghouse. Option: the right, but not the obligation, to buy (call) or sell (put) at a strike price, for a premium.",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "fc-mas-163",
+    "subjectCode": "MAS",
+    "question": "What is a REIT under RA 9856?",
+    "answer": "A Real Estate Investment Trust is a stock corporation that owns income-generating real estate, offers shares to the public, and must distribute at least 90% of its distributable income annually as dividends.",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "fc-mas-164",
+    "subjectCode": "MAS",
+    "question": "State the Current Yield and Holding Period Return formulas.",
+    "answer": "Current yield = annual coupon / current bond price. HPR = (ending price - beginning price + income received) / beginning price.",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "fc-mas-165",
+    "subjectCode": "MAS",
+    "question": "State the Constant Growth (Gordon) stock valuation model.",
+    "answer": "P0 = D1 / (ks - g), where D1 = D0 x (1 + g). Valid only if ks > g and growth is constant forever.",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "fc-mas-166",
+    "subjectCode": "MAS",
+    "question": "How are bond prices related to market interest rates?",
+    "answer": "Inversely. When market yields rise above the coupon rate, the bond sells at a discount; when yields fall below the coupon rate, it sells at a premium. Longer maturities have greater price sensitivity.",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "fc-mas-167",
+    "subjectCode": "MAS",
+    "question": "What is the role of the Bureau of the Treasury in the financial markets?",
+    "answer": "It manages the national government's finances and debt, and issues government securities such as Treasury bills and Treasury bonds, usually through auctions.",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "fc-mas-168",
+    "subjectCode": "MAS",
+    "question": "What are the effects of a binding price ceiling and a binding price floor?",
+    "answer": "Price ceiling (legal maximum) set below equilibrium: shortage (Qd > Qs). Price floor (legal minimum) set above equilibrium, e.g., a minimum wage: surplus (Qs > Qd).",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "fc-mas-169",
+    "subjectCode": "MAS",
+    "question": "How are the Unemployment Rate and Labor Force Participation Rate computed?",
+    "answer": "Labor force = employed + unemployed. Unemployment rate = unemployed / labor force. LFPR = labor force / working-age population.",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "fc-mas-170",
+    "subjectCode": "MAS",
+    "question": "State the inflation rate formula using the CPI and the Fisher relationship.",
+    "answer": "Inflation = (CPI this year - CPI last year) / CPI last year. Approximate real rate = nominal rate - inflation rate (exact: (1 + nominal) / (1 + inflation) - 1).",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "fc-mas-171",
+    "subjectCode": "MAS",
+    "question": "How does a monopolist maximize profit?",
+    "answer": "Produce where MR = MC, then charge the highest price the demand curve allows for that quantity. With linear demand P = a - bQ, MR = a - 2bQ. Price exceeds MC.",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "fc-mas-172",
+    "subjectCode": "MAS",
+    "question": "Distinguish GDP from GNI.",
+    "answer": "GDP: market value of final goods and services produced within the country's borders. GNI = GDP + net primary income from abroad (income of residents from abroad - income of non-residents from local production).",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "fc-mas-173",
+    "subjectCode": "MAS",
+    "question": "Give examples of Leading, Coincident, and Lagging indicators.",
+    "answer": "Leading: building permits, new orders, stock prices, consumer expectations. Coincident: industrial production, personal income, employment. Lagging: average duration of unemployment, prime rate, inventory-to-sales ratio.",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "fc-mas-174",
+    "subjectCode": "MAS",
+    "question": "What is Crowding Out?",
+    "answer": "Government borrowing to finance deficit spending raises interest rates and reduces private investment, partly offsetting the expansionary effect of fiscal policy.",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "fc-mas-175",
+    "subjectCode": "MAS",
+    "question": "Distinguish Absolute Advantage from Comparative Advantage.",
+    "answer": "Absolute: producing more of a good with the same resources. Comparative: producing a good at a lower opportunity cost. Specializing by comparative advantage produces gains from trade.",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "fc-mas-176",
+    "subjectCode": "MAS",
+    "question": "What does the Phillips Curve show?",
+    "answer": "Short run: inverse trade-off between inflation and unemployment. Long run: vertical at the natural rate of unemployment once expectations adjust.",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "fc-mas-177",
+    "subjectCode": "MAS",
+    "question": "What are the effects of a depreciation of the peso?",
+    "answer": "Exports become cheaper to foreigners and imports cost more in pesos, so the trade balance tends to improve, but import-driven inflation (e.g., fuel) may rise. Appreciation has the opposite effects.",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
   }
 ]
