@@ -268,5 +268,491 @@
     "meaning": "Person or body that decides the collection and processing of personal data",
     "reference": "RA 10173 Sec. 3(h)",
     "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "gl-rfbt-031",
+    "subjectCode": "RFBT",
+    "answer": "REMISSION",
+    "clue": "Gratuitous abandonment by the creditor of his right to collect",
+    "meaning": "Creditor's gratuitous waiver of the right to collect; extinguishes the debt",
+    "reference": "Civil Code Art. 1270",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
+  },
+  {
+    "id": "gl-rfbt-032",
+    "subjectCode": "RFBT",
+    "answer": "RESCISSION",
+    "clue": "Subsidiary remedy to undo a valid contract causing economic lesion",
+    "meaning": "Subsidiary remedy to set aside a valid contract causing lesion or creditor fraud",
+    "reference": "Civil Code Arts. 1380-1381",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
+  },
+  {
+    "id": "gl-rfbt-033",
+    "subjectCode": "RFBT",
+    "answer": "LESION",
+    "clue": "Inadequacy of cause exceeding one-fourth of value in ward contracts",
+    "meaning": "Economic injury from inadequate price, e.g. over 1/4 of value in ward sales",
+    "reference": "Civil Code Art. 1381",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
+  },
+  {
+    "id": "gl-rfbt-034",
+    "subjectCode": "RFBT",
+    "answer": "FRAUD",
+    "clue": "Insidious words or machinations inducing another to enter a contract",
+    "meaning": "Deceit through insidious words or machinations that vitiates consent",
+    "reference": "Civil Code Art. 1338",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
+  },
+  {
+    "id": "gl-rfbt-035",
+    "subjectCode": "RFBT",
+    "answer": "RECTO",
+    "clue": "Civil Code rule giving alternative remedies in installment sales of movables",
+    "meaning": "Art. 1484 rule giving alternative remedies on installment sales of movables",
+    "reference": "Civil Code Art. 1484",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
+  },
+  {
+    "id": "gl-rfbt-036",
+    "subjectCode": "RFBT",
+    "answer": "MACEDA",
+    "clue": "RA 6552 protecting installment buyers of residential realty",
+    "meaning": "Realty Installment Buyer Act granting grace periods and cash surrender value",
+    "reference": "RA 6552",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
+  },
+  {
+    "id": "gl-rfbt-037",
+    "subjectCode": "RFBT",
+    "answer": "TRADITION",
+    "clue": "Delivery of the thing sold that transfers ownership to the buyer",
+    "meaning": "Actual or constructive delivery that transfers ownership in a contract of sale",
+    "reference": "Civil Code Arts. 1477, 1496",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
+  },
+  {
+    "id": "gl-rfbt-038",
+    "subjectCode": "RFBT",
+    "answer": "DELECTUS",
+    "clue": "___ personae: right to choose one's co-partners",
+    "meaning": "Principle that partnership rests on mutual trust and choice of co-partners",
+    "reference": "Civil Code Art. 1804",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)"
+  },
+  {
+    "id": "gl-rfbt-039",
+    "subjectCode": "RFBT",
+    "answer": "CAPITALIST",
+    "clue": "Partner who contributes money or property to the common fund",
+    "meaning": "Partner contributing money or property, barred from competing in the same line",
+    "reference": "Civil Code Art. 1808",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)"
+  },
+  {
+    "id": "gl-rfbt-040",
+    "subjectCode": "RFBT",
+    "answer": "ESTOPPEL",
+    "clue": "Partner by ___: non-partner liable after consenting to be held out as one",
+    "meaning": "Liability of a non-partner who represents himself as a partner to third parties",
+    "reference": "Civil Code Art. 1825",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)"
+  },
+  {
+    "id": "gl-rfbt-041",
+    "subjectCode": "RFBT",
+    "answer": "DORMANT",
+    "clue": "Partner who is both secret and silent in the firm's affairs",
+    "meaning": "Partner who neither takes part in management nor is known to the public",
+    "reference": "Civil Code Art. 1834",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)"
+  },
+  {
+    "id": "gl-rfbt-042",
+    "subjectCode": "RFBT",
+    "answer": "INSIDER",
+    "clue": "Person with material nonpublic info barred from trading securities",
+    "meaning": "Person with access to material nonpublic information barred from trading",
+    "reference": "RA 8799 Secs. 3.8, 27",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
+  },
+  {
+    "id": "gl-rfbt-043",
+    "subjectCode": "RFBT",
+    "answer": "PATRONAGE",
+    "clue": "Cooperative ___ refund: share of net surplus based on member transactions",
+    "meaning": "Refund of cooperative net surplus returned to members based on their transactions",
+    "reference": "RA 9520 Art. 86",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)"
+  },
+  {
+    "id": "gl-rfbt-044",
+    "subjectCode": "RFBT",
+    "answer": "CDA",
+    "clue": "Government agency that registers and regulates cooperatives (abbr.)",
+    "meaning": "Cooperative Development Authority, the regulator of Philippine cooperatives",
+    "reference": "RA 9520 Art. 16; RA 11364",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)"
+  },
+  {
+    "id": "gl-rfbt-045",
+    "subjectCode": "RFBT",
+    "answer": "PREMIUM",
+    "clue": "Consideration paid to an insurer to assume a risk under cash-and-carry",
+    "meaning": "Payment to an insurer for coverage; generally required for a policy to bind",
+    "reference": "RA 10607 Sec. 77",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)"
+  },
+  {
+    "id": "gl-rfbt-046",
+    "subjectCode": "RFBT",
+    "answer": "INDEMNITY",
+    "clue": "Insurance principle limiting property recovery to actual loss",
+    "meaning": "Rule that property insurance compensates actual loss only, never a profit",
+    "reference": "RA 10607 Sec. 96",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)"
+  },
+  {
+    "id": "gl-rfbt-047",
+    "subjectCode": "RFBT",
+    "answer": "RESERVE",
+    "clue": "Cooperative ___ fund: at least 10% of net surplus kept for stability",
+    "meaning": "Mandatory fund from cooperative net surplus (at least 10%) to absorb losses",
+    "reference": "RA 9520 Art. 86(1)",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)"
+  },
+  {
+    "id": "gl-rfbt-048",
+    "subjectCode": "RFBT",
+    "answer": "INSOLVENT",
+    "clue": "Unable to pay debts as they fall due, or liabilities exceed assets",
+    "meaning": "State of being unable to pay maturing debts or having liabilities over assets",
+    "reference": "RA 10142 Sec. 4(p)",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "gl-rfbt-049",
+    "subjectCode": "RFBT",
+    "answer": "STAY",
+    "clue": "FRIA ___ order: halts all actions to enforce claims against a debtor",
+    "meaning": "Court directive in rehabilitation suspending all claims and enforcement actions",
+    "reference": "RA 10142 Sec. 16",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "gl-rfbt-050",
+    "subjectCode": "RFBT",
+    "answer": "CRAMDOWN",
+    "clue": "Court power to approve a rehab plan despite creditor objections",
+    "meaning": "Court confirmation of a rehabilitation plan over dissenting creditors' objections",
+    "reference": "RA 10142 Sec. 64",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "gl-rfbt-051",
+    "subjectCode": "RFBT",
+    "answer": "RECEIVER",
+    "clue": "Court-appointed officer who oversees a debtor's rehabilitation",
+    "meaning": "Officer appointed by the court to preserve assets and oversee rehabilitation",
+    "reference": "RA 10142 Secs. 4(hh), 28",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "gl-rfbt-052",
+    "subjectCode": "RFBT",
+    "answer": "LIQUIDATOR",
+    "clue": "Officer who sells an insolvent debtor's assets and pays creditors",
+    "meaning": "Officer appointed in insolvency to wind up, sell assets and distribute proceeds",
+    "reference": "RA 10142 Sec. 115",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "gl-rfbt-053",
+    "subjectCode": "RFBT",
+    "answer": "STANDSTILL",
+    "clue": "Temporary halt on claims during out-of-court rehab talks (max 120 days)",
+    "meaning": "Temporary moratorium on claims during out-of-court restructuring negotiations",
+    "reference": "RA 10142 Sec. 85",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "gl-rfbt-054",
+    "subjectCode": "RFBT",
+    "answer": "PDIC",
+    "clue": "State deposit insurer covering up to P1,000,000 per depositor per bank",
+    "meaning": "Philippine Deposit Insurance Corporation insuring bank deposits up to P1,000,000",
+    "reference": "RA 3591 as amended by RA 11840",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "gl-rfbt-055",
+    "subjectCode": "RFBT",
+    "answer": "SPLITTING",
+    "clue": "Breaking a deposit into dummy accounts to evade the PDIC cap",
+    "meaning": "Dividing a deposit above the PDIC limit into nominee accounts; voids insurance",
+    "reference": "RA 3591 as amended by RA 10846, RA 11840",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "gl-rfbt-056",
+    "subjectCode": "RFBT",
+    "answer": "SECRECY",
+    "clue": "RA 1405 rule making Philippine peso bank deposits confidential",
+    "meaning": "Absolute confidentiality of peso bank deposits under RA 1405, subject to exceptions",
+    "reference": "RA 1405 Sec. 2",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "gl-rfbt-057",
+    "subjectCode": "RFBT",
+    "answer": "DISHONOR",
+    "clue": "Bank's refusal to pay a check for insufficient funds or closed account",
+    "meaning": "Refusal of drawee bank to pay a check upon presentment; triggers BP 22 notice",
+    "reference": "BP 22 Secs. 1-2",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "gl-rfbt-058",
+    "subjectCode": "RFBT",
+    "answer": "FINANCE",
+    "clue": "Truth in Lending ___ charge: total credit cost disclosed in pesos",
+    "meaning": "Interest, fees, and other credit charges that must be disclosed in writing",
+    "reference": "RA 3765 Secs. 3-4",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "gl-rfbt-059",
+    "subjectCode": "RFBT",
+    "answer": "AMLC",
+    "clue": "Philippines' financial intelligence unit implementing RA 9160 (abbr.)",
+    "meaning": "Anti-Money Laundering Council, the agency investigating and freezing dirty funds",
+    "reference": "RA 9160 Sec. 7",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "gl-rfbt-060",
+    "subjectCode": "RFBT",
+    "answer": "FREEZE",
+    "clue": "Court of Appeals ___ order: blocks suspected funds for 20 days, up to 6 months",
+    "meaning": "Ex parte CA order blocking suspected dirty assets for 20 days, max 6 months",
+    "reference": "RA 9160 Sec. 10 as amended",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "gl-rfbt-061",
+    "subjectCode": "RFBT",
+    "answer": "PLACEMENT",
+    "clue": "First stage of money laundering: putting illegal cash into banks",
+    "meaning": "Initial stage of money laundering introducing illicit cash into financial channels",
+    "reference": "RA 9160 IRR",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "gl-rfbt-062",
+    "subjectCode": "RFBT",
+    "answer": "LAYERING",
+    "clue": "Second money laundering stage: complex transfers to hide illicit origin",
+    "meaning": "Disguising the trail of dirty money through multiple complex financial transfers",
+    "reference": "RA 9160 IRR",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "gl-rfbt-063",
+    "subjectCode": "RFBT",
+    "answer": "PREDICATE",
+    "clue": "Underlying unlawful activity whose proceeds are laundered",
+    "meaning": "Underlying unlawful offense whose criminal proceeds give rise to money laundering",
+    "reference": "RA 9160 Sec. 3(i) as amended",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "gl-rfbt-064",
+    "subjectCode": "RFBT",
+    "answer": "TRADEMARK",
+    "clue": "Visible sign distinguishing an enterprise's goods; renewable every 10 years",
+    "meaning": "Visible sign identifying goods of an enterprise; registered for 10 renewable years",
+    "reference": "RA 8293 Secs. 121.1, 145",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "gl-rfbt-065",
+    "subjectCode": "RFBT",
+    "answer": "NPC",
+    "clue": "Independent Philippine agency enforcing the Data Privacy Act (abbr.)",
+    "meaning": "National Privacy Commission, the regulator enforcing RA 10173",
+    "reference": "RA 10173 Sec. 7",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "gl-rfbt-066",
+    "subjectCode": "RFBT",
+    "answer": "TAKEDOWN",
+    "clue": "DTI ex parte order removing illegal online listings under RA 11967",
+    "meaning": "DTI directive ordering platforms to remove illegal or unsafe online product listings",
+    "reference": "RA 11967 Sec. 15",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "gl-rfbt-067",
+    "subjectCode": "RFBT",
+    "answer": "WARRANTY",
+    "clue": "Assurance on consumer goods; implied minimum is 60 days to 1 year",
+    "meaning": "Express or implied guarantee of quality and fitness on consumer goods",
+    "reference": "RA 7394 Art. 68",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "gl-rfbt-068",
+    "subjectCode": "RFBT",
+    "answer": "LEMON",
+    "clue": "RA 10642 ___ Law: protects buyers of brand-new defective motor vehicles",
+    "meaning": "Philippine law protecting buyers of brand-new vehicles after four failed repairs",
+    "reference": "RA 10642 Secs. 4-5",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "gl-rfbt-069",
+    "subjectCode": "RFBT",
+    "answer": "PYRAMID",
+    "clue": "Chain distribution or ___ scheme: illegal sales model paying for recruitment",
+    "meaning": "Prohibited chain distribution scheme earning primarily from recruiting participants",
+    "reference": "RA 7394 Art. 53",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "gl-rfbt-070",
+    "subjectCode": "RFBT",
+    "answer": "PCC",
+    "clue": "Quasi-judicial agency enforcing the Philippine Competition Act (abbr.)",
+    "meaning": "Philippine Competition Commission, the antitrust watchdog under RA 10667",
+    "reference": "RA 10667 Sec. 5",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "gl-rfbt-071",
+    "subjectCode": "RFBT",
+    "answer": "DOMINANT",
+    "clue": "Market position presumed at 50% share; abusing it violates RA 10667",
+    "meaning": "Strong market position (presumed at 50% share) whose abuse is prohibited",
+    "reference": "RA 10667 Secs. 15, 27",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "gl-rfbt-072",
+    "subjectCode": "RFBT",
+    "answer": "PREDATORY",
+    "clue": "___ pricing: selling below cost to drive rivals out of the market",
+    "meaning": "Selling goods below cost to eliminate competitors, an abuse of dominance",
+    "reference": "RA 10667 Sec. 15(a)",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "gl-rfbt-073",
+    "subjectCode": "RFBT",
+    "answer": "BAC",
+    "clue": "Agency committee that conducts government bidding and recommends award (abbr.)",
+    "meaning": "Bids and Awards Committee overseeing government bidding in a procuring entity",
+    "reference": "RA 12009 Sec. 41",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "gl-rfbt-074",
+    "subjectCode": "RFBT",
+    "answer": "PHILGEPS",
+    "clue": "Single electronic portal and e-marketplace for Philippine public bidding",
+    "meaning": "Centralized government electronic procurement portal and e-marketplace",
+    "reference": "RA 12009",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "gl-rfbt-075",
+    "subjectCode": "RFBT",
+    "answer": "GPPB",
+    "clue": "Policy-making body overseeing Philippine government procurement (abbr.)",
+    "meaning": "Government Procurement Policy Board setting public procurement rules and standards",
+    "reference": "RA 12009",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "gl-rfbt-076",
+    "subjectCode": "RFBT",
+    "answer": "ARTA",
+    "clue": "Office of the President watchdog enforcing Ease of Doing Business (abbr.)",
+    "meaning": "Anti-Red Tape Authority monitoring government service standards under RA 11032",
+    "reference": "RA 11032 Sec. 17",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "gl-rfbt-077",
+    "subjectCode": "RFBT",
+    "answer": "CHARTER",
+    "clue": "Citizen's ___: posted agency guide listing steps, fees, and timelines",
+    "meaning": "Mandatory public guide detailing an agency's steps, requirements, fees and timelines",
+    "reference": "RA 11032 Sec. 6",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "gl-rfbt-078",
+    "subjectCode": "RFBT",
+    "answer": "FIXER",
+    "clue": "Person illegally facilitating faster government transactions for gain",
+    "meaning": "Individual who facilitates or expedites government permits for unlawful gain",
+    "reference": "RA 11032 Secs. 4(e), 21(h)",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "gl-rfbt-079",
+    "subjectCode": "RFBT",
+    "answer": "OVERTIME",
+    "clue": "Work beyond 8 hours a day, earning at least 25% extra on ordinary days",
+    "meaning": "Work performed beyond 8 normal daily hours, paid at least 25% extra on ordinary days",
+    "reference": "Labor Code Art. 87",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
+  },
+  {
+    "id": "gl-rfbt-080",
+    "subjectCode": "RFBT",
+    "answer": "TENURE",
+    "clue": "Security of ___: regular employees cannot be dismissed without lawful cause",
+    "meaning": "Protection of employees against dismissal without just or authorized cause",
+    "reference": "Labor Code Art. 294 [279]",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
+  },
+  {
+    "id": "gl-rfbt-081",
+    "subjectCode": "RFBT",
+    "answer": "SIL",
+    "clue": "Five paid leave days yearly after one year of service (abbr.)",
+    "meaning": "Service Incentive Leave: 5 paid leave days yearly after at least 1 year of work",
+    "reference": "Labor Code Art. 95",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
+  },
+  {
+    "id": "gl-rfbt-082",
+    "subjectCode": "RFBT",
+    "answer": "SSS",
+    "clue": "Private-sector social insurance system governed by RA 11199 (abbr.)",
+    "meaning": "Social Security System providing retirement, sickness, maternity and other benefits",
+    "reference": "RA 11199 Sec. 3",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
+  },
+  {
+    "id": "gl-rfbt-083",
+    "subjectCode": "RFBT",
+    "answer": "WISP",
+    "clue": "Mandatory SSS provident fund boosting retirement savings (abbr.)",
+    "meaning": "Workers' Investment and Savings Program, mandatory SSS retirement provident fund",
+    "reference": "RA 11199 Sec. 4(a)(2)",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
+  },
+  {
+    "id": "gl-rfbt-084",
+    "subjectCode": "RFBT",
+    "answer": "MATERNITY",
+    "clue": "105-day paid leave benefit for live childbirth under RA 11210 and SSS",
+    "meaning": "Paid 105-day leave (120 for solo parents; 60 for miscarriage) for female workers",
+    "reference": "RA 11210 Sec. 3; RA 11199",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
   }
 ]
