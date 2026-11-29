@@ -2270,5 +2270,1829 @@
     "difficulty": "easy",
     "topic": "Other Special Topics (PFRS 17 & IFRIC 12)",
     "reference": "Philippine Interpretation IFRIC 12.11, 22; PAS 23"
+  },
+  {
+    "id": "afar-143",
+    "category": "problem",
+    "question": "Santos, a sole proprietor, forms a partnership with Garcia. Santos contributes the following: cash P50,000; accounts receivable P200,000 with an allowance for doubtful accounts of P10,000 (the partners agree that an additional P5,000 is uncollectible); and inventory with a book value of P120,000 and a fair value of P135,000. The partnership also assumes Santos's accrued liabilities of P20,000. What is Santos's capital credit?",
+    "options": [
+      "P350,000",
+      "P355,000",
+      "P370,000",
+      "P340,000"
+    ],
+    "answer": 0,
+    "explanation": "Noncash contributions are recorded at agreed or fair values, net of liabilities assumed:\nCash P50,000\nAccounts receivable, net (P200,000 - P10,000 - P5,000) P185,000\nInventory at fair value P135,000\nLess: accrued liabilities assumed (P20,000)\nCapital credit = P350,000.\n\n(P355,000 ignores the additional P5,000 uncollectible; P370,000 ignores the liabilities assumed; P340,000 uses inventory at book value.)",
+    "difficulty": "easy",
+    "topic": "Partnership Accounting",
+    "reference": "Civil Code Art. 1767, 1787; Partnership formation (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-144",
+    "category": "problem",
+    "question": "Reyes contributes P400,000 cash and Lopez contributes equipment with a fair value of P300,000 that is subject to a P50,000 loan, which the new partnership assumes. The partners agree that each will have an equal capital interest in the partnership and that the bonus method will be used. What is Lopez's capital balance upon formation?",
+    "options": [
+      "P250,000",
+      "P350,000",
+      "P325,000",
+      "P300,000"
+    ],
+    "answer": 2,
+    "explanation": "Lopez's net contribution = P300,000 - P50,000 = P250,000.\nTotal agreed capital = P400,000 + P250,000 = P650,000.\nEqual interest: each partner is credited P650,000 / 2 = P325,000.\nLopez receives a bonus of P75,000 from Reyes (Reyes's capital becomes P325,000).\n\n(P350,000 ignores the loan assumed; P250,000 ignores the equal-interest agreement.)",
+    "difficulty": "medium",
+    "topic": "Partnership Accounting",
+    "reference": "Partnership formation - bonus method (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-145",
+    "category": "problem",
+    "question": "Partners Aquino and Bautista share profits and losses as follows: annual salaries of P120,000 to Aquino and P80,000 to Bautista; 10% interest on beginning capital balances (Aquino P500,000; Bautista P300,000); and any remainder in a 3:2 ratio. The agreement states that salaries and interest are to be allowed even if net income is insufficient. Net income for 2026 is P230,000. What is Aquino's share in the 2026 net income?",
+    "options": [
+      "P170,000",
+      "P145,000",
+      "P138,000",
+      "P140,000"
+    ],
+    "answer": 3,
+    "explanation": "Salaries: Aquino P120,000; Bautista P80,000\nInterest (10%): Aquino P50,000; Bautista P30,000\nTotal allowances = P280,000\nRemainder = P230,000 - P280,000 = (P50,000), shared 3:2: Aquino (P30,000); Bautista (P20,000)\n\nAquino = P120,000 + P50,000 - P30,000 = P140,000\nBautista = P80,000 + P30,000 - P20,000 = P90,000\n\n(P170,000 ignores the deficiency; P145,000 splits the deficiency equally; P138,000 divides net income 3:2 with no allowances.)",
+    "difficulty": "medium",
+    "topic": "Partnership Accounting",
+    "reference": "Civil Code Art. 1797; Division of profits (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-146",
+    "category": "problem",
+    "question": "Partner Cruz had a capital balance of P400,000 on January 1, 2026. On April 1, he invested an additional P120,000, and on October 1, he permanently withdrew P80,000. The partnership agreement allows each partner 12% interest on his weighted average capital balance. How much interest is allowed to Cruz for 2026?",
+    "options": [
+      "P48,000",
+      "P56,400",
+      "P52,800",
+      "P62,400"
+    ],
+    "answer": 1,
+    "explanation": "Weighted average capital:\nP400,000 x 3/12 = P100,000\nP520,000 x 6/12 = P260,000\nP440,000 x 3/12 = P110,000\nWeighted average = P470,000\n\nInterest = P470,000 x 12% = P56,400.\n\n(P48,000 uses beginning capital; P52,800 uses ending capital; P62,400 uses the highest balance.)",
+    "difficulty": "medium",
+    "topic": "Partnership Accounting",
+    "reference": "Division of profits - interest on average capital (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-147",
+    "category": "problem",
+    "question": "Partners A, B, and C share profits and losses in a 5:3:2 ratio after the following: C, the managing partner, receives an annual salary of P120,000 and a bonus of 10% of net income after deducting both the salary and the bonus. Net income for 2026 before salary and bonus is P670,000. What is C's total share in the 2026 net income?",
+    "options": [
+      "P274,000",
+      "P270,000",
+      "P283,600",
+      "P230,000"
+    ],
+    "answer": 1,
+    "explanation": "Let B = bonus.\nB = 10% x (P670,000 - P120,000 - B)\n1.1B = P55,000; B = P50,000\n\nRemainder = P670,000 - P120,000 - P50,000 = P500,000; C's 20% share = P100,000\nC's total = P120,000 salary + P50,000 bonus + P100,000 = P270,000.\n\n(P274,000 computes the bonus before deducting the bonus (P55,000); P283,600 computes the bonus on net income before salary (P67,000); P230,000 omits the bonus.)",
+    "difficulty": "hard",
+    "topic": "Partnership Accounting",
+    "reference": "Division of profits - bonus to managing partner (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-148",
+    "category": "problem",
+    "question": "Abad and Bello have capital balances of P300,000 and P200,000 and share profits 60:40. Before admitting Cortez, they agree to increase the carrying amount of equipment by P50,000 to its fair value. Cortez then invests P250,000 cash for a 30% interest in total capital, and the bonus method is used for any difference. What is Abad's capital balance after the admission of Cortez?",
+    "options": [
+      "P315,000",
+      "P330,000",
+      "P335,000",
+      "P336,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1 - Revaluation (shared 60:40 by old partners): Abad P300,000 + P30,000 = P330,000; Bello P200,000 + P20,000 = P220,000.\nStep 2 - Total capital after investment = P330,000 + P220,000 + P250,000 = P800,000.\nCortez's capital credit = 30% x P800,000 = P240,000; bonus to old partners = P250,000 - P240,000 = P10,000.\nStep 3 - Abad's share of bonus = 60% x P10,000 = P6,000.\nAbad = P330,000 + P6,000 = P336,000.\n\n(P315,000 ignores the revaluation; P330,000 ignores the bonus; P335,000 splits the bonus equally.)",
+    "difficulty": "hard",
+    "topic": "Partnership Accounting",
+    "reference": "Partnership dissolution - admission by investment (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-149",
+    "category": "problem",
+    "question": "Partners A, B, and C have capital balances of P250,000, P200,000, and P150,000 and share profits 50:30:20. C retires. The partners first agree to increase the carrying amount of equipment by P60,000 to reflect its fair value. C is then paid P190,000 cash from partnership funds for his entire interest, and the bonus method is applied to any excess. What is A's capital balance after C's retirement?",
+    "options": [
+      "P262,500",
+      "P225,000",
+      "P266,000",
+      "P280,000"
+    ],
+    "answer": 0,
+    "explanation": "Step 1 - Revaluation of P60,000 shared 50:30:20: A +P30,000; B +P18,000; C +P12,000. C's adjusted capital = P162,000.\nStep 2 - Bonus to C = P190,000 - P162,000 = P28,000, charged to remaining partners in their relative ratio 5:3: A P17,500; B P10,500.\nA = P250,000 + P30,000 - P17,500 = P262,500.\n\n(P225,000 ignores the revaluation, charging a P40,000 bonus; P266,000 charges A 50% of the bonus instead of 5/8; P280,000 ignores the bonus.)",
+    "difficulty": "hard",
+    "topic": "Partnership Accounting",
+    "reference": "Partnership dissolution - retirement (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-150",
+    "category": "problem",
+    "question": "Before liquidation, the AB&C partnership had cash of P30,000, noncash assets of P300,000, liabilities to outside creditors of P90,000, and a loan payable to partner B of P20,000. Capital balances were A P120,000, B P60,000, and C P40,000, and profits and losses are shared 40:40:20. All noncash assets were sold for P120,000 in a lump-sum liquidation. How much cash will B receive?",
+    "options": [
+      "P20,000",
+      "P0",
+      "P8,000",
+      "P32,000"
+    ],
+    "answer": 2,
+    "explanation": "Loss on realization = P300,000 - P120,000 = P180,000, shared 40:40:20: A (P72,000); B (P72,000); C (P36,000).\nCapital after loss: A P48,000; B (P12,000); C P4,000.\nRight of offset: B's loan of P20,000 is offset against his P12,000 capital deficiency, leaving P8,000.\nCash available to partners = P30,000 + P120,000 - P90,000 = P60,000 = A P48,000 + B P8,000 + C P4,000.\n\n(P20,000 pays the loan in full without applying the right of offset; P32,000 ignores the loss.)",
+    "difficulty": "medium",
+    "topic": "Partnership Accounting",
+    "reference": "Civil Code Art. 1839; Lump-sum liquidation - right of offset (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-151",
+    "category": "problem",
+    "question": "Partners A, B, and C, who share profits 30:50:20, are liquidating in installments. After all liabilities are paid, their capital balances (no partner loans) are A P90,000, B P100,000, and C P50,000. A cash priority program is prepared. If P60,000 of cash is distributed to the partners in the first installment, how much will C receive?",
+    "options": [
+      "P12,000",
+      "P10,000",
+      "P14,000",
+      "P4,000"
+    ],
+    "answer": 2,
+    "explanation": "Loss absorption capacity (capital / P&L ratio): A P300,000; B P200,000; C P250,000.\nPriority 1: A alone until his LAC falls to C's P250,000: P50,000 x 30% = P15,000 to A.\nPriority 2: A and C until their LAC falls to B's P200,000: A P15,000 (P50,000 x 30%) and C P10,000 (P50,000 x 20%) = P25,000.\nPriority 3: any further cash 30:50:20.\n\nFirst P60,000: A P15,000 + (A P15,000, C P10,000) + remaining P20,000 shared 30:50:20 (A P6,000; B P10,000; C P4,000).\nC receives P10,000 + P4,000 = P14,000.\n\n(Check: a P180,000 assumed loss leaves C with P50,000 - P36,000 = P14,000.)",
+    "difficulty": "hard",
+    "topic": "Partnership Accounting",
+    "reference": "Installment liquidation - cash priority program (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-152",
+    "category": "problem",
+    "question": "Partners A, B, and C have capital balances of P100,000, P80,000, and P60,000 and share profits 50:30:20. The partnership has no cash, noncash assets with a carrying amount of P300,000, and liabilities of P60,000. All noncash assets are sold in a lump sum, the liabilities are paid, and C receives P40,000 in final settlement of his interest. At what amount were the noncash assets sold?",
+    "options": [
+      "P200,000",
+      "P140,000",
+      "P240,000",
+      "P180,000"
+    ],
+    "answer": 0,
+    "explanation": "C's capital decreased from P60,000 to P40,000, so C's share of the loss = P20,000.\nTotal loss = P20,000 / 20% = P100,000.\nSelling price = P300,000 - P100,000 = P200,000.\n(Check: A P100,000 - P50,000 = P50,000; B P80,000 - P30,000 = P50,000; C P40,000; total P140,000 = P200,000 cash - P60,000 liabilities.)\n\n(P140,000 is the cash left for partners after paying liabilities, not the selling price.)",
+    "difficulty": "medium",
+    "topic": "Partnership Accounting",
+    "reference": "Lump-sum liquidation (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-153",
+    "category": "problem",
+    "question": "Ramos and Sison have capital balances of P200,000 and P160,000 and share profits equally. Torres is admitted by investing P90,000 cash for a 25% interest in total capital. The bonus method is used. What is Torres's capital credit upon admission?",
+    "options": [
+      "P90,000",
+      "P112,500",
+      "P120,000",
+      "P100,000"
+    ],
+    "answer": 1,
+    "explanation": "Total capital after admission = P200,000 + P160,000 + P90,000 = P450,000.\nTorres's capital credit = 25% x P450,000 = P112,500.\nBonus to Torres = P112,500 - P90,000 = P22,500, charged equally to Ramos and Sison (P11,250 each).\n\n(P90,000 records only the cash invested; P120,000 is the amount Torres would need to invest for 25% with no bonus.)",
+    "difficulty": "easy",
+    "topic": "Partnership Accounting",
+    "reference": "Partnership dissolution - admission by investment, bonus to new partner (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-154",
+    "category": "problem",
+    "question": "During installment liquidation, the ABC partnership has cash of P110,000 and noncash assets with a carrying amount of P250,000. Liabilities to outside creditors are P40,000, and P10,000 of cash is to be withheld for estimated future liquidation costs. Partner A has a loan to the partnership of P20,000. Capital balances are A P150,000, B P120,000, and C P30,000, and profits are shared 40:40:20. Using safe payments, how much cash will A receive (loan and capital combined) in the first installment?",
+    "options": [
+      "P60,000",
+      "P24,000",
+      "P66,000",
+      "P55,000"
+    ],
+    "answer": 3,
+    "explanation": "Cash available to partners = P110,000 - P40,000 - P10,000 = P60,000.\nMaximum possible loss = noncash assets P250,000 + withheld costs P10,000 = P260,000.\nA's total interest (loan + capital) = P170,000.\nA: P170,000 - P104,000 = P66,000; B: P120,000 - P104,000 = P16,000; C: P30,000 - P52,000 = (P22,000).\nC's deficiency absorbed by A and B equally (40:40): A (P11,000); B (P11,000).\nSafe payments: A P55,000; B P5,000; C nil (total P60,000).\n\n(P60,000 ignores the withheld liquidation costs; P66,000 ignores C's potential deficiency; P24,000 simply allocates P60,000 x 40%.)",
+    "difficulty": "hard",
+    "topic": "Partnership Accounting",
+    "reference": "Installment liquidation - safe payments (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-155",
+    "category": "problem",
+    "question": "Partners A, B, and D share profits 3:2:1. D, whose capital balance is P180,000, retires and is paid P150,000 from partnership cash. B's capital balance before D's retirement is P200,000. Using the bonus method, what is B's capital balance after D's retirement?",
+    "options": [
+      "P205,000",
+      "P215,000",
+      "P200,000",
+      "P212,000"
+    ],
+    "answer": 3,
+    "explanation": "D is paid P30,000 less than his capital, so the P30,000 is a bonus to the remaining partners in their relative ratio 3:2.\nB's share = P30,000 x 2/5 = P12,000.\nB = P200,000 + P12,000 = P212,000.\n\n(P205,000 uses B's 2/6 share of the original ratio; P215,000 splits the bonus equally.)",
+    "difficulty": "easy",
+    "topic": "Partnership Accounting",
+    "reference": "Partnership dissolution - retirement (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-156",
+    "category": "problem",
+    "question": "After all partnership assets are sold and outside creditors are paid, the capital balances of partners A, B, and C (who share profits 50:30:20) are A P80,000 credit, B P50,000 credit, and C P30,000 debit. C's personal assets total P50,000 and his personal liabilities total P40,000. A and B are personally solvent. How much cash will A finally receive?",
+    "options": [
+      "P80,000",
+      "P67,500",
+      "P61,250",
+      "P70,000"
+    ],
+    "answer": 1,
+    "explanation": "Separate (personal) creditors have priority over C's personal assets, so C can contribute only P50,000 - P40,000 = P10,000.\nRemaining deficiency of P20,000 is absorbed by A and B in their relative ratio 5:3: A P12,500; B P7,500.\nA receives P80,000 - P12,500 = P67,500.\n\n(P80,000 assumes C pays his full P30,000 deficiency; P61,250 assumes C contributes nothing; P70,000 shares the P20,000 equally.)",
+    "difficulty": "medium",
+    "topic": "Partnership Accounting",
+    "reference": "Civil Code Art. 1839(9); Lump-sum liquidation - insolvent partner (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-157",
+    "category": "problem",
+    "question": "Partner Dizon, who has a 40% share in profits and losses, died on June 30, 2026. His capital balance on January 1, 2026 was P240,000, and he had withdrawn P30,000 during the first half of the year (charged to his drawing account). Partnership net income from January 1 to June 30, 2026 was P300,000. The agreement provides that a deceased partner's estate is paid his capital balance including his share of profits up to the date of death. How much is due to Dizon's estate?",
+    "options": [
+      "P360,000",
+      "P210,000",
+      "P330,000",
+      "P270,000"
+    ],
+    "answer": 2,
+    "explanation": "Capital, January 1 P240,000\nLess: drawings (P30,000)\nAdd: share in profits to date of death (P300,000 x 40%) P120,000\nAmount due to the estate = P330,000.\n\n(P360,000 ignores the drawings; P210,000 ignores the share in profits; P270,000 uses only 10% of profits.)",
+    "difficulty": "medium",
+    "topic": "Partnership Accounting",
+    "reference": "Civil Code Art. 1830(5); Partnership dissolution - death of a partner (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-158",
+    "category": "theory",
+    "question": "Under Article 1772 of the Civil Code, a contract of partnership having a capital of P3,000 or more must appear in a public instrument and be recorded with the SEC. What is the effect of failing to comply with this requirement?",
+    "options": [
+      "The partnership retains its juridical personality, and the failure does not affect the liability of the partnership and its members to third persons",
+      "The partnership is void from the beginning",
+      "The partnership has no juridical personality and the partners are liable only as co-owners",
+      "The partnership becomes a limited partnership by operation of law"
+    ],
+    "answer": 0,
+    "explanation": "Art. 1772 requires a public instrument and SEC registration when capital is P3,000 or more, but its second paragraph provides that failure to comply does not affect the liability of the partnership and its members to third persons. Art. 1768 confirms the partnership still has a juridical personality separate from its members despite the non-compliance.",
+    "difficulty": "easy",
+    "topic": "Partnership Accounting",
+    "reference": "Civil Code Art. 1768, 1772"
+  },
+  {
+    "id": "afar-159",
+    "category": "theory",
+    "question": "Under Article 1773 of the Civil Code, a contract of partnership is VOID when:",
+    "options": [
+      "Immovable property is contributed and an inventory of it, signed by the parties, is not made and attached to the public instrument",
+      "The capital is P3,000 or more and the contract is not registered with the SEC",
+      "An industrial partner contributes only services",
+      "The partners fail to agree on a profit and loss ratio"
+    ],
+    "answer": 0,
+    "explanation": "Art. 1773 declares a partnership contract void whenever immovable property is contributed and an inventory of the property, signed by the parties, is not made and attached to the public instrument. Non-registration under Art. 1772 does not void the contract, and silence on profit sharing is cured by Art. 1797.",
+    "difficulty": "medium",
+    "topic": "Partnership Accounting",
+    "reference": "Civil Code Art. 1771, 1773"
+  },
+  {
+    "id": "afar-160",
+    "category": "theory",
+    "question": "With respect to partnership contracts entered into with third persons, an industrial partner who contributed only services is:",
+    "options": [
+      "Never liable, because an industrial partner is exempt from losses",
+      "Liable only up to the value of the services he has contributed",
+      "Liable pro rata with all his property, together with the other partners, after all partnership assets have been exhausted",
+      "Primarily liable ahead of the partnership itself"
+    ],
+    "answer": 2,
+    "explanation": "Under Art. 1816, all partners, including industrial ones, are liable pro rata with all their property, after all partnership assets have been exhausted, for contracts entered into in the name and for the account of the partnership. The exemption of an industrial partner from losses under Art. 1797 applies only as between the partners.",
+    "difficulty": "medium",
+    "topic": "Partnership Accounting",
+    "reference": "Civil Code Art. 1797, 1816"
+  },
+  {
+    "id": "afar-161",
+    "category": "theory",
+    "question": "The partnership agreement specifies only how profits are to be divided and is silent on losses. Under the Civil Code, how are losses shared?",
+    "options": [
+      "Equally among all partners",
+      "In proportion to the partners' capital contributions",
+      "In proportion to the partners' average capital balances during the year",
+      "In the same proportion as the agreed profit-sharing ratio"
+    ],
+    "answer": 3,
+    "explanation": "Art. 1797 provides that if only the share of each partner in the profits has been agreed upon, the share of each in the losses shall be in the same proportion. Capital ratio applies only when there is no agreement at all.",
+    "difficulty": "easy",
+    "topic": "Partnership Accounting",
+    "reference": "Civil Code Art. 1797"
+  },
+  {
+    "id": "afar-162",
+    "category": "theory",
+    "question": "In the division of partnership profit, salary and interest allowances to partners are generally treated as:",
+    "options": [
+      "Operating expenses that reduce partnership net income",
+      "Part of the allocation of net income among partners, so any shortfall after the allowances is shared in the residual profit and loss ratio",
+      "Liabilities of the partnership to the partners, payable ahead of outside creditors",
+      "Distributions that are allowed only when net income is sufficient to cover them"
+    ],
+    "answer": 1,
+    "explanation": "Salaries and interest to partners are not expenses of the partnership; they are steps in dividing net income. Unless the agreement provides otherwise, they are allowed even when income is insufficient or there is a loss, and the resulting deficiency is shared in the residual ratio.",
+    "difficulty": "easy",
+    "topic": "Partnership Accounting",
+    "reference": "Division of profits (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-163",
+    "category": "theory",
+    "question": "Using the bonus method, a new partner invests cash greater than the capital credit he receives for his agreed interest. The excess is:",
+    "options": [
+      "Recorded as goodwill attributed to the old partners",
+      "Credited to the old partners' capital accounts in their profit and loss ratio",
+      "Credited to the new partner's capital account",
+      "Recognized as a gain in the partnership's profit or loss"
+    ],
+    "answer": 1,
+    "explanation": "Under the bonus method, total capital equals the net assets actually contributed; no goodwill is recognized. When the new partner's investment exceeds his capital credit, the difference is a bonus to the old partners, allocated in their profit and loss ratio.",
+    "difficulty": "medium",
+    "topic": "Partnership Accounting",
+    "reference": "Partnership dissolution - admission by investment (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-164",
+    "category": "theory",
+    "question": "Before admitting a new partner, the partners revalue certain partnership assets to fair value. The resulting revaluation increase is:",
+    "options": [
+      "Allocated to all partners, including the new partner, in the new profit and loss ratio",
+      "Deferred and amortized over the remaining life of the partnership",
+      "Credited to the new partner, since it is recorded upon his admission",
+      "Allocated to the old partners' capital accounts in their old profit and loss ratio"
+    ],
+    "answer": 3,
+    "explanation": "Changes in asset values before admission occurred while the old partnership existed, so they belong to the old partners and are shared in the old profit and loss ratio.",
+    "difficulty": "easy",
+    "topic": "Partnership Accounting",
+    "reference": "Partnership dissolution - revaluation of assets (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-165",
+    "category": "theory",
+    "question": "A retiring partner is paid from partnership assets an amount greater than his capital balance, and the bonus method is used. The excess is:",
+    "options": [
+      "Charged to the remaining partners' capital accounts in their relative profit and loss ratio",
+      "Charged to the retiring partner's capital account",
+      "Recorded as goodwill of the partnership",
+      "Recognized as an expense in the partnership's profit or loss"
+    ],
+    "answer": 0,
+    "explanation": "Under the bonus method, the excess paid to the retiring partner is a bonus taken from the remaining partners' capital, in their relative profit and loss ratio (the ratio among themselves). No goodwill or expense is recognized.",
+    "difficulty": "medium",
+    "topic": "Partnership Accounting",
+    "reference": "Partnership dissolution - retirement (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-166",
+    "category": "theory",
+    "question": "In partnership liquidation, a partner has a loan to the partnership and also has a debit balance in his capital account. Under the right of offset:",
+    "options": [
+      "The loan is paid in full before any capital deficiency is considered, since loans rank ahead of capital",
+      "The capital deficiency is absorbed by the other partners and the loan is paid in full",
+      "The loan balance is applied first to eliminate the capital deficiency before any cash is paid to that partner",
+      "The loan is cancelled and the deficiency is recorded as a receivable from the partner"
+    ],
+    "answer": 2,
+    "explanation": "Although Art. 1839 ranks amounts owing to partners other than for capital ahead of capital, in practice the partner's loan and capital are combined (right of offset). A capital deficiency is first offset against the partner's loan, so cash is not paid on a loan to a partner who owes the partnership.",
+    "difficulty": "medium",
+    "topic": "Partnership Accounting",
+    "reference": "Civil Code Art. 1839; Partnership liquidation (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-167",
+    "category": "theory",
+    "question": "In preparing a cash priority program for an installment liquidation, which partner is the FIRST to receive cash after creditors are paid?",
+    "options": [
+      "The partner with the largest capital balance",
+      "The partner with the largest profit and loss percentage",
+      "The partner with the highest loss absorption capacity (capital and loan balance divided by profit and loss ratio)",
+      "The partner with the lowest loss absorption capacity"
+    ],
+    "answer": 2,
+    "explanation": "Loss absorption capacity (interest / P&L ratio) measures how much total partnership loss a partner can absorb. The partner with the highest capacity is the least vulnerable and is paid first until his capacity is reduced to the next highest; the most vulnerable partner is paid last.",
+    "difficulty": "medium",
+    "topic": "Partnership Accounting",
+    "reference": "Installment liquidation - cash priority program (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-168",
+    "category": "theory",
+    "question": "Under the Civil Code, which of the following does NOT by itself cause the dissolution of a partnership?",
+    "options": [
+      "A partner's conveyance (assignment) of his whole interest in the partnership to a third person",
+      "The death of any partner",
+      "The insolvency of any partner or of the partnership",
+      "The civil interdiction of any partner"
+    ],
+    "answer": 0,
+    "explanation": "Art. 1813 provides that a conveyance by a partner of his whole interest does not of itself dissolve the partnership; the assignee merely receives the assignor's share of profits. Death, insolvency, and civil interdiction of any partner are causes of dissolution under Art. 1830(5).",
+    "difficulty": "medium",
+    "topic": "Partnership Accounting",
+    "reference": "Civil Code Art. 1813, 1830"
+  },
+  {
+    "id": "afar-169",
+    "category": "theory",
+    "question": "A limited partner in a limited partnership may contribute:",
+    "options": [
+      "Services only",
+      "Cash or other property, but not services",
+      "Cash, property, or services",
+      "Cash only"
+    ],
+    "answer": 1,
+    "explanation": "Art. 1845 provides that the contributions of a limited partner may be cash or other property, but not services. A limited partnership must have at least one general partner and at least one limited partner (Art. 1843).",
+    "difficulty": "medium",
+    "topic": "Partnership Accounting",
+    "reference": "Civil Code Art. 1843, 1845"
+  },
+  {
+    "id": "afar-170",
+    "category": "theory",
+    "question": "When a partnership is incorporated and the new corporation issues shares to the partners in exchange for the partnership's net assets, the partners' adjusted capital balances are closed and the excess of the adjusted net assets over the par value of the shares issued is credited to:",
+    "options": [
+      "Retained earnings",
+      "Gain on incorporation",
+      "Goodwill",
+      "Share premium"
+    ],
+    "answer": 3,
+    "explanation": "Upon incorporation, assets and liabilities are first adjusted to fair value and the adjustments are allocated to the partners. The adjusted capital balances are then exchanged for shares; the excess over par (or stated) value is share premium, not income or retained earnings.",
+    "difficulty": "easy",
+    "topic": "Partnership Accounting",
+    "reference": "Revised Corporation Code (RA 11232); Partnership incorporation (AFAR TOS 1.0)"
+  },
+  {
+    "id": "afar-171",
+    "category": "theory",
+    "question": "Where a partner has become insolvent, the Civil Code ranks claims against his SEPARATE property in which order?",
+    "options": [
+      "Partnership creditors; then separate creditors; then partners by way of contribution",
+      "Partners by way of contribution; then separate creditors; then partnership creditors",
+      "Separate creditors and partnership creditors share pro rata; then partners by way of contribution",
+      "Separate creditors; then partnership creditors; then partners by way of contribution"
+    ],
+    "answer": 3,
+    "explanation": "Art. 1839(9) provides that where a partner has become insolvent or his estate is insolvent, claims against his separate property rank as: (a) those owing to separate creditors; (b) those owing to partnership creditors; (c) those owing to partners by way of contribution.",
+    "difficulty": "hard",
+    "topic": "Partnership Accounting",
+    "reference": "Civil Code Art. 1839(9)"
+  },
+  {
+    "id": "afar-172",
+    "category": "theory",
+    "question": "Under the Financial Rehabilitation and Insolvency Act of 2010 (FRIA), a debtor is considered insolvent when it:",
+    "options": [
+      "Has incurred a net loss for at least three consecutive years",
+      "Is generally unable to pay its liabilities as they fall due in the ordinary course of business, or has liabilities greater than its assets",
+      "Has a deficit in retained earnings exceeding its paid-in capital",
+      "Has failed to file its annual financial statements with the SEC"
+    ],
+    "answer": 1,
+    "explanation": "FRIA Sec. 4(p) defines insolvency as the financial condition of a debtor that is generally unable to pay its or his liabilities as they fall due in the ordinary course of business, or has liabilities that are greater than its or his assets. Losses or a deficit, by themselves, are not the test.",
+    "difficulty": "easy",
+    "topic": "Corporate Liquidation",
+    "reference": "FRIA (RA 10142) Sec. 4(p)"
+  },
+  {
+    "id": "afar-173",
+    "category": "theory",
+    "question": "Under FRIA, an involuntary petition for the liquidation of an insolvent juridical debtor may be filed by:",
+    "options": [
+      "Any single creditor regardless of the amount of its claim",
+      "Creditors holding at least two-thirds of the debtor's total liabilities",
+      "Three or more creditors whose aggregate claims are at least P1,000,000 or at least 25% of the debtor's subscribed capital stock, whichever is higher",
+      "The SEC, motu proprio, upon finding that the debtor has a capital deficiency"
+    ],
+    "answer": 2,
+    "explanation": "FRIA Sec. 91 allows three or more creditors, the aggregate of whose claims is at least P1,000,000 or at least 25% of the subscribed capital stock or partners' contributions of the debtor, whichever is higher, to apply for the liquidation of an insolvent debtor, on grounds such as non-payment of liabilities as they fall due.",
+    "difficulty": "medium",
+    "topic": "Corporate Liquidation",
+    "reference": "FRIA (RA 10142) Sec. 91"
+  },
+  {
+    "id": "afar-174",
+    "category": "theory",
+    "question": "Under FRIA, which of the following is an effect of the issuance of a Liquidation Order against a juridical debtor?",
+    "options": [
+      "The juridical debtor is deemed dissolved and its corporate existence terminated, and legal title to and control of its non-exempt assets is vested in the liquidator",
+      "The debtor's board of directors continues to manage the assets under the supervision of the court",
+      "All secured creditors lose their liens and are treated as unsecured creditors",
+      "The debtor is given a 120-day period to propose a rehabilitation plan"
+    ],
+    "answer": 0,
+    "explanation": "Under FRIA Sec. 113, upon issuance of the Liquidation Order the juridical debtor is deemed dissolved and its corporate or juridical existence terminated; legal title and control of all its assets (except those exempt from execution) vest in the liquidator; and no separate action for collection may be commenced against the debtor. Secured creditors keep their liens (Sec. 114).",
+    "difficulty": "medium",
+    "topic": "Corporate Liquidation",
+    "reference": "FRIA (RA 10142) Sec. 113, 114"
+  },
+  {
+    "id": "afar-175",
+    "category": "theory",
+    "question": "In the liquidation of an insolvent corporation under FRIA, a secured creditor may:",
+    "options": [
+      "Either waive its security, prove its claim, and share in the distribution as an unsecured creditor, or maintain its rights under the security or lien",
+      "Only share in the general distribution of assets pro rata with unsecured creditors",
+      "Collect its claim only after all unsecured creditors with priority have been paid in full",
+      "Enforce its lien only with the written consent of a majority of the unsecured creditors"
+    ],
+    "answer": 0,
+    "explanation": "FRIA Sec. 114 gives the secured creditor two options: (a) waive its right under the security or lien, prove its claim in the liquidation proceedings, and share in the distribution of assets; or (b) maintain its rights under the security or lien, with the value of the property fixed by agreement or by the liquidator; any unpaid balance may be claimed as an unsecured claim.",
+    "difficulty": "medium",
+    "topic": "Corporate Liquidation",
+    "reference": "FRIA (RA 10142) Sec. 114"
+  },
+  {
+    "id": "afar-176",
+    "category": "theory",
+    "question": "In a traditional statement of realization and liquidation, which of the following appears on the CREDIT (right) side?",
+    "options": [
+      "Liabilities liquidated",
+      "Assets acquired",
+      "Assets realized (proceeds from the sale of assets)",
+      "Supplementary charges (expenses)"
+    ],
+    "answer": 2,
+    "explanation": "The credit side shows Liabilities to be Liquidated, Liabilities Assumed, Assets Realized, Assets Not Realized, and Supplementary Credits (revenues). Liabilities Liquidated, Assets Acquired, and Supplementary Charges are debit-side items, together with Assets to be Realized and Liabilities Not Liquidated.",
+    "difficulty": "medium",
+    "topic": "Corporate Liquidation",
+    "reference": "Statement of Realization and Liquidation (AFAR TOS 2.0)"
+  },
+  {
+    "id": "afar-177",
+    "category": "problem",
+    "question": "The statement of affairs of an insolvent corporation shows free assets with an estimated realizable value of P600,000, unsecured liabilities with priority of P80,000, and unsecured liabilities without priority of P700,000. A note payable of P500,000 is secured by equipment with an estimated realizable value of P400,000. How much is the holder of the note expected to receive?",
+    "options": [
+      "P400,000",
+      "P500,000",
+      "P325,000",
+      "P465,000"
+    ],
+    "answer": 3,
+    "explanation": "Net free assets = P600,000 - P80,000 = P520,000.\nUnsecured claims without priority = P700,000 + unsecured portion of the note (P500,000 - P400,000) P100,000 = P800,000.\nRecovery rate = P520,000 / P800,000 = 65%.\nNote holder receives = P400,000 (collateral) + 65% x P100,000 = P465,000.\n\n(P325,000 applies 65% to the whole note, ignoring the collateral.)",
+    "difficulty": "medium",
+    "topic": "Corporate Liquidation",
+    "reference": "Statement of Affairs - partially secured creditors (AFAR TOS 2.0)"
+  },
+  {
+    "id": "afar-178",
+    "category": "problem",
+    "question": "The statement of affairs of Luna Corp. shows the following estimated realizable values and claims: assets pledged to fully secured creditors P300,000 (secured claims P250,000); assets pledged to partially secured creditors P150,000 (secured claims P200,000); free assets P450,000. Unsecured liabilities with priority are accrued wages of P40,000 and taxes of P30,000. Unsecured liabilities without priority are accounts payable of P500,000 and notes payable of P120,000. What is the estimated deficiency to unsecured creditors?",
+    "options": [
+      "P190,000",
+      "P240,000",
+      "P290,000",
+      "P170,000"
+    ],
+    "answer": 1,
+    "explanation": "Net free assets:\nFree assets P450,000 + excess of fully secured collateral (P300,000 - P250,000) P50,000 = P500,000\nLess unsecured liabilities with priority (P40,000 + P30,000) (P70,000)\nNet free assets = P430,000\n\nUnsecured liabilities without priority:\nAccounts payable P500,000 + notes payable P120,000 + unsecured portion of partially secured claims (P200,000 - P150,000) P50,000 = P670,000\n\nEstimated deficiency = P670,000 - P430,000 = P240,000.\n\n(P190,000 omits the P50,000 unsecured portion of the partially secured claims; P290,000 omits the P50,000 excess from fully secured collateral; P170,000 ignores priority claims.)",
+    "difficulty": "medium",
+    "topic": "Corporate Liquidation",
+    "reference": "Statement of Affairs - estimated deficiency (AFAR TOS 2.0)"
+  },
+  {
+    "id": "afar-179",
+    "category": "problem",
+    "question": "Bagwis Corp. is insolvent. Estimated realizable values are: cash P30,000; accounts receivable of P200,000, of which 80% is collectible; inventory P180,000; land and building P700,000 (pledged on a mortgage of P600,000 plus accrued interest of P15,000); and equipment P120,000 (pledged on a note payable of P200,000). Other liabilities are accrued wages P25,000, taxes P35,000, estimated liquidation administration costs P20,000 (all with priority), and accounts payable P420,000. How much will the holder of the note secured by the equipment receive?",
+    "options": [
+      "P120,000",
+      "P180,000",
+      "P150,000",
+      "P200,000"
+    ],
+    "answer": 1,
+    "explanation": "Free assets: cash P30,000 + receivables (P200,000 x 80%) P160,000 + inventory P180,000 + excess of land and building over mortgage and interest (P700,000 - P615,000) P85,000 = P455,000.\nLess priority claims (P25,000 + P35,000 + P20,000) = P80,000. Net free assets = P375,000.\n\nUnsecured claims without priority: accounts payable P420,000 + unsecured portion of the note (P200,000 - P120,000) P80,000 = P500,000.\nRecovery rate = P375,000 / P500,000 = 75%.\n\nNote holder receives P120,000 (equipment) + 75% x P80,000 = P180,000.\n\n(P150,000 applies 75% to the entire note; P120,000 ignores the unsecured portion.)",
+    "difficulty": "hard",
+    "topic": "Corporate Liquidation",
+    "reference": "Statement of Affairs (AFAR TOS 2.0); FRIA (RA 10142) Sec. 114"
+  },
+  {
+    "id": "afar-180",
+    "category": "problem",
+    "question": "A trustee's statement of realization and liquidation for the period shows: assets to be realized P500,000; assets acquired P20,000; assets realized P380,000; assets not realized P90,000; liabilities to be liquidated P450,000; liabilities assumed P10,000; liabilities liquidated P300,000; liabilities not liquidated P160,000; supplementary charges P60,000; and supplementary credits P25,000. What is the net loss for the period?",
+    "options": [
+      "P50,000",
+      "P35,000",
+      "P110,000",
+      "P85,000"
+    ],
+    "answer": 3,
+    "explanation": "Debit side: assets to be realized P500,000 + assets acquired P20,000 + liabilities liquidated P300,000 + liabilities not liquidated P160,000 + supplementary charges P60,000 = P1,040,000.\nCredit side: liabilities to be liquidated P450,000 + liabilities assumed P10,000 + assets realized P380,000 + assets not realized P90,000 + supplementary credits P25,000 = P955,000.\nNet loss = P1,040,000 - P955,000 = P85,000.\n\nCross-check: loss on assets (P520,000 - P470,000) P50,000 + net supplementary items (P60,000 - P25,000) P35,000 = P85,000; liabilities balance (P460,000 = P460,000).",
+    "difficulty": "medium",
+    "topic": "Corporate Liquidation",
+    "reference": "Statement of Realization and Liquidation (AFAR TOS 2.0)"
+  },
+  {
+    "id": "afar-181",
+    "category": "problem",
+    "question": "An insolvent corporation's statement of affairs shows free assets with an estimated realizable value of P820,000 and assets pledged to fully secured creditors with an estimated realizable value of P250,000 (fully secured claims P180,000). Unsecured liabilities with priority total P120,000. What is the amount of net free assets available to unsecured creditors without priority?",
+    "options": [
+      "P770,000",
+      "P700,000",
+      "P890,000",
+      "P950,000"
+    ],
+    "answer": 0,
+    "explanation": "Net free assets = free assets P820,000 + excess of collateral over fully secured claims (P250,000 - P180,000) P70,000 - unsecured liabilities with priority P120,000 = P770,000.\n\n(P700,000 omits the P70,000 excess collateral; P890,000 does not deduct priority claims; P950,000 adds the full P250,000 collateral instead of only the excess.)",
+    "difficulty": "easy",
+    "topic": "Corporate Liquidation",
+    "reference": "Statement of Affairs - net free assets (AFAR TOS 2.0)"
+  },
+  {
+    "id": "afar-182",
+    "category": "theory",
+    "question": "Under PFRS 11, the classification of a joint arrangement as either a joint operation or a joint venture depends on:",
+    "options": [
+      "The percentage of ownership interest held by each party",
+      "Whether the arrangement is profitable",
+      "The rights and obligations of the parties arising from the arrangement",
+      "Whether the parties contributed cash or non-cash assets"
+    ],
+    "answer": 2,
+    "explanation": "PFRS 11.14-15 requires classification based on the parties' rights and obligations. Parties with rights to the assets and obligations for the liabilities have a joint operation; parties with rights to the net assets have a joint venture.",
+    "difficulty": "easy",
+    "topic": "Joint Arrangements (PFRS 11)",
+    "reference": "PFRS 11.14-17"
+  },
+  {
+    "id": "afar-183",
+    "category": "theory",
+    "question": "A joint arrangement is structured through a separate vehicle (an incorporated entity). Under PFRS 11, which statement is correct?",
+    "options": [
+      "It is always a joint venture because the vehicle has a separate legal personality",
+      "It is always a joint operation because the parties have joint control",
+      "It may still be a joint operation if the legal form, the contractual terms, or other facts and circumstances give the parties rights to the assets and obligations for the liabilities",
+      "It must be consolidated by the party with the largest ownership interest"
+    ],
+    "answer": 2,
+    "explanation": "A joint arrangement not structured through a separate vehicle is a joint operation. When a separate vehicle exists, PFRS 11.B15-B33 requires the parties to assess the legal form, the terms of the contractual arrangement and, when relevant, other facts and circumstances (e.g., the parties take substantially all the output). Any of these can make it a joint operation.",
+    "difficulty": "medium",
+    "topic": "Joint Arrangements (PFRS 11)",
+    "reference": "PFRS 11.B15-B33"
+  },
+  {
+    "id": "afar-184",
+    "category": "theory",
+    "question": "Entities A, B, and C hold 50%, 25%, and 25% of the voting rights in an arrangement. The contract requires at least 75% of the voting rights to make decisions about the relevant activities and does not specify any particular combination of parties. Under PFRS 11, which is correct?",
+    "options": [
+      "There is no joint control, because more than one combination of parties (A and B, or A and C) can agree to reach 75%",
+      "A, B, and C have joint control, since no party can act alone",
+      "A and B have joint control because they hold the largest combined interest",
+      "A controls the arrangement because it can block any decision"
+    ],
+    "answer": 0,
+    "explanation": "Joint control requires unanimous consent of the parties that collectively control the arrangement. When more than one combination of parties can agree to make decisions, there is no joint control (PFRS 11.B8, Example 2). A's ability to block decisions does not give it control. The arrangement is not a joint arrangement; the parties apply PAS 28 or PFRS 9 as appropriate.",
+    "difficulty": "hard",
+    "topic": "Joint Arrangements (PFRS 11)",
+    "reference": "PFRS 11.7-9, B8"
+  },
+  {
+    "id": "afar-185",
+    "category": "theory",
+    "question": "A joint operator purchases inventory from the joint operation in which it holds an interest. Under PFRS 11, the joint operator:",
+    "options": [
+      "Recognizes its full share of the gain immediately because the joint operation is a separate entity",
+      "Does not recognize its share of the joint operation's gain on the transaction until it resells the inventory to a third party",
+      "Eliminates 100% of the gain, including the other operators' share",
+      "Accounts for the transaction under the equity method"
+    ],
+    "answer": 1,
+    "explanation": "PFRS 11.B36-B37 provides that when a joint operator purchases assets from the joint operation, it shall not recognize its share of the gains and losses until it resells those assets to a third party. (For sales TO the joint operation, B34 limits gain recognition to the other parties' interests.)",
+    "difficulty": "medium",
+    "topic": "Joint Arrangements (PFRS 11)",
+    "reference": "PFRS 11.B34-B37"
+  },
+  {
+    "id": "afar-186",
+    "category": "theory",
+    "question": "An entity acquires an interest in a joint operation whose activity constitutes a business, as defined in PFRS 3. How should the entity account for the acquisition?",
+    "options": [
+      "Apply the equity method under PAS 28 to the interest acquired",
+      "Record the interest at the carrying amounts in the joint operation's books with no goodwill",
+      "Consolidate the joint operation in full and present non-controlling interest",
+      "Apply, to the extent of its share, the principles on business combinations accounting in PFRS 3, such as measuring identifiable assets and liabilities at fair value and recognizing goodwill"
+    ],
+    "answer": 3,
+    "explanation": "PFRS 11.21A requires a joint operator that acquires an interest in a joint operation constituting a business to apply, to the extent of its share, all of the principles on business combinations accounting in PFRS 3 and other PFRSs (fair value measurement, expensing acquisition costs, recognizing goodwill and deferred taxes) that do not conflict with PFRS 11.",
+    "difficulty": "hard",
+    "topic": "Joint Arrangements (PFRS 11)",
+    "reference": "PFRS 11.21A, B33A-B33D"
+  },
+  {
+    "id": "afar-187",
+    "category": "problem",
+    "question": "On January 1, 2026, Kalayaan Corp. contributed land with a carrying amount of P2,000,000 and a fair value of P3,000,000 to a newly formed joint venture in exchange for a 40% equity interest. The transaction has commercial substance, and the remaining 60% is held by unrelated venturers. Under PAS 28, what gain should Kalayaan recognize in 2026 profit or loss on the contribution?",
+    "options": [
+      "P1,000,000",
+      "P400,000",
+      "P0",
+      "P600,000"
+    ],
+    "answer": 3,
+    "explanation": "Total gain = P3,000,000 - P2,000,000 = P1,000,000.\nUnder PAS 28.28-30, the gain on a contribution of a non-monetary asset to a joint venture is recognized only to the extent of the unrelated investors' interests.\nGain recognized = P1,000,000 x 60% = P600,000.\nThe unrealized P400,000 (40%) is eliminated against the investment, which is carried at P3,000,000 - P400,000 = P2,600,000.\n\n(P400,000 is the eliminated portion; P1,000,000 ignores the downstream-type elimination.)",
+    "difficulty": "medium",
+    "topic": "Joint Arrangements (PFRS 11)",
+    "reference": "PAS 28.28-30; PFRS 11.24"
+  },
+  {
+    "id": "afar-188",
+    "category": "problem",
+    "question": "Venturer Co. holds a 30% interest in JV Corp., a joint venture accounted for under the equity method. During 2026, Venturer sold inventory to JV Corp. at a gross profit of P200,000. At December 31, 2026, half of this inventory remained unsold by JV Corp. JV Corp. reported 2026 net income of P1,000,000. How much share in profit of the joint venture should Venturer recognize for 2026?",
+    "options": [
+      "P300,000",
+      "P270,000",
+      "P240,000",
+      "P200,000"
+    ],
+    "answer": 1,
+    "explanation": "Share in reported net income = P1,000,000 x 30% = P300,000.\nUnrealized profit on downstream sale = P200,000 x 50% unsold = P100,000; Venturer's share eliminated = P100,000 x 30% = P30,000.\nShare in profit = P300,000 - P30,000 = P270,000.\n\n(P240,000 eliminates the investor's share of the entire P200,000 profit; P200,000 eliminates the full P100,000 unrealized profit instead of only Venturer's 30% share.)",
+    "difficulty": "medium",
+    "topic": "Joint Arrangements (PFRS 11)",
+    "reference": "PAS 28.26-29; PFRS 11.24"
+  },
+  {
+    "id": "afar-189",
+    "category": "problem",
+    "question": "Alpha holds a 60% interest in a joint operation and shares in its revenues and expenses accordingly. In December 2026, the joint operation sold goods costing P400,000 to Alpha for P500,000. Alpha still held all the goods at December 31, 2026. At what amount should the inventory be carried in Alpha's December 31, 2026 financial statements?",
+    "options": [
+      "P500,000",
+      "P400,000",
+      "P440,000",
+      "P460,000"
+    ],
+    "answer": 2,
+    "explanation": "Under PFRS 11.B36, a joint operator that purchases assets from the joint operation does not recognize its share of the gain until the assets are resold to a third party.\nJoint operation's gain = P500,000 - P400,000 = P100,000; Alpha's share = 60% = P60,000.\nAlpha eliminates its P60,000 share against the inventory: P500,000 - P60,000 = P440,000.\n\n(P400,000 eliminates the entire gain, including Beta's 40% share that Alpha did not earn; P460,000 eliminates only the other operator's 40% share.)",
+    "difficulty": "hard",
+    "topic": "Joint Arrangements (PFRS 11)",
+    "reference": "PFRS 11.20, B36-B37"
+  },
+  {
+    "id": "afar-190",
+    "category": "problem",
+    "question": "Alpha and Beta jointly own and operate a natural gas pipeline under a joint operation in which Alpha has a 40% interest in all assets, liabilities, revenues, and expenses. To build the pipeline, the joint operation borrowed P6,000,000 for which both operators are jointly liable in proportion to their interests. Separately, Alpha borrowed P200,000 in its own name to finance its share of the construction. What total liabilities related to the joint operation should Alpha recognize in its own financial statements?",
+    "options": [
+      "P2,600,000",
+      "P6,200,000",
+      "P2,400,000",
+      "P2,480,000"
+    ],
+    "answer": 0,
+    "explanation": "Under PFRS 11.20, a joint operator recognizes (a) its own liabilities and (b) its share of liabilities incurred jointly.\nOwn borrowing P200,000 + share of joint loan (P6,000,000 x 40%) P2,400,000 = P2,600,000.\n\n(P2,400,000 omits Alpha's own borrowing; P2,480,000 applies 40% to Alpha's own loan as well; P6,200,000 recognizes the entire joint loan.)",
+    "difficulty": "medium",
+    "topic": "Joint Arrangements (PFRS 11)",
+    "reference": "PFRS 11.20-21"
+  },
+  {
+    "id": "afar-191",
+    "category": "problem",
+    "question": "A dealer uses the installment sales method. Its gross profit rates were 30% on 2025 installment sales and 32% on 2026 installment sales. During 2026, it collected P400,000 on 2025 installment receivables and P600,000 on 2026 installment receivables. There were no defaults or repossessions. What is the realized gross profit for 2026?",
+    "options": [
+      "P312,000",
+      "P320,000",
+      "P300,000",
+      "P310,000"
+    ],
+    "answer": 0,
+    "explanation": "Realized gross profit = collections x gross profit rate of the year of sale:\n2025 sales: P400,000 x 30% = P120,000\n2026 sales: P600,000 x 32% = P192,000\nTotal = P312,000.\n\n(P320,000 applies 32% to all collections; P300,000 applies 30% to all; P310,000 uses an average rate.)",
+    "difficulty": "easy",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "Installment Sales Method (AFAR TOS 4.1)"
+  },
+  {
+    "id": "afar-192",
+    "category": "problem",
+    "question": "On December 31, 2026, a dealer using the installment sales method has installment accounts receivable of P250,000 from 2025 sales (gross profit rate 30%) and P900,000 from 2026 sales (gross profit rate 32%). What is the balance of deferred gross profit that should be reported on December 31, 2026?",
+    "options": [
+      "P368,000",
+      "P345,000",
+      "P363,000",
+      "P288,000"
+    ],
+    "answer": 2,
+    "explanation": "Deferred gross profit = uncollected installment receivable x gross profit rate of the year of sale:\n2025: P250,000 x 30% = P75,000\n2026: P900,000 x 32% = P288,000\nTotal = P363,000.\n\n(P368,000 applies 32% to both balances; P345,000 applies 30% to both; P288,000 omits the 2025 receivables.)",
+    "difficulty": "medium",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "Installment Sales Method (AFAR TOS 4.1)"
+  },
+  {
+    "id": "afar-193",
+    "category": "problem",
+    "question": "In its first year of operations (2026), a company using the installment sales method made installment sales of P1,600,000. Before year-end adjustment, the Deferred Gross Profit account had a balance of P520,000. The installment accounts receivable balance on December 31, 2026 was P1,000,000; there were no defaults. How much realized gross profit should be recognized for 2026?",
+    "options": [
+      "P325,000",
+      "P192,000",
+      "P520,000",
+      "P195,000"
+    ],
+    "answer": 3,
+    "explanation": "Gross profit rate = unadjusted deferred gross profit / installment sales = P520,000 / P1,600,000 = 32.5%.\nCollections = P1,600,000 - P1,000,000 = P600,000.\nRealized gross profit = P600,000 x 32.5% = P195,000.\n(Adjusted deferred gross profit = P1,000,000 x 32.5% = P325,000.)",
+    "difficulty": "medium",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "Installment Sales Method (AFAR TOS 4.1)"
+  },
+  {
+    "id": "afar-194",
+    "category": "problem",
+    "question": "On January 2, 2026, an appliance dealer using the installment sales method sold an appliance for P250,000 (cost P156,000). It accepted a used unit as a trade-in at an allowance of P50,000. The used unit can be resold for P55,000 after reconditioning costs of P4,000, and the dealer's normal gross profit on resale is 20% of the selling price. Total cash collected from the customer in 2026, including the down payment, was P80,000. What is the realized gross profit for 2026?",
+    "options": [
+      "P28,000",
+      "P42,000",
+      "P45,120",
+      "P48,880"
+    ],
+    "answer": 1,
+    "explanation": "Value of trade-in = P55,000 - P4,000 - (20% x P55,000) = P40,000; over-allowance = P50,000 - P40,000 = P10,000.\nAdjusted sales = P250,000 - P10,000 = P240,000; gross profit = P240,000 - P156,000 = P84,000; GP rate = 35%.\nCollections = trade-in at fair value P40,000 + cash P80,000 = P120,000.\nRealized gross profit = P120,000 x 35% = P42,000.\n\n(P28,000 excludes the trade-in from collections; P45,120 and P48,880 use the unadjusted 37.6% rate.)",
+    "difficulty": "hard",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "Installment Sales Method - trade-ins (AFAR TOS 4.1)"
+  },
+  {
+    "id": "afar-195",
+    "category": "problem",
+    "question": "A contractor has a fixed-price contract of P12,000,000 and measures progress using the cost-to-cost method. Year 1: costs incurred P4,000,000; estimated costs to complete P6,000,000. Year 2: cumulative costs incurred P9,100,000; estimated costs to complete P3,900,000. What gross profit (loss) should be recognized in Year 2?",
+    "options": [
+      "(P1,000,000)",
+      "(P1,800,000)",
+      "(P1,500,000)",
+      "(P700,000)"
+    ],
+    "answer": 1,
+    "explanation": "Year 1: progress = P4,000,000 / P10,000,000 = 40%; gross profit = (P12,000,000 - P10,000,000) x 40% = P800,000.\nYear 2: estimated total costs = P9,100,000 + P3,900,000 = P13,000,000, so the contract is loss-making by P1,000,000. The entire expected loss is recognized immediately (onerous contract - PAS 37).\nYear 2 loss = cumulative loss (P1,000,000) - gross profit previously recognized P800,000 = (P1,800,000).\n\n(P1,000,000 ignores the reversal of Year 1 profit; P1,500,000 recognizes only 70% of the total loss.)",
+    "difficulty": "hard",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.39-45; PAS 37.66-69 (AFAR TOS 4.2)"
+  },
+  {
+    "id": "afar-196",
+    "category": "problem",
+    "question": "A contractor accounts for a P15,000,000 construction contract over time using the cost-to-cost method. At the end of Year 1, costs incurred to date are P5,000,000 and estimated total contract costs are P12,500,000. Progress billings to date total P6,800,000. What should be reported in the statement of financial position for this contract at the end of Year 1?",
+    "options": [
+      "Contract asset of P800,000",
+      "Contract liability of P1,800,000",
+      "Contract asset of P1,000,000",
+      "Contract liability of P800,000"
+    ],
+    "answer": 3,
+    "explanation": "Progress = P5,000,000 / P12,500,000 = 40%; revenue recognized to date = P15,000,000 x 40% = P6,000,000.\nBillings to date P6,800,000 exceed revenue recognized (cost plus gross profit) P6,000,000 by P800,000, so a contract liability of P800,000 is reported.\n\n(P1,800,000 compares billings with costs only; P1,000,000 is revenue less costs, i.e., gross profit.)",
+    "difficulty": "medium",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.105-107 (AFAR TOS 4.2)"
+  },
+  {
+    "id": "afar-197",
+    "category": "problem",
+    "question": "On July 1, 2026, Pinoy Burgers (franchisor) signed a 5-year franchise agreement and received a non-refundable initial fee of P2,000,000. The fee covers three distinct performance obligations: kitchen equipment (stand-alone selling price allocation P400,000), delivered July 1; pre-opening training (P100,000), completed in July; and the franchise license (P1,500,000), a right to access the franchisor's brand over the 5-year term. The franchisee also pays a royalty of 5% of its sales; its July-December 2026 sales were P3,000,000. How much total revenue should Pinoy Burgers recognize in 2026?",
+    "options": [
+      "P800,000",
+      "P2,150,000",
+      "P650,000",
+      "P950,000"
+    ],
+    "answer": 0,
+    "explanation": "Equipment (point in time) P400,000\nTraining (completed) P100,000\nLicense - right to access, over time: P1,500,000 x 6/60 = P150,000\nSales-based royalty (recognized as sales occur): P3,000,000 x 5% = P150,000\nTotal = P800,000.\n\n(P2,150,000 recognizes the whole fee upfront; P650,000 omits the royalty; P950,000 recognizes a full year of the license.)",
+    "difficulty": "hard",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.B56-B63 (AFAR TOS 4.3)"
+  },
+  {
+    "id": "afar-198",
+    "category": "problem",
+    "question": "Consignor Co. shipped 100 units costing P2,000 each to Consignee Co. and paid P10,000 freight on the shipment. During 2026, Consignee sold 60 units at P3,500 each, deducted its 10% commission and P6,000 of reimbursable advertising it paid for the consigned goods, and remitted the balance. What is Consignor's net profit on consignment sales for 2026?",
+    "options": [
+      "P53,000",
+      "P63,000",
+      "P57,000",
+      "P78,000"
+    ],
+    "answer": 2,
+    "explanation": "Sales (60 x P3,500) P210,000\nLess: cost of units sold (60 x P2,000) (P120,000)\nFreight allocable to units sold (60/100 x P10,000) (P6,000)\nCommission (10% x P210,000) (P21,000)\nAdvertising (P6,000)\nNet profit = P57,000.\n\nFreight on the 40 unsold units (P4,000) is inventoriable: inventory on consignment = 40 x P2,000 + P4,000 = P84,000.\n\n(P53,000 expenses all the freight; P63,000 ignores freight; P78,000 ignores commission.)",
+    "difficulty": "medium",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.B77-B78 (AFAR TOS 4.4)"
+  },
+  {
+    "id": "afar-199",
+    "category": "problem",
+    "question": "Consignor Co. shipped 100 units costing P2,000 each to Consignee Co. and paid P10,000 freight on the shipment. During 2026, Consignee sold 60 units at P3,500 each, deducted its 10% commission and P6,000 of reimbursable advertising it paid for the consigned goods, and remitted the balance. How much cash did Consignee remit to Consignor?",
+    "options": [
+      "P189,000",
+      "P210,000",
+      "P183,000",
+      "P173,000"
+    ],
+    "answer": 2,
+    "explanation": "Remittance = sales P210,000 - commission (10% x P210,000) P21,000 - reimbursable advertising P6,000 = P183,000.\nThe P10,000 freight was paid by the consignor, so it is not deducted by the consignee.\n\n(P189,000 omits the advertising; P173,000 also deducts the consignor's freight.)",
+    "difficulty": "easy",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "Consignment sales - account sales (AFAR TOS 4.4)"
+  },
+  {
+    "id": "afar-200",
+    "category": "problem",
+    "question": "A contractor signs a contract for a fixed fee of P4,000,000 plus a performance bonus that depends on the energy efficiency of the completed building. The contractor estimates the following probabilities: no bonus, 20%; P200,000 bonus, 50%; P400,000 bonus, 30%. The contractor concludes that the expected value method best predicts the consideration and that including the estimate will not result in a significant revenue reversal. What is the transaction price?",
+    "options": [
+      "P4,220,000",
+      "P4,200,000",
+      "P4,400,000",
+      "P4,000,000"
+    ],
+    "answer": 0,
+    "explanation": "Expected value of the bonus = (0 x 20%) + (P200,000 x 50%) + (P400,000 x 30%) = P220,000.\nTransaction price = P4,000,000 + P220,000 = P4,220,000.\n\n(P4,200,000 uses the most likely amount, which is not the method chosen; P4,400,000 uses the maximum bonus; P4,000,000 excludes variable consideration entirely.)",
+    "difficulty": "medium",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.50-56"
+  },
+  {
+    "id": "afar-201",
+    "category": "problem",
+    "question": "A manufacturer sells a product at P1,000 per unit. If a customer buys more than 10,000 units in a calendar year, the price is retroactively reduced to P900 per unit for all units purchased. In the first quarter of 2026, a customer bought 3,000 units, and the manufacturer expects (based on reliable experience) that the customer will exceed the 10,000-unit threshold. What should the manufacturer recognize for the first quarter sales?",
+    "options": [
+      "Revenue P3,000,000; no refund liability",
+      "Revenue P2,700,000; refund liability P300,000",
+      "Revenue P2,700,000; no refund liability",
+      "Revenue P3,000,000; refund liability P300,000"
+    ],
+    "answer": 1,
+    "explanation": "The retrospective volume discount is variable consideration. Because the customer is expected to exceed the threshold, the transaction price is P900 per unit.\nRevenue = 3,000 x P900 = P2,700,000.\nCash/receivable of P3,000,000 is billed, so the P300,000 expected to be credited back is a refund liability.",
+    "difficulty": "easy",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.50-55, B20-B27 (variable consideration)"
+  },
+  {
+    "id": "afar-202",
+    "category": "problem",
+    "question": "A retailer sells Products A, B, and C together for P100,000. Their stand-alone selling prices are A P40,000, B P55,000, and C P45,000. The retailer regularly sells A alone for P40,000 and regularly sells B and C together for P60,000, providing observable evidence that the entire discount relates to B and C. How much of the transaction price is allocated to Product B?",
+    "options": [
+      "P39,286",
+      "P55,000",
+      "P30,000",
+      "P33,000"
+    ],
+    "answer": 3,
+    "explanation": "Total stand-alone selling prices = P140,000, so the discount is P40,000. Because B and C are regularly sold together for P60,000 (a P40,000 discount) and A for its stand-alone price, the entire discount is allocated to B and C (PFRS 15.82).\nA = P40,000; B and C share P60,000 in proportion to their SSPs:\nB = P60,000 x 55/100 = P33,000; C = P27,000.\n\n(P39,286 allocates the discount proportionately to all three products: P100,000 x 55/140.)",
+    "difficulty": "hard",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.81-83"
+  },
+  {
+    "id": "afar-203",
+    "category": "problem",
+    "question": "On January 1, 2026, a customer paid P4,000,000 in advance for specialized machinery to be delivered on December 31, 2027, when control will transfer. The contract contains a significant financing component, and the appropriate discount rate is 8%. What revenue should be recognized on December 31, 2027?",
+    "options": [
+      "P4,000,000",
+      "P4,640,000",
+      "P4,320,000",
+      "P4,665,600"
+    ],
+    "answer": 3,
+    "explanation": "The advance payment is a financing provided by the customer. The seller accrues interest expense on the contract liability:\n2026: P4,000,000 x 8% = P320,000 -> P4,320,000\n2027: P4,320,000 x 8% = P345,600 -> P4,665,600\nRevenue on delivery = P4,665,600 (P4,000,000 x 1.08^2).\n\n(P4,640,000 uses simple interest; P4,320,000 accrues only one year; P4,000,000 ignores the financing component.)",
+    "difficulty": "hard",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.60-65"
+  },
+  {
+    "id": "afar-204",
+    "category": "problem",
+    "question": "On July 1, 2026, a retailer sold 100 laptops bundled with a 2-year service plan (a service-type warranty starting on the date of sale) for P48,000 per bundle. The stand-alone selling prices are P45,000 for a laptop and P5,000 for the service plan. Service is provided evenly over the plan term. How much revenue from these bundles should be recognized in 2026?",
+    "options": [
+      "P4,800,000",
+      "P4,440,000",
+      "P4,320,000",
+      "P4,560,000"
+    ],
+    "answer": 1,
+    "explanation": "Allocation per bundle (total SSP P50,000):\nLaptop = P48,000 x 45/50 = P43,200 (recognized on delivery)\nService plan = P48,000 x 5/50 = P4,800 (recognized over 24 months)\n2026 revenue per bundle = P43,200 + (P4,800 x 6/24) P1,200 = P44,400\nTotal = 100 x P44,400 = P4,440,000.\n\n(P4,800,000 recognizes everything upfront; P4,320,000 omits the service plan; P4,560,000 recognizes 12 months of service.)",
+    "difficulty": "medium",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.B28-B33 (warranties)"
+  },
+  {
+    "id": "afar-205",
+    "category": "problem",
+    "question": "During 2026, a department store sold non-refundable gift cards for P1,000,000. Based on reliable history, it expects 10% of the gift card value never to be redeemed (breakage) and that it is highly probable no significant reversal will occur. Gift cards of P540,000 were redeemed in 2026. How much revenue from gift cards should be recognized in 2026?",
+    "options": [
+      "P540,000",
+      "P640,000",
+      "P600,000",
+      "P594,000"
+    ],
+    "answer": 2,
+    "explanation": "Expected redemptions = P1,000,000 - P100,000 breakage = P900,000.\nRedemptions to date = P540,000 / P900,000 = 60% of expected rights exercised.\nBreakage revenue (in proportion to the pattern of redemption) = P100,000 x 60% = P60,000.\nRevenue = P540,000 + P60,000 = P600,000.\n\n(P540,000 ignores breakage; P640,000 recognizes all breakage immediately; P594,000 computes breakage as 10% of the amount redeemed (P54,000) instead of in proportion to the redemption pattern.)",
+    "difficulty": "medium",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.B44-B47"
+  },
+  {
+    "id": "afar-206",
+    "category": "problem",
+    "question": "A travel agency sells airline tickets to customers for P5,000,000 during 2026. The airline is responsible for providing the flights and sets the ticket prices; the agency does not control the tickets before they are transferred and earns a 10% commission, remitting P4,500,000 to the airline. How much revenue should the agency recognize?",
+    "options": [
+      "P500,000",
+      "P5,000,000",
+      "P4,500,000",
+      "P450,000"
+    ],
+    "answer": 0,
+    "explanation": "The agency is an agent: it does not control the service before it is transferred, has no inventory risk, and does not set prices. An agent recognizes revenue at the net amount of its commission: P5,000,000 - P4,500,000 = P500,000.\n\n(P5,000,000 is the gross amount a principal would report; P450,000 wrongly computes 10% of the amount remitted.)",
+    "difficulty": "easy",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.B34-B38"
+  },
+  {
+    "id": "afar-207",
+    "category": "theory",
+    "question": "A dealer sells appliances on long-term installment terms, collecting payments over 24 months. Under PFRS 15, how should the dealer generally recognize revenue from these sales?",
+    "options": [
+      "At the point in time control of the goods transfers, at the cash selling price, with any significant financing component recognized separately as interest income over the payment period",
+      "Only as cash is collected, using the installment sales method",
+      "Only after the final installment is collected (cost recovery method)",
+      "Over the 24-month payment period on a straight-line basis"
+    ],
+    "answer": 0,
+    "explanation": "PFRS 15 has no installment method. Revenue on a sale of goods is recognized when control transfers (PFRS 15.38), measured at the cash selling price when the contract has a significant financing component (PFRS 15.60-65); the financing element is interest income over time. The installment sales method remains in the AFAR syllabus as a special procedure (and for tax-oriented records), but it is not the PFRS 15 basis.",
+    "difficulty": "medium",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.38, 60-65; AFAR TOS 4.1"
+  },
+  {
+    "id": "afar-208",
+    "category": "theory",
+    "question": "Under PFRS 15, variable consideration is included in the transaction price only to the extent that:",
+    "options": [
+      "It is more likely than not that the entity will receive the consideration",
+      "The amount has been collected in cash",
+      "It is highly probable that a significant reversal in the amount of cumulative revenue recognized will not occur when the uncertainty is resolved",
+      "The customer has acknowledged the amount in writing"
+    ],
+    "answer": 2,
+    "explanation": "PFRS 15.56 constrains estimates of variable consideration: include it only to the extent it is highly probable that a significant revenue reversal will not occur. Factors increasing the likelihood of reversal include susceptibility to factors outside the entity's influence and limited experience (PFRS 15.57).",
+    "difficulty": "medium",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.56-58"
+  },
+  {
+    "id": "afar-209",
+    "category": "theory",
+    "question": "A franchisor receives a sales-based royalty of 6% of the franchisee's sales in exchange for a license of its brand. Under PFRS 15, the royalty is recognized:",
+    "options": [
+      "At the start of the franchise term, based on an estimate of total expected royalties",
+      "Only when the royalty is collected in cash",
+      "Evenly over the franchise term regardless of actual sales",
+      "When (or as) the later of the following occurs: the franchisee's sale occurs, or the performance obligation to which the royalty is allocated is satisfied"
+    ],
+    "answer": 3,
+    "explanation": "PFRS 15.B63 provides an exception to the variable consideration estimate: a sales-based or usage-based royalty for a license of intellectual property is recognized only when the later of (a) the subsequent sale or usage occurs and (b) the related performance obligation is satisfied (in whole or in part).",
+    "difficulty": "medium",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.B63-B63B (AFAR TOS 4.3)"
+  },
+  {
+    "id": "afar-210",
+    "category": "theory",
+    "question": "Under a bill-and-hold arrangement, the seller bills the customer but keeps physical possession of the goods. Which of the following is NOT one of the PFRS 15 criteria that must all be met for the customer to have obtained control?",
+    "options": [
+      "The reason for the bill-and-hold arrangement must be substantive (e.g., requested by the customer)",
+      "The customer has paid at least 50% of the contract price",
+      "The product must be identified separately as belonging to the customer",
+      "The product must be currently ready for physical transfer, and the seller cannot use it or direct it to another customer"
+    ],
+    "answer": 1,
+    "explanation": "PFRS 15.B81 requires all of the following: (a) a substantive reason for the arrangement; (b) the product is identified separately as the customer's; (c) the product is currently ready for physical transfer to the customer; and (d) the entity cannot use the product or direct it to another customer. A minimum payment is not a criterion.",
+    "difficulty": "hard",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.B79-B82"
+  },
+  {
+    "id": "afar-211",
+    "category": "theory",
+    "question": "An entity sells equipment and retains a call option to repurchase it in two years at a price higher than the original selling price. Under PFRS 15, the entity should account for the arrangement as:",
+    "options": [
+      "A sale, with revenue recognized immediately for the full selling price",
+      "A financing arrangement, continuing to recognize the asset and recognizing a financial liability for the consideration received",
+      "A sale with a right of return, with a refund liability for the expected repurchase",
+      "A lease, because the repurchase price is lower than the original selling price"
+    ],
+    "answer": 1,
+    "explanation": "When an entity has a forward or call option to repurchase an asset, the customer does not obtain control (PFRS 15.B66). If the repurchase price is equal to or more than the original selling price, the contract is a financing arrangement (PFRS 15.B68(b)); if less, it is a lease under PFRS 16 (B68(a)). The difference is recognized as interest.",
+    "difficulty": "hard",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.B64-B69"
+  },
+  {
+    "id": "afar-212",
+    "category": "theory",
+    "question": "In a consignment arrangement, how does the consignee account for the goods received and their subsequent sale?",
+    "options": [
+      "It records the goods as inventory and the full sales price as revenue",
+      "It records the goods as inventory and a liability to the consignor upon receipt",
+      "It recognizes revenue for the goods upon receipt because it has physical possession",
+      "It does not record the goods as its inventory, and it recognizes only its commission as revenue when the goods are sold"
+    ],
+    "answer": 3,
+    "explanation": "In a consignment, the consignor retains control of the goods until they are sold to the end customer (PFRS 15.B77-B78). The consignee acts as an agent: it has no inventory and recognizes commission revenue (the net amount) upon sale.",
+    "difficulty": "easy",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.B34-B38, B77-B78 (AFAR TOS 4.4)"
+  },
+  {
+    "id": "afar-213",
+    "category": "theory",
+    "question": "A contractor recognizes revenue over time but, in the early stages of a contract, cannot reasonably measure its progress toward complete satisfaction of the performance obligation. It expects to recover the costs incurred. Under PFRS 15, it should:",
+    "options": [
+      "Recognize revenue only to the extent of the costs incurred, until it can reasonably measure the outcome",
+      "Recognize no revenue and defer all costs until the contract is completed",
+      "Recognize revenue based on billings to date",
+      "Recognize revenue equal to the full contract price less estimated remaining costs"
+    ],
+    "answer": 0,
+    "explanation": "PFRS 15.45 states that when an entity cannot reasonably measure the outcome of a performance obligation but expects to recover the costs incurred, it recognizes revenue only to the extent of the costs incurred until it can reasonably measure the outcome (a zero-profit approach).",
+    "difficulty": "medium",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.44-45 (AFAR TOS 4.2)"
+  },
+  {
+    "id": "afar-214",
+    "category": "theory",
+    "question": "A company pays its salespeople a commission for each customer contract signed. The commission would not have been incurred if the contract had not been obtained, and the company expects to recover it. Under PFRS 15, the commission should be:",
+    "options": [
+      "Always expensed when incurred because it is a selling cost",
+      "Deducted from revenue as consideration payable to a customer",
+      "Recognized as an asset and amortized consistently with the transfer of the related goods or services, unless the amortization period is one year or less (then it may be expensed)",
+      "Capitalized as part of inventory"
+    ],
+    "answer": 2,
+    "explanation": "Incremental costs of obtaining a contract are recognized as an asset if the entity expects to recover them (PFRS 15.91). As a practical expedient, they may be expensed when incurred if the amortization period would be one year or less (PFRS 15.94). The asset is amortized on a systematic basis consistent with the transfer of the related goods or services (PFRS 15.99).",
+    "difficulty": "medium",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.91-99"
+  },
+  {
+    "id": "afar-215",
+    "category": "theory",
+    "question": "Under PFRS 15, a contract modification is accounted for as a SEPARATE contract when:",
+    "options": [
+      "The modification changes only the price of goods not yet delivered",
+      "The remaining goods or services are not distinct from those already transferred",
+      "The scope increases because of additional distinct goods or services, and the price increases by an amount that reflects their stand-alone selling prices",
+      "The customer and the entity have not yet approved the change in price"
+    ],
+    "answer": 2,
+    "explanation": "PFRS 15.20 requires a modification to be treated as a separate contract if (a) the scope increases due to the addition of distinct goods or services and (b) the price increases by an amount reflecting their stand-alone selling prices (with appropriate adjustments). Otherwise, the modification is accounted for prospectively (termination and new contract) or by a cumulative catch-up, depending on whether remaining goods are distinct (PFRS 15.21).",
+    "difficulty": "hard",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.18-21"
+  },
+  {
+    "id": "afar-216",
+    "category": "theory",
+    "question": "A manufacturer provides a standard 1-year warranty that only assures customers that the product will function as agreed. Under PFRS 15, this warranty is:",
+    "options": [
+      "Not a separate performance obligation; it is accounted for as a provision under PAS 37",
+      "A separate performance obligation to which part of the transaction price is allocated",
+      "Recognized as revenue over the warranty period",
+      "A material right accounted for as a customer option"
+    ],
+    "answer": 0,
+    "explanation": "An assurance-type warranty is accounted for under PAS 37 (an estimated warranty provision and expense). A service-type warranty - one that provides a service beyond assurance, or that the customer can purchase separately - is a separate performance obligation (PFRS 15.B28-B33).",
+    "difficulty": "easy",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.B28-B33; PAS 37"
+  },
+  {
+    "id": "afar-217",
+    "category": "theory",
+    "question": "Under PFRS 15, an entity presents a RECEIVABLE (rather than a contract asset) when:",
+    "options": [
+      "It has transferred goods but its right to payment depends on completing another performance obligation",
+      "Its right to consideration is unconditional, meaning only the passage of time is required before payment is due",
+      "It has received payment before transferring goods",
+      "It has signed a contract but has not yet performed"
+    ],
+    "answer": 1,
+    "explanation": "A receivable is an unconditional right to consideration (PFRS 15.108). A contract asset is a right to consideration conditioned on something other than the passage of time, such as future performance (PFRS 15.107). Payment received before performance gives rise to a contract liability (PFRS 15.106).",
+    "difficulty": "medium",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.105-108"
+  },
+  {
+    "id": "afar-218",
+    "category": "theory",
+    "question": "Under PFRS 15, a promised good or service is DISTINCT if:",
+    "options": [
+      "It is sold under a separate written contract",
+      "It has a stand-alone selling price greater than 10% of the contract price",
+      "It is delivered at a different date from the other goods in the contract",
+      "The customer can benefit from it on its own or with readily available resources, and the promise is separately identifiable from other promises in the contract"
+    ],
+    "answer": 3,
+    "explanation": "PFRS 15.27 sets two criteria: (a) the good or service is capable of being distinct (the customer can benefit from it on its own or together with readily available resources) and (b) it is distinct within the context of the contract (separately identifiable).",
+    "difficulty": "easy",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.22-30"
+  },
+  {
+    "id": "afar-219",
+    "category": "theory",
+    "question": "Which of the following is NOT an indicator under PFRS 15 that control of an asset has transferred to the customer at a point in time?",
+    "options": [
+      "The entity has a present right to payment for the asset",
+      "The customer has legal title to the asset",
+      "The customer has accepted the asset",
+      "The entity has incurred substantially all the costs of producing the asset"
+    ],
+    "answer": 3,
+    "explanation": "PFRS 15.38 lists indicators of transfer of control: present right to payment, legal title, physical possession, significant risks and rewards of ownership, and customer acceptance. The seller's cost incurred is not an indicator of the customer obtaining control.",
+    "difficulty": "medium",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.38"
+  },
+  {
+    "id": "afar-220",
+    "category": "theory",
+    "question": "A food manufacturer pays a supermarket a non-refundable slotting fee for prominent shelf placement of its products. The fee is not in exchange for a distinct good or service. Under PFRS 15, the manufacturer should account for the fee as:",
+    "options": [
+      "A selling expense",
+      "A reduction of the transaction price (revenue)",
+      "An intangible asset amortized over the shelf-placement period",
+      "Inventory cost of the products sold to the supermarket"
+    ],
+    "answer": 1,
+    "explanation": "Consideration payable to a customer is accounted for as a reduction of the transaction price unless it is a payment for a distinct good or service that the customer transfers to the entity (PFRS 15.70-72). Shelf placement is generally not distinct from the customer's purchase of the products.",
+    "difficulty": "medium",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15.70-72"
+  },
+  {
+    "id": "afar-221",
+    "category": "problem",
+    "question": "On December 31, 2026, the Investment in Baguio Branch account on the Home Office books shows a debit balance of P367,000, while the Home Office account on the branch books shows a credit balance of P382,000. The following are found: (1) the Home Office charged the branch P18,000 for advertising, which the branch has not recorded; (2) the branch collected a P12,000 Home Office account receivable, which the Home Office has not recorded; (3) merchandise billed at P6,000 returned by the branch is in transit and not yet recorded by the Home Office; and (4) a P25,000 cash remittance from the branch was recorded by the Home Office as P52,000. What is the adjusted balance of the reciprocal accounts?",
+    "options": [
+      "P382,000",
+      "P406,000",
+      "P400,000",
+      "P373,000"
+    ],
+    "answer": 2,
+    "explanation": "Investment in Branch (HO books): unadjusted P367,000 + branch collection of HO receivable P12,000 - merchandise returned in transit P6,000 + correction of remittance error (P52,000 - P25,000) P27,000 = P400,000.\nHome Office (branch books): unadjusted P382,000 + advertising charged by HO P18,000 = P400,000.\n\nEach adjustment is made on the books of the party that has not yet recorded (or has misrecorded) the transaction.",
+    "difficulty": "medium",
+    "topic": "Home Office, Branch, and Agency Transactions",
+    "reference": "Reconciliation of reciprocal accounts (AFAR TOS 5.2)"
+  },
+  {
+    "id": "afar-222",
+    "category": "problem",
+    "question": "For 2026, the Home Office reported net income of P500,000 from its own operations (excluding any branch income). The branch reported net income of P80,000 on its own books, where merchandise from the Home Office is recorded at billed prices above cost. The markup realized on merchandise sold by the branch during 2026 is P45,000. What is the combined net income of the Home Office and branch for 2026?",
+    "options": [
+      "P625,000",
+      "P580,000",
+      "P535,000",
+      "P545,000"
+    ],
+    "answer": 0,
+    "explanation": "True branch net income = reported P80,000 + realized markup P45,000 = P125,000.\nCombined net income = Home Office P500,000 + true branch net income P125,000 = P625,000.\n\n(P580,000 omits the realized markup; P535,000 deducts it; P545,000 adds only the markup to the Home Office income, omitting branch income.)",
+    "difficulty": "easy",
+    "topic": "Home Office, Branch, and Agency Transactions",
+    "reference": "Combined financial statements (AFAR TOS 5.3)"
+  },
+  {
+    "id": "afar-223",
+    "category": "problem",
+    "question": "The Home Office bills merchandise to its branch at a uniform markup on cost. Before year-end adjustment on December 31, 2026, the Allowance for Overvaluation of Branch Inventory has a balance of P96,000. The branch's beginning inventory (all from the Home Office) was P84,000 at billed price, shipments received during 2026 were P396,000 at billed price, and the ending inventory (all from the Home Office) is P60,000 at billed price. How much markup was realized by the branch in 2026?",
+    "options": [
+      "P84,000",
+      "P96,000",
+      "P12,000",
+      "P105,000"
+    ],
+    "answer": 0,
+    "explanation": "The unadjusted allowance represents the markup on all merchandise available for sale at billed price: P84,000 + P396,000 = P480,000.\nMarkup as a percentage of billed price = P96,000 / P480,000 = 20% (i.e., 25% above cost).\nMarkup in ending inventory = P60,000 x 20% = P12,000 (required allowance).\nRealized markup = P96,000 - P12,000 = P84,000.\n\n(P105,000 applies the 25% markup on cost to the P420,000 billed price of goods sold instead of 20% of billed price; P12,000 is the required ending allowance, not the realized portion.)",
+    "difficulty": "hard",
+    "topic": "Home Office, Branch, and Agency Transactions",
+    "reference": "Billing above cost - allowance for overvaluation (AFAR TOS 5.1)"
+  },
+  {
+    "id": "afar-224",
+    "category": "problem",
+    "question": "During 2026, the Home Office shipped merchandise costing P400,000 to its branch at cost and paid freight of P20,000, which it charged to the branch. At December 31, 2026, 25% of the merchandise remained unsold in the branch's inventory. At what amount should this ending inventory be reported in the combined statement of financial position?",
+    "options": [
+      "P100,000",
+      "P120,000",
+      "P105,000",
+      "P420,000"
+    ],
+    "answer": 2,
+    "explanation": "Freight to bring the goods to the branch location is a cost of inventory (PAS 2.10-11). Ending inventory = 25% x (P400,000 + P20,000) = P100,000 + P5,000 = P105,000.\n\n(P100,000 omits freight; P120,000 adds all freight to ending inventory.)",
+    "difficulty": "easy",
+    "topic": "Home Office, Branch, and Agency Transactions",
+    "reference": "PAS 2.10-11; Home office and branch - freight on shipments (AFAR TOS 5.1)"
+  },
+  {
+    "id": "afar-225",
+    "category": "problem",
+    "question": "The Investment in Cavite Branch account on the Home Office books had a debit balance of P250,000 on January 1, 2026. During 2026: the Home Office shipped merchandise billed at P360,000; the branch remitted cash of P280,000; the Home Office paid P15,000 of branch expenses and charged the branch; the branch returned merchandise billed at P12,000 to the Home Office; and the branch reported net income of P45,000, which the Home Office recorded. What is the balance of the Investment in Cavite Branch account on December 31, 2026?",
+    "options": [
+      "P390,000",
+      "P333,000",
+      "P402,000",
+      "P378,000"
+    ],
+    "answer": 3,
+    "explanation": "Beginning P250,000\n+ Shipments to branch (billed) P360,000\n- Cash remitted by branch (P280,000)\n+ Branch expenses paid by HO P15,000\n- Merchandise returned by branch (P12,000)\n+ Branch net income P45,000\nEnding balance = P378,000.\n\n(P390,000 omits the returns; P333,000 omits branch net income; P402,000 adds the returns instead of deducting them.)",
+    "difficulty": "medium",
+    "topic": "Home Office, Branch, and Agency Transactions",
+    "reference": "Home office and branch - reciprocal accounts (AFAR TOS 5.1)"
+  },
+  {
+    "id": "afar-226",
+    "category": "theory",
+    "question": "When combined financial statements of a Home Office and its branch are prepared, the Shipments to Branch account on the Home Office books is:",
+    "options": [
+      "Reported as sales revenue in the combined income statement",
+      "Eliminated against the Shipments from Home Office account on the branch books, with any markup eliminated against the allowance for overvaluation",
+      "Added to purchases in computing combined cost of goods sold",
+      "Reported as a receivable from the branch in the combined statement of financial position"
+    ],
+    "answer": 1,
+    "explanation": "Shipments between home office and branch are internal transfers, not sales. In the combined working paper, Shipments from Home Office (branch, at billed price) is eliminated against Shipments to Branch (home office, at cost) and the allowance for overvaluation is used to eliminate the markup, so combined cost of goods sold reflects only external purchases at cost.",
+    "difficulty": "medium",
+    "topic": "Home Office, Branch, and Agency Transactions",
+    "reference": "Combined financial statements (AFAR TOS 5.3)"
+  },
+  {
+    "id": "afar-227",
+    "category": "theory",
+    "question": "On instructions of the Home Office, Branch A transfers merchandise to Branch B. Under the usual procedure where branches do not maintain reciprocal accounts with each other, how is the transfer recorded?",
+    "options": [
+      "Branch A debits a receivable from Branch B and Branch B credits a payable to Branch A",
+      "Branch A debits Home Office and Branch B credits Home Office; the Home Office debits Investment in Branch B and credits Investment in Branch A",
+      "Only the Home Office records the transfer, since branches do not record transfers",
+      "Branch A records a sale and Branch B records a purchase at the transfer price"
+    ],
+    "answer": 1,
+    "explanation": "Inter-branch transfers are recorded through the Home Office: each branch maintains reciprocal accounts only with the Home Office. The sending branch debits Home Office (reducing it) and the receiving branch credits Home Office; the Home Office shifts the amount from Investment in Branch A to Investment in Branch B.",
+    "difficulty": "medium",
+    "topic": "Home Office, Branch, and Agency Transactions",
+    "reference": "Inter-branch transfers (AFAR TOS 5.1)"
+  },
+  {
+    "id": "afar-228",
+    "category": "theory",
+    "question": "When the Home Office bills merchandise to a branch above cost, the Allowance for Overvaluation of Branch Inventory (or Unrealized Profit in Branch Inventory) account is maintained on the:",
+    "options": [
+      "Branch books, as a liability to the Home Office",
+      "Branch books, as a contra account to Shipments from Home Office",
+      "Home Office books, and reported as a liability in the combined statement of financial position",
+      "Home Office books, and in combined financial statements it is deducted from branch inventory to restate it at cost"
+    ],
+    "answer": 3,
+    "explanation": "The allowance is a Home Office account representing unrealized markup on goods billed to the branch. At year-end, the portion relating to goods sold is realized (taken to Home Office income), and the balance relating to ending branch inventory is offset against that inventory so combined inventory is stated at cost.",
+    "difficulty": "easy",
+    "topic": "Home Office, Branch, and Agency Transactions",
+    "reference": "Billing above cost (AFAR TOS 5.1)"
+  },
+  {
+    "id": "afar-229",
+    "category": "theory",
+    "question": "When the branch reports its net income for the period, the Home Office records:",
+    "options": [
+      "A debit to Investment in Branch and a credit to Branch Income (Income Summary)",
+      "A debit to Cash and a credit to Investment in Branch",
+      "A debit to Branch Income and a credit to Investment in Branch",
+      "No entry until the branch remits the income in cash"
+    ],
+    "answer": 0,
+    "explanation": "The Home Office takes up branch net income as an increase in its Investment in Branch (debit) and recognizes Branch Income (credit), which is closed to the Home Office's income summary. A branch net loss is recorded the opposite way.",
+    "difficulty": "easy",
+    "topic": "Home Office, Branch, and Agency Transactions",
+    "reference": "Home office and branch - general procedures (AFAR TOS 5.1)"
+  },
+  {
+    "id": "afar-230",
+    "category": "theory",
+    "question": "The Home Office bills all merchandise shipped to its branch at 120% of cost, and the branch records those goods at billed prices. Compared with its true net income, the net income reported on the branch's own books is:",
+    "options": [
+      "Overstated by the markup on the merchandise in the branch's ending inventory",
+      "Understated by the markup on all merchandise shipped during the period",
+      "Understated by the markup on the Home Office merchandise sold by the branch during the period",
+      "Equal to its true net income, because the markup is eliminated only in the combined statements"
+    ],
+    "answer": 2,
+    "explanation": "Because the branch's cost of goods sold includes the Home Office markup, branch net income is understated by the markup on goods sold (the realized markup). The markup on ending inventory remains unrealized and is not part of true branch income. True branch net income = reported net income + realized markup.",
+    "difficulty": "hard",
+    "topic": "Home Office, Branch, and Agency Transactions",
+    "reference": "Billing above cost (AFAR TOS 5.1, 5.3)"
+  },
+  {
+    "id": "afar-231",
+    "category": "problem",
+    "question": "On January 1, 2026, Laguna Corp. acquired all the assets and assumed all the liabilities of Batangas Corp. in exchange for P4,000,000 cash and 100,000 of Laguna's P10 par ordinary shares with a fair value of P15 per share. Batangas's identifiable assets had a fair value of P8,000,000 and its liabilities a fair value of P3,000,000; the book value of its net assets was P4,200,000. Laguna paid P500,000 in legal and due diligence fees. How much goodwill should Laguna recognize?",
+    "options": [
+      "P0",
+      "P1,300,000",
+      "P500,000",
+      "P1,000,000"
+    ],
+    "answer": 2,
+    "explanation": "Consideration transferred = P4,000,000 cash + (100,000 x P15) P1,500,000 = P5,500,000.\nFair value of identifiable net assets = P8,000,000 - P3,000,000 = P5,000,000.\nGoodwill = P5,500,000 - P5,000,000 = P500,000.\nThe P500,000 acquisition-related costs are expensed (PFRS 3.53).\n\n(P0 values the shares at par; P1,300,000 uses book value of net assets; P1,000,000 capitalizes the acquisition costs.)",
+    "difficulty": "easy",
+    "topic": "Business Combinations (PFRS 3)",
+    "reference": "PFRS 3.32, 37, 53"
+  },
+  {
+    "id": "afar-232",
+    "category": "problem",
+    "question": "Rizal Corp. acquired 100% of Antipolo Inc. on January 1, 2026. Because an independent appraisal was not yet complete, Rizal recognized Antipolo's building at a provisional fair value of P1,000,000 (10-year remaining life) and provisional goodwill of P800,000. On June 30, 2026, the appraisal was received, showing that the acquisition-date fair value of the building was P1,200,000. Ignoring income taxes, what amount of goodwill should be reported in Rizal's 2026 consolidated financial statements?",
+    "options": [
+      "P600,000",
+      "P800,000",
+      "P1,000,000",
+      "P610,000"
+    ],
+    "answer": 0,
+    "explanation": "The appraisal provides information about facts and circumstances that existed at the acquisition date and was obtained within the measurement period (not exceeding one year). The provisional amounts are adjusted retrospectively as if the accounting had been completed at the acquisition date:\nGoodwill = P800,000 - P200,000 increase in building = P600,000.\nAdditional depreciation of P20,000 per year (P200,000 / 10) is also recognized from January 1, 2026; it does not affect goodwill.\n\n(P1,000,000 adds the increase to goodwill; P610,000 nets depreciation against goodwill.)",
+    "difficulty": "medium",
+    "topic": "Business Combinations (PFRS 3)",
+    "reference": "PFRS 3.45-49"
+  },
+  {
+    "id": "afar-233",
+    "category": "problem",
+    "question": "To acquire 100% of Pasig Co., Quezon Corp. transferred to Pasig's former owners land with a carrying amount of P2,000,000 and a fair value of P2,600,000, issued 50,000 ordinary shares with a fair value of P40 per share, and paid P500,000 cash. Pasig's identifiable net assets had a fair value of P4,600,000. How much goodwill should Quezon recognize, and how is the difference between the land's fair value and carrying amount treated?",
+    "options": [
+      "Goodwill P1,100,000; no gain recognized on the land",
+      "Goodwill P500,000; P600,000 gain on the land recognized in profit or loss",
+      "Goodwill P500,000; P600,000 credited to share premium",
+      "Goodwill P1,100,000; P600,000 gain on the land recognized in other comprehensive income"
+    ],
+    "answer": 1,
+    "explanation": "Consideration transferred is measured at acquisition-date fair value: land P2,600,000 + shares (50,000 x P40) P2,000,000 + cash P500,000 = P5,100,000.\nGoodwill = P5,100,000 - P4,600,000 = P500,000.\nBecause the land does not remain within the combined entity, it is remeasured to fair value and the P600,000 gain is recognized in profit or loss (PFRS 3.38).\n\n(P1,100,000 measures the land at its carrying amount.)",
+    "difficulty": "medium",
+    "topic": "Business Combinations (PFRS 3)",
+    "reference": "PFRS 3.32, 37-38"
+  },
+  {
+    "id": "afar-234",
+    "category": "problem",
+    "question": "Makati Holdings acquired 70% of Taguig Corp. for P2,100,000. Taguig's identifiable net assets had an acquisition-date fair value of P2,500,000, and the fair value of the 30% non-controlling interest was P850,000. Makati measures NCI at fair value. How much of the goodwill is attributable to the non-controlling interest?",
+    "options": [
+      "P350,000",
+      "P450,000",
+      "P135,000",
+      "P100,000"
+    ],
+    "answer": 3,
+    "explanation": "Full goodwill (NCI at fair value) = P2,100,000 + P850,000 - P2,500,000 = P450,000.\nPartial goodwill (NCI at proportionate share) = P2,100,000 + (30% x P2,500,000) P750,000 - P2,500,000 = P350,000 (attributable to the parent).\nGoodwill attributable to NCI = P450,000 - P350,000 = P100,000 (equivalently, NCI fair value P850,000 - proportionate share P750,000).\n\n(P135,000 simply takes 30% of total goodwill, ignoring that the parent paid a control premium.)",
+    "difficulty": "medium",
+    "topic": "Business Combinations (PFRS 3)",
+    "reference": "PFRS 3.19, 32"
+  },
+  {
+    "id": "afar-235",
+    "category": "problem",
+    "question": "Bulacan Corp. has held a 25% interest in Nueva Corp. for several years and accounted for it under the equity method; its carrying amount on July 1, 2026 is P900,000. On that date, Bulacan acquired an additional 50% for P2,400,000 cash and obtained control. The fair value of the original 25% interest was P1,100,000, the fair value of the 25% NCI was P1,150,000, and Nueva's identifiable net assets had a fair value of P4,000,000. How much gain should Bulacan recognize in profit or loss on July 1, 2026 as a result of the business combination?",
+    "options": [
+      "P0",
+      "P100,000",
+      "P650,000",
+      "P200,000"
+    ],
+    "answer": 3,
+    "explanation": "In a business combination achieved in stages, the acquirer remeasures its previously held equity interest at acquisition-date fair value and recognizes the resulting gain or loss in profit or loss (PFRS 3.42):\nGain = P1,100,000 - P900,000 = P200,000.\n(Goodwill = P2,400,000 + P1,100,000 + P1,150,000 - P4,000,000 = P650,000.)\n\n(P100,000 values the old interest at 25% of identifiable net assets (P1,000,000); P650,000 is goodwill, not a gain.)",
+    "difficulty": "hard",
+    "topic": "Business Combinations (PFRS 3)",
+    "reference": "PFRS 3.41-42"
+  },
+  {
+    "id": "afar-236",
+    "category": "problem",
+    "question": "Davao Corp. acquired 100% of the shares of Samal Inc. for P5,000,000. Samal's net assets had a carrying amount of P3,500,000, equal to their tax bases. The fair value of Samal's property, plant and equipment exceeded its carrying amount by P1,000,000; all other assets and liabilities were at fair value. The tax bases of the assets do not change as a result of the share acquisition, and the income tax rate is 25%. How much goodwill should be recognized?",
+    "options": [
+      "P500,000",
+      "P750,000",
+      "P1,500,000",
+      "P250,000"
+    ],
+    "answer": 1,
+    "explanation": "The P1,000,000 fair value increase creates a taxable temporary difference; a deferred tax liability of P1,000,000 x 25% = P250,000 is recognized as part of identifiable net assets (PFRS 3.24; PAS 12.19, 66).\nIdentifiable net assets = P3,500,000 + P1,000,000 - P250,000 = P4,250,000.\nGoodwill = P5,000,000 - P4,250,000 = P750,000.\n\n(P500,000 ignores the deferred tax liability; P1,500,000 uses carrying amounts.)",
+    "difficulty": "hard",
+    "topic": "Business Combinations (PFRS 3)",
+    "reference": "PFRS 3.24-25; PAS 12.19, 66"
+  },
+  {
+    "id": "afar-237",
+    "category": "problem",
+    "question": "Iloilo Corp. acquired 100% of Capiz Inc. for P6,000,000. Capiz's identifiable net assets, before considering a pending lawsuit, had a fair value of P5,800,000. The lawsuit is a present obligation arising from past events whose fair value is reliably measured at P300,000, although an outflow is not probable. The sellers contractually agreed to indemnify Iloilo for any loss on the lawsuit, but only up to P200,000; collectibility of the indemnity is not in doubt. How much goodwill should be recognized?",
+    "options": [
+      "P200,000",
+      "P500,000",
+      "P300,000",
+      "P0"
+    ],
+    "answer": 2,
+    "explanation": "Contingent liability (present obligation, fair value reliably measurable) is recognized even if an outflow is not probable: (P300,000) (PFRS 3.23).\nIndemnification asset is recognized on the same basis as the indemnified item, limited to the contractual cap: P200,000 (PFRS 3.27-28).\nIdentifiable net assets = P5,800,000 - P300,000 + P200,000 = P5,700,000.\nGoodwill = P6,000,000 - P5,700,000 = P300,000.\n\n(P200,000 ignores both items; P500,000 omits the indemnification asset; P0 recognizes an indemnification asset for the full P300,000.)",
+    "difficulty": "hard",
+    "topic": "Business Combinations (PFRS 3)",
+    "reference": "PFRS 3.22-23, 27-28"
+  },
+  {
+    "id": "afar-238",
+    "category": "theory",
+    "question": "Private Co. arranges to be acquired by Listed Co., a smaller entity, so that Private's owners receive Listed's newly issued shares and end up holding 75% of Listed's shares. Under PFRS 3, which entity is the acquirer for accounting purposes?",
+    "options": [
+      "Private Co., the legal subsidiary, because this is a reverse acquisition",
+      "Listed Co., because it issued the equity interests",
+      "Listed Co., because it is the legal parent",
+      "Neither, because the transaction is a business combination under common control"
+    ],
+    "answer": 0,
+    "explanation": "In a reverse acquisition, the entity that issues securities (legal acquirer - Listed Co.) is identified as the acquiree for accounting purposes, and the entity whose equity interests are acquired (legal acquiree - Private Co.) is the accounting acquirer, considering factors such as the relative voting rights in the combined entity (PFRS 3.B15, B19).",
+    "difficulty": "hard",
+    "topic": "Business Combinations (PFRS 3)",
+    "reference": "PFRS 3.B13-B19"
+  },
+  {
+    "id": "afar-239",
+    "category": "theory",
+    "question": "Under PFRS 3, an entity may apply the optional concentration test when assessing whether an acquired set of activities and assets is a business. If the test is met:",
+    "options": [
+      "The set is not a business, because substantially all of the fair value of the gross assets acquired is concentrated in a single identifiable asset or group of similar identifiable assets",
+      "The set is automatically a business and goodwill must be recognized",
+      "The acquirer must measure all assets at carrying amount",
+      "The acquirer must perform a further assessment of whether a substantive process was acquired before concluding"
+    ],
+    "answer": 0,
+    "explanation": "PFRS 3.B7A-B7B: if substantially all of the fair value of the gross assets acquired is concentrated in a single identifiable asset or group of similar assets, the concentration test is met and the set is determined not to be a business - no further assessment is needed. The transaction is then accounted for as an asset acquisition (no goodwill).",
+    "difficulty": "medium",
+    "topic": "Business Combinations (PFRS 3)",
+    "reference": "PFRS 3.B7A-B7B, B2A"
+  },
+  {
+    "id": "afar-240",
+    "category": "theory",
+    "question": "Which of the following is OUTSIDE the scope of PFRS 3?",
+    "options": [
+      "The acquisition of 60% of a business that results in control",
+      "A statutory merger in which the acquirer issues shares",
+      "A combination of entities or businesses under common control",
+      "A business combination achieved in stages"
+    ],
+    "answer": 2,
+    "explanation": "PFRS 3.2(c) excludes combinations of entities or businesses under common control. In the Philippines, PIC Q&A No. 2012-01 (as amended) permits such combinations to be accounted for using the pooling-of-interests method or the acquisition method, applied consistently.",
+    "difficulty": "easy",
+    "topic": "Business Combinations (PFRS 3)",
+    "reference": "PFRS 3.2; PIC Q&A No. 2012-01"
+  },
+  {
+    "id": "afar-241",
+    "category": "theory",
+    "question": "Under PFRS 3, the acquisition date of a business combination is the date on which:",
+    "options": [
+      "The acquisition agreement is first announced to the public",
+      "The consideration is fully paid",
+      "The acquirer's board of directors approves the acquisition",
+      "The acquirer obtains control of the acquiree"
+    ],
+    "answer": 3,
+    "explanation": "PFRS 3.8 defines the acquisition date as the date the acquirer obtains control of the acquiree, generally the closing date when consideration is transferred and assets and liabilities are acquired, though it may be earlier or later depending on the written agreement (PFRS 3.9).",
+    "difficulty": "easy",
+    "topic": "Business Combinations (PFRS 3)",
+    "reference": "PFRS 3.8-9"
+  },
+  {
+    "id": "afar-242",
+    "category": "theory",
+    "question": "In a business combination, a contingent liability of the acquiree is recognized at the acquisition date if:",
+    "options": [
+      "An outflow of resources is probable and the amount can be estimated reliably, as required by PAS 37",
+      "It is a present obligation arising from past events and its fair value can be measured reliably, even if an outflow of resources is not probable",
+      "It is a possible obligation whose existence will be confirmed by future events",
+      "The acquiree has already recognized it in its own financial statements"
+    ],
+    "answer": 1,
+    "explanation": "PFRS 3.23 is an exception to PAS 37's probability criterion: the acquirer recognizes a contingent liability assumed if it is a present obligation arising from past events and its fair value can be measured reliably. Possible obligations (not present obligations) are not recognized.",
+    "difficulty": "medium",
+    "topic": "Business Combinations (PFRS 3)",
+    "reference": "PFRS 3.22-23"
+  },
+  {
+    "id": "afar-243",
+    "category": "theory",
+    "question": "In applying the acquisition method, how should the acquirer treat the value of the acquiree's assembled workforce?",
+    "options": [
+      "It is recognized as a separate intangible asset at fair value",
+      "It is not recognized separately as an intangible asset; its value is subsumed into goodwill",
+      "It is recognized as an expense in the acquirer's profit or loss",
+      "It is deducted from the consideration transferred"
+    ],
+    "answer": 1,
+    "explanation": "An assembled workforce is not an identifiable asset because it is not separable and does not arise from contractual or legal rights; its value is subsumed into goodwill (PFRS 3.B37).",
+    "difficulty": "medium",
+    "topic": "Business Combinations (PFRS 3)",
+    "reference": "PFRS 3.B31-B38"
+  },
+  {
+    "id": "afar-244",
+    "category": "theory",
+    "question": "Contingent consideration in a business combination is classified as EQUITY (e.g., a fixed number of the acquirer's shares to be issued if a target is met). After the acquisition date, this contingent consideration is:",
+    "options": [
+      "Remeasured at fair value at each reporting date with changes in profit or loss",
+      "Remeasured at fair value with changes in other comprehensive income",
+      "Adjusted against goodwill whenever its fair value changes",
+      "Not remeasured; its subsequent settlement is accounted for within equity"
+    ],
+    "answer": 3,
+    "explanation": "PFRS 3.58(a): contingent consideration classified as equity is not remeasured and its subsequent settlement is accounted for within equity. Contingent consideration classified as an asset or liability is remeasured at fair value with changes in profit or loss (PFRS 3.58(b)). Only measurement-period adjustments for acquisition-date facts affect goodwill.",
+    "difficulty": "medium",
+    "topic": "Business Combinations (PFRS 3)",
+    "reference": "PFRS 3.39-40, 58"
+  },
+  {
+    "id": "afar-245",
+    "category": "theory",
+    "question": "Which of the following is NOT part of the exchange for the acquiree and must be accounted for separately from the business combination?",
+    "options": [
+      "Payments to the acquiree's former owners who remain as employees, where the payments are automatically forfeited if their employment terminates",
+      "Cash paid to the former owners for their shares",
+      "The acquisition-date fair value of contingent consideration payable to the former owners",
+      "Ordinary shares issued to the former owners for their equity interests"
+    ],
+    "answer": 0,
+    "explanation": "PFRS 3.51-52 requires transactions that primarily benefit the acquirer or the combined entity, such as remuneration of employees or former owners for future services, to be accounted for separately. Contingent payments to selling shareholders that are forfeited if employment terminates are remuneration for post-combination services (PFRS 3.B55(a)), not consideration.",
+    "difficulty": "medium",
+    "topic": "Business Combinations (PFRS 3)",
+    "reference": "PFRS 3.51-52, B50, B55"
+  },
+  {
+    "id": "afar-246",
+    "category": "problem",
+    "question": "In its 2026 separate financial statements, Pacific Holdings accounts for (a) its 100%-owned subsidiary at cost - the subsidiary declared dividends of P400,000; (b) its 30%-owned associate using the equity method under PAS 28 - the associate reported net income of P1,200,000 and declared dividends of P200,000; and (c) its 25% interest in a joint venture at fair value through profit or loss under PFRS 9 - the fair value increased by P150,000 and the joint venture declared dividends to Pacific of P50,000. There are no impairments. What total investment income should Pacific report in profit or loss in its separate financial statements?",
+    "options": [
+      "P1,020,000",
+      "P810,000",
+      "P960,000",
+      "P600,000"
+    ],
+    "answer": 2,
+    "explanation": "(a) Subsidiary at cost: dividends recognized in profit or loss = P400,000 (PAS 27.12).\n(b) Associate, equity method: share in net income = 30% x P1,200,000 = P360,000 (dividends of P60,000 reduce the carrying amount, not income).\n(c) Joint venture at FVTPL: fair value gain P150,000 + dividends P50,000 = P200,000.\nTotal = P400,000 + P360,000 + P200,000 = P960,000.\n\n(P1,020,000 also counts the associate's P60,000 dividend as income; P810,000 omits the fair value gain; P600,000 omits the equity-method share.)",
+    "difficulty": "hard",
+    "topic": "Separate Financial Statements (PAS 27)",
+    "reference": "PAS 27.10-12; PAS 28.10; PFRS 9.5.7.1A"
+  },
+  {
+    "id": "afar-247",
+    "category": "problem",
+    "question": "On January 1, 2026, Alon Corp. acquired 40% of an associate for P3,000,000, equal to its share of the associate's net assets at fair value. Alon elects to use the equity method for investments in associates in its separate financial statements. For 2026, the associate reported net income of P1,000,000, other comprehensive income of P200,000, and declared dividends of P400,000. What is the carrying amount of the investment in Alon's December 31, 2026 separate statement of financial position?",
+    "options": [
+      "P3,240,000",
+      "P3,400,000",
+      "P3,320,000",
+      "P3,000,000"
+    ],
+    "answer": 2,
+    "explanation": "Cost P3,000,000\n+ Share in net income (40% x P1,000,000) P400,000\n+ Share in OCI (40% x P200,000) P80,000\n- Dividends (40% x P400,000) (P160,000)\nCarrying amount = P3,320,000.\n\n(P3,240,000 omits OCI; P3,400,000 ignores dividends and OCI; P3,000,000 is the cost-method amount.)",
+    "difficulty": "easy",
+    "topic": "Separate Financial Statements (PAS 27)",
+    "reference": "PAS 27.10(c); PAS 28.10"
+  },
+  {
+    "id": "afar-248",
+    "category": "problem",
+    "question": "Old Parent Co. reorganizes its group by establishing New Parent Co., which issues its shares to Old Parent's shareholders in exchange for all of Old Parent's shares. The reorganization meets all the criteria of PAS 27 paragraph 13. At that date, Old Parent's separate financial statements show total equity of P8,000,000 (share capital P2,000,000 and retained earnings P6,000,000), its total assets have a carrying amount of P12,000,000, and its fair value is P15,000,000. If New Parent accounts for its investment in Old Parent at cost, at what amount should the investment be initially measured in New Parent's separate financial statements?",
+    "options": [
+      "P8,000,000",
+      "P15,000,000",
+      "P2,000,000",
+      "P12,000,000"
+    ],
+    "answer": 0,
+    "explanation": "PAS 27.13 requires the new parent to measure cost at the carrying amount of its share of the equity items shown in the separate financial statements of the original parent at the date of reorganization: 100% x P8,000,000 = P8,000,000.\n\n(P15,000,000 uses fair value; P2,000,000 uses only share capital; P12,000,000 uses total assets rather than equity.)",
+    "difficulty": "medium",
+    "topic": "Separate Financial Statements (PAS 27)",
+    "reference": "PAS 27.13-14"
+  },
+  {
+    "id": "afar-249",
+    "category": "problem",
+    "question": "Visayan Corp. carries its 100%-owned subsidiary at cost of P5,000,000 in its separate financial statements. In 2026, the subsidiary reported total comprehensive income of P600,000 but declared a dividend of P1,500,000. Because the dividend exceeds the subsidiary's total comprehensive income for the period, Visayan tested the investment for impairment and determined its recoverable amount to be P4,200,000. What is the net effect on Visayan's 2026 profit or loss from this investment?",
+    "options": [
+      "P1,500,000",
+      "P700,000",
+      "P600,000",
+      "-P200,000"
+    ],
+    "answer": 1,
+    "explanation": "Dividend income (cost method, right to receive established) = P1,500,000 (PAS 27.12).\nA dividend exceeding the subsidiary's total comprehensive income is an impairment indicator (PAS 36.12(h)).\nImpairment loss = P5,000,000 - P4,200,000 = P800,000.\nNet effect on profit or loss = P1,500,000 - P800,000 = P700,000 increase.\n\n(P1,500,000 ignores the impairment; P600,000 uses the subsidiary's income; -P200,000 treats the excess dividend of P900,000 as a return of investment and also deducts the impairment.)",
+    "difficulty": "hard",
+    "topic": "Separate Financial Statements (PAS 27)",
+    "reference": "PAS 27.12; PAS 36.12(h)"
+  },
+  {
+    "id": "afar-250",
+    "category": "problem",
+    "question": "Mabuhay Corp. acquired 100% of a subsidiary on January 1, 2025 for P4,000,000 (equal to the fair value of the subsidiary's identifiable net assets) and accounted for it at cost in its separate financial statements. The subsidiary reported net income of P600,000 and declared dividends of P200,000 in 2025. In 2026, Mabuhay voluntarily changed its accounting policy for subsidiaries in its separate financial statements to the equity method, which is to be applied retrospectively. What adjustment should be made to Mabuhay's January 1, 2026 retained earnings?",
+    "options": [
+      "Increase of P600,000",
+      "Decrease of P200,000",
+      "No adjustment; the change is applied prospectively",
+      "Increase of P400,000"
+    ],
+    "answer": 3,
+    "explanation": "A voluntary change in accounting policy is applied retrospectively (PAS 8). Under the cost method, 2025 income was the P200,000 dividend. Under the equity method, 2025 income would have been the P600,000 share in net income, with the dividend reducing the investment.\nCumulative effect at January 1, 2026 = P600,000 - P200,000 = P400,000 increase in retained earnings (and in the investment carrying amount, to P4,400,000).",
+    "difficulty": "hard",
+    "topic": "Separate Financial Statements (PAS 27)",
+    "reference": "PAS 27.10; PAS 8.19-22"
+  },
+  {
+    "id": "afar-251",
+    "category": "problem",
+    "question": "Luzon Corp. accounts for its investment in a subsidiary at cost (P3,000,000) in its separate financial statements. On December 31, 2026, the investment met the criteria to be classified as held for sale. Its fair value less costs to sell on that date is P2,700,000. At what amount should the investment be reported in Luzon's separate statement of financial position?",
+    "options": [
+      "P3,000,000",
+      "P2,850,000",
+      "P3,300,000",
+      "P2,700,000"
+    ],
+    "answer": 3,
+    "explanation": "PAS 27.10 requires investments accounted for at cost or using the equity method to be accounted for under PFRS 5 when classified as held for sale. PFRS 5 measures the asset at the lower of carrying amount (P3,000,000) and fair value less costs to sell (P2,700,000), so it is reported at P2,700,000 with a P300,000 impairment loss.",
+    "difficulty": "medium",
+    "topic": "Separate Financial Statements (PAS 27)",
+    "reference": "PAS 27.10; PFRS 5.15"
+  },
+  {
+    "id": "afar-252",
+    "category": "theory",
+    "question": "Under PAS 27, which of the following are NOT separate financial statements?",
+    "options": [
+      "Financial statements of a parent that are presented in addition to its consolidated financial statements",
+      "Financial statements of an entity that has no subsidiary, associate, or joint venture, and financial statements in which the equity method is applied to associates by an investor with no subsidiaries",
+      "Financial statements of a parent exempt from consolidation under PFRS 10.4(a), presented as its only financial statements",
+      "Financial statements of an investment entity that measures all its subsidiaries at fair value through profit or loss"
+    ],
+    "answer": 1,
+    "explanation": "PAS 27.7 states that financial statements in which the equity method is applied (as an investor's primary statements) are not separate financial statements, and neither are the financial statements of an entity that has no subsidiary, associate, or joint venture. Separate statements are those presented in addition to consolidated statements or equity-method statements, or as the only statements of exempt entities (PAS 27.6, 8, 8A).",
+    "difficulty": "medium",
+    "topic": "Separate Financial Statements (PAS 27)",
+    "reference": "PAS 27.4, 6-8A"
+  },
+  {
+    "id": "afar-253",
+    "category": "theory",
+    "question": "In its separate financial statements, a parent elects to measure one of its subsidiaries at cost. Under PAS 27, how should it measure its other subsidiaries?",
+    "options": [
+      "At fair value, since only one subsidiary may be measured at cost",
+      "Using any of the three permitted methods, chosen investment by investment",
+      "Also at cost, because the same accounting must be applied for each category of investments",
+      "Using the equity method, because cost may be used only for one investee"
+    ],
+    "answer": 2,
+    "explanation": "PAS 27.10 requires the entity to apply the same accounting for each category of investments (subsidiaries, joint ventures, associates): cost, PFRS 9, or the equity method. A different method may be chosen for a different category.",
+    "difficulty": "medium",
+    "topic": "Separate Financial Statements (PAS 27)",
+    "reference": "PAS 27.10"
+  },
+  {
+    "id": "afar-254",
+    "category": "theory",
+    "question": "A parent meets all the conditions of PFRS 10 paragraph 4(a) for exemption from presenting consolidated financial statements (e.g., it is itself a wholly owned subsidiary and its ultimate parent publishes PFRS-compliant consolidated statements). Under PAS 27, the parent:",
+    "options": [
+      "May present separate financial statements as its only financial statements",
+      "Must still present consolidated financial statements because it has subsidiaries",
+      "Must account for its subsidiaries using the equity method in its only financial statements",
+      "Is not required to present any financial statements"
+    ],
+    "answer": 0,
+    "explanation": "PAS 27.8 allows an entity exempted from consolidation by PFRS 10.4(a) to present separate financial statements as its only financial statements. It must then disclose the fact that the exemption was used and the name and principal place of business of the entity whose consolidated financial statements are publicly available (PAS 27.16).",
+    "difficulty": "easy",
+    "topic": "Separate Financial Statements (PAS 27)",
+    "reference": "PAS 27.8, 16; PFRS 10.4(a)"
+  },
+  {
+    "id": "afar-255",
+    "category": "theory",
+    "question": "A parent that elects not to prepare consolidated financial statements under the PFRS 10.4(a) exemption presents separate financial statements. Which of the following must it disclose under PAS 27?",
+    "options": [
+      "That the exemption from consolidation has been used, and the name and principal place of business of the entity whose consolidated financial statements for public use comply with PFRS and where they can be obtained",
+      "The fair value of each subsidiary at the reporting date",
+      "A reconciliation between its separate profit and the consolidated profit of its ultimate parent",
+      "The consolidated financial statements of its ultimate parent, attached in full"
+    ],
+    "answer": 0,
+    "explanation": "PAS 27.16(a) requires disclosure that the financial statements are separate financial statements, that the exemption has been used, and the name and principal place of business of the entity whose PFRS-compliant consolidated statements are produced for public use and the address where they can be obtained. PAS 27.16(b)-(c) also require a list of significant investments (name, principal place of business, ownership interest) and the method used to account for them.",
+    "difficulty": "hard",
+    "topic": "Separate Financial Statements (PAS 27)",
+    "reference": "PAS 27.16"
+  },
+  {
+    "id": "afar-256",
+    "category": "theory",
+    "question": "A venture capital organization elects, under PAS 28 paragraph 18, to measure its investments in associates at fair value through profit or loss. In its separate financial statements, those investments must be:",
+    "options": [
+      "Measured at cost, since the PAS 28 election applies only to consolidated statements",
+      "Accounted for using the equity method",
+      "Accounted for in the same way, at fair value through profit or loss under PFRS 9",
+      "Measured at fair value through other comprehensive income"
+    ],
+    "answer": 2,
+    "explanation": "PAS 27.11 provides that if an entity elects, in accordance with PAS 28.18, to measure its investments in associates or joint ventures at fair value through profit or loss under PFRS 9, it shall also account for those investments in the same way in its separate financial statements. The same applies to an investment entity's subsidiaries measured at FVTPL under PFRS 10.31.",
+    "difficulty": "hard",
+    "topic": "Separate Financial Statements (PAS 27)",
+    "reference": "PAS 27.11; PAS 28.18"
   }
 ]

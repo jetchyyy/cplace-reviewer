@@ -278,5 +278,439 @@
     "question": "Under IFRIC 12 (Service Concession Arrangements), when is a Financial Asset vs. Intangible Asset recognized?",
     "answer": "Recognize a Financial Asset when the operator has an unconditional contractual right to receive cash from the grantor; recognize an Intangible Asset when the operator receives a right (license) to charge public users based on usage.",
     "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "fc-afar-041",
+    "subjectCode": "AFAR",
+    "question": "What does Civil Code Art. 1772 require for partnerships with capital of P3,000 or more, and what if it is not followed?",
+    "answer": "A public instrument recorded with the SEC. Non-compliance does not affect the partnership's juridical personality or the liability of the partnership and partners to third persons (Art. 1768, 1772).",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "fc-afar-042",
+    "subjectCode": "AFAR",
+    "question": "When is a contract of partnership void under Civil Code Art. 1773?",
+    "answer": "When immovable property is contributed and no inventory of it, signed by the parties, is made and attached to the public instrument.",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "fc-afar-043",
+    "subjectCode": "AFAR",
+    "question": "How is a bonus to a new partner (bonus method) recorded when his capital credit exceeds his investment?",
+    "answer": "The excess is charged to the old partners' capital accounts in their profit and loss ratio; no goodwill is recognized.",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "fc-afar-044",
+    "subjectCode": "AFAR",
+    "question": "How is loss absorption capacity computed in a cash priority program, and who is paid first?",
+    "answer": "Capital (plus loan, less receivable) / P&L ratio. The partner with the highest loss absorption capacity is paid first until it equals the next highest.",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "fc-afar-045",
+    "subjectCode": "AFAR",
+    "question": "What is the right of offset in partnership liquidation?",
+    "answer": "A partner's loan to the partnership is offset against a debit (deficiency) balance in his capital before any cash is paid to him.",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "fc-afar-046",
+    "subjectCode": "AFAR",
+    "question": "In a retirement under the bonus method, who bears a bonus paid to the retiring partner?",
+    "answer": "The remaining partners, in their relative profit and loss ratio (the ratio among themselves).",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "fc-afar-047",
+    "subjectCode": "AFAR",
+    "question": "How are claims against an insolvent partner's separate property ranked (Art. 1839(9))?",
+    "answer": "1. Separate (personal) creditors; 2. Partnership creditors; 3. Partners by way of contribution.",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "fc-afar-048",
+    "subjectCode": "AFAR",
+    "question": "Does a partner's assignment of his whole interest dissolve the partnership?",
+    "answer": "No. Under Art. 1813 the assignee only receives the assignor's share of profits and, on dissolution, his interest; he cannot interfere in management.",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "fc-afar-049",
+    "subjectCode": "AFAR",
+    "question": "How does FRIA (RA 10142) define insolvency?",
+    "answer": "The debtor is generally unable to pay its liabilities as they fall due in the ordinary course of business, or has liabilities greater than its assets (Sec. 4(p)).",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "fc-afar-050",
+    "subjectCode": "AFAR",
+    "question": "Who may file an involuntary liquidation petition under FRIA Sec. 91?",
+    "answer": "Three or more creditors whose aggregate claims are at least P1,000,000 or at least 25% of the debtor's subscribed capital stock or partners' contributions, whichever is higher.",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "fc-afar-051",
+    "subjectCode": "AFAR",
+    "question": "What are the effects of a Liquidation Order on a juridical debtor (FRIA Sec. 113)?",
+    "answer": "The debtor is deemed dissolved and its corporate existence terminated; title to and control of non-exempt assets vest in the liquidator; no separate collection action may be filed against it.",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "fc-afar-052",
+    "subjectCode": "AFAR",
+    "question": "What options does a secured creditor have in FRIA liquidation (Sec. 114)?",
+    "answer": "Either waive the security, prove its claim, and share in the distribution, or maintain its rights under the security or lien (any deficiency is an unsecured claim).",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "fc-afar-053",
+    "subjectCode": "AFAR",
+    "question": "How is the claim of a partially secured creditor presented in a statement of affairs?",
+    "answer": "The portion covered by the collateral's realizable value is secured; the excess of the claim over that value is an unsecured claim without priority.",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "fc-afar-054",
+    "subjectCode": "AFAR",
+    "question": "How is the estimated deficiency to unsecured creditors computed?",
+    "answer": "Total unsecured claims without priority (including unsecured portions of partially secured claims) minus net free assets.",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "fc-afar-055",
+    "subjectCode": "AFAR",
+    "question": "Where does the excess of collateral over fully secured claims go in a statement of affairs?",
+    "answer": "It is added to free assets available to unsecured creditors.",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "fc-afar-056",
+    "subjectCode": "AFAR",
+    "question": "What items appear on the credit side of a Statement of Realization and Liquidation?",
+    "answer": "Liabilities to be liquidated, liabilities assumed, assets realized, assets not realized, and supplementary credits.",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "fc-afar-057",
+    "subjectCode": "AFAR",
+    "question": "How is net income or loss determined from a Statement of Realization and Liquidation?",
+    "answer": "Total credits minus total debits: a credit excess is net income; a debit excess is net loss.",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "fc-afar-058",
+    "subjectCode": "AFAR",
+    "question": "What determines the classification of a joint arrangement under PFRS 11?",
+    "answer": "The parties' rights and obligations: rights to assets and obligations for liabilities = joint operation; rights to net assets = joint venture.",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "fc-afar-059",
+    "subjectCode": "AFAR",
+    "question": "Is a joint arrangement through a separate vehicle always a joint venture?",
+    "answer": "No. Assess its legal form, the contractual terms, and other facts and circumstances (e.g., parties take substantially all the output); it may be a joint operation (PFRS 11.B15-B33).",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "fc-afar-060",
+    "subjectCode": "AFAR",
+    "question": "When does joint control NOT exist even if no single party can act alone?",
+    "answer": "When more than one combination of parties can agree to make decisions (no specified combination must unanimously agree) - PFRS 11.B8.",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "fc-afar-061",
+    "subjectCode": "AFAR",
+    "question": "How does a joint operator account for sales of assets TO the joint operation?",
+    "answer": "It recognizes gains or losses only to the extent of the other parties' interests in the joint operation (PFRS 11.B34).",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "fc-afar-062",
+    "subjectCode": "AFAR",
+    "question": "How does a joint operator account for purchases of assets FROM the joint operation?",
+    "answer": "It does not recognize its share of the gain or loss until it resells the assets to a third party (PFRS 11.B36).",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "fc-afar-063",
+    "subjectCode": "AFAR",
+    "question": "How is a gain on a non-monetary asset contributed to a joint venture for equity recognized?",
+    "answer": "Only to the extent of the unrelated investors' interests; the investor's share is eliminated against the investment (PAS 28.28-30).",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "fc-afar-064",
+    "subjectCode": "AFAR",
+    "question": "How does an entity account for acquiring an interest in a joint operation that is a business?",
+    "answer": "It applies, to the extent of its share, the PFRS 3 business combination principles (fair values, goodwill, expensing acquisition costs) - PFRS 11.21A.",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "fc-afar-065",
+    "subjectCode": "AFAR",
+    "question": "How does a party that participates in, but lacks joint control of, a joint venture account for its interest?",
+    "answer": "Under PFRS 9, or under PAS 28 (equity method) if it has significant influence (PFRS 11.25).",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "fc-afar-066",
+    "subjectCode": "AFAR",
+    "question": "What does a joint operator recognize in its own financial statements?",
+    "answer": "Its assets and liabilities (including its share of those held or incurred jointly), its revenue from sale of its share of output, its share of revenue from the sale of output, and its expenses (including its share of joint expenses) - PFRS 11.20.",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "fc-afar-067",
+    "subjectCode": "AFAR",
+    "question": "What are the five steps of the PFRS 15 revenue model?",
+    "answer": "1. Identify the contract; 2. Identify performance obligations; 3. Determine the transaction price; 4. Allocate the price to performance obligations; 5. Recognize revenue when (or as) each obligation is satisfied.",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "fc-afar-068",
+    "subjectCode": "AFAR",
+    "question": "What is the constraint on variable consideration under PFRS 15?",
+    "answer": "Include it only to the extent it is highly probable that a significant reversal of cumulative revenue will not occur when the uncertainty is resolved (PFRS 15.56).",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "fc-afar-069",
+    "subjectCode": "AFAR",
+    "question": "How is a sales- or usage-based royalty on a license of IP recognized?",
+    "answer": "When the later of (a) the subsequent sale or usage occurs, and (b) the related performance obligation is satisfied (PFRS 15.B63).",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "fc-afar-070",
+    "subjectCode": "AFAR",
+    "question": "How does the installment sales method compute realized gross profit?",
+    "answer": "Collections on installment receivables x gross profit rate of the year of sale; uncollected receivables x GP rate = deferred gross profit.",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "fc-afar-071",
+    "subjectCode": "AFAR",
+    "question": "How is a trade-in over-allowance treated in installment sales?",
+    "answer": "Over-allowance = allowance granted minus the trade-in's fair value (resale price less reconditioning and normal profit); it reduces the installment sale price in computing the GP rate.",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "fc-afar-072",
+    "subjectCode": "AFAR",
+    "question": "When a construction contract becomes loss-making, how much loss is recognized in the current year?",
+    "answer": "The entire expected loss on the contract plus reversal of any gross profit recognized in prior years (onerous contract - PAS 37).",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "fc-afar-073",
+    "subjectCode": "AFAR",
+    "question": "How is a repurchase agreement with a call option at a price at least equal to the original sale price accounted for?",
+    "answer": "As a financing arrangement: the asset stays on the books and a financial liability is recognized (PFRS 15.B66-B68).",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "fc-afar-074",
+    "subjectCode": "AFAR",
+    "question": "How is expected breakage on gift cards recognized?",
+    "answer": "If the entity expects to be entitled to breakage, it recognizes it as revenue in proportion to the pattern of rights exercised by customers (PFRS 15.B46).",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "fc-afar-075",
+    "subjectCode": "AFAR",
+    "question": "On whose books is the Allowance for Overvaluation of Branch Inventory kept, and how is it adjusted?",
+    "answer": "Home Office books. At year-end it is reduced to the markup in the branch's ending inventory; the excess is realized markup credited to Home Office income.",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "fc-afar-076",
+    "subjectCode": "AFAR",
+    "question": "How is true branch net income computed when goods are billed above cost?",
+    "answer": "Branch net income as reported + realized markup on Home Office goods sold by the branch.",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "fc-afar-077",
+    "subjectCode": "AFAR",
+    "question": "How is a merchandise transfer from Branch A to Branch B recorded?",
+    "answer": "Through the Home Office: Branch A debits Home Office; Branch B credits Home Office; Home Office debits Investment in Branch B and credits Investment in Branch A.",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "fc-afar-078",
+    "subjectCode": "AFAR",
+    "question": "How is excess freight on an inter-branch transfer treated?",
+    "answer": "Excess over the freight that would have been paid on a direct shipment from Home Office is expensed by the Home Office; inventory carries only the normal freight.",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "fc-afar-079",
+    "subjectCode": "AFAR",
+    "question": "What entry does the Home Office make for branch net income?",
+    "answer": "Debit Investment in Branch; credit Branch Income (closed to Home Office income summary).",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "fc-afar-080",
+    "subjectCode": "AFAR",
+    "question": "Where are reconciling items for reciprocal accounts adjusted?",
+    "answer": "On the books of the party that has not yet recorded (or has misrecorded) the transaction - e.g., cash in transit from branch is adjusted on Home Office books.",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "fc-afar-081",
+    "subjectCode": "AFAR",
+    "question": "How are Shipments to Branch and Shipments from Home Office treated in combined statements?",
+    "answer": "Eliminated against each other, with the markup eliminated against the allowance for overvaluation, so combined COGS reflects external purchases at cost.",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "fc-afar-082",
+    "subjectCode": "AFAR",
+    "question": "In combined statements, how is branch inventory acquired from Home Office at billed price stated?",
+    "answer": "At cost: billed price less the markup (billed price x markup / (100% + markup on cost)), plus inventoriable freight.",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "fc-afar-083",
+    "subjectCode": "AFAR",
+    "question": "What records does a sales agency typically keep?",
+    "answer": "Usually only a record of its imprest working fund; sales orders are sent to the home office, which ships goods, bills customers, and records agency revenue and expenses.",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "fc-afar-084",
+    "subjectCode": "AFAR",
+    "question": "How is goodwill computed under PFRS 3?",
+    "answer": "Consideration transferred + NCI + fair value of previously held interest - fair value of identifiable net assets acquired.",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "fc-afar-085",
+    "subjectCode": "AFAR",
+    "question": "What is the acquisition date in a business combination?",
+    "answer": "The date the acquirer obtains control of the acquiree (PFRS 3.8).",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "fc-afar-086",
+    "subjectCode": "AFAR",
+    "question": "What is a reverse acquisition?",
+    "answer": "A combination where the legal acquirer (share issuer) is the accounting acquiree and the legal subsidiary is the accounting acquirer (PFRS 3.B19).",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "fc-afar-087",
+    "subjectCode": "AFAR",
+    "question": "What is the optional concentration test under PFRS 3?",
+    "answer": "If substantially all the fair value of gross assets acquired is concentrated in a single identifiable asset or group of similar assets, the set is not a business (PFRS 3.B7A).",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "fc-afar-088",
+    "subjectCode": "AFAR",
+    "question": "How is a previously held equity interest treated in a step acquisition?",
+    "answer": "Remeasured to acquisition-date fair value, with the gain or loss in profit or loss (or OCI if previously at FVOCI) - PFRS 3.42.",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "fc-afar-089",
+    "subjectCode": "AFAR",
+    "question": "When is a contingent liability of the acquiree recognized in a business combination?",
+    "answer": "When it is a present obligation from past events and its fair value is reliably measurable, even if outflow is not probable (PFRS 3.23).",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "fc-afar-090",
+    "subjectCode": "AFAR",
+    "question": "How is contingent consideration remeasured after the acquisition date?",
+    "answer": "Equity-classified: not remeasured. Asset/liability-classified: remeasured at fair value through profit or loss. Goodwill changes only for measurement-period adjustments.",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "fc-afar-091",
+    "subjectCode": "AFAR",
+    "question": "How are non-cash assets transferred as consideration measured?",
+    "answer": "At acquisition-date fair value; the difference from carrying amount is a gain or loss in profit or loss, unless the assets remain within the combined entity (PFRS 3.38).",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "fc-afar-092",
+    "subjectCode": "AFAR",
+    "question": "Are business combinations under common control covered by PFRS 3?",
+    "answer": "No (PFRS 3.2(c)). In the Philippines, PIC Q&A 2012-01 permits pooling-of-interests or the acquisition method, applied consistently.",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "fc-afar-093",
+    "subjectCode": "AFAR",
+    "question": "What must an entity do when it elects a measurement basis for a category of investments in its separate FS?",
+    "answer": "Apply the same accounting (cost, PFRS 9, or equity method) to every investment in that category (PAS 27.10).",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "fc-afar-094",
+    "subjectCode": "AFAR",
+    "question": "Which financial statements are NOT separate financial statements?",
+    "answer": "Statements in which the equity method is applied as the investor's main statements, and statements of an entity with no subsidiary, associate, or joint venture (PAS 27.7).",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "fc-afar-095",
+    "subjectCode": "AFAR",
+    "question": "When may separate financial statements be an entity's only financial statements?",
+    "answer": "When the parent is exempt from consolidation under PFRS 10.4(a), or an investment entity required to measure all subsidiaries at FVTPL (PAS 27.8-8A).",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "fc-afar-096",
+    "subjectCode": "AFAR",
+    "question": "How does a new parent measure cost of its investment in a group reorganization meeting PAS 27.13?",
+    "answer": "At the carrying amount of its share of the equity items shown in the original parent's separate financial statements at the reorganization date.",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "fc-afar-097",
+    "subjectCode": "AFAR",
+    "question": "How are investments measured at cost or equity method treated when classified as held for sale?",
+    "answer": "Under PFRS 5: at the lower of carrying amount and fair value less costs to sell (PAS 27.10).",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "fc-afar-098",
+    "subjectCode": "AFAR",
+    "question": "When is a dividend from a subsidiary an impairment indicator for an investment carried at cost?",
+    "answer": "When the dividend exceeds the subsidiary's total comprehensive income for the period, or the investment's carrying amount exceeds the carrying amount of the investee's net assets (incl. goodwill) in consolidated FS (PAS 36.12(h)).",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "fc-afar-099",
+    "subjectCode": "AFAR",
+    "question": "How must a venture capital organization that measures associates at FVTPL under PAS 28.18 account for them in its separate FS?",
+    "answer": "In the same way - at fair value through profit or loss under PFRS 9 (PAS 27.11).",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "fc-afar-100",
+    "subjectCode": "AFAR",
+    "question": "What must a parent disclose when it uses the PFRS 10.4(a) exemption and presents only separate FS?",
+    "answer": "That the exemption was used; the name and principal place of business of the entity whose public PFRS consolidated FS are available and where to obtain them; its significant investments and the method used (PAS 27.16).",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "fc-afar-101",
+    "subjectCode": "AFAR",
+    "question": "How is a voluntary change from cost to equity method in separate FS applied?",
+    "answer": "Retrospectively as a change in accounting policy under PAS 8, adjusting opening retained earnings for the cumulative effect.",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "fc-afar-102",
+    "subjectCode": "AFAR",
+    "question": "Under the equity method in separate FS, how are dividends and investee OCI treated?",
+    "answer": "Dividends reduce the investment carrying amount; the investor's share of investee OCI is recognized in its OCI and increases (or decreases) the investment.",
+    "topic": "Separate Financial Statements (PAS 27)"
   }
 ]
