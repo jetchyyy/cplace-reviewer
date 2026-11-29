@@ -4002,7 +4002,7 @@
   {
     "id": "aud-251",
     "category": "theory",
-    "question": "An auditor selects entries from the sales journal and vouches them to the related customer orders, approved credit memos and bills of lading. This procedure is MOST likely to detect:",
+    "question": "An auditor selects entries from the sales journal and vouches them to the related customer orders, approved sales orders and bills of lading. This procedure is MOST likely to detect:",
     "options": [
       "Shipments made to customers that were never billed or recorded (completeness)",
       "Customer balances that are uncollectible at year-end (valuation)",
@@ -4042,7 +4042,7 @@
       "Recompute the total of the accounts receivable subsidiary ledger"
     ],
     "answer": 0,
-    "explanation": "PSA 505 requires alternative audit procedures for each non-response to a positive confirmation. The strongest alternative is examining subsequent cash receipts and matching them to the specific invoices outstanding at year-end; other alternatives include inspecting shipping documents and sales invoices.\n\n- A non-response to a POSITIVE request gives no evidence; only negative confirmations are treated as agreeing when not returned.\n- Inquiry of client personnel is internal evidence of low reliability.\n- Footing the subsidiary ledger tests mechanical accuracy, not existence of a particular balance.",
+    "explanation": "PSA 505 requires alternative audit procedures for each non-response to a positive confirmation. The strongest alternative is examining subsequent cash receipts and matching them to the specific invoices outstanding at year-end; other alternatives include inspecting shipping documents and sales invoices.\n\n- A non-response to a POSITIVE request gives no evidence; negative confirmations ask customers to respond only if they disagree, and a non-response gives less persuasive evidence, not explicit proof of agreement (PSA 505.A23).\n- Inquiry of client personnel is internal evidence of low reliability.\n- Footing the subsidiary ledger tests mechanical accuracy, not existence of a particular balance.",
     "difficulty": "easy",
     "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)",
     "reference": "PSA 505 (External Confirmations) - non-responses"
@@ -4594,7 +4594,7 @@
   {
     "id": "aud-288",
     "category": "problem",
-    "question": "Before issuing the report, the auditor of Benguet Foods reviews the effect of proposed adjustments on the client's loan covenant (minimum current ratio of 1.75). Unadjusted current assets are P8,000,000 and current liabilities are P5,000,000. Proposed entries:\n(1) Goods bought FOB shipping point and in transit at year-end, P300,000, were neither recorded nor counted.\n(2) Customers' credit balances of P150,000 were netted against accounts receivable.\n(3) A P1,000,000 note payable due June 30, 2028 was classified as current.\n(4) Accrued interest of P60,000 was not recorded.\n(5) A P90,000 overdraft in one bank was netted against cash in another bank.\nWhat is the adjusted current ratio?",
+    "question": "Before issuing the report, the auditor of Benguet Foods reviews the effect of proposed adjustments on the client's loan covenant (minimum current ratio of 1.75). At December 31, 2026, unadjusted current assets are P8,000,000 and current liabilities are P5,000,000. Proposed entries:\n(1) Goods bought FOB shipping point and in transit at year-end, P300,000, were neither recorded nor counted.\n(2) Customers' credit balances of P150,000 were netted against accounts receivable.\n(3) A P1,000,000 note payable due June 30, 2028 was classified as current.\n(4) Accrued interest of P60,000 was not recorded.\n(5) A P90,000 overdraft in one bank was netted against cash in another bank.\nWhat is the adjusted current ratio?",
     "options": [
       "1.86 to 1",
       "1.60 to 1",
@@ -4698,7 +4698,7 @@
       "Express a qualified or adverse opinion, as appropriate, and state in the basis for opinion section that a material uncertainty exists that is not adequately disclosed"
     ],
     "answer": 3,
-    "explanation": "Under PSA 570, when adequate disclosure of a material uncertainty is NOT made, the financial statements are materially misstated. The auditor expresses a qualified opinion or an adverse opinion, as appropriate in accordance with PSA 705 (Revised), and in the Basis for Qualified (Adverse) Opinion section states that a material uncertainty exists that may cast significant doubt on the entity's ability to continue as a going concern and that the financial statements do not adequately disclose this matter.\n\nThe \"Material Uncertainty Related to Going Concern\" section with an unmodified opinion applies only when disclosure IS adequate. An Emphasis of Matter paragraph cannot fix inadequate disclosure. A disclaimer is reserved for rare situations involving multiple uncertainties where the auditor cannot obtain sufficient appropriate evidence.",
+    "explanation": "Under PSA 570, when adequate disclosure of a material uncertainty is NOT made, the financial statements are materially misstated. The auditor expresses a qualified opinion or an adverse opinion, as appropriate in accordance with PSA 705 (Revised), and in the Basis for Qualified (Adverse) Opinion section states that a material uncertainty exists that may cast significant doubt on the entity's ability to continue as a going concern and that the financial statements do not adequately disclose this matter.\n\nThe \"Material Uncertainty Related to Going Concern\" section with an unmodified opinion applies only when disclosure IS adequate. An Emphasis of Matter paragraph cannot fix inadequate disclosure. A disclaimer applies to material and pervasive scope limitations (PSA 705.9) or to extremely rare situations involving multiple uncertainties where, even after obtaining sufficient appropriate evidence on each uncertainty, it is not possible to form an opinion because of their possible interaction and cumulative effect (PSA 705.10).",
     "difficulty": "medium",
     "topic": "Auditor's Reports, Modifying Opinions, and Communication",
     "reference": "PSA 570 (Revised 2024) - material uncertainty not adequately disclosed; PSA 705 (Revised)"
@@ -4794,7 +4794,7 @@
       "Independence is required only when the AUP report is restricted to specified users"
     ],
     "answer": 0,
-    "explanation": "Under PSRS 4400 (Revised), the practitioner must comply with relevant ethical requirements, but is NOT required to be independent unless independence is required by law or regulation, firm policy, or the terms of the engagement. The AUP report must nevertheless include a statement addressing independence: if the practitioner is required to be independent, a statement to that effect (and whether the practitioner is independent); if not, a statement that, for the purpose of the engagement, there are no independence requirements with which the practitioner is required to comply.\n\nAn AUP engagement is NOT an assurance engagement - the practitioner reports factual findings and expresses no opinion or conclusion. Restricting the report has nothing to do with whether independence is required.",
+    "explanation": "Under PSRS 4400 (Revised), the practitioner must comply with relevant ethical requirements, but is NOT required to be independent unless independence is required by law or regulation, firm policy, or the terms of the engagement. The AUP report must nevertheless include a statement addressing independence: if the practitioner is required to be independent (or has agreed in the engagement terms to comply with independence requirements), a statement that the practitioner has complied with the relevant independence requirements and identifying those requirements; if not, a statement that, for the purpose of the engagement, there are no independence requirements with which the practitioner is required to comply.\n\nAn AUP engagement is NOT an assurance engagement - the practitioner reports factual findings and expresses no opinion or conclusion. Restricting the report has nothing to do with whether independence is required.",
     "difficulty": "medium",
     "topic": "Other Assurance, Attestation, and Related Services",
     "reference": "PSRS 4400 (Revised) (Agreed-Upon Procedures Engagements) - independence"
