@@ -278,5 +278,474 @@
     "question": "What are the core characteristics of PSSA 5000 (BOA Res. 44, s. 2025)?",
     "answer": "PSSA 5000 (Philippine adoption of ISSA 5000) is a standalone, framework-neutral, profession-agnostic standard for sustainability assurance engagements covering both limited assurance (negative conclusion) and reasonable assurance (positive conclusion). Effective for periods beginning on/after Dec 15, 2026 (early application permitted).",
     "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "fc-aud-041",
+    "subjectCode": "AUD",
+    "question": "What is an assurance engagement under the Philippine Framework?",
+    "answer": "An engagement in which a practitioner obtains sufficient appropriate evidence to express a conclusion designed to enhance the degree of confidence of intended users other than the responsible party about the subject matter information.",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "fc-aud-042",
+    "subjectCode": "AUD",
+    "question": "Distinguish an attestation engagement from a direct engagement.",
+    "answer": "Attestation: a party other than the practitioner measures/evaluates the subject matter against criteria (e.g., management prepares FS). Direct: the practitioner performs the measurement or evaluation.",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "fc-aud-043",
+    "subjectCode": "AUD",
+    "question": "Who are the three parties in every assurance engagement?",
+    "answer": "The practitioner, the responsible party, and the intended users. The responsible party can be an intended user, but not the only one.",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "fc-aud-044",
+    "subjectCode": "AUD",
+    "question": "What characteristics must suitable criteria have?",
+    "answer": "Relevance, completeness, reliability, neutrality, and understandability.",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "fc-aud-045",
+    "subjectCode": "AUD",
+    "question": "What are the auditor's overall objectives under PSA 200?",
+    "answer": "(1) Obtain reasonable assurance whether the FS as a whole are free from material misstatement, whether due to fraud or error, to express an opinion; and (2) report on the FS and communicate as required by the PSAs.",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "fc-aud-046",
+    "subjectCode": "AUD",
+    "question": "How does PSA 200 define professional judgment?",
+    "answer": "Applying relevant training, knowledge and experience, within auditing, accounting and ethical standards, to make informed decisions about the appropriate course of action in the engagement.",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "fc-aud-047",
+    "subjectCode": "AUD",
+    "question": "Fair presentation framework vs. compliance framework?",
+    "answer": "A fair presentation framework allows disclosures beyond those required and, in extremely rare cases, departures to achieve fair presentation. A compliance framework requires only compliance with its rules.",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "fc-aud-048",
+    "subjectCode": "AUD",
+    "question": "What is the 'premise' on which an audit is conducted?",
+    "answer": "Management acknowledges responsibility for (a) preparing the FS per the framework, (b) necessary internal control, and (c) giving the auditor access to information and persons.",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "fc-aud-049",
+    "subjectCode": "AUD",
+    "question": "Name three types of audits classified by objective.",
+    "answer": "Financial statement audit (fairness per framework), compliance audit (adherence to rules set by a higher authority), and operational audit (efficiency and effectiveness).",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "fc-aud-050",
+    "subjectCode": "AUD",
+    "question": "What five threats to compliance with the fundamental principles does the Code identify?",
+    "answer": "Self-interest, self-review, advocacy, familiarity, and intimidation.",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "fc-aud-051",
+    "subjectCode": "AUD",
+    "question": "What are the steps of the Code's conceptual framework?",
+    "answer": "Identify threats to the fundamental principles, evaluate whether they are at an acceptable level, and address them by eliminating them, applying safeguards, or declining/ending the service.",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "fc-aud-052",
+    "subjectCode": "AUD",
+    "question": "When may an audit team member accept gifts or hospitality from an audit client?",
+    "answer": "Only when the value is trivial and inconsequential (Code R420.3).",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "fc-aud-053",
+    "subjectCode": "AUD",
+    "question": "When can a former key audit partner join a PIE audit client as a director or officer without compromising independence?",
+    "answer": "Only after the PIE has issued audited FS covering at least 12 months after the person ceased to be a KAP, and the person was not on that audit team (R524.6).",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "fc-aud-054",
+    "subjectCode": "AUD",
+    "question": "Under PSQM 1, how often must the system of quality management be evaluated, and by whom?",
+    "answer": "At least annually, as of a point in time, by the individual(s) assigned ultimate responsibility and accountability for the system.",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "fc-aud-055",
+    "subjectCode": "AUD",
+    "question": "When does PSQM 1 require an engagement quality review?",
+    "answer": "Audits of listed (publicly traded, under the 2026 amendments) entities' FS; engagements where law or regulation requires one; and engagements where the firm decides an EQR responds to quality risks.",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "fc-aud-056",
+    "subjectCode": "AUD",
+    "question": "Under RA 9298, what is the composition of the Professional Regulatory Board of Accountancy?",
+    "answer": "A chairman and six members (seven in all), under the supervision of the PRC.",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "fc-aud-057",
+    "subjectCode": "AUD",
+    "question": "Under PSA 220 (Revised), what remains with the engagement partner when tasks are assigned to others?",
+    "answer": "Overall responsibility for managing and achieving quality on the engagement, with sufficient and appropriate involvement throughout.",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "fc-aud-058",
+    "subjectCode": "AUD",
+    "question": "Give common PSA 320 benchmarks for overall materiality.",
+    "answer": "Profit before tax (profit-oriented entities), total revenue or gross profit (when profit is volatile), total expenses or revenue (not-for-profit), and total assets or net assets (asset-based entities).",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "fc-aud-059",
+    "subjectCode": "AUD",
+    "question": "What is performance materiality?",
+    "answer": "An amount set below overall materiality to reduce to an appropriately low level the probability that the total of uncorrected and undetected misstatements exceeds overall materiality.",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "fc-aud-060",
+    "subjectCode": "AUD",
+    "question": "When must the auditor revise materiality under PSA 320?",
+    "answer": "When the auditor becomes aware of information that would have caused a different amount to be determined initially, such as actual results differing substantially from forecasts.",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "fc-aud-061",
+    "subjectCode": "AUD",
+    "question": "List the inherent risk factors under PSA 315 (Revised 2019).",
+    "answer": "Complexity, subjectivity, change, uncertainty, and susceptibility to misstatement due to management bias or other fraud risk factors.",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "fc-aud-062",
+    "subjectCode": "AUD",
+    "question": "What is a relevant assertion under PSA 315 (Revised 2019)?",
+    "answer": "An assertion with an identified risk of material misstatement, judged on inherent risk (before considering controls).",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "fc-aud-063",
+    "subjectCode": "AUD",
+    "question": "Overall audit strategy vs. audit plan (PSA 300)?",
+    "answer": "The strategy sets the scope, timing, and direction of the audit. The audit plan details the nature, timing, and extent of risk assessment procedures, further audit procedures, and other planned procedures.",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "fc-aud-064",
+    "subjectCode": "AUD",
+    "question": "May the auditor agree to change an audit to a review at management's request (PSA 210)?",
+    "answer": "Only with reasonable justification. A request to avoid a modified opinion because of a scope limitation is not one; if continuing under the original terms is refused, withdraw where possible.",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "fc-aud-065",
+    "subjectCode": "AUD",
+    "question": "What must a proposed auditor do before communicating with the predecessor auditor?",
+    "answer": "Obtain the client's permission, preferably in writing, since the predecessor is bound by confidentiality. A refusal is considered in the acceptance decision.",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "fc-aud-066",
+    "subjectCode": "AUD",
+    "question": "Which fraud risks are presumed under PSA 240?",
+    "answer": "Fraud in revenue recognition (a rebuttable presumption, with the reasons documented if rebutted) and management override of controls (cannot be rebutted).",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "fc-aud-067",
+    "subjectCode": "AUD",
+    "question": "In a recurring audit, what must the auditor assess about the engagement terms (PSA 210)?",
+    "answer": "The auditor assesses whether circumstances, such as changes in management, ownership, or the framework, require the terms to be revised or the entity to be reminded of the existing terms.",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "fc-aud-068",
+    "subjectCode": "AUD",
+    "question": "Give examples of control environment elements.",
+    "answer": "Integrity and ethical values, oversight by those charged with governance, organizational structure and assignment of authority, commitment to competence (HR policies), and accountability.",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "fc-aud-069",
+    "subjectCode": "AUD",
+    "question": "Distinguish preventive, detective, and corrective controls.",
+    "answer": "Preventive controls stop errors before they occur (e.g., authorization). Detective controls find them after the fact (e.g., reconciliations). Corrective controls fix detected errors.",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "fc-aud-070",
+    "subjectCode": "AUD",
+    "question": "What are the three conditions of the fraud triangle (PSA 240)?",
+    "answer": "Incentive/pressure, opportunity (e.g., weak controls), and attitude/rationalization.",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "fc-aud-071",
+    "subjectCode": "AUD",
+    "question": "How are internal control deficiencies communicated under PSA 265?",
+    "answer": "Significant deficiencies: in writing to those charged with governance on a timely basis (and to management). Other important deficiencies: to management.",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "fc-aud-072",
+    "subjectCode": "AUD",
+    "question": "Can inquiry alone test the operating effectiveness of controls?",
+    "answer": "No. PSA 330 requires inquiry combined with inspection, observation, or reperformance.",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "fc-aud-073",
+    "subjectCode": "AUD",
+    "question": "What is a dual-purpose test?",
+    "answer": "A test performed on the same sample to test a control's operating effectiveness and to test transaction details substantively at the same time.",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "fc-aud-074",
+    "subjectCode": "AUD",
+    "question": "Which controls must the auditor evaluate for design and implementation under PSA 315 (Revised 2019)?",
+    "answer": "Controls that address significant risks, controls over journal entries, controls planned to be tested for operating effectiveness, other controls the auditor considers appropriate, and the related GITCs.",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "fc-aud-075",
+    "subjectCode": "AUD",
+    "question": "What is the purpose of a walkthrough?",
+    "answer": "To trace a transaction through the system to confirm the auditor's understanding and to evaluate the design and implementation of controls. It does not test operating effectiveness over the period.",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "fc-aud-076",
+    "subjectCode": "AUD",
+    "question": "What control best prevents ghost employees?",
+    "answer": "An independent personnel department that alone authorizes hiring, termination, and pay rates in the payroll master file, separate from payroll preparation and paycheck distribution.",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "fc-aud-077",
+    "subjectCode": "AUD",
+    "question": "Name inherent limitations of internal control.",
+    "answer": "Human error in judgment, breakdowns, collusion among two or more people, management override, and cost-benefit constraints.",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "fc-aud-078",
+    "subjectCode": "AUD",
+    "question": "What does a check digit detect?",
+    "answer": "Keying and transposition errors in identification numbers; the system recomputes the digit (e.g., by modulus 11) and rejects mismatches.",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "fc-aud-079",
+    "subjectCode": "AUD",
+    "question": "Distinguish a limit check, validity check, and sequence check.",
+    "answer": "Limit: the value does not exceed a preset amount. Validity: the value matches an approved master-file value. Sequence: prenumbered items are in order, with no gaps or duplicates.",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "fc-aud-080",
+    "subjectCode": "AUD",
+    "question": "What are record counts and control (financial) totals?",
+    "answer": "Batch controls. A record count totals the number of documents; a control total sums a meaningful field such as peso amounts. Both are compared before and after processing.",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "fc-aud-081",
+    "subjectCode": "AUD",
+    "question": "What is the grandfather-father-son backup concept?",
+    "answer": "Keeping three generations of master files and their transaction files so a lost or damaged file can be rebuilt.",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "fc-aud-082",
+    "subjectCode": "AUD",
+    "question": "Distinguish a hot site from a cold site.",
+    "answer": "A hot site is fully equipped and ready for immediate processing. A cold site gives space, power, and environmental controls but no equipment.",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "fc-aud-083",
+    "subjectCode": "AUD",
+    "question": "What is the principle of least privilege?",
+    "answer": "Users get only the access rights needed for their job duties, a logical access general IT control.",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "fc-aud-084",
+    "subjectCode": "AUD",
+    "question": "What are the main categories of general IT controls?",
+    "answer": "Access to programs and data, program changes, program development or acquisition, and IT operations (job scheduling, backup and recovery).",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "fc-aud-085",
+    "subjectCode": "AUD",
+    "question": "What does the database administrator do, and why segregate it?",
+    "answer": "Designs, controls, and secures the database and keeps the data dictionary. Its broad access means it should be separate from programming and operations.",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "fc-aud-086",
+    "subjectCode": "AUD",
+    "question": "What is controlled reprocessing?",
+    "answer": "The auditor reprocesses actual client data with a previously tested, controlled copy of the program and compares the output with the client's, to detect unauthorized program changes.",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "fc-aud-087",
+    "subjectCode": "AUD",
+    "question": "What does a difference evenly divisible by 9 between batch totals suggest?",
+    "answer": "A transposition error in keying an amount (e.g., 48 keyed as 84), especially when record counts agree.",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "fc-aud-088",
+    "subjectCode": "AUD",
+    "question": "Distinguish sufficiency from appropriateness of audit evidence.",
+    "answer": "Sufficiency is the quantity of evidence. Appropriateness is its quality, meaning its relevance and reliability.",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "fc-aud-089",
+    "subjectCode": "AUD",
+    "question": "Vouching vs. tracing: which assertions does each test?",
+    "answer": "Vouching (ledger back to documents) tests existence/occurrence, i.e., overstatement. Tracing (documents forward to ledger) tests completeness, i.e., understatement.",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "fc-aud-090",
+    "subjectCode": "AUD",
+    "question": "What is the search for unrecorded liabilities?",
+    "answer": "Examining post-year-end disbursements and unpaid invoices to find year-end obligations not recorded. It tests the completeness of payables.",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "fc-aud-091",
+    "subjectCode": "AUD",
+    "question": "Which selection methods are acceptable under PSA 530, and which is not?",
+    "answer": "Random, systematic, monetary unit, and haphazard selection are acceptable. Block selection cannot ordinarily be used.",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "fc-aud-092",
+    "subjectCode": "AUD",
+    "question": "What is the MUS sample size formula (AICPA approach)?",
+    "answer": "n = (Book value x Reliability factor) / [Tolerable misstatement - (Expected misstatement x Expansion factor)], rounded up.",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "fc-aud-093",
+    "subjectCode": "AUD",
+    "question": "How is a misstatement projected in MUS?",
+    "answer": "If the book value is below the interval: tainting % (misstatement / book value) x sampling interval. If the book value is at or above the interval: the actual misstatement, without projection.",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "fc-aud-094",
+    "subjectCode": "AUD",
+    "question": "What must be documented for changes after file assembly (PSA 230)?",
+    "answer": "The specific reasons for the change, and when and by whom it was made and reviewed. No documentation may be deleted before the retention period ends.",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "fc-aud-095",
+    "subjectCode": "AUD",
+    "question": "What does PSA 500 require when evidence relies on a management's expert?",
+    "answer": "Evaluate the expert's competence, capabilities, and objectivity; understand the expert's work; and evaluate the work's appropriateness as evidence for the assertion.",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "fc-aud-096",
+    "subjectCode": "AUD",
+    "question": "What are the steps of a substantive analytical procedure (PSA 520)?",
+    "answer": "Judge the procedure's suitability, evaluate data reliability, develop a sufficiently precise expectation, and set the acceptable difference. Investigate larger differences through inquiry and corroboration.",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "fc-aud-097",
+    "subjectCode": "AUD",
+    "question": "How is the systematic sampling interval computed?",
+    "answer": "Interval = population size / sample size. Items are selected every interval from a random start within the first interval.",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "fc-aud-098",
+    "subjectCode": "AUD",
+    "question": "Define cash equivalents under PAS 7.",
+    "answer": "Short-term, highly liquid investments readily convertible to known amounts of cash with insignificant risk of value changes, normally maturing within three months of acquisition.",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "fc-aud-099",
+    "subjectCode": "AUD",
+    "question": "What is a bank cutoff statement and why is it obtained?",
+    "answer": "A bank statement for about 7 to 10 business days after year-end, sent directly to the auditor, to verify deposits in transit, outstanding checks, and other reconciling items.",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "fc-aud-100",
+    "subjectCode": "AUD",
+    "question": "What information does a standard bank confirmation provide?",
+    "answer": "Year-end balances plus loans, other liabilities, and arrangements with the bank. The auditor controls sending and receipt, including for accounts closed during the year.",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "fc-aud-101",
+    "subjectCode": "AUD",
+    "question": "What are key procedures in a surprise cash count?",
+    "answer": "Count all funds and negotiable instruments at once (or seal them), with the custodian present, and get the custodian's signed acknowledgment that the funds were returned intact.",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "fc-aud-102",
+    "subjectCode": "AUD",
+    "question": "What does a four-column proof of cash reconcile?",
+    "answer": "Beginning balance, receipts, disbursements, and ending balance per bank vs. per books. It detects unrecorded or offsetting receipts and disbursements within the period.",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "fc-aud-103",
+    "subjectCode": "AUD",
+    "question": "Which bank reconciliation items require adjusting entries?",
+    "answer": "Only book-side items: bank charges, NSF checks, bank collections and credits, and book errors. Deposits in transit, outstanding checks, and bank errors need none.",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "fc-aud-104",
+    "subjectCode": "AUD",
+    "question": "How is a bank overdraft presented?",
+    "answer": "As a current liability. It is offset only against a positive balance in another account at the same bank where a legal right of offset exists. In the cash flow statement, demand overdrafts integral to cash management may be included in cash.",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "fc-aud-105",
+    "subjectCode": "AUD",
+    "question": "How are compensating balances and restricted cash presented?",
+    "answer": "Legally restricted balances (e.g., for a loan) and sinking funds are excluded from cash and cash equivalents and classified as current or noncurrent depending on the related obligation.",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "fc-aud-106",
+    "subjectCode": "AUD",
+    "question": "What is the purpose of an interbank transfer schedule?",
+    "answer": "To compare book and bank dates of transfers around year-end in order to detect kiting, where the same cash is counted in two accounts.",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "fc-aud-107",
+    "subjectCode": "AUD",
+    "question": "How can a cashier conceal a shortage in the bank reconciliation, and how is it detected?",
+    "answer": "By omitting or underfooting outstanding checks or inflating deposits in transit. The auditor independently prepares the reconciliation using the cutoff statement.",
+    "topic": "Audit of Cash and Cash Equivalents"
   }
 ]
