@@ -292,8 +292,8 @@
     "subjectCode": "TAX",
     "answer": "RCIT",
     "clue": "25% regular corporate income tax, or 20% for MSMEs (abbr.)",
-    "meaning": "Regular corporate income tax: 25% of net income, or 20% for qualifying MSMEs",
-    "reference": "NIRC Sec. 27(A) as amended by RA 11534",
+    "meaning": "Regular corporate income tax: 25% of net income, or 20% for qualifying MSMEs and EDR RBEs",
+    "reference": "NIRC Sec. 27(A) as amended by RA 11534 and RA 12066",
     "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
   },
   {
@@ -345,7 +345,7 @@
     "id": "gl-tax-039",
     "subjectCode": "TAX",
     "answer": "GRANTOR",
-    "clue": "Creator of a trust, taxed on income of a revocable one",
+    "clue": "NIRC Sec. 63 term for creator of a trust, taxed on a revocable trust's income",
     "meaning": "Person who establishes a trust and remains taxable if it is revocable",
     "reference": "NIRC Sec. 63",
     "topic": "Partnerships, Estates & Trusts Taxation"
@@ -435,8 +435,8 @@
     "id": "gl-tax-049",
     "subjectCode": "TAX",
     "answer": "CONJUGAL",
-    "clue": "Share of surviving spouse deducted to get net taxable estate",
-    "meaning": "Marital property regime; the surviving spouse's half is deducted from net estate",
+    "clue": "Share in ___ property: surviving spouse's net half deducted from net estate",
+    "meaning": "Marital property regime; the surviving spouse's net half-share is deducted from the estate",
     "reference": "NIRC Sec. 86(C)",
     "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
   },
@@ -526,7 +526,7 @@
     "subjectCode": "TAX",
     "answer": "STT",
     "clue": "0.1% tax on sales of listed shares under CMEPA (abbr.)",
-    "meaning": "Stock transaction tax: 0.1% of gross selling price on listed shares via PSE",
+    "meaning": "0.1% tax on selling price of listed shares traded on a local or foreign exchange",
     "reference": "NIRC Sec. 127 as amended by RA 12214",
     "topic": "Percentage Taxes"
   },
@@ -561,8 +561,8 @@
     "id": "gl-tax-063",
     "subjectCode": "TAX",
     "answer": "ROYALTY",
-    "clue": "Large-scale metallic mining levy under RA 12253",
-    "meaning": "5% inside mineral reservations or 1%-5% margin-based outside under RA 12253",
+    "clue": "5% (in reservations) or 1%-5% margin-based mining levy under RA 12253",
+    "meaning": "Mining levy: 5% in reservations or 1%-5% margin-based outside (0.1% min. if margin <=0%)",
     "reference": "NIRC Sec. 151-A; RA 12253",
     "topic": "Excise Taxes"
   },
@@ -570,8 +570,8 @@
     "id": "gl-tax-064",
     "subjectCode": "TAX",
     "answer": "WINDFALL",
-    "clue": "___ profits tax: 1%-10% tiered mining levy when margin exceeds 30%",
-    "meaning": "Tiered 1%-10% non-deductible mining tax imposed when profit margin exceeds 30%",
+    "clue": "___ profits tax: 1%-10% tiered mining levy when margin is at least 30%",
+    "meaning": "Tiered 1%-10% non-deductible mining tax imposed when profit margin is 30% or more",
     "reference": "NIRC Sec. 151-B; RA 12253",
     "topic": "Excise Taxes"
   },
@@ -587,10 +587,10 @@
   {
     "id": "gl-tax-066",
     "subjectCode": "TAX",
-    "answer": "STAMP",
-    "clue": "Documentary ___ tax, payable within 5 days after month-end",
-    "meaning": "Mark or payment proving tax on legal instruments; required for court admission",
-    "reference": "NIRC Secs. 173, 200-201; RR 6-2001",
+    "answer": "DEBT",
+    "clue": "___ instrument: loan or bond subject to 0.75% DST under CMEPA",
+    "meaning": "Written loan obligation or bond taxed at 0.75% DST, prorated if term under one year",
+    "reference": "NIRC Sec. 179 as amended by RA 12214",
     "topic": "Documentary Stamp Tax (DST)"
   },
   {
@@ -615,8 +615,8 @@
     "id": "gl-tax-069",
     "subjectCode": "TAX",
     "answer": "LEASE",
-    "clue": "Rental contract taxed at P6 first P2,000 and P2 per P1,000 excess",
-    "meaning": "Agreement to rent land or buildings taxed at P6 first P2,000, P2 per P1,000 after",
+    "clue": "Rental contract taxed per year at P6 first P2,000 and P2 per P1,000 excess",
+    "meaning": "Rental agreement taxed per year of term: P6 first P2,000, P2 per P1,000 after",
     "reference": "NIRC Sec. 194",
     "topic": "Documentary Stamp Tax (DST)"
   },

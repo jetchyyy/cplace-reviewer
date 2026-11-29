@@ -299,9 +299,9 @@
   {
     "id": "lt-tax-034",
     "subjectCode": "TAX",
-    "statement": "A domestic corporation qualifies for the 20% MSME corporate income tax rate only if net taxable income does not exceed P5,000,000 and total assets excluding land do not exceed P100,000,000.",
+    "statement": "A domestic corporation qualifies for the 20% MSME corporate income tax rate only if net taxable income does not exceed P5,000,000 and total assets, excluding the land on which its office, plant and equipment are situated, do not exceed P100,000,000.",
     "isTrue": true,
-    "correction": "Both the P5,000,000 net taxable income and P100,000,000 asset (excluding land) thresholds must be met.",
+    "correction": "Both the P5,000,000 net taxable income and P100,000,000 asset (excluding land where office, plant and equipment are situated) thresholds must be met.",
     "reference": "NIRC Sec. 27(A) as amended by RA 11534",
     "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
   },
@@ -362,7 +362,7 @@
   {
     "id": "lt-tax-041",
     "subjectCode": "TAX",
-    "statement": "A joint venture formed for a construction project by PCAB-licensed contractors with a PCAB joint venture license is excluded from corporate income tax.",
+    "statement": "A joint venture formed for a construction project by PCAB-licensed local contractors with a PCAB joint venture license is excluded from corporate income tax.",
     "isTrue": true,
     "correction": "Construction and government-contracted energy joint ventures meeting statutory rules are excluded under Sec. 22(B).",
     "reference": "NIRC Sec. 22(B); RR 10-2012",
@@ -407,7 +407,7 @@
   {
     "id": "lt-tax-046",
     "subjectCode": "TAX",
-    "statement": "E-marketplace operators must withhold creditable tax on online merchants even if the merchant's annual gross remittances do not exceed P500,000.",
+    "statement": "E-marketplace operators must withhold creditable tax on online merchants even if the merchant's annual gross remittances do not exceed P500,000 and the merchant submitted a BIR-received sworn declaration.",
     "isTrue": false,
     "correction": "RR 16-2023 exempts online merchants with annual gross remittances not exceeding P500,000 (upon submitting a sworn declaration).",
     "reference": "RR 16-2023",
@@ -446,7 +446,7 @@
     "statement": "Under RA 12023, a VAT-registered Philippine business buying digital services from a nonresident digital service provider must withhold and remit the 12% VAT via reverse charge.",
     "isTrue": true,
     "correction": "B2B digital services from NRDSPs use the reverse charge mechanism, remitted within 10 days after month-end.",
-    "reference": "NIRC Sec. 114(C); RA 12023",
+    "reference": "NIRC Sec. 114(D); RA 12023",
     "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
   },
   {
@@ -490,8 +490,8 @@
     "subjectCode": "TAX",
     "statement": "Overseas dispatches, messages or conversations originating from the Philippines are generally subject to a 10% percentage tax.",
     "isTrue": true,
-    "correction": "Section 120 imposes a 10% overseas communications tax on the amount paid for such services.",
-    "reference": "NIRC Sec. 120",
+    "correction": "Section 120 imposes a 10% overseas communications tax on the amount billed for such services (amended from 'amount paid' by RA 11976).",
+    "reference": "NIRC Sec. 120 as amended by RA 11976",
     "topic": "Percentage Taxes"
   },
   {
@@ -533,9 +533,9 @@
   {
     "id": "lt-tax-060",
     "subjectCode": "TAX",
-    "statement": "Sweetened beverages using high-fructose corn syrup are subject to a P12 per liter excise tax, compared to P6 per liter for purely caloric or non-caloric sweeteners.",
+    "statement": "Sweetened beverages using high-fructose corn syrup are subject to a P12 per liter excise tax, compared to P6 per liter generally for purely caloric or non-caloric sweeteners (excluding purely coconut sap sugar and steviol glycosides).",
     "isTrue": true,
-    "correction": "Section 150-B imposes P12/liter on HFCS-sweetened drinks and P6/liter on regular caloric or non-caloric sweetened beverages.",
+    "correction": "Section 150-B imposes P12/liter on HFCS-sweetened drinks and P6/liter on caloric or non-caloric sweetened beverages, except purely coconut sap sugar and steviol glycosides, which are exempt.",
     "reference": "NIRC Sec. 150-B; RR 20-2018",
     "topic": "Excise Taxes"
   },
@@ -677,10 +677,10 @@
   {
     "id": "lt-tax-076",
     "subjectCode": "TAX",
-    "statement": "A registered Barangay Micro Business Enterprise with total assets not exceeding P3,000,000 excluding land is exempt from income tax on its operations.",
+    "statement": "A registered Barangay Micro Business Enterprise with total assets not exceeding P3,000,000, excluding the land on which its office, plant and equipment are situated, is exempt from income tax on its operations.",
     "isTrue": true,
     "correction": "RA 9178 grants BMBEs income tax exemption on operational income, though licensed professionals are excluded.",
-    "reference": "RA 9178",
+    "reference": "RA 9178 Secs. 3(a), 7",
     "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
   },
   {
@@ -695,10 +695,10 @@
   {
     "id": "lt-tax-078",
     "subjectCode": "TAX",
-    "statement": "Under RMO 14-2021, a withholding agent may directly apply preferential tax treaty rates upon receiving the nonresident's Tax Residency Certificate and later file a Request for Confirmation.",
+    "statement": "Under RMO 14-2021, a withholding agent may directly apply preferential tax treaty rates upon receiving the nonresident's BIR Form 0901 and Tax Residency Certificate and later file a Request for Confirmation.",
     "isTrue": true,
     "correction": "RMO 14-2021 allows direct treaty rate application with a subsequent Request for Confirmation filed with BIR ITAD.",
-    "reference": "RMO 14-2021",
+    "reference": "RMO 14-2021; RMC 77-2021; RMC 20-2022",
     "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
   },
   {
