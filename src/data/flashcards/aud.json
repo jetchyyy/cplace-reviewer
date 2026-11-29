@@ -747,5 +747,460 @@
     "question": "How can a cashier conceal a shortage in the bank reconciliation, and how is it detected?",
     "answer": "By omitting or underfooting outstanding checks or inflating deposits in transit. The auditor independently prepares the reconciliation using the cutoff statement.",
     "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "fc-aud-108",
+    "subjectCode": "AUD",
+    "question": "Why does the auditor review credit memos issued shortly after year-end?",
+    "answer": "To detect returns and allowances that relate to current-year sales but were recorded in the next period (cut-off; overstated receivables and sales). A large reversal can also reveal fictitious year-end sales.",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "fc-aud-109",
+    "subjectCode": "AUD",
+    "question": "What must the auditor do when management refuses to allow a confirmation request (PSA 505)?",
+    "answer": "Inquire into the reasons and seek evidence of their validity; evaluate the effect on assessed risks (including fraud); perform alternative procedures. If the refusal is unreasonable or alternatives fail, communicate with TCWG and consider the effect on the opinion (PSA 705).",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "fc-aud-110",
+    "subjectCode": "AUD",
+    "question": "How is a non-response to a POSITIVE confirmation request handled?",
+    "answer": "It provides no evidence. The auditor performs alternative procedures, such as examining subsequent cash receipts matched to specific year-end invoices, and inspecting shipping documents and sales invoices.",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "fc-aud-111",
+    "subjectCode": "AUD",
+    "question": "Can the PSA 240 presumption of fraud risk in revenue recognition be rebutted?",
+    "answer": "Yes, e.g., a single simple revenue stream such as rent from one property, but the auditor must document the reasons. Management override of controls can never be rebutted.",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "fc-aud-112",
+    "subjectCode": "AUD",
+    "question": "How is the expected credit loss allowance for trade receivables usually measured under PFRS 9?",
+    "answer": "Under the simplified approach, at lifetime expected credit losses (required for trade receivables without a significant financing component). A provision matrix is often used: historical loss rates by aging bucket, adjusted for current and forward-looking information.",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "fc-aud-113",
+    "subjectCode": "AUD",
+    "question": "How is a sale with a right of return measured under PFRS 15?",
+    "answer": "Revenue only for goods expected to be kept; a refund liability for expected returns; an asset (right to recover goods) at former carrying amount less recovery costs, which reduces cost of sales.",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "fc-aud-114",
+    "subjectCode": "AUD",
+    "question": "How are customer loyalty points accounted for under PFRS 15?",
+    "answer": "If they give a material right, they are a separate performance obligation. Allocate the transaction price on relative stand-alone selling prices; defer the points portion as a contract liability; recognize it as points are redeemed or expire.",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "fc-aud-115",
+    "subjectCode": "AUD",
+    "question": "When is a receivable transferred WITH RECOURSE derecognized under PFRS 9?",
+    "answer": "Not when the transferor retains substantially all risks and rewards. It keeps the receivable and records the proceeds as a liability (collateralized borrowing).",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "fc-aud-116",
+    "subjectCode": "AUD",
+    "question": "What does a sales cut-off test involve and which assertion does it address?",
+    "answer": "Examining shipping documents and sales invoices for several days before and after year-end to ensure sales are recorded in the period control transferred. It addresses the cut-off assertion (and occurrence/completeness around year-end).",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "fc-aud-117",
+    "subjectCode": "AUD",
+    "question": "What does a bill-and-hold arrangement require before revenue is recognized under PFRS 15?",
+    "answer": "Control must pass. The arrangement must have a substantive reason; the goods must be separately identified as the customer's and ready for physical transfer; and the seller cannot use them or direct them to another customer.",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "fc-aud-118",
+    "subjectCode": "AUD",
+    "question": "What does the three-way match in purchasing compare, and what does it prevent?",
+    "answer": "Purchase order, receiving report and vendor invoice are compared before payment. It prevents recording and paying for goods not ordered or not received (occurrence of purchases, existence of payables, accuracy).",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "fc-aud-119",
+    "subjectCode": "AUD",
+    "question": "If the inventory count is performed before year-end, what extra work does PSA 501 require?",
+    "answer": "Procedures to obtain evidence that changes between the count date and the period end are properly recorded (roll-forward of purchases, sales and cut-off).",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "fc-aud-120",
+    "subjectCode": "AUD",
+    "question": "What should the auditor do if attendance at the count is prevented by unforeseen circumstances?",
+    "answer": "Make or observe some physical counts on an alternative date and perform procedures on intervening transactions (PSA 501). If attendance is impracticable, perform alternative procedures; if that is not possible, modify the opinion.",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "fc-aud-121",
+    "subjectCode": "AUD",
+    "question": "What are the auditor's options when material inventory is held by a third party (PSA 501)?",
+    "answer": "Request a confirmation from the third party of quantities and condition, and/or perform inspection or other procedures (e.g., attend the third party's count, obtain a service auditor's report) when appropriate.",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "fc-aud-122",
+    "subjectCode": "AUD",
+    "question": "What is the best evidence of net realizable value of finished goods?",
+    "answer": "Selling prices on sales made shortly after year-end, less estimated costs to complete and sell. Compare these with carrying cost.",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "fc-aud-123",
+    "subjectCode": "AUD",
+    "question": "When is a provision recognized for a purchase commitment?",
+    "answer": "When a non-cancellable own-use commitment becomes onerous: the unavoidable cost exceeds the expected economic benefits. Recognize the loss and a provision under PAS 37.",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "fc-aud-124",
+    "subjectCode": "AUD",
+    "question": "Conventional vs. average retail method: how do they treat markdowns?",
+    "answer": "Conventional (lower of cost and market) excludes net markdowns from the cost-ratio denominator. Average includes both net markups and net markdowns. Both include net markups.",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "fc-aud-125",
+    "subjectCode": "AUD",
+    "question": "Can an inventory write-down be reversed under PAS 2?",
+    "answer": "Yes. When NRV increases because of changed circumstances, the write-down is reversed, limited to the original write-down (never above cost), as a reduction of cost of sales.",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "fc-aud-126",
+    "subjectCode": "AUD",
+    "question": "How are consigned goods treated in the consignor's and consignee's inventory counts?",
+    "answer": "They are included in the CONSIGNOR's inventory at cost plus freight to the consignee, and excluded from the consignee's count because the consignee never obtains control.",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "fc-aud-127",
+    "subjectCode": "AUD",
+    "question": "Which procedures help detect slow-moving or obsolete inventory?",
+    "answer": "Observe damaged or dusty items during the count; review aged inventory listings and turnover by product line; inquire of production and sales personnel; review subsequent sales and write-offs.",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "fc-aud-128",
+    "subjectCode": "AUD",
+    "question": "Which evidence supports the rights and obligations assertion for land, buildings and vehicles?",
+    "answer": "Transfer Certificates of Title, deeds of sale, LTO certificates of registration and similar documents in the client's name. Also check for annotated mortgages or encumbrances.",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "fc-aud-129",
+    "subjectCode": "AUD",
+    "question": "How does the auditor detect unrecorded retirements of PPE?",
+    "answer": "Trace items from the PPE register to the floor (existence). Also review miscellaneous income for scrap or sale proceeds, cancelled insurance, and property tax records.",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "fc-aud-130",
+    "subjectCode": "AUD",
+    "question": "What is the key evidence for an investor's share in an associate's profit (equity method)?",
+    "answer": "The associate's financial statements, preferably audited and for the same period. Adjust for significant transactions in any reporting-date gap.",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "fc-aud-131",
+    "subjectCode": "AUD",
+    "question": "How often must goodwill be tested for impairment under PAS 36?",
+    "answer": "Annually and whenever there is an indication of impairment. The same applies to intangibles with indefinite useful lives and those not yet available for use. Goodwill impairment is never reversed.",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "fc-aud-132",
+    "subjectCode": "AUD",
+    "question": "How are borrowing costs on SPECIFIC borrowings capitalized under PAS 23?",
+    "answer": "Actual borrowing costs incurred during the period, less investment income on temporary investment of those borrowings.",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "fc-aud-133",
+    "subjectCode": "AUD",
+    "question": "How is the capitalization rate for GENERAL borrowings computed?",
+    "answer": "The weighted average of borrowing costs on general borrowings outstanding (excluding specific borrowings) is applied to expenditures not covered by specific loans. Capitalized cost cannot exceed actual general borrowing costs.",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "fc-aud-134",
+    "subjectCode": "AUD",
+    "question": "How is a change in useful life or residual value of PPE accounted for?",
+    "answer": "Prospectively, as a change in estimate (PAS 8): (carrying amount - new residual value) / remaining useful life. There is no retrospective catch-up.",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "fc-aud-135",
+    "subjectCode": "AUD",
+    "question": "Can internally generated brands or customer lists be capitalized?",
+    "answer": "No. PAS 38 prohibits recognizing internally generated brands, mastheads, publishing titles, customer lists and similar items as intangible assets.",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "fc-aud-136",
+    "subjectCode": "AUD",
+    "question": "How are changes in fair value of investment property under the fair value model reported?",
+    "answer": "In profit or loss for the period (PAS 40). The property is not depreciated.",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "fc-aud-137",
+    "subjectCode": "AUD",
+    "question": "What indicates PPE impairment that the auditor should look for?",
+    "answer": "External signs: market value decline, adverse changes in technology, markets or law, rising interest rates, and market capitalization below net assets. Internal signs: obsolescence or damage, idle assets or restructuring, and worse-than-expected performance (PAS 36).",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "fc-aud-138",
+    "subjectCode": "AUD",
+    "question": "Which vendors should be selected when confirming accounts payable?",
+    "answer": "Vendors with significant purchase volume, including those with small or zero balances, because the risk is understatement (completeness). Large recorded balances alone are not enough.",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "fc-aud-139",
+    "subjectCode": "AUD",
+    "question": "How are bonds payable best verified at year-end?",
+    "answer": "By confirmation with the bond trustee (balance, terms, interest paid, covenant compliance), plus review of the indenture and recomputation of interest and amortization.",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "fc-aud-140",
+    "subjectCode": "AUD",
+    "question": "How is share capital outstanding verified when a stock transfer agent is used?",
+    "answer": "By direct confirmation with the stock transfer agent or registrar of shares authorized, issued and outstanding, reconciled with the general ledger.",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "fc-aud-141",
+    "subjectCode": "AUD",
+    "question": "Which procedure detects payment for hours not worked?",
+    "answer": "Comparing hours in the payroll register with supervisor-approved time cards or timekeeping records.",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "fc-aud-142",
+    "subjectCode": "AUD",
+    "question": "What does PSA 501 require if management refuses permission to communicate with legal counsel?",
+    "answer": "If alternative procedures cannot provide sufficient appropriate evidence, the auditor modifies the opinion under PSA 705 (Revised).",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "fc-aud-143",
+    "subjectCode": "AUD",
+    "question": "How are initial direct costs and lease incentives treated by a lessee under PFRS 16?",
+    "answer": "Both adjust the right-of-use asset: add initial direct costs and deduct incentives received. The lease liability is the PV of unpaid lease payments.",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "fc-aud-144",
+    "subjectCode": "AUD",
+    "question": "What discount rate does a lessee use to measure the lease liability?",
+    "answer": "The interest rate implicit in the lease if readily determinable. Otherwise, the lessee's incremental borrowing rate.",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "fc-aud-145",
+    "subjectCode": "AUD",
+    "question": "What is the audit risk emphasis for liabilities vs. assets?",
+    "answer": "Liabilities: understatement (completeness), tested by the search for unrecorded liabilities and zero-balance confirmations. Assets: overstatement (existence), tested by vouching and confirmation.",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "fc-aud-146",
+    "subjectCode": "AUD",
+    "question": "How are payroll liabilities for SSS, PhilHealth and Pag-IBIG tested?",
+    "answer": "Recompute the employee and employer shares from payroll data and the applicable contribution schedules. Then trace the accrued amounts to subsequent remittances and contribution reports.",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "fc-aud-147",
+    "subjectCode": "AUD",
+    "question": "What period do the auditor's active subsequent-events procedures cover (PSA 560)?",
+    "answer": "From the date of the financial statements to the date of the auditor's report. After that the duty is passive: the auditor responds only to facts that become known.",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "fc-aud-148",
+    "subjectCode": "AUD",
+    "question": "What should the auditor do if a pre-existing fact becomes known AFTER the financial statements are issued?",
+    "answer": "Discuss with management and TCWG, determine whether amendment is needed, and inquire how management will address it. If amended, perform procedures and issue a new report. If management fails to act, take action to prevent reliance (PSA 560).",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "fc-aud-149",
+    "subjectCode": "AUD",
+    "question": "What should the auditor do when written representations conflict with other audit evidence (PSA 580)?",
+    "answer": "Perform procedures to resolve the inconsistency. If it remains unresolved, reconsider management's competence, integrity and diligence, and the effect on the reliability of all representations and evidence. Unreliable representations may lead to a modified opinion or disclaimer.",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "fc-aud-150",
+    "subjectCode": "AUD",
+    "question": "What written representation does PSA 450 require about uncorrected misstatements?",
+    "answer": "Management (and TCWG where appropriate) state whether they believe the effects of uncorrected misstatements are immaterial, individually and in aggregate. A summary of the items is included in or attached to the representation.",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "fc-aud-151",
+    "subjectCode": "AUD",
+    "question": "Why are analytical procedures required near the end of the audit (PSA 520)?",
+    "answer": "To help form an overall conclusion on whether the financial statements are consistent with the auditor's understanding of the entity.",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "fc-aud-152",
+    "subjectCode": "AUD",
+    "question": "When may the engagement partner date the report on an engagement subject to EQR?",
+    "answer": "Only after the engagement quality reviewer gives notice that the review is complete (PSA 220 (Revised), PSQM 2).",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "fc-aud-153",
+    "subjectCode": "AUD",
+    "question": "What should the auditor do if management's going concern assessment covers less than 12 months from FS approval?",
+    "answer": "Request management to extend its assessment to at least 12 months from the date of approval of the financial statements (PSA 570 (Revised 2024)). If management refuses, consider the implications for the auditor's report.",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "fc-aud-154",
+    "subjectCode": "AUD",
+    "question": "Why must materiality be reassessed at completion (PSA 450)?",
+    "answer": "To confirm it is still appropriate given ACTUAL financial results, before evaluating uncorrected misstatements. Lower actual results may require lower materiality.",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "fc-aud-155",
+    "subjectCode": "AUD",
+    "question": "What are the auditor's options when FS are amended after the report date but before issuance?",
+    "answer": "Extend subsequent-events procedures and re-date the report. Or, if permitted, restrict procedures to the amendment and either dual-date the report or issue a new/amended report stating that the procedures were restricted to the amendment.",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "fc-aud-156",
+    "subjectCode": "AUD",
+    "question": "Is a matter that gives rise to a modified opinion reported as a KAM?",
+    "answer": "No. It is described in the Basis for Qualified/Adverse Opinion section, and the KAM section refers to that section. KAMs are not a substitute for a modified opinion (PSA 701).",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "fc-aud-157",
+    "subjectCode": "AUD",
+    "question": "How is a predecessor auditor's report on corresponding figures communicated?",
+    "answer": "In an Other Matter paragraph stating that a predecessor audited the prior period, the type of opinion (and reasons if modified) and the report date, unless law prohibits the reference (PSA 710).",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "fc-aud-158",
+    "subjectCode": "AUD",
+    "question": "What is the opinion wording for a qualified vs. adverse opinion?",
+    "answer": "Qualified: \"except for the effects of the matter described in the Basis for Qualified Opinion section ... present fairly.\" Adverse: \"because of the significance of the matter ... do not present fairly.\"",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "fc-aud-159",
+    "subjectCode": "AUD",
+    "question": "What happens when a management-imposed scope limitation after acceptance has possible effects that are material AND pervasive?",
+    "answer": "Withdraw where practicable and possible under law (after communicating with TCWG). If withdrawal is not practicable, disclaim an opinion (PSA 705 (Revised)).",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "fc-aud-160",
+    "subjectCode": "AUD",
+    "question": "Where may the description of the auditor's responsibilities be placed (PSA 700 (Revised))?",
+    "answer": "In the body of the report, in an appendix referenced by the report, or by specific reference to a website of an appropriate authority when law, regulation or national standards permit.",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "fc-aud-161",
+    "subjectCode": "AUD",
+    "question": "What opinion applies when a going concern material uncertainty is NOT adequately disclosed?",
+    "answer": "A qualified or adverse opinion, stating in the basis section that a material uncertainty exists and is not adequately disclosed (PSA 570, PSA 705 (Revised)).",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "fc-aud-162",
+    "subjectCode": "AUD",
+    "question": "Can an Emphasis of Matter paragraph be used for a key audit matter?",
+    "answer": "No. An EOM is only for matters that are not KAMs and do not require modification. A KAM may instead be given more prominence within the KAM section (PSA 706 (Revised)).",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "fc-aud-163",
+    "subjectCode": "AUD",
+    "question": "When is an \"Other Information\" section required in the auditor's report (PSA 720 (Revised))?",
+    "answer": "For listed/publicly traded entities: when other information has been or is expected to be obtained. For other entities: when some or all of it has been obtained by the report date.",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "fc-aud-164",
+    "subjectCode": "AUD",
+    "question": "What must the report say if the prior period figures were unaudited (PSA 710)?",
+    "answer": "An Other Matter paragraph states that the corresponding figures are unaudited. The auditor must still obtain sufficient appropriate evidence on opening balances (PSA 510).",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "fc-aud-165",
+    "subjectCode": "AUD",
+    "question": "What modified conclusions can a PSRE 2400 (Revised) review report contain?",
+    "answer": "Qualified (material, not pervasive), adverse (material and pervasive misstatement), or disclaimer (inability to obtain evidence, possible effects material and pervasive).",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "fc-aud-166",
+    "subjectCode": "AUD",
+    "question": "Must the practitioner be independent in an AUP engagement under PSRS 4400 (Revised)?",
+    "answer": "Not unless required by law, regulation, firm policy or the engagement terms. The report must still include a statement addressing independence.",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "fc-aud-167",
+    "subjectCode": "AUD",
+    "question": "Must an AUP report under PSRS 4400 (Revised) be restricted to parties that agreed to the procedures?",
+    "answer": "No. The restriction requirement was removed. Use or distribution may still be restricted when appropriate.",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "fc-aud-168",
+    "subjectCode": "AUD",
+    "question": "What does the practitioner do if compiled financial information is misleading and management refuses amendments (PSRS 4410 (Revised))?",
+    "answer": "Withdraw from the engagement and inform management and TCWG of the reasons.",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "fc-aud-169",
+    "subjectCode": "AUD",
+    "question": "What opinion is expressed under PSAE 3420 on pro forma financial information in a prospectus?",
+    "answer": "Reasonable assurance on whether the pro forma information has been compiled, in all material respects, by the responsible party on the basis of the applicable criteria. It gives no assurance on actual outcomes.",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "fc-aud-170",
+    "subjectCode": "AUD",
+    "question": "Inclusive vs. carve-out method in a service organization report?",
+    "answer": "Inclusive: the subservice organization's relevant control objectives and controls are included in the description and opinion. Carve-out: its services are described but its control objectives and controls are excluded.",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "fc-aud-171",
+    "subjectCode": "AUD",
+    "question": "How may a user auditor use a Type 1 vs. a Type 2 service organization report (PSA 402)?",
+    "answer": "Type 1 (design as at a date) supports understanding of controls only. Type 2 (design and operating effectiveness over a period) can support reliance on controls if it covers the relevant period and controls.",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "fc-aud-172",
+    "subjectCode": "AUD",
+    "question": "When may an auditor give an unmodified opinion on an element after an adverse opinion or disclaimer on the complete FS (PSA 805 (Revised))?",
+    "answer": "Only if law does not prohibit it, it is in a SEPARATE report not published with the modified report, and the element is not a major portion of the complete FS. It is never in the same report.",
+    "topic": "Other Assurance, Attestation, and Related Services"
   }
 ]
