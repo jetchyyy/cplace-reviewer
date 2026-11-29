@@ -94,3 +94,27 @@ describe('per-topic play', () => {
     }
   });
 });
+
+import { QUESTIONS_BY_SUBJECT } from './questionBank';
+import type { SubjectCode } from '../types';
+
+describe('exam-ready depth', () => {
+  const subjects = subjectsRaw as { code: SubjectCode; coverage: string[] }[];
+  it('every syllabus topic has at least 15 questions and 12 flashcards', () => {
+    for (const s of subjects) {
+      for (const t of s.coverage) {
+        expect(QUESTIONS_BY_SUBJECT[s.code].filter((q) => q.topic === t).length, `${s.code} questions: ${t}`).toBeGreaterThanOrEqual(15);
+        expect(FLASHCARDS.filter((f) => f.subjectCode === s.code && f.topic === t).length, `${s.code} flashcards: ${t}`).toBeGreaterThanOrEqual(12);
+      }
+    }
+  });
+  it('every question has four distinct options and a valid key', () => {
+    for (const s of subjects) {
+      for (const q of QUESTIONS_BY_SUBJECT[s.code]) {
+        expect(new Set(q.options).size, q.id).toBe(4);
+        expect(q.answer >= 0 && q.answer <= 3, q.id).toBe(true);
+        expect(s.coverage, q.id).toContain(q.topic);
+      }
+    }
+  });
+});
