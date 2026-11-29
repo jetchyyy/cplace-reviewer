@@ -278,5 +278,453 @@
     "question": "What tax privileges apply to Senior Citizens and PWDs, and how did RR 7-2026 refine pharmaceutical deductions?",
     "answer": "20% discount and VAT exemption on covered goods/services for exclusive use; establishments claim the 20% discount as an itemized deduction from gross income. For senior citizen medicine discounts, RR 7-2026 (amending RR 7-2010) limits each party under a pharmaceutical burden-sharing agreement to deducting the discount portion it actually bears.",
     "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "fc-tax-041",
+    "subjectCode": "TAX",
+    "question": "Distinguish the lifeblood doctrine from the benefits-received theory of taxation.",
+    "answer": "Lifeblood doctrine: taxes are the lifeblood of government and should be collected without unnecessary hindrance (basis for no injunction, no set-off). Benefits-received (symbiotic) theory: people pay taxes in exchange for the protection and services the State provides.",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "fc-tax-042",
+    "subjectCode": "TAX",
+    "question": "What are the three canons of a sound tax system?",
+    "answer": "(1) Fiscal adequacy - revenue must be sufficient for government needs; (2) Administrative feasibility - laws must be clear, convenient and enforceable at reasonable cost; (3) Theoretical justice - burden proportionate to ability to pay.",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "fc-tax-043",
+    "subjectCode": "TAX",
+    "question": "What constitutional rules govern the passage of tax laws and tax exemptions?",
+    "answer": "Revenue, tariff and appropriation bills originate exclusively in the House (Senate may amend) - Art. VI, Sec. 24. The President may veto items of a revenue or tariff bill - Sec. 27(2). Tax exemption laws need a majority of ALL Members of Congress - Sec. 28(4).",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "fc-tax-044",
+    "subjectCode": "TAX",
+    "question": "Give four distinctions between a tax and a license fee.",
+    "answer": "Tax: taxing power, for revenue, generally unlimited in amount, non-payment does not make the business illegal. License fee: police power, for regulation, limited to the cost of regulation, non-payment makes the activity illegal.",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "fc-tax-045",
+    "subjectCode": "TAX",
+    "question": "What are the forms of escape from taxation, and which is illegal?",
+    "answer": "Shifting (forward, backward, onward), capitalization, transformation, tax avoidance, and tax exemption are legal. Tax evasion (dodging) - an unlawful, willful scheme to pay less than the tax known to be due - is illegal.",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "fc-tax-046",
+    "subjectCode": "TAX",
+    "question": "State the Sec. 42 situs rules for compensation, interest, dividends from a foreign corporation, and royalties.",
+    "answer": "Compensation: where services are performed. Interest: residence of the debtor (Philippine obligor = within). Dividends from a foreign corporation: within only if 50% or more of its gross income for the prior 3 years was Philippine-sourced (proportionately). Royalties: where the property or right is used.",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "fc-tax-047",
+    "subjectCode": "TAX",
+    "question": "Which powers of the CIR are non-delegable under NIRC Sec. 7?",
+    "answer": "(1) Recommending promulgation of rules; (2) issuing rulings of first impression or reversing/modifying rulings; (3) compromising or abating taxes, except basic deficiency tax of P500,000 or less and minor criminal violations via regional evaluation boards; (4) assigning IROs to excise establishments.",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "fc-tax-048",
+    "subjectCode": "TAX",
+    "question": "When may a revoked BIR ruling be applied retroactively against a taxpayer (NIRC Sec. 246)?",
+    "answer": "Only when (a) the taxpayer deliberately misstated or omitted material facts; (b) facts later gathered by the BIR are materially different from those on which the ruling was based; or (c) the taxpayer acted in bad faith.",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "fc-tax-049",
+    "subjectCode": "TAX",
+    "question": "In what cases may the CIR inquire into bank deposits despite bank secrecy (NIRC Sec. 6(F))?",
+    "answer": "(1) A decedent's deposits, to determine the gross estate; (2) a taxpayer applying for compromise due to financial incapacity (with a waiver); (3) a specific taxpayer, upon request of a treaty partner's tax authority for exchange of information.",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "fc-tax-050",
+    "subjectCode": "TAX",
+    "question": "When is the running of the prescriptive period to assess and collect suspended (NIRC Sec. 223)?",
+    "answer": "(1) CIR is prohibited from assessing or collecting (plus 60 days); (2) a request for reinvestigation is granted; (3) taxpayer cannot be located at the address in the return; (4) warrant of distraint/levy served but no property located; (5) taxpayer is out of the Philippines.",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "fc-tax-051",
+    "subjectCode": "TAX",
+    "question": "When does the government's tax lien attach, and when does it bind third persons (NIRC Sec. 219)?",
+    "answer": "It attaches to all property and rights of the taxpayer from the time the CIR makes the assessment until paid. It is valid against mortgagees, purchasers and judgment creditors only once notice is filed with the Register of Deeds where the property is located.",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "fc-tax-052",
+    "subjectCode": "TAX",
+    "question": "On what grounds may constructive distraint be placed on a taxpayer's property (NIRC Sec. 206)?",
+    "answer": "When the taxpayer (delinquent or not) is retiring from a taxable business, intends to leave the Philippines or remove his property, hides or conceals property, or acts to obstruct collection. The taxpayer signs a receipt and may not dispose of the property.",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "fc-tax-053",
+    "subjectCode": "TAX",
+    "question": "What are the rules on redemption and forfeiture of real property levied for unpaid taxes?",
+    "answer": "Redemption: within 1 year from the date of sale, by paying taxes, penalties, interest and interest on the purchase price (Sec. 214). If there is no bidder or the bid is insufficient, the property is forfeited to the Government, still redeemable within 1 year from forfeiture (Sec. 215).",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "fc-tax-054",
+    "subjectCode": "TAX",
+    "question": "Distinguish compromise from abatement under NIRC Sec. 204.",
+    "answer": "Compromise (204(A)): reasonable doubt as to validity (min. 40% of basic tax) or financial incapacity (min. 10%). Abatement (204(B)): tax unjustly or excessively assessed, or collection costs do not justify collection.",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "fc-tax-055",
+    "subjectCode": "TAX",
+    "question": "Which tax cases may NOT be compromised under RR 30-2002, as amended?",
+    "answer": "Withholding tax cases (unless the obligation to withhold is doubtful); criminal tax fraud cases; criminal violations already filed in court; delinquent accounts with approved installment schedules; estate tax cases on the ground of the estate's financial incapacity, among others.",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "fc-tax-056",
+    "subjectCode": "TAX",
+    "question": "What are the CTA's jurisdictional thresholds and appeal path in tax cases?",
+    "answer": "CTA has original jurisdiction over criminal and collection cases with principal tax of P1M or more; below P1M, regular courts try them and the CTA hears appeals. CTA Division decision: MR, then petition to CTA en banc within 15 days; then Rule 45 to the Supreme Court within 15 days.",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "fc-tax-057",
+    "subjectCode": "TAX",
+    "question": "What is the irrevocability rule for excess quarterly income tax payments (NIRC Sec. 76)?",
+    "answer": "The corporation chooses in its annual return to (a) refund/obtain a TCC or (b) carry over the excess. Once carry-over is chosen, it is irrevocable for that period; no refund or TCC may be claimed, but the excess is carried over until fully used.",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "fc-tax-058",
+    "subjectCode": "TAX",
+    "question": "How are prizes and winnings of individuals taxed under NIRC Sec. 24(B)(1)?",
+    "answer": "Prizes over P10,000 and other winnings (including PCSO/Lotto over P10,000): 20% final tax. Prizes of P10,000 or less: graduated rates. PCSO and Lotto winnings of P10,000 or less: exempt.",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "fc-tax-059",
+    "subjectCode": "TAX",
+    "question": "What are the conditions for the CGT exemption on the sale of a principal residence (NIRC Sec. 24(D)(2))?",
+    "answer": "Seller is a natural person; proceeds fully used to acquire or build a new principal residence within 18 months; CIR notified within 30 days; availed only once every 10 years; historical cost carries over to the new residence. The unutilized portion is subject to 6% CGT.",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "fc-tax-060",
+    "subjectCode": "TAX",
+    "question": "How are NRA-ETB and NRA-NETB taxed on Philippine-source income?",
+    "answer": "NRA engaged in trade or business (stays more than 180 days in a calendar year): graduated rates on net income, 20% final tax on dividends and interest. NRA not engaged in trade or business: flat 25% on gross income, with no deductions.",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "fc-tax-061",
+    "subjectCode": "TAX",
+    "question": "When are retirement benefits excluded from gross income (NIRC Sec. 32(B)(6)(a))?",
+    "answer": "Under RA 7641 or a BIR-approved reasonable private benefit plan, where the employee is at least 50 years old, has served the same employer at least 10 years, and avails of the exclusion only once.",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "fc-tax-062",
+    "subjectCode": "TAX",
+    "question": "Who may NOT avail of the 8% optional income tax?",
+    "answer": "VAT-registered taxpayers; those with gross sales and other non-operating income exceeding P3,000,000; those subject to other percentage taxes (except Sec. 116); partners of a GPP on their distributive share; and purely compensation earners.",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "fc-tax-063",
+    "subjectCode": "TAX",
+    "question": "How are nonresident citizens, OCWs and Filipino seamen taxed?",
+    "answer": "Taxed only on income from Philippine sources (Sec. 23(C)). OCWs, and seamen serving on vessels engaged exclusively in international trade, are treated as nonresident citizens, so their foreign-earned compensation is exempt.",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "fc-tax-064",
+    "subjectCode": "TAX",
+    "question": "What is the tax base and rate of CGT on the sale of real property capital assets in the Philippines by individuals?",
+    "answer": "6% final tax on the gross selling price or fair market value (higher of BIR zonal value and assessor's FMV), whichever is HIGHER, regardless of actual gain or loss.",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "fc-tax-065",
+    "subjectCode": "TAX",
+    "question": "What income of a minimum wage earner is exempt from income tax?",
+    "answer": "The statutory minimum wage, plus holiday pay, overtime pay, night shift differential and hazard pay. 13th month pay and other benefits up to P90,000 and de minimis benefits are also excluded; only taxable non-wage income above these is taxed.",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "fc-tax-066",
+    "subjectCode": "TAX",
+    "question": "What special final tax rates apply to nonresident foreign corporations under NIRC Sec. 28(B)?",
+    "answer": "General: 25% of gross income. Charter of vessels by Philippine nationals: 4.5%. Leases of aircraft, machinery and other equipment: 7.5%. Interest on foreign loans: 20%. Dividends from domestic corporations: 25%, or 15% under the tax-sparing rule.",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "fc-tax-067",
+    "subjectCode": "TAX",
+    "question": "How is a resident foreign corporation (branch) taxed?",
+    "answer": "25% RCIT on Philippine taxable income (no 20% MSME rate), 2% MCIT when applicable, and 15% branch profit remittance tax on profits applied or earmarked for remittance to the head office. International carriers pay 2.5% on Gross Philippine Billings.",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "fc-tax-068",
+    "subjectCode": "TAX",
+    "question": "State the key rules of the MCIT.",
+    "answer": "2% of gross income, starting the 4th taxable year after commencement of business operations; payable if higher than RCIT; excess MCIT over RCIT is carried forward and credited against RCIT for the next 3 years; may be suspended for prolonged labor dispute, force majeure, or legitimate business reverses.",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "fc-tax-069",
+    "subjectCode": "TAX",
+    "question": "How are capital gains of domestic corporations taxed?",
+    "answer": "Land and buildings held as capital assets: 6% final tax on the higher of gross selling price or FMV. Unlisted shares (domestic, and foreign under CMEPA): 15% final tax on net capital gain. Listed shares sold through the exchange: 0.1% stock transaction tax.",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "fc-tax-070",
+    "subjectCode": "TAX",
+    "question": "What are the limits on deductible entertainment, amusement and recreation (EAR) expenses?",
+    "answer": "0.5% of net sales for sellers of goods; 1% of net revenue for sellers of services; for those selling both, apportioned. Expenses must be substantiated and directly connected to the business (RR 10-2002).",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "fc-tax-071",
+    "subjectCode": "TAX",
+    "question": "What are the limits on deductible charitable contributions?",
+    "answer": "Limited deduction: up to 10% of taxable income (before the contribution) for individuals, and 5% for corporations. Fully deductible: donations to the government for priority activities, accredited NGOs, and entities under special laws or treaties.",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "fc-tax-072",
+    "subjectCode": "TAX",
+    "question": "What are the NOLCO rules for corporations?",
+    "answer": "Net operating loss may be carried over as a deduction for the next 3 consecutive years (5 years for losses incurred in 2020 and 2021 under Bayanihan II). The 3-year period keeps running even in years MCIT is paid; NOLCO is not allowed for losses incurred while exempt from income tax, or after a substantial change in ownership (less than 75% retained).",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "fc-tax-073",
+    "subjectCode": "TAX",
+    "question": "How are proprietary educational institutions and non-profit hospitals taxed?",
+    "answer": "10% on taxable income, provided gross income from unrelated trade, business or activity does not exceed 50% of total gross income; otherwise, the regular corporate rate (25% or 20%) applies to the entire taxable income.",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "fc-tax-074",
+    "subjectCode": "TAX",
+    "question": "What is the interest arbitrage rule under CREATE?",
+    "answer": "The allowable interest expense deduction is reduced by 20% of the interest income subjected to final tax (formerly 33% before CREATE). It prevents tax arbitrage between deductible interest and low-taxed interest income.",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "fc-tax-075",
+    "subjectCode": "TAX",
+    "question": "When does a co-ownership become an unregistered partnership taxable as a corporation?",
+    "answer": "When the co-owners invest the common property or its income in a common fund and engage in a series of profit-seeking transactions (Ona v. CIR; Evangelista v. Collector). A mere sharing of rentals, or an isolated purchase and sale (Obillos v. CIR), is not a partnership.",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "fc-tax-076",
+    "subjectCode": "TAX",
+    "question": "What is a GPP, and how is its OSD applied?",
+    "answer": "A partnership formed solely to practice a common profession, with no income from trade or business. It computes net income like a corporation but is exempt as an entity. The OSD is 40% of its gross income and may be claimed only once: by the GPP or by the partners, not both.",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "fc-tax-077",
+    "subjectCode": "TAX",
+    "question": "How is a partner's share in a taxable business partnership taxed (NIRC Sec. 73(D))?",
+    "answer": "The partnership pays corporate income tax (25% or 20%). The after-tax share of an individual partner is subject to 10% final tax and is deemed constructively received in the same year, whether or not actually distributed.",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "fc-tax-078",
+    "subjectCode": "TAX",
+    "question": "Which joint ventures are NOT treated as corporations for income tax purposes?",
+    "answer": "Joint ventures or consortia formed to undertake construction projects, or to engage in petroleum, coal, geothermal and other energy operations under a service contract with the Government (Sec. 22(B); RR 10-2012). Other JVs are taxed as corporations.",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "fc-tax-079",
+    "subjectCode": "TAX",
+    "question": "How is the taxable income of an estate or irrevocable trust computed (NIRC Secs. 60-61)?",
+    "answer": "Like an individual at graduated rates. The estate or trust deducts income distributed or distributable currently to heirs or beneficiaries (taxed to them instead). Income accumulated for future distribution is taxed to the estate or trust.",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "fc-tax-080",
+    "subjectCode": "TAX",
+    "question": "When is trust income taxed to the grantor (NIRC Secs. 63-64)?",
+    "answer": "When the grantor has the power to revest the corpus in himself (revocable trust), or when the income may be held or accumulated for, distributed to, or used to pay life insurance premiums on the grantor, at the discretion of the grantor or a non-adverse party.",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "fc-tax-081",
+    "subjectCode": "TAX",
+    "question": "Which trust is exempt from income tax under NIRC Sec. 60(B)?",
+    "answer": "An employees' trust forming part of an employer's pension, stock bonus or profit-sharing plan for the exclusive benefit of some or all of its employees, where contributions are used to distribute corpus and income to employees under the plan.",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "fc-tax-082",
+    "subjectCode": "TAX",
+    "question": "How does an heir treat estate income distributions versus inheritance received?",
+    "answer": "Estate income distributed to the heir is included in the heir's taxable income (and deducted by the estate). The inheritance itself (corpus) is excluded from gross income under Sec. 32(B)(3), being subject to estate tax instead.",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "fc-tax-083",
+    "subjectCode": "TAX",
+    "question": "Who files the income tax return of an estate or trust?",
+    "answer": "The fiduciary (executor, administrator, trustee or other person acting in a fiduciary capacity) files the return on behalf of the estate or trust (Sec. 65), using BIR Form 1701, and is subject to the rules applicable to individuals.",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "fc-tax-084",
+    "subjectCode": "TAX",
+    "question": "How are multiple trusts created by the same grantor for the same beneficiary taxed?",
+    "answer": "Their taxable incomes are consolidated and the tax is computed on the combined income at the graduated rates, then apportioned among the trusts in proportion to their incomes. This prevents splitting income to exploit lower brackets.",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "fc-tax-085",
+    "subjectCode": "TAX",
+    "question": "What are the fringe benefit tax rates and gross-up factors?",
+    "answer": "Citizens, resident aliens and NRA-ETB: 35% of grossed-up value (monetary value / 65%). NRA-NETB: 25% (monetary value / 75%). FBT applies only to managerial and supervisory employees and is a final tax paid by the employer.",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "fc-tax-086",
+    "subjectCode": "TAX",
+    "question": "How is housing furnished to managerial or supervisory employees valued for FBT (RR 3-98)?",
+    "answer": "Employer leases the property: 50% of monthly rental. Employer owns it: 50% of the monthly value (5% of the higher of zonal or assessor's FMV, divided by 12). Property purchased and transferred to the employee: acquisition cost or zonal/FMV, whichever is higher. Housing inside or adjacent (within 50 meters) to business premises: exempt.",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "fc-tax-087",
+    "subjectCode": "TAX",
+    "question": "How is a motor vehicle fringe benefit valued under RR 3-98?",
+    "answer": "Purchased in the employee's name: acquisition cost. Cash given to buy it: cash received. Purchased on installment in the employee's name: acquisition cost (excluding interest) / 5 years. Employer shoulders part: amount shouldered. Employer-owned fleet for business and employees: acquisition cost / 5 years x 50%.",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "fc-tax-088",
+    "subjectCode": "TAX",
+    "question": "Which fringe benefits are NOT subject to FBT?",
+    "answer": "Benefits to rank-and-file employees (taxed as compensation); de minimis benefits; contributions to retirement, insurance and hospitalization plans; benefits required by the nature of or necessary to the business, or for the employer's convenience; and benefits exempt under special laws.",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "fc-tax-089",
+    "subjectCode": "TAX",
+    "question": "What are the requirements for substituted filing by employees?",
+    "answer": "Purely compensation income from only one employer in the Philippines for the year, with the tax correctly withheld (tax due = tax withheld). The employer's BIR Form 2316 and Form 1604-C then serve in lieu of the employee's BIR Form 1700.",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "fc-tax-090",
+    "subjectCode": "TAX",
+    "question": "What are the final tax rates on passive income of resident citizens?",
+    "answer": "Bank deposit interest (including FCDU under CMEPA): 20%. Royalties: 20%, but 10% on books, literary works and musical compositions. Prizes over P10,000 and winnings: 20%. Cash or property dividends from domestic corporations: 10%.",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "fc-tax-091",
+    "subjectCode": "TAX",
+    "question": "What final taxes are withheld on payments to nonresident foreign corporations?",
+    "answer": "Generally 25% of gross Philippine-source income. Interest on foreign loans: 20%. Dividends from domestic corporations: 15% under tax sparing (or 25%). Vessel charters: 4.5%. Leases of aircraft and machinery: 7.5%. Treaty rates may be lower.",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "fc-tax-092",
+    "subjectCode": "TAX",
+    "question": "Identify BIR Forms 2316, 2307 and 2306.",
+    "answer": "2316: certificate of compensation payment and tax withheld (from employer to employee). 2307: certificate of creditable tax withheld at source (EWT). 2306: certificate of final tax withheld at source.",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "fc-tax-093",
+    "subjectCode": "TAX",
+    "question": "How does the year-end adjustment of withholding on compensation work?",
+    "answer": "The employer computes the employee's annual tax due on total taxable compensation. In December, it withholds the difference if tax due exceeds withholding, or refunds any excess withheld to the employee by January 25 of the following year.",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "fc-tax-094",
+    "subjectCode": "TAX",
+    "question": "What is the nature and liability of withheld taxes?",
+    "answer": "Withheld taxes are held in trust for the Government (Sec. 58(D)). The withholding agent who fails to withhold or remit is personally liable for the tax plus penalties (Sec. 251) and may be criminally liable. Such cases are generally not subject to compromise.",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "fc-tax-095",
+    "subjectCode": "TAX",
+    "question": "What items are included in the gross estate under NIRC Sec. 85?",
+    "answer": "The decedent's interest at death; transfers in contemplation of death or with retained possession/income; revocable transfers; property passing under a general power of appointment; life insurance payable to the estate or to a revocable beneficiary; prior interests; and excess FMV over inadequate consideration.",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "fc-tax-096",
+    "subjectCode": "TAX",
+    "question": "Which transmissions are exempt from estate tax under NIRC Sec. 87?",
+    "answer": "(1) Merger of usufruct in the owner of the naked title; (2) transmission by the fiduciary heir or legatee to the fideicommissary; (3) transmission from the first heir to the second heir as the decedent desired; (4) bequests to social welfare, cultural and charitable institutions using no more than 30% for administration.",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "fc-tax-097",
+    "subjectCode": "TAX",
+    "question": "What deductions from the gross estate are allowed to citizens and residents after TRAIN?",
+    "answer": "ELIT (losses, claims, unpaid mortgages, taxes), vanishing deduction, transfers for public use, family home (up to P10M), P5M standard deduction, RA 4917 death benefits included in the gross estate, and the surviving spouse's share. Funeral, judicial and medical expenses are no longer deductible.",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "fc-tax-098",
+    "subjectCode": "TAX",
+    "question": "How is the estate of a nonresident alien decedent taxed?",
+    "answer": "Only Philippine-situs property is included. Deductions: ELIT in proportion of PH gross estate to entire gross estate (if disclosed), vanishing deduction, transfers for public use, surviving spouse's share, and a P500,000 standard deduction. No family home deduction. Intangibles may be exempt under reciprocity.",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "fc-tax-099",
+    "subjectCode": "TAX",
+    "question": "State the reciprocity rule on intangibles of nonresident aliens (NIRC Sec. 104).",
+    "answer": "No estate or donor's tax on intangibles if the decedent or donor's country of residence (a) imposes no transfer tax on intangibles of nonresident Filipinos, or (b) grants a similar exemption to them.",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "fc-tax-100",
+    "subjectCode": "TAX",
+    "question": "How is the foreign estate or donor's tax credit limited?",
+    "answer": "Per country: Philippine tax x (net estate or net gifts in that country / entire net estate or net gifts). Overall: Philippine tax x (total foreign net estate or gifts / entire). The credit is the lower of the foreign tax paid and the limit. It is available only to citizens and residents.",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "fc-tax-101",
+    "subjectCode": "TAX",
+    "question": "What extensions are available for filing and paying the estate tax?",
+    "answer": "Filing: up to 30 days in meritorious cases (Sec. 90(C)). Payment for undue hardship: up to 5 years if settled judicially, 2 years if extrajudicially (Sec. 91(B)). Installment within 2 years without civil penalty and interest where cash is insufficient (Sec. 91(C)).",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "fc-tax-102",
+    "subjectCode": "TAX",
+    "question": "Which gifts are exempt from donor's tax under NIRC Sec. 101(A)?",
+    "answer": "Gifts to the National Government or its non-profit entities, or to any political subdivision; and gifts to accredited non-stock, non-profit educational, charitable, religious, cultural or social welfare institutions or NGOs, using no more than 30% for administration. Campaign contributions reported to COMELEC are also exempt.",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "fc-tax-103",
+    "subjectCode": "TAX",
+    "question": "When is a renunciation subject to donor's tax under RR 12-2018?",
+    "answer": "Taxable: the surviving spouse's renunciation of her share in the conjugal or community property, and an heir's renunciation made in favor of identified heirs to the exclusion of others. Not taxable: an heir's general renunciation of a share in the hereditary estate.",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "fc-tax-104",
+    "subjectCode": "TAX",
+    "question": "How are gifts of community property and encumbered property treated for donor's tax?",
+    "answer": "Community or conjugal property donated by both spouses: each is a donor of one-half (each with a P250,000 exemption); if only the husband signs, he is the sole donor. An encumbrance assumed by the donee is deducted from the value of the gift.",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
   }
 ]
