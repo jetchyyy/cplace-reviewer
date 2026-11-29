@@ -61,7 +61,7 @@
     "explanation": "Under the TRAIN Law (RA 10963):\n1. Family Home: the deduction is the decedent's interest in the family home, capped at P10,000,000. Since the home is conjugal property, only the decedent's one-half share counts: P12,000,000 x 1/2 = P6,000,000, which is below the P10,000,000 cap. Allowable deduction: P6,000,000.\n2. Standard Deduction for a citizen or resident decedent: P5,000,000.\n\nThe P10,000,000 figure is only the ceiling, not the amount this estate may deduct.",
     "difficulty": "medium",
     "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
-    "reference": "NIRC Sec. 86(A)(4) & (7) as amended by RA 10963; RR 12-2018"
+    "reference": "NIRC Sec. 86(A)(1) & (7) as amended by RA 10963; RR 12-2018"
   },
   {
     "id": "tax-005",
@@ -941,7 +941,7 @@
     "explanation": "Vanishing deduction (property previously taxed) applies to property received by inheritance or gift within 5 years before death.\n\nStep 1 - Initial value: the LOWER of the value at prior transfer (P2,000,000) and at present death (P2,500,000) = P2,000,000\nStep 2 - Less proportionate share of ELIT deductions: none (the standard deduction is not included) = P0\nStep 3 - Rate: more than 2 years but not more than 3 years = 60%\n\nVanishing deduction = P2,000,000 x 60% = P1,200,000\n\nRate schedule: 100% (within 1 year), 80% (over 1 to 2), 60% (over 2 to 3), 40% (over 3 to 4), 20% (over 4 to 5).",
     "difficulty": "hard",
     "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
-    "reference": "NIRC Sec. 86(A)(2)"
+    "reference": "NIRC Sec. 86(A)(5) as amended by RA 10963"
   },
   {
     "id": "tax-060",
@@ -2514,7 +2514,7 @@
   {
     "id": "tax-158",
     "category": "problem",
-    "question": "A domestic corporation received a final assessment for basic deficiency income tax of P800,000, plus surcharge and interest of P300,000. It has been suffering a surplus deficit that impaired its paid-up capital by more than 50%, and it applies for a compromise on the ground of financial incapacity. What is the minimum compromise amount that the BIR may accept on this ground?",
+    "question": "A domestic corporation received a final assessment for basic deficiency income tax of P800,000, plus surcharge and interest of P300,000. It has a negative net worth, and it applies for a compromise on the ground of financial incapacity. What is the minimum compromise amount that the BIR may accept on this ground?",
     "options": [
       "P320,000",
       "P110,000",
@@ -2522,7 +2522,7 @@
       "P440,000"
     ],
     "answer": 2,
-    "explanation": "Under Sec. 204(A) and RR 30-2002 (as amended by RR 9-2013), the minimum compromise rate is 10% of the BASIC ASSESSED TAX for financial incapacity, and 40% of the basic assessed tax for other cases (e.g., doubtful validity).\n\nMinimum compromise = 10% x P800,000 = P80,000\n\nThe rate applies to the basic tax only, not to surcharges and interest. Offers below the minimum rates, or cases where the basic tax involved exceeds P1,000,000, require approval of the Evaluation Board.",
+    "explanation": "Under Sec. 204(A) and RR 30-2002 (as amended by RR 9-2013), the minimum compromise rate for financial incapacity is 10% of the BASIC ASSESSED TAX for a corporation with zero or negative net worth (or one that has ceased operations), and 40% for a corporation whose surplus deficit has impaired its capital by at least 50%. Doubtful-validity compromises also use 40%.\n\nMinimum compromise = 10% x P800,000 = P80,000\n\nThe rate applies to the basic tax only, not to surcharges and interest. Offers below the minimum rates, or cases where the basic tax involved exceeds P1,000,000, require approval of the Evaluation Board.",
     "difficulty": "medium",
     "topic": "Tax Remedies, Assessment & Judicial Appeals",
     "reference": "NIRC Sec. 204(A); RR 30-2002 as amended by RR 9-2013"
@@ -2570,7 +2570,7 @@
       "P411,000"
     ],
     "answer": 2,
-    "explanation": "The 25% surcharge applies to the amount NOT paid on time (Sec. 248(A)(2)), and 12% annual interest runs on the unpaid amount of tax from the due date until full payment (Sec. 249).\n\nUnpaid balance (P500,000 - P200,000) P300,000\nSurcharge (25% x P300,000) P75,000\nInterest (12% x P300,000 x 8/12) P24,000\nTotal second payment P399,000\n\nP449,000 imposes the surcharge on the full tax; P415,000 computes interest on the full tax; P411,000 charges a full year of interest.",
+    "explanation": "The 25% surcharge applies to the amount NOT paid on time (Sec. 248(A)(3)), and 12% annual interest runs on the unpaid amount of tax from the due date until full payment (Sec. 249).\n\nUnpaid balance (P500,000 - P200,000) P300,000\nSurcharge (25% x P300,000) P75,000\nInterest (12% x P300,000 x 8/12) P24,000\nTotal second payment P399,000\n\nP449,000 imposes the surcharge on the full tax; P415,000 computes interest on the full tax; P411,000 charges a full year of interest.",
     "difficulty": "medium",
     "topic": "Tax Remedies, Assessment & Judicial Appeals",
     "reference": "NIRC Secs. 248(A) and 249 as amended by RA 10963 and RA 11976"
@@ -2954,10 +2954,10 @@
       "Retirement pay of a 55-year-old employee with 8 years of service, under a BIR-approved reasonable private benefit plan"
     ],
     "answer": 2,
-    "explanation": "Under Sec. 32(B)(6)(a), retirement benefits received under RA 7641 or a reasonable private benefit plan are excluded if: the plan is approved by the BIR; the retiring official or employee has been in the service of the SAME employer for at least 10 years; he is not less than 50 years of age at retirement; and the benefit is availed of only once. Separation pay is excluded only if the separation is due to death, sickness, other physical disability, or any cause BEYOND the employee's control (Sec. 32(B)(6)(b)) - not voluntary resignation.",
+    "explanation": "Under Sec. 32(B)(6)(a), there are two tracks. (1) Under a BIR-approved reasonable private benefit plan (RA 4917), the retiring employee must have served the SAME employer for at least 10 years, be at least 50 years old at retirement, and avail of the exclusion only once. (2) Under RA 7641 (when there is no retirement plan), the employee must be 60 to 65 years old with at least 5 years of service, availed of only once. Separation pay is excluded only if the separation is due to death, sickness, other physical disability, or any cause BEYOND the employee's control (Sec. 32(B)(6)(b)) - not voluntary resignation.",
     "difficulty": "medium",
     "topic": "Individual Income Taxation (Compensation, Business & Passive)",
-    "reference": "NIRC Sec. 32(B)(6)(a) and (b); RA 7641"
+    "reference": "NIRC Sec. 32(B)(6)(a) and (b); RA 4917; RA 7641"
   },
   {
     "id": "tax-186",
@@ -2986,7 +2986,7 @@
       "It is taxable only on the portion remitted to his family in the Philippines"
     ],
     "answer": 0,
-    "explanation": "Under Sec. 23(C), a nonresident citizen is taxable only on income derived from sources within the Philippines. Sec. 22(E)(4) and Sec. 23(C) treat an overseas contract worker as a nonresident citizen, and expressly include a Filipino seaman who is a citizen of the Philippines and receives compensation for services rendered abroad as a member of the complement of a vessel engaged exclusively in international trade. His foreign-sourced compensation is therefore not subject to Philippine income tax; income from Philippine sources (e.g., rentals of a house in Manila) remains taxable.",
+    "explanation": "Under Sec. 23(C), a nonresident citizen is taxable only on income derived from sources within the Philippines. Sec. 23(C) (in relation to Sec. 22(E)(3)) treat an overseas contract worker as a nonresident citizen, and expressly include a Filipino seaman who is a citizen of the Philippines and receives compensation for services rendered abroad as a member of the complement of a vessel engaged exclusively in international trade. His foreign-sourced compensation is therefore not subject to Philippine income tax; income from Philippine sources (e.g., rentals of a house in Manila) remains taxable.",
     "difficulty": "hard",
     "topic": "Individual Income Taxation (Compensation, Business & Passive)",
     "reference": "NIRC Secs. 22(E), 23(C)"
@@ -3034,10 +3034,10 @@
       "P225,000"
     ],
     "answer": 2,
-    "explanation": "Special rates for nonresident foreign corporations under Sec. 28(B)(5):\n- Rentals, charter and other fees from leases of VESSELS chartered by Philippine nationals (approved by MARINA): 4.5% of gross rentals\n- Rentals from leases of AIRCRAFT, MACHINERY and OTHER EQUIPMENT (approved by the BOI): 7.5% of gross rentals\n\nVessel charter: P2,000,000 x 4.5% = P90,000\nMachinery rental: P1,000,000 x 7.5% = P75,000\nTotal final tax = P165,000\n\nThe general 25% rate on gross income applies only to income not covered by a special rate.",
+    "explanation": "Special rates for nonresident foreign corporations under Sec. 28(B)(3) and (4):\n- Rentals, charter and other fees from leases of VESSELS chartered by Philippine nationals (approved by MARINA): 4.5% of gross rentals\n- Rentals from leases of AIRCRAFT, MACHINERY and OTHER EQUIPMENT: 7.5% of gross rentals\n\nVessel charter: P2,000,000 x 4.5% = P90,000\nMachinery rental: P1,000,000 x 7.5% = P75,000\nTotal final tax = P165,000\n\nThe general 25% rate on gross income applies only to income not covered by a special rate.",
     "difficulty": "medium",
     "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
-    "reference": "NIRC Sec. 28(B)(1) and (5)(b)-(c) as amended by RA 11534"
+    "reference": "NIRC Sec. 28(B)(1), (3) and (4) as amended by RA 11534"
   },
   {
     "id": "tax-191",
@@ -3090,7 +3090,7 @@
   {
     "id": "tax-194",
     "category": "theory",
-    "question": "Bagong Simula Corp. registered with the BIR in March 2022 but commenced its business operations only in June 2023. Beginning what taxable year will it first be subject to the minimum corporate income tax (MCIT), if MCIT exceeds its RCIT?",
+    "question": "Bagong Simula Corp. registered with the SEC in March 2022, and registered with the BIR and commenced its business operations in June 2023. Beginning what taxable year will it first be subject to the minimum corporate income tax (MCIT), if MCIT exceeds its RCIT?",
     "options": [
       "Taxable year 2026",
       "Taxable year 2027",
@@ -3098,7 +3098,7 @@
       "Taxable year 2028"
     ],
     "answer": 1,
-    "explanation": "Under Sec. 27(E)(1), the MCIT of 2% of gross income is imposed on a corporation beginning on the FOURTH taxable year immediately following the year in which it COMMENCED ITS BUSINESS OPERATIONS (not the year of BIR or SEC registration).\n\nYear of commencement: 2023\nFirst taxable year following: 2024; second: 2025; third: 2026; fourth: 2027\n\nTherefore, MCIT first applies for taxable year 2027. Taxable year 2026 wrongly counts from the 2022 registration.",
+    "explanation": "Under Sec. 27(E)(1), the MCIT of 2% of gross income is imposed on a corporation beginning on the FOURTH taxable year immediately following the year in which it COMMENCED ITS BUSINESS OPERATIONS. Under RR 9-98, the year of commencement is the year the corporation registered with the BIR, not the year of SEC registration.\n\nYear of commencement: 2023\nFirst taxable year following: 2024; second: 2025; third: 2026; fourth: 2027\n\nTherefore, MCIT first applies for taxable year 2027. Taxable year 2026 wrongly counts from the 2022 SEC registration.",
     "difficulty": "hard",
     "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
     "reference": "NIRC Sec. 27(E)(1); RR 9-98"
@@ -3330,7 +3330,7 @@
   {
     "id": "tax-209",
     "category": "theory",
-    "question": "Under Sec. 63 of the NIRC, the income of a trust is included in computing the taxable income of the GRANTOR where the trust income:",
+    "question": "Under Sec. 64 of the NIRC, the income of a trust is included in computing the taxable income of the GRANTOR where the trust income:",
     "options": [
       "Is distributed currently to the grantor's adult son as the named beneficiary",
       "Is accumulated under an irrevocable trust for the grantor's grandchildren",
@@ -3338,10 +3338,10 @@
       "Is managed by a bank acting as trustee for a fee"
     ],
     "answer": 2,
-    "explanation": "Sec. 63 taxes the grantor on trust income that, in the discretion of the grantor or of any person not having a substantial adverse interest, is or may be: (1) held or accumulated for future distribution to the grantor; (2) distributed to the grantor; or (3) applied to the payment of premiums upon policies of insurance on the life of the grantor (except policies payable to charitable beneficiaries). Sec. 63 also covers trusts where the grantor has the power to revest the corpus in himself. Income for other beneficiaries under an irrevocable trust is taxed to the trust or the beneficiary.",
+    "explanation": "Sec. 64 taxes the grantor on trust income that, in the discretion of the grantor or of any person not having a substantial adverse interest, is or may be: (1) held or accumulated for future distribution to the grantor; (2) distributed to the grantor; or (3) applied to the payment of premiums upon policies of insurance on the life of the grantor (except policies payable to charitable beneficiaries). Sec. 63 also covers trusts where the grantor has the power to revest the corpus in himself. Income for other beneficiaries under an irrevocable trust is taxed to the trust or the beneficiary.",
     "difficulty": "hard",
     "topic": "Partnerships, Estates & Trusts Taxation",
-    "reference": "NIRC Sec. 63"
+    "reference": "NIRC Secs. 63 and 64"
   },
   {
     "id": "tax-210",
@@ -3594,10 +3594,10 @@
       "P1,380,000"
     ],
     "answer": 2,
-    "explanation": "The family home deduction is the fair market value of the decedent's interest in the family home, but NOT EXCEEDING P10,000,000 (Sec. 86(A)(4) as amended by TRAIN). Since the home is Nena's exclusive property, her full interest is P12,000,000, capped at P10,000,000.\n\nGross estate P30,000,000\nLess: claims against the estate (P2,000,000)\nLess: family home (capped) (P10,000,000)\nLess: standard deduction (P5,000,000)\nNet taxable estate P13,000,000\n\nEstate tax = P13,000,000 x 6% = P780,000\n\nP660,000 ignores the cap; P1,020,000 wrongly halves an exclusive family home.",
+    "explanation": "The family home deduction is the fair market value of the decedent's interest in the family home, but NOT EXCEEDING P10,000,000 (Sec. 86(A)(7) as amended by TRAIN). Since the home is Nena's exclusive property, her full interest is P12,000,000, capped at P10,000,000.\n\nGross estate P30,000,000\nLess: claims against the estate (P2,000,000)\nLess: family home (capped) (P10,000,000)\nLess: standard deduction (P5,000,000)\nNet taxable estate P13,000,000\n\nEstate tax = P13,000,000 x 6% = P780,000\n\nP660,000 ignores the cap; P1,020,000 wrongly halves an exclusive family home.",
     "difficulty": "medium",
     "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
-    "reference": "NIRC Sec. 86(A)(4) and (5) as amended by RA 10963; RR 12-2018"
+    "reference": "NIRC Sec. 86(A)(1) and (7) as amended by RA 10963; RR 12-2018"
   },
   {
     "id": "tax-226",
@@ -3658,10 +3658,10 @@
       "P900,000"
     ],
     "answer": 1,
-    "explanation": "Vanishing deduction (property previously taxed) under Sec. 86(A)(2):\n\nStep 1 - Initial value: LOWER of value in the prior estate (P2,500,000) and value at present death (P2,000,000) = P2,000,000\nStep 2 - Less proportionate share of deductions for losses, indebtedness, taxes and claims (ELIT) and transfers for public use:\n  P1,000,000 x (P2,000,000 / P10,000,000) = (P200,000)\nStep 3 - Net value = P1,800,000\nStep 4 - Rate for more than 3 but not more than 4 years = 40%\n\nVanishing deduction = P1,800,000 x 40% = P720,000\n\nP800,000 omits the ELIT reduction; P1,080,000 uses the 60% rate for 2-3 years.",
+    "explanation": "Vanishing deduction (property previously taxed) under Sec. 86(A)(5):\n\nStep 1 - Initial value: LOWER of value in the prior estate (P2,500,000) and value at present death (P2,000,000) = P2,000,000\nStep 2 - Less proportionate share of deductions for losses, indebtedness, taxes and claims (ELIT) and transfers for public use:\n  P1,000,000 x (P2,000,000 / P10,000,000) = (P200,000)\nStep 3 - Net value = P1,800,000\nStep 4 - Rate for more than 3 but not more than 4 years = 40%\n\nVanishing deduction = P1,800,000 x 40% = P720,000\n\nP800,000 omits the ELIT reduction; P1,080,000 uses the 60% rate for 2-3 years.",
     "difficulty": "hard",
     "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
-    "reference": "NIRC Sec. 86(A)(2) as amended by RA 10963"
+    "reference": "NIRC Sec. 86(A)(5) as amended by RA 10963"
   },
   {
     "id": "tax-230",
@@ -3674,10 +3674,10 @@
       "P168,000"
     ],
     "answer": 2,
-    "explanation": "Losses incurred during the settlement of the estate arising from fires, storms, shipwreck or other casualties, or from robbery, theft or embezzlement, are deductible when NOT COMPENSATED by insurance or otherwise, not claimed as an income tax deduction, and incurred not later than the last day for payment of the estate tax (Sec. 86(A)(1)).\n\nLoss = P2,000,000 - P1,200,000 insurance = P800,000\n\nGross estate P9,000,000\nLess: casualty loss (net of insurance) (P800,000)\nLess: standard deduction (P5,000,000)\nNet taxable estate P3,200,000\n\nEstate tax = P3,200,000 x 6% = P192,000",
+    "explanation": "Losses incurred during the settlement of the estate arising from fires, storms, shipwreck or other casualties, or from robbery, theft or embezzlement, are deductible when NOT COMPENSATED by insurance or otherwise, not claimed as an income tax deduction, and incurred not later than the last day for payment of the estate tax (Sec. 86(A)(4)).\n\nLoss = P2,000,000 - P1,200,000 insurance = P800,000\n\nGross estate P9,000,000\nLess: casualty loss (net of insurance) (P800,000)\nLess: standard deduction (P5,000,000)\nNet taxable estate P3,200,000\n\nEstate tax = P3,200,000 x 6% = P192,000",
     "difficulty": "medium",
     "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
-    "reference": "NIRC Sec. 86(A)(1) as amended by RA 10963; RR 12-2018"
+    "reference": "NIRC Sec. 86(A)(4) as amended by RA 10963; RR 12-2018"
   },
   {
     "id": "tax-231",
@@ -3693,7 +3693,7 @@
     "explanation": "Gross estate (P6,000,000 + P14,000,000) P20,000,000\nLess: ordinary deduction - conjugal claims (P2,000,000)\nLess: special deductions:\n  Family home (1/2 of conjugal P4,000,000) (P2,000,000)\n  Standard deduction (P5,000,000)\nLess: share of surviving spouse:\n  (Conjugal property P14,000,000 - conjugal obligations P2,000,000) x 1/2 (P6,000,000)\nNet taxable estate P5,000,000\n\nEstate tax = P5,000,000 x 6% = P300,000\n\nThe surviving spouse's share is one-half of the NET conjugal property (after conjugal obligations), and only the decedent's half of a conjugal family home is deductible.",
     "difficulty": "medium",
     "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
-    "reference": "NIRC Secs. 85 and 86(A)(4), (5) and (C) as amended by RA 10963"
+    "reference": "NIRC Secs. 85 and 86(A)(1), (2), (7) and (C) as amended by RA 10963"
   },
   {
     "id": "tax-232",
@@ -3706,7 +3706,7 @@
       "P420,000"
     ],
     "answer": 0,
-    "explanation": "Gross estate P7,000,000\nLess: claims against the estate (P500,000)\nLess: standard deduction (P5,000,000)\nNet taxable estate P1,500,000\n\nEstate tax = P1,500,000 x 6% = P90,000\n\nThe P5,000,000 standard deduction is allowed to the estate of a citizen or resident without need of substantiation (Sec. 86(A)(5)).",
+    "explanation": "Gross estate P7,000,000\nLess: claims against the estate (P500,000)\nLess: standard deduction (P5,000,000)\nNet taxable estate P1,500,000\n\nEstate tax = P1,500,000 x 6% = P90,000\n\nThe P5,000,000 standard deduction is allowed to the estate of a citizen or resident without need of substantiation (Sec. 86(A)(1)).",
     "difficulty": "easy",
     "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
     "reference": "NIRC Secs. 84 and 86(A) as amended by RA 10963"
@@ -3722,10 +3722,10 @@
       "P480,000"
     ],
     "answer": 2,
-    "explanation": "Under Sec. 86(A)(6), the amount received by the heirs from the decedent's employer as a consequence of the death of the decedent-employee in accordance with RA 4917 is deductible, PROVIDED that such amount is included in the gross estate.\n\nProperty P8,000,000\nAdd: death benefit under RA 4917 P1,000,000\nGross estate P9,000,000\nLess: amount received under RA 4917 (P1,000,000)\nLess: standard deduction (P5,000,000)\nNet taxable estate P3,000,000\n\nEstate tax = P3,000,000 x 6% = P180,000\n\nP240,000 includes the benefit without deducting it.",
+    "explanation": "Under Sec. 86(A)(8), the amount received by the heirs from the decedent's employer as a consequence of the death of the decedent-employee in accordance with RA 4917 is deductible, PROVIDED that such amount is included in the gross estate.\n\nProperty P8,000,000\nAdd: death benefit under RA 4917 P1,000,000\nGross estate P9,000,000\nLess: amount received under RA 4917 (P1,000,000)\nLess: standard deduction (P5,000,000)\nNet taxable estate P3,000,000\n\nEstate tax = P3,000,000 x 6% = P180,000\n\nP240,000 includes the benefit without deducting it.",
     "difficulty": "medium",
     "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
-    "reference": "NIRC Sec. 86(A)(6) as amended by RA 10963; RA 4917"
+    "reference": "NIRC Sec. 86(A)(8) as amended by RA 10963; RA 4917"
   },
   {
     "id": "tax-234",
@@ -3802,10 +3802,10 @@
       "The claim is deductible only if the creditor files a collection case against the estate"
     ],
     "answer": 2,
-    "explanation": "Under Sec. 86(A)(1)(c) and RR 12-2018, claims against the estate must be personal obligations of the decedent existing at the time of death, contracted in good faith and for adequate consideration. The debt instrument must have been duly notarized at the time the indebtedness was incurred, except for loans granted by financial institutions where notarization is not part of their business practice. If the loan was contracted within three years before death, the executor or administrator must submit a statement showing the disposition of the proceeds of the loan.",
+    "explanation": "Under Sec. 86(A)(2) and RR 12-2018, claims against the estate must be personal obligations of the decedent existing at the time of death, contracted in good faith and for adequate consideration. The debt instrument must have been duly notarized at the time the indebtedness was incurred, except for loans granted by financial institutions where notarization is not part of their business practice. If the loan was contracted within three years before death, the executor or administrator must submit a statement showing the disposition of the proceeds of the loan.",
     "difficulty": "medium",
     "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
-    "reference": "NIRC Sec. 86(A)(1) as amended by RA 10963; RR 12-2018"
+    "reference": "NIRC Sec. 86(A)(2) as amended by RA 10963; RR 12-2018"
   },
   {
     "id": "tax-239",
@@ -3933,7 +3933,7 @@
     "explanation": "Exempt gifts under Sec. 101(A): (1) gifts to or for the use of the National Government or any entity created by any of its agencies not conducted for profit, or to any POLITICAL SUBDIVISION of the Government (the city); and (2) gifts to accredited non-government organizations, non-stock non-profit educational, charitable, religious, cultural or social welfare corporations, institutions or foundations, provided not more than 30% of the gifts is used for administration purposes.\n\nTaxable gift: P600,000 to a friend\nDonor's tax = (P600,000 - P250,000) x 6% = P21,000\n\nP36,000 ignores the P250,000 exemption.",
     "difficulty": "medium",
     "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
-    "reference": "NIRC Secs. 99(A) and 101(A)(2)-(3) as amended by RA 10963"
+    "reference": "NIRC Secs. 99(A) and 101(A)(1)-(2) as amended by RA 10963"
   },
   {
     "id": "tax-247",
@@ -4122,7 +4122,7 @@
       "A donation of equipment to a privately owned hospital operated for profit"
     ],
     "answer": 1,
-    "explanation": "Gifts to or for the use of the National Government or any entity created by any of its agencies not conducted for profit, or to any political subdivision of the Government (such as a city), are exempt (Sec. 101(A)(2)). Gifts on account of marriage are no longer exempt after TRAIN, gifts to non-accredited foundations are taxable, and gifts to profit-oriented entities are taxable.",
+    "explanation": "Gifts to or for the use of the National Government or any entity created by any of its agencies not conducted for profit, or to any political subdivision of the Government (such as a city), are exempt (Sec. 101(A)(1)). Gifts on account of marriage are no longer exempt after TRAIN, gifts to non-accredited foundations are taxable, and gifts to profit-oriented entities are taxable.",
     "difficulty": "easy",
     "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
     "reference": "NIRC Sec. 101(A) as amended by RA 10963; RR 12-2018"
@@ -4130,7 +4130,7 @@
   {
     "id": "tax-259",
     "category": "theory",
-    "question": "Under Sec. 101(A)(3), gifts to an accredited non-government organization or non-stock, non-profit charitable institution are exempt from donor's tax provided that:",
+    "question": "Under Sec. 101(A)(2), gifts to an accredited non-government organization or non-stock, non-profit charitable institution are exempt from donor's tax provided that:",
     "options": [
       "Not more than 30% of the gifts is used by the donee for administration purposes",
       "Not more than 50% of the gifts is used by the donee for administration purposes",
@@ -4138,10 +4138,10 @@
       "The donor is a domestic corporation and not an individual"
     ],
     "answer": 0,
-    "explanation": "Sec. 101(A)(3) exempts gifts in favor of an educational and/or charitable, religious, cultural or social welfare corporation, institution, accredited non-government organization, trust or philanthropic organization or research institution or organization, PROVIDED that not more than 30% of said gifts shall be used by such donee for administration purposes. The donee must also be a non-stock, non-profit entity, none of whose income inures to the benefit of any individual, and must be duly accredited (e.g., by the PCNC).",
+    "explanation": "Sec. 101(A)(2) exempts gifts in favor of an educational and/or charitable, religious, cultural or social welfare corporation, institution, accredited non-government organization, trust or philanthropic organization or research institution or organization, PROVIDED that not more than 30% of said gifts shall be used by such donee for administration purposes. The donee must also be a non-stock, non-profit entity, none of whose income inures to the benefit of any individual, and must be duly accredited (e.g., by the PCNC).",
     "difficulty": "hard",
     "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
-    "reference": "NIRC Sec. 101(A)(3) as amended by RA 10963"
+    "reference": "NIRC Sec. 101(A)(2) as amended by RA 10963"
   },
   {
     "id": "tax-260",
