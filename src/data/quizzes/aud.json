@@ -2878,5 +2878,1125 @@
     "difficulty": "medium",
     "topic": "Other Assurance, Attestation, and Related Services",
     "reference": "PSSA 5000 (BOA Res. 44, s. 2025)"
+  },
+  {
+    "id": "aud-181",
+    "category": "theory",
+    "question": "Under the Philippine Framework for Assurance Engagements, an engagement in which a party OTHER than the practitioner measures or evaluates the underlying subject matter against the criteria, and the practitioner then expresses a conclusion on the resulting subject matter information, is called a(n):",
+    "options": [
+      "Attestation engagement",
+      "Direct engagement",
+      "Agreed-upon procedures engagement",
+      "Compilation engagement"
+    ],
+    "answer": 0,
+    "explanation": "The Framework classifies assurance engagements as attestation engagements or direct engagements. In an attestation engagement, a party other than the practitioner (usually management) measures or evaluates the underlying subject matter against the criteria, and the practitioner concludes on that subject matter information; an audit of financial statements is the most common example. In a direct engagement, the practitioner performs the measurement or evaluation. Agreed-upon procedures and compilations are related services, not assurance engagements.",
+    "difficulty": "easy",
+    "topic": "Fundamentals of Auditing and Assurance Services",
+    "reference": "Philippine Framework for Assurance Engagements"
+  },
+  {
+    "id": "aud-182",
+    "category": "theory",
+    "question": "Which statement correctly describes an agreed-upon procedures engagement performed under PSRS 4400 (Revised)?",
+    "options": [
+      "The practitioner expresses limited assurance in a negative form on the items to which the procedures were applied",
+      "The practitioner performs procedures agreed with the engaging party and reports the factual findings, without expressing an opinion or an assurance conclusion",
+      "The practitioner expresses reasonable assurance because the procedures were specifically designed by the practitioner",
+      "The practitioner may not perform the engagement unless the practitioner is independent of the entity"
+    ],
+    "answer": 1,
+    "explanation": "An agreed-upon procedures engagement is a related service, not an assurance engagement. The practitioner performs the procedures agreed with the engaging party and communicates the findings in a report of factual findings; users draw their own conclusions. No opinion or assurance conclusion is expressed. Under PSRS 4400 (Revised), independence is not required unless the terms of the engagement or law/regulation require it (the report states whether the practitioner is independent).",
+    "difficulty": "medium",
+    "topic": "Fundamentals of Auditing and Assurance Services",
+    "reference": "PSRS 4400 (Revised)"
+  },
+  {
+    "id": "aud-183",
+    "category": "theory",
+    "question": "In a compilation engagement under PSRS 4410 (Revised), the practitioner:",
+    "options": [
+      "Performs inquiry and analytical procedures to obtain limited assurance on the financial information",
+      "Expresses an opinion that the compiled financial information is fairly presented",
+      "Applies accounting and financial reporting expertise to assist management in preparing and presenting financial information, and obtains no assurance",
+      "Must confirm significant account balances with third parties before issuing the report"
+    ],
+    "answer": 2,
+    "explanation": "A compilation engagement is a related service. The practitioner applies accounting and financial reporting expertise to assist management in the preparation and presentation of financial information in accordance with an applicable framework. The practitioner is not required to verify the accuracy or completeness of the information provided and therefore does not express an audit opinion or a review conclusion; no assurance is obtained or provided.",
+    "difficulty": "easy",
+    "topic": "Fundamentals of Auditing and Assurance Services",
+    "reference": "PSRS 4410 (Revised)"
+  },
+  {
+    "id": "aud-184",
+    "category": "theory",
+    "question": "The Philippine Framework for Assurance Engagements states that suitable criteria exhibit certain characteristics. Which of the following is NOT one of them?",
+    "options": [
+      "Relevance",
+      "Neutrality",
+      "Understandability",
+      "Profitability"
+    ],
+    "answer": 3,
+    "explanation": "Suitable criteria exhibit relevance, completeness, reliability, neutrality, and understandability. Criteria that lack these characteristics cannot provide a reasonable basis for measuring or evaluating the underlying subject matter. Profitability is a characteristic of an entity's performance, not of criteria.",
+    "difficulty": "medium",
+    "topic": "Fundamentals of Auditing and Assurance Services",
+    "reference": "Philippine Framework for Assurance Engagements"
+  },
+  {
+    "id": "aud-185",
+    "category": "theory",
+    "question": "Regarding the three-party relationship in an assurance engagement, which statement is CORRECT?",
+    "options": [
+      "The responsible party can be one of the intended users, but not the only one",
+      "The practitioner may also act as the responsible party, provided the practitioner discloses this fact",
+      "The intended users must always be specifically identified by name in the assurance report",
+      "The responsible party and the engaging party must always be different persons"
+    ],
+    "answer": 0,
+    "explanation": "All assurance engagements involve at least three separate parties: the practitioner, the responsible party, and the intended users. The Framework states that the responsible party can be one of the intended users, but not the only one. The practitioner cannot be the responsible party. Intended users need not be identified by name when there is a wide range of users, and the responsible party may also be the engaging party.",
+    "difficulty": "medium",
+    "topic": "Fundamentals of Auditing and Assurance Services",
+    "reference": "Philippine Framework for Assurance Engagements"
+  },
+  {
+    "id": "aud-186",
+    "category": "theory",
+    "question": "Under PSA 200, the application of relevant training, knowledge, and experience, within the context provided by auditing, accounting, and ethical standards, in making informed decisions about the courses of action appropriate in the circumstances of the audit engagement is:",
+    "options": [
+      "Professional skepticism",
+      "Professional judgment",
+      "Due professional care",
+      "Reasonable assurance"
+    ],
+    "answer": 1,
+    "explanation": "PSA 200 defines professional judgment exactly this way. Professional skepticism, by contrast, is an attitude that includes a questioning mind and a critical assessment of audit evidence. Professional judgment is exercised throughout the audit, for example in deciding materiality, audit risk, and the nature, timing, and extent of procedures.",
+    "difficulty": "easy",
+    "topic": "Fundamentals of Auditing and Assurance Services",
+    "reference": "PSA 200"
+  },
+  {
+    "id": "aud-187",
+    "category": "theory",
+    "question": "An audit under the PSAs is conducted on the premise that management (and, where appropriate, those charged with governance) acknowledge and understand certain responsibilities. Which of the following is NOT part of that premise?",
+    "options": [
+      "Preparing the financial statements in accordance with the applicable financial reporting framework",
+      "Such internal control as management determines is necessary to enable preparation of financial statements free from material misstatement",
+      "Designing the audit procedures needed to detect material misstatements in the financial statements",
+      "Providing the auditor with access to all relevant information and unrestricted access to persons within the entity"
+    ],
+    "answer": 2,
+    "explanation": "Under PSA 200 and PSA 210, the premise is management's acknowledgment of responsibility for (a) preparing the financial statements in accordance with the applicable framework, including fair presentation where relevant; (b) such internal control as is necessary to enable preparation of financial statements free from material misstatement; and (c) providing the auditor with access to information, additional information requested, and unrestricted access to persons within the entity. Designing audit procedures is the auditor's responsibility.",
+    "difficulty": "medium",
+    "topic": "Fundamentals of Auditing and Assurance Services",
+    "reference": "PSA 200 / PSA 210"
+  },
+  {
+    "id": "aud-188",
+    "category": "theory",
+    "question": "Under PSA 200, a FAIR PRESENTATION framework is distinguished from a COMPLIANCE framework because a fair presentation framework:",
+    "options": [
+      "Requires only compliance with its specific requirements, with no possibility of additional disclosures or departures",
+      "Is used only for special purpose financial statements prepared for a specific user",
+      "Allows the auditor, rather than management, to decide which accounting policies the entity should adopt",
+      "Acknowledges that management may need to provide disclosures beyond those specifically required, and, in extremely rare circumstances, to depart from a requirement of the framework to achieve fair presentation"
+    ],
+    "answer": 3,
+    "explanation": "PSA 200 defines a fair presentation framework as one that requires compliance with its requirements and (i) explicitly or implicitly acknowledges that it may be necessary for management to provide disclosures beyond those specifically required, or (ii) explicitly acknowledges that it may be necessary to depart from a requirement in extremely rare circumstances. A compliance framework only requires compliance with its requirements, without those acknowledgments. PFRS is a fair presentation framework.",
+    "difficulty": "hard",
+    "topic": "Fundamentals of Auditing and Assurance Services",
+    "reference": "PSA 200"
+  },
+  {
+    "id": "aud-189",
+    "category": "theory",
+    "question": "Which statement about AUDIT RISK as defined in PSA 200 is CORRECT?",
+    "options": [
+      "It does not include the risk that the auditor might express an opinion that the financial statements are materially misstated when they are not",
+      "It is the sum of inherent risk, control risk, and detection risk",
+      "It includes the business risk that the entity will suffer losses or fail to achieve its objectives",
+      "It can be reduced to zero if the auditor examines 100% of the transactions"
+    ],
+    "answer": 0,
+    "explanation": "PSA 200 defines audit risk as the risk that the auditor expresses an inappropriate audit opinion when the financial statements are materially misstated. It is a function of the risks of material misstatement and detection risk (a product, not a sum). It does not include the risk of expressing an opinion that the financial statements are materially misstated when they are not, which is ordinarily insignificant, nor does it include the auditor's or entity's business risk. Because of inherent limitations, audit risk can never be reduced to zero.",
+    "difficulty": "hard",
+    "topic": "Fundamentals of Auditing and Assurance Services",
+    "reference": "PSA 200"
+  },
+  {
+    "id": "aud-190",
+    "category": "theory",
+    "question": "Under PSA 200, the auditor is NOT required to comply with a requirement of a PSA when:",
+    "options": [
+      "Complying with the requirement would increase audit cost beyond the agreed fee",
+      "The requirement is conditional and the condition does not exist in the circumstances of the audit",
+      "Management requests in writing that the requirement be omitted",
+      "The engagement partner believes that the requirement is unlikely to detect a misstatement"
+    ],
+    "answer": 1,
+    "explanation": "PSA 200 requires the auditor to comply with each requirement of a PSA unless, in the circumstances of the audit, (a) the entire PSA is not relevant, or (b) the requirement is not relevant because it is conditional and the condition does not exist (for example, a requirement on the work of internal auditors when there is no internal audit function). Cost, management requests, or personal belief are not grounds for not complying.",
+    "difficulty": "medium",
+    "topic": "Fundamentals of Auditing and Assurance Services",
+    "reference": "PSA 200"
+  },
+  {
+    "id": "aud-191",
+    "category": "theory",
+    "question": "In the Philippines, the power to examine and audit the accounts of government agencies and government-owned or controlled corporations with original charters is vested by the 1987 Constitution in the:",
+    "options": [
+      "Board of Accountancy",
+      "Securities and Exchange Commission",
+      "Commission on Audit",
+      "Bureau of Internal Revenue"
+    ],
+    "answer": 2,
+    "explanation": "Article IX-D of the 1987 Constitution grants the Commission on Audit (COA) the power, authority, and duty to examine, audit, and settle all accounts pertaining to the revenue, receipts, expenditures, and uses of funds and property of the Government and its agencies and instrumentalities, including GOCCs with original charters. Auditors employed by COA are government auditors.",
+    "difficulty": "easy",
+    "topic": "Fundamentals of Auditing and Assurance Services",
+    "reference": "1987 Philippine Constitution, Art. IX-D"
+  },
+  {
+    "id": "aud-192",
+    "category": "theory",
+    "question": "An audit to determine whether an entity has followed specific procedures, rules, or regulations set by a higher authority, such as loan covenants or a regulatory agency's requirements, is BEST described as a(n):",
+    "options": [
+      "Operational audit",
+      "Financial statement audit",
+      "Forensic investigation",
+      "Compliance audit"
+    ],
+    "answer": 3,
+    "explanation": "A compliance audit determines whether the auditee is following specific procedures, rules, laws, or regulations set by some higher authority; results are reported to that authority or to management. An operational audit evaluates efficiency and effectiveness, while a financial statement audit determines whether the financial statements are presented in accordance with the applicable framework.",
+    "difficulty": "easy",
+    "topic": "Fundamentals of Auditing and Assurance Services",
+    "reference": "Auditing Theory - Types of Audits"
+  },
+  {
+    "id": "aud-193",
+    "category": "theory",
+    "question": "Under PSA 200, if the auditor cannot obtain reasonable assurance and a qualified opinion in the auditor's report is insufficient in the circumstances for purposes of reporting to the intended users, the auditor shall:",
+    "options": [
+      "Disclaim an opinion or withdraw (resign) from the engagement, where withdrawal is possible under applicable law or regulation",
+      "Issue an adverse opinion, since the auditor cannot conclude that the statements are fairly presented",
+      "Issue an unmodified opinion with an Emphasis of Matter paragraph describing the limitation",
+      "Extend the reporting deadline until management can provide the missing evidence, without modifying the report"
+    ],
+    "answer": 0,
+    "explanation": "PSA 200 states that in all cases when reasonable assurance cannot be obtained and a qualified opinion is insufficient, the PSAs require the auditor to disclaim an opinion or to withdraw from the engagement where withdrawal is possible under applicable law or regulation. An adverse opinion is used for pervasive misstatements, not for inability to obtain evidence, and an Emphasis of Matter paragraph cannot substitute for a modified opinion.",
+    "difficulty": "medium",
+    "topic": "Fundamentals of Auditing and Assurance Services",
+    "reference": "PSA 200 / PSA 705 (Revised)"
+  },
+  {
+    "id": "aud-194",
+    "category": "theory",
+    "question": "In an audit of financial statements, which correctly pairs the UNDERLYING SUBJECT MATTER with the SUBJECT MATTER INFORMATION?",
+    "options": [
+      "Underlying subject matter: the financial statements; subject matter information: the auditor's report",
+      "Underlying subject matter: the entity's financial position, financial performance, and cash flows; subject matter information: the financial statements",
+      "Underlying subject matter: the PSAs; subject matter information: the audit working papers",
+      "Underlying subject matter: the applicable financial reporting framework; subject matter information: the management representation letter"
+    ],
+    "answer": 1,
+    "explanation": "The underlying subject matter is the phenomenon that is measured or evaluated by applying criteria, and the subject matter information is the outcome of that measurement or evaluation. In a financial statement audit, the underlying subject matter is the entity's financial position, performance, and cash flows; applying the financial reporting framework (the criteria) produces the financial statements (the subject matter information) on which the auditor expresses an opinion.",
+    "difficulty": "hard",
+    "topic": "Fundamentals of Auditing and Assurance Services",
+    "reference": "Philippine Framework for Assurance Engagements"
+  },
+  {
+    "id": "aud-195",
+    "category": "theory",
+    "question": "Which of the following engagements is an ASSURANCE engagement for which the practitioner is required to be independent?",
+    "options": [
+      "Compilation of financial statements under PSRS 4410 (Revised)",
+      "Agreed-upon procedures on accounts payable under PSRS 4400 (Revised), with no independence term in the engagement",
+      "Review of historical financial statements under PSRE 2400 (Revised)",
+      "Preparation of the entity's annual income tax return"
+    ],
+    "answer": 2,
+    "explanation": "A review of historical financial statements is a limited assurance engagement; the practitioner must comply with relevant ethical requirements, including independence. Compilations and agreed-upon procedures are related services that provide no assurance, and independence is not required for them unless the terms of engagement or law/regulation require it. Tax return preparation is a non-assurance service.",
+    "difficulty": "medium",
+    "topic": "Fundamentals of Auditing and Assurance Services",
+    "reference": "PSRE 2400 (Revised) / PSRS 4400 (Revised) / PSRS 4410 (Revised)"
+  },
+  {
+    "id": "aud-196",
+    "category": "theory",
+    "question": "Under the Code of Ethics for Professional Accountants in the Philippines, an audit team member may accept gifts and hospitality from an audit client only if:",
+    "options": [
+      "The gift is disclosed to the client's audit committee",
+      "The gift is received after the auditor's report has been dated",
+      "The value does not exceed one percent of the audit fee",
+      "The value is trivial and inconsequential"
+    ],
+    "answer": 3,
+    "explanation": "R420.3 of the Code provides that a firm, a network firm, or an audit team member shall not accept gifts and hospitality from an audit client unless the value is trivial and inconsequential. Disclosure or timing does not cure the self-interest and familiarity threats created by non-trivial gifts, and the Code sets no percentage-of-fee threshold.",
+    "difficulty": "easy",
+    "topic": "Governance, Professional Ethics, and Quality Management",
+    "reference": "Code of Ethics, Section 420 (R420.3)"
+  },
+  {
+    "id": "aud-197",
+    "category": "theory",
+    "question": "A key audit partner on the audit of a public interest entity (PIE) resigns from the firm to become the PIE's chief financial officer. Under the Code of Ethics, independence is compromised UNLESS, after the individual ceased to be a key audit partner:",
+    "options": [
+      "The PIE has issued audited financial statements covering a period of not less than twelve months and the individual was not a member of the audit team for the audit of those financial statements",
+      "The firm assigns a different engagement partner for the next audit engagement",
+      "Six months have elapsed, regardless of whether audited financial statements have been issued",
+      "The individual discloses the new position to the Board of Accountancy within 30 days"
+    ],
+    "answer": 0,
+    "explanation": "R524.6 provides that independence is compromised if a key audit partner joins a PIE audit client as a director or officer, or as an employee in a position to exert significant influence over the accounting records or financial statements, unless, subsequent to ceasing to be a key audit partner, the PIE has issued audited financial statements covering a period of not less than twelve months and the individual was not a member of the audit team with respect to the audit of those financial statements.",
+    "difficulty": "hard",
+    "topic": "Governance, Professional Ethics, and Quality Management",
+    "reference": "Code of Ethics, Section 524 (R524.6)"
+  },
+  {
+    "id": "aud-198",
+    "category": "theory",
+    "question": "Under PSQM 1, who evaluates the firm's system of quality management, and how often?",
+    "options": [
+      "The engagement quality reviewer of each engagement, at the end of every engagement",
+      "The individual(s) assigned ultimate responsibility and accountability for the system, as of a point in time, at least annually",
+      "An external peer reviewer appointed by the Board of Accountancy, every three years",
+      "The firm's monitoring team leader, only when a deficiency has been identified"
+    ],
+    "answer": 1,
+    "explanation": "PSQM 1 requires the individual(s) assigned ultimate responsibility and accountability for the system of quality management (usually the managing partner or CEO) to evaluate, on behalf of the firm, whether the system provides reasonable assurance that its objectives are being achieved. The evaluation is undertaken as of a point in time and performed at least annually.",
+    "difficulty": "medium",
+    "topic": "Governance, Professional Ethics, and Quality Management",
+    "reference": "PSQM 1 (Evaluating the System of Quality Management)"
+  },
+  {
+    "id": "aud-199",
+    "category": "theory",
+    "question": "PSQM 1 requires an engagement quality review (EQR) for certain engagements. Which of the following is NOT one of the required circumstances?",
+    "options": [
+      "Audits of financial statements of publicly traded (listed) entities",
+      "Audits or other engagements for which an EQR is required by law or regulation",
+      "All compilation engagements, regardless of the entity or the assessed quality risks",
+      "Audits or other engagements for which the firm determines that an EQR is an appropriate response to assessed quality risks"
+    ],
+    "answer": 2,
+    "explanation": "PSQM 1 requires the firm to establish policies requiring an EQR for (i) audits of financial statements of listed entities (replaced by 'publicly traded entities' in the narrow-scope amendments effective for periods beginning on or after December 15, 2026), (ii) audits or other engagements for which an EQR is required by law or regulation, and (iii) audits or other engagements for which the firm determines an EQR is an appropriate response to one or more quality risks. There is no blanket requirement for compilations.",
+    "difficulty": "medium",
+    "topic": "Governance, Professional Ethics, and Quality Management",
+    "reference": "PSQM 1 / PSQM 2"
+  },
+  {
+    "id": "aud-200",
+    "category": "theory",
+    "question": "Under PSA 220 (Revised), when the engagement partner assigns the design or performance of some procedures, tasks, or actions to other members of the engagement team, the engagement partner:",
+    "options": [
+      "Transfers responsibility for those procedures to the assigned team members",
+      "Must obtain the approval of the engagement quality reviewer before assigning any task",
+      "Is no longer required to review documentation relating to those procedures",
+      "Continues to take overall responsibility for managing and achieving quality on the engagement"
+    ],
+    "answer": 3,
+    "explanation": "PSA 220 (Revised) allows the engagement partner to assign procedures, tasks, or actions to other appropriately skilled members of the engagement team, but the engagement partner retains overall responsibility for managing and achieving quality and must be sufficiently and appropriately involved throughout the engagement, including direction, supervision, and review.",
+    "difficulty": "medium",
+    "topic": "Governance, Professional Ethics, and Quality Management",
+    "reference": "PSA 220 (Revised)"
+  },
+  {
+    "id": "aud-201",
+    "category": "theory",
+    "question": "Under RA 9298 (Philippine Accountancy Act of 2004), the Professional Regulatory Board of Accountancy is composed of:",
+    "options": [
+      "A chairman and six members",
+      "A chairman and four members",
+      "A chairman and two members",
+      "A chairman and eight members"
+    ],
+    "answer": 0,
+    "explanation": "Section 4 of RA 9298 creates the Professional Regulatory Board of Accountancy under the supervision of the Professional Regulation Commission, composed of a chairman and six (6) members, for a total of seven.",
+    "difficulty": "easy",
+    "topic": "Governance, Professional Ethics, and Quality Management",
+    "reference": "RA 9298, Section 4"
+  },
+  {
+    "id": "aud-202",
+    "category": "theory",
+    "question": "Under PSA 320, which benchmark is generally MOST appropriate for determining overall materiality for a not-for-profit entity?",
+    "options": [
+      "Profit before tax from continuing operations",
+      "Total expenses or total revenue",
+      "Market capitalization",
+      "Earnings per share"
+    ],
+    "answer": 1,
+    "explanation": "PSA 320 (application material) notes that profit before tax from continuing operations is often used for profit-oriented entities, while for a not-for-profit entity total revenue or total expenses may be appropriate, since profit is not the primary measure users focus on.",
+    "difficulty": "easy",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality",
+    "reference": "PSA 320"
+  },
+  {
+    "id": "aud-203",
+    "category": "problem",
+    "question": "Laguna Manufacturing Corp. reported profit before tax of P9,200,000 in 2024 and P10,400,000 in 2025. For 2026, profit before tax dropped to P1,200,000 because of a nonrecurring impairment loss of P8,600,000. The auditor decides that reported 2026 profit is not representative and computes overall materiality at 5% of 2026 profit before tax normalized by adding back the nonrecurring impairment loss. What is overall materiality?",
+    "options": [
+      "P60,000",
+      "P346,667",
+      "P490,000",
+      "P520,000"
+    ],
+    "answer": 2,
+    "explanation": "Normalized 2026 profit before tax = P1,200,000 + P8,600,000 = P9,800,000\nOverall materiality = P9,800,000 x 5% = P490,000\n\nPSA 320 allows normalized profit when current-period profit is exceptionally decreased or increased. P60,000 uses unadjusted 2026 profit; P346,667 is 5% of the simple three-year average of reported profits ((9,200,000 + 10,400,000 + 1,200,000) / 3); P520,000 uses 2025 profit.",
+    "difficulty": "hard",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality",
+    "reference": "PSA 320"
+  },
+  {
+    "id": "aud-204",
+    "category": "problem",
+    "question": "At planning, the auditor of Pampanga Retail Inc. set overall materiality at 1% of forecast revenue of P80,000,000 and performance materiality at 70% of overall materiality. Near year-end, actual revenue turned out to be only P64,000,000, and the auditor concludes that materiality must be revised under PSA 320 using the same percentages. What is the REVISED performance materiality?",
+    "options": [
+      "P560,000",
+      "P640,000",
+      "P512,000",
+      "P448,000"
+    ],
+    "answer": 3,
+    "explanation": "Revised overall materiality = P64,000,000 x 1% = P640,000\nRevised performance materiality = P640,000 x 70% = P448,000\n\nPSA 320 requires the auditor to revise materiality when aware of information during the audit that would have caused a different amount to be determined initially, such as actual results differing substantially from forecasts. P560,000 is the original performance materiality (P800,000 x 70%); P640,000 is revised overall materiality; P512,000 applies 80%.",
+    "difficulty": "hard",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality",
+    "reference": "PSA 320"
+  },
+  {
+    "id": "aud-205",
+    "category": "theory",
+    "question": "A CPA firm is invited to replace the incumbent auditor of a company. Before communicating with the predecessor auditor about the prospective client, the proposed auditor should ordinarily FIRST:",
+    "options": [
+      "Obtain the prospective client's permission, preferably in writing, to communicate with the predecessor auditor",
+      "Review the predecessor's working papers without informing the client",
+      "Accept the engagement and sign the engagement letter, then communicate with the predecessor",
+      "Report the change in auditors to the Board of Accountancy"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 320 of the Code of Ethics and PSA 300 (initial audit engagements), the proposed auditor communicates with the predecessor to learn of any reasons not to accept the engagement. Because the predecessor is bound by confidentiality, the proposed auditor usually needs the client's permission, preferably in writing, to initiate the discussion. If the client refuses permission, the proposed auditor considers this in deciding whether to accept.",
+    "difficulty": "medium",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality",
+    "reference": "Code of Ethics, Section 320 / PSA 300"
+  },
+  {
+    "id": "aud-206",
+    "category": "theory",
+    "question": "Under PSA 315 (Revised 2019), which of the following is NOT an inherent risk factor?",
+    "options": [
+      "Complexity",
+      "Effectiveness of the entity's control activities",
+      "Subjectivity",
+      "Susceptibility to misstatement due to management bias or fraud"
+    ],
+    "answer": 1,
+    "explanation": "PSA 315 (Revised 2019) identifies inherent risk factors as complexity, subjectivity, change, uncertainty, and susceptibility to misstatement due to management bias or other fraud risk factors insofar as they affect inherent risk. Inherent risk is assessed before considering controls, so the effectiveness of control activities relates to control risk, not inherent risk.",
+    "difficulty": "medium",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality",
+    "reference": "PSA 315 (Revised 2019)"
+  },
+  {
+    "id": "aud-207",
+    "category": "theory",
+    "question": "Under PSA 315 (Revised 2019), an assertion about a class of transactions, account balance, or disclosure is a RELEVANT ASSERTION when:",
+    "options": [
+      "Management has designed and implemented a control that addresses it",
+      "The auditor has decided to test the operating effectiveness of controls over it",
+      "It has an identified risk of material misstatement, determined before consideration of any related controls",
+      "It relates to an account balance that exceeds overall materiality"
+    ],
+    "answer": 2,
+    "explanation": "PSA 315 (Revised 2019) defines a relevant assertion as one that has an identified risk of material misstatement, meaning there is a reasonable possibility of a misstatement occurring that is material. The determination is based on inherent risk, i.e., before consideration of related controls. The size of a balance relative to materiality alone does not make an assertion relevant.",
+    "difficulty": "hard",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality",
+    "reference": "PSA 315 (Revised 2019)"
+  },
+  {
+    "id": "aud-208",
+    "category": "theory",
+    "question": "During the audit, the auditor cannot obtain sufficient appropriate evidence about receivables. To avoid a qualified opinion, management asks the auditor to change the engagement from an audit to a review of the financial statements. Under PSA 210, the auditor should:",
+    "options": [
+      "Agree to the change and issue a review report with no reference to the original audit engagement",
+      "Agree to the change only if management signs an updated representation letter",
+      "Agree to the change and issue a review report stating that the audit could not be completed because of the receivables limitation",
+      "Not agree to the change, since it lacks reasonable justification, and, if not permitted to continue under the original terms, withdraw where possible and consider any obligation to report the circumstances"
+    ],
+    "answer": 3,
+    "explanation": "PSA 210 provides that the auditor shall not agree to a change in the terms of the audit engagement where there is no reasonable justification. A request made because the auditor is unable to obtain sufficient appropriate evidence about a material item, to avoid a modified opinion, is not a reasonable justification. If the auditor does not agree and management does not permit continuation of the audit under the original terms, the auditor shall withdraw where possible and determine whether there is any obligation to report the circumstances to other parties.",
+    "difficulty": "hard",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality",
+    "reference": "PSA 210"
+  },
+  {
+    "id": "aud-209",
+    "category": "theory",
+    "question": "Which of the following is an element of the CONTROL ENVIRONMENT component of internal control under PSA 315 (Revised 2019)?",
+    "options": [
+      "Management's commitment to integrity and ethical values, overseen by those charged with governance",
+      "Independent monthly bank reconciliations",
+      "Input edit checks in the sales application",
+      "Periodic counts of inventory compared with records"
+    ],
+    "answer": 0,
+    "explanation": "The control environment includes the governance and management functions and the attitudes, awareness, and actions of those charged with governance and management concerning internal control, such as how management communicates and enforces integrity and ethical values, oversight by those charged with governance, organizational structure, and human resource policies. Reconciliations, edit checks, and inventory counts are control activities.",
+    "difficulty": "easy",
+    "topic": "Understanding the Entity and Internal Control Evaluation",
+    "reference": "PSA 315 (Revised 2019)"
+  },
+  {
+    "id": "aud-210",
+    "category": "theory",
+    "question": "A monthly bank reconciliation prepared by an employee who has no access to cash or to the cash records is BEST classified as a:",
+    "options": [
+      "Preventive control",
+      "Detective control",
+      "Directive control",
+      "General IT control"
+    ],
+    "answer": 1,
+    "explanation": "A bank reconciliation identifies errors or irregularities after they have occurred, so it is a detective control. Preventive controls, such as segregation of duties or authorization, stop errors before they occur.",
+    "difficulty": "easy",
+    "topic": "Understanding the Entity and Internal Control Evaluation",
+    "reference": "PSA 315 (Revised 2019) / Internal Control Concepts"
+  },
+  {
+    "id": "aud-211",
+    "category": "theory",
+    "question": "Under PSA 330, which statement about tests of the operating effectiveness of controls is CORRECT?",
+    "options": [
+      "Inquiry of the control owner is sufficient when the control owner is a senior officer",
+      "Observation provides evidence about how a control operated throughout the period, not only at the time observed",
+      "Inquiry alone is not sufficient; it must be combined with other procedures such as inspection, observation, or reperformance",
+      "Tests of controls are required in every audit, even when the auditor plans a fully substantive approach"
+    ],
+    "answer": 2,
+    "explanation": "PSA 330 requires the auditor to perform other audit procedures in combination with inquiry to obtain evidence about the operating effectiveness of controls. Observation pertains only to the point in time at which it occurs. Tests of controls are required only when the auditor intends to rely on controls or when substantive procedures alone cannot provide sufficient appropriate evidence.",
+    "difficulty": "medium",
+    "topic": "Understanding the Entity and Internal Control Evaluation",
+    "reference": "PSA 330"
+  },
+  {
+    "id": "aud-212",
+    "category": "theory",
+    "question": "An auditor traces one sales transaction from the customer's order through shipping, billing, and recording in the general ledger, observing and inspecting the related controls along the way. This walkthrough PRIMARILY helps the auditor to:",
+    "options": [
+      "Obtain sufficient evidence that controls operated effectively throughout the year",
+      "Project the deviation rate of the sales controls to the population",
+      "Substantively verify the accuracy of the year-end receivables balance",
+      "Evaluate the design of controls and determine whether they have been implemented"
+    ],
+    "answer": 3,
+    "explanation": "Evaluating the design of a control and determining whether it has been implemented involves inquiry plus other procedures such as observation, inspection, and tracing a transaction through the system (a walkthrough). A single walkthrough does not provide evidence of operating effectiveness throughout the period, which requires tests of controls, and it is not a substantive test of balances.",
+    "difficulty": "medium",
+    "topic": "Understanding the Entity and Internal Control Evaluation",
+    "reference": "PSA 315 (Revised 2019)"
+  },
+  {
+    "id": "aud-213",
+    "category": "theory",
+    "question": "Under PSA 265, how should the auditor communicate SIGNIFICANT deficiencies in internal control identified during the audit?",
+    "options": [
+      "In writing to those charged with governance on a timely basis",
+      "Orally to the accounting staff responsible for the controls",
+      "Only in the auditor's report as a separate paragraph",
+      "In writing to the Securities and Exchange Commission"
+    ],
+    "answer": 0,
+    "explanation": "PSA 265 requires the auditor to communicate significant deficiencies in writing to those charged with governance on a timely basis, and also to management at an appropriate level (unless inappropriate in the circumstances). Other deficiencies of sufficient importance may be communicated to management. Deficiencies are not reported in the auditor's report.",
+    "difficulty": "medium",
+    "topic": "Understanding the Entity and Internal Control Evaluation",
+    "reference": "PSA 265"
+  },
+  {
+    "id": "aud-214",
+    "category": "theory",
+    "question": "In the purchasing cycle, which combination of duties performed by one employee creates the MOST serious internal control weakness?",
+    "options": [
+      "Receiving the goods and preparing receiving reports",
+      "Preparing purchase orders and receiving the goods",
+      "Preparing purchase orders and maintaining the vendor file of approved suppliers' price lists for reference",
+      "Matching vouchers with supporting documents and recording them in the voucher register under supervision"
+    ],
+    "answer": 1,
+    "explanation": "An employee who can both order goods and receive them could order goods for personal use and record their receipt without detection, because authorization and custody would be combined. Preparing a receiving report is part of the receiving function itself, and the other combinations do not merge authorization with custody of assets.",
+    "difficulty": "easy",
+    "topic": "Understanding the Entity and Internal Control Evaluation",
+    "reference": "Internal Control - Expenditure Cycle"
+  },
+  {
+    "id": "aud-215",
+    "category": "theory",
+    "question": "Which control BEST prevents payments to fictitious (ghost) employees?",
+    "options": [
+      "Payroll checks are signed by the payroll clerk who prepared the payroll register",
+      "The timekeeper both records hours and distributes the paychecks",
+      "Hiring, termination, and pay rates are authorized by a personnel department that is independent of payroll preparation",
+      "The payroll register is footed by the payroll clerk before payment"
+    ],
+    "answer": 2,
+    "explanation": "Ghost employees are prevented when only an independent personnel (HR) department can add employees to the master payroll file and authorize rates. Allowing the payroll preparer to sign checks, or the timekeeper to distribute paychecks, combines incompatible functions; footing the register checks only arithmetic accuracy.",
+    "difficulty": "easy",
+    "topic": "Understanding the Entity and Internal Control Evaluation",
+    "reference": "Internal Control - Payroll Cycle"
+  },
+  {
+    "id": "aud-216",
+    "category": "theory",
+    "question": "Approval of credit by a credit department that is independent of the sales department PRIMARILY addresses which assertion for accounts receivable?",
+    "options": [
+      "Existence",
+      "Cutoff",
+      "Classification",
+      "Valuation (accuracy, valuation, and allocation)"
+    ],
+    "answer": 3,
+    "explanation": "Independent credit approval reduces the risk of selling to customers who are unlikely to pay, so it primarily relates to the valuation of receivables (the net realizable amount after the allowance for expected credit losses). It does not by itself ensure that receivables exist, are recorded in the proper period, or are properly classified.",
+    "difficulty": "medium",
+    "topic": "Understanding the Entity and Internal Control Evaluation",
+    "reference": "PSA 315 (Revised 2019) / Revenue Cycle Controls"
+  },
+  {
+    "id": "aud-217",
+    "category": "theory",
+    "question": "A small entity has only one bookkeeper, so duties cannot be adequately segregated. Which of the following is the MOST effective compensating control?",
+    "options": [
+      "The owner-manager personally receives and reviews the unopened bank statements and signs all checks after reviewing the supporting documents",
+      "The bookkeeper prepares the bank reconciliation every month",
+      "The bookkeeper is required to take an annual vacation, during which no entries are made",
+      "The auditor performs the bank reconciliation as part of the annual audit"
+    ],
+    "answer": 0,
+    "explanation": "In small entities, direct involvement and oversight by the owner-manager can compensate for the lack of segregation of duties. Reviewing unopened bank statements and approving all disbursements creates an independent check. A reconciliation by the same bookkeeper is not independent, suspending entries defeats the purpose of mandatory vacation, and the auditor cannot be part of the entity's internal control.",
+    "difficulty": "medium",
+    "topic": "Understanding the Entity and Internal Control Evaluation",
+    "reference": "PSA 315 (Revised 2019) - Smaller Entities"
+  },
+  {
+    "id": "aud-218",
+    "category": "theory",
+    "question": "The auditor examines a sample of sales invoices to determine whether each bears evidence of credit approval and, using the same invoices, also verifies that the invoice amounts agree with the price list and shipping documents. This is an example of a:",
+    "options": [
+      "Walkthrough",
+      "Dual-purpose test",
+      "Substantive analytical procedure",
+      "Test of controls only"
+    ],
+    "answer": 1,
+    "explanation": "A dual-purpose test is designed to test the operating effectiveness of a control (evidence of credit approval) and, concurrently, to test the details of a transaction substantively (agreeing amounts to supporting documents) on the same sample. PSA 330 notes that the auditor must consider the design and evaluation of each purpose.",
+    "difficulty": "medium",
+    "topic": "Understanding the Entity and Internal Control Evaluation",
+    "reference": "PSA 330"
+  },
+  {
+    "id": "aud-219",
+    "category": "problem",
+    "question": "In auditing the payroll of Tarlac Corp. for 2026, the auditor compared the payroll register with personnel files and found three ghost employees: two were added to the payroll effective July 1, 2026 at P21,000 per month each, and one was added effective October 1, 2026 at P24,000 per month. All were paid monthly through December 31, 2026. What is the total amount of fictitious payroll paid in 2026?",
+    "options": [
+      "P252,000",
+      "P258,000",
+      "P324,000",
+      "P396,000"
+    ],
+    "answer": 2,
+    "explanation": "Two employees from July to December (6 months): 2 x P21,000 x 6 = P252,000\nOne employee from October to December (3 months): 1 x P24,000 x 3 = P72,000\nTotal fictitious payroll = P252,000 + P72,000 = P324,000\n\nP252,000 omits the October ghost employee; P258,000 counts only 5 and 2 months; P396,000 assumes all three were paid for 6 months.",
+    "difficulty": "medium",
+    "topic": "Understanding the Entity and Internal Control Evaluation",
+    "reference": "Audit Problems - Payroll / PSA 240"
+  },
+  {
+    "id": "aud-220",
+    "category": "theory",
+    "question": "Under PSA 240, weak internal controls, such as the absence of segregation of duties over cash, are an example of which fraud risk factor?",
+    "options": [
+      "Incentive or pressure",
+      "Attitude or rationalization",
+      "Management bias",
+      "Opportunity"
+    ],
+    "answer": 3,
+    "explanation": "PSA 240 groups fraud risk factors into incentives/pressures, opportunities, and attitudes/rationalizations (the fraud triangle). Ineffective or absent internal controls create an opportunity for fraud to be committed.",
+    "difficulty": "easy",
+    "topic": "Understanding the Entity and Internal Control Evaluation",
+    "reference": "PSA 240"
+  },
+  {
+    "id": "aud-221",
+    "category": "theory",
+    "question": "Under PSA 315 (Revised 2019), the auditor is required to evaluate the design and determine the implementation of certain controls in the control activities component. Which of the following is NOT among them?",
+    "options": [
+      "Every control activity over all classes of transactions, account balances, and disclosures, whether or not related to an identified risk",
+      "Controls that address a significant risk",
+      "Controls over journal entries, including non-standard journal entries",
+      "Controls for which the auditor plans to test operating effectiveness in determining the nature, timing, and extent of substantive procedures"
+    ],
+    "answer": 0,
+    "explanation": "PSA 315 (Revised 2019) requires the auditor to identify, and evaluate the design and implementation of, controls that address significant risks; controls over journal entries; controls the auditor plans to test for operating effectiveness; other controls that the auditor considers appropriate; and the related general IT controls. The auditor is not required to identify and evaluate every control activity in the entity.",
+    "difficulty": "hard",
+    "topic": "Understanding the Entity and Internal Control Evaluation",
+    "reference": "PSA 315 (Revised 2019)"
+  },
+  {
+    "id": "aud-222",
+    "category": "theory",
+    "question": "The auditor identifies a risk of material misstatement that management's risk assessment process failed to identify. Under PSA 315 (Revised 2019), the auditor shall:",
+    "options": [
+      "Assess control risk at minimum, since the auditor has already identified the risk",
+      "Determine whether the risk is of a kind the auditor would expect the entity's process to identify and, if so, understand why the process failed and consider the implications for the evaluation of that process",
+      "Ignore the matter because the entity's risk assessment process is management's responsibility",
+      "Issue an adverse opinion on internal control over financial reporting"
+    ],
+    "answer": 1,
+    "explanation": "PSA 315 (Revised 2019) requires that, if the auditor identifies risks of material misstatement that management failed to identify, the auditor determine whether such risks are of a kind that the entity's risk assessment process would be expected to identify and, if so, obtain an understanding of why it failed, and consider the implications for the evaluation of the entity's risk assessment process. This may indicate a control deficiency to be evaluated under PSA 265.",
+    "difficulty": "hard",
+    "topic": "Understanding the Entity and Internal Control Evaluation",
+    "reference": "PSA 315 (Revised 2019) / PSA 265"
+  },
+  {
+    "id": "aud-223",
+    "category": "theory",
+    "question": "An extra digit appended to an account number, computed from the other digits by a formula, and used to detect transposition errors when the number is keyed is called a:",
+    "options": [
+      "Hash total",
+      "Limit check",
+      "Check digit",
+      "Record count"
+    ],
+    "answer": 2,
+    "explanation": "A check digit (self-checking number) is computed from the base number using an algorithm (e.g., modulus 11). When the number is entered, the computer recomputes the digit; a mismatch indicates a keying or transposition error. Hash totals and record counts are batch controls, and limit checks test whether a value exceeds a preset amount.",
+    "difficulty": "easy",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment",
+    "reference": "PSA 315 (Revised 2019) - Information Processing Controls"
+  },
+  {
+    "id": "aud-224",
+    "category": "theory",
+    "question": "The payroll system automatically rejects any time record showing more than 60 hours worked in a week. This input control is a:",
+    "options": [
+      "Validity check",
+      "Sequence check",
+      "Completeness check",
+      "Limit check"
+    ],
+    "answer": 3,
+    "explanation": "A limit (reasonableness) check tests whether a field value exceeds a predetermined limit. A validity check compares input against valid values in a master file, a sequence check tests numerical order, and a completeness check tests whether required fields are filled in.",
+    "difficulty": "easy",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment",
+    "reference": "PSA 315 (Revised 2019) - Information Processing Controls"
+  },
+  {
+    "id": "aud-225",
+    "category": "theory",
+    "question": "Which input control is BEST designed to detect that a prenumbered shipping document in a batch was never entered into the system?",
+    "options": [
+      "Sequence check",
+      "Field (format) check",
+      "Reasonableness check",
+      "Sign check"
+    ],
+    "answer": 0,
+    "explanation": "A sequence check tests whether prenumbered documents are processed in numerical order and identifies gaps or duplicates, so a missing shipping document number would be reported. Field, reasonableness, and sign checks test the content of records that are entered, not whether a document is missing.",
+    "difficulty": "medium",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment",
+    "reference": "PSA 315 (Revised 2019) - Information Processing Controls"
+  },
+  {
+    "id": "aud-226",
+    "category": "theory",
+    "question": "In a computerized environment, which combination of functions is MOST important to segregate?",
+    "options": [
+      "Data control and distribution of output reports",
+      "Application programming and access to live (production) programs and data files",
+      "Systems analysis and application program design",
+      "Help desk support and user training"
+    ],
+    "answer": 1,
+    "explanation": "Programmers who can access production programs and live data could make unauthorized changes to programs or data and conceal them. Segregating program development from computer operations and from custody of production files is a fundamental general IT control. The other pairs are commonly performed together without significant risk.",
+    "difficulty": "medium",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment",
+    "reference": "PSA 315 (Revised 2019) - General IT Controls"
+  },
+  {
+    "id": "aud-227",
+    "category": "theory",
+    "question": "Retaining the current master file together with the two previous generations of master files and the related transaction files, so that lost data can be reconstructed, is known as the:",
+    "options": [
+      "Parallel simulation approach",
+      "Integrated test facility",
+      "Grandfather-father-son concept",
+      "Checkpoint and restart procedure only"
+    ],
+    "answer": 2,
+    "explanation": "The grandfather-father-son approach retains three generations of master files and the transaction files used to update them, permitting reconstruction of a file if the current version is lost or damaged. It is a backup control within IT operations. Parallel simulation and ITF are CAATs.",
+    "difficulty": "medium",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment",
+    "reference": "General IT Controls - Backup and Recovery"
+  },
+  {
+    "id": "aud-228",
+    "category": "theory",
+    "question": "Granting each user only the access rights that are needed to perform the user's assigned job responsibilities is the principle of:",
+    "options": [
+      "Defense by obscurity",
+      "Universal access",
+      "Data redundancy",
+      "Least privilege"
+    ],
+    "answer": 3,
+    "explanation": "The principle of least privilege is a logical access control: users are given the minimum access rights needed for their duties, which reduces the risk of unauthorized access to, and changes in, data and programs. Logical access controls are a category of general IT controls under PSA 315 (Revised 2019).",
+    "difficulty": "medium",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment",
+    "reference": "PSA 315 (Revised 2019) - General IT Controls"
+  },
+  {
+    "id": "aud-229",
+    "category": "theory",
+    "question": "In a disaster recovery plan, an alternative processing facility that is fully equipped with compatible hardware, software, and communications and can be used almost immediately is a:",
+    "options": [
+      "Hot site",
+      "Cold site",
+      "Shell site",
+      "Reciprocal agreement"
+    ],
+    "answer": 0,
+    "explanation": "A hot site is a fully configured facility ready for immediate processing. A cold site (shell) provides space, power, and environmental controls but no equipment, so it takes longer to activate. A reciprocal (mutual aid) agreement is an arrangement with another organization to share processing capacity.",
+    "difficulty": "medium",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment",
+    "reference": "General IT Controls - Business Continuity"
+  },
+  {
+    "id": "aud-230",
+    "category": "theory",
+    "question": "Under PSA 315 (Revised 2019), which of the following is an example of a RISK ARISING FROM THE USE OF IT?",
+    "options": [
+      "The entity's products becoming obsolete",
+      "Unauthorized changes to data in master files",
+      "A decline in market interest rates",
+      "Customer concentration in one industry"
+    ],
+    "answer": 1,
+    "explanation": "PSA 315 (Revised 2019) gives examples of risks arising from the use of IT, such as unauthorized access to data, unauthorized changes to data in master files, unauthorized changes to systems or programs, failure to make necessary changes, inappropriate manual intervention, and potential loss of data. The other choices are business risks unrelated to IT.",
+    "difficulty": "medium",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment",
+    "reference": "PSA 315 (Revised 2019)"
+  },
+  {
+    "id": "aud-231",
+    "category": "problem",
+    "question": "A company assigns customer account numbers with a modulus-11 check digit. The weights 5, 4, 3, and 2 are applied to the four digits of the base number from left to right, the products are added, and the check digit equals 11 minus the remainder after dividing the sum by 11. What is the check digit for base number 4782?",
+    "options": [
+      "10",
+      "6",
+      "1",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "Weighted products: 4 x 5 = 20; 7 x 4 = 28; 8 x 3 = 24; 2 x 2 = 4\nSum = 20 + 28 + 24 + 4 = 76\n76 / 11 = 6 remainder 10\nCheck digit = 11 - 10 = 1\nFull account number: 47821\n\nThe value 10 is the remainder itself, and 6 is the sum's remainder when divided by 10.",
+    "difficulty": "hard",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment",
+    "reference": "PSA 315 (Revised 2019) - Information Processing Controls"
+  },
+  {
+    "id": "aud-232",
+    "category": "problem",
+    "question": "Using generalized audit software, the auditor ages Quirino Trading's accounts receivable at December 31, 2026 and applies the entity's approved provision rates:\n- 0 to 30 days: P2,400,000 at 1%\n- 31 to 60 days: P900,000 at 5%\n- 61 to 90 days: P400,000 at 20%\n- Over 90 days: P150,000 at 50%\nThe unadjusted allowance for doubtful accounts is P180,000. What adjustment to the allowance is required?",
+    "options": [
+      "Increase the allowance by P224,000",
+      "Decrease the allowance by P31,000",
+      "No adjustment is necessary",
+      "Increase the allowance by P44,000"
+    ],
+    "answer": 3,
+    "explanation": "Required allowance:\nP2,400,000 x 1% = P24,000\nP900,000 x 5% = P45,000\nP400,000 x 20% = P80,000\nP150,000 x 50% = P75,000\nTotal = P224,000\nAdjustment = P224,000 - P180,000 = P44,000 increase\n\nP224,000 ignores the existing balance; a P31,000 decrease results from omitting the over-90-day bucket (P149,000 - P180,000).",
+    "difficulty": "medium",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment",
+    "reference": "CAATs - Generalized Audit Software / PSA 500"
+  },
+  {
+    "id": "aud-233",
+    "category": "problem",
+    "question": "A batch of 52 sales invoices has a manually prepared control total of P1,248,600. After processing, the computer reports 52 records and a total of P1,284,600. What is the MOST likely cause of the difference?",
+    "options": [
+      "Digits of an invoice amount were transposed during data entry",
+      "An invoice was entered twice",
+      "An invoice was omitted from the batch",
+      "The customer numbers were keyed incorrectly, without affecting the amounts"
+    ],
+    "answer": 0,
+    "explanation": "Difference = P1,284,600 - P1,248,600 = P36,000, which is evenly divisible by 9 (P36,000 / 9 = P4,000), a typical sign of a transposition error (e.g., 48 keyed as 84). Because the record counts agree (52 = 52), a duplicated or omitted invoice is unlikely, and errors in customer numbers would affect a hash total, not the peso control total.",
+    "difficulty": "medium",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment",
+    "reference": "PSA 315 (Revised 2019) - Batch Controls"
+  },
+  {
+    "id": "aud-234",
+    "category": "theory",
+    "question": "In a database environment, the function responsible for the design, control, and security of the database and for maintaining the data dictionary is the:",
+    "options": [
+      "Computer operator",
+      "Database administrator",
+      "Application programmer",
+      "Data entry clerk"
+    ],
+    "answer": 1,
+    "explanation": "The database administrator (DBA) designs and controls the database, manages access to it, and maintains the data dictionary. Because the DBA has broad access, the function should be segregated from application programming and computer operations.",
+    "difficulty": "easy",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment",
+    "reference": "CIS Environment - Database Systems"
+  },
+  {
+    "id": "aud-235",
+    "category": "theory",
+    "question": "To obtain evidence that a client's production payroll program has not been changed without authorization, the auditor reprocesses actual client transactions using a copy of the program that the auditor previously tested and kept under control, then compares the output with the client's output. This technique is:",
+    "options": [
+      "Test data",
+      "Integrated test facility",
+      "Controlled reprocessing",
+      "Embedded audit module"
+    ],
+    "answer": 2,
+    "explanation": "In controlled reprocessing, the auditor processes actual client data using a controlled copy of the client's program (previously verified) and compares the results with the client's production run; differences may indicate unauthorized program changes. Test data uses fictitious transactions, ITF uses a dummy entity within live processing, and an embedded audit module captures transactions continuously.",
+    "difficulty": "hard",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment",
+    "reference": "CAATs - Program Testing"
+  },
+  {
+    "id": "aud-236",
+    "category": "theory",
+    "question": "Examining cash disbursements made after year-end and unpaid vendor invoices on hand, to identify obligations that should have been recorded at year-end, PRIMARILY tests which assertion for accounts payable?",
+    "options": [
+      "Existence",
+      "Rights and obligations",
+      "Classification",
+      "Completeness"
+    ],
+    "answer": 3,
+    "explanation": "The search for unrecorded liabilities looks for obligations that exist at year-end but were not recorded, so it tests completeness. Liabilities are more prone to understatement, which is why completeness is the key assertion for payables.",
+    "difficulty": "easy",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling",
+    "reference": "PSA 500 / PSA 315 (Revised 2019) - Assertions"
+  },
+  {
+    "id": "aud-237",
+    "category": "theory",
+    "question": "Under PSA 230, if the auditor finds it necessary to modify existing audit documentation or add new documentation AFTER the assembly of the final audit file has been completed, the auditor shall document:",
+    "options": [
+      "The specific reasons for making the changes, and when and by whom they were made and reviewed",
+      "Nothing further, provided the changes do not affect the auditor's opinion",
+      "Only the date of the change, since the reasons are confidential",
+      "The approval of the client's audit committee for the change"
+    ],
+    "answer": 0,
+    "explanation": "PSA 230 provides that after assembly of the final audit file, the auditor shall not delete or discard documentation before the end of its retention period. If modifications or additions are necessary, regardless of their nature, the auditor shall document the specific reasons for making them, and when and by whom they were made and reviewed.",
+    "difficulty": "medium",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling",
+    "reference": "PSA 230"
+  },
+  {
+    "id": "aud-238",
+    "category": "theory",
+    "question": "Under PSA 530, which sample selection method CANNOT ordinarily be used in audit sampling?",
+    "options": [
+      "Random selection",
+      "Block selection",
+      "Systematic selection",
+      "Monetary unit sampling"
+    ],
+    "answer": 1,
+    "explanation": "PSA 530 (Appendix 4) explains that block selection, which selects contiguous items in a population, cannot ordinarily be used in audit sampling because most populations are structured such that items in a sequence can be expected to have similar characteristics. Random, systematic, monetary unit, and haphazard selection are acceptable methods.",
+    "difficulty": "medium",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling",
+    "reference": "PSA 530"
+  },
+  {
+    "id": "aud-239",
+    "category": "theory",
+    "question": "Under PSA 500, when information the auditor will use as audit evidence was prepared using the work of a MANAGEMENT'S expert, the auditor shall, to the extent necessary given the significance of that expert's work:",
+    "options": [
+      "Engage the same expert as the auditor's expert and agree the terms in writing",
+      "Accept the expert's report without further evaluation, since the expert is not an employee of the auditor",
+      "Evaluate the expert's competence, capabilities, and objectivity; obtain an understanding of the expert's work; and evaluate the appropriateness of the work as audit evidence",
+      "Refer to the management's expert in the auditor's report to share responsibility for the opinion"
+    ],
+    "answer": 2,
+    "explanation": "PSA 500 requires the auditor, considering the significance of the expert's work, to evaluate the competence, capabilities, and objectivity of the management's expert, obtain an understanding of the work, and evaluate the appropriateness of the work as audit evidence for the relevant assertion. The auditor retains sole responsibility for the opinion and does not refer to the expert in an unmodified report.",
+    "difficulty": "hard",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling",
+    "reference": "PSA 500"
+  },
+  {
+    "id": "aud-240",
+    "category": "problem",
+    "question": "An auditor uses systematic selection to select 125 vouchers from a population of vouchers numbered 1,001 through 6,000. The random start is voucher no. 1,018. What is the number of the FOURTH voucher selected?",
+    "options": [
+      "1,098",
+      "1,178",
+      "1,160",
+      "1,138"
+    ],
+    "answer": 3,
+    "explanation": "Population size = 6,000 - 1,001 + 1 = 5,000 vouchers\nSampling interval = 5,000 / 125 = 40\nSelections: 1,018; 1,058; 1,098; 1,138\nThe fourth voucher is 1,018 + (3 x 40) = 1,138.\n\n1,098 is the third selection and 1,178 is the fifth.",
+    "difficulty": "easy",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling",
+    "reference": "PSA 530"
+  },
+  {
+    "id": "aud-241",
+    "category": "problem",
+    "question": "Using monetary unit sampling, an auditor uses a sampling interval of P60,000 and a random start of P23,000 (so the selection points are P23,000, P83,000, P143,000, P203,000, and so on). The first six accounts in the listing are: A, P15,000; B, P40,000; C, P20,000; D, P90,000; E, P30,000; F, P12,000. Which of these accounts are selected?",
+    "options": [
+      "B, D, and F",
+      "B, D, and E",
+      "A, B, D, and F",
+      "B and D only"
+    ],
+    "answer": 0,
+    "explanation": "Cumulative balances: A 15,000; B 55,000; C 75,000; D 165,000; E 195,000; F 207,000\n- P23,000 falls in B (15,001 to 55,000)\n- P83,000 and P143,000 both fall in D (75,001 to 165,000); D is selected once but contains two selection points\n- P203,000 falls in F (195,001 to 207,000)\nA, C, and E contain no selection point. Selected: B, D, and F.",
+    "difficulty": "medium",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling",
+    "reference": "PSA 530 - Monetary Unit Sampling"
+  },
+  {
+    "id": "aud-242",
+    "category": "problem",
+    "question": "An auditor plans a monetary unit sampling test of an accounts receivable population with a book value of P6,000,000. Tolerable misstatement is P240,000, expected misstatement is P40,000, the reliability factor for zero misstatements at the desired confidence level is 3.0, and the expansion factor is 1.6. Using the formula: Sample size = (Book value x Reliability factor) / [Tolerable misstatement - (Expected misstatement x Expansion factor)], what is the required sample size?",
+    "options": [
+      "75",
+      "103",
+      "90",
+      "102"
+    ],
+    "answer": 1,
+    "explanation": "Numerator = P6,000,000 x 3.0 = P18,000,000\nDenominator = P240,000 - (P40,000 x 1.6) = P240,000 - P64,000 = P176,000\nSample size = 18,000,000 / 176,000 = 102.27, rounded UP to 103\n\n75 ignores expected misstatement (18,000,000 / 240,000); 90 ignores the expansion factor (18,000,000 / 200,000); 102 rounds down, which would make the sample too small.",
+    "difficulty": "hard",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling",
+    "reference": "PSA 530 - Monetary Unit Sampling"
+  },
+  {
+    "id": "aud-243",
+    "category": "problem",
+    "question": "As a substantive analytical procedure, the auditor of Albay Distributors develops an expectation for 2026 sales commission expense. Sales were P48,000,000, of which P8,000,000 were to key accounts earning a 1.5% commission; all other sales earn 3%. Recorded commission expense is P1,410,000, and the auditor's threshold for differences that need no further investigation is P60,000. What is the expected commission expense, and what should the auditor conclude?",
+    "options": [
+      "P1,440,000; the P30,000 difference is within the threshold, so no further work is needed",
+      "P1,320,000; the P90,000 difference is recorded as a misstatement without further inquiry",
+      "P1,320,000; the P90,000 difference exceeds the threshold and must be investigated",
+      "P1,200,000; the P210,000 difference exceeds the threshold and must be investigated"
+    ],
+    "answer": 2,
+    "explanation": "Expected commission:\n(P48,000,000 - P8,000,000) x 3% = P1,200,000\nP8,000,000 x 1.5% = P120,000\nTotal expected = P1,320,000\nDifference = P1,410,000 - P1,320,000 = P90,000 > P60,000 threshold\n\nUnder PSA 520, when a difference exceeds the acceptable amount, the auditor investigates by inquiring of management and obtaining corroborating evidence, and performs other procedures as necessary. P1,440,000 ignores the lower key-account rate; P1,200,000 omits key-account commissions.",
+    "difficulty": "medium",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling",
+    "reference": "PSA 520"
+  },
+  {
+    "id": "aud-244",
+    "category": "theory",
+    "question": "Which of the following held by an entity at December 31, 2026 qualifies as a CASH EQUIVALENT under PAS 7?",
+    "options": [
+      "A 2-year government bond purchased in January 2025 that matures on February 28, 2027",
+      "Ordinary shares of a listed company held for trading",
+      "A 6-month time deposit placed on November 15, 2026",
+      "A 90-day treasury bill purchased on December 1, 2026"
+    ],
+    "answer": 3,
+    "explanation": "PAS 7 defines cash equivalents as short-term, highly liquid investments readily convertible to known amounts of cash and subject to an insignificant risk of changes in value; an investment normally qualifies only when it has a short maturity of, say, three months or less from the date of ACQUISITION. The treasury bill qualifies. The bond's original maturity was 2 years (its remaining term does not matter), the time deposit's original term is 6 months, and equity securities are generally excluded.",
+    "difficulty": "medium",
+    "topic": "Audit of Cash and Cash Equivalents",
+    "reference": "PAS 7"
+  },
+  {
+    "id": "aud-245",
+    "category": "theory",
+    "question": "The PRIMARY purpose of obtaining a bank cutoff statement directly from the bank for a short period (e.g., 7 to 10 business days) after year-end is to:",
+    "options": [
+      "Verify the reconciling items, such as deposits in transit and outstanding checks, on the year-end bank reconciliation",
+      "Confirm the client's loan balances and contingent liabilities with the bank",
+      "Determine the interest rate earned on the client's savings accounts",
+      "Detect unrecorded sales made after year-end"
+    ],
+    "answer": 0,
+    "explanation": "A cutoff bank statement, sent directly to the auditor, lets the auditor see whether year-end deposits in transit were credited promptly and which outstanding checks cleared, and to inspect the cleared checks' dates and payees. Loans and contingent liabilities are covered by the standard bank confirmation.",
+    "difficulty": "easy",
+    "topic": "Audit of Cash and Cash Equivalents",
+    "reference": "PSA 500 / Audit of Cash"
+  },
+  {
+    "id": "aud-246",
+    "category": "theory",
+    "question": "Which statement about the standard bank confirmation is CORRECT?",
+    "options": [
+      "The client should mail the requests and forward the replies to the auditor to save time",
+      "The auditor should control the sending and receipt of the requests, and they may also be sent to banks where the client's accounts were closed during the year",
+      "The confirmation provides conclusive evidence that the client has no other bank accounts or loans",
+      "It is needed only when the bank balance exceeds overall materiality"
+    ],
+    "answer": 1,
+    "explanation": "PSA 505 requires the auditor to maintain control over external confirmation requests, including sending them and receiving replies directly. Bank confirmations corroborate balances and obtain information on loans and other arrangements; sending them to banks where accounts were closed during the year can reveal unrecorded accounts or loans. A reply is not conclusive about accounts or liabilities not listed, and confirming bank balances is a normal procedure even when balances are small, because of the other information obtained.",
+    "difficulty": "medium",
+    "topic": "Audit of Cash and Cash Equivalents",
+    "reference": "PSA 505"
+  },
+  {
+    "id": "aud-247",
+    "category": "theory",
+    "question": "In a surprise count of cash funds and negotiable instruments, which procedure is PROPER?",
+    "options": [
+      "Count the funds one at a time over several days, informing the custodians in advance",
+      "Count the funds without the custodian present to avoid intimidation",
+      "Count all cash funds and negotiable instruments simultaneously, in the presence of the custodian, and obtain the custodian's signed acknowledgment that the funds were returned intact",
+      "Count only the funds that exceed overall materiality"
+    ],
+    "answer": 2,
+    "explanation": "To prevent the substitution of funds (shifting cash from one fund to cover a shortage in another), all cash and negotiable instruments under the auditor's control should be counted simultaneously, or sealed until counted. The custodian should be present throughout and should sign a receipt acknowledging the return of the funds, which protects the auditor from claims of loss.",
+    "difficulty": "easy",
+    "topic": "Audit of Cash and Cash Equivalents",
+    "reference": "Audit of Cash - Cash Count Procedures"
+  },
+  {
+    "id": "aud-248",
+    "category": "theory",
+    "question": "A four-column proof of cash can detect which irregularity that a conventional year-end bank reconciliation may NOT reveal?",
+    "options": [
+      "A deposit in transit at year-end",
+      "An outstanding check at year-end",
+      "A bank service charge for December not yet recorded in the books",
+      "An unrecorded bank withdrawal during the month offset by an unrecorded deposit of the same amount, both omitted from the books"
+    ],
+    "answer": 3,
+    "explanation": "A conventional reconciliation compares only ending balances. If an equal unrecorded receipt and disbursement both appear in the bank's records but not in the books, ending balances still reconcile. A proof of cash reconciles receipts and disbursements for the period as well as balances, so the receipts and disbursements columns would not reconcile. Deposits in transit, outstanding checks, and service charges are ordinary reconciling items shown in any reconciliation.",
+    "difficulty": "hard",
+    "topic": "Audit of Cash and Cash Equivalents",
+    "reference": "Audit Problems - Proof of Cash"
+  },
+  {
+    "id": "aud-249",
+    "category": "problem",
+    "question": "The auditor obtained the following for Ilocos Corp. at December 31, 2026:\n- Balance per bank statement: P512,400\n- Balance per books: P458,300\n- Deposits in transit: P64,000\n- Outstanding checks: P98,500\n- Bank service charge not recorded: P1,200\n- Customer NSF check returned, not recorded: P15,800\n- Note receivable collected by the bank: P50,000 face, less a P500 collection fee, not recorded\n- Check no. 455 for P7,600 issued to a supplier was recorded in the books as P6,700\n- The bank erroneously charged the account for another depositor's check of P12,000\nWhat is the adjusted cash in bank balance?",
+    "options": [
+      "P489,900",
+      "P477,900",
+      "P490,400",
+      "P491,700"
+    ],
+    "answer": 0,
+    "explanation": "Adjusted bank balance:\nP512,400 + P64,000 - P98,500 + P12,000 (bank error) = P489,900\n\nAdjusted book balance:\nP458,300 - P1,200 - P15,800 + P49,500 (P50,000 - P500) - P900 (P7,600 - P6,700) = P489,900\n\nP477,900 ignores the bank error; P490,400 records the note at gross; P491,700 adds the P900 recording error instead of deducting it.",
+    "difficulty": "medium",
+    "topic": "Audit of Cash and Cash Equivalents",
+    "reference": "Audit Problems - Bank Reconciliation"
+  },
+  {
+    "id": "aud-250",
+    "category": "problem",
+    "question": "The cashier of Zambales Supply prepared the following December 31, 2026 bank reconciliation:\nBalance per bank, P380,000; add deposit in transit, P56,000; less outstanding checks, P18,000; balance per books, P418,000.\nThe auditor verified the bank balance and the deposit in transit, and found that the checks actually outstanding were: no. 801, P12,500; no. 806, P8,300; and no. 812, P21,200. There were no other reconciling items. What is the amount of the cash shortage concealed by the cashier?",
+    "options": [
+      "P21,200",
+      "P24,000",
+      "P2,800",
+      "P42,000"
+    ],
+    "answer": 1,
+    "explanation": "Correct outstanding checks = P12,500 + P8,300 + P21,200 = P42,000\nCorrect cash balance = P380,000 + P56,000 - P42,000 = P394,000\nShortage = Balance per books P418,000 - P394,000 = P24,000\n\nThe cashier concealed it by omitting check no. 812 (P21,200) and understating the remaining checks (P20,800 listed as P18,000, a P2,800 underfooting): P21,200 + P2,800 = P24,000.",
+    "difficulty": "hard",
+    "topic": "Audit of Cash and Cash Equivalents",
+    "reference": "Audit Problems - Cash Shortage / PSA 240"
   }
 ]
