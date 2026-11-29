@@ -3038,5 +3038,2197 @@
     "difficulty": "medium",
     "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)",
     "reference": "RA 9679; HDMF Circular No. 460"
+  },
+  {
+    "id": "rfbt-191",
+    "category": "problem",
+    "question": "Alma, Bert and Cesar are solidary debtors of Dante for P60,000, sharing equally among themselves. On the due date, Alma paid Dante the entire P60,000. Bert turned out to be insolvent. How much may Alma recover from Cesar?",
+    "options": [
+      "P20,000",
+      "P40,000",
+      "P60,000",
+      "P30,000"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 1217, a solidary debtor who pays the whole obligation may claim from each co-debtor only the share corresponding to him. When one co-debtor cannot reimburse his share because of insolvency, that share is borne by all the other co-debtors, including the payor, in proportion to the debt of each.\n\nEach share = P60,000 / 3 = P20,000.\nBert's P20,000 share is split between Alma and Cesar = P10,000 each.\nAlma may recover from Cesar = P20,000 + P10,000 = P30,000.\n\nAlma herself absorbs P20,000 (her own share) + P10,000 (her part of Bert's share).",
+    "difficulty": "medium",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)",
+    "reference": "Civil Code Art. 1217"
+  },
+  {
+    "id": "rfbt-192",
+    "category": "problem",
+    "question": "Carlo owes Dino P80,000 on a loan that is already due. Dino, in turn, owes Carlo P20,000 as the unpaid price of a sale, also due and demandable. Dino is also holding P30,000 cash that Carlo had given him as a deposit. If Dino invokes compensation as to everything, what is the correct result?",
+    "options": [
+      "Carlo still owes Dino P60,000, and Dino must still return the P30,000 deposit",
+      "Carlo still owes Dino P30,000, because both the sale price and the deposit are compensated",
+      "Carlo still owes Dino P50,000, because only the deposit is compensated",
+      "Carlo still owes Dino the full P80,000, because no compensation can take place"
+    ],
+    "answer": 0,
+    "explanation": "Legal compensation takes place when both parties are principal debtors and creditors of each other, the debts consist of money, are due, liquidated and demandable, and are not subject to any controversy (Art. 1279). Its effect is to extinguish both debts to the concurrent amount (Art. 1290).\n\nThe P20,000 price owed by Dino and the P80,000 loan owed by Carlo meet these requisites, so Carlo's debt is reduced to P80,000 - P20,000 = P60,000.\n\nHowever, under Article 1287, compensation is not proper when one of the debts arises from a depositum. Dino, as depositary, cannot set off the P30,000 deposit against Carlo's loan; he must still return it.",
+    "difficulty": "hard",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)",
+    "reference": "Civil Code Arts. 1279, 1287, 1290"
+  },
+  {
+    "id": "rfbt-193",
+    "category": "problem",
+    "question": "Debtor bound himself to deliver to Creditor either a car worth P500,000, a truck worth P700,000, or a van worth P600,000, with the choice belonging to Debtor. Through Debtor's fault, the car was destroyed first, then the truck, and finally the van. What may Creditor recover?",
+    "options": [
+      "P700,000, the value of the most valuable thing, plus damages",
+      "P600,000, the value of the van, plus damages",
+      "P500,000, the value of the first thing lost, plus damages",
+      "Nothing, because the obligation was extinguished by the loss of all the things"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 1204, when the choice belongs to the debtor and all the things that are alternatively the object of the obligation are lost through the debtor's fault, the creditor has a right to indemnity for damages. The indemnity is fixed on the basis of the value of the last thing that disappeared.\n\nThe van was the last thing lost, so Creditor may recover P600,000 plus damages. The obligation is not extinguished because the losses were due to Debtor's fault, not a fortuitous event.",
+    "difficulty": "hard",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)",
+    "reference": "Civil Code Art. 1204"
+  },
+  {
+    "id": "rfbt-194",
+    "category": "problem",
+    "question": "Ella borrowed P100,000 from Fe. Their contract provides that if Ella fails to pay on the due date, she shall pay a penalty of P20,000. Ella paid late but without fraud, and she did not refuse to pay the penalty. Fe proved actual damages of P30,000 caused by the delay. There is no stipulation on damages beyond the penalty. How much may Fe collect in total?",
+    "options": [
+      "P150,000",
+      "P130,000",
+      "P120,000",
+      "P100,000"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 1226, in obligations with a penal clause, the penalty substitutes for indemnity for damages and payment of interest in case of noncompliance, unless there is a stipulation to the contrary. Damages may be recovered in addition to the penalty only if (1) the debtor refuses to pay the penalty, or (2) the debtor is guilty of fraud in fulfilling the obligation. Proof of actual damages is not necessary to collect the penalty.\n\nNone of the exceptions applies, so Fe collects the principal plus the penalty only: P100,000 + P20,000 = P120,000. The P30,000 actual damages cannot be added.",
+    "difficulty": "medium",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)",
+    "reference": "Civil Code Art. 1226"
+  },
+  {
+    "id": "rfbt-195",
+    "category": "theory",
+    "question": "Rey's debt of P50,000 to Sol had already prescribed. Knowing this, Rey still voluntarily paid Sol the P50,000. Later, Rey changed his mind and sued to recover the payment. Will the action prosper?",
+    "options": [
+      "Yes, because a prescribed debt can no longer be the subject of a valid payment",
+      "Yes, because the payment was made by mistake under the principle of solutio indebiti",
+      "No, but only if Sol first returns half of the amount as a matter of equity",
+      "No, because a natural obligation was voluntarily fulfilled, so Sol may retain what was paid"
+    ],
+    "answer": 3,
+    "explanation": "Natural obligations are not based on positive law and give no right of action to enforce performance, but after voluntary fulfillment by the obligor, they authorize the retention of what has been delivered or rendered (Art. 1423). Under Article 1424, when a right to sue upon a civil obligation has lapsed by extinctive prescription, the obligor who voluntarily performs the contract cannot recover what he has delivered. Rey paid knowingly, so there is no mistake and solutio indebiti does not apply.",
+    "difficulty": "easy",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)",
+    "reference": "Civil Code Arts. 1423, 1424"
+  },
+  {
+    "id": "rfbt-196",
+    "category": "theory",
+    "question": "Without the knowledge of debtor Gino, his friend Hector paid Gino's P40,000 debt to creditor Ivy. Which statement is CORRECT?",
+    "options": [
+      "Hector may recover from Gino only insofar as the payment has been beneficial to Gino, and he cannot compel Ivy to subrogate him in her rights",
+      "Hector is automatically subrogated to all of Ivy's rights, including any mortgage securing the debt",
+      "The payment is void because it was made without the debtor's knowledge",
+      "Hector may recover nothing from Gino because he paid without Gino's consent"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1236, whoever pays for another may demand from the debtor what he has paid, except that if he paid without the knowledge or against the will of the debtor, he can recover only insofar as the payment has been beneficial to the debtor. Under Article 1237, one who pays on behalf of the debtor without the debtor's knowledge or against his will cannot compel the creditor to subrogate him in his rights, such as those arising from a mortgage, guaranty or penalty. The payment itself is valid and extinguishes Gino's debt to Ivy.",
+    "difficulty": "medium",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)",
+    "reference": "Civil Code Arts. 1236, 1237"
+  },
+  {
+    "id": "rfbt-197",
+    "category": "theory",
+    "question": "Unable to pay his P1,000,000 loan in cash, Jun offered and his creditor accepted Jun's condominium unit in full settlement of the debt. What is this mode of extinguishing the obligation, and what law governs it?",
+    "options": [
+      "Payment by cession, governed by the law on insolvency",
+      "Dation in payment (dacion en pago), governed by the law on sales",
+      "Novation by change of object, governed by the law on donations",
+      "Consignation, governed by the Rules of Court"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 1245, dation in payment, whereby property is alienated to the creditor in satisfaction of a debt in money, is governed by the law of sales. The debtor's obligation is extinguished to the extent agreed upon, here in full. It differs from payment by cession (Art. 1255), where the debtor abandons all of his property to his creditors so that they may apply the proceeds to their credits.",
+    "difficulty": "easy",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)",
+    "reference": "Civil Code Art. 1245"
+  },
+  {
+    "id": "rfbt-198",
+    "category": "theory",
+    "question": "Kiko owes five creditors a total of P5,000,000 and has property worth only P3,000,000. With the creditors' consent, he assigns all his property to them so they may sell it and apply the proceeds to their credits. The net proceeds turn out to be P2,800,000. Absent any contrary stipulation, what is the effect of this payment by cession?",
+    "options": [
+      "Kiko is fully released from all his debts, since he gave up all his property",
+      "Ownership of the property transfers to the creditors, and Kiko is released up to the P3,000,000 value of the property",
+      "Kiko is released from his debts only up to the P2,800,000 net proceeds, and remains liable for the balance",
+      "The cession is void, because it requires the consent of a court"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 1255, the debtor may cede or assign his property to his creditors in payment of his debts. This cession, unless there is a stipulation to the contrary, shall only release the debtor from responsibility for the net proceeds of the thing assigned. Unlike dation in payment, the creditors do not become owners; they are only authorized to sell the property and apply the proceeds. Kiko therefore remains liable for P5,000,000 - P2,800,000 = P2,200,000.",
+    "difficulty": "hard",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)",
+    "reference": "Civil Code Art. 1255"
+  },
+  {
+    "id": "rfbt-199",
+    "category": "theory",
+    "question": "A contract provides that the debtor 'shall not be held liable for any fraud he may commit in the future in the performance of this contract.' What is the status of this stipulation?",
+    "options": [
+      "Valid, because the parties may freely stipulate on the debtor's liability",
+      "Voidable at the option of the creditor within four years",
+      "Valid only if the stipulation is in a public instrument",
+      "Void, because responsibility arising from fraud is demandable in all obligations and any waiver of an action for future fraud is void"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 1171, responsibility arising from fraud is demandable in all obligations, and any waiver of an action for future fraud is void. In contrast, responsibility arising from negligence may be regulated by the courts according to the circumstances (Art. 1172), and a waiver of past fraud that has already been committed and is known may be valid.",
+    "difficulty": "easy",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)",
+    "reference": "Civil Code Art. 1171"
+  },
+  {
+    "id": "rfbt-200",
+    "category": "theory",
+    "question": "A loan agreement fixes a payment date of December 31 but does not say for whose benefit the period was established. Under the Civil Code, the period is presumed to have been established for the benefit of:",
+    "options": [
+      "Both the creditor and the debtor",
+      "The debtor only",
+      "The creditor only",
+      "Neither party, so the obligation is immediately demandable"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1196, whenever in an obligation a period is designated, it is presumed to have been established for the benefit of both the creditor and the debtor, unless from the tenor of the obligation or other circumstances it should appear that the period was established in favor of one or the other. Consequently, the debtor cannot ordinarily compel the creditor to accept payment before the period, nor can the creditor demand payment before it.",
+    "difficulty": "easy",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)",
+    "reference": "Civil Code Art. 1196"
+  },
+  {
+    "id": "rfbt-201",
+    "category": "problem",
+    "question": "Lorna owes Mike two debts, both due: (1) P20,000, unsecured and without interest; and (2) P20,000, bearing 12% annual interest and secured by a mortgage. Lorna paid P20,000 without saying which debt it was for, and Mike issued a receipt without applying it to either debt. To which debt is the payment applied?",
+    "options": [
+      "The unsecured, non-interest-bearing debt, because it is the older debt",
+      "The interest-bearing, secured P20,000 debt, because it is more onerous to the debtor",
+      "Proportionately to both debts, P10,000 each",
+      "Neither, because a payment that is not applied is returned to the debtor"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 1252, the debtor may declare at the time of payment to which debt it shall be applied; if he does not, and the creditor issues a receipt applying it, the debtor cannot complain. Here, neither applied the payment. Under Article 1254, when the payment cannot be applied under the foregoing rules, the debt which is most onerous to the debtor among those due is deemed satisfied. An interest-bearing debt secured by a mortgage is more onerous than an unsecured, non-interest-bearing one, so it is the one extinguished. Proportional application applies only if the debts are of the same nature and burden.",
+    "difficulty": "hard",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)",
+    "reference": "Civil Code Arts. 1252, 1254"
+  },
+  {
+    "id": "rfbt-202",
+    "category": "problem",
+    "question": "In January, Alex borrowed P800,000 from Bea. In June, Alex donated his only real property, a lot worth P1,000,000, to his son, without reserving enough other property to pay Bea. When the loan fell due, Bea could not collect from Alex by any other means. What is the status of the donation and Bea's remedy?",
+    "options": [
+      "The donation is void ab initio, and Bea's action to declare it void is imprescriptible",
+      "The donation is valid and binding, so Bea's only remedy is to sue Alex for damages",
+      "The donation is presumed made in fraud of creditors and is rescissible; Bea may file an action for rescission (accion pauliana) within four years",
+      "The donation is voidable, and only Alex's son may ask for its annulment"
+    ],
+    "answer": 2,
+    "explanation": "Contracts undertaken in fraud of creditors when the latter cannot in any other manner collect the claims due them are rescissible (Art. 1381(3)). Under Article 1387, all contracts by virtue of which the debtor alienates property by gratuitous title are presumed to have been entered into in fraud of creditors when the donor did not reserve sufficient property to pay all debts contracted before the donation. Alex's debt was contracted in January, before the June donation, and he kept nothing to pay it.\n\nRescission is a subsidiary remedy available only when the creditor has no other legal means to obtain reparation (Art. 1383), which is the case here. The action must be commenced within four years (Art. 1389).",
+    "difficulty": "medium",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)",
+    "reference": "Civil Code Arts. 1381(3), 1383, 1387, 1389"
+  },
+  {
+    "id": "rfbt-203",
+    "category": "problem",
+    "question": "Migo, 16 years old, sold his bicycle to Nora, an adult, for P20,000. Migo used P5,000 of the price to pay his school tuition and lost the remaining P15,000 playing online games. Migo's parents later had the sale annulled. How much of the price must Migo restore to Nora?",
+    "options": [
+      "P20,000",
+      "P15,000",
+      "Nothing, because a minor is never obliged to make restitution",
+      "P5,000"
+    ],
+    "answer": 3,
+    "explanation": "Upon annulment, the parties must generally restore to each other the things that were the subject matter of the contract, with their fruits, and the price with its interest (Art. 1398). However, under Article 1399, when the defect of the contract consists in the incapacity of one of the parties, the incapacitated person is not obliged to make any restitution except insofar as he has been benefited by the thing or price received by him.\n\nOnly the P5,000 spent on tuition benefited Migo. The P15,000 lost in online games did not. Migo must restore P5,000, and Nora must return the bicycle.",
+    "difficulty": "hard",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)",
+    "reference": "Civil Code Arts. 1398, 1399"
+  },
+  {
+    "id": "rfbt-204",
+    "category": "theory",
+    "question": "Which of the following is NOT an essential requisite of a contract under Article 1318 of the Civil Code?",
+    "options": [
+      "A particular form, such as a public instrument",
+      "Consent of the contracting parties",
+      "Object certain which is the subject matter of the contract",
+      "Cause of the obligation which is established"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1318, there is no contract unless the following requisites concur: (1) consent of the contracting parties; (2) object certain which is the subject matter of the contract; and (3) cause of the obligation which is established. As a rule, contracts are obligatory in whatever form they may have been entered into, provided all the essential requisites are present (Art. 1356). Form is essential only in exceptional cases where the law requires it for validity, such as donations of immovables.",
+    "difficulty": "easy",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)",
+    "reference": "Civil Code Art. 1318"
+  },
+  {
+    "id": "rfbt-205",
+    "category": "theory",
+    "question": "A loan agreement gives the bank the right to increase the interest rate at any time and in any amount it alone decides, without the borrower's consent and without reference to any market rate. What is the status of this escalation clause?",
+    "options": [
+      "It is valid because the borrower freely signed the agreement",
+      "It is void because it violates the principle of mutuality of contracts",
+      "It is rescissible at the option of the borrower",
+      "It is unenforceable unless ratified by the borrower in writing"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 1308, the contract must bind both contracting parties; its validity or compliance cannot be left to the will of one of them. An escalation clause that allows one party to unilaterally raise the interest rate without the other's assent and without any objective standard violates the principle of mutuality and is void. The Supreme Court has consistently struck down such unilateral increases.",
+    "difficulty": "medium",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)",
+    "reference": "Civil Code Art. 1308"
+  },
+  {
+    "id": "rfbt-206",
+    "category": "theory",
+    "question": "Mario owed Nilo P2,000,000 under a contract of loan. Mario died, leaving an estate worth P1,200,000 to his sole heir, Olga. Nilo demands that Olga personally pay the full P2,000,000. Is Olga liable for the full amount?",
+    "options": [
+      "Yes, because contracts bind the heirs of the parties without limit",
+      "No, because the death of the debtor extinguishes all obligations arising from a loan",
+      "No, because an heir is not liable beyond the value of the property received from the decedent",
+      "Yes, but only if Olga accepted the inheritance in a public instrument"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 1311, contracts take effect only between the parties, their assigns and heirs, except in case where the rights and obligations arising from the contract are not transmissible by their nature, by stipulation, or by provision of law. The same article provides that the heir is not liable beyond the value of the property he received from the decedent. Olga's liability is therefore limited to the P1,200,000 value of the estate. A money debt is transmissible, so it is not extinguished by Mario's death.",
+    "difficulty": "medium",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)",
+    "reference": "Civil Code Art. 1311"
+  },
+  {
+    "id": "rfbt-207",
+    "category": "theory",
+    "question": "In a written contract for the sale of 100 sacks of rice at P1,000 per sack, the total price was mistakenly written as P10,000 instead of P100,000. What is the effect of this mistake?",
+    "options": [
+      "It renders the contract void for lack of a price certain",
+      "It makes the contract voidable because consent was vitiated by mistake",
+      "It makes the contract unenforceable under the Statute of Frauds",
+      "It gives rise only to its correction, since it is a simple mistake of account"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 1331, to invalidate consent, the mistake should refer to the substance of the thing, or to those conditions which principally moved the parties to enter into the contract. A simple mistake of account shall give rise to its correction only. The unit price and quantity were clearly agreed upon; the arithmetical error in the total does not vitiate consent.",
+    "difficulty": "easy",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)",
+    "reference": "Civil Code Art. 1331"
+  },
+  {
+    "id": "rfbt-208",
+    "category": "theory",
+    "question": "Rosa told her debtor Sid, who had long refused to pay a valid P300,000 loan, that she would file a collection case in court unless he signed a promissory note acknowledging the debt. Sid signed the note and later sought to annul it on the ground of intimidation. Will the action prosper?",
+    "options": [
+      "No, because a threat to enforce a just or legal claim through competent authority does not vitiate consent",
+      "Yes, because any threat that causes fear in the other party vitiates consent",
+      "Yes, because the note was signed under undue influence",
+      "No, but only because Sid failed to file the action within one year"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1335, there is intimidation when one of the contracting parties is compelled by a reasonable and well-grounded fear of an imminent and grave evil upon his person or property to give his consent. However, a threat to enforce one's claim through competent authority, if the claim is just or legal, does not vitiate consent. Rosa merely threatened to file a lawful collection suit on a valid debt, so the note is valid.",
+    "difficulty": "medium",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)",
+    "reference": "Civil Code Art. 1335"
+  },
+  {
+    "id": "rfbt-209",
+    "category": "theory",
+    "question": "To hide his car from his creditors, Tony executed a deed of absolute sale of the car in favor of his friend Ugo for P1. Neither of them intended to be bound by the sale, and Tony kept using the car. What is the status of the contract?",
+    "options": [
+      "Valid but rescissible, because it was entered into in fraud of creditors",
+      "Void, because it is absolutely simulated",
+      "Binding as a donation, because it is relatively simulated",
+      "Voidable, because Ugo's consent was obtained through fraud"
+    ],
+    "answer": 1,
+    "explanation": "Simulation of a contract may be absolute or relative. It is absolute when the parties do not intend to be bound at all; it is relative when they conceal their true agreement (Art. 1345). Under Article 1346, an absolutely simulated or fictitious contract is void, while a relatively simulated contract binds the parties to their real agreement if it does not prejudice third persons and is not contrary to law. Since Tony and Ugo never intended any juridical relation, the contract is absolutely simulated and void (see also Art. 1409(2)).",
+    "difficulty": "medium",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)",
+    "reference": "Civil Code Arts. 1345, 1346, 1409(2)"
+  },
+  {
+    "id": "rfbt-210",
+    "category": "theory",
+    "question": "Vic and Wen agreed on a loan secured by a real estate mortgage over Vic's lot. Through the mistake of the lawyer who drafted the document, the instrument they signed was a deed of absolute sale of the lot. There was a true meeting of the minds on the loan and mortgage. What is the proper remedy?",
+    "options": [
+      "Annulment of the contract on the ground of mistake",
+      "Rescission of the contract on the ground of lesion",
+      "Reformation of the instrument",
+      "Declaration of nullity of the contract for absolute simulation"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 1359, when there has been a meeting of the minds of the parties to a contract, but their true intention is not expressed in the instrument purporting to embody the agreement by reason of mistake, fraud, inequitable conduct or accident, one of the parties may ask for the reformation of the instrument so that their true intention may be expressed. Article 1361 specifically allows reformation when a mutual mistake causes the instrument to fail to disclose the parties' real agreement. Annulment applies only when there was no true meeting of the minds because consent was vitiated.",
+    "difficulty": "medium",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)",
+    "reference": "Civil Code Arts. 1359, 1361"
+  },
+  {
+    "id": "rfbt-211",
+    "category": "theory",
+    "question": "Xian, then 17, sold his gaming console to Yna, an adult. After turning 18, Xian received and kept the remaining balance of the price from Yna without any objection. What is the effect of Xian's act?",
+    "options": [
+      "It has no effect, because a voidable contract can be ratified only in writing",
+      "It converts the contract into a rescissible contract",
+      "It makes the contract void, because a minor's contract cannot be ratified",
+      "It is a tacit ratification that cleanses the contract of its defect and extinguishes the action to annul"
+    ],
+    "answer": 3,
+    "explanation": "A contract where one party is incapable of giving consent is voidable (Art. 1390). Ratification extinguishes the action to annul a voidable contract (Art. 1392) and may be express or tacit. Under Article 1393, tacit ratification exists when the person who has a right to invoke the cause of annulment, with knowledge of the reason which renders the contract voidable and after that reason has ceased, executes an act implying an intention to waive his right. Receiving the balance after reaching majority is such an act, and ratification cleanses the contract from all its defects from the moment it was constituted (Art. 1396).",
+    "difficulty": "easy",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)",
+    "reference": "Civil Code Arts. 1392, 1393, 1396"
+  },
+  {
+    "id": "rfbt-212",
+    "category": "theory",
+    "question": "Zeny paid Abe, a government official, P200,000 to award her company a government contract, and Abe did so. When the contract was later cancelled after an audit, Zeny sued Abe to recover the P200,000. Both are being prosecuted for bribery. Will Zeny's action prosper?",
+    "options": [
+      "No, because both parties are in pari delicto, so neither has an action against the other and the money shall be confiscated in favor of the Government",
+      "Yes, because the contract was cancelled, so Abe was unjustly enriched",
+      "Yes, but only for one-half of the amount, as both parties are equally at fault",
+      "No, but Abe must return the P200,000 to Zeny once the criminal case ends"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1411, when the nullity proceeds from the illegality of the cause or object of the contract, and the act constitutes a criminal offense, both parties being in pari delicto, they shall have no action against each other, and both shall be prosecuted. Moreover, the effects or instruments of the crime, including the thing or price of the contract, shall be confiscated in favor of the Government. The illegal purpose was already accomplished, so Zeny cannot invoke the exception for repudiation before the purpose is carried out (Art. 1414).",
+    "difficulty": "hard",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)",
+    "reference": "Civil Code Art. 1411"
+  },
+  {
+    "id": "rfbt-213",
+    "category": "theory",
+    "question": "Under Article 1319 of the Civil Code, when is a contract between parties at a distance (e.g., by letter or courier) perfected?",
+    "options": [
+      "From the time the offeree sends his letter of acceptance",
+      "From the time the acceptance comes to the knowledge of the offeror",
+      "From the time the offeror sends the offer",
+      "From the time the thing is delivered to the offeree"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 1319, consent is manifested by the meeting of the offer and the acceptance upon the thing and the cause. Acceptance made by letter or telegram does not bind the offerer except from the time it came to his knowledge, and the contract, in such a case, is presumed to have been entered into in the place where the offer was made. The Philippines thus follows the cognition (knowledge) theory, not the mailbox (expedition) theory.",
+    "difficulty": "easy",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)",
+    "reference": "Civil Code Art. 1319"
+  },
+  {
+    "id": "rfbt-214",
+    "category": "problem",
+    "question": "Bong bought a residential condominium unit on installment and paid 20 monthly installments of P15,000 each before defaulting. Under the Maceda Law (RA 6552), which statement is CORRECT?",
+    "options": [
+      "Bong is entitled to a cash surrender value of 50% of his total payments, or P150,000",
+      "Bong is entitled to a grace period of one month for every year of installments paid, or one month",
+      "Bong is entitled to a grace period of not less than 60 days from the date the installment became due, and if he still fails to pay, the seller may cancel the contract after 30 days from Bong's receipt of a notice of cancellation or demand for rescission by notarial act, without any refund",
+      "The seller may cancel the contract immediately upon the first default without any notice"
+    ],
+    "answer": 2,
+    "explanation": "Bong paid less than two years of installments (20 months), so Section 3 of RA 6552 (cash surrender value and one month grace per year) does not apply. Under Section 4, where less than two years of installments were paid, the seller shall give the buyer a grace period of not less than sixty (60) days from the date the installment became due. If the buyer fails to pay within the grace period, the seller may cancel the contract after thirty (30) days from the buyer's receipt of the notice of cancellation or the demand for rescission of the contract by a notarial act. No cash surrender value is required.",
+    "difficulty": "medium",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)",
+    "reference": "RA 6552 Sec. 4"
+  },
+  {
+    "id": "rfbt-215",
+    "category": "theory",
+    "question": "Ana, Ben and Carla co-own a parcel of land in equal shares. Carla sold her one-third undivided share to Dan, a stranger, and gave Ana and Ben written notice of the sale. Ana and Ben both want to redeem. Which statement is CORRECT?",
+    "options": [
+      "Ana and Ben may redeem within 4 years from the date of the sale, in any proportion they agree upon",
+      "Only the co-owner who first offers to redeem may do so, and he acquires the entire share",
+      "Legal redemption is not available because Carla sold only an undivided share",
+      "Ana and Ben may exercise legal redemption within 30 days from the written notice, and they may redeem only in proportion to their respective shares in the co-ownership"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 1620, a co-owner of a thing may exercise the right of redemption in case the shares of all the other co-owners or of any of them are sold to a third person. Should two or more co-owners desire to exercise the right of redemption, they may only do so in proportion to the share they may respectively have in the thing owned in common. Under Article 1623, the right of legal redemption shall not be exercised except within thirty (30) days from the notice in writing by the prospective vendor or by the vendor.",
+    "difficulty": "hard",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)",
+    "reference": "Civil Code Arts. 1620, 1623"
+  },
+  {
+    "id": "rfbt-216",
+    "category": "theory",
+    "question": "Seller shipped goods to Buyer on credit through a common carrier. While the goods were still in transit, Seller learned that Buyer had become insolvent. What right may the unpaid Seller exercise?",
+    "options": [
+      "The right of stoppage in transitu, by resuming possession of the goods while they are in transit",
+      "The right of legal redemption",
+      "The right to demand a cash surrender value",
+      "No right, because ownership passed to Buyer upon delivery to the carrier"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1526, the unpaid seller has, among others, the right of stopping the goods in transitu in case of the insolvency of the buyer. Under Article 1530, when the buyer becomes insolvent, the unpaid seller who has parted with the possession of the goods has the right of stopping them in transitu, that is, he may resume possession of the goods at any time while they are in transit and retain them until payment or tender of the price. This right exists even if ownership has passed to the buyer.",
+    "difficulty": "easy",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)",
+    "reference": "Civil Code Arts. 1526, 1530"
+  },
+  {
+    "id": "rfbt-217",
+    "category": "problem",
+    "question": "Eric borrowed P3,000,000 from a bank, secured by a real estate mortgage over his lot. Eric defaulted, and the bank extrajudicially foreclosed the mortgage. The highest bid at the foreclosure sale was P2,200,000. The mortgage contract is silent on deficiency. Ignoring interest and expenses, may the bank recover the deficiency?",
+    "options": [
+      "No, because foreclosure of a mortgage bars any further action for the balance under the Recto Law",
+      "Yes, the bank may sue Eric for the P800,000 deficiency",
+      "No, because the mortgaged lot is deemed to fully satisfy the debt",
+      "Yes, but only up to one-half of the deficiency, or P400,000"
+    ],
+    "answer": 1,
+    "explanation": "A mortgage is merely a security for a loan; it does not extinguish the principal obligation except to the extent of the proceeds applied to it. Act No. 3135, which governs extrajudicial foreclosure of real estate mortgages, does not prohibit the recovery of a deficiency, and settled jurisprudence allows the mortgagee to sue for the balance when the foreclosure proceeds are insufficient.\n\nDeficiency = P3,000,000 - P2,200,000 = P800,000.\n\nThe bar on deficiency under the Recto Law (Art. 1484) applies only to sales of movables on installment where the seller forecloses on the thing sold, not to real estate mortgages securing a loan.",
+    "difficulty": "medium",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)",
+    "reference": "Act No. 3135; Civil Code Art. 2126; settled jurisprudence on deficiency claims"
+  },
+  {
+    "id": "rfbt-218",
+    "category": "problem",
+    "question": "Fil's loan of P400,000 is secured by a perfected PPSA security interest over his delivery van. After Fil defaulted, the secured creditor sold the van in a commercially reasonable manner for P500,000 and incurred P20,000 in reasonable enforcement costs. There are no other secured creditors or competing claimants. How much must the secured creditor remit to Fil?",
+    "options": [
+      "P100,000",
+      "Nothing, because the secured creditor keeps the entire proceeds",
+      "P80,000",
+      "P20,000"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 52 of RA 11057, the secured creditor applies the net proceeds of its enforcement, after deducting the reasonable costs of enforcement, to the secured obligation. Any surplus is paid to subordinate competing claimants who gave notice of their claims, and the balance, if any, is remitted to the grantor. Conversely, the debtor remains liable for any deficiency.\n\nNet proceeds = P500,000 - P20,000 = P480,000.\nApplied to the secured obligation = P400,000.\nSurplus remitted to Fil = P480,000 - P400,000 = P80,000.\n\nKeeping the whole proceeds would amount to a prohibited appropriation beyond the secured obligation.",
+    "difficulty": "hard",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)",
+    "reference": "RA 11057 (PPSA) Sec. 52"
+  },
+  {
+    "id": "rfbt-219",
+    "category": "problem",
+    "question": "Gary, Hans and Ivan are co-guarantors of Dennis's P90,000 debt to Carol, sharing equally among themselves. Dennis became insolvent, and Gary paid Carol the entire P90,000. Ivan is also insolvent. How much may Gary recover from Hans?",
+    "options": [
+      "P30,000",
+      "P60,000",
+      "P90,000",
+      "P45,000"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 2073, when there are two or more guarantors of the same debtor and for the same debt, the one among them who has paid may demand of each of the others the share which is proportionally owing from him. If any of the guarantors should be insolvent, his share shall be borne by the others, including the payer, in the same proportion. This applies when payment was made by virtue of a judicial demand or when the principal debtor is insolvent, as here.\n\nEach share = P90,000 / 3 = P30,000.\nIvan's P30,000 share is borne equally by Gary and Hans = P15,000 each.\nGary may recover from Hans = P30,000 + P15,000 = P45,000.",
+    "difficulty": "medium",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)",
+    "reference": "Civil Code Art. 2073"
+  },
+  {
+    "id": "rfbt-220",
+    "category": "theory",
+    "question": "The partners of ABC Partnership agreed to let an independent accountant designate each partner's share in the profits and losses. Partner Bert received the accountant's designation on January 10 but raised no objection until June 1, when he claimed it was unfair. May Bert still impugn the designation?",
+    "options": [
+      "No, because he failed to impugn it within three months from the time he had knowledge of it",
+      "Yes, because a designation by a third person may be impugned at any time",
+      "Yes, because the designation of shares can be made only by the partners themselves",
+      "No, because a designation by a third person can never be impugned"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1798, if the partners have agreed to intrust to a third person the designation of the share of each one in the profits and losses, such designation may be impugned only when it is manifestly inequitable. In no case may a partner who has begun to execute the decision of the third person, or who has not impugned the same within a period of three months from the time he had knowledge thereof, complain of such decision. Bert waited almost five months, so he can no longer complain.",
+    "difficulty": "medium",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)",
+    "reference": "Civil Code Art. 1798"
+  },
+  {
+    "id": "rfbt-221",
+    "category": "problem",
+    "question": "Partners Ana, Ben and Cris owed a creditor P300,000 on a partnership contract entered into before Dino was admitted as a new partner. After Dino's admission, all partnership assets, totaling P120,000, were applied to the debt. How much may the creditor collect from Ana's separate property?",
+    "options": [
+      "P45,000",
+      "P60,000",
+      "P180,000",
+      "Nothing, because only partnership property answers for the debt"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 1826, a person admitted as a partner into an existing partnership is liable for all the obligations of the partnership arising before his admission as though he had been a partner when they were incurred, except that this liability shall be satisfied only out of partnership property. Dino's separate property therefore cannot be reached for this prior debt.\n\nUnder Article 1816, the partners at the time the debt was incurred are liable pro rata with their separate property after partnership assets are exhausted.\n\nUnpaid balance = P300,000 - P120,000 = P180,000.\nAna's share = P180,000 / 3 (Ana, Ben and Cris) = P60,000.",
+    "difficulty": "hard",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)",
+    "reference": "Civil Code Arts. 1816, 1826"
+  },
+  {
+    "id": "rfbt-222",
+    "category": "problem",
+    "question": "The certificate of a limited partnership states that limited partner Lito has contributed P150,000 in cash. In fact, Lito has actually contributed only P100,000. Partnership creditors remain unpaid. For how much more is Lito liable to the partnership?",
+    "options": [
+      "Nothing, because a limited partner is liable only to the extent of what he actually contributed",
+      "P150,000, the full contribution stated in the certificate",
+      "P50,000, the difference between the contribution stated in the certificate and that actually made",
+      "An unlimited amount, because a false certificate makes him a general partner"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 1858, a limited partner is liable to the partnership (1) for the difference between his contribution as actually made and that stated in the certificate as having been made; and (2) for any unpaid contribution which he agreed in the certificate to make in the future. The amount stated in the certificate is relied upon by creditors.\n\nLiability = P150,000 stated - P100,000 actually made = P50,000.\n\nA limited partner becomes liable as a general partner only in specific cases, such as taking part in the control of the business (Art. 1848) or allowing his surname in the firm name (Art. 1846).",
+    "difficulty": "hard",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)",
+    "reference": "Civil Code Art. 1858"
+  },
+  {
+    "id": "rfbt-223",
+    "category": "theory",
+    "question": "Diana and Elmer formed a universal partnership of profits. At the time of the contract, Diana owned a house and lot and Elmer owned a car. Which statement is CORRECT?",
+    "options": [
+      "Ownership of the house and lot and the car passes to the partnership",
+      "Ownership of the car passes to the partnership, but the house and lot remains Diana's",
+      "The partnership is void because a universal partnership of profits cannot include property",
+      "Diana and Elmer each retain ownership of their house and lot and car, with only the usufruct passing to the partnership"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 1785, a universal partnership of profits comprises all that the partners may acquire by their industry or work during the existence of the partnership. Movable or immovable property which each of the partners may possess at the time of the celebration of the contract shall continue to pertain exclusively to each, only the usufruct passing to the partnership. This differs from a universal partnership of all present property, where the property belonging to each partner becomes common property (Art. 1778).",
+    "difficulty": "medium",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)",
+    "reference": "Civil Code Art. 1785"
+  },
+  {
+    "id": "rfbt-224",
+    "category": "theory",
+    "question": "Spouses Fred and Gina, married under a regime of complete separation of property, want to form a universal partnership. May they validly do so?",
+    "options": [
+      "No, because persons who are prohibited from giving each other any donation or advantage cannot enter into a universal partnership",
+      "Yes, because they are under a regime of complete separation of property",
+      "Yes, provided the partnership contract is in a public instrument",
+      "No, because spouses can never be partners in any kind of partnership"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1782 of the Civil Code, persons who are prohibited from giving each other any donation or advantage cannot enter into a universal partnership. Under Article 87 of the Family Code, donations between spouses during the marriage are void, except moderate gifts on the occasion of family rejoicing, regardless of their property regime. Spouses may, however, form a particular partnership.",
+    "difficulty": "easy",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)",
+    "reference": "Civil Code Art. 1782; Family Code Art. 87"
+  },
+  {
+    "id": "rfbt-225",
+    "category": "theory",
+    "question": "Hugo is not a partner of the XYZ trading partnership, but he consented to being represented in the partnership's brochures as one of its partners. Relying on the brochure, Supplier extended P500,000 credit to the partnership. The partnership cannot pay. What is Hugo's liability to Supplier?",
+    "options": [
+      "Hugo is not liable at all, because he is not a real partner",
+      "Hugo is liable as though he were an actual member of the partnership, because he is a partner by estoppel",
+      "Hugo is liable only if he received a share of the profits",
+      "Hugo is liable only for one-half of the obligation as a penalty"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 1825, when a person, by words spoken or written or by conduct, represents himself, or consents to another representing him to anyone, as a partner in an existing partnership, he is liable to any such persons to whom such representation has been made, who have, on the faith of such representation, given credit to the actual or apparent partnership. If he has made or consented to the representation publicly, he is liable whether or not the representation was made with his knowledge to the person extending credit. Hugo is a partner by estoppel and is liable as though he were an actual member.",
+    "difficulty": "medium",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)",
+    "reference": "Civil Code Art. 1825"
+  },
+  {
+    "id": "rfbt-226",
+    "category": "theory",
+    "question": "Partners Ivy and Jay were both appointed managing partners without any specification of their respective duties and without any stipulation that one may not act without the other's consent. Ivy wanted to buy a delivery truck for the partnership, but Jay opposed. How is the matter resolved?",
+    "options": [
+      "Ivy's act prevails because each managing partner may act separately",
+      "Jay's opposition automatically prevails because the concurrence of all managing partners is required",
+      "By the decision of the majority of the managing partners, and in case of a tie, by the partners owning the controlling interest",
+      "By the unanimous vote of all partners, including non-managing partners"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 1801, if two or more partners have been intrusted with the management of the partnership without specification of their respective duties, or without a stipulation that one of them shall not act without the consent of all the others, each one may separately execute all acts of administration. But if any of them should oppose the acts of the others, the decision of the majority shall prevail. In case of a tie, the matter shall be decided by the partners owning the controlling interest. With only two managing partners opposing each other, there is a tie.",
+    "difficulty": "hard",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)",
+    "reference": "Civil Code Art. 1801"
+  },
+  {
+    "id": "rfbt-227",
+    "category": "theory",
+    "question": "The articles of partnership provide that none of the three managing partners shall act without the consent of the others. One managing partner is abroad and cannot be reached. Which statement is CORRECT about the authority of the two remaining managing partners?",
+    "options": [
+      "The two may act alone because they constitute a majority of the managing partners",
+      "The two may act alone on any matter, because absence of a partner always dispenses with his consent",
+      "Only the partners owning the controlling interest may act during the absence",
+      "The concurrence of all three is necessary, and the absence of one does not excuse it, unless there is imminent danger of grave or irreparable injury to the partnership"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 1802, in case it should have been stipulated that none of the managing partners shall act without the consent of the others, the concurrence of all shall be necessary for the validity of the acts, and the absence or disability of any one of them cannot be alleged, unless there is imminent danger of grave or irreparable injury to the partnership.",
+    "difficulty": "hard",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)",
+    "reference": "Civil Code Art. 1802"
+  },
+  {
+    "id": "rfbt-228",
+    "category": "theory",
+    "question": "Under the Civil Code, what is the effect of the dissolution of a partnership on its existence?",
+    "options": [
+      "The partnership is not terminated, but continues until the winding up of partnership affairs is completed",
+      "The partnership is immediately terminated and its juridical personality is extinguished",
+      "The partnership continues indefinitely unless a court orders its termination",
+      "The partnership is converted into a co-ownership among the partners"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1828, the dissolution of a partnership is the change in the relation of the partners caused by any partner ceasing to be associated in the carrying on of the business. Under Article 1829, on dissolution the partnership is not terminated, but continues until the winding up of partnership affairs is completed. Dissolution, winding up, and termination are thus distinct stages.",
+    "difficulty": "easy",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)",
+    "reference": "Civil Code Arts. 1828, 1829"
+  },
+  {
+    "id": "rfbt-229",
+    "category": "theory",
+    "question": "Karl, a capitalist partner in a hardware store partnership, secretly opened his own hardware store in the same city, earning P200,000 in profits. The partnership agreement contains no stipulation allowing this. What are the consequences under the Civil Code?",
+    "options": [
+      "Karl may keep the profits because only industrial partners are prohibited from engaging in other businesses",
+      "Karl must bring to the common funds the P200,000 profits and personally bear any losses of his own store",
+      "Karl is automatically expelled and loses his capital contribution",
+      "Karl must pay the partnership twice the profits he earned as a penalty"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 1808, the capitalist partners cannot engage for their own account in any operation which is of the kind of business in which the partnership is engaged, unless there is a stipulation to the contrary. Any capitalist partner violating this shall bring to the common funds any profits accruing to him from his transactions, and shall personally bear all the losses. (An industrial partner, by contrast, cannot engage in any business at all for himself without the partnership's consent under Article 1789.)",
+    "difficulty": "medium",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)",
+    "reference": "Civil Code Art. 1808"
+  },
+  {
+    "id": "rfbt-230",
+    "category": "problem",
+    "question": "After dissolution, a partnership's assets were converted into P600,000 cash. Liabilities are: outside creditors, P200,000; and a loan from partner Ana, P50,000. Capital balances are Ana, P150,000, and Ben, P100,000. Profits are shared equally. How much will Ana receive in total in the final settlement?",
+    "options": [
+      "P200,000",
+      "P150,000",
+      "P250,000",
+      "P300,000"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 1839, partnership liabilities rank in this order: (1) those owing to creditors other than partners; (2) those owing to partners other than for capital and profits; (3) those owing to partners in respect of capital; and (4) those owing to partners as profits.\n\nCash P600,000 - outside creditors P200,000 = P400,000\nLess: Ana's loan P50,000 = P350,000\nLess: capital (P150,000 + P100,000) = P100,000 remaining as profits\nEach partner's profit share = P100,000 / 2 = P50,000\n\nAna receives: loan P50,000 + capital P150,000 + profits P50,000 = P250,000.",
+    "difficulty": "medium",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)",
+    "reference": "Civil Code Art. 1839"
+  },
+  {
+    "id": "rfbt-231",
+    "category": "theory",
+    "question": "While delivering goods to a customer in the ordinary course of the partnership's business, partner Leo negligently ran over a pedestrian, who suffered P400,000 in damages. Who is liable to the pedestrian?",
+    "options": [
+      "Only Leo, because the negligence was his personal act",
+      "Only the partnership, and the partners are not liable at all",
+      "The partners jointly and pro rata, but only after the partnership assets are exhausted",
+      "The partnership and all the partners, who are solidarily liable with the partnership"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 1822, where by any wrongful act or omission of any partner acting in the ordinary course of the business of the partnership, loss or injury is caused to any person not being a partner, the partnership is liable therefor to the same extent as the partner so acting. Under Article 1824, all partners are liable solidarily with the partnership for everything chargeable to the partnership under Articles 1822 and 1823. This differs from contractual obligations, where liability is pro rata and subsidiary (Art. 1816).",
+    "difficulty": "medium",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)",
+    "reference": "Civil Code Arts. 1822, 1824"
+  },
+  {
+    "id": "rfbt-232",
+    "category": "theory",
+    "question": "Under the partnership agreement, Mona promised to contribute P500,000 on January 2. She paid only on July 2, without any demand having been made by the partnership. What is Mona's liability?",
+    "options": [
+      "She is liable for interest and damages from January 2, the time she should have complied, without need of demand",
+      "She is not liable for interest because no demand was made",
+      "She is liable for interest only from the date of a judicial demand",
+      "She is liable only for damages, but not for interest, because she eventually paid"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1788, a partner who has undertaken to contribute a sum of money and fails to do so becomes a debtor for the interest and damages from the time he should have complied with his obligation. The same rule applies to any amount he may have taken from the partnership coffers. This is an exception to the general rule that demand is needed to put the debtor in delay (Art. 1169), because the law itself so provides.",
+    "difficulty": "medium",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)",
+    "reference": "Civil Code Art. 1788"
+  },
+  {
+    "id": "rfbt-233",
+    "category": "problem",
+    "question": "After the required allocations to statutory funds and interest on share capital, a primary cooperative has P200,000 left for patronage refunds. Total patronage of all members during the year was P4,000,000. Member Nena's patronage was P100,000. How much patronage refund will Nena receive?",
+    "options": [
+      "P2,000",
+      "P5,000",
+      "P10,000",
+      "P20,000"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 86 of RA 9520, the remaining net surplus after allocations to the reserve fund, education and training fund, community development fund, optional fund, and interest on share capital is distributed to members as patronage refunds in proportion to their patronage of the cooperative's business.\n\nRefund rate = P200,000 / P4,000,000 = 5% of patronage.\nNena's refund = P100,000 x 5% = P5,000.",
+    "difficulty": "easy",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
+    "reference": "RA 9520 Art. 86"
+  },
+  {
+    "id": "rfbt-234",
+    "category": "problem",
+    "question": "A cooperative allocated P300,000 of its net surplus to interest on share capital, which under its bylaws is distributed in proportion to members' paid-up share capital. Total paid-up share capital is P3,000,000. Member Oscar's paid-up share capital is P80,000, and his subscribed but unpaid share capital is another P20,000. How much interest on share capital will Oscar receive?",
+    "options": [
+      "P10,000",
+      "P2,400",
+      "P8,000",
+      "P6,000"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 86 of RA 9520, interest on share capital is paid on the members' share capital, and the bylaws here provide for distribution in proportion to paid-up share capital. Unpaid subscriptions do not earn interest on share capital.\n\nRate = P300,000 / P3,000,000 = 10% of paid-up share capital.\nOscar's interest = P80,000 x 10% = P8,000.\n\nP10,000 wrongly includes the unpaid P20,000 subscription.",
+    "difficulty": "medium",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
+    "reference": "RA 9520 Art. 86"
+  },
+  {
+    "id": "rfbt-235",
+    "category": "theory",
+    "question": "Under the Philippine Cooperative Code of 2008 (RA 9520), which body is the highest policy-making body of a cooperative?",
+    "options": [
+      "The board of directors",
+      "The Cooperative Development Authority",
+      "The audit committee",
+      "The general assembly"
+    ],
+    "answer": 3,
+    "explanation": "Under RA 9520, the general assembly, composed of the members who are entitled to vote, is the highest policy-making body of the cooperative. Among its exclusive powers are to determine and approve amendments to the articles and bylaws, to elect or appoint the members of the board of directors and remove them for cause, and to approve developmental plans of the cooperative. The board of directors manages the affairs of the cooperative, while the CDA is the registering and regulatory government agency.",
+    "difficulty": "easy",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
+    "reference": "RA 9520 Arts. 34, 35"
+  },
+  {
+    "id": "rfbt-236",
+    "category": "theory",
+    "question": "Under RA 9520, what limits apply to the term of office of a member of a cooperative's board of directors?",
+    "options": [
+      "A term fixed in the bylaws not exceeding two years, and no director may serve for more than three consecutive terms",
+      "A term of one year, with no limit on the number of consecutive terms",
+      "A term not exceeding three years, and no director may serve for more than two consecutive terms",
+      "A term of five years, renewable once"
+    ],
+    "answer": 0,
+    "explanation": "Under RA 9520, the board of directors is composed of not less than five nor more than fifteen members elected by the general assembly for a term fixed in the bylaws but not exceeding two (2) years, and they hold office until their successors are duly elected and qualified, or until duly removed. However, no director shall serve for more than three (3) consecutive terms.",
+    "difficulty": "medium",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
+    "reference": "RA 9520 Art. 37"
+  },
+  {
+    "id": "rfbt-237",
+    "category": "theory",
+    "question": "A cooperative whose main business is to promote and undertake savings and lending services among its members, generating a common pool of funds to provide loans for productive and provident purposes, is classified under RA 9520 as a:",
+    "options": [
+      "Consumers cooperative",
+      "Credit cooperative",
+      "Marketing cooperative",
+      "Producers cooperative"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 23 of RA 9520, a credit cooperative is one that promotes and undertakes savings and lending services among its members. It generates a common pool of funds in order to provide financial assistance to its members for productive and provident purposes. A consumers cooperative procures and distributes commodities to members; a producers cooperative undertakes joint production; and a marketing cooperative engages in the supply of production inputs and markets members' products.",
+    "difficulty": "easy",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
+    "reference": "RA 9520 Art. 23"
+  },
+  {
+    "id": "rfbt-238",
+    "category": "theory",
+    "question": "A cooperative whose members are all primary cooperatives is classified, in terms of membership, as a:",
+    "options": [
+      "Primary cooperative",
+      "Tertiary cooperative",
+      "Secondary cooperative",
+      "Laboratory cooperative"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 24 of RA 9520, in terms of membership, cooperatives are categorized as: (1) primary, whose members are natural persons; (2) secondary, whose members are primary cooperatives; and (3) tertiary, whose members are secondary cooperatives. A laboratory cooperative is composed of minors and is attached to a duly registered cooperative.",
+    "difficulty": "easy",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
+    "reference": "RA 9520 Art. 24"
+  },
+  {
+    "id": "rfbt-239",
+    "category": "theory",
+    "question": "Which of the following is NOT one of the cooperative principles under Article 4 of RA 9520?",
+    "options": [
+      "Voluntary and open membership",
+      "Democratic member control",
+      "Concern for community",
+      "Maximization of profits for investors"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 4 of RA 9520, every cooperative shall conduct its affairs in accordance with the universally accepted principles of cooperation: (1) voluntary and open membership; (2) democratic member control; (3) member economic participation; (4) autonomy and independence; (5) education, training and information; (6) cooperation among cooperatives; and (7) concern for community. Maximizing profits for investors is contrary to the cooperative's service-oriented character.",
+    "difficulty": "easy",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
+    "reference": "RA 9520 Art. 4"
+  },
+  {
+    "id": "rfbt-240",
+    "category": "problem",
+    "question": "Paolo's house was insured under a valued policy stating that the house shall be valued at P2,000,000. A fire totally destroyed the house, whose actual value at that time was only P1,500,000. There was no fraud or mistake in fixing the agreed value. How much may Paolo recover?",
+    "options": [
+      "P2,000,000",
+      "P1,500,000",
+      "P1,750,000",
+      "P500,000"
+    ],
+    "answer": 0,
+    "explanation": "A policy is either open, valued or running (Sec. 59). Under Section 61, a valued policy is one which expresses on its face an agreement that the thing insured shall be valued at a specific sum. In the absence of fraud or mistake, the agreed valuation is conclusive between the parties, so in case of total loss the insured recovers the agreed value.\n\nPaolo recovers P2,000,000, even if the actual value was lower. Under an open policy, by contrast, he would recover only the actual loss of P1,500,000.",
+    "difficulty": "medium",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
+    "reference": "PD 1460 / RA 10607 Secs. 59, 61"
+  },
+  {
+    "id": "rfbt-241",
+    "category": "problem",
+    "question": "Quina insured her warehouse for P1,000,000 under an open policy. A fire totally destroyed the warehouse, whose actual value at the time of loss was P800,000. How much may Quina recover from the insurer?",
+    "options": [
+      "P1,000,000",
+      "P800,000",
+      "P900,000",
+      "P200,000"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 60, an open policy is one in which the value of the thing insured is not agreed upon but is left to be ascertained in case of loss. Property insurance is a contract of indemnity, so the insured recovers only the actual loss, but not more than the face amount of the policy.\n\nActual loss = P800,000, which is below the P1,000,000 face amount, so Quina recovers P800,000.",
+    "difficulty": "medium",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
+    "reference": "PD 1460 / RA 10607 Sec. 60"
+  },
+  {
+    "id": "rfbt-242",
+    "category": "theory",
+    "question": "Under Section 10 of the Insurance Code, which of the following persons does NOT have an insurable interest in the life of the person to be insured?",
+    "options": [
+      "A wife, in the life of her husband",
+      "A creditor, in the life of his debtor",
+      "A fan, in the life of a famous actor he admires",
+      "A student, in the life of the uncle on whom he depends for his education"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 10, every person has an insurable interest in the life and health of: (a) himself, his spouse and his children; (b) any person on whom he depends wholly or in part for education or support, or in whom he has a pecuniary interest; (c) any person under a legal obligation to him for the payment of money, or respecting property or services, of which death or illness might delay or prevent the performance; and (d) any person upon whose life any estate or interest vested in him depends. A mere fan has no pecuniary interest in the actor's life.",
+    "difficulty": "easy",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
+    "reference": "PD 1460 / RA 10607 Sec. 10"
+  },
+  {
+    "id": "rfbt-243",
+    "category": "theory",
+    "question": "Rico obtained a life insurance policy naming his wife Sara as beneficiary. The policy states that Rico expressly waives his right to change the beneficiary. Rico later wants to substitute his son as beneficiary without Sara's consent. May he do so?",
+    "options": [
+      "Yes, because the insured always retains the right to change the beneficiary during his lifetime",
+      "Yes, provided he notifies the insurer in writing before his death",
+      "No, because a spouse can never be removed as beneficiary of a life policy",
+      "No, because the insured may change the beneficiary only if he has not expressly waived this right in the policy"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 11, as amended by RA 10607, the insured shall have the right to change the beneficiary he designated in the policy, unless he has expressly waived this right in said policy. Because Rico expressly waived the right, Sara's designation is irrevocable and cannot be changed without her consent. The same section also provides that if the insured does not change the beneficiary during his lifetime, the designation is deemed irrevocable.",
+    "difficulty": "medium",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
+    "reference": "PD 1460 / RA 10607 Sec. 11"
+  },
+  {
+    "id": "rfbt-244",
+    "category": "theory",
+    "question": "Tess, the sole beneficiary of her husband Ulay's life insurance policy, was convicted as principal for willfully killing him. There are no other beneficiaries, and the policy is silent on this situation. To whom shall the proceeds be paid?",
+    "options": [
+      "To the estate of the insured, Ulay",
+      "To Tess, because a beneficiary's interest is vested upon designation",
+      "To the insurer, which is released from liability",
+      "To the nearest relative of Tess"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 12, as amended by RA 10607, the interest of a beneficiary in a life insurance policy shall be forfeited when the beneficiary is the principal, accomplice, or accessory in willfully bringing about the death of the insured. In such a case, the share forfeited shall pass on to the other beneficiaries, unless otherwise disqualified. In the absence of other beneficiaries, the proceeds shall be paid in accordance with the policy contract; if the policy contract is silent, the proceeds shall be paid to the estate of the insured.",
+    "difficulty": "hard",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
+    "reference": "PD 1460 / RA 10607 Sec. 12"
+  },
+  {
+    "id": "rfbt-245",
+    "category": "theory",
+    "question": "Victor, the only son of a wealthy landowner, insured his father's mansion against fire in his own name, on the expectation that he would inherit it someday. Victor has no other right or interest in the mansion. Does Victor have an insurable interest in it?",
+    "options": [
+      "Yes, because a compulsory heir always has an insurable interest in his parent's property",
+      "No, because a mere expectancy not coupled with an existing interest is not an insurable interest",
+      "Yes, because any person who would suffer from the loss of the property has an insurable interest",
+      "No, because only the registered owner may ever insure a property"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 14, an insurable interest in property may consist in: (a) an existing interest; (b) an inchoate interest founded on an existing interest; or (c) an expectancy coupled with an existing interest in that out of which the expectancy arises. Victor's hope of inheriting is a mere expectancy not founded on any existing interest, since successional rights vest only upon the death of the decedent. Persons other than the owner, such as a mortgagee or lessee, may also have an insurable interest, so it is wrong to say that only the registered owner may insure a property.",
+    "difficulty": "medium",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
+    "reference": "PD 1460 / RA 10607 Secs. 13, 14"
+  },
+  {
+    "id": "rfbt-246",
+    "category": "theory",
+    "question": "Under Section 48 of the Insurance Code, whenever a right to rescind a contract of insurance is given to the insurer, when must that right be exercised?",
+    "options": [
+      "Within one year from the date the loss occurred",
+      "At any time, even after judgment on the policy",
+      "Previous to the commencement of an action on the contract",
+      "Only after the insured has been paid the proceeds"
+    ],
+    "answer": 2,
+    "explanation": "The first paragraph of Section 48 provides that whenever a right to rescind a contract of insurance is given to the insurer by any provision of the chapter on concealment, representation and warranties, such right must be exercised previous to the commencement of an action on the contract. The second paragraph adds the incontestability rule for life policies in force for two years during the insured's lifetime.",
+    "difficulty": "easy",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
+    "reference": "PD 1460 / RA 10607 Sec. 48"
+  },
+  {
+    "id": "rfbt-247",
+    "category": "theory",
+    "question": "Wilma's house was insured against fire. She fell asleep while a candle was burning, and the resulting fire destroyed the house. There was no intent on her part to cause the fire. Is the insurer liable?",
+    "options": [
+      "No, because the loss was caused by the insured's own act",
+      "No, because negligence of the insured voids a fire insurance policy",
+      "Yes, but only for one-half of the loss because of contributory negligence",
+      "Yes, because the insurer is not exonerated by the mere negligence of the insured"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 87, an insurer is not liable for a loss caused by the wilful act or through the connivance of the insured; but he is not exonerated by the negligence of the insured, or of the insurance agents or others. Wilma was merely negligent and did not willfully cause the fire, so the loss is covered.",
+    "difficulty": "easy",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
+    "reference": "PD 1460 / RA 10607 Sec. 87"
+  },
+  {
+    "id": "rfbt-248",
+    "category": "problem",
+    "question": "Xavier's P1,000,000 individual life insurance policy has an annual premium of P20,000 due on March 1. Xavier failed to pay on March 1 and died on March 20 without having paid. The policy provides the statutory 30-day grace period. How much will the beneficiary receive?",
+    "options": [
+      "P980,000",
+      "P1,000,000",
+      "Nothing, because the policy lapsed on March 1",
+      "P500,000"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 233(a) of the Insurance Code, as amended by RA 10607, an individual life policy must provide that the insured is entitled to a grace period of thirty days or one month within which the payment of any premium after the first may be made, during which the policy continues in full force. If a claim arises during the grace period, the overdue premium may be deducted from the settlement.\n\nXavier died within the grace period, so the policy was in force.\nProceeds = P1,000,000 - P20,000 unpaid premium = P980,000.",
+    "difficulty": "medium",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
+    "reference": "PD 1460 / RA 10607 Sec. 233(a)"
+  },
+  {
+    "id": "rfbt-249",
+    "category": "problem",
+    "question": "Yael's insured car was damaged by the negligence of Zandro, causing P300,000 in damage. Yael's insurer paid her P250,000 under the policy. How much may Yael still recover from Zandro?",
+    "options": [
+      "P300,000",
+      "P50,000",
+      "Nothing, because the insurer's payment extinguished her claim",
+      "P250,000"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 2207 of the Civil Code, if the plaintiff's property has been insured and he has received indemnity from the insurance company for the injury or loss, the insurance company shall be subrogated to the rights of the insured against the wrongdoer. If the amount paid by the insurance company does not fully cover the injury or loss, the aggrieved party shall be entitled to recover the deficiency from the person causing the loss.\n\nDeficiency = P300,000 - P250,000 = P50,000. The insurer, as subrogee, may recover the P250,000 it paid from Zandro.",
+    "difficulty": "medium",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
+    "reference": "Civil Code Art. 2207"
+  },
+  {
+    "id": "rfbt-250",
+    "category": "theory",
+    "question": "The articles of incorporation of Alpha Corp. classify certain shares as founders' shares and grant them the exclusive right to vote and be voted for in the election of directors. Under Section 7 of the Revised Corporation Code, what is the maximum duration of this exclusive right?",
+    "options": [
+      "A limited period not exceeding ten (10) years from the date of incorporation",
+      "For as long as the founders remain stockholders",
+      "A limited period not exceeding five (5) years from the date of incorporation",
+      "Such exclusive right is not allowed under the Revised Corporation Code"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 7 of RA 11232, founders' shares classified as such in the articles of incorporation may be given certain rights and privileges not enjoyed by the owners of other stocks. Where the exclusive right to vote and be voted for in the election of directors is granted, it must be for a limited period not to exceed five (5) years from the date of incorporation. Such exclusive right shall not be allowed if its exercise will violate the Anti-Dummy Law (CA 108), the Foreign Investments Act (RA 7042), and other pertinent laws.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 7"
+  },
+  {
+    "id": "rfbt-251",
+    "category": "theory",
+    "question": "Holders of non-voting preferred shares are nevertheless entitled to vote on certain fundamental corporate matters under Section 6 of the Revised Corporation Code. Which of the following is NOT one of those matters?",
+    "options": [
+      "Merger or consolidation of the corporation with another corporation",
+      "Increase or decrease of the authorized capital stock",
+      "Dissolution of the corporation",
+      "Election of the board of directors"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 6 of RA 11232, where the articles of incorporation provide for non-voting shares, the holders of such shares shall nevertheless be entitled to vote on: (1) amendment of the articles of incorporation; (2) adoption and amendment of bylaws; (3) sale, lease, exchange, mortgage, pledge or other disposition of all or substantially all of the corporate property; (4) incurring, creating or increasing bonded indebtedness; (5) increase or decrease of authorized capital stock; (6) merger or consolidation; (7) investment of corporate funds in another corporation or business; and (8) dissolution. The election of directors is not included.",
+    "difficulty": "hard",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 6"
+  },
+  {
+    "id": "rfbt-252",
+    "category": "theory",
+    "question": "Which of the following corporations may validly issue no-par value shares under the Revised Corporation Code?",
+    "options": [
+      "A domestic corporation engaged in manufacturing furniture",
+      "A commercial bank",
+      "An insurance company",
+      "A public utility"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 6 of RA 11232, banks, trust, insurance, and preneed companies, public utilities, building and loan associations, and other corporations authorized to obtain or access funds from the public, whether publicly listed or not, shall not be permitted to issue no-par value shares of stock. No-par value shares may not be issued for a consideration less than P5.00 per share, and the entire consideration received is treated as capital and is not available for distribution as dividends.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 6"
+  },
+  {
+    "id": "rfbt-253",
+    "category": "theory",
+    "question": "Under Section 61 of the Revised Corporation Code, which of the following may NOT serve as valid consideration for the issuance of shares of stock?",
+    "options": [
+      "Labor already performed for or services actually rendered to the corporation",
+      "A promissory note of the subscriber",
+      "Previously incurred indebtedness of the corporation",
+      "Property actually received by the corporation, valued at its fair value"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 61 of RA 11232, stocks shall not be issued for a consideration less than the par or issued price thereof. Consideration may be: (a) actual cash paid; (b) property, tangible or intangible, actually received by the corporation and necessary or convenient for its use and lawful purposes at a fair valuation; (c) labor performed for or services actually rendered to the corporation; (d) previously incurred indebtedness of the corporation; (e) amounts transferred from unrestricted retained earnings to stated capital; (f) outstanding shares exchanged for stocks in the event of reclassification or conversion; (g) shares of stock in another corporation; and/or (h) other generally accepted forms of consideration. Promissory notes and future services are expressly excluded.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 61"
+  },
+  {
+    "id": "rfbt-254",
+    "category": "theory",
+    "question": "Before Beta Corp. was incorporated, Carlo subscribed to 1,000 of its shares. Two months later, and before the articles of incorporation were submitted to the SEC, Carlo wanted to revoke his subscription. The other subscribers did not consent. May Carlo revoke?",
+    "options": [
+      "Yes, because a subscription is not binding until the corporation is incorporated",
+      "Yes, because he may revoke at any time before the articles of incorporation are submitted to the SEC",
+      "No, because a pre-incorporation subscription is irrevocable for at least six months from the date of subscription, unless all other subscribers consent or the corporation fails to incorporate within that period",
+      "No, because a pre-incorporation subscription can never be revoked under any circumstance"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 60 of RA 11232, a subscription of shares in a corporation still to be formed shall be irrevocable for a period of at least six (6) months from the date of subscription, unless all the other subscribers consent to the revocation, or the corporation fails to incorporate within the same period or within a longer period stipulated in the contract of subscription. No pre-incorporation subscription may be revoked after the articles of incorporation are submitted to the SEC. Carlo is still within six months and the other subscribers did not consent.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 60"
+  },
+  {
+    "id": "rfbt-255",
+    "category": "theory",
+    "question": "Dina sold her 500 shares in Gamma Corp. to Ed by endorsing and delivering the stock certificate. The transfer was never recorded in the stock and transfer book. Gamma Corp. later declared cash dividends. Which statement is CORRECT?",
+    "options": [
+      "The transfer is void because it was not recorded in the stock and transfer book",
+      "Gamma Corp. must pay the dividends to Ed because he holds the endorsed certificate",
+      "The transfer is valid against everyone, including the corporation, from the moment of delivery",
+      "The transfer is valid between Dina and Ed, but until it is recorded, Gamma Corp. may treat Dina as the stockholder entitled to the dividends"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 62 of RA 11232, shares of stock may be transferred by delivery of the certificate endorsed by the owner, but no transfer shall be valid, except as between the parties, until the transfer is recorded in the books of the corporation showing the names of the parties, the date of transfer, and the number of the certificates and shares transferred. Until recording, the corporation may rightfully treat the registered owner, Dina, as the stockholder for purposes of dividends and voting. Ed may recover the dividends from Dina.",
+    "difficulty": "hard",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 62"
+  },
+  {
+    "id": "rfbt-256",
+    "category": "theory",
+    "question": "Under Section 17 of the Revised Corporation Code, when will the SEC disapprove a proposed corporate name?",
+    "options": [
+      "When it is not distinguishable from a name already reserved or registered, is protected by law, or is contrary to law, rules and regulations",
+      "When it does not contain the name of at least one incorporator",
+      "When it is in a language other than Filipino",
+      "When it does not contain the word 'Incorporated' spelled out in full"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 17 of RA 11232, no corporate name shall be allowed by the SEC if it is not distinguishable from that already reserved or registered for the use of another corporation, if it is already protected by law, or when its use is contrary to law, rules and regulations. A name is not distinguishable even if it contains words such as 'company', 'corporation', 'incorporated' or their abbreviations, or punctuation, articles, conjunctions, contractions, prepositions, abbreviations, or different tenses, spacing, or number of the same word or phrase.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 17"
+  },
+  {
+    "id": "rfbt-257",
+    "category": "theory",
+    "question": "Delta Corp. was incorporated in 1995 with a 50-year corporate term stated in its articles. Upon the effectivity of the Revised Corporation Code, what happened to its corporate term?",
+    "options": [
+      "It remains at 50 years, since the Revised Corporation Code applies only to corporations formed after its effectivity",
+      "It became perpetual, unless the corporation, by a vote of stockholders representing a majority of its outstanding capital stock, notifies the SEC that it elects to retain its specific term",
+      "It became perpetual automatically, and the corporation cannot elect to retain its specific term",
+      "It was reduced to the remaining period, after which the corporation must reincorporate"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 11 of RA 11232, a corporation shall have perpetual existence unless its articles of incorporation provide otherwise. Corporations with certificates of incorporation issued prior to the effectivity of the Code, and which continue to exist, shall have perpetual existence, unless the corporation, upon a vote of its stockholders representing a majority of its outstanding capital stock, notifies the SEC that it elects to retain its specific corporate term pursuant to its articles of incorporation. A dissenting stockholder may exercise his appraisal right.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 11"
+  },
+  {
+    "id": "rfbt-258",
+    "category": "theory",
+    "question": "Epsilon Corp.'s specific corporate term will expire in 2034. Its board wants to amend the articles to extend the term in 2026. Under the Revised Corporation Code, is an extension at this time allowed?",
+    "options": [
+      "Yes, because a corporate term may be extended at any time before it expires",
+      "No, because a specific corporate term can never be extended",
+      "No, as a rule, because no extension may be made earlier than three years prior to the expiry date, unless there are justifiable reasons as determined by the SEC",
+      "Yes, but only with the unanimous vote of all stockholders"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 11 of RA 11232, a corporate term for a specific period may be extended or shortened by amendment of the articles of incorporation. However, no extension may be made earlier than three (3) years prior to the original or subsequent expiry date(s), unless there are justifiable reasons for an earlier extension as may be determined by the SEC. An extension in 2026 of a term expiring in 2034 is earlier than three years before expiry.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 11"
+  },
+  {
+    "id": "rfbt-259",
+    "category": "theory",
+    "question": "Zeta Corp.'s corporate term expired last year, and it failed to extend its term. Its stockholders now wish to continue the business under the same corporate entity. What may they do under the Revised Corporation Code?",
+    "options": [
+      "Nothing, because a corporation whose term has expired is automatically dissolved and can only reincorporate as a new entity",
+      "Simply amend the articles of incorporation to extend the term retroactively",
+      "Continue operating, because the expiration of the term has no effect under the Revised Corporation Code",
+      "Apply with the SEC for revival of its corporate existence, which, once approved, restores it with all the rights and privileges under its certificate of incorporation and gives it perpetual existence unless it requests a specific term"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 11 of RA 11232, a corporation whose term has expired may apply for a revival of its corporate existence, together with all the rights and privileges under its certificate of incorporation and subject to all of its duties, debts and liabilities existing prior to its revival. Upon approval by the SEC, the corporation shall be deemed revived and a certificate of revival shall be issued, giving it perpetual existence, unless its application for revival provides otherwise. Banks, quasi-banks, insurance companies and similar entities must first secure a favorable recommendation from the appropriate government agency.",
+    "difficulty": "hard",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 11"
+  },
+  {
+    "id": "rfbt-260",
+    "category": "theory",
+    "question": "Fely, Gil and Hal knowingly transacted business as 'FGH Corporation' even though it had never been registered with the SEC. They incurred a P1,000,000 debt to a supplier. Under the Revised Corporation Code, how are they liable?",
+    "options": [
+      "As general partners, for all debts, liabilities and damages incurred",
+      "Only to the extent of their capital contributions, as stockholders",
+      "Not at all, because the supplier dealt with a corporation",
+      "As limited partners, up to their unpaid subscriptions"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 20 of RA 11232 (corporation by estoppel), all persons who assume to act as a corporation knowing it to be without authority to do so shall be liable as general partners for all debts, liabilities and damages incurred or arising as a result thereof. When any such ostensible corporation is sued on any transaction entered by it as a corporation, it shall not be allowed to use its lack of corporate personality as a defense.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 20"
+  },
+  {
+    "id": "rfbt-261",
+    "category": "theory",
+    "question": "Eta Corp. commenced its business in 2015 but has been continuously inoperative since 2019. Under Section 21 of the Revised Corporation Code, what is the consequence of its continuous inoperation for at least five years?",
+    "options": [
+      "Its corporate existence is automatically dissolved by operation of law",
+      "It may be a ground for the SEC to place the corporation under delinquent status",
+      "Its directors become personally liable for all corporate debts",
+      "It is converted into a One Person Corporation"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 21 of RA 11232, if a corporation does not formally organize and commence its business within five (5) years from incorporation, its certificate of incorporation is deemed revoked as of the day following the end of the five-year period. However, if a corporation has commenced its business but subsequently becomes continuously inoperative for a period of at least five (5) years, the same shall be a ground for placing the corporation under delinquent status. A delinquent corporation is given a period to resume operations and comply with requirements.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 21"
+  },
+  {
+    "id": "rfbt-262",
+    "category": "theory",
+    "question": "Ivan was elected director of Theta Corp. A month later, he sold all his shares in the corporation. What is the effect on his position as director?",
+    "options": [
+      "There is no effect, because share ownership is required only at the time of election",
+      "He becomes an independent director",
+      "He ceases to be qualified, because every director must own at least one share of the capital stock of the corporation in his own name",
+      "He may continue as director only until the end of the fiscal year"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 22 of RA 11232, every director must own at least one (1) share of the capital stock of the corporation of which he is a director, which share shall stand in his name on the books of the corporation. Any director who ceases to be the owner of at least one share of the capital stock shall thereby cease to be a director.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 22"
+  },
+  {
+    "id": "rfbt-263",
+    "category": "theory",
+    "question": "Jaime was convicted by final judgment of estafa, an offense punishable by imprisonment exceeding six years, three years before the annual stockholders' meeting of Iota Corp. May he be elected as a director?",
+    "options": [
+      "Yes, because the disqualification applies only to violations of the Revised Corporation Code",
+      "Yes, because he has already served his sentence",
+      "No, because any person ever convicted of a crime is permanently disqualified",
+      "No, because a person convicted by final judgment of an offense punishable by imprisonment exceeding six years within five years prior to the election is disqualified"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 26 of RA 11232, a person shall be disqualified from being a director, trustee or officer of any corporation if, within five (5) years prior to the election or appointment, the person was: (a) convicted by final judgment of an offense punishable by imprisonment for a period exceeding six (6) years, for violating the Revised Corporation Code, or for violating the Securities Regulation Code; (b) found administratively liable for any offense involving fraudulent acts; or (c) found liable by a foreign court or equivalent foreign regulatory authority for similar acts. Jaime's conviction falls within the five-year window.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 26"
+  },
+  {
+    "id": "rfbt-264",
+    "category": "theory",
+    "question": "Under Section 24 of the Revised Corporation Code, which statement about the qualifications of corporate officers is CORRECT?",
+    "options": [
+      "The president must be a director, the treasurer must be a resident of the Philippines, and the secretary must be a citizen and resident of the Philippines",
+      "The president, treasurer and secretary must all be directors",
+      "The treasurer must be a citizen of the Philippines, but the secretary need not be a resident",
+      "The secretary must be a director, while the president need not be one"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 24 of RA 11232, the board shall elect a president, who must be a director; a treasurer, who must be a resident of the Philippines; a secretary, who must be a citizen and resident of the Philippines; and such other officers as may be provided in the bylaws. If the corporation is vested with public interest, the board shall also elect a compliance officer. Any two or more positions may be held concurrently by the same person, except that no one shall act as president and secretary or as president and treasurer at the same time, unless otherwise allowed by the Code.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 24"
+  },
+  {
+    "id": "rfbt-265",
+    "category": "problem",
+    "question": "Kappa Corp.'s net income before income tax for the preceding year was P6,000,000, and its net income after tax was P4,500,000. Its stockholders representing a majority of the outstanding capital stock approved compensation for the directors. Under the Revised Corporation Code, what is the maximum total yearly compensation the directors may receive?",
+    "options": [
+      "P450,000",
+      "P600,000",
+      "P1,200,000",
+      "P300,000"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 29 of RA 11232, in the absence of a bylaw provision fixing their compensation, directors receive no compensation except reasonable per diems, but stockholders representing at least a majority of the outstanding capital stock may grant directors compensation. In no case shall the total yearly compensation of directors exceed ten percent (10%) of the net income before income tax of the corporation during the preceding year.\n\nMaximum = 10% x P6,000,000 = P600,000.\n\nThe base is net income BEFORE income tax, so P450,000 (10% of after-tax income) is wrong.",
+    "difficulty": "hard",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 29"
+  },
+  {
+    "id": "rfbt-266",
+    "category": "theory",
+    "question": "Lambda Corp., which is not vested with public interest, entered into a supply contract with its director Mario. Mario's presence was not necessary to constitute a quorum, but his vote was necessary for the approval of the contract. The contract is fair and reasonable. What is the status of the contract?",
+    "options": [
+      "Valid and binding, because the contract is fair and reasonable",
+      "Void, because directors can never contract with their own corporation",
+      "Voidable at the option of the corporation, but it may be ratified by a two-thirds vote of the outstanding capital stock at a meeting called for the purpose, with full disclosure",
+      "Unenforceable, until approved by the SEC"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 31 of RA 11232, a contract of the corporation with one or more of its directors, trustees, officers or their spouses and relatives within the fourth civil degree is voidable at the option of the corporation, unless all of these conditions are present: (a) the presence of the director in the board meeting in which the contract was approved was not necessary to constitute a quorum; (b) the vote of the director was not necessary for the approval of the contract; (c) the contract is fair and reasonable under the circumstances; (d) for corporations vested with public interest, material contracts are approved by at least two-thirds of the entire board, with at least a majority of the independent directors voting to approve; and (e) for officers, the contract was previously authorized by the board. Where (a) or (b) is absent, the contract may be ratified by the vote of stockholders representing at least two-thirds of the outstanding capital stock in a meeting called for the purpose, provided there is full disclosure of the adverse interest and the contract is fair and reasonable.",
+    "difficulty": "hard",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 31"
+  },
+  {
+    "id": "rfbt-267",
+    "category": "theory",
+    "question": "The directors of Mu Corp. willfully and knowingly voted to approve a patently unlawful act that caused P5,000,000 in damage to the corporation. What is their liability under Section 30 of the Revised Corporation Code?",
+    "options": [
+      "They are not personally liable, because the corporation has a separate juridical personality",
+      "They are jointly liable, each only for an equal share of the damages",
+      "Only the chairman of the board is liable",
+      "They are solidarily liable for all damages resulting from the act suffered by the corporation, its stockholders and other persons"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 30 of RA 11232, directors or trustees who willfully and knowingly vote for or assent to patently unlawful acts of the corporation, who are guilty of gross negligence or bad faith in directing the affairs of the corporation, or who acquire any personal or pecuniary interest in conflict with their duty, shall be liable jointly and severally (solidarily) for all damages resulting therefrom suffered by the corporation, its stockholders or members, and other persons.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 30"
+  },
+  {
+    "id": "rfbt-268",
+    "category": "theory",
+    "question": "The bylaws of Nu Corp. create an executive committee composed of three directors. Which of the following acts may the executive committee validly perform?",
+    "options": [
+      "Approve a routine purchase of office equipment within the authority delegated by the bylaws",
+      "Declare cash dividends to the stockholders",
+      "Fill a vacancy in the board of directors",
+      "Amend the bylaws of the corporation"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 34 of RA 11232, the bylaws may create an executive committee composed of at least three (3) directors, which may act, by majority vote of all its members, on specific matters within the competence of the board as delegated to it in the bylaws or by the board, EXCEPT: (a) approval of any action for which shareholders' approval is also required; (b) filling of vacancies in the board; (c) amendment or repeal of bylaws or the adoption of new bylaws; (d) amendment or repeal of any board resolution which by its express terms is not amendable or repealable; and (e) distribution of cash dividends to the shareholders.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 34"
+  },
+  {
+    "id": "rfbt-269",
+    "category": "theory",
+    "question": "Under Section 25 of the Revised Corporation Code, within what period after the election of directors, trustees and officers must the corporate secretary (or another officer) submit to the SEC their names, nationalities, shareholdings and residence addresses?",
+    "options": [
+      "Within ten (10) days after the election",
+      "Within thirty (30) days after the election",
+      "Within sixty (60) days after the election",
+      "Within one (1) year after the election"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 25 of RA 11232, within thirty (30) days after the election of the directors, trustees and officers of the corporation, the secretary, or any other officer of the corporation, shall submit to the SEC the names, nationalities, shareholdings, and residence addresses of the directors, trustees, and officers elected. Non-holding of elections and the reasons therefor must also be reported within thirty (30) days from the date of the scheduled election.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 25"
+  },
+  {
+    "id": "rfbt-270",
+    "category": "problem",
+    "question": "Omega Corp. has 20,000 outstanding voting shares and will elect 7 directors. Cumulative voting applies. Stockholder Pia owns 4,000 shares. What is the maximum number of votes Pia may cast for a single candidate?",
+    "options": [
+      "4,000",
+      "20,000",
+      "28,000",
+      "140,000"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 23 of RA 11232, in stock corporations, stockholders may vote the number of shares registered in their names for as many persons as there are directors to be elected, or cumulate those shares and give one candidate as many votes as the number of directors to be elected multiplied by the number of their shares, or distribute them on the same principle among as many candidates as they see fit.\n\nMaximum votes for one candidate = 4,000 shares x 7 directors = 28,000 votes.\n\n140,000 is the total votes of all outstanding shares (20,000 x 7).",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 23"
+  },
+  {
+    "id": "rfbt-271",
+    "category": "problem",
+    "question": "Pi Corp. has 15,000 outstanding voting shares and will elect 5 directors by cumulative voting. What is the minimum number of shares a stockholder group must own to be sure of electing 2 directors?",
+    "options": [
+      "6,001",
+      "3,001",
+      "7,501",
+      "5,001"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 23 of RA 11232, cumulative voting allows a stockholder to multiply his shares by the number of directors to be elected. The minimum number of shares needed to ensure the election of a desired number of directors is:\n\n(Outstanding shares x directors desired) / (total directors to be elected + 1), plus 1\n= (15,000 x 2) / (5 + 1) + 1\n= 5,000 + 1 = 5,001 shares.\n\nCheck: 5,001 shares x 5 = 25,005 votes, or about 12,502 for each of two candidates. The other 9,999 shares x 5 = 49,995 votes cannot give four rival candidates 12,503 votes each (which would need 50,012 votes).",
+    "difficulty": "hard",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 23"
+  },
+  {
+    "id": "rfbt-272",
+    "category": "problem",
+    "question": "Rho Corp. has issued 50,000 common shares, of which 5,000 have been reacquired and are held as treasury shares. The bylaws are silent on quorum. What is the minimum number of shares that must be present or represented to constitute a quorum at the annual stockholders' meeting?",
+    "options": [
+      "22,501",
+      "25,001",
+      "22,500",
+      "33,334"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 51 of RA 11232, unless otherwise provided in the Code or in the bylaws, a quorum shall consist of the stockholders representing a majority of the outstanding capital stock. Treasury shares are not outstanding and have no voting rights while they remain in the treasury (Secs. 9, 56).\n\nOutstanding shares = 50,000 - 5,000 = 45,000.\nMajority = more than one-half of 45,000 = 22,501 shares.\n\n25,001 wrongly includes the treasury shares; 22,500 is exactly one-half, which is not a majority.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Secs. 9, 51, 56"
+  },
+  {
+    "id": "rfbt-273",
+    "category": "problem",
+    "question": "Sigma Corp. has issued 32,000 shares, of which 2,000 are treasury shares. It wants to amend its articles of incorporation to change its primary purpose. Aside from the approval of a majority of the board, what is the minimum number of shares that must vote in favor of the amendment?",
+    "options": [
+      "21,334",
+      "20,000",
+      "15,001",
+      "16,001"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 15 of RA 11232, the articles of incorporation may be amended by a majority vote of the board of directors and the vote or written assent of stockholders representing at least two-thirds (2/3) of the outstanding capital stock. Treasury shares are excluded from the outstanding capital stock.\n\nOutstanding shares = 32,000 - 2,000 = 30,000.\nRequired = 2/3 x 30,000 = 20,000 shares.\n\n21,334 wrongly uses the 32,000 issued shares, while 15,001 is a mere majority.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 15"
+  },
+  {
+    "id": "rfbt-274",
+    "category": "problem",
+    "question": "Tau Corp.'s articles of incorporation fix the number of directors at nine (9), and all nine seats are filled. At a duly called board meeting, only five directors attended. What is the minimum number of affirmative votes needed (1) to approve a lease contract and (2) to elect the corporate treasurer?",
+    "options": [
+      "(1) 5 votes; (2) 5 votes",
+      "(1) 3 votes; (2) 3 votes",
+      "(1) 3 votes; (2) 5 votes",
+      "(1) 5 votes; (2) 6 votes"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 52 of RA 11232, unless the articles or bylaws provide for a greater majority, a majority of the number of directors as fixed in the articles of incorporation constitutes a quorum, and every decision reached by at least a majority of the directors constituting a quorum is a valid corporate act, EXCEPT the election of officers, which requires the vote of a majority of all the members of the board.\n\nQuorum = majority of 9 = 5, which is present.\n(1) Lease contract = majority of the 5 directors constituting the quorum = 3 votes.\n(2) Election of the treasurer = majority of all 9 members of the board = 5 votes.",
+    "difficulty": "hard",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 52"
+  },
+  {
+    "id": "rfbt-275",
+    "category": "theory",
+    "question": "Director Ulysses will be abroad during the next board meeting of Upsilon Corp. Which of the following is CORRECT under the Revised Corporation Code?",
+    "options": [
+      "He may appoint another director as his proxy to vote for him",
+      "He may appoint his spouse as proxy to attend and vote for him",
+      "He cannot participate in any way and will be counted as absent",
+      "He may participate and vote through remote communication, such as videoconferencing, but he may not vote by proxy"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 52 of RA 11232, directors or trustees who cannot physically attend or vote at board meetings can participate and vote through remote communication such as videoconferencing, teleconferencing, or other alternative modes of communication that allow them reasonable opportunities to participate. Directors or trustees cannot attend or vote by proxy at board meetings, because they are elected for their personal qualifications and judgment.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 52"
+  },
+  {
+    "id": "rfbt-276",
+    "category": "theory",
+    "question": "Unless a different period is required by the bylaws, law or regulation, how far in advance must written notice of a REGULAR meeting and of a SPECIAL meeting of stockholders be sent?",
+    "options": [
+      "At least 21 days before a regular meeting and at least one week before a special meeting",
+      "At least 2 days before either type of meeting",
+      "At least 30 days before a regular meeting and at least 15 days before a special meeting",
+      "At least one week before a regular meeting and at least 21 days before a special meeting"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 49 of RA 11232, written notice of regular meetings shall be sent to all stockholders or members of record at least twenty-one (21) days prior to the meeting, unless a different period is required by the bylaws, law, or regulation. Written notice of special meetings shall be sent at least one (1) week prior to the meeting, unless a different period is provided in the bylaws, law or regulation. (By contrast, notice of board meetings must be sent at least two days before, under Section 52.)",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 49"
+  },
+  {
+    "id": "rfbt-277",
+    "category": "theory",
+    "question": "The bylaws of Phi Corp. do not fix the date of the annual regular meeting of stockholders. Under the Revised Corporation Code, when shall the regular meeting be held?",
+    "options": [
+      "On the anniversary of the corporation's date of incorporation",
+      "Annually, on any date after April 15 of every year as determined by the board of directors",
+      "On the first Monday of January of every year",
+      "Only when called by stockholders representing a majority of the outstanding capital stock"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 49 of RA 11232, regular meetings of stockholders or members shall be held annually on a date fixed in the bylaws, or if not so fixed, on any date after April 15 of every year as determined by the board of directors or trustees.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 49"
+  },
+  {
+    "id": "rfbt-278",
+    "category": "theory",
+    "question": "Unless the bylaws provide for a longer period, how far in advance must notice of a regular or special meeting of the board of directors be sent to every director?",
+    "options": [
+      "At least one (1) week prior to the scheduled meeting",
+      "At least twenty-one (21) days prior to the scheduled meeting",
+      "At least two (2) days prior to the scheduled meeting",
+      "No notice is required for board meetings"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 52 of RA 11232, notice of the regular or special meeting of the board, stating the date, time and place of the meeting, must be sent to every director or trustee at least two (2) days prior to the scheduled meeting, unless a longer time is provided in the bylaws. A director may waive this requirement, either expressly or impliedly.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 52"
+  },
+  {
+    "id": "rfbt-279",
+    "category": "theory",
+    "question": "Chi Corp. is a publicly listed company. Its bylaws are silent on voting through remote communication or in absentia. A stockholder based abroad wants to vote in absentia in the election of directors. May she do so?",
+    "options": [
+      "No, because voting in absentia is allowed only if the bylaws expressly authorize it, without exception",
+      "No, because stockholders may vote only in person or by proxy",
+      "Yes, but only if all the other stockholders consent in writing",
+      "Yes, because in corporations vested with public interest, the right to vote through remote communication or in absentia may be exercised even without a provision in the bylaws"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 23 of RA 11232, when so authorized in the bylaws or by a majority of the board of directors, stockholders may vote through remote communication or in absentia, provided that the right to vote through such modes may be exercised in corporations vested with public interest, notwithstanding the absence of a provision in the bylaws of such corporations. Section 57 likewise recognizes voting in person, by proxy, or through remote communication or in absentia. A publicly listed company is a corporation vested with public interest.",
+    "difficulty": "hard",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Secs. 23, 57"
+  },
+  {
+    "id": "rfbt-280",
+    "category": "theory",
+    "question": "Dino, a stockholder, executed a written general proxy in favor of Eli, authorizing Eli to vote his shares at all stockholders' meetings for the next seven years. Under the Revised Corporation Code, which statement is CORRECT?",
+    "options": [
+      "The proxy cannot be valid and effective for more than five years at any one time",
+      "The proxy is valid for the full seven years because it is a general proxy",
+      "The proxy is void because proxies are valid only for a single meeting",
+      "The proxy is valid only if notarized and registered with the SEC"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 57 of RA 11232, proxies shall be in writing, signed and filed by the stockholder or member, in any form authorized in the bylaws, and received by the corporate secretary within a reasonable time before the scheduled meeting. Unless otherwise provided in the proxy form, it shall be valid only for the meeting for which it is intended. No proxy shall be valid and effective for a period longer than five (5) years at any one time.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 57"
+  },
+  {
+    "id": "rfbt-281",
+    "category": "theory",
+    "question": "As a condition for a ten-year loan from a bank, Psi Corp.'s controlling stockholders agreed to transfer their voting rights to the bank's nominee under a voting trust agreement for the duration of the loan. Is the ten-year voting trust valid under the Revised Corporation Code?",
+    "options": [
+      "No, because a voting trust can never exceed five years at any one time",
+      "Yes, because a voting trust made a condition of a loan may exceed five years, but it automatically expires upon full payment of the loan",
+      "Yes, and it continues even after the loan is paid until the agreed ten years end",
+      "No, because a voting trust may be created only in favor of another stockholder"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 58 of RA 11232, one or more stockholders may create a voting trust for the purpose of conferring upon a trustee the right to vote and other rights pertaining to the shares for a period not exceeding five (5) years at any one time. However, in the case of a voting trust specifically required as a condition in a loan agreement, the voting trust may be for a period exceeding five years but shall automatically expire upon full payment of the loan. The agreement must be in writing, notarized, and filed with the corporation and the SEC.",
+    "difficulty": "hard",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 58"
+  },
+  {
+    "id": "rfbt-282",
+    "category": "theory",
+    "question": "Fe and Gino jointly own 1,000 shares of Omega Corp. The stock certificate is issued in the name of 'Fe and Gino' (not 'and/or'). There is no written proxy. At a stockholders' meeting, only Fe attends and wants to vote all the shares. May she do so?",
+    "options": [
+      "Yes, because any co-owner may vote jointly owned shares",
+      "Yes, but only for one-half of the shares",
+      "No, because the consent of all the co-owners is necessary to vote shares owned jointly, unless there is a written proxy signed by all of them",
+      "No, because jointly owned shares can never be voted"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 55 of RA 11232, in case of shares of stock owned jointly by two or more persons, in order to vote the same, the consent of all the co-owners shall be necessary, unless there is a written proxy, signed by all the co-owners, authorizing one or some of them or any other person to vote such shares. However, when the shares are owned in an 'and/or' capacity, any one of the joint owners can vote the shares or appoint a proxy.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 55"
+  },
+  {
+    "id": "rfbt-283",
+    "category": "theory",
+    "question": "Hilda granted a bank a security interest over her 5,000 shares in Alpha Corp. to secure a loan. Nothing was agreed on voting rights. Who has the right to attend and vote at the meetings of Alpha Corp.'s stockholders?",
+    "options": [
+      "The bank, as the secured creditor, automatically",
+      "Neither, because shares subject to a security interest cannot be voted",
+      "Both, each voting one-half of the shares",
+      "Hilda, the stockholder-grantor, unless she expressly gave that right to the bank in writing, recorded in the corporate books"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 54 of RA 11232, in case a stockholder grants a security interest in his or her shares in stock corporations, the stockholder-grantor shall have the right to attend and vote at meetings of stockholders, unless the secured creditor is expressly given by the stockholder-grantor such right in writing which is recorded in the appropriate corporate books. Executors, administrators, receivers, and other legal representatives may attend and vote on behalf of the stockholders they represent without need of a written proxy.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 54"
+  },
+  {
+    "id": "rfbt-284",
+    "category": "theory",
+    "question": "Beta Corp. holds 2,000 of its own shares as treasury shares. At the annual stockholders' meeting, may these treasury shares be voted?",
+    "options": [
+      "No, treasury shares have no voting rights as long as they remain in the treasury",
+      "Yes, the board votes them on behalf of the corporation",
+      "Yes, the president votes them as proxy of the corporation",
+      "Only in the election of directors"
+    ],
+    "answer": 0,
+    "explanation": "Treasury shares are shares of stock which have been issued and fully paid for, but subsequently reacquired by the issuing corporation through purchase, redemption, donation, or some other lawful means (Sec. 9). Under Section 56 of RA 11232, treasury shares shall have no voting right as long as such shares remain in the treasury. They also do not receive dividends and are not counted as outstanding for quorum purposes.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Secs. 9, 56"
+  },
+  {
+    "id": "rfbt-285",
+    "category": "theory",
+    "question": "Ivy's shares in Gamma Corp. have been declared delinquent for non-payment of her unpaid subscription. Before the delinquency sale, the board declared cash dividends. Which of Ivy's rights may she still exercise?",
+    "options": [
+      "The right to vote at stockholders' meetings",
+      "The right to receive dividends, which shall first be applied to the unpaid balance of her subscription plus costs and expenses",
+      "The right to be voted for as a director",
+      "The right to be represented at stockholders' meetings by proxy"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 70 of RA 11232, no delinquent stock shall be voted for, be entitled to vote, or to representation at any stockholders' meeting, nor shall the holder thereof be entitled to any of the rights of a stockholder except the right to dividends in accordance with Section 42. Cash dividends due on delinquent stock shall first be applied to the unpaid balance on the subscription plus costs and expenses, while stock dividends shall be withheld until the unpaid subscription is fully paid.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Secs. 70, 42"
+  },
+  {
+    "id": "rfbt-286",
+    "category": "theory",
+    "question": "Jose subscribed to 1,000 shares of Delta Corp. and has paid 40% of his subscription. The balance is not yet due and has not been called by the board. What rights does he have as a stockholder?",
+    "options": [
+      "The right to vote only 400 shares, in proportion to his payment",
+      "No voting rights until his subscription is fully paid",
+      "All the rights of a stockholder, including the right to vote all 1,000 shares, because his shares are not delinquent",
+      "Only the right to receive dividends"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 71 of RA 11232, holders of subscribed shares not fully paid which are not delinquent shall have all the rights of a stockholder. Jose's shares are not delinquent because the balance is not yet due. He may vote all 1,000 shares, although under Section 63 no stock certificate will be issued to him until full payment.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 71"
+  },
+  {
+    "id": "rfbt-287",
+    "category": "problem",
+    "question": "Kris subscribed to 1,000 shares of Epsilon Corp. at P100 par and paid P40,000. Her shares were declared delinquent and sold at auction. The unpaid balance is P60,000, accrued interest is P3,000, and costs of advertisement and sale are P2,000. Three bidders each offered to pay the total amount due: Bidder X for 800 shares, Bidder Y for 700 shares, and Bidder Z for 650 shares. How many fully paid shares will be credited to Kris?",
+    "options": [
+      "300 shares",
+      "200 shares",
+      "None, because all of her shares are forfeited",
+      "350 shares"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 67 of RA 11232, the highest bidder at a delinquency sale is the person who offers to pay the full amount of the balance on the subscription, together with accrued interest, costs of advertisement, and expenses of sale, for the smallest number of shares or fraction of a share. The balance of the shares after the sale shall be credited in favor of the delinquent stockholder, who is entitled to a certificate of stock covering such balance.\n\nAmount to be paid = P60,000 + P3,000 + P2,000 = P65,000.\nBidder Z wins by offering to pay P65,000 for the smallest number, 650 shares.\nShares credited to Kris = 1,000 - 650 = 350 fully paid shares.",
+    "difficulty": "hard",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 67"
+  },
+  {
+    "id": "rfbt-288",
+    "category": "theory",
+    "question": "Under Gamma Corp.'s subscription contract, Liza's unpaid balance was due on March 1. She did not pay. Under Section 66 of the Revised Corporation Code, when do her shares become delinquent and subject to sale?",
+    "options": [
+      "If no payment is made within 30 days from March 1",
+      "Immediately on March 2",
+      "Only after the board declares them delinquent one year after March 1",
+      "Only after the SEC issues an order of delinquency"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 66 of RA 11232, payment of any unpaid subscription shall be made on the date specified in the subscription contract or on the date stated in the call made by the board. Failure to pay on that date renders the entire balance due and payable and makes the stockholder liable for interest at the legal rate on such balance, unless a different rate is prescribed in the bylaws. If within thirty (30) days from the said date no payment is made, all stocks covered by the subscription shall thereupon become delinquent and shall be subject to sale as provided in the Code, unless the board orders otherwise.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 66"
+  },
+  {
+    "id": "rfbt-289",
+    "category": "problem",
+    "question": "With the consent of director Mon, Zeta Corp. issued 5,000 shares with a par value of P100 each to Nico in exchange for a parcel of land whose fair value at the time of issuance was only P350,000. Mon did not file any written objection. For how much is Mon liable, and to whom?",
+    "options": [
+      "P500,000, jointly with Nico, to the corporation only",
+      "P150,000, solidarily with Nico, to the corporation and its creditors",
+      "P350,000, solely to Nico",
+      "Nothing, because only the stockholder is liable for watered stock"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 64 of RA 11232, any director or officer consenting to the issuance of stocks for a consideration less than its par or issued value, or for a consideration in any form other than cash valued in excess of its fair value, or who, having knowledge thereof, does not forthwith express his objection in writing and file the same with the corporate secretary, shall be solidarily liable with the stockholder concerned to the corporation and its creditors for the difference between the value received at the time of issuance and the par or issued value.\n\nPar value of shares = 5,000 x P100 = P500,000.\nFair value of land = P350,000.\nLiability = P500,000 - P350,000 = P150,000.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 64"
+  },
+  {
+    "id": "rfbt-290",
+    "category": "problem",
+    "question": "Eta Corp. obtained the required board and stockholder approvals to increase its authorized capital stock by P4,000,000. Under Section 37 of the Revised Corporation Code, the application to the SEC must be accompanied by the treasurer's sworn statement showing at least what minimum subscription and payment on the increase?",
+    "options": [
+      "At least P1,000,000 subscribed, and at least P1,000,000 paid",
+      "At least P2,000,000 subscribed, and at least P500,000 paid",
+      "At least P1,000,000 subscribed, and at least P250,000 paid in actual cash or property",
+      "No minimum subscription or payment is required since there is no minimum capital stock"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 37 of RA 11232, an increase of capital stock requires the approval of a majority of the board and of stockholders representing at least two-thirds of the outstanding capital stock. The application with the SEC must be accompanied by the sworn statement of the treasurer showing that at least twenty-five percent (25%) of the increase in capital stock has been subscribed, and that at least twenty-five percent (25%) of the amount subscribed has been paid in actual cash or that property has been transferred to the corporation.\n\nMinimum subscription = 25% x P4,000,000 = P1,000,000.\nMinimum payment = 25% x P1,000,000 = P250,000.\n\nThe absence of a minimum capital stock requirement (Sec. 12) does not remove these rules on increases.",
+    "difficulty": "hard",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 37"
+  },
+  {
+    "id": "rfbt-291",
+    "category": "theory",
+    "question": "Theta Corp. plans to sell its only factory and all its equipment, which would leave it unable to continue the business for which it was incorporated. What approval is required, and what right do dissenting stockholders have?",
+    "options": [
+      "Majority vote of the board only; dissenting stockholders have no remedy",
+      "Unanimous vote of the board and of all stockholders; dissenters may sue to annul the sale",
+      "Majority vote of the stockholders only; dissenters may demand the return of their capital contributions",
+      "Majority vote of the board and the vote of stockholders representing at least two-thirds of the outstanding capital stock; dissenting stockholders may exercise their appraisal right"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 39 of RA 11232, a corporation may sell, lease, exchange, mortgage, pledge or otherwise dispose of all or substantially all of its property and assets upon a majority vote of its board and the vote of stockholders representing at least two-thirds of the outstanding capital stock. A sale is deemed to cover substantially all of the corporate property if the corporation would be rendered incapable of continuing the business or accomplishing the purpose for which it was incorporated. Under Section 80, a stockholder who dissents from such a sale may exercise the right of appraisal.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Secs. 39, 80"
+  },
+  {
+    "id": "rfbt-292",
+    "category": "theory",
+    "question": "Iota Corp., a cement manufacturer, wants to invest in shares of a corporation that supplies limestone, an investment reasonably necessary to accomplish Iota's primary purpose. What approval is required?",
+    "options": [
+      "Approval of the board of directors only, since the investment is reasonably necessary to accomplish the primary purpose",
+      "Majority vote of the board and two-thirds of the outstanding capital stock",
+      "Unanimous vote of all stockholders",
+      "Approval of the SEC before the board may act"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 41 of RA 11232, a corporation may invest its funds in another corporation or business, or for any purpose other than its primary purpose, when approved by a majority of the board and ratified by stockholders representing at least two-thirds of the outstanding capital stock, with dissenting stockholders having an appraisal right. However, where the investment is reasonably necessary to accomplish its primary purpose as stated in its articles of incorporation, the approval of the stockholders shall not be necessary.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 41"
+  },
+  {
+    "id": "rfbt-293",
+    "category": "theory",
+    "question": "Under Section 40 of the Revised Corporation Code, a stock corporation may acquire its own shares for a legitimate corporate purpose, provided it has unrestricted retained earnings to cover them. Which of the following is NOT among the purposes expressly listed in that section?",
+    "options": [
+      "To eliminate fractional shares arising out of stock dividends",
+      "To reduce the number of stockholders so that the corporation can avoid holding annual meetings",
+      "To collect or compromise an indebtedness to the corporation arising out of an unpaid subscription in a delinquency sale",
+      "To pay dissenting or withdrawing stockholders entitled to payment for their shares"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 40 of RA 11232, a stock corporation shall have the power to purchase or acquire its own shares for a legitimate corporate purpose, provided that the corporation has unrestricted retained earnings in its books to cover the shares to be purchased or acquired, including: (a) to eliminate fractional shares arising out of stock dividends; (b) to collect or compromise an indebtedness to the corporation arising out of unpaid subscription in a delinquency sale, and to purchase delinquent shares sold during the sale; and (c) to pay dissenting or withdrawing stockholders entitled to payment for their shares. Avoiding annual meetings is not a legitimate purpose; holding regular meetings is required by law.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 40"
+  },
+  {
+    "id": "rfbt-294",
+    "category": "problem",
+    "question": "Kappa Corp. has paid-in capital stock of P20,000,000 and unrestricted retained earnings of P25,000,000. It has no board-approved expansion program, no loan covenant restricting dividends, and no special circumstances requiring a reserve. Which statement is CORRECT?",
+    "options": [
+      "Kappa may retain all of its earnings because dividend declaration is purely discretionary on the board",
+      "Kappa must declare all P25,000,000 as dividends",
+      "Kappa is prohibited from retaining surplus profits in excess of 100% of its paid-in capital, so it should declare dividends out of the P5,000,000 excess",
+      "Kappa may declare dividends only with SEC approval"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 42 of RA 11232, stock corporations are prohibited from retaining surplus profits in excess of one hundred percent (100%) of their paid-in capital stock, except: (a) when justified by definite corporate expansion projects or programs approved by the board; (b) when the corporation is prohibited under any loan agreement with financial institutions or creditors from declaring dividends without their consent, and such consent has not yet been secured; or (c) when retention is necessary under special circumstances, such as a special reserve for probable contingencies.\n\nExcess = P25,000,000 - (100% x P20,000,000) = P5,000,000.\n\nNone of the exceptions applies, so the excess should be declared as dividends.",
+    "difficulty": "hard",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 42"
+  },
+  {
+    "id": "rfbt-295",
+    "category": "problem",
+    "question": "Lambda Corp. validly declared a 20% stock dividend, approved by the board and by stockholders representing two-thirds of the outstanding capital stock. Stockholder Mila owns 1,500 shares. How many shares will Mila receive as stock dividends?",
+    "options": [
+      "150 shares",
+      "1,800 shares",
+      "200 shares",
+      "300 shares"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 42 of RA 11232, stock dividends may be declared out of unrestricted retained earnings with the approval of a majority of the board and of stockholders representing not less than two-thirds of the outstanding capital stock, at a regular or special meeting called for the purpose. Stock dividends are distributed in proportion to shareholdings.\n\nStock dividend = 1,500 x 20% = 300 shares.\n\n1,800 is her total holding after the dividend, not the dividend itself.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 42"
+  },
+  {
+    "id": "rfbt-296",
+    "category": "problem",
+    "question": "Mu Corp. has 10,000 outstanding shares, of which Nestor owns 2,000. The articles of incorporation do not deny pre-emptive rights. Mu Corp. will issue 5,000 new shares for cash to the public. How many of the new shares is Nestor entitled to subscribe to under his pre-emptive right?",
+    "options": [
+      "1,000 shares",
+      "2,000 shares",
+      "400 shares",
+      "500 shares"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 38 of RA 11232, all stockholders of a stock corporation shall enjoy pre-emptive right to subscribe to all issues or disposition of shares of any class, in proportion to their respective shareholdings, unless such right is denied by the articles of incorporation or an amendment thereto.\n\nNestor's proportion = 2,000 / 10,000 = 20%.\nPre-emptive right = 20% x 5,000 new shares = 1,000 shares.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 38"
+  },
+  {
+    "id": "rfbt-297",
+    "category": "theory",
+    "question": "Nu Corp. will enter into a contract under which Xi Corp. will manage Nu Corp.'s entire business. Stockholders owning more than one-third of Xi Corp.'s outstanding capital stock also own more than one-third of Nu Corp.'s. Under Section 43 of the Revised Corporation Code, which statement is CORRECT?",
+    "options": [
+      "Only the board of Nu Corp. needs to approve, and the contract may run for any period",
+      "The contract must be approved by the boards of both corporations and by the stockholders of the managed corporation (Nu) owning at least two-thirds of its outstanding capital stock, and no single term may exceed five years",
+      "The contract requires only a majority vote of the stockholders of Xi Corp., and may last up to 25 years",
+      "Management contracts between corporations with common stockholders are prohibited"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 43 of RA 11232, no corporation shall conclude a management contract with another corporation unless the contract is approved by the board of each corporation and by stockholders owning at least a majority of the outstanding capital stock of both the managing and the managed corporation at a meeting duly called. However, where a stockholder or stockholders representing the same interest of both corporations own or control more than one-third of the total outstanding capital stock of the managing corporation, or where a majority of the board of the managing corporation also constitutes a majority of the board of the managed corporation, the contract must be approved by stockholders of the managed corporation owning at least two-thirds of its outstanding capital stock. No management contract shall be entered into for a period longer than five (5) years for any one term.",
+    "difficulty": "hard",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 43"
+  },
+  {
+    "id": "rfbt-298",
+    "category": "theory",
+    "question": "Stockholders of Omicron Corp. owning two-thirds of the outstanding capital stock delegated to the board the power to amend the bylaws. Two years later, the stockholders wish to take back this power. What vote is needed to revoke the delegation?",
+    "options": [
+      "Two-thirds of the outstanding capital stock",
+      "A unanimous vote of all stockholders",
+      "A majority of the outstanding capital stock",
+      "A majority vote of the board of directors"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 47 of RA 11232, the owners of two-thirds of the outstanding capital stock may delegate to the board of directors the power to amend or repeal the bylaws or adopt new bylaws. Any power so delegated shall be considered as revoked whenever stockholders owning or representing a majority of the outstanding capital stock shall so vote at a regular or special meeting.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 47"
+  },
+  {
+    "id": "rfbt-299",
+    "category": "problem",
+    "question": "Pablo owns 1,000 shares of Pi Corp. and voted against its merger, which was approved on May 10. He made a timely written demand for payment. The fair value of the shares, excluding any appreciation or depreciation in anticipation of the merger, was P50 per share on May 9, P45 on May 10, and P40 on the date of his demand. How much is Pablo entitled to receive?",
+    "options": [
+      "P45,000",
+      "P40,000",
+      "P47,500",
+      "P50,000"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 81 of RA 11232, the dissenting stockholder who votes against a proposed corporate action may exercise the right of appraisal by making a written demand on the corporation for the payment of the fair value of shares held within thirty (30) days from the date on which the vote was taken. The fair value is determined as of the day before the vote was taken, excluding any appreciation or depreciation in anticipation of such corporate action.\n\nThe vote was taken on May 10, so the valuation date is May 9.\nAmount = 1,000 shares x P50 = P50,000.",
+    "difficulty": "hard",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 81"
+  },
+  {
+    "id": "rfbt-300",
+    "category": "theory",
+    "question": "A dissenting stockholder of Rho Corp. validly exercised his appraisal right, and the fair value of his shares was determined. Rho Corp., however, has no unrestricted retained earnings. Under Section 82 of the Revised Corporation Code, may it pay him?",
+    "options": [
+      "No, because no payment shall be made to any dissenting stockholder unless the corporation has unrestricted retained earnings in its books to cover the payment",
+      "Yes, out of its paid-in capital",
+      "Yes, by borrowing funds and recording the payment as a reduction of legal capital",
+      "No, and the stockholder's appraisal right is permanently extinguished"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 82 of RA 11232, no payment shall be made to any dissenting stockholder unless the corporation has unrestricted retained earnings in its books to cover such payment. This protects creditors under the trust fund doctrine. Upon payment by the corporation of the agreed or awarded price, the stockholder shall forthwith transfer the shares to the corporation.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 82"
+  },
+  {
+    "id": "rfbt-301",
+    "category": "theory",
+    "question": "A dissenting stockholder of Sigma Corp. made a timely demand for payment of the fair value of his shares, but within sixty days from the approval of the corporate action, he and the corporation could not agree on the fair value. How is the fair value determined under Section 81 of the Revised Corporation Code?",
+    "options": [
+      "By the SEC, through its Corporate Governance and Finance Department",
+      "By three disinterested persons: one named by the stockholder, one named by the corporation, and the third named by the two thus chosen",
+      "By the board of directors of the corporation",
+      "By the external auditor of the corporation"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 81 of RA 11232, if within sixty (60) days from the approval of the corporate action by the stockholders the withdrawing stockholder and the corporation cannot agree on the fair value of the shares, it shall be determined and appraised by three (3) disinterested persons, one of whom shall be named by the stockholder, another by the corporation, and the third by the two thus chosen. The findings of the majority of the appraisers shall be final, and their award shall be paid by the corporation within thirty (30) days after the award is made.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 81"
+  },
+  {
+    "id": "rfbt-302",
+    "category": "theory",
+    "question": "After a dissenting stockholder of Tau Corp. made his demand for payment, the corporation declared cash dividends. Under Section 83 of the Revised Corporation Code, what is the status of his rights during the appraisal process?",
+    "options": [
+      "He retains all rights, including voting and dividends, until payment",
+      "He loses all rights permanently from the moment he votes against the action",
+      "All his rights as a stockholder are suspended from the time of demand, except the right to receive payment of the fair value, but they are restored if he is not paid within 30 days after the award",
+      "He may vote but may not receive dividends"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 83 of RA 11232, from the time of demand for payment of the fair value of a stockholder's shares until either the abandonment of the corporate action involved or the payment of the shares, all rights accruing to the shares, including voting and dividend rights, shall be suspended, except the right of the stockholder to receive payment of the fair value. If the dissenting stockholder is not paid within thirty (30) days after the award, his voting and dividend rights shall immediately be restored.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 83"
+  },
+  {
+    "id": "rfbt-303",
+    "category": "theory",
+    "question": "After making a valid demand for payment under his appraisal right, a dissenting stockholder of Upsilon Corp. changed his mind and wants to withdraw his demand and remain a stockholder. Under Section 84 of the Revised Corporation Code, may he do so?",
+    "options": [
+      "Yes, at any time before payment, without the corporation's consent",
+      "No, a demand for payment can never be withdrawn",
+      "Only with the approval of the SEC",
+      "Only if the corporation consents to the withdrawal"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 84 of RA 11232, no demand for payment may be withdrawn unless the corporation consents thereto. If the demand is withdrawn with the corporation's consent, or if the proposed corporate action is abandoned or rescinded by the corporation or disapproved by the SEC where its approval is necessary, or if the SEC determines that the stockholder is not entitled to the appraisal right, then his right to be paid the fair value shall cease, his status as a stockholder shall be restored, and all dividend distributions that would have accrued on the shares shall be paid to him.",
+    "difficulty": "hard",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 84"
+  },
+  {
+    "id": "rfbt-304",
+    "category": "theory",
+    "question": "Alpha Corp. and Beta Corp. merged, with Alpha as the surviving corporation. What is the effect of the merger on Beta Corp. and its liabilities?",
+    "options": [
+      "Beta ceases to exist as a separate corporation, and Alpha becomes liable for all of Beta's liabilities and obligations",
+      "Beta continues to exist as a subsidiary of Alpha, and remains solely liable for its own debts",
+      "Beta's creditors lose their claims because Beta no longer exists",
+      "Alpha and Beta both cease to exist, and a new corporation is formed"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 79 of RA 11232, a merger or consolidation has the following effects, among others: the constituent corporations become a single corporation, which in case of merger is the surviving corporation; the separate existence of the constituent corporations ceases, except that of the surviving corporation; the surviving corporation possesses all the rights, privileges, properties and powers of the constituent corporations; and it is responsible for all the liabilities and obligations of each constituent corporation, and any pending claim or action may be prosecuted by or against it. The extinction of all the constituent corporations and the creation of a new one describes a consolidation, not a merger.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 79"
+  },
+  {
+    "id": "rfbt-305",
+    "category": "theory",
+    "question": "What stockholder approval is required for a plan of merger under Section 77 of the Revised Corporation Code, for stock corporations?",
+    "options": [
+      "A majority of the outstanding capital stock of the surviving corporation only",
+      "The affirmative vote of stockholders representing at least two-thirds of the outstanding capital stock of EACH constituent corporation, at separate meetings with at least 21 days' notice",
+      "Two-thirds of the combined outstanding capital stock of all constituent corporations at a joint meeting",
+      "No stockholder approval is required once the boards approve"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 77 of RA 11232, upon approval by a majority vote of each board of directors of the constituent corporations, the plan of merger or consolidation shall be submitted for approval by the stockholders of each constituent corporation at separate corporate meetings duly called for the purpose. Notice of such meetings shall be given at least twenty-one (21) days prior to the meeting. The affirmative vote of stockholders representing at least two-thirds of the outstanding capital stock of each corporation, in the case of stock corporations, is necessary. Dissenting stockholders may exercise their appraisal right.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 77"
+  },
+  {
+    "id": "rfbt-306",
+    "category": "theory",
+    "question": "When does a merger or consolidation become effective under the Revised Corporation Code?",
+    "options": [
+      "Upon approval of the plan by the stockholders of all constituent corporations",
+      "Upon signing of the articles of merger by the presidents of the constituent corporations",
+      "Upon issuance by the SEC of a certificate of merger or consolidation",
+      "Upon publication of the plan of merger in a newspaper of general circulation"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 78 of RA 11232, the articles of merger or consolidation, signed and certified as required, shall be submitted to the SEC for its approval. If the SEC is satisfied that the merger or consolidation is consistent with the Code and existing laws, it shall issue a certificate approving the articles and plan of merger or consolidation, at which time the merger or consolidation shall be effective.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 78"
+  },
+  {
+    "id": "rfbt-307",
+    "category": "theory",
+    "question": "A stockholder of Chi Corp. made a written request for the corporation's most recent financial statements. Under Section 74 of the Revised Corporation Code, within what period must the corporation furnish them?",
+    "options": [
+      "Within thirty (30) days from receipt of the written request",
+      "Only at the next annual stockholders' meeting",
+      "Within sixty (60) days from the end of the fiscal year",
+      "Within ten (10) days from receipt of the written request"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 74 of RA 11232, within ten (10) days from receipt of a written request of any stockholder or member, the corporation shall furnish the requesting stockholder or member with its most recent financial statement, in the form and substance of the financial reporting required by the SEC. At the regular meeting of stockholders, the board shall also present to the stockholders a financial report of the operations of the corporation for the preceding year.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 74"
+  },
+  {
+    "id": "rfbt-308",
+    "category": "theory",
+    "question": "A nonstock corporation organized for charitable purposes earned a surplus from a fund-raising concert incidental to its operations. May it distribute the surplus as dividends to its members and trustees?",
+    "options": [
+      "No, because no part of a nonstock corporation's income is distributable as dividends; incidental profits must be used for the furtherance of its purposes",
+      "Yes, provided the distribution is approved by two-thirds of the members",
+      "Yes, but only to the trustees as compensation",
+      "No, the surplus must be remitted to the national government"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 86 of RA 11232, a nonstock corporation is one where no part of its income is distributable as dividends to its members, trustees, or officers. Any profit which a nonstock corporation may obtain incidental to its operations shall, whenever necessary or proper, be used for the furtherance of the purpose or purposes for which the corporation was organized.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 86"
+  },
+  {
+    "id": "rfbt-309",
+    "category": "theory",
+    "question": "Under Section 91 of the Revised Corporation Code, which statement about the board of trustees of a nonstock corporation (other than an educational or religious corporation) is CORRECT?",
+    "options": [
+      "The board may not exceed fifteen trustees, each serving a one-year term",
+      "The board may have more than fifteen trustees as fixed in the articles or bylaws, and the trustees are classified so that the terms of one-third expire every year, each trustee serving a three-year term",
+      "The board must have exactly eleven trustees, each serving a two-year term",
+      "Trustees serve for life unless removed for cause"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 91 of RA 11232, unless otherwise provided in the articles or bylaws, members may elect the board of trustees, which may be more than fifteen (15) in number as fixed in the articles of incorporation or bylaws. The trustees shall, as soon as organized, classify themselves so that the term of office of one-third of their number shall expire every year, and subsequent elections of one-third of the board shall be held annually. Trustees so elected shall have a term of three (3) years.",
+    "difficulty": "hard",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 91"
+  },
+  {
+    "id": "rfbt-310",
+    "category": "theory",
+    "question": "The articles and bylaws of a nonstock civic association are silent on members' voting rights. How many votes does each member have, and may members vote by proxy?",
+    "options": [
+      "Each member has votes in proportion to his contributions, and may not vote by proxy",
+      "Each member has one vote, but proxy voting is never allowed in nonstock corporations",
+      "Each member, regardless of class, has one vote, and may vote by proxy",
+      "Only founding members may vote, in person only"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 88 of RA 11232, the right of the members of any class or classes to vote may be limited, broadened, or denied to the extent specified in the articles of incorporation or the bylaws. Unless so limited, broadened, or denied, each member, regardless of class, shall be entitled to one (1) vote. Unless otherwise provided in the articles or bylaws, a member may vote by proxy. The bylaws may also authorize voting through remote communication and/or in absentia.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 88"
+  },
+  {
+    "id": "rfbt-311",
+    "category": "theory",
+    "question": "Danny, a stockholder of a close corporation, wants to leave the business for personal reasons, though there is no deadlock or corporate wrongdoing. Under the Revised Corporation Code, what may he do?",
+    "options": [
+      "Nothing, because a stockholder may withdraw only in the cases giving rise to an appraisal right under Section 80",
+      "Demand that the corporation be dissolved immediately",
+      "Sell his shares to anyone, free from any restriction in the articles",
+      "Withdraw and compel the corporation to purchase his shares at fair value, provided the corporation has sufficient assets to cover its debts and liabilities exclusive of capital stock"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 104 of RA 11232, a stockholder of a close corporation may, for any reason, compel the corporation to purchase his shares at their fair value, which shall not be less than their par or issued value, when the corporation has sufficient assets in its books to cover its debts and liabilities exclusive of capital stock. Any stockholder may also petition for dissolution on grounds such as illegal, oppressive, or fraudulent acts or when the corporate business has become impracticable.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 104"
+  },
+  {
+    "id": "rfbt-312",
+    "category": "theory",
+    "question": "Under the Revised Corporation Code, how must a One Person Corporation indicate its status in its corporate name?",
+    "options": [
+      "By indicating the letters 'OPC' either below or at the end of its corporate name",
+      "By including the full name of its single stockholder in the corporate name",
+      "By adding the words 'Sole Proprietorship' at the end of its name",
+      "No special indication is required"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 120 of RA 11232, a One Person Corporation shall indicate the letters 'OPC' either below or at the end of its corporate name. This alerts third parties that they are dealing with a corporation having a single stockholder.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 120"
+  },
+  {
+    "id": "rfbt-313",
+    "category": "theory",
+    "question": "Under the Revised Corporation Code, is a One Person Corporation required to submit and file corporate bylaws?",
+    "options": [
+      "Yes, within one month after receipt of its certificate of incorporation",
+      "No, a One Person Corporation is not required to submit and file corporate bylaws",
+      "Yes, together with its articles of incorporation",
+      "Only if its authorized capital stock exceeds P1,000,000"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 119 of RA 11232, the One Person Corporation is not required to submit and file corporate bylaws. Its articles of incorporation, which must state the name of the nominee and alternate nominee among others, govern its organization.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 119"
+  },
+  {
+    "id": "rfbt-314",
+    "category": "theory",
+    "question": "Ella is the single stockholder of Ella Trading OPC. Which position is she PROHIBITED from holding in the OPC?",
+    "options": [
+      "Sole director",
+      "President",
+      "Corporate secretary",
+      "Treasurer"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 121 of RA 11232, the single stockholder shall be the sole director and president of the OPC. Under Section 122, the OPC shall appoint a treasurer, a corporate secretary, and other officers within fifteen days from the issuance of its certificate of incorporation. The single stockholder may not be appointed as the corporate secretary. The single stockholder may be the treasurer, but must then give a bond to the SEC and undertake in writing to faithfully administer the OPC's funds.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Secs. 121, 122"
+  },
+  {
+    "id": "rfbt-315",
+    "category": "theory",
+    "question": "Creditors of Frank Holdings OPC sued Frank, its single stockholder, for P3,000,000 of corporate debts the OPC could not pay. Frank claims limited liability but cannot prove that the OPC's property is independent of his own personal property. What is Frank's liability?",
+    "options": [
+      "He is not liable, because an OPC has a separate juridical personality",
+      "He is liable only up to the amount of his subscribed capital",
+      "He is liable only if the creditors first prove fraud through piercing the corporate veil",
+      "He is jointly and severally liable for the debts and other liabilities of the OPC"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 130 of RA 11232, a sole shareholder claiming limited liability has the burden of affirmatively showing that the corporation was adequately financed. Where the single stockholder cannot prove that the property of the One Person Corporation is independent of the stockholder's personal property, the stockholder shall be jointly and severally liable for the debts and other liabilities of the OPC. The principles of piercing the corporate veil also apply to OPCs.",
+    "difficulty": "hard",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 130"
+  },
+  {
+    "id": "rfbt-316",
+    "category": "theory",
+    "question": "Gamma Corp. has no creditors and wants to dissolve voluntarily. Under Section 134 of the Revised Corporation Code, what approval is required?",
+    "options": [
+      "A majority vote of the board and a resolution adopted by stockholders owning at least a majority of the outstanding capital stock",
+      "A unanimous vote of the board and of all stockholders",
+      "A majority vote of the board and stockholders owning at least two-thirds of the outstanding capital stock, plus a court order",
+      "Approval of the board only"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 134 of RA 11232, if dissolution of a corporation does not prejudice the rights of any creditor having a claim against it, the dissolution may be effected by majority vote of the board of directors or trustees and by a resolution adopted by the affirmative vote of the stockholders owning at least a majority of the outstanding capital stock, or a majority of the members, at a meeting called for that purpose. Where creditors are affected, Section 135 requires a verified petition with the SEC, signed by a majority of the board and approved by stockholders owning at least two-thirds of the outstanding capital stock.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 134"
+  },
+  {
+    "id": "rfbt-317",
+    "category": "theory",
+    "question": "After its dissolution, how long does a corporation continue as a body corporate for the purpose of winding up its affairs under Section 139 of the Revised Corporation Code?",
+    "options": [
+      "Five (5) years after dissolution, during which it may continue its regular business",
+      "Three (3) years after dissolution, for prosecuting and defending suits, disposing of property and distributing assets, but not for continuing its business",
+      "One (1) year after dissolution, after which all its assets escheat to the State",
+      "Indefinitely, until all its creditors have been paid"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 139 of RA 11232, every corporation whose charter expires or is annulled, or whose corporate existence is terminated in any other manner, shall nevertheless be continued as a body corporate for three (3) years after its dissolution for the purpose of prosecuting and defending suits by or against it and enabling it to settle and close its affairs, dispose of and convey its property, and distribute its assets, but not for the purpose of continuing the business for which it was established. Within those three years, the corporation may convey its assets to trustees for the benefit of stockholders, members, creditors and other persons in interest.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 139"
+  },
+  {
+    "id": "rfbt-318",
+    "category": "theory",
+    "question": "A Japanese corporation without a license to do business in the Philippines sold, in a single isolated transaction, one industrial machine to a Philippine buyer, who refused to pay. May the Japanese corporation sue the buyer in Philippine courts?",
+    "options": [
+      "No, because an unlicensed foreign corporation can never sue in Philippine courts",
+      "No, unless it first obtains a license, which will retroactively validate the transaction",
+      "Yes, because the prohibition against suing applies only to foreign corporations transacting business in the Philippines without a license, and an isolated transaction is not 'doing business'",
+      "Yes, but only before the Court of International Trade in Tokyo"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 150 of RA 11232, a foreign corporation transacting business in the Philippines without a license shall not be permitted to maintain or intervene in any action, suit or proceeding in any court or administrative agency of the Philippines, although it may be sued on any valid cause of action recognized under Philippine laws. Settled jurisprudence holds that an unlicensed foreign corporation may sue in Philippine courts on an isolated transaction, because a single or isolated transaction does not constitute 'doing business' in the Philippines.",
+    "difficulty": "hard",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 150; settled jurisprudence on isolated transactions"
+  },
+  {
+    "id": "rfbt-319",
+    "category": "theory",
+    "question": "Under Section 18 of the Securities Regulation Code, a person who acquires beneficial ownership of more than five percent (5%) of a class of equity securities of a registered or listed company must file a report within what period?",
+    "options": [
+      "Within thirty (30) days after such acquisition",
+      "Within five (5) days after such acquisition",
+      "Within ninety (90) days after the end of the fiscal year",
+      "Within ten (10) days after such acquisition"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 18.1 of RA 8799, every person who acquires directly or indirectly the beneficial ownership of more than five percent (5%) of such class of equity security shall, within ten (10) days after such acquisition or such reasonable time as fixed by the SEC, submit to the issuer, to the exchange where the security is traded, and to the SEC a sworn statement containing the required information, such as his background, the source of funds, and the purpose of the acquisition.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 8799 Sec. 18.1"
+  },
+  {
+    "id": "rfbt-320",
+    "category": "theory",
+    "question": "Under Section 12 of the Securities Regulation Code, within what period after the filing of a registration statement shall the SEC declare it effective or reject it?",
+    "options": [
+      "Within forty-five (45) days after filing, or by such later date to which the issuer has consented",
+      "Within fifteen (15) days after filing",
+      "Within ninety (90) days after filing, without any extension",
+      "Within one (1) year after filing"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 12.6 of RA 8799, the SEC shall declare the registration statement effective or rejected within forty-five (45) days after the date of filing of the registration statement, or by such later date to which the issuer has consented. The registration statement is deemed effective upon its declaration by the SEC, and the securities may then be sold or offered to the public.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 8799 Sec. 12.6"
+  },
+  {
+    "id": "rfbt-321",
+    "category": "theory",
+    "question": "An investor discovered an untrue statement of a material fact in the registration statement of shares she bought. Under Section 62 of the Securities Regulation Code, within what period must she bring an action to enforce liability under Section 56?",
+    "options": [
+      "Within four years after discovery, with no outer limit",
+      "Within two years after the discovery of the untrue statement, but in no event more than five years after the security was bona fide offered to the public",
+      "Within ten years from the date of purchase",
+      "Within one year after the security was bona fide offered to the public"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 62.1 of RA 8799, no action shall be maintained to enforce any liability created under Section 56 (false registration statement) or Section 57 unless brought within two (2) years after the discovery of the untrue statement or the omission. In no event shall any such action be brought to enforce a liability created under Section 56 more than five (5) years after the security was bona fide offered to the public.",
+    "difficulty": "hard",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 8799 Sec. 62.1"
+  },
+  {
+    "id": "rfbt-322",
+    "category": "theory",
+    "question": "The audited financial statements included in Alpha Corp.'s registration statement, which the external CPA certified and consented to be named as having certified, contained a material misstatement. An investor who bought the registered shares without knowledge of the misstatement suffered losses. Under Section 56 of the Securities Regulation Code, may the CPA be held liable?",
+    "options": [
+      "No, because only the issuer is liable for a false registration statement",
+      "No, because a CPA is liable only to the corporation that engaged him",
+      "Yes, as an expert, with respect to the part of the registration statement he certified, unless he proves he exercised due diligence and had reasonable ground to believe it was true",
+      "Yes, for the entire registration statement without any defense"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 56 of RA 8799, any person who acquires a security registered under the Code may sue, among others, the issuer, its directors and signatories, the underwriter, and every person who, with his written consent, is named as having prepared or certified any part of the registration statement, such as an accountant, engineer, appraiser or other expert, with respect to the statement or report prepared or certified by him, if such part contains an untrue statement of a material fact or omits a material fact. Persons other than the issuer may defend by proving they had, after reasonable investigation, reasonable ground to believe and did believe the statements were true.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 8799 Sec. 56"
+  },
+  {
+    "id": "rfbt-323",
+    "category": "theory",
+    "question": "The board of Beta Corp., which has unpaid creditors, passed a resolution condoning the unpaid balance of stockholder Hugo's subscription. Is the condonation valid?",
+    "options": [
+      "Yes, because the board has full authority over corporate funds under the business judgment rule",
+      "Yes, if ratified by a majority of the stockholders",
+      "No, but only because the condonation was not reported to the SEC",
+      "No, under the trust fund doctrine, subscriptions to the capital stock are a fund for the protection of creditors, and the corporation cannot release a subscriber from paying his unpaid subscription"
+    ],
+    "answer": 3,
+    "explanation": "Under the trust fund doctrine, the subscribed capital stock of a corporation is a trust fund for the payment of its debts, which creditors are entitled to rely upon. The corporation may not condone or release a subscriber from paying the unpaid balance of his subscription, and the board may not distribute corporate assets to stockholders to the prejudice of creditors. Unpaid subscriptions may be collected through a delinquency sale or court action (RA 11232 Secs. 66-69).",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "Trust fund doctrine; RA 11232 Secs. 66, 69"
+  },
+  {
+    "id": "rfbt-324",
+    "category": "theory",
+    "question": "Minority stockholders of Delta Corp. sued to stop the board's good-faith decision, made after careful study and without any conflict of interest, to close an unprofitable branch. The decision later turned out to be a business mistake. Will the court interfere?",
+    "options": [
+      "No, under the business judgment rule, courts will not substitute their judgment for that of the board on matters within its authority made in good faith",
+      "Yes, because minority stockholders may veto any board decision they disagree with",
+      "Yes, because the directors are liable for any business decision that results in losses",
+      "No, because the SEC has exclusive authority to review all board decisions"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 22 of RA 11232, the corporate powers are exercised, all business conducted, and all property controlled by the board of directors. Under the business judgment rule, questions of policy or management are left solely to the honest decision of the board; courts will not interfere with or substitute their judgment for that of the board on matters within its discretion, absent bad faith, fraud, gross negligence, or conflict of interest. Directors are not liable for mere errors of business judgment made in good faith.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "Business judgment rule; RA 11232 Sec. 22"
+  },
+  {
+    "id": "rfbt-325",
+    "category": "theory",
+    "question": "An educational institution is organized as a nonstock corporation. How many trustees may it have under the Revised Corporation Code?",
+    "options": [
+      "Exactly eleven (11)",
+      "Not less than five (5) nor more than fifteen (15), in multiples of five (5)",
+      "Not less than three (3) nor more than nine (9)",
+      "Any number fixed in the bylaws, without limit"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 106 of RA 11232, trustees of educational institutions organized as nonstock corporations shall not be less than five (5) nor more than fifteen (15), provided that the number of trustees shall be in multiples of five (5). Unless otherwise provided in the articles or bylaws, the board shall, upon organization, classify themselves so that the term of one-fifth of their number shall expire every year.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 106"
+  },
+  {
+    "id": "rfbt-326",
+    "category": "theory",
+    "question": "A bishop incorporates himself for the purpose of administering and managing, as trustee, the affairs, property and temporalities of his church. What type of corporation is formed?",
+    "options": [
+      "A religious society",
+      "A close corporation",
+      "A corporation sole",
+      "A One Person Corporation"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 108 of RA 11232, a corporation sole is one formed for the purpose of administering and managing, as trustee, the affairs, property and temporalities of any religious denomination, sect or church, by the chief archbishop, bishop, priest, minister, rabbi or other presiding elder of such religious denomination, sect or church. It is distinct from a One Person Corporation, which is a stock corporation with a single stockholder.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 108"
+  },
+  {
+    "id": "rfbt-327",
+    "category": "theory",
+    "question": "At a special stockholders' meeting of Epsilon Corp. called to remove director Ruben, the stockholders validly removed him. The agenda and notice of the meeting stated that an election to fill the resulting vacancy would also be held. Who may fill the vacancy, and when?",
+    "options": [
+      "The remaining directors, by majority vote, at their next board meeting",
+      "The president of the corporation, by appointment",
+      "The SEC, upon petition of the stockholders",
+      "The stockholders, on the same day of the meeting that authorized the removal"
+    ],
+    "answer": 3,
+    "explanation": "Under Section 28 of RA 11232, a vacancy occurring in the board other than by removal or by expiration of term may be filled by at least a majority of the remaining directors, if still constituting a quorum. However, when the vacancy arises as a result of removal by the stockholders or members, the election may be held on the same day of the meeting authorizing the removal, and this fact must be so stated in the agenda and notice of the meeting. A director elected to fill a vacancy serves only for the unexpired term of his predecessor.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 28"
   }
 ]
