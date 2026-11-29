@@ -751,7 +751,7 @@
   {
     "id": "fc-rfbt-108",
     "subjectCode": "RFBT",
-    "question": "Which entities are excluded from the definition of \"debtor\" under FRIA (RA 10142 Sec. 4)?",
+    "question": "Which entities are excluded from the definition of \"debtor\" under FRIA (RA 10142 Sec. 5)?",
     "answer": "Banks, insurance companies, pre-need companies, and national and local government agencies or units.",
     "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
   },
@@ -822,7 +822,7 @@
     "id": "fc-rfbt-118",
     "subjectCode": "RFBT",
     "question": "How is the \"insured deposit\" computed if the depositor has an obligation to the closed bank (RA 3591 as amended)?",
-    "answer": "Insured deposit = deposits net of the depositor's obligations to the bank as of closure, but not exceeding the P1,000,000 MDIC (net first, then apply the cap).",
+    "answer": "The depositor's deposits, up to the P1,000,000 maximum coverage. Since RA 10846 (2016), loans are no longer deducted (the old \"net of any obligation\" rule was deleted); the loan stays a separate obligation in liquidation.",
     "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
   },
   {
@@ -1003,8 +1003,8 @@
   {
     "id": "fc-rfbt-144",
     "subjectCode": "RFBT",
-    "question": "What is the duration of the implied warranty on new consumer products (RA 7394 Art. 67)?",
-    "answer": "Not less than 60 days nor more than 1 year following the sale.",
+    "question": "What is the duration of the implied warranty on new consumer products (RA 7394 Art. 68(e))?",
+    "answer": "Same as the express warranty if it accompanies one; any other implied warranty lasts not less than 60 days nor more than 1 year following the sale.",
     "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
   },
   {
@@ -1031,7 +1031,7 @@
   {
     "id": "fc-rfbt-148",
     "subjectCode": "RFBT",
-    "question": "Give examples of abuse of dominant position under RA 10667 Sec. 27.",
+    "question": "Give examples of abuse of dominant position under RA 10667 Sec. 15.",
     "answer": "Predatory pricing (selling below cost to drive out competitors); imposing barriers to entry; unjustified price discrimination; tying/bundling conditions; limiting production or markets to the prejudice of consumers.",
     "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
   },
@@ -1045,8 +1045,8 @@
   {
     "id": "fc-rfbt-150",
     "subjectCode": "RFBT",
-    "question": "What are the criminal penalties for per se cartel agreements under RA 10667 Sec. 30?",
-    "answer": "Imprisonment of 2 to 7 years and a fine of P50M to P250M, imposed on responsible officers for Sec. 14(a) and (b) agreements (price fixing, bid rigging, output limitation, market allocation).",
+    "question": "What are the criminal penalties for anti-competitive cartel agreements under RA 10667 Sec. 30?",
+    "answer": "Imprisonment of 2 to 7 years and a fine of P50M to P250M, imposed on responsible officers for Sec. 14(a) per se agreements (price fixing, bid rigging) and Sec. 14(b) object-or-effect agreements (output limitation, market allocation).",
     "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
   },
   {

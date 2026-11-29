@@ -5274,10 +5274,10 @@
       "A stock corporation engaged in manufacturing"
     ],
     "answer": 2,
-    "explanation": "Under Section 4 of RA 10142, \"debtor\" refers to a sole proprietorship duly registered with the DTI, a partnership duly registered with the SEC, a corporation duly organized and existing under Philippine laws, or an individual debtor who has become insolvent. It expressly excludes banks, insurance companies, pre-need companies, and national and local government agencies or units, which are governed by their own special laws and regulators.",
+    "explanation": "Under Section 4(k) of RA 10142, \"debtor\" refers to a sole proprietorship duly registered with the DTI, a partnership duly registered with the SEC, a corporation duly organized and existing under Philippine laws, or an individual debtor who has become insolvent. Section 5 expressly excludes banks, insurance companies, pre-need companies, and national and local government agencies or units, which are governed by their own special laws and regulators.",
     "difficulty": "easy",
     "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
-    "reference": "RA 10142 Sec. 4"
+    "reference": "RA 10142 Secs. 4(k), 5"
   },
   {
     "id": "rfbt-331",
@@ -5405,7 +5405,7 @@
     "explanation": "Under the suspension-of-payments provisions of RA 10142 (individual debtors), the proposed agreement is deemed approved if (a) two-thirds (2/3) of the creditors voting unite upon the same proposition, and (b) the claims represented by that majority amount to at least three-fifths (3/5) of the total liabilities of the debtor stated in the petition. Here, 9/12 = 75% (at least 2/3), and P6,000,000 is at least 3/5 x P9,000,000 = P5,400,000. Both requisites are met.",
     "difficulty": "hard",
     "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
-    "reference": "RA 10142 (Suspension of Payments, Chapter V)"
+    "reference": "RA 10142 (Suspension of Payments, Chapter VI, Sec. 97)"
   },
   {
     "id": "rfbt-339",
@@ -5458,18 +5458,18 @@
   {
     "id": "rfbt-342",
     "category": "problem",
-    "question": "When Bank Z was closed, Carlo had a P1,100,000 savings deposit with it and an outstanding PAST-DUE loan of P400,000 owed to the same bank. Under the PDIC Charter as amended, how much will PDIC pay Carlo as insured deposit?",
+    "question": "When Bank Z was closed, Carlo had a P1,100,000 savings deposit with it and an outstanding PAST-DUE loan of P400,000 owed to the same bank. Under the PDIC Charter as amended, how much is Carlo's insured deposit?",
     "options": [
       "P1,000,000",
       "P1,100,000",
       "P700,000",
       "P600,000"
     ],
-    "answer": 2,
-    "explanation": "Under RA 3591 as amended, an \"insured deposit\" is the amount due to a bona fide depositor for legitimate deposits in an insured bank, net of any obligation of the depositor to the insured bank as of the date of closure, but not to exceed the maximum deposit insurance coverage. Net deposit = P1,100,000 - P400,000 = P700,000, which is below the P1,000,000 cap, so PDIC pays P700,000. (Applying the cap first and then deducting the loan, which yields P600,000, is incorrect.)",
+    "answer": 0,
+    "explanation": "Under RA 3591 as amended by RA 10846 (effective June 2016) and RA 11840, an \"insured deposit\" is the amount due to a bona fide depositor for legitimate deposits as of closure, up to the P1,000,000 maximum deposit insurance coverage. RA 10846 deleted the old \"net of any obligation\" rule, and PDIC declared its netting regulation (RI No. 2011-04) of no further effect. Carlo's P400,000 loan is therefore not deducted: his P1,100,000 deposit is insured up to P1,000,000. The loan remains a separate obligation collected in the bank's liquidation.\n\nP700,000 applies the repealed net-out rule; P600,000 caps first and then deducts the loan; P1,100,000 ignores the coverage cap.",
     "difficulty": "hard",
     "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
-    "reference": "RA 3591 as amended (definition of insured deposit)"
+    "reference": "RA 3591 as amended by RA 10846 and RA 11840 (definition of insured deposit)"
   },
   {
     "id": "rfbt-343",
@@ -5522,7 +5522,7 @@
   {
     "id": "rfbt-346",
     "category": "theory",
-    "question": "Fely issued a check with sufficient funds, but before the payee could encash it, she ordered the drawee bank to stop payment WITHOUT any valid reason. She also lacked sufficient funds when the check was presented. Is she liable under BP 22?",
+    "question": "Fely issued a check knowing she had insufficient funds, and before the payee could encash it, she ordered the drawee bank to stop payment WITHOUT any valid reason. Is she liable under BP 22?",
     "options": [
       "No, because a stop-payment order is a complete defense under BP 22",
       "No, because BP 22 punishes only checks dishonored for \"account closed\"",
@@ -5674,10 +5674,10 @@
       "A fine of not less than P1,000 nor more than P5,000, or imprisonment of not less than 6 months nor more than 1 year, or both"
     ],
     "answer": 3,
-    "explanation": "Section 6(b) of RA 3765 provides that any person who willfully violates any provision of the Act or any regulation issued under it shall be fined not less than P1,000 nor more than P5,000, or imprisoned for not less than 6 months nor more than 1 year, or both. This is separate from the civil liability to the debtor under Section 6(a). The \"30 days to 1 year / P200,000 cap\" penalty belongs to BP 22.",
+    "explanation": "Section 6(c) of RA 3765 provides that any person who willfully violates any provision of the Act or any regulation issued under it shall be fined not less than P1,000 nor more than P5,000, or imprisoned for not less than 6 months nor more than 1 year, or both. This is separate from the civil liability to the debtor under Section 6(a). The \"30 days to 1 year / P200,000 cap\" penalty belongs to BP 22.",
     "difficulty": "easy",
     "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
-    "reference": "RA 3765 Sec. 6(b)"
+    "reference": "RA 3765 Sec. 6(c)"
   },
   {
     "id": "rfbt-356",
@@ -6146,7 +6146,7 @@
   {
     "id": "rfbt-385",
     "category": "theory",
-    "question": "Under Article 67 of the Consumer Act of the Philippines (RA 7394), what is the duration of the IMPLIED warranty on new consumer products?",
+    "question": "Under Article 68(e) of the Consumer Act of the Philippines (RA 7394), what is the duration of an IMPLIED warranty on new consumer products (not accompanying an express warranty)?",
     "options": [
       "Exactly six (6) months from delivery, without exception",
       "Not less than sixty (60) days nor more than one (1) year following the sale",
@@ -6154,10 +6154,10 @@
       "Thirty (30) days from delivery, extendible by agreement"
     ],
     "answer": 1,
-    "explanation": "Article 67 of RA 7394 provides that every sale of consumer products is accompanied by implied warranties under the Civil Code, and that the duration of the implied warranty shall be not less than sixty (60) days nor more than one (1) year following the sale of new consumer products.",
+    "explanation": "Article 67 of RA 7394 applies Civil Code warranties to consumer products. Article 68(e) provides that an implied warranty of merchantability accompanying an express warranty has the same duration as the express warranty, and any other implied warranty lasts not less than sixty (60) days nor more than one (1) year following the sale of new consumer products.",
     "difficulty": "medium",
     "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)",
-    "reference": "RA 7394 Art. 67"
+    "reference": "RA 7394 Arts. 67, 68(e)"
   },
   {
     "id": "rfbt-386",
@@ -6218,7 +6218,7 @@
       "First offense: P50,000,000 to P250,000,000, with mandatory imprisonment"
     ],
     "answer": 1,
-    "explanation": "Section 29 of RA 10667 sets administrative fines of up to P100 million for a first offense and P100 million to P250 million for a second offense, which the PCC adjusts under the law to account for inflation (currently, as adjusted by the PCC). Separately, Section 30 imposes criminal penalties for per se cartel agreements under Section 14(a) and (b): imprisonment of 2 to 7 years and a fine of P50 million to P250 million.",
+    "explanation": "Section 29 of RA 10667 sets administrative fines of up to P100 million for a first offense and P100 million to P250 million for a second offense, which the PCC adjusts every five years to maintain their real value. Separately, Section 30 imposes criminal penalties for anti-competitive agreements under Section 14(a) (per se) and Section 14(b) (object or effect): imprisonment of 2 to 7 years and a fine of P50 million to P250 million.",
     "difficulty": "hard",
     "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)",
     "reference": "RA 10667 Secs. 29, 30"
@@ -6234,10 +6234,10 @@
       "Firms A and B are jointly presumed dominant and must divest their excess shares"
     ],
     "answer": 2,
-    "explanation": "Section 27 of RA 10667 provides a rebuttable presumption of market dominant position if an entity's market share in the relevant market is at least fifty percent (50%), unless a new threshold is set by the PCC. Holding a dominant position is not itself unlawful; what Section 27 prohibits is the abuse of that position (e.g., predatory pricing, imposing barriers to entry, unjustified price discrimination) to substantially prevent, restrict or lessen competition.",
+    "explanation": "Section 27 of RA 10667 provides a rebuttable presumption of market dominant position if an entity's market share in the relevant market is at least fifty percent (50%), unless a new threshold is set by the PCC. Holding a dominant position is not itself unlawful; what Section 15 prohibits is the abuse of that position (e.g., predatory pricing, imposing barriers to entry, unjustified price discrimination) to substantially prevent, restrict or lessen competition.",
     "difficulty": "medium",
     "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)",
-    "reference": "RA 10667 Sec. 27"
+    "reference": "RA 10667 Secs. 15, 27"
   },
   {
     "id": "rfbt-391",
@@ -6322,7 +6322,7 @@
   {
     "id": "rfbt-396",
     "category": "problem",
-    "question": "A government employee was found administratively liable for failing to act on an application within the prescribed period under RA 11032. It was his FIRST offense, and fixing was not involved. A year later, he committed the same violation again. Under Section 21 of RA 11032, what penalties apply to the first and second offenses, respectively?",
+    "question": "A government employee was found administratively liable for failing to act on an application within the prescribed period under RA 11032. It was his FIRST offense, and fixing was not involved. A year later, he committed the same violation again. Under Section 22 of RA 11032, what penalties apply to the first and second offenses, respectively?",
     "options": [
       "First: six (6) months suspension; Second: dismissal, perpetual disqualification from public office, forfeiture of retirement benefits, and imprisonment of 1 to 6 years with a fine of P500,000 to P2,000,000",
       "First: reprimand; Second: three (3) months suspension",
@@ -6330,10 +6330,10 @@
       "First: fine of P10,000; Second: fine of P50,000, without administrative liability"
     ],
     "answer": 0,
-    "explanation": "Section 21 of RA 11032 provides: (a) First offense: administrative liability with six (6) months suspension (except for fixing or collusion with fixers, which is penalized as under the second offense); (b) Second offense: administrative and criminal liability of dismissal from the service, perpetual disqualification from holding public office, forfeiture of retirement benefits, and imprisonment of one (1) to six (6) years with a fine of not less than P500,000 but not more than P2,000,000.",
+    "explanation": "Section 22 of RA 11032 provides: (a) First offense: administrative liability with six (6) months suspension (except for fixing or collusion with fixers, which is penalized as under the second offense); (b) Second offense: administrative and criminal liability of dismissal from the service, perpetual disqualification from holding public office, forfeiture of retirement benefits, and imprisonment of one (1) to six (6) years with a fine of not less than P500,000 but not more than P2,000,000.",
     "difficulty": "hard",
     "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
-    "reference": "RA 11032 Sec. 21"
+    "reference": "RA 11032 Sec. 22"
   },
   {
     "id": "rfbt-397",
