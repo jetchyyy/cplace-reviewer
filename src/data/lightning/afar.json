@@ -268,5 +268,491 @@
     "correction": "Dissolution also results from events like withdrawal, death or insolvency of a partner.",
     "reference": "Civil Code Arts. 1828, 1830",
     "topic": "Partnership Accounting"
+  },
+  {
+    "id": "lt-afar-031",
+    "subjectCode": "AFAR",
+    "statement": "In partnership liquidation, loans payable to partners are paid before debts owed to outside creditors.",
+    "isTrue": false,
+    "correction": "Outside creditors are paid first, followed by partner loans, then partner capital balances.",
+    "reference": "Civil Code Art. 1839",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "lt-afar-032",
+    "subjectCode": "AFAR",
+    "statement": "In a Statement of Affairs, assets are reported at their estimated net realizable values rather than historical cost.",
+    "isTrue": true,
+    "correction": "The Statement of Affairs departs from going-concern cost and uses estimated realizable values.",
+    "reference": "Corporate liquidation",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "lt-afar-033",
+    "subjectCode": "AFAR",
+    "statement": "The excess of a partially secured creditor's claim over the realizable value of its collateral becomes a priority claim.",
+    "isTrue": false,
+    "correction": "The uncovered portion of a partially secured claim is classified as an unsecured liability without priority.",
+    "reference": "Corporate liquidation",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "lt-afar-034",
+    "subjectCode": "AFAR",
+    "statement": "Under FRIA, issuance of a liquidation order dissolves a juridical debtor and vests its non-exempt assets in the liquidator.",
+    "isTrue": true,
+    "correction": "FRIA Sec. 113 dissolves the juridical debtor and transfers title and control of non-exempt property to the liquidator.",
+    "reference": "RA 10142 (FRIA) Sec. 113",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "lt-afar-035",
+    "subjectCode": "AFAR",
+    "statement": "Estimated deficiency to unsecured creditors is computed as total assets minus total liabilities.",
+    "isTrue": false,
+    "correction": "Estimated deficiency equals net free assets minus total unsecured liabilities without priority.",
+    "reference": "Corporate liquidation",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "lt-afar-036",
+    "subjectCode": "AFAR",
+    "statement": "Joint control exists only when decisions about relevant activities require the unanimous consent of the parties sharing control.",
+    "isTrue": true,
+    "correction": "PFRS 11 defines joint control by contractually agreed sharing of control requiring unanimous consent.",
+    "reference": "PFRS 11.7",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "lt-afar-037",
+    "subjectCode": "AFAR",
+    "statement": "Every joint arrangement structured through a separate legal vehicle is automatically classified as a joint venture.",
+    "isTrue": false,
+    "correction": "A separate vehicle can still be a joint operation if legal form, contract terms, or other facts give rights to assets and obligations for liabilities.",
+    "reference": "PFRS 11 B19-B33",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "lt-afar-038",
+    "subjectCode": "AFAR",
+    "statement": "Under PFRS 15, a franchise licence that grants a right to access the franchisor's intellectual property is recognized as revenue over time.",
+    "isTrue": true,
+    "correction": "A right to access IP is satisfied over time, whereas a right to use IP as it exists is recognized at a point in time.",
+    "reference": "PFRS 15 B56-B61",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "lt-afar-039",
+    "subjectCode": "AFAR",
+    "statement": "An entity acting as an agent recognizes revenue equal to the gross amount billed to the end customer.",
+    "isTrue": false,
+    "correction": "An agent recognizes only its fee or commission (net amount); a principal recognizes gross revenue.",
+    "reference": "PFRS 15 B35-B36",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "lt-afar-040",
+    "subjectCode": "AFAR",
+    "statement": "Under PFRS 15, revenue in a long-term construction contract is recognized over time if the asset has no alternative use and the entity has an enforceable right to payment for performance completed to date.",
+    "isTrue": true,
+    "correction": "PFRS 15.35(c) requires over-time recognition when there is no alternative use and an enforceable right to payment.",
+    "reference": "PFRS 15.35(c)",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "lt-afar-041",
+    "subjectCode": "AFAR",
+    "statement": "Under PFRS 15, sales-based royalties from a licence of intellectual property are estimated and recognized in full at contract inception.",
+    "isTrue": false,
+    "correction": "Sales- or usage-based royalties are recognized only at the later of when the subsequent sale or usage occurs and the related performance obligation is satisfied.",
+    "reference": "PFRS 15 B63",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "lt-afar-042",
+    "subjectCode": "AFAR",
+    "statement": "Unrealized profit in a branch's ending inventory billed above cost by the home office is eliminated in combined financial statements.",
+    "isTrue": true,
+    "correction": "Ending branch inventory must be reduced to original cost in combined statements by eliminating the remaining markup.",
+    "reference": "Home office and branch accounting",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "lt-afar-043",
+    "subjectCode": "AFAR",
+    "statement": "A sales agency maintains a complete self-balancing set of accounting books with a Home Office equity account.",
+    "isTrue": false,
+    "correction": "A sales agency typically keeps only an imprest working fund; the home office records agency sales, cost of sales, and expenses.",
+    "reference": "Home office and branch accounting",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "lt-afar-044",
+    "subjectCode": "AFAR",
+    "statement": "When the home office bills a branch above cost, the branch's reported net income is understated relative to true branch income.",
+    "isTrue": true,
+    "correction": "Higher billed inventory raises the branch's cost of sales; true branch income adds back the realized markup.",
+    "reference": "Home office and branch accounting",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "lt-afar-045",
+    "subjectCode": "AFAR",
+    "statement": "Excess freight incurred on an inter-branch inventory transfer should be capitalized as part of the receiving branch's inventory cost.",
+    "isTrue": false,
+    "correction": "Excess freight above normal direct shipping cost from the home office is expensed as a home office loss, not inventoried.",
+    "reference": "Home office and branch accounting",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "lt-afar-046",
+    "subjectCode": "AFAR",
+    "statement": "Before closing, the Home Office account on the branch books normally has a credit balance equal to the Investment in Branch debit balance.",
+    "isTrue": true,
+    "correction": "After reconciling items in transit, the two reciprocal accounts carry equal and opposite balances.",
+    "reference": "Home office and branch accounting",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "lt-afar-047",
+    "subjectCode": "AFAR",
+    "statement": "Goodwill recognized in a business combination is amortized over its estimated useful life not exceeding ten years.",
+    "isTrue": false,
+    "correction": "Under PFRS 3 and PAS 36, goodwill is not amortized; it is tested for impairment at least annually.",
+    "reference": "PFRS 3; PAS 36.10",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "lt-afar-048",
+    "subjectCode": "AFAR",
+    "statement": "In a business combination achieved in stages, the acquirer remeasures its previously held equity interest to acquisition-date fair value.",
+    "isTrue": true,
+    "correction": "Any resulting gain or loss is recognized in profit or loss (or OCI if previously elected under PFRS 9).",
+    "reference": "PFRS 3.42",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "lt-afar-049",
+    "subjectCode": "AFAR",
+    "statement": "Under PFRS 3, the measurement period for adjusting provisional acquisition-date amounts may extend up to two years.",
+    "isTrue": false,
+    "correction": "The measurement period shall not exceed one year from the acquisition date.",
+    "reference": "PFRS 3.45",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "lt-afar-050",
+    "subjectCode": "AFAR",
+    "statement": "Under PAS 27, an entity must use the same measurement method for its subsidiaries, joint ventures, and associates combined.",
+    "isTrue": false,
+    "correction": "PAS 27 requires applying the same accounting method for each category of investments, not identically across different categories.",
+    "reference": "PAS 27.10",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "lt-afar-051",
+    "subjectCode": "AFAR",
+    "statement": "Under the cost method in separate financial statements, dividends from a subsidiary are recognized in profit or loss when the right to receive payment is established.",
+    "isTrue": true,
+    "correction": "Dividends are recognized in profit or loss unless the investment is accounted for using the equity method.",
+    "reference": "PAS 27.12",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "lt-afar-052",
+    "subjectCode": "AFAR",
+    "statement": "When a parent elects the equity method in its separate financial statements, dividends received from a subsidiary are recognized as dividend income.",
+    "isTrue": false,
+    "correction": "Under the equity method, dividends reduce the carrying amount of the investment rather than being recognized in profit or loss.",
+    "reference": "PAS 27.12; PAS 28.10",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "lt-afar-053",
+    "subjectCode": "AFAR",
+    "statement": "An entity that has no subsidiaries, associates, or joint ventures does not prepare separate financial statements under PAS 27.",
+    "isTrue": true,
+    "correction": "Financial statements of an entity without a subsidiary, associate, or joint venturer interest are not separate financial statements.",
+    "reference": "PAS 27.7",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "lt-afar-054",
+    "subjectCode": "AFAR",
+    "statement": "Investments in subsidiaries held for sale under PFRS 5 continue to be measured at historical cost in separate financial statements.",
+    "isTrue": false,
+    "correction": "Investments accounted for at cost or equity method that are classified as held for sale are accounted for under PFRS 5.",
+    "reference": "PAS 27.10",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "lt-afar-055",
+    "subjectCode": "AFAR",
+    "statement": "Changes in a parent's ownership interest in a subsidiary that do not result in a loss of control are accounted for as equity transactions.",
+    "isTrue": true,
+    "correction": "No gain or loss is recognized in profit or loss; the difference adjusts equity attributable to owners of the parent.",
+    "reference": "PFRS 10.23, B96",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "lt-afar-056",
+    "subjectCode": "AFAR",
+    "statement": "In consolidated statements, unrealized profit on a downstream inventory sale reduces both the parent's share and NCI's share of net income.",
+    "isTrue": false,
+    "correction": "Downstream unrealized profit affects only the parent; upstream unrealized profit is shared between the parent and NCI.",
+    "reference": "PFRS 10 B86",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "lt-afar-057",
+    "subjectCode": "AFAR",
+    "statement": "Consolidated financial statements must be prepared using uniform accounting policies for like transactions and events in similar circumstances.",
+    "isTrue": true,
+    "correction": "If a subsidiary uses different policies, appropriate consolidation adjustments are made before combining.",
+    "reference": "PFRS 10.19",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "lt-afar-058",
+    "subjectCode": "AFAR",
+    "statement": "In a fair value hedge, the gain or loss on the hedging instrument is generally recognized in profit or loss.",
+    "isTrue": true,
+    "correction": "Both the hedging instrument gain/loss and the hedged item's fair value adjustment go to profit or loss (or OCI for FVOCI equity instruments).",
+    "reference": "PFRS 9 6.5.8",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "lt-afar-059",
+    "subjectCode": "AFAR",
+    "statement": "Under PFRS 9, hedge effectiveness must pass a strict bright-line 80% to 125% quantitative test to qualify for hedge accounting.",
+    "isTrue": false,
+    "correction": "PFRS 9 replaced PAS 39's 80%-125% threshold with a principles-based economic relationship and hedge ratio assessment.",
+    "reference": "PFRS 9 6.4.1(c)",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "lt-afar-060",
+    "subjectCode": "AFAR",
+    "statement": "A derivative not designated in a qualifying hedging relationship is measured at fair value through profit or loss.",
+    "isTrue": true,
+    "correction": "Undesignated derivatives are classified at FVTPL, with fair value changes recognized in profit or loss.",
+    "reference": "PFRS 9 4.1.4, 5.7.1",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "lt-afar-061",
+    "subjectCode": "AFAR",
+    "statement": "A derivative contract always requires a large initial net investment equal to the notional amount of the underlying.",
+    "isTrue": false,
+    "correction": "A derivative requires no initial net investment or one smaller than required for contracts with similar market responses.",
+    "reference": "PFRS 9 Appendix A",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "lt-afar-062",
+    "subjectCode": "AFAR",
+    "statement": "A hedge of the foreign currency risk of a firm commitment may be accounted for as either a fair value hedge or a cash flow hedge.",
+    "isTrue": true,
+    "correction": "PFRS 9 specifically permits a hedge of foreign currency risk of a firm commitment to be designated as either type.",
+    "reference": "PFRS 9 6.5.4",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "lt-afar-063",
+    "subjectCode": "AFAR",
+    "statement": "When translating a foreign operation from functional to presentation currency, assets and liabilities are translated at the closing rate.",
+    "isTrue": true,
+    "correction": "Under PAS 21, assets and liabilities use the closing rate, income and expenses use transaction-date (or average) rates, and differences go to OCI.",
+    "reference": "PAS 21.39",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "lt-afar-064",
+    "subjectCode": "AFAR",
+    "statement": "Exchange differences from translating a foreign operation's financial statements into presentation currency are recognized directly in profit or loss.",
+    "isTrue": false,
+    "correction": "Translation differences are recognized in OCI and reclassified to profit or loss upon disposal of the foreign operation.",
+    "reference": "PAS 21.39(c), 21.48",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "lt-afar-065",
+    "subjectCode": "AFAR",
+    "statement": "Under PAS 29, monetary items in a hyperinflationary economy are not restated because they are already expressed in the current measuring unit.",
+    "isTrue": true,
+    "correction": "Monetary items are already stated at period-end purchasing power; non-monetary items carried at cost are restated.",
+    "reference": "PAS 29.12",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "lt-afar-066",
+    "subjectCode": "AFAR",
+    "statement": "Under PAS 29, the gain or loss on the net monetary position is deferred in other comprehensive income until the economy ceases to be hyperinflationary.",
+    "isTrue": false,
+    "correction": "The gain or loss on the net monetary position is included in profit or loss and separately disclosed.",
+    "reference": "PAS 29.9, 29.27",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "lt-afar-067",
+    "subjectCode": "AFAR",
+    "statement": "Under ASC 958, a not-for-profit classifies its net assets into two categories: without donor restrictions and with donor restrictions.",
+    "isTrue": true,
+    "correction": "ASC 958 uses two net asset classes: without donor restrictions and with donor restrictions.",
+    "reference": "ASC 958-205",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "lt-afar-068",
+    "subjectCode": "AFAR",
+    "statement": "Board-designated funds set aside by an NPO's governing board are reported as net assets with donor restrictions.",
+    "isTrue": false,
+    "correction": "Only external donor stipulations create restricted net assets; board-designated funds are net assets without donor restrictions.",
+    "reference": "ASC 958-205",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "lt-afar-069",
+    "subjectCode": "AFAR",
+    "statement": "Unconditional promises to give (pledges) are recognized as contribution revenue when the promise is received.",
+    "isTrue": true,
+    "correction": "Unconditional contributions are recognized immediately at fair value; conditional ones wait until conditions are met.",
+    "reference": "ASC 958-605",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "lt-afar-070",
+    "subjectCode": "AFAR",
+    "statement": "In an NPO's Statement of Activities, expenses are reported as decreases in net assets with donor restrictions when funded by restricted gifts.",
+    "isTrue": false,
+    "correction": "All expenses decrease net assets without donor restrictions; restricted gifts are first reclassified as net assets released from restriction.",
+    "reference": "ASC 958-220",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "lt-afar-071",
+    "subjectCode": "AFAR",
+    "statement": "Contributed services to an NPO are recognized only if they create or enhance nonfinancial assets or require specialized skills that would otherwise be purchased.",
+    "isTrue": true,
+    "correction": "Routine volunteer services that do not meet either criterion are not recognized as revenue and expense.",
+    "reference": "ASC 958-605-25",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "lt-afar-072",
+    "subjectCode": "AFAR",
+    "statement": "Not-for-profit organizations are exempt from recording depreciation on their long-lived property and equipment.",
+    "isTrue": false,
+    "correction": "NPOs must depreciate long-lived depreciable assets (except certain inexhaustible works of art or historical treasures).",
+    "reference": "ASC 958-360",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "lt-afar-073",
+    "subjectCode": "AFAR",
+    "statement": "Under the GAM for NGAs, appropriations, allotments, and obligations are monitored in budget registries rather than journalized in the general ledger.",
+    "isTrue": true,
+    "correction": "Budgetary transactions are posted to registries (RAPAL, RAOD, RBUD); journal entries begin upon receipt of NCA or incurrence of accrual liabilities.",
+    "reference": "GAM for NGAs Vol. I",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "lt-afar-074",
+    "subjectCode": "AFAR",
+    "statement": "Unused Notice of Cash Allocation (NCA) at year-end is carried forward as cash in the agency's books for the next fiscal year.",
+    "isTrue": false,
+    "correction": "Unutilized NCA lapses and is reverted at the end of the validity period by debiting Subsidy from National Government and crediting Cash-MDS.",
+    "reference": "GAM for NGAs Vol. I",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "lt-afar-075",
+    "subjectCode": "AFAR",
+    "statement": "Under the GAM for NGAs, government property, plant, and equipment are depreciated using the straight-line method with a residual value of at least 5% of cost.",
+    "isTrue": true,
+    "correction": "GAM for NGAs prescribes straight-line depreciation and a minimum 5% residual value unless a higher amount is appropriate.",
+    "reference": "GAM for NGAs Vol. I Ch. 10",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "lt-afar-076",
+    "subjectCode": "AFAR",
+    "statement": "A national government agency with no authority to use its collections retains cash receipts from fees and fines in its own bank account.",
+    "isTrue": false,
+    "correction": "Collections without authority to use are remitted to the Bureau of the Treasury by debiting Cash-Treasury/Agency Deposit, Regular.",
+    "reference": "GAM for NGAs Vol. I",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "lt-afar-077",
+    "subjectCode": "AFAR",
+    "statement": "Joint production costs incurred before the split-off point are sunk costs when deciding whether to sell a product at split-off or process it further.",
+    "isTrue": true,
+    "correction": "Sell-or-process-further decisions compare incremental revenue against separable processing costs; allocated joint costs are irrelevant.",
+    "reference": "Joint cost allocation",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "lt-afar-078",
+    "subjectCode": "AFAR",
+    "statement": "In job-order costing, normal spoilage attributable to a specific customer's exacting specifications is charged to Factory Overhead Control.",
+    "isTrue": false,
+    "correction": "Normal spoilage specific to a particular job is charged directly to that job (Work in Process); general normal spoilage goes to Factory Overhead Control.",
+    "reference": "Job-order costing",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "lt-afar-079",
+    "subjectCode": "AFAR",
+    "statement": "Under PFRS 17, if a group of insurance contracts is onerous at initial recognition, the entity recognizes the net outflow loss immediately in profit or loss.",
+    "isTrue": true,
+    "correction": "Onerous contracts have zero contractual service margin and their expected loss is recognized immediately in profit or loss.",
+    "reference": "PFRS 17.47",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "lt-afar-080",
+    "subjectCode": "AFAR",
+    "statement": "Under PFRS 17, the Contractual Service Margin (CSM) is recognized in full as profit on the day insurance contracts are issued.",
+    "isTrue": false,
+    "correction": "The CSM represents unearned profit and is released to profit or loss over the coverage period as insurance contract services are provided.",
+    "reference": "PFRS 17.38, 17.44",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "lt-afar-081",
+    "subjectCode": "AFAR",
+    "statement": "Under PFRS 17, an entity may simplify measurement using the Premium Allocation Approach if the coverage period of each contract in the group is one year or less.",
+    "isTrue": true,
+    "correction": "The PAA is permitted for contracts with a coverage period of one year or less, or when it reasonably approximates the General Measurement Model.",
+    "reference": "PFRS 17.53",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "lt-afar-082",
+    "subjectCode": "AFAR",
+    "statement": "Under IFRIC 12, the private operator recognizes public service concession infrastructure as its own property, plant, and equipment.",
+    "isTrue": false,
+    "correction": "Because the grantor controls the infrastructure, the operator does not recognize it as PPE; it recognizes a financial asset and/or an intangible asset.",
+    "reference": "IFRIC 12.11",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "lt-afar-083",
+    "subjectCode": "AFAR",
+    "statement": "Under IFRIC 12, an operator recognizes a financial asset when it has an unconditional contractual right to receive cash from or at the direction of the grantor.",
+    "isTrue": true,
+    "correction": "Guaranteed grantor payments create a financial asset under PFRS 9 because the operator bears no demand risk.",
+    "reference": "IFRIC 12.16",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "lt-afar-084",
+    "subjectCode": "AFAR",
+    "statement": "Under IFRIC 12, an operator that only receives the right to charge tolls directly to public users recognizes a financial asset.",
+    "isTrue": false,
+    "correction": "A right to charge users of the public service is contingent on usage and is recognized as an intangible asset under PAS 38.",
+    "reference": "IFRIC 12.17",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
   }
 ]
