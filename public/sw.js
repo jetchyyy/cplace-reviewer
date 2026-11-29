@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cpale-reviewer-v2';
+const CACHE_NAME = 'cpale-reviewer-v3';
 const ASSETS = [
   '/',
   '/index.html',
@@ -36,6 +36,23 @@ self.addEventListener('activate', (e) => {
 
 // Fetch Event
 self.addEventListener('fetch', (e) => {
+  // Pages: network first, so a new deploy shows up on the next open instead of
+  // serving a stale index.html that points at old asset files. Cache is the
+  // offline fallback.
+  if (e.request.mode === 'navigate') {
+    e.respondWith(
+      fetch(e.request)
+        .then((res) => {
+          if (res.status === 200) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put('/index.html', copy));
+          }
+          return res;
+        })
+        .catch(() => caches.match('/index.html').then((r) => r || caches.match('/')))
+    );
+    return;
+  }
   e.respondWith(
     caches.match(e.request).then((cachedResponse) => {
       if (cachedResponse) {
