@@ -268,5 +268,446 @@
     "correction": "Entities disclose material accounting policy information in the notes.",
     "reference": "PAS 1.10, 117",
     "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "lt-far-031",
+    "subjectCode": "FAR",
+    "statement": "The Financial and Sustainability Reporting Standards Council (FSRSC) is the official accounting standard-setting body in the Philippines.",
+    "isTrue": true,
+    "correction": "FRSC was renamed FSRSC under BOA Resolution No. 44, s. 2022 to adopt both financial and sustainability standards.",
+    "reference": "RA 9298 IRR; BOA Res. 44 s. 2022",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "lt-far-032",
+    "subjectCode": "FAR",
+    "statement": "Under RA 9298, the Board of Accountancy consists of a Chairman and five members.",
+    "isTrue": false,
+    "correction": "The Board of Accountancy is composed of a Chairman and six members appointed by the President of the Philippines.",
+    "reference": "RA 9298 Sec. 5",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "lt-far-033",
+    "subjectCode": "FAR",
+    "statement": "The Philippine Interpretations Committee (PIC) assists the FSRSC by issuing implementation guidance on PFRSs.",
+    "isTrue": true,
+    "correction": "PIC was formed by the standard-setting council to provide timely implementation guidance on PFRS issues.",
+    "reference": "FSRSC Preface to PFRS",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "lt-far-034",
+    "subjectCode": "FAR",
+    "statement": "A member of the Board of Accountancy may serve for a maximum of fifteen years in total.",
+    "isTrue": false,
+    "correction": "No person may serve on the Board of Accountancy for more than twelve years in total.",
+    "reference": "RA 9298 Sec. 7",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "lt-far-035",
+    "subjectCode": "FAR",
+    "statement": "Under RA 9298, no person who has served two successive complete terms on the Board of Accountancy is eligible for reappointment until one year lapses.",
+    "isTrue": true,
+    "correction": "BOA members serve three-year terms and must observe a one-year cooling-off period after two consecutive full terms.",
+    "reference": "RA 9298 Sec. 7",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "lt-far-036",
+    "subjectCode": "FAR",
+    "statement": "The Securities and Exchange Commission (SEC) alone promulgates Philippine Financial Reporting Standards without FSRSC involvement.",
+    "isTrue": false,
+    "correction": "The FSRSC develops and adopts PFRSs, which are then approved by the BOA/PRC and adopted by the SEC for corporate reporting.",
+    "reference": "RA 9298 IRR; Revised SRC Rule 68",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "lt-far-037",
+    "subjectCode": "FAR",
+    "statement": "The two fundamental qualitative characteristics of useful financial information are relevance and faithful representation.",
+    "isTrue": true,
+    "correction": "Relevance and faithful representation are the two fundamental qualities; comparability, verifiability, timeliness and understandability are enhancing.",
+    "reference": "Conceptual Framework 2.5",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "lt-far-038",
+    "subjectCode": "FAR",
+    "statement": "Prudence under the 2018 Conceptual Framework requires deliberately understating assets and overstating liabilities.",
+    "isTrue": false,
+    "correction": "Prudence is exercising caution under uncertainty so assets and income are not overstated and liabilities and expenses are not understated, supporting neutrality.",
+    "reference": "Conceptual Framework 2.16",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "lt-far-039",
+    "subjectCode": "FAR",
+    "statement": "The Conceptual Framework overrides specific requirements of a PFRS when a conflict arises.",
+    "isTrue": false,
+    "correction": "The Conceptual Framework is not a standard and nothing in it overrides any specific PFRS.",
+    "reference": "Conceptual Framework SP1.2",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "lt-far-040",
+    "subjectCode": "FAR",
+    "statement": "In the accounting cycle, reversing entries are optional entries made at the beginning of the next accounting period.",
+    "isTrue": true,
+    "correction": "Reversing entries are optional bookkeeping entries used to simplify recording subsequent routine transactions.",
+    "reference": "Accounting Process",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "lt-far-041",
+    "subjectCode": "FAR",
+    "statement": "Nominal accounts such as revenues and expenses appear on the post-closing trial balance.",
+    "isTrue": false,
+    "correction": "Nominal accounts are closed to zero; only real (balance sheet) accounts remain on the post-closing trial balance.",
+    "reference": "Accounting Process",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "lt-far-042",
+    "subjectCode": "FAR",
+    "statement": "Bank overdrafts are always deducted from cash on the statement of financial position.",
+    "isTrue": false,
+    "correction": "Bank overdrafts are generally presented as current liabilities unless legally offsettable under PAS 32 or repayable on demand as an integral part of cash management in PAS 7.",
+    "reference": "PAS 7.8; PAS 32.42",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "lt-far-043",
+    "subjectCode": "FAR",
+    "statement": "Under PFRS 9, transaction costs directly attributable to acquiring a financial asset at FVTPL are expensed immediately.",
+    "isTrue": true,
+    "correction": "Only financial assets not measured at FVTPL include directly attributable transaction costs in initial measurement.",
+    "reference": "PFRS 9 5.1.1",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "lt-far-044",
+    "subjectCode": "FAR",
+    "statement": "Under PAS 28, dividends received from an associate are recognized as dividend income in profit or loss.",
+    "isTrue": false,
+    "correction": "Under the equity method, distributions received from an associate reduce the carrying amount of the investment.",
+    "reference": "PAS 28.10",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "lt-far-045",
+    "subjectCode": "FAR",
+    "statement": "Under PAS 2, abnormal amounts of wasted materials and labor are excluded from the cost of inventories and expensed when incurred.",
+    "isTrue": true,
+    "correction": "Abnormal waste, storage costs (unless necessary in production), administrative overheads and selling costs are expensed.",
+    "reference": "PAS 2.16",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "lt-far-046",
+    "subjectCode": "FAR",
+    "statement": "A reversal of a previous inventory write-down to NRV is limited to the amount of the original write-down.",
+    "isTrue": true,
+    "correction": "Inventory cannot be written back up above its original cost; reversals reduce cost of sales in the period of reversal.",
+    "reference": "PAS 2.33-34",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "lt-far-047",
+    "subjectCode": "FAR",
+    "statement": "Goods shipped FOB destination belong to the buyer while in transit.",
+    "isTrue": false,
+    "correction": "Under FOB destination, title and risk pass to the buyer only upon delivery at the destination, so goods in transit remain the seller's inventory.",
+    "reference": "PAS 2; PFRS 15",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "lt-far-048",
+    "subjectCode": "FAR",
+    "statement": "Under PAS 2, specific identification is required for inventory items that are not ordinarily interchangeable.",
+    "isTrue": true,
+    "correction": "Specific identification must be used for non-interchangeable items and goods produced and segregated for specific projects.",
+    "reference": "PAS 2.23",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "lt-far-049",
+    "subjectCode": "FAR",
+    "statement": "Under PAS 40, gains or losses from changes in the fair value of investment property under the fair value model are recognized in profit or loss.",
+    "isTrue": true,
+    "correction": "Unlike PPE revaluation surpluses in OCI, fair value changes on investment property go directly to profit or loss.",
+    "reference": "PAS 40.35",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "lt-far-050",
+    "subjectCode": "FAR",
+    "statement": "An impairment loss recognized for goodwill may be reversed in a subsequent period if recoverable amount increases.",
+    "isTrue": false,
+    "correction": "PAS 36 strictly prohibits the reversal of an impairment loss recognized for goodwill.",
+    "reference": "PAS 36.124",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "lt-far-051",
+    "subjectCode": "FAR",
+    "statement": "Under PAS 36, recoverable amount is the higher of an asset's fair value less costs of disposal and its value in use.",
+    "isTrue": true,
+    "correction": "Recoverable amount is defined as the higher of fair value less costs of disposal and value in use.",
+    "reference": "PAS 36.6, 18",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "lt-far-052",
+    "subjectCode": "FAR",
+    "statement": "An intangible asset with an indefinite useful life is amortized over a maximum of 20 years under PAS 38.",
+    "isTrue": false,
+    "correction": "An intangible asset with an indefinite useful life is not amortized; it is tested for impairment at least annually.",
+    "reference": "PAS 38.107-108",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "lt-far-053",
+    "subjectCode": "FAR",
+    "statement": "For a compound financial instrument like convertible bonds, the liability component is measured first at fair value and equity is the residual amount.",
+    "isTrue": true,
+    "correction": "PAS 32 requires measuring the liability component first using the fair value of a similar non-convertible debt, with the remainder allocated to equity.",
+    "reference": "PAS 32.31-32",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "lt-far-054",
+    "subjectCode": "FAR",
+    "statement": "Bond issue costs for bonds measured at amortized cost are expensed immediately when incurred.",
+    "isTrue": false,
+    "correction": "Directly attributable transaction costs are deducted from the initial carrying amount of a financial liability at amortized cost and amortized via the effective interest method.",
+    "reference": "PFRS 9 5.1.1",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "lt-far-055",
+    "subjectCode": "FAR",
+    "statement": "Under PFRS 9, a modification of debt terms is accounted for as an extinguishment when the discounted present value of new cash flows differs by at least 10% from the old liability.",
+    "isTrue": true,
+    "correction": "A 10% or greater difference in present value (discounted at the original effective interest rate) is a substantial modification treated as an extinguishment.",
+    "reference": "PFRS 9 3.3.2, B3.3.6",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "lt-far-056",
+    "subjectCode": "FAR",
+    "statement": "Preference shares that are mandatorily redeemable at a fixed future date are classified as equity under PAS 32.",
+    "isTrue": false,
+    "correction": "Mandatorily redeemable preference shares represent a contractual obligation to deliver cash and are classified as financial liabilities.",
+    "reference": "PAS 32.18(a)",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "lt-far-057",
+    "subjectCode": "FAR",
+    "statement": "For a financial liability designated at FVTPL, fair value changes attributable to the entity's own credit risk are generally presented in OCI.",
+    "isTrue": true,
+    "correction": "Own credit risk changes go to OCI unless doing so creates or enlarges an accounting mismatch in profit or loss.",
+    "reference": "PFRS 9 5.7.7",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "lt-far-058",
+    "subjectCode": "FAR",
+    "statement": "When a bond is issued at a premium, periodic interest expense under the effective interest method exceeds the nominal interest paid.",
+    "isTrue": false,
+    "correction": "When issued at a premium, the effective rate is lower than the stated rate, so interest expense is less than nominal interest paid.",
+    "reference": "PFRS 9 B5.4.1",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "lt-far-059",
+    "subjectCode": "FAR",
+    "statement": "A contingent asset is recognized in the financial statements as soon as an inflow of economic benefits becomes probable.",
+    "isTrue": false,
+    "correction": "A contingent asset is only disclosed when probable; it is recognized as an asset only when realization is virtually certain.",
+    "reference": "PAS 37.31-34",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "lt-far-060",
+    "subjectCode": "FAR",
+    "statement": "When a provision involves a large population of items such as product warranties, it is measured using the expected value method.",
+    "isTrue": true,
+    "correction": "Expected value weights all possible outcomes by their probabilities, whereas a single obligation generally uses the most likely outcome.",
+    "reference": "PAS 37.39-40",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "lt-far-061",
+    "subjectCode": "FAR",
+    "statement": "Provisions may be recognized for future operating losses if management budgets them reliably.",
+    "isTrue": false,
+    "correction": "PAS 37 prohibits recognizing provisions for future operating losses because they do not meet the definition of a liability.",
+    "reference": "PAS 37.63",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "lt-far-062",
+    "subjectCode": "FAR",
+    "statement": "Under PAS 37, the present obligation under an onerous contract must be recognized and measured as a provision.",
+    "isTrue": true,
+    "correction": "An onerous contract creates a present obligation measured at the lower of the cost of fulfilling it and any penalty from failing to fulfill it.",
+    "reference": "PAS 37.66, 68",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "lt-far-063",
+    "subjectCode": "FAR",
+    "statement": "Gains and losses on the reissuance of treasury shares are recognized in profit or loss.",
+    "isTrue": false,
+    "correction": "No gain or loss is recognized in profit or loss on the purchase, sale, issue or cancellation of an entity's own equity instruments.",
+    "reference": "PAS 32.33",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "lt-far-064",
+    "subjectCode": "FAR",
+    "statement": "Potential ordinary shares that are antidilutive are excluded from the computation of diluted earnings per share.",
+    "isTrue": true,
+    "correction": "Diluted EPS includes only dilutive potential ordinary shares that decrease EPS or increase loss per share.",
+    "reference": "PAS 33.41, 43",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "lt-far-065",
+    "subjectCode": "FAR",
+    "statement": "For cumulative preference shares, the current period's preference dividend is deducted in computing basic EPS even if not declared.",
+    "isTrue": true,
+    "correction": "PAS 33 requires deducting the current period's required dividend on cumulative preference shares whether declared or not.",
+    "reference": "PAS 33.14(b)",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "lt-far-066",
+    "subjectCode": "FAR",
+    "statement": "Under PFRS 2, equity-settled share-based payment transactions with employees are measured at the grant-date fair value of the equity instruments.",
+    "isTrue": true,
+    "correction": "Employee equity-settled awards are measured by reference to grant-date fair value and are not subsequently remeasured for fair value changes.",
+    "reference": "PFRS 2.11-12",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "lt-far-067",
+    "subjectCode": "FAR",
+    "statement": "A cash-settled share-based payment liability is measured at grant-date fair value and is never remeasured.",
+    "isTrue": false,
+    "correction": "Cash-settled liabilities (such as SARs) are remeasured to fair value at each reporting date and at settlement, with changes in profit or loss.",
+    "reference": "PFRS 2.30",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "lt-far-068",
+    "subjectCode": "FAR",
+    "statement": "Under PFRS 16, a lessee initially measures the lease liability at the present value of lease payments not yet paid at commencement date.",
+    "isTrue": true,
+    "correction": "Lease payments are discounted using the rate implicit in the lease, or the lessee's incremental borrowing rate if not readily determinable.",
+    "reference": "PFRS 16.26",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "lt-far-069",
+    "subjectCode": "FAR",
+    "statement": "Under PFRS 16, initial direct costs incurred by a lessee are expensed immediately rather than added to the right-of-use asset.",
+    "isTrue": false,
+    "correction": "A lessee's initial direct costs are included in the initial cost of the right-of-use asset.",
+    "reference": "PFRS 16.24(c)",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "lt-far-070",
+    "subjectCode": "FAR",
+    "statement": "Under PAS 12, deferred tax assets and liabilities are always classified as non-current on a classified statement of financial position.",
+    "isTrue": true,
+    "correction": "PAS 1 prohibits classifying deferred tax assets or liabilities as current assets or current liabilities.",
+    "reference": "PAS 1.56; PAS 12",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "lt-far-071",
+    "subjectCode": "FAR",
+    "statement": "Under PFRS 8, an operating segment must meet all three 10% quantitative thresholds (revenue, profit or loss, and assets) to be reportable.",
+    "isTrue": false,
+    "correction": "Meeting any ONE of the 10% thresholds (revenue, absolute profit or loss, or assets) makes an operating segment reportable.",
+    "reference": "PFRS 8.13",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "lt-far-072",
+    "subjectCode": "FAR",
+    "statement": "Under PAS 34, income tax expense in an interim period is accrued using the estimated weighted average annual effective income tax rate.",
+    "isTrue": true,
+    "correction": "Interim tax expense applies the best estimate of the weighted average annual effective tax rate expected for the full financial year.",
+    "reference": "PAS 34 B12",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "lt-far-073",
+    "subjectCode": "FAR",
+    "statement": "Under PAS 19, past service cost from a defined benefit plan amendment is deferred and amortized over the employees' remaining vesting period.",
+    "isTrue": false,
+    "correction": "Past service cost is recognized immediately in profit or loss at the earlier of when the plan amendment occurs or related restructuring costs are recognized.",
+    "reference": "PAS 19.103",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "lt-far-074",
+    "subjectCode": "FAR",
+    "statement": "Under PFRS for SMEs, borrowing costs directly attributable to a qualifying asset must be capitalized.",
+    "isTrue": false,
+    "correction": "Section 25 of PFRS for SMEs requires all borrowing costs to be recognized as an expense in profit or loss when incurred.",
+    "reference": "PFRS for SMEs 25.2",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "lt-far-075",
+    "subjectCode": "FAR",
+    "statement": "Under PFRS for SMEs, all internally incurred research and development expenditures are recognized as an expense when incurred.",
+    "isTrue": true,
+    "correction": "Unlike PAS 38, Section 18 of PFRS for SMEs does not allow capitalization of internally generated development costs.",
+    "reference": "PFRS for SMEs 18.14",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "lt-far-076",
+    "subjectCode": "FAR",
+    "statement": "Under PFRS for SMEs, goodwill acquired in a business combination is amortized over its useful life, or over a maximum of 10 years if the life cannot be reliably estimated.",
+    "isTrue": true,
+    "correction": "PFRS for SMEs treats all intangible assets including goodwill as having a finite useful life, capped at 10 years when not reliably estimable.",
+    "reference": "PFRS for SMEs 19.23(a)",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "lt-far-077",
+    "subjectCode": "FAR",
+    "statement": "Under Revised SRC Rule 68, a publicly listed corporation with total assets below P100 million may use PFRS for Small Entities.",
+    "isTrue": false,
+    "correction": "Publicly accountable entities (such as listed companies, banks, and SEC secondary licensees) must use Full PFRS regardless of asset size.",
+    "reference": "Revised SRC Rule 68; PFRS for SMEs 1.3",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "lt-far-078",
+    "subjectCode": "FAR",
+    "statement": "Under PFRS for Small Entities, an entity may choose either the taxes payable method or the deferred income taxes method for income taxes.",
+    "isTrue": true,
+    "correction": "PFRS for Small Entities allows an accounting policy choice between the taxes payable method and the deferred tax method.",
+    "reference": "PFRS for Small Entities Sec. 23, par. 402",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "lt-far-079",
+    "subjectCode": "FAR",
+    "statement": "Under Revised SRC Rule 68, micro entities with assets and liabilities of P3 million or less are required to apply Full PFRS.",
+    "isTrue": false,
+    "correction": "Micro entities have the option to use either the income tax basis or PFRS for Small Entities.",
+    "reference": "Revised SRC Rule 68",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
   }
 ]
