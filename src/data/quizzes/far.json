@@ -4002,7 +4002,7 @@
   {
     "id": "far-251",
     "category": "problem",
-    "question": "At December 31, 2026, Marikina Corp.'s equity accounts were:\n- 8% non-cumulative preference share capital, P100 par, 10,000 shares (liquidation value P110 per share): P1,000,000\n- Ordinary share capital, P100 par, 60,000 shares issued: P6,000,000\n- Subscribed ordinary share capital, 10,000 shares: P1,000,000\n- Subscription receivable - ordinary: (P400,000)\n- Share premium - ordinary: P1,800,000\n- Retained earnings: P3,600,000\n- Treasury ordinary shares, 5,000 shares at cost: (P750,000)\nNo preference dividends were declared for 2026. What is the book value per ORDINARY share?",
+    "question": "At December 31, 2026, Marikina Corp.'s equity accounts were:\n- 8% non-cumulative preference share capital, P100 par, 10,000 shares (liquidation value P110 per share): P1,000,000\n- Ordinary share capital, P100 par, 60,000 shares issued: P6,000,000\n- Subscribed ordinary share capital, 10,000 shares: P1,000,000\n- Subscription receivable - ordinary: (P400,000)\n- Share premium - ordinary: P1,800,000\n- Retained earnings: P3,600,000\n- Treasury ordinary shares, 5,000 shares at cost: (P750,000)\nNo preference dividends were declared for 2026. Compute book value from total equity as presented, with subscription receivable deducted from equity. What is the book value per ORDINARY share?",
     "options": [
       "P191.82",
       "P173.08",
@@ -4106,7 +4106,7 @@
       "1,250,000 shares"
     ],
     "answer": 0,
-    "explanation": "A rights issue priced below fair value contains a bonus element, so shares outstanding before the issue are multiplied by an adjustment factor.\nTheoretical ex-rights fair value: (4 x P30 + 1 x P20) / 5 = P28.00\nAdjustment factor: P30 / P28 = 1.0714\nJanuary 1 - March 31: 1,000,000 x 1.0714 x 3/12 = 267,857\nApril 1 - December 31: 1,250,000 x 9/12 = 937,500\nWeighted average = 1,205,357 shares\n\n1,187,500 ignores the bonus element. 1,170,833 inverts the adjustment factor (28/30). 1,250,000 treats all shares as outstanding all year as if the whole issue were a bonus issue.",
+    "explanation": "A rights issue priced below fair value contains a bonus element, so shares outstanding before the issue are multiplied by an adjustment factor.\nTheoretical ex-rights fair value: (4 x P30 + 1 x P20) / 5 = P28.00\nAdjustment factor: P30 / P28 (about 1.071429)\nJanuary 1 - March 31: 1,000,000 x (30/28) x 3/12 = 267,857\nApril 1 - December 31: 1,250,000 x 9/12 = 937,500\nWeighted average = 1,205,357 shares\n\n1,187,500 ignores the bonus element. 1,170,833 inverts the adjustment factor (28/30). 1,250,000 treats all shares as outstanding all year as if the whole issue were a bonus issue.",
     "difficulty": "hard",
     "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)",
     "reference": "PAS 33, paras. 26-27, A2"
@@ -4122,7 +4122,7 @@
       "P4.82"
     ],
     "answer": 1,
-    "explanation": "Potential shares issued during the year are included only from their issue date.\nAfter-tax interest added back (April 1 - December 31): P8,000,000 x 9% x 9/12 x 75% = P405,000\nIncremental shares: 200,000 x 9/12 = 150,000\nDiluted EPS = (P5,000,000 + P405,000) / (1,000,000 + 150,000) = P4.70\n(Incremental EPS of P2.70 is below basic EPS of P5.00, so the bonds are dilutive.)\n\nP4.50 uses 200,000 incremental shares for the whole year. P4.62 adds a full year of pre-tax interest (P540,000) and uses full-year shares. P4.82 adds back interest before tax.",
+    "explanation": "Potential shares issued during the year are included only from their issue date.\nAfter-tax interest added back (April 1 - December 31): P8,000,000 x 9% x 9/12 x 75% = P405,000\nIncremental shares: 200,000 x 9/12 = 150,000\nDiluted EPS = (P5,000,000 + P405,000) / (1,000,000 + 150,000) = P4.70\n(Incremental EPS of P2.70 is below basic EPS of P5.00, so the bonds are dilutive.)\n\nP4.50 uses 200,000 incremental shares for the whole year. P4.62 adds a full year of after-tax interest (P540,000) and uses full-year shares. P4.82 adds back interest before tax.",
     "difficulty": "hard",
     "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)",
     "reference": "PAS 33, paras. 33, 36, 38"
@@ -4442,7 +4442,7 @@
       "P1,100,442"
     ],
     "answer": 1,
-    "explanation": "Lease liability at commencement: P1,000,000 x 3.577097 = P3,577,097\nLess January 1, 2026 payment: (1,000,000)\nBalance subject to interest: P2,577,097\nInterest expense 2026: P2,577,097 x 8% = P206,168\n\nRight-of-use asset: P3,577,097 + initial direct costs P60,000 = P3,637,097\nDepreciation 2026: P3,637,097 / 4 = P909,274\n\nTotal expense = P206,168 + P909,274 = P1,115,442\n\nP1,000,000 is the straight-line rental under the old operating lease approach. P1,195,442 computes interest on the full liability before deducting the payment made at commencement. P1,100,442 leaves out the initial direct costs from the right-of-use asset.",
+    "explanation": "PV of all lease payments: P1,000,000 x 3.577097 = P3,577,097\nLess January 1, 2026 payment made at commencement: (1,000,000)\nLease liability at commencement (subject to interest): P2,577,097\nInterest expense 2026: P2,577,097 x 8% = P206,168\n\nRight-of-use asset: P3,577,097 + initial direct costs P60,000 = P3,637,097\nDepreciation 2026: P3,637,097 / 4 = P909,274\n\nTotal expense = P206,168 + P909,274 = P1,115,442\n\nP1,000,000 is the straight-line rental under the old operating lease approach. P1,195,442 computes interest on the full liability before deducting the payment made at commencement. P1,100,442 leaves out the initial direct costs from the right-of-use asset.",
     "difficulty": "medium",
     "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)",
     "reference": "PFRS 16, paras. 23-24, 26, 31, 36"
@@ -4834,7 +4834,7 @@
   {
     "id": "far-303",
     "category": "problem",
-    "question": "On January 1, 2026, Albay Properties, an SME applying PFRS for SMEs (2015 edition), bought a building held to earn rentals for P12,000,000 (building with a 30-year life). Its fair value at December 31, 2026, obtained from a regularly published market source without undue cost or effort, was P13,500,000. What amount should Albay recognize in 2026 profit or loss for the building?",
+    "question": "On January 1, 2026, Albay Properties, an SME applying PFRS for SMEs (2015 edition), bought a building held to earn rentals for P12,000,000 (building with a 40-year life). Its fair value at December 31, 2026, obtained from a regularly published market source without undue cost or effort, was P13,500,000. What amount should Albay recognize in 2026 profit or loss for the building?",
     "options": [
       "Depreciation of P300,000",
       "Fair value gain of P1,200,000",
@@ -4842,7 +4842,7 @@
       "Nil; the P1,500,000 increase goes to OCI"
     ],
     "answer": 2,
-    "explanation": "Under PFRS for SMEs, investment property whose fair value can be measured reliably without undue cost or effort is measured at fair value at each reporting date, with changes recognized in profit or loss. There is no cost-model option for such property (unlike full PFRS, where PAS 40 allows a choice). Only if fair value cannot be measured reliably without undue cost or effort is the property accounted for as PPE (cost-depreciation-impairment).\nGain = P13,500,000 - P12,000,000 = P1,500,000\n\nDepreciation of P300,000 applies the cost model, which is not available here. A gain of P1,200,000 wrongly both depreciates and remeasures. Sending the gain to OCI confuses fair value measurement of investment property with a PPE revaluation surplus.",
+    "explanation": "Under PFRS for SMEs, investment property whose fair value can be measured reliably without undue cost or effort is measured at fair value at each reporting date, with changes recognized in profit or loss. There is no cost-model option for such property (unlike full PFRS, where PAS 40 allows a choice). Only if fair value cannot be measured reliably without undue cost or effort is the property accounted for as PPE (cost-depreciation-impairment).\nGain = P13,500,000 - P12,000,000 = P1,500,000\n\nDepreciation of P300,000 applies the cost model, which is not available here. A gain of P1,200,000 wrongly deducts P300,000 depreciation (P12,000,000 / 40) from the P1,500,000 fair value increase. Sending the gain to OCI confuses fair value measurement of investment property with a PPE revaluation surplus.",
     "difficulty": "medium",
     "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)",
     "reference": "PFRS for SMEs, Secs. 16.1, 16.7"
@@ -4858,7 +4858,7 @@
       "(1) P150,000; (2) P600,000"
     ],
     "answer": 3,
-    "explanation": "PFRS for SMEs lets an investor account for all its associates using the cost model, the equity method or the fair value model.\n(1) Cost model: dividends received are recognized as income. P500,000 x 30% = P150,000. The investment stays at cost less impairment (P6,000,000).\n(2) Equity method: share in the associate's profit is income. P2,000,000 x 30% = P600,000. Dividends of P150,000 reduce the carrying amount and are not income.\n\nP0 under the cost model ignores dividend income. P450,000 under the equity method wrongly deducts dividends from income. The last option swaps the two models.",
+    "explanation": "PFRS for SMEs lets an investor account for all its associates using the cost model, the equity method or the fair value model.\n(1) Cost model: dividends received are recognized as income. P500,000 x 30% = P150,000. The investment stays at cost less impairment (P6,000,000).\n(2) Equity method: share in the associate's profit is income. P2,000,000 x 30% = P600,000. Dividends of P150,000 reduce the carrying amount and are not income.\n\nP0 under the cost model ignores dividend income. P450,000 under the equity method wrongly deducts dividends from income. (1) P600,000; (2) P150,000 swaps the two models.",
     "difficulty": "medium",
     "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)",
     "reference": "PFRS for SMEs, Secs. 14.4, 14.5-14.6, 14.8"
