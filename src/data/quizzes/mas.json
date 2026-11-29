@@ -3710,5 +3710,1717 @@
     "difficulty": "medium",
     "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard",
     "reference": "ROI vs. Residual Income Comparison"
+  },
+  {
+    "id": "mas-233",
+    "category": "problem",
+    "question": "Pasay Appliances uses variable-cost-plus pricing. It expects to sell 40,000 units of a blender and wants a 20% return on its P3,000,000 investment. Unit variable costs are: manufacturing P40 and selling & administrative P10. Annual fixed costs are: factory overhead P1,000,000 and selling & administrative P400,000. What markup percentage on total variable cost will give the target selling price?",
+    "options": [
+      "150%",
+      "70%",
+      "53.85%",
+      "100%"
+    ],
+    "answer": 3,
+    "explanation": "Target price = (total variable cost + total fixed cost + desired profit) / units\n= (P50 x 40,000 + P1,400,000 + 20% x P3,000,000) / 40,000\n= (P2,000,000 + P1,400,000 + P600,000) / 40,000 = P100.\nMarkup on variable cost = (P100 - P50) / P50 = 100%.\n150% divides by variable manufacturing cost only (P60 / P40). 70% leaves out the desired return (price P85; P35 / P50). 53.85% is the markup on absorption cost (P40 + P1,000,000 / 40,000 = P65; P35 / P65).",
+    "difficulty": "medium",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Relevant Costing & Pricing Decisions (MS 1.4)"
+  },
+  {
+    "id": "mas-234",
+    "category": "problem",
+    "question": "Quezon Auto Repair uses time-and-material pricing. Mechanics are paid P250 per hour; other labor-related costs are P1,000,000 a year for 10,000 billable hours; and the shop adds a profit of P50 per labor hour. Parts handling and storage costs are P600,000 a year on P3,000,000 of parts used, and the shop adds a 10% profit margin on the invoice cost of parts. What price should be quoted for a job that needs 6 labor hours and parts with an invoice cost of P8,000?",
+    "options": [
+      "P11,700",
+      "P11,900",
+      "P10,400",
+      "P12,800"
+    ],
+    "answer": 3,
+    "explanation": "Time charge per hour = P250 wage + (P1,000,000 / 10,000) P100 labor-related cost + P50 profit = P400.\nMaterial loading charge = P600,000 / P3,000,000 = 20% handling + 10% profit = 30%.\nPrice = (6 x P400) + P8,000 x 1.30 = P2,400 + P10,400 = P12,800.\nP10,400 leaves out the material loading charge. P11,700 leaves out both profit components (6 x P350 + P8,000 x 1.20). P11,900 bills labor at the bare wage rate of P250.",
+    "difficulty": "medium",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Relevant Costing & Pricing Decisions (MS 1.4)"
+  },
+  {
+    "id": "mas-235",
+    "category": "problem",
+    "question": "Baguio Gifts is thinking of dropping its Segment C, which reports sales of P800,000, variable costs of P560,000 and fixed costs of P300,000. Of the fixed costs, P180,000 would be eliminated if the segment is dropped; the rest is allocated common cost. Because customers often buy from both segments, dropping C would also cut Segment D's sales (P2,000,000; 40% contribution margin ratio) by 10%. What is the effect on total operating income of dropping Segment C?",
+    "options": [
+      "Decrease of P60,000",
+      "Decrease of P20,000",
+      "Increase of P60,000",
+      "Decrease of P140,000"
+    ],
+    "answer": 3,
+    "explanation": "Lost contribution margin of C = P800,000 - P560,000 = (P240,000).\nAvoidable fixed costs saved = +P180,000.\nLost contribution margin of D = P2,000,000 x 10% x 40% = (P80,000).\nNet effect = -P240,000 + P180,000 - P80,000 = decrease of P140,000, so C should be kept.\nA P60,000 decrease ignores the lost sales in Segment D. A P60,000 increase treats all P300,000 of fixed costs as avoidable and ignores D. A P20,000 decrease treats all fixed costs as avoidable but includes the lost CM of D.",
+    "difficulty": "hard",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Relevant Costing & Pricing Decisions (MS 1.4)"
+  },
+  {
+    "id": "mas-236",
+    "category": "problem",
+    "question": "Joint processing costs of P900,000 yield 10,000 units of Product A and 20,000 units of Product B. A can be sold at split-off for P40 per unit, or processed further at a total cost of P150,000 and sold for P58 per unit. B can be sold at split-off for P25 per unit, or processed further at a total cost of P200,000 and sold for P33 per unit. What is the best decision, and how does it change operating income compared with selling both products at split-off?",
+    "options": [
+      "Process both A and B further; operating income increases by P340,000",
+      "Sell both at split-off, because the P900,000 joint cost makes further processing unprofitable",
+      "Process B further only; operating income increases by P160,000",
+      "Process A further only; operating income increases by P30,000"
+    ],
+    "answer": 3,
+    "explanation": "Compare incremental revenue with incremental (further-processing) cost; the joint cost is sunk at split-off and is irrelevant.\nA: (P58 - P40) x 10,000 = P180,000 - P150,000 = +P30,000, so process further.\nB: (P33 - P25) x 20,000 = P160,000 - P200,000 = -P40,000, so sell at split-off.\nBest: process A only; income rises by P30,000.\nP340,000 adds the incremental revenues of both products and ignores the further-processing costs. P160,000 is B's incremental revenue without its P200,000 cost. Rejecting further processing because of the joint cost wrongly treats a sunk cost as relevant.",
+    "difficulty": "medium",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Relevant Costing & Pricing Decisions (MS 1.4)"
+  },
+  {
+    "id": "mas-237",
+    "category": "problem",
+    "question": "Tagaytay Resorts must choose one of three promotional strategies. Payoffs (in P thousands) under three demand states are:\n- Strategy 1: Strong P100; Moderate P60; Weak P20\n- Strategy 2: Strong P150; Moderate P40; Weak (P30)\n- Strategy 3: Strong P70; Moderate P70; Weak P70\nThe probabilities of strong, moderate and weak demand are 30%, 50% and 20%. What is the expected value of perfect information (EVPI)?",
+    "options": [
+      "P94,000",
+      "P30,000",
+      "P35,000",
+      "P24,000"
+    ],
+    "answer": 3,
+    "explanation": "Expected values: S1 = 0.3(100) + 0.5(60) + 0.2(20) = 64; S2 = 0.3(150) + 0.5(40) + 0.2(-30) = 59; S3 = 70. Best without information = Strategy 3 at P70,000.\nExpected value with perfect information = 0.3(150) + 0.5(70) + 0.2(70) = 45 + 35 + 14 = P94,000.\nEVPI = P94,000 - P70,000 = P24,000.\nP30,000 subtracts Strategy 1's EV (P64,000) and P35,000 subtracts Strategy 2's EV (P59,000) instead of the best EV. P94,000 is the expected value with perfect information itself, not its incremental worth.",
+    "difficulty": "hard",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Quantitative Decision Techniques (MS 1.4)"
+  },
+  {
+    "id": "mas-238",
+    "category": "problem",
+    "question": "The critical path of a Clark Freeport construction project has an expected completion time of 40 weeks. The variances of the activities on the critical path are 4, 9 and 3 (weeks squared). The area under the standard normal curve from the mean to z = 1.50 is 0.4332, and from the mean to z = 0.38 is 0.1480. Assuming the project duration is normally distributed, what is the probability that the project will be finished within 46 weeks?",
+    "options": [
+      "64.80%",
+      "6.68%",
+      "93.32%",
+      "43.32%"
+    ],
+    "answer": 2,
+    "explanation": "Project variance = sum of critical-path activity variances = 4 + 9 + 3 = 16; standard deviation = square root of 16 = 4 weeks.\nz = (46 - 40) / 4 = 1.50.\nP(T <= 46) = 0.5000 + 0.4332 = 0.9332, or 93.32%.\n43.32% forgets to add the 0.5000 area below the mean. 6.68% (0.5000 - 0.4332) is the probability of taking longer than 46 weeks. 64.80% wrongly uses the variance of 16 as the standard deviation (z = 6 / 16 = 0.375, about 0.38; 0.5000 + 0.1480).",
+    "difficulty": "hard",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Quantitative Decision Techniques (MS 1.4)"
+  },
+  {
+    "id": "mas-239",
+    "category": "problem",
+    "question": "A project has two paths: A-B-D (normal time 20 days) and A-C-D (normal time 18 days). Crashing data are:\n- Activity A: up to 2 days at P5,000 per day\n- Activity B: up to 3 days at P2,000 per day\n- Activity C: up to 2 days at P1,000 per day\n- Activity D: up to 1 day at P6,000 per day\nWhat is the minimum total crashing cost to reduce the project duration to 17 days?",
+    "options": [
+      "P10,000",
+      "P9,000",
+      "P6,000",
+      "P7,000"
+    ],
+    "answer": 3,
+    "explanation": "Crash only critical activities, cheapest first, and watch for new critical paths.\nDay 1 and Day 2: crash B (cheapest on A-B-D) 2 days at P2,000 = P4,000. Both paths are now 18 days.\nDay 3: both paths must be cut. Choices: A (P5,000, common), D (P6,000, common), or B + C together (P2,000 + P1,000 = P3,000). Choose B + C.\nTotal = P4,000 + P3,000 = P7,000.\nP6,000 crashes B for 3 days and ignores that A-C-D (18 days) would then control the duration. P9,000 uses A for the third day and P10,000 uses D for the third day; both cost more than crashing B and C together.",
+    "difficulty": "hard",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Quantitative Decision Techniques (MS 1.4)"
+  },
+  {
+    "id": "mas-240",
+    "category": "problem",
+    "question": "Marikina Shoes has idle capacity and is asked to bid on a one-time order for 2,000 pairs. Normal unit costs are: direct materials P30, direct labor P20, variable overhead P10, fixed overhead P25 (based on normal capacity) and variable selling costs P8. The special order would not need the normal variable selling costs, but shipping of P2 per pair would be incurred, and a special mold costing P20,000 must be bought for this order. What is the minimum price per pair that will not reduce operating income?",
+    "options": [
+      "P97",
+      "P62",
+      "P78",
+      "P72"
+    ],
+    "answer": 3,
+    "explanation": "Relevant cost per pair = DM P30 + DL P20 + VOH P10 + shipping P2 + mold (P20,000 / 2,000) P10 = P72.\nFixed overhead is unaffected because there is idle capacity, so it is irrelevant.\nP78 uses the normal P8 variable selling cost instead of the P2 shipping cost. P62 leaves out the incremental mold cost. P97 adds the allocated fixed overhead of P25.",
+    "difficulty": "medium",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Relevant Costing & Pricing Decisions (MS 1.4)"
+  },
+  {
+    "id": "mas-241",
+    "category": "problem",
+    "question": "Ilocos Printing is deciding whether to replace an old press. The old press has a book value of P200,000, can be sold now for P50,000, costs P120,000 a year to operate and has 4 years of remaining life with no salvage value. A new press costs P300,000, has a 4-year life with no salvage value and costs P50,000 a year to operate. Ignoring income taxes and the time value of money, what should the company do?",
+    "options": [
+      "Keep; replacing has a net disadvantage of P20,000",
+      "Replace; net advantage of P180,000 over 4 years",
+      "Replace; net advantage of P30,000 over 4 years",
+      "Keep; replacing has a net disadvantage of P170,000"
+    ],
+    "answer": 2,
+    "explanation": "Operating cost savings = (P120,000 - P50,000) x 4 = P280,000.\nAdd disposal value of old press = P50,000; less cost of new press = (P300,000).\nNet advantage of replacing = P280,000 + P50,000 - P300,000 = P30,000.\nThe P200,000 book value is a sunk cost and is irrelevant. A P170,000 disadvantage wrongly deducts the book value. A P20,000 disadvantage leaves out the P50,000 disposal proceeds. P180,000 uses the book value instead of the market value as the proceeds.",
+    "difficulty": "medium",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Relevant Costing & Pricing Decisions (MS 1.4)"
+  },
+  {
+    "id": "mas-242",
+    "category": "problem",
+    "question": "A product has a variable cost of P60 per unit, and fixed costs will not change at any price within the range below. Marketing estimates annual demand at each price as: P100 - 10,000 units; P110 - 8,500 units; P120 - 7,200 units; P130 - 5,800 units. Which price maximizes operating income?",
+    "options": [
+      "P100",
+      "P130",
+      "P120",
+      "P110"
+    ],
+    "answer": 2,
+    "explanation": "Because fixed costs are constant, choose the price with the highest total contribution margin:\nP100: P40 x 10,000 = P400,000\nP110: P50 x 8,500 = P425,000\nP120: P60 x 7,200 = P432,000 (highest)\nP130: P70 x 5,800 = P406,000\nP100 maximizes unit volume, not contribution. P130 has the highest unit contribution but the fall in volume more than offsets it. P110 gives P7,000 less than P120.",
+    "difficulty": "easy",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Relevant Costing & Pricing Decisions (MS 1.4)"
+  },
+  {
+    "id": "mas-243",
+    "category": "problem",
+    "question": "A special job for a customer needs 1,000 kg of Material X and 500 kg of Material Y.\n- Material X: 600 kg in stock, bought at P50 per kg; current replacement cost P65 per kg; resale value P30 per kg. X is used regularly in normal production.\n- Material Y: 500 kg in stock, bought at P40 per kg; current replacement cost P45 per kg; resale value P10 per kg. Y has no other use and would otherwise be sold.\nWhat is the total relevant cost of materials for the special job?",
+    "options": [
+      "P70,000",
+      "P49,000",
+      "P87,500",
+      "P76,000"
+    ],
+    "answer": 0,
+    "explanation": "Material X is used regularly, so any kilo used must be replaced: relevant cost = 1,000 kg x P65 = P65,000.\nMaterial Y has no other use; using it gives up only its resale value: 500 kg x P10 = P5,000.\nTotal relevant cost = P70,000.\nP76,000 uses historical cost for stock on hand (600 x P50 + 400 x P65 + 500 x P40), but historical cost is sunk. P87,500 uses replacement cost for Y even though Y will not be replaced. P49,000 values X in stock at resale value, ignoring that X must be replaced for regular production.",
+    "difficulty": "hard",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Relevant Costing & Pricing Decisions (MS 1.4)"
+  },
+  {
+    "id": "mas-244",
+    "category": "theory",
+    "question": "A company launching an innovative product sets a high initial price to capture buyers willing to pay a premium, then lowers the price over time as competitors enter. This strategy is called:",
+    "options": [
+      "Penetration pricing",
+      "Peak-load pricing",
+      "Target pricing",
+      "Price skimming"
+    ],
+    "answer": 3,
+    "explanation": "Price skimming charges a high introductory price to 'skim' the top of the demand curve, then reduces it. Penetration pricing is the opposite: a low initial price to win market share quickly. Target pricing starts from the price customers will pay and works back to an allowable cost. Peak-load pricing charges more when demand on capacity is highest.",
+    "difficulty": "easy",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Relevant Costing & Pricing Decisions (MS 1.4)"
+  },
+  {
+    "id": "mas-245",
+    "category": "theory",
+    "question": "In deciding whether to shut down a plant temporarily during a slow season, a company should continue operating as long as:",
+    "options": [
+      "The plant's book value is higher than its current market value",
+      "The contribution margin from operating exceeds the fixed costs that would be avoided by shutting down",
+      "Sales revenue exceeds total costs, including allocated fixed costs",
+      "Sales revenue exceeds total fixed costs, whether or not they are avoidable"
+    ],
+    "answer": 1,
+    "explanation": "Unavoidable fixed costs continue whether the plant operates or not, so they are irrelevant. The firm should keep operating if the contribution margin it earns is larger than the fixed costs (plus any shutdown and start-up costs) it could save by closing. Requiring revenue to cover all costs, including unavoidable or allocated fixed costs, would close plants that still reduce losses. Book value is a sunk cost.",
+    "difficulty": "medium",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Relevant Costing & Pricing Decisions (MS 1.4)"
+  },
+  {
+    "id": "mas-246",
+    "category": "theory",
+    "question": "When probabilities of the states of nature are unknown, a pessimistic manager who chooses the alternative whose worst possible payoff is the highest is applying the:",
+    "options": [
+      "Maximax criterion",
+      "Minimax regret criterion",
+      "Maximin criterion",
+      "Expected value criterion"
+    ],
+    "answer": 2,
+    "explanation": "Maximin looks at the minimum payoff of each alternative and picks the largest of these minimums, a conservative rule. Maximax (optimistic) picks the alternative with the highest possible payoff. Minimax regret minimizes the largest opportunity loss. The expected value criterion requires probabilities, which are not available here.",
+    "difficulty": "medium",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Quantitative Decision Techniques (MS 1.4)"
+  },
+  {
+    "id": "mas-247",
+    "category": "theory",
+    "question": "In a linear programming model, a slack variable added to a 'less than or equal to' resource constraint represents:",
+    "options": [
+      "The amount of the resource left unused at a given solution",
+      "The contribution margin per unit of a product",
+      "The amount by which the solution exceeds a minimum requirement",
+      "The increase in the objective function from one more unit of the resource"
+    ],
+    "answer": 0,
+    "explanation": "For a <= constraint, slack = available resource - resource used, so it measures unused capacity. The amount by which a >= requirement is exceeded is a surplus variable. The increase in the objective value from one more unit of a resource is the shadow price. Contribution margin per unit is an objective-function coefficient.",
+    "difficulty": "easy",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Quantitative Decision Techniques (MS 1.4)"
+  },
+  {
+    "id": "mas-248",
+    "category": "theory",
+    "question": "In decision tree analysis, 'rolling back' (folding back) the tree means:",
+    "options": [
+      "Restating all payoffs at their present values before assigning probabilities",
+      "Working from the first decision forward, picking the branch with the highest single payoff",
+      "Removing all chance nodes that have probabilities below 50%",
+      "Working from the end branches toward the first decision, computing expected values at chance nodes and choosing the best branch at each decision node"
+    ],
+    "answer": 3,
+    "explanation": "A decision tree is solved right to left: at each chance node compute the probability-weighted expected value, and at each decision node keep the alternative with the best expected value and 'prune' the others. Choosing the highest single payoff ignores probabilities (maximax thinking). Dropping low-probability branches would make the probabilities no longer total 100%. Discounting may be used for multi-period payoffs, but it is not what rolling back means.",
+    "difficulty": "medium",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Quantitative Decision Techniques (MS 1.4)"
+  },
+  {
+    "id": "mas-249",
+    "category": "theory",
+    "question": "Which statement about a network analyzed with PERT/CPM is CORRECT?",
+    "options": [
+      "The critical path is the shortest path through the network, so it has the most slack",
+      "Crashing should begin with the activity that has the lowest crash cost per day anywhere in the network, even if it is not critical",
+      "Slack of an activity equals latest start minus earliest start, and shortening a non-critical activity does not shorten the project",
+      "The expected project time equals the sum of the expected times of all activities in the network"
+    ],
+    "answer": 2,
+    "explanation": "Slack (float) = LS - ES = LF - EF. Critical activities have zero slack, so only they determine the project length; cutting a non-critical activity just adds to its slack. The critical path is the LONGEST path and has zero slack. Crashing a non-critical activity, however cheap, does not reduce project time. Expected project time is the sum of the expected times on the critical path only, not of all activities.",
+    "difficulty": "hard",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Quantitative Decision Techniques (MS 1.4)"
+  },
+  {
+    "id": "mas-250",
+    "category": "theory",
+    "question": "A company has idle capacity and is deciding whether to keep making a component or buy it from a supplier. Which cost is IRRELEVANT to this decision?",
+    "options": [
+      "Common fixed factory overhead allocated to the component that will continue whether it is made or bought",
+      "The salary of a supervisor who works only on the component and would be laid off if it is bought",
+      "Direct materials used to make the component",
+      "The supplier's purchase price, including freight"
+    ],
+    "answer": 0,
+    "explanation": "Only future costs that differ between the alternatives are relevant. Allocated common fixed overhead will be incurred either way, so it is irrelevant. Direct materials and an avoidable supervisor's salary are saved if the part is bought, and the purchase price plus freight is incurred only if the part is bought, so all three are relevant.",
+    "difficulty": "easy",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Relevant Costing & Pricing Decisions (MS 1.4)"
+  },
+  {
+    "id": "mas-251",
+    "category": "theory",
+    "question": "In a typical corporate finance organization, which responsibility belongs to the treasurer rather than to the controller?",
+    "options": [
+      "Preparing the general-purpose financial statements",
+      "Supervising cost accounting and internal management reports",
+      "Maintaining the general ledger and the accounting system",
+      "Managing cash, banking relationships and the raising of capital"
+    ],
+    "answer": 3,
+    "explanation": "The treasurer handles the custody and financing side: cash management, banking and investor relations, credit and collections, and obtaining funds. The controller handles the accounting side: financial reporting, cost accounting, budgets and internal reports, and the accounting records.",
+    "difficulty": "easy",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Nature, Objectives & Scope of Financial Management (MS 2.1)"
+  },
+  {
+    "id": "mas-252",
+    "category": "theory",
+    "question": "Which of the following is designed mainly to align the interests of corporate managers with those of shareholders?",
+    "options": [
+      "Generous perquisites such as company cars and club memberships",
+      "Stock options and share grants that vest according to long-term share price performance",
+      "Allowing managers to set their own pay without board review",
+      "A fixed salary that does not depend on firm performance"
+    ],
+    "answer": 1,
+    "explanation": "Agency problems arise because managers (agents) may pursue their own interests rather than those of the owners (principals). Pay tied to long-term share value, such as stock options and performance shares, gives managers a stake in shareholder wealth. A fixed salary gives no incentive to increase share value; excessive perquisites are an agency cost; and pay not reviewed by the board removes a key governance control.",
+    "difficulty": "medium",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Nature, Objectives & Scope of Financial Management (MS 2.1)"
+  },
+  {
+    "id": "mas-253",
+    "category": "theory",
+    "question": "Expressing each income statement item as a percentage of net sales for the same period is called:",
+    "options": [
+      "Cash flow analysis",
+      "Ratio analysis of liquidity",
+      "Horizontal (trend) analysis",
+      "Vertical (common-size) analysis"
+    ],
+    "answer": 3,
+    "explanation": "Vertical analysis states each item as a percentage of a base within the same statement: net sales for the income statement, total assets for the balance sheet. Horizontal analysis compares the same item across periods. Liquidity ratio analysis relates current assets to current liabilities. Cash flow analysis studies the statement of cash flows.",
+    "difficulty": "easy",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-254",
+    "category": "theory",
+    "question": "Computing the peso and percentage change in each financial statement item from a base year to later years is known as:",
+    "options": [
+      "Gross profit variance analysis",
+      "Horizontal (trend) analysis",
+      "Vertical (common-size) analysis",
+      "DuPont analysis"
+    ],
+    "answer": 1,
+    "explanation": "Horizontal analysis compares an item over time, as a peso change or as a percentage of the base-year amount. Vertical analysis compares items within one period to a common base. DuPont analysis breaks ROE into margin, turnover and leverage. Gross profit variance analysis explains why gross profit changed in terms of price, cost and volume.",
+    "difficulty": "easy",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-255",
+    "category": "theory",
+    "question": "A company has a current ratio of 1.5 and a quick ratio of 0.8. If it buys inventory on account, what happens to these ratios?",
+    "options": [
+      "The current ratio is unchanged and the quick ratio decreases",
+      "Both ratios are unchanged",
+      "Both the current ratio and the quick ratio decrease",
+      "The current ratio increases and the quick ratio decreases"
+    ],
+    "answer": 2,
+    "explanation": "Buying inventory on account increases current assets and current liabilities by the same amount. When a ratio is above 1, adding the same amount to the numerator and denominator lowers it (e.g., 150/100 = 1.5 becomes 160/110 = 1.45). Inventory is not a quick asset, so quick assets stay the same while current liabilities rise, so the quick ratio also falls (80/100 = 0.8 becomes 80/110 = 0.73).",
+    "difficulty": "medium",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-256",
+    "category": "theory",
+    "question": "Which of the following is a recognized limitation of comparing financial ratios across companies?",
+    "options": [
+      "Companies may use different accounting methods, such as FIFO versus weighted-average inventory costing",
+      "Ratios are always distorted by the use of the accrual basis of accounting",
+      "Ratios cannot be computed from published financial statements",
+      "Ratios can only be computed for companies listed on a stock exchange"
+    ],
+    "answer": 0,
+    "explanation": "Different accounting policies (inventory cost formulas, depreciation methods, estimates) reduce comparability, as do differences in size, industry, year-ends, seasonality and inflation. Ratios are commonly computed from published statements, for listed and unlisted firms alike, and the accrual basis is the normal basis of financial reporting, not a defect in itself.",
+    "difficulty": "medium",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-257",
+    "category": "theory",
+    "question": "Holding net profit margin and total asset turnover constant, what is the effect on return on equity (ROE) if a company's debt ratio rises from 40% to 60%?",
+    "options": [
+      "ROE is unchanged because return on assets is unchanged",
+      "ROE increases by 20 percentage points, the same as the change in the debt ratio",
+      "ROE decreases because more debt means more interest expense",
+      "ROE increases by 50% because the equity multiplier rises from 1.67 to 2.50"
+    ],
+    "answer": 3,
+    "explanation": "ROE = net profit margin x total asset turnover x equity multiplier. Equity multiplier = 1 / (1 - debt ratio): 1 / 0.60 = 1.67 at 40% debt and 1 / 0.40 = 2.50 at 60% debt. With ROA held constant, ROE rises in proportion: 2.50 / 1.67 = 1.5, a 50% increase. ROA being unchanged does not keep ROE unchanged, because leverage multiplies ROA. Higher interest would cut the margin, but the question holds the margin constant. The change in ROE is not equal to the change in the debt ratio.",
+    "difficulty": "hard",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-258",
+    "category": "theory",
+    "question": "Over several years, a company's net income has been consistently much higher than its cash flow from operating activities, mainly because receivables and inventories keep growing faster than sales. This pattern MOST likely indicates:",
+    "options": [
+      "Lower quality of earnings, because reported profits are not being converted into cash",
+      "Higher quality of earnings, because accrual-based profits exceed cash profits",
+      "Conservative accounting, because revenue is recognized only when cash is received",
+      "Strong liquidity, because current assets are increasing"
+    ],
+    "answer": 0,
+    "explanation": "High-quality earnings are backed by operating cash flows. Income that persistently exceeds operating cash flow, with receivables and inventories growing faster than sales, suggests aggressive revenue recognition, collection problems or slow-moving stock. Growth in those current assets ties up cash rather than showing strong liquidity, and recognizing revenue only when cash is received would make income closer to, not far above, operating cash flow.",
+    "difficulty": "medium",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-259",
+    "category": "theory",
+    "question": "In gross profit variance analysis (price variances based on actual quantity, volume variances based on budgeted prices and costs), which formula is CORRECT?",
+    "options": [
+      "Cost price variance = (actual unit cost - budgeted unit cost) x budgeted units sold",
+      "Sales price variance = (actual selling price - budgeted selling price) x actual units sold",
+      "Sales volume variance = (actual units - budgeted units) x actual selling price",
+      "Net sales volume variance = (actual units - budgeted units) x actual gross profit per unit"
+    ],
+    "answer": 1,
+    "explanation": "Under this convention: sales price variance = (AP - BP) x AQ; cost price variance = (AC - BC) x AQ; sales volume variance = (AQ - BQ) x BP; cost volume variance = (AQ - BQ) x BC; net volume variance = (AQ - BQ) x budgeted gross profit per unit. The distractors swap actual and budgeted figures: volume variances use budgeted, not actual, prices and gross profit, and the cost price variance uses actual, not budgeted, units.",
+    "difficulty": "hard",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-260",
+    "category": "theory",
+    "question": "The price-earnings (P/E) ratio, dividend yield and market-to-book ratio belong to which group of financial ratios?",
+    "options": [
+      "Liquidity ratios",
+      "Debt management (solvency) ratios",
+      "Market value ratios",
+      "Asset management (activity) ratios"
+    ],
+    "answer": 2,
+    "explanation": "Market value ratios relate the share price to earnings, dividends and book value per share, showing what investors think of the firm's past performance and future prospects. Liquidity ratios measure the ability to pay short-term debts; activity ratios measure how efficiently assets are used; solvency ratios measure the use of debt and the ability to service it.",
+    "difficulty": "easy",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-261",
+    "category": "theory",
+    "question": "The sustainable growth rate, computed as ROE x retention ratio, is the maximum sales growth rate a company can achieve WITHOUT:",
+    "options": [
+      "Increasing its total assets",
+      "Earning any net income or retaining any earnings",
+      "Using any debt financing at all",
+      "Issuing new equity shares or changing its debt-to-equity ratio, profit margin, asset turnover and payout policy"
+    ],
+    "answer": 3,
+    "explanation": "Sustainable growth = ROE x b assumes the firm grows only by retaining earnings and borrowing just enough to keep its debt-to-equity ratio constant, while keeping its margin, asset turnover and dividend payout constant. Growth requires retained earnings, so it cannot happen without net income. Debt grows in proportion to equity, and total assets grow at the same rate as sales.",
+    "difficulty": "hard",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-262",
+    "category": "problem",
+    "question": "Leyte Foods reported net sales of P8,000,000 in 2024 (the base year) and P9,200,000 in 2025. Using horizontal analysis, what is the percentage change in net sales?",
+    "options": [
+      "15.00% increase",
+      "115.00% increase",
+      "13.04% increase",
+      "87.00% increase"
+    ],
+    "answer": 0,
+    "explanation": "Percentage change = (current year - base year) / base year = (P9,200,000 - P8,000,000) / P8,000,000 = P1,200,000 / P8,000,000 = 15.00% increase.\n13.04% divides the change by the current-year amount instead of the base year. 115% is the trend index (2025 as a percentage of 2024), not the change. 87% (8.0 / 9.2) is the base year as a percentage of the current year.",
+    "difficulty": "easy",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-263",
+    "category": "problem",
+    "question": "Samar Retail had net sales of P9,000,000, gross profit of P3,600,000 and operating income of P1,350,000. In a common-size income statement, what percentage are operating expenses?",
+    "options": [
+      "40.0%",
+      "25.0%",
+      "62.5%",
+      "15.0%"
+    ],
+    "answer": 1,
+    "explanation": "Operating expenses = gross profit - operating income = P3,600,000 - P1,350,000 = P2,250,000.\nCommon-size % = P2,250,000 / P9,000,000 net sales = 25.0%.\n40.0% is the gross profit rate, 15.0% is the operating income rate, and 62.5% divides operating expenses by gross profit instead of by net sales.",
+    "difficulty": "easy",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-264",
+    "category": "problem",
+    "question": "Bohol Crafts budgeted sales of 10,000 units at P50 each, with a cost of sales of P30 per unit. Actual sales were 11,000 units at P48 each, with a cost of sales of P31 per unit. In gross profit variance analysis, what is the net sales volume variance (the effect of the change in units sold on gross profit)?",
+    "options": [
+      "P17,000 favorable",
+      "P13,000 unfavorable",
+      "P20,000 favorable",
+      "P50,000 favorable"
+    ],
+    "answer": 2,
+    "explanation": "Net sales volume variance = (actual units - budgeted units) x budgeted gross profit per unit = (11,000 - 10,000) x (P50 - P30) = 1,000 x P20 = P20,000 favorable.\nP50,000 is the sales volume variance alone (1,000 x P50), without the cost volume variance of P30,000 U. P17,000 uses the actual gross profit per unit (P48 - P31). P13,000 U is the total change in gross profit (P187,000 actual - P200,000 budget), not the volume effect.",
+    "difficulty": "medium",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-265",
+    "category": "problem",
+    "question": "Masbate Mining reports EBIT of P5,000,000, depreciation of P800,000, capital expenditures of P1,500,000 and an increase in net operating working capital of P400,000. The income tax rate is 25%. What is the company's free cash flow?",
+    "options": [
+      "P3,450,000",
+      "P2,650,000",
+      "P1,850,000",
+      "P3,900,000"
+    ],
+    "answer": 1,
+    "explanation": "FCF = EBIT(1 - t) + depreciation - capital expenditures - increase in net operating working capital\n= P5,000,000 x 0.75 + P800,000 - P1,500,000 - P400,000\n= P3,750,000 + P800,000 - P1,900,000 = P2,650,000.\nP3,900,000 ignores income taxes on EBIT. P1,850,000 forgets to add back non-cash depreciation. P3,450,000 adds the working capital increase instead of subtracting it.",
+    "difficulty": "medium",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-266",
+    "category": "problem",
+    "question": "Northern Mindanao Corp. wants an ROE of 18%. Its total asset turnover is 1.5 times and its debt-to-equity ratio is 0.50. Using the DuPont model, what net profit margin must it earn?",
+    "options": [
+      "8%",
+      "6%",
+      "18%",
+      "12%"
+    ],
+    "answer": 0,
+    "explanation": "Equity multiplier = total assets / equity = 1 + debt-to-equity = 1 + 0.50 = 1.50.\nROE = margin x asset turnover x equity multiplier, so margin = 18% / (1.5 x 1.5) = 18% / 2.25 = 8%.\n12% (18% / 1.5) is the required ROA, ignoring leverage. 6% treats 0.50 as the debt ratio (equity multiplier 1 / 0.50 = 2.0). 18% multiplies and divides by 1.5 and so just returns the target ROE.",
+    "difficulty": "hard",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-267",
+    "category": "problem",
+    "question": "Palawan Resorts reported net income of P2,250,000 after a 25% income tax. Interest expense for the year was P1,000,000. What is its times interest earned ratio?",
+    "options": [
+      "3.25 times",
+      "3.00 times",
+      "2.25 times",
+      "4.00 times"
+    ],
+    "answer": 3,
+    "explanation": "Earnings before tax = P2,250,000 / (1 - 0.25) = P3,000,000.\nEBIT = P3,000,000 + P1,000,000 interest = P4,000,000.\nTimes interest earned = EBIT / interest = P4,000,000 / P1,000,000 = 4.00 times.\n2.25 times divides net income by interest. 3.00 times uses earnings before tax instead of EBIT. 3.25 times adds back interest to net income but not the income tax.",
+    "difficulty": "medium",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-268",
+    "category": "problem",
+    "question": "Sulu Holdings earned net income of P6,000,000 and declared P1,000,000 of preferred dividends. It has 1,000,000 common shares outstanding, and each common share trades at P90. What is its price-earnings ratio?",
+    "options": [
+      "0.06 times",
+      "12.86 times",
+      "18.00 times",
+      "15.00 times"
+    ],
+    "answer": 2,
+    "explanation": "EPS = (net income - preferred dividends) / common shares = (P6,000,000 - P1,000,000) / 1,000,000 = P5.00.\nP/E = P90 / P5.00 = 18.00 times.\n15.00 times uses EPS of P6.00 by not deducting preferred dividends. 12.86 times adds preferred dividends to income (EPS P7.00). 0.06 times inverts the ratio (EPS / price, the earnings yield of about 5.6%).",
+    "difficulty": "easy",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-269",
+    "category": "problem",
+    "question": "Zamboanga Corp.'s total shareholders' equity is P25,000,000. It includes 10,000 shares of 8% cumulative preferred stock with a par value of P500 per share and a liquidation value of P520 per share; preferred dividends of P400,000 are one year in arrears. There are 1,000,000 common shares outstanding. What is the book value per common share?",
+    "options": [
+      "P20.00",
+      "P25.00",
+      "P19.40",
+      "P19.80"
+    ],
+    "answer": 2,
+    "explanation": "Equity belonging to preferred = liquidation value (10,000 x P520 = P5,200,000) + dividends in arrears P400,000 = P5,600,000.\nBook value per common share = (P25,000,000 - P5,600,000) / 1,000,000 = P19.40.\nP20.00 deducts only the par value of preferred and ignores arrears. P19.80 uses the liquidation value but ignores the cumulative dividends in arrears. P25.00 ignores the preferred shareholders' claim entirely.",
+    "difficulty": "medium",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-270",
+    "category": "problem",
+    "question": "Using a 360-day year, Negros Sugar has annual credit sales of P7,200,000 and average accounts receivable of P1,000,000. If management cuts the average collection period to 35 days with no change in sales, how much cash will be released from receivables?",
+    "options": [
+      "P300,000",
+      "P428,571",
+      "P700,000",
+      "P295,890"
+    ],
+    "answer": 0,
+    "explanation": "Daily credit sales = P7,200,000 / 360 = P20,000.\nCurrent collection period = P1,000,000 / P20,000 = 50 days.\nNew receivables = 35 x P20,000 = P700,000, so cash released = P1,000,000 - P700,000 = P300,000 (or 15 days x P20,000).\nP700,000 is the new receivable balance, not the cash released. P295,890 uses a 365-day year despite the 360-day instruction. P428,571 wrongly computes P1,000,000 x 15 / 35.",
+    "difficulty": "medium",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-271",
+    "category": "problem",
+    "question": "Cagayan Steel had sales of P20,000,000 last year, and sales are projected at P24,000,000. Its fixed assets of P8,000,000 were used at only 80% of capacity. Current assets are 40% of sales and spontaneous liabilities are 10% of sales. The net profit margin is 5% and the dividend payout ratio is 40%. What are the additional funds needed (AFN)?",
+    "options": [
+      "P2,080,000",
+      "P480,000",
+      "P880,000",
+      "P720,000"
+    ],
+    "answer": 1,
+    "explanation": "Full-capacity sales = P20,000,000 / 0.80 = P25,000,000, which is above P24,000,000, so no new fixed assets are needed.\nAFN = required increase in current assets - spontaneous liabilities - addition to retained earnings\n= 40% x P4,000,000 - 10% x P4,000,000 - 5% x P24,000,000 x (1 - 0.40)\n= P1,600,000 - P400,000 - P720,000 = P480,000.\nP2,080,000 also grows fixed assets with sales (P8,000,000 / P20,000,000 x P4,000,000 = P1,600,000) despite the excess capacity. P720,000 uses the 40% payout instead of the 60% retention ratio. P880,000 ignores the spontaneous liabilities.",
+    "difficulty": "hard",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-272",
+    "category": "problem",
+    "question": "Aklan Corp. has total assets of P5,000,000 and total shareholders' equity of P3,000,000. What is its equity multiplier?",
+    "options": [
+      "0.60",
+      "0.67",
+      "0.40",
+      "1.67"
+    ],
+    "answer": 3,
+    "explanation": "Equity multiplier = total assets / total equity = P5,000,000 / P3,000,000 = 1.67.\n0.60 is the equity ratio (equity / assets), 0.40 is the debt ratio (P2,000,000 / P5,000,000) and 0.67 is the debt-to-equity ratio (P2,000,000 / P3,000,000).",
+    "difficulty": "easy",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-273",
+    "category": "problem",
+    "question": "Capiz Telecom's common shares trade at P60. It earned EPS of P7.50 and paid cash dividends of P3.00 per share. What are its dividend yield and dividend payout ratio?",
+    "options": [
+      "Dividend yield 40.0%; payout ratio 5.0%",
+      "Dividend yield 5.0%; payout ratio 40.0%",
+      "Dividend yield 5.0%; payout ratio 250.0%",
+      "Dividend yield 12.5%; payout ratio 40.0%"
+    ],
+    "answer": 1,
+    "explanation": "Dividend yield = DPS / market price = P3.00 / P60 = 5.0%.\nPayout ratio = DPS / EPS = P3.00 / P7.50 = 40.0%.\n12.5% is the earnings yield (EPS / price). 250% inverts the payout ratio (EPS / DPS). The last option swaps the two ratios.",
+    "difficulty": "easy",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-274",
+    "category": "problem",
+    "question": "Pangasinan Mills reported net income of P3,000,000. The year's data included: depreciation P600,000; gain on sale of equipment P150,000; increase in accounts receivable P400,000; decrease in inventory P250,000; decrease in accounts payable P200,000; increase in accrued expenses P100,000. Using the indirect method, what is net cash provided by operating activities?",
+    "options": [
+      "P3,700,000",
+      "P2,600,000",
+      "P3,200,000",
+      "P3,500,000"
+    ],
+    "answer": 2,
+    "explanation": "CFO = P3,000,000 + P600,000 depreciation - P150,000 gain - P400,000 increase in AR + P250,000 decrease in inventory - P200,000 decrease in AP + P100,000 increase in accrued expenses = P3,200,000.\nP3,500,000 adds the gain instead of deducting it (the sale proceeds belong in investing activities). P3,700,000 reverses the signs of all working capital changes. P2,600,000 forgets to add back depreciation.",
+    "difficulty": "medium",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-275",
+    "category": "problem",
+    "question": "Davao Agri-Tech has a net profit margin of 5%, a total asset turnover of 2.0 times and an equity multiplier of 1.6. It pays out 25% of its earnings as dividends. Using sustainable growth = ROE x retention ratio, what is its sustainable growth rate?",
+    "options": [
+      "7.5%",
+      "16.0%",
+      "4.0%",
+      "12.0%"
+    ],
+    "answer": 3,
+    "explanation": "ROE = 5% x 2.0 x 1.6 = 16%.\nRetention ratio = 1 - 0.25 = 0.75.\nSustainable growth = 16% x 0.75 = 12.0%.\n4.0% multiplies ROE by the payout ratio instead of the retention ratio. 7.5% uses ROA (5% x 2.0 = 10%) instead of ROE. 16.0% is ROE itself, which would be the growth rate only if nothing were paid as dividends.",
+    "difficulty": "hard",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis (MS 2.2)"
+  },
+  {
+    "id": "mas-276",
+    "category": "theory",
+    "question": "A relaxed (conservative) current asset investment policy is characterized by:",
+    "options": [
+      "Large holdings of cash, securities and inventory and liberal credit terms, giving lower risk but lower profitability",
+      "Financing all current assets with short-term bank loans",
+      "Holding current assets only equal to current liabilities",
+      "Minimal cash and inventory and tight credit terms, giving higher risk and higher expected return"
+    ],
+    "answer": 0,
+    "explanation": "A relaxed policy keeps high levels of current assets relative to sales, which lowers the risk of stockouts and cash shortages but ties up funds in low-earning assets, so returns are lower. A restricted (aggressive) investment policy does the opposite. Using short-term loans for all current assets describes a financing policy, not an investment policy.",
+    "difficulty": "easy",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Working Capital Management (MS 2.3)"
+  },
+  {
+    "id": "mas-277",
+    "category": "theory",
+    "question": "Under the maturity-matching (hedging) approach to working capital financing, permanent current assets should be financed with:",
+    "options": [
+      "Long-term debt and equity",
+      "Short-term bank loans renewed every quarter",
+      "Spontaneous trade credit only",
+      "Commercial paper rolled over every 90 days"
+    ],
+    "answer": 0,
+    "explanation": "The hedging approach matches the maturity of financing with the life of the asset. Permanent current assets stay on the books indefinitely, just like fixed assets, so they are financed with long-term sources; only temporary (seasonal) current assets are financed with short-term debt. Funding permanent current assets with rolled-over short-term debt is an aggressive policy that adds refinancing and interest-rate risk.",
+    "difficulty": "medium",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Short-Term Financing (MS 2.3)"
+  },
+  {
+    "id": "mas-278",
+    "category": "theory",
+    "question": "Among the 'Five C's of Credit', which one refers to the applicant's honesty and willingness to honor obligations, as shown by its past payment record?",
+    "options": [
+      "Capacity",
+      "Capital",
+      "Collateral",
+      "Character"
+    ],
+    "answer": 3,
+    "explanation": "Character is the integrity and willingness to pay. Capacity is the ability to pay from operating cash flows. Capital is the applicant's financial strength (net worth). Collateral is the assets pledged as security. The fifth C, Conditions, covers economic and industry conditions.",
+    "difficulty": "easy",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Working Capital Management (MS 2.3)"
+  },
+  {
+    "id": "mas-279",
+    "category": "theory",
+    "question": "Under the Miller-Orr cash management model, when the cash balance rises to the upper control limit, the firm should:",
+    "options": [
+      "Sell marketable securities to bring the cash balance up to the upper limit",
+      "Buy marketable securities to bring the cash balance back down to the return point",
+      "Do nothing until the cash balance reaches the midpoint between the limits",
+      "Buy marketable securities until the cash balance reaches the lower limit"
+    ],
+    "answer": 1,
+    "explanation": "Miller-Orr lets cash move randomly between a lower limit and an upper limit. At the upper limit, excess cash is invested in securities to bring the balance back to the return point; at the lower limit, securities are sold to restore the return point. The return point is the lower limit plus one-third of the spread, not the midpoint, and the balance is reset to the return point, not to either limit.",
+    "difficulty": "medium",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Working Capital Management (MS 2.3)"
+  },
+  {
+    "id": "mas-280",
+    "category": "theory",
+    "question": "Under the ABC approach to inventory control, the 'A' items are those that:",
+    "options": [
+      "Are always the fastest-moving items regardless of their peso value",
+      "Make up the largest number of items but a small share of total value",
+      "Make up a small percentage of the item count but a large percentage of the total inventory value, so they get the tightest control",
+      "Are ordered automatically with little review because of their low cost"
+    ],
+    "answer": 2,
+    "explanation": "ABC analysis classifies items by annual peso usage. A items are few in number but high in value and get close monitoring, frequent review and accurate records. C items are many in number but low in value and get simple controls. B items are in between. The classification is by value, not by speed of movement.",
+    "difficulty": "easy",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Working Capital Management (MS 2.3)"
+  },
+  {
+    "id": "mas-281",
+    "category": "theory",
+    "question": "Which action would INCREASE a company's disbursement float?",
+    "options": [
+      "Paying suppliers with checks drawn on a bank located far from the suppliers",
+      "Paying suppliers by real-time electronic fund transfer",
+      "Using a lockbox system to collect customer payments",
+      "Depositing customer checks on the same day they are received"
+    ],
+    "answer": 0,
+    "explanation": "Disbursement float is the time between writing a check and the funds leaving the payer's account. Paying with checks drawn on a distant (remote) bank lengthens mailing and clearing time. Electronic transfers eliminate disbursement float. Lockboxes and prompt deposits reduce COLLECTION float, which speeds up inflows but does not affect disbursement float.",
+    "difficulty": "medium",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Working Capital Management (MS 2.3)"
+  },
+  {
+    "id": "mas-282",
+    "category": "theory",
+    "question": "Which statement about commercial paper is CORRECT?",
+    "options": [
+      "It is a secured long-term note backed by the issuer's fixed assets",
+      "It is an unsecured, short-term promissory note issued by large, creditworthy firms, usually sold at a discount",
+      "It always carries a higher interest rate than the prime bank lending rate",
+      "It is available on equal terms to small firms with weak credit ratings"
+    ],
+    "answer": 1,
+    "explanation": "Commercial paper is unsecured short-term debt sold to investors, usually at a discount from face value. Only large firms with strong credit standing can issue it at attractive rates, and its cost is often below the bank prime rate. It is neither secured nor long-term, and small, weak-credit firms generally cannot access this market.",
+    "difficulty": "medium",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Short-Term Financing (MS 2.3)"
+  },
+  {
+    "id": "mas-283",
+    "category": "theory",
+    "question": "Under the Baumol cash management model, if the fixed cost per securities transaction doubles while annual cash needs and the interest rate stay the same, the optimal cash conversion size will:",
+    "options": [
+      "Double",
+      "Decrease by about 29%",
+      "Increase by about 41%",
+      "Stay the same"
+    ],
+    "answer": 2,
+    "explanation": "Optimal cash balance C* = square root of (2 x T x F / k). Because F is under the square root, doubling F multiplies C* by the square root of 2, which is 1.414, an increase of about 41%. It does not double because of the square root. A decrease of about 29% (1 / 1.414 = 0.707) is what happens if the interest rate k doubles instead. C* changes whenever F changes.",
+    "difficulty": "hard",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Working Capital Management (MS 2.3)"
+  },
+  {
+    "id": "mas-284",
+    "category": "problem",
+    "question": "Bulacan Trading needs P7,200,000 of cash evenly over the year. Each sale of marketable securities costs P500, and the securities earn 8% a year. Using the Baumol model, what is the optimal cash conversion size?",
+    "options": [
+      "P150,000",
+      "P212,132",
+      "P424,264",
+      "P300,000"
+    ],
+    "answer": 3,
+    "explanation": "C* = square root of (2 x T x F / k) = square root of (2 x P7,200,000 x P500 / 0.08) = square root of 90,000,000,000 = P300,000.\nP212,132 leaves out the 2 in the formula. P150,000 is the average cash balance (C* / 2), not the conversion size. P424,264 uses half of the 8% opportunity cost.",
+    "difficulty": "medium",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Working Capital Management (MS 2.3)"
+  },
+  {
+    "id": "mas-285",
+    "category": "problem",
+    "question": "Rizal Distributors uses P5,000,000 of cash evenly over the year. Each transaction to sell securities costs P400, and the opportunity cost of holding cash is 10% a year. Using the Baumol model at the optimal cash balance, how many transactions are made each year and what is the total annual cost of holding and obtaining cash?",
+    "options": [
+      "50 transactions; total cost P30,000",
+      "25 transactions; total cost P20,000",
+      "25 transactions; total cost P30,000",
+      "25 transactions; total cost P10,000"
+    ],
+    "answer": 1,
+    "explanation": "C* = square root of (2 x P5,000,000 x P400 / 0.10) = P200,000.\nNumber of transactions = P5,000,000 / P200,000 = 25.\nHolding cost = (P200,000 / 2) x 10% = P10,000; transaction cost = 25 x P400 = P10,000; total = P20,000 (at the optimum the two are equal).\nP10,000 counts only one of the two cost components. 25 transactions with P30,000 charges the opportunity cost on the full P200,000 instead of the average balance. 50 transactions divides annual cash needs by the average balance (P100,000) instead of the conversion size.",
+    "difficulty": "hard",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Working Capital Management (MS 2.3)"
+  },
+  {
+    "id": "mas-286",
+    "category": "problem",
+    "question": "Using a 360-day year, Ormoc Industries has annual credit sales of P18,000,000 on terms of net 30 and an average collection period of 40 days. It is considering terms of 2/10, net 30. Sales would not change, 60% of customers (by sales value) would take the discount, and the average collection period would fall to 20 days. Bad debts would fall from 1% to 0.5% of sales. Variable costs are 70% of sales, and the cost of funds invested in receivables is 12%. What is the effect of the new terms on annual profit before tax?",
+    "options": [
+      "Decrease of P42,000",
+      "Decrease of P132,000",
+      "Decrease of P186,000",
+      "Decrease of P6,000"
+    ],
+    "answer": 0,
+    "explanation": "Cost of discounts = P18,000,000 x 60% x 2% = (P216,000).\nReceivables fall from P2,000,000 (P50,000 x 40 days) to P1,000,000 (P50,000 x 20 days); the investment at variable cost falls by P1,000,000 x 70% = P700,000, saving P700,000 x 12% = P84,000.\nBad debt savings = P18,000,000 x (1% - 0.5%) = P90,000.\nNet effect = P84,000 + P90,000 - P216,000 = decrease of P42,000, so the new terms should be rejected.\nA P6,000 decrease values the receivables reduction at sales value (P1,000,000 x 12% = P120,000). A P132,000 decrease ignores the bad debt savings. A P186,000 decrease assumes all customers take the discount (P360,000).",
+    "difficulty": "hard",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Working Capital Management (MS 2.3)"
+  },
+  {
+    "id": "mas-287",
+    "category": "problem",
+    "question": "Iloilo Motors borrows P1,000,000 for one year at a stated interest rate of 9%, with interest paid at maturity. The bank requires a compensating balance of 10% of the loan, and the company normally keeps no cash in this bank. What is the effective annual interest rate?",
+    "options": [
+      "9.90%",
+      "11.11%",
+      "9.00%",
+      "10.00%"
+    ],
+    "answer": 3,
+    "explanation": "Usable funds = P1,000,000 - 10% compensating balance P100,000 = P900,000.\nInterest = P1,000,000 x 9% = P90,000.\nEffective rate = P90,000 / P900,000 = 10.00% (or 9% / (1 - 0.10)).\n9.00% is the stated rate and ignores the compensating balance. 9.90% wrongly multiplies 9% by 1.10. 11.11% treats the loan as also discounted (P90,000 / P810,000), but interest here is paid at maturity.",
+    "difficulty": "medium",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Short-Term Financing (MS 2.3)"
+  },
+  {
+    "id": "mas-288",
+    "category": "problem",
+    "question": "Quezon Hardware uses 20,000 units of an item a year. Ordering cost is P400 per order, carrying cost is P4 per unit per year, and the purchase price is P50 per unit. The supplier offers a 1% discount on orders of 5,000 units or more. Should the company order 5,000 units instead of the EOQ, and what is the effect on total annual inventory cost (purchases plus ordering and carrying costs)?",
+    "options": [
+      "Accept the discount; total cost decreases by P10,000",
+      "Reject the discount; total cost increases by P3,600",
+      "Accept the discount; total cost decreases by P6,400",
+      "Accept the discount; total cost decreases by P13,600"
+    ],
+    "answer": 2,
+    "explanation": "EOQ = square root of (2 x 20,000 x P400 / P4) = 2,000 units.\nAt EOQ: ordering 10 x P400 = P4,000; carrying 1,000 x P4 = P4,000; purchases P1,000,000; total P1,008,000.\nAt 5,000 units: ordering 4 x P400 = P1,600; carrying 2,500 x P4 = P10,000; purchases P1,000,000 x 99% = P990,000; total P1,001,600.\nSavings = P1,008,000 - P1,001,600 = P6,400, so take the discount.\nRejecting because ordering and carrying costs rise by P3,600 ignores the P10,000 discount. P10,000 counts only the discount and ignores the P3,600 cost increase. P13,600 adds the cost increase to the discount instead of deducting it.",
+    "difficulty": "hard",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Working Capital Management (MS 2.3)"
+  },
+  {
+    "id": "mas-289",
+    "category": "problem",
+    "question": "Laguna Packaging uses 50 rolls of film per working day. Lead time for an order is 8 working days, and the company keeps a safety stock of 100 rolls. At what inventory level should it reorder?",
+    "options": [
+      "500 rolls",
+      "400 rolls",
+      "100 rolls",
+      "300 rolls"
+    ],
+    "answer": 0,
+    "explanation": "Reorder point = (daily usage x lead time) + safety stock = (50 x 8) + 100 = 500 rolls.\n400 rolls leaves out the safety stock. 300 rolls subtracts the safety stock instead of adding it. 100 rolls is the safety stock alone.",
+    "difficulty": "easy",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Working Capital Management (MS 2.3)"
+  },
+  {
+    "id": "mas-290",
+    "category": "problem",
+    "question": "Cebu Exporters factors P2,000,000 of receivables with an average collection period of 45 days. The factor charges a 2% commission, holds back a 10% reserve for returns and disputes, and charges 12% annual interest on the amount advanced, deducted in advance (360-day year). How much cash will the company receive now?",
+    "options": [
+      "P1,930,600",
+      "P1,760,000",
+      "P1,730,000",
+      "P1,733,600"
+    ],
+    "answer": 3,
+    "explanation": "Commission = 2% x P2,000,000 = P40,000; reserve = 10% x P2,000,000 = P200,000.\nAmount available for advance = P2,000,000 - P40,000 - P200,000 = P1,760,000.\nInterest = P1,760,000 x 12% x 45/360 = P26,400.\nCash received = P1,760,000 - P26,400 = P1,733,600.\nP1,760,000 omits the interest. P1,930,600 forgets to deduct the reserve. P1,730,000 computes interest on the gross receivables (P30,000) instead of on the amount advanced.",
+    "difficulty": "medium",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Short-Term Financing (MS 2.3)"
+  },
+  {
+    "id": "mas-291",
+    "category": "problem",
+    "question": "A supplier offers Batangas Feeds credit terms of 1/10, net 40. Using a 365-day year and compounding, what is the effective annual cost of NOT taking the discount and paying on day 40?",
+    "options": [
+      "9.60%",
+      "12.87%",
+      "13.01%",
+      "12.29%"
+    ],
+    "answer": 2,
+    "explanation": "Periodic rate = 1 / 99 = 1.0101% for the 30 extra days of credit (40 - 10).\nPeriods per year = 365 / 30 = 12.1667.\nEffective annual cost = (1 + 1/99)^(365/30) - 1 = 13.01%.\n12.29% is the approximate (simple-interest) cost, 1/99 x 365/30, with no compounding. 12.87% uses 1% instead of 1/99 as the periodic rate. 9.60% uses the full 40-day credit period instead of the 30 days gained by giving up the discount.",
+    "difficulty": "medium",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Short-Term Financing (MS 2.3)"
+  },
+  {
+    "id": "mas-292",
+    "category": "problem",
+    "question": "Makati Conglomerate issues P10,000,000 face value of 180-day commercial paper at a 7% annual discount rate. It also pays a placement fee of P50,000. Using a 360-day year, what is the effective annual cost of this financing?",
+    "options": [
+      "8.00%",
+      "8.33%",
+      "7.00%",
+      "7.25%"
+    ],
+    "answer": 1,
+    "explanation": "Discount interest = P10,000,000 x 7% x 180/360 = P350,000.\nNet proceeds = P10,000,000 - P350,000 - P50,000 = P9,600,000.\nEffective annual cost = (P350,000 + P50,000) / P9,600,000 x 360/180 = 8.33%.\n7.00% is the quoted discount rate. 7.25% ignores the placement fee (P350,000 / P9,650,000 x 2). 8.00% divides the total cost by the face value instead of the usable proceeds.",
+    "difficulty": "medium",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Short-Term Financing (MS 2.3)"
+  },
+  {
+    "id": "mas-293",
+    "category": "problem",
+    "question": "A company orders its EOQ of 2,000 units each time and keeps a safety stock of 300 units. Usage is uniform. What is its average inventory?",
+    "options": [
+      "1,300 units",
+      "2,300 units",
+      "1,000 units",
+      "1,150 units"
+    ],
+    "answer": 0,
+    "explanation": "Average inventory = (EOQ / 2) + safety stock = (2,000 / 2) + 300 = 1,300 units. The safety stock is held all the time, so it is added in full.\n1,000 units ignores the safety stock. 2,300 units is the maximum inventory (EOQ + safety stock). 1,150 units halves the safety stock along with the EOQ.",
+    "difficulty": "easy",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Working Capital Management (MS 2.3)"
+  },
+  {
+    "id": "mas-294",
+    "category": "theory",
+    "question": "A company spent P300,000 last year on a market study for a proposed new product line. In evaluating the project now, the P300,000 should be:",
+    "options": [
+      "Deducted from the terminal cash flow",
+      "Excluded, because it is a sunk cost that will not change whatever the decision",
+      "Included as part of the initial investment",
+      "Spread over the project's life as an annual cash outflow"
+    ],
+    "answer": 1,
+    "explanation": "Capital budgeting uses only incremental future cash flows. The study cost has already been incurred and cannot be recovered whether the project is accepted or rejected, so it is sunk and irrelevant. Including it anywhere in the cash flows, whether as part of the initial outlay, spread annually or at the end, would wrongly penalize the project.",
+    "difficulty": "easy",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting (MS 2.4)"
+  },
+  {
+    "id": "mas-295",
+    "category": "theory",
+    "question": "A new plant would be built on land the company already owns. The land cost P2,000,000 ten years ago and could be sold today for P8,000,000 after taxes. How should the land be treated in the project's cash flow analysis?",
+    "options": [
+      "Include the P2,000,000 historical cost in the initial investment",
+      "Ignore it, because the land is already owned and requires no new outlay",
+      "Include the P8,000,000 after-tax market value as an opportunity cost in the initial investment",
+      "Include the P6,000,000 difference between market value and cost as a cash inflow"
+    ],
+    "answer": 2,
+    "explanation": "Using the land means giving up the after-tax cash the company could get by selling it, so that amount is an opportunity cost of the project. Ignoring it overstates NPV. The P2,000,000 historical cost is sunk. The P6,000,000 appreciation is not a cash flow of the project.",
+    "difficulty": "medium",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting (MS 2.4)"
+  },
+  {
+    "id": "mas-296",
+    "category": "theory",
+    "question": "Two mutually exclusive machines have different useful lives (3 years and 5 years), and the chosen machine will be replaced repeatedly. Which method is appropriate for choosing between them?",
+    "options": [
+      "Choose the machine with the higher accounting rate of return",
+      "Choose the machine with the shorter payback period",
+      "Choose the machine with the higher simple NPV over its own life",
+      "Compare their equivalent annual annuities (EAA), i.e., NPV divided by the annuity factor for each life"
+    ],
+    "answer": 3,
+    "explanation": "When repeatable mutually exclusive projects have unequal lives, comparing NPVs over different lives is misleading. The equivalent annual annuity (or the replacement chain / common life method) puts them on a common annual basis; choose the higher EAA. Payback and ARR ignore the time value of money and do not fix the unequal-life problem.",
+    "difficulty": "medium",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting (MS 2.4)"
+  },
+  {
+    "id": "mas-297",
+    "category": "theory",
+    "question": "A project requires an initial outlay, produces large inflows in the middle years, and requires a large decommissioning outflow at the end. Which problem is MOST likely when using IRR to evaluate it?",
+    "options": [
+      "The project may have more than one IRR, because its cash flows change sign more than once",
+      "The IRR will always give the same ranking as payback",
+      "The IRR will always equal the cost of capital",
+      "The IRR cannot be computed because cash flows are uneven"
+    ],
+    "answer": 0,
+    "explanation": "A non-normal cash flow pattern (-, +, -) changes sign twice, so the NPV profile can cross zero twice, giving multiple IRRs (Descartes' rule of signs). In such cases NPV or MIRR should be used. Uneven cash flows can still have an IRR. The IRR is not tied to the cost of capital, and IRR rankings need not match payback rankings.",
+    "difficulty": "hard",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting (MS 2.4)"
+  },
+  {
+    "id": "mas-298",
+    "category": "theory",
+    "question": "Which risk analysis technique changes ONE input variable at a time (such as unit sales or variable cost) while holding all others constant, to see how much NPV changes?",
+    "options": [
+      "Monte Carlo simulation",
+      "Sensitivity analysis",
+      "Scenario analysis",
+      "Decision tree analysis"
+    ],
+    "answer": 1,
+    "explanation": "Sensitivity analysis tests the effect on NPV of changing one variable at a time. Scenario analysis changes several variables together to form best, base and worst cases. Monte Carlo simulation draws many random combinations of inputs from probability distributions. Decision trees model a sequence of decisions and chance events over time.",
+    "difficulty": "easy",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting (MS 2.4)"
+  },
+  {
+    "id": "mas-299",
+    "category": "theory",
+    "question": "A traditional NPV analysis of a new mine ignores the company's right to abandon the mine and sell its equipment if metal prices collapse. Ignoring this abandonment option will MOST likely:",
+    "options": [
+      "Have no effect, because options only matter for financial securities",
+      "Overstate the project's true value, because options always add risk",
+      "Understate the project's true value, because the option limits downside losses",
+      "Understate the project's risk, but not its value"
+    ],
+    "answer": 2,
+    "explanation": "Real options such as the option to abandon, expand, delay or switch give management flexibility to respond to new information. An abandonment option cuts off the worst outcomes, so its value is positive, and a static NPV that ignores it understates the project's value. Real options apply to real assets, not only to securities.",
+    "difficulty": "hard",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting (MS 2.4)"
+  },
+  {
+    "id": "mas-300",
+    "category": "problem",
+    "question": "Tarlac Bottlers will replace an old machine with a new one costing P1,500,000 plus P100,000 installation. The old machine has a book value of P400,000 and can be sold for P300,000. Net working capital must rise by P150,000. The income tax rate is 25%. What is the net initial investment?",
+    "options": [
+      "P1,475,000",
+      "P1,275,000",
+      "P1,450,000",
+      "P1,425,000"
+    ],
+    "answer": 3,
+    "explanation": "Cost of new machine incl. installation = P1,600,000\nAdd: increase in net working capital = P150,000\nLess: proceeds from sale of old machine = (P300,000)\nLess: tax savings on loss on sale = (P400,000 - P300,000) x 25% = (P25,000)\nNet investment = P1,425,000.\nP1,450,000 ignores the tax savings from the P100,000 loss. P1,475,000 treats the loss as creating additional tax. P1,275,000 leaves out the working capital requirement.",
+    "difficulty": "medium",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting (MS 2.4)"
+  },
+  {
+    "id": "mas-301",
+    "category": "problem",
+    "question": "In the last year of a project, Pampanga Foods expects an after-tax operating cash flow of P400,000. Equipment that is fully depreciated (zero book value) will be sold for P200,000, and the P150,000 of net working capital invested at the start will be recovered. The income tax rate is 25%. What is the total cash flow in the final year?",
+    "options": [
+      "P750,000",
+      "P662,500",
+      "P700,000",
+      "P550,000"
+    ],
+    "answer": 2,
+    "explanation": "After-tax salvage = P200,000 - tax on gain (P200,000 - P0) x 25% = P150,000.\nWorking capital recovery = P150,000 (not taxable; it is a return of the original investment).\nFinal-year cash flow = P400,000 + P150,000 + P150,000 = P700,000.\nP750,000 ignores the tax on the gain on sale. P550,000 forgets the working capital recovery. P662,500 wrongly taxes the working capital recovery.",
+    "difficulty": "medium",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting (MS 2.4)"
+  },
+  {
+    "id": "mas-302",
+    "category": "problem",
+    "question": "A project costs P500,000 and will return P200,000 at the end of each of the next 4 years. The cost of capital is 10%; present value factors of P1 are 0.909, 0.826, 0.751 and 0.683 for Years 1 to 4. What is the discounted payback period (round to two decimals)?",
+    "options": [
+      "2.75 years",
+      "4.00 years",
+      "2.50 years",
+      "3.02 years"
+    ],
+    "answer": 3,
+    "explanation": "Present values: Y1 P181,800; Y2 P165,200; Y3 P150,200; Y4 P136,600.\nCumulative PV after Year 3 = P497,200, so P2,800 remains to be recovered.\nDiscounted payback = 3 + P2,800 / P136,600 = 3 + 0.02 = 3.02 years.\n2.50 years is the regular (undiscounted) payback, P500,000 / P200,000. 4.00 years counts all of Year 4 instead of the fraction needed. 2.75 years divides the investment by Year 1's present value as if it were an even annual flow.",
+    "difficulty": "medium",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting (MS 2.4)"
+  },
+  {
+    "id": "mas-303",
+    "category": "problem",
+    "question": "Cotabato Machine Works is considering equipment costing P1,000,000 that produces net cash inflows of P300,000 a year. Its estimated resale value would be P600,000 at the end of Year 1, P400,000 at the end of Year 2 and P200,000 at the end of Year 3. What is the bailout payback period?",
+    "options": [
+      "1.33 years",
+      "2.00 years",
+      "3.33 years",
+      "3.00 years"
+    ],
+    "answer": 1,
+    "explanation": "Bailout payback is reached when cumulative cash inflows plus the salvage value at that date equal the investment.\nYear 1: P300,000 + P600,000 = P900,000 (short of P1,000,000).\nYear 2: P600,000 + P400,000 = P1,000,000, so the bailout payback is 2.00 years.\n3.33 years is the regular payback (P1,000,000 / P300,000), which ignores salvage values. 1.33 years deducts the Year 1 salvage from the investment and then divides by the annual inflow, mixing up timing. 3.00 years drops the fractional part of the regular payback and still ignores salvage.",
+    "difficulty": "hard",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting (MS 2.4)"
+  },
+  {
+    "id": "mas-304",
+    "category": "problem",
+    "question": "A project costs P1,000,000 and produces cash inflows of P400,000, P500,000 and P600,000 at the end of Years 1, 2 and 3. The cost of capital is 10%, and inflows are assumed to be reinvested at the cost of capital. What is the project's modified internal rate of return (MIRR)? (Round to two decimals.)",
+    "options": [
+      "17.78%",
+      "16.67%",
+      "14.47%",
+      "21.65%"
+    ],
+    "answer": 0,
+    "explanation": "Terminal value of inflows at 10% = P400,000(1.10)^2 + P500,000(1.10) + P600,000 = P484,000 + P550,000 + P600,000 = P1,634,000.\nMIRR = (P1,634,000 / P1,000,000)^(1/3) - 1 = 17.78%.\n21.65% is the regular IRR, which assumes reinvestment at the IRR itself. 14.47% compounds the undiscounted inflows of P1,500,000 without reinvesting them. 16.67% is a simple average return (P500,000 total gain / P1,000,000 / 3 years).",
+    "difficulty": "hard",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting (MS 2.4)"
+  },
+  {
+    "id": "mas-305",
+    "category": "problem",
+    "question": "Bukidnon Agro has a capital budget of P1,000,000 this year. Its independent, indivisible projects are:\n- Project A: cost P400,000; NPV P120,000\n- Project B: cost P600,000; NPV P150,000\n- Project C: cost P500,000; NPV P140,000\n- Project D: cost P300,000; NPV P60,000\nWhich set of projects should it accept to maximize shareholder wealth?",
+    "options": [
+      "Projects A and B; total NPV P270,000",
+      "Projects A and C; total NPV P260,000",
+      "Projects A, C and D; total NPV P320,000",
+      "Projects B and C; total NPV P290,000"
+    ],
+    "answer": 0,
+    "explanation": "With indivisible projects, choose the combination within the budget that has the highest total NPV.\nFeasible combinations include A + B (P1,000,000; NPV P270,000), A + C (P900,000; P260,000), C + D (P800,000; P200,000), B + D (P900,000; P210,000) and A + D (P700,000; P180,000). A + B is best.\nA + C is what ranking by profitability index gives (PI: A 1.30, C 1.28, B 1.25, D 1.20), but it leaves P100,000 unused and gives P10,000 less NPV. B + C (P1,100,000) and A + C + D (P1,200,000) exceed the budget.",
+    "difficulty": "hard",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting (MS 2.4)"
+  },
+  {
+    "id": "mas-306",
+    "category": "problem",
+    "question": "Antipolo Water is evaluating a P800,000 project with cash inflows of P300,000, P350,000 and P400,000 at the end of Years 1 to 3. The cost of capital is 12%; PV factors of P1 at 12% are 0.893, 0.797 and 0.712, and the 3-year annuity factor is 2.402. What is the project's NPV?",
+    "options": [
+      "P40,700",
+      "P250,000",
+      "P31,650",
+      "P831,650"
+    ],
+    "answer": 2,
+    "explanation": "PV of inflows = P300,000(0.893) + P350,000(0.797) + P400,000(0.712) = P267,900 + P278,950 + P284,800 = P831,650.\nNPV = P831,650 - P800,000 = P31,650.\nP250,000 ignores discounting (P1,050,000 - P800,000). P40,700 applies the annuity factor to the average inflow (P350,000 x 2.402 - P800,000), which is wrong for uneven flows. P831,650 is the PV of inflows before deducting the investment.",
+    "difficulty": "medium",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting (MS 2.4)"
+  },
+  {
+    "id": "mas-307",
+    "category": "problem",
+    "question": "A P600,000 machine with a 5-year life and no salvage value is depreciated by the straight-line method. It will produce annual pre-tax cash savings of P180,000. The income tax rate is 25%. What is the accounting rate of return based on AVERAGE investment?",
+    "options": [
+      "20.0%",
+      "55.0%",
+      "7.5%",
+      "15.0%"
+    ],
+    "answer": 3,
+    "explanation": "Annual depreciation = P600,000 / 5 = P120,000.\nAnnual net income = (P180,000 - P120,000) x (1 - 25%) = P45,000.\nAverage investment = (P600,000 + 0) / 2 = P300,000.\nARR = P45,000 / P300,000 = 15.0%.\n7.5% uses the initial investment. 20.0% uses pre-tax income (P60,000). 55.0% uses after-tax cash flow (P165,000) instead of accounting net income.",
+    "difficulty": "easy",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting (MS 2.4)"
+  },
+  {
+    "id": "mas-308",
+    "category": "problem",
+    "question": "A P1,200,000 machine with a 4-year life and no salvage value (straight-line depreciation) will produce annual pre-tax cash savings of P450,000. The income tax rate is 25%. What is the payback period based on after-tax cash flows?",
+    "options": [
+      "10.67 years",
+      "2.91 years",
+      "3.56 years",
+      "2.67 years"
+    ],
+    "answer": 1,
+    "explanation": "Annual depreciation = P1,200,000 / 4 = P300,000.\nAfter-tax cash flow = P450,000 x (1 - 0.25) + P300,000 x 0.25 depreciation tax shield = P337,500 + P75,000 = P412,500.\nPayback = P1,200,000 / P412,500 = 2.91 years.\n2.67 years uses pre-tax savings. 3.56 years ignores the depreciation tax shield (P337,500). 10.67 years uses accounting net income (P112,500) instead of cash flow.",
+    "difficulty": "easy",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting (MS 2.4)"
+  },
+  {
+    "id": "mas-309",
+    "category": "problem",
+    "question": "An investor puts 40% of her portfolio in Stock X (beta 1.5) and 60% in Stock Y (beta 0.8). The risk-free rate is 5% and the expected market return is 12%. Using CAPM, what is the required return on the portfolio?",
+    "options": [
+      "13.05%",
+      "12.56%",
+      "13.54%",
+      "17.96%"
+    ],
+    "answer": 1,
+    "explanation": "Portfolio beta = 0.40(1.5) + 0.60(0.8) = 0.60 + 0.48 = 1.08.\nRequired return = 5% + 1.08 x (12% - 5%) = 5% + 7.56% = 12.56%.\n13.05% uses the simple average beta of 1.15 instead of the weighted beta. 17.96% multiplies beta by the market return (12%) instead of the market risk premium (7%). 13.54% reverses the weights (beta 1.22).",
+    "difficulty": "medium",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Risk and Return; Leverage (MS 2.5)"
+  },
+  {
+    "id": "mas-310",
+    "category": "problem",
+    "question": "Isabela Rice Mills has EBIT of P3,000,000, interest expense of P600,000 and preferred dividends of P450,000. The income tax rate is 25%. What is its degree of financial leverage (DFL)?",
+    "options": [
+      "1.25",
+      "0.60",
+      "1.67",
+      "1.54"
+    ],
+    "answer": 2,
+    "explanation": "Pre-tax earnings needed to pay preferred dividends = P450,000 / (1 - 0.25) = P600,000.\nDFL = EBIT / [EBIT - interest - preferred dividends / (1 - t)] = P3,000,000 / (P3,000,000 - P600,000 - P600,000) = P3,000,000 / P1,800,000 = 1.67.\n1.25 ignores preferred dividends. 1.54 deducts preferred dividends without grossing them up for taxes. 0.60 inverts the ratio.",
+    "difficulty": "medium",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Risk and Return; Leverage (MS 2.5)"
+  },
+  {
+    "id": "mas-311",
+    "category": "problem",
+    "question": "Benguet Mining's target capital structure is 40% debt and 60% common equity. It expects to have P3,000,000 of retained earnings available for reinvestment this year; beyond that, it must issue new common shares at a higher cost. At what total amount of new capital does the marginal cost of capital schedule break (rise) because retained earnings run out?",
+    "options": [
+      "P1,800,000",
+      "P3,000,000",
+      "P7,500,000",
+      "P5,000,000"
+    ],
+    "answer": 3,
+    "explanation": "Break point = amount of lower-cost capital available / its weight in the capital structure = P3,000,000 / 0.60 = P5,000,000. At that level of total financing, P3,000,000 (60%) comes from retained earnings and P2,000,000 (40%) from debt.\nP1,800,000 multiplies by the weight instead of dividing. P3,000,000 is the retained earnings alone and ignores the debt that goes with it. P7,500,000 divides by the debt weight.",
+    "difficulty": "medium",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Cost of Capital & Capital Structure (MS 2.6)"
+  },
+  {
+    "id": "mas-312",
+    "category": "problem",
+    "question": "Pasig Utilities plans to issue preferred shares with a par value of P100 that pay an annual dividend of P10. The shares will be sold at P105 each, and flotation costs are 5% of the selling price. What is the component cost of the new preferred stock?",
+    "options": [
+      "10.03%",
+      "9.52%",
+      "7.52%",
+      "10.00%"
+    ],
+    "answer": 0,
+    "explanation": "Net proceeds per share = P105 x (1 - 0.05) = P99.75.\nCost of preferred = P10 / P99.75 = 10.03%. No tax adjustment is made because preferred dividends are not tax-deductible.\n9.52% ignores flotation costs (P10 / P105). 10.00% divides by par value instead of net proceeds. 7.52% wrongly applies a (1 - 25%) tax adjustment as if preferred dividends were deductible.",
+    "difficulty": "medium",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Cost of Capital & Capital Structure (MS 2.6)"
+  },
+  {
+    "id": "mas-313",
+    "category": "problem",
+    "question": "Lanao Power's long-term bonds have a yield to maturity of 9%. Analysts estimate that its shareholders require a risk premium of 4 percentage points over the firm's own bond yield. The tax rate is 25%. Using the bond-yield-plus-risk-premium approach, what is its cost of common equity?",
+    "options": [
+      "13.00%",
+      "10.75%",
+      "5.00%",
+      "9.00%"
+    ],
+    "answer": 0,
+    "explanation": "Cost of equity = the firm's bond yield + risk premium = 9% + 4% = 13.00%. The pre-tax bond yield is used because equity holders bear more risk than bondholders; taxes do not enter this estimate.\n10.75% wrongly uses the after-tax cost of debt (9% x 0.75 = 6.75%) as the base. 5.00% subtracts the premium from the yield. 9.00% leaves out the risk premium.",
+    "difficulty": "easy",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Cost of Capital & Capital Structure (MS 2.6)"
+  },
+  {
+    "id": "mas-314",
+    "category": "problem",
+    "question": "Taguig Holdings has the following capital (income tax rate 25%):\n- Bonds: 10,000 bonds, face value P1,000, market price P1,050, yield to maturity 8% (book value P10,000,000)\n- Preferred stock: 50,000 shares, market price P100, cost 9% (book value P5,000,000)\n- Common stock: 1,000,000 shares, market price P34.50, cost 14% (book value of common equity P15,000,000)\nUsing market-value weights, what is the weighted average cost of capital?",
+    "options": [
+      "9.67%",
+      "10.50%",
+      "12.24%",
+      "11.82%"
+    ],
+    "answer": 3,
+    "explanation": "Market values: debt P10,500,000 (21%), preferred P5,000,000 (10%), common P34,500,000 (69%); total P50,000,000.\nAfter-tax cost of debt = 8% x (1 - 0.25) = 6%.\nWACC = 0.21(6%) + 0.10(9%) + 0.69(14%) = 1.26% + 0.90% + 9.66% = 11.82%.\n10.50% uses book-value weights (1/3, 1/6, 1/2). 12.24% uses the pre-tax cost of debt. 9.67% is the simple average of the three component costs.",
+    "difficulty": "hard",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Cost of Capital & Capital Structure (MS 2.6)"
+  },
+  {
+    "id": "mas-315",
+    "category": "theory",
+    "question": "Financial risk, as distinguished from business risk, is the additional risk borne by common shareholders that results from:",
+    "options": [
+      "Changes in the cost of raw materials",
+      "Using fixed-charge financing such as debt and preferred stock",
+      "A high proportion of fixed operating costs",
+      "Uncertainty in sales demand and selling prices"
+    ],
+    "answer": 1,
+    "explanation": "Business risk is the uncertainty of operating income (EBIT), caused by demand and price variability, input costs and operating leverage (fixed operating costs). Financial risk is the extra variability in EPS, and the added chance of insolvency, from using debt and preferred stock, measured by financial leverage. The other three choices are sources of business risk.",
+    "difficulty": "easy",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Risk and Return; Leverage (MS 2.5)"
+  },
+  {
+    "id": "mas-316",
+    "category": "theory",
+    "question": "Under the Modigliani-Miller theory WITH corporate income taxes (and no bankruptcy costs), which statement is CORRECT?",
+    "options": [
+      "The cost of equity falls as the firm adds more debt",
+      "The optimal capital structure is 100% equity because debt increases risk",
+      "The value of a levered firm equals the value of an unlevered firm plus the present value of the interest tax shield, so value rises as debt is added",
+      "Capital structure is irrelevant, so the value of the firm is the same at any debt level"
+    ],
+    "answer": 2,
+    "explanation": "With corporate taxes, interest is deductible, so VL = VU + T x D (for perpetual debt). WACC falls as debt rises, implying an all-debt optimum in the pure model; in practice, financial distress and agency costs lead to the trade-off theory. Capital structure irrelevance is MM WITHOUT taxes. The cost of equity rises (not falls) with leverage under MM because equity becomes riskier. A 100% equity structure ignores the tax benefit of debt.",
+    "difficulty": "hard",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Cost of Capital & Capital Structure (MS 2.6)"
+  },
+  {
+    "id": "mas-317",
+    "category": "theory",
+    "question": "A company that has paid a steady dividend for years announces an unexpected dividend increase, and its share price rises. Which dividend theory BEST explains this reaction?",
+    "options": [
+      "Information content (signaling) hypothesis",
+      "Dividend irrelevance theory of Modigliani and Miller",
+      "Residual dividend policy",
+      "Tax preference (tax differential) theory"
+    ],
+    "answer": 0,
+    "explanation": "The signaling hypothesis holds that managers raise dividends only when they expect higher sustainable earnings, so an increase signals good prospects and investors react to that information. MM irrelevance says dividend policy itself does not affect value (MM attribute price reactions to the information, not the dividend). Tax preference theory argues investors favor low payouts. The residual policy is a payout rule (pay what is left after funding positive-NPV projects), not a theory of price reaction.",
+    "difficulty": "hard",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Cost of Capital & Capital Structure (MS 2.6)"
+  },
+  {
+    "id": "mas-318",
+    "category": "theory",
+    "question": "Under the Securities Regulation Code (RA 8799), which Philippine government agency registers securities before they are offered or sold to the public, and oversees exchanges such as the Philippine Stock Exchange?",
+    "options": [
+      "Bureau of the Treasury",
+      "Insurance Commission",
+      "Bangko Sentral ng Pilipinas (BSP)",
+      "Securities and Exchange Commission (SEC)"
+    ],
+    "answer": 3,
+    "explanation": "The SEC administers the Securities Regulation Code: securities generally must be registered with the SEC before public offering or sale (unless exempt), and exchanges such as the PSE operate under SEC supervision as self-regulatory organizations. The BSP is the central bank and supervises banks; the Insurance Commission regulates insurers; the Bureau of the Treasury manages government debt and issues government securities.",
+    "difficulty": "easy",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Financial Markets & the Philippine Financial System (MS 2.7)"
+  },
+  {
+    "id": "mas-319",
+    "category": "theory",
+    "question": "Which statement about the Bangko Sentral ng Pilipinas (BSP) is CORRECT?",
+    "options": [
+      "It registers shares offered to the public and approves listings on the PSE",
+      "It is the government agency that regulates insurance companies and pre-need plans",
+      "It is the central bank of the Philippines under RA 7653 (as amended by RA 11211), and price stability is a primary objective of its monetary policy",
+      "It sets corporate income tax rates as part of its monetary policy"
+    ],
+    "answer": 2,
+    "explanation": "The BSP was created under the New Central Bank Act (RA 7653), as amended by RA 11211. It conducts monetary policy with price stability as a primary objective and supervises banks and other BSP-supervised financial institutions. Registration of securities belongs to the SEC (listing approval is by the PSE), insurers are regulated by the Insurance Commission, and tax rates are set by law (fiscal policy), not by the BSP.",
+    "difficulty": "medium",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Financial Markets & the Philippine Financial System (MS 2.7)"
+  },
+  {
+    "id": "mas-320",
+    "category": "theory",
+    "question": "In a 'firm commitment' underwriting of an initial public offering, the investment bank:",
+    "options": [
+      "Only uses its best efforts to sell the shares and returns any unsold shares to the company",
+      "Buys the entire issue from the company at an agreed price and resells it to the public, bearing the risk of any unsold shares",
+      "Buys shares from existing investors in the secondary market for its own account",
+      "Lends the company money secured by the shares until they are sold"
+    ],
+    "answer": 1,
+    "explanation": "Under a firm commitment, the underwriter guarantees the issuer its proceeds by purchasing the whole issue and earns the spread between the purchase price and the offer price; it bears the price and distribution risk. Under a best-efforts arrangement, the banker acts only as an agent and the issuer bears the risk of unsold shares. Lending against shares is a loan, and buying from existing investors is secondary-market trading, not underwriting.",
+    "difficulty": "medium",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Financial Markets & the Philippine Financial System (MS 2.7)"
+  },
+  {
+    "id": "mas-321",
+    "category": "theory",
+    "question": "A household deposits its savings in a commercial bank, and the bank lends the funds to a manufacturing firm. This is an example of:",
+    "options": [
+      "A primary market sale of shares through an investment bank",
+      "A secondary market transaction on a stock exchange",
+      "A direct transfer of funds from saver to business",
+      "An indirect transfer of funds through a financial intermediary"
+    ],
+    "answer": 3,
+    "explanation": "Funds move from savers to users in three ways: direct transfer (the business sells securities directly to savers), transfer through an investment bank (which helps issue the securities), and indirect transfer through a financial intermediary, such as a bank that takes deposits and makes loans, creating new financial claims. Here the bank creates both a deposit and a loan, so the transfer is indirect. No new securities are issued or traded on an exchange.",
+    "difficulty": "easy",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Financial Markets & the Philippine Financial System (MS 2.7)"
+  },
+  {
+    "id": "mas-322",
+    "category": "theory",
+    "question": "Which statement correctly distinguishes a futures contract from a forward contract?",
+    "options": [
+      "Forwards are guaranteed by a clearinghouse, so they carry no counterparty risk",
+      "Forwards are standardized and exchange-traded, while futures are customized private agreements",
+      "Futures are standardized, exchange-traded and marked to market daily; forwards are customized, traded over the counter and usually settled only at maturity",
+      "Futures give the holder the right but not the obligation to buy, while forwards impose an obligation"
+    ],
+    "answer": 2,
+    "explanation": "Futures have standard terms, trade on organized exchanges, are settled daily through margin accounts (marked to market), and are guaranteed by a clearinghouse, which greatly reduces counterparty risk. Forwards are private, tailor-made agreements with settlement at maturity and full counterparty risk. Both futures and forwards create OBLIGATIONS for both parties; the 'right but not the obligation' describes options.",
+    "difficulty": "hard",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Financial Markets & the Philippine Financial System (MS 2.7)"
+  },
+  {
+    "id": "mas-323",
+    "category": "theory",
+    "question": "Under the Real Estate Investment Trust (REIT) Act of 2009 (RA 9856), a Philippine REIT is required to:",
+    "options": [
+      "Retain all of its income to buy more properties during its first five years",
+      "Distribute annually at least 90% of its distributable income to its shareholders as dividends",
+      "Offer only fixed-rate bonds instead of shares to investors",
+      "Invest only in vacant land held for appreciation"
+    ],
+    "answer": 1,
+    "explanation": "A REIT is a stock corporation that owns income-generating real estate and offers shares to the public. To qualify for its tax treatment under RA 9856, it must distribute at least 90% of its distributable income annually as dividends, which is why REITs are valued as income investments. It is not required to retain income, it invests in income-producing (not idle) properties, and it raises equity by issuing shares.",
+    "difficulty": "medium",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Financial Markets & the Philippine Financial System (MS 2.7)"
+  },
+  {
+    "id": "mas-324",
+    "category": "problem",
+    "question": "A corporate bond with a face value of P1,000 pays an annual coupon of 6% and is currently quoted at P960. What is its current yield?",
+    "options": [
+      "6.25%",
+      "6.00%",
+      "5.76%",
+      "4.17%"
+    ],
+    "answer": 0,
+    "explanation": "Current yield = annual coupon interest / current market price = (6% x P1,000) / P960 = P60 / P960 = 6.25%.\n6.00% is the coupon (nominal) rate, which is based on face value. 5.76% multiplies the coupon by price/face instead of dividing. 4.17% is the P40 discount as a percentage of the price, which is not the current yield.",
+    "difficulty": "easy",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Financial Markets & the Philippine Financial System (MS 2.7)"
+  },
+  {
+    "id": "mas-325",
+    "category": "problem",
+    "question": "An investor bought shares of a PSE-listed company at P50 per share, received cash dividends of P2 per share during the year, and sold the shares one year later at P56. Ignoring fees and taxes, what was the holding period return?",
+    "options": [
+      "16.00%",
+      "14.29%",
+      "12.00%",
+      "4.00%"
+    ],
+    "answer": 0,
+    "explanation": "Holding period return = (ending price - beginning price + dividends) / beginning price = (P56 - P50 + P2) / P50 = P8 / P50 = 16.00%.\n12.00% is only the capital gains yield. 4.00% is only the dividend yield. 14.29% divides the total gain by the ending price instead of the beginning price.",
+    "difficulty": "medium",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Financial Markets & the Philippine Financial System (MS 2.7)"
+  },
+  {
+    "id": "mas-326",
+    "category": "problem",
+    "question": "Mandaue Consumer Corp. just paid a dividend of P3.00 per share. Dividends are expected to grow at a constant 6% a year indefinitely, and investors require a 12% return. Using the constant growth (Gordon) model, what is the intrinsic value of one share today?",
+    "options": [
+      "P26.50",
+      "P56.18",
+      "P53.00",
+      "P50.00"
+    ],
+    "answer": 2,
+    "explanation": "D1 = P3.00 x 1.06 = P3.18.\nP0 = D1 / (k - g) = P3.18 / (0.12 - 0.06) = P53.00.\nP50.00 uses the dividend just paid (D0) instead of next year's dividend. P26.50 divides D1 by the required return without subtracting the growth rate. P56.18 is the expected price one year from now (P53.00 x 1.06).",
+    "difficulty": "hard",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Financial Markets & the Philippine Financial System (MS 2.7)"
+  },
+  {
+    "id": "mas-327",
+    "category": "problem",
+    "question": "In a local market for bottled water, demand is Qd = 1,200 - 20P and supply is Qs = 300 + 10P, where P is the price in pesos and Q is cases per week. What are the equilibrium price and quantity?",
+    "options": [
+      "P50; 200 cases",
+      "P30; 600 cases",
+      "P45; 300 cases",
+      "P30; 900 cases"
+    ],
+    "answer": 1,
+    "explanation": "Set Qd = Qs: 1,200 - 20P = 300 + 10P, so 900 = 30P and P = P30.\nQ = 1,200 - 20(30) = 600 cases (check: 300 + 10(30) = 600).\nP50 and 200 cases comes from adding the intercepts (1,500 = 30P) instead of subtracting them. P45 and 300 cases divides 900 by the demand slope only (20). P30 with 900 cases is the right price but a wrong substitution into supply (using 20P instead of 10P).",
+    "difficulty": "medium",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Microeconomics (MS 3.2)"
+  },
+  {
+    "id": "mas-328",
+    "category": "problem",
+    "question": "The demand for a staple good is Qd = 1,000 - 10P and supply is Qs = 200 + 10P. The government imposes a price ceiling of P30. What is the result?",
+    "options": [
+      "A shortage of 100 units",
+      "A surplus of 200 units",
+      "No effect, because the ceiling is below the equilibrium price",
+      "A shortage of 200 units"
+    ],
+    "answer": 3,
+    "explanation": "Equilibrium: 1,000 - 10P = 200 + 10P gives P = P40 and Q = 600.\nAt the P30 ceiling: Qd = 1,000 - 300 = 700 and Qs = 200 + 300 = 500, so there is a shortage of 700 - 500 = 200 units.\nA ceiling set BELOW equilibrium is binding and creates a shortage, not a surplus (a surplus results from a binding price floor). A shortage of 100 compares only one side of the market with the equilibrium quantity of 600.",
+    "difficulty": "medium",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Microeconomics (MS 3.2)"
+  },
+  {
+    "id": "mas-329",
+    "category": "problem",
+    "question": "A country's working-age population consists of 45 million employed persons, 3 million unemployed persons (without work, available and looking for work) and 20 million persons not in the labor force. What is the unemployment rate?",
+    "options": [
+      "70.59%",
+      "4.41%",
+      "6.25%",
+      "6.67%"
+    ],
+    "answer": 2,
+    "explanation": "Labor force = employed + unemployed = 45 + 3 = 48 million.\nUnemployment rate = unemployed / labor force = 3 / 48 = 6.25%.\n6.67% divides by employed persons only. 4.41% divides by the whole working-age population (68 million), including those not in the labor force. 70.59% is the labor force participation rate (48 / 68).",
+    "difficulty": "easy",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Macroeconomics (MS 3.1)"
+  },
+  {
+    "id": "mas-330",
+    "category": "problem",
+    "question": "The consumer price index rose from 125.0 last year to 132.5 this year. A one-year bank deposit pays a nominal interest rate of 8%. Using the approximate Fisher relationship, what is the real interest rate on the deposit?",
+    "options": [
+      "14.0%",
+      "2.0%",
+      "0.5%",
+      "6.0%"
+    ],
+    "answer": 1,
+    "explanation": "Inflation rate = (132.5 - 125.0) / 125.0 = 7.5 / 125.0 = 6.0%.\nReal interest rate (approx.) = nominal rate - inflation = 8% - 6% = 2.0%.\n6.0% is the inflation rate itself. 14.0% adds inflation to the nominal rate instead of subtracting it. 0.5% subtracts the 7.5-point change in the index rather than the percentage inflation rate.",
+    "difficulty": "medium",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Macroeconomics (MS 3.1)"
+  },
+  {
+    "id": "mas-331",
+    "category": "problem",
+    "question": "A monopolist faces the demand curve P = 200 - 2Q and has total cost TC = 500 + 40Q (so marginal cost is a constant P40). What output, price and profit maximize its profit?",
+    "options": [
+      "Q = 40; P = P40; loss of P500",
+      "Q = 80; P = P40; loss of P500",
+      "Q = 50; P = P100; profit P2,500",
+      "Q = 40; P = P120; profit P2,700"
+    ],
+    "answer": 3,
+    "explanation": "Total revenue = 200Q - 2Q^2, so MR = 200 - 4Q. Set MR = MC: 200 - 4Q = 40, Q = 40.\nPrice from the demand curve: P = 200 - 2(40) = P120.\nProfit = 120 x 40 - (500 + 40 x 40) = P4,800 - P2,100 = P2,700.\nQ = 80 at P40 sets price equal to marginal cost (the competitive outcome), leaving fixed cost uncovered. Q = 50 at P100 maximizes revenue (MR = 0), not profit. Q = 40 at P40 finds the right output but charges marginal cost instead of reading the price off the demand curve.",
+    "difficulty": "hard",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Microeconomics (MS 3.2)"
+  },
+  {
+    "id": "mas-332",
+    "category": "problem",
+    "question": "In one worker-day, a Philippine worker can produce either 10 tons of rice or 5 bolts of textile, while a Vietnamese worker can produce either 20 tons of rice or 4 bolts of textile. Based on comparative advantage, which pattern of specialization is mutually beneficial?",
+    "options": [
+      "The Philippines specializes in textile and Vietnam in rice",
+      "Vietnam specializes in both goods because it produces more rice per worker",
+      "The Philippines specializes in rice and Vietnam in textile",
+      "No trade is beneficial, because Vietnam has an absolute advantage in rice"
+    ],
+    "answer": 0,
+    "explanation": "Opportunity cost of 1 bolt of textile: Philippines = 10 / 5 = 2 tons of rice; Vietnam = 20 / 4 = 5 tons of rice. The Philippines gives up less rice, so it has the comparative advantage in textile.\nOpportunity cost of 1 ton of rice: Philippines = 0.5 bolt; Vietnam = 0.2 bolt, so Vietnam has the comparative advantage in rice.\nAbsolute advantage in one good does not mean a country should produce everything or that trade is useless; gains from trade depend on differences in opportunity costs. Reversing the pattern would have each country produce where its opportunity cost is higher.",
+    "difficulty": "hard",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Macroeconomics (MS 3.1)"
+  },
+  {
+    "id": "mas-333",
+    "category": "theory",
+    "question": "As a consumer eats more slices of pizza in one sitting, the additional satisfaction from each extra slice eventually falls. This illustrates the:",
+    "options": [
+      "Law of diminishing marginal returns",
+      "Law of supply",
+      "Law of diminishing marginal utility",
+      "Income effect"
+    ],
+    "answer": 2,
+    "explanation": "Diminishing marginal utility means each additional unit consumed adds less satisfaction than the one before, which helps explain the downward-sloping demand curve. Diminishing marginal returns is a production concept (adding variable inputs to a fixed input). The law of supply concerns sellers. The income effect is the change in quantity demanded caused by a change in purchasing power.",
+    "difficulty": "easy",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Microeconomics (MS 3.2)"
+  },
+  {
+    "id": "mas-334",
+    "category": "theory",
+    "question": "Which of the following causes a MOVEMENT ALONG the demand curve for mangoes rather than a shift of the curve?",
+    "options": [
+      "A change in consumer tastes in favor of mangoes",
+      "A decrease in the price of mangoes",
+      "A rise in the price of a substitute fruit",
+      "An increase in consumers' incomes"
+    ],
+    "answer": 1,
+    "explanation": "A change in the good's own price changes quantity demanded, which is a movement along a given demand curve. Changes in income, prices of related goods (substitutes or complements), tastes, expectations and the number of buyers shift the whole demand curve.",
+    "difficulty": "easy",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Microeconomics (MS 3.2)"
+  },
+  {
+    "id": "mas-335",
+    "category": "theory",
+    "question": "A country's gross national income (GNI) will be HIGHER than its gross domestic product (GDP) when:",
+    "options": [
+      "Imports exceed exports",
+      "The government runs a budget deficit",
+      "Depreciation of capital goods is large",
+      "Net primary income from abroad (income earned abroad by residents minus income earned locally by non-residents) is positive"
+    ],
+    "answer": 3,
+    "explanation": "GNI = GDP + net primary income from the rest of the world. GDP measures production within the country's borders; GNI measures income of the country's residents wherever earned. GNI exceeds GDP when residents earn more from abroad than non-residents earn locally. The trade balance and the government budget affect the components of GDP, not the gap between GNI and GDP. Depreciation is deducted to get net measures (e.g., NDP/NNI).",
+    "difficulty": "medium",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Macroeconomics (MS 3.1)"
+  },
+  {
+    "id": "mas-336",
+    "category": "theory",
+    "question": "Which of the following is generally classified as a LEADING economic indicator, one that tends to change direction before the economy as a whole does?",
+    "options": [
+      "Building permits for new private housing",
+      "Average prime lending rate of banks",
+      "Industrial production",
+      "Average duration of unemployment"
+    ],
+    "answer": 0,
+    "explanation": "Leading indicators, such as building permits, new orders, stock prices and consumer expectations, tend to turn before the business cycle does. Industrial production is a coincident indicator that moves with the cycle. The average duration of unemployment and the prime rate are lagging indicators that change after the economy has already turned.",
+    "difficulty": "easy",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Macroeconomics (MS 3.1)"
+  },
+  {
+    "id": "mas-337",
+    "category": "theory",
+    "question": "The government increases spending financed by borrowing, which pushes up interest rates and reduces private business investment. This effect is known as:",
+    "options": [
+      "The multiplier effect",
+      "The liquidity trap",
+      "Stagflation",
+      "Crowding out"
+    ],
+    "answer": 3,
+    "explanation": "Crowding out happens when government borrowing competes with private borrowers for loanable funds, raising interest rates and displacing some private investment, which weakens the net expansionary effect of fiscal policy. The multiplier effect magnifies, not reduces, the impact of spending. A liquidity trap is a situation where very low interest rates make monetary policy ineffective. Stagflation is high inflation combined with stagnant output and high unemployment.",
+    "difficulty": "hard",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Macroeconomics (MS 3.1)"
+  },
+  {
+    "id": "mas-338",
+    "category": "theory",
+    "question": "If the Philippine peso depreciates significantly against the US dollar, other things equal, the MOST likely effect is that:",
+    "options": [
+      "Philippine exports become cheaper to foreign buyers, while imported goods become more expensive in pesos",
+      "Philippine exports become more expensive to foreign buyers, while imports become cheaper",
+      "Peso-denominated prices of imported fuel fall",
+      "Both exports and imports become cheaper in pesos"
+    ],
+    "answer": 0,
+    "explanation": "A weaker peso means each dollar buys more pesos, so Philippine goods cost foreigners fewer dollars (exports more competitive), while each dollar-priced import costs more pesos. This tends to improve the trade balance over time but can raise domestic inflation through higher import costs, such as fuel. The other choices describe the effects of an appreciation or are internally inconsistent.",
+    "difficulty": "medium",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Macroeconomics (MS 3.1)"
+  },
+  {
+    "id": "mas-339",
+    "category": "theory",
+    "question": "The short-run Phillips curve shows:",
+    "options": [
+      "An inverse relationship between interest rates and investment",
+      "A direct relationship between the inflation rate and the unemployment rate",
+      "An inverse relationship between the inflation rate and the unemployment rate",
+      "The relationship between tax rates and tax revenue"
+    ],
+    "answer": 2,
+    "explanation": "The short-run Phillips curve suggests a trade-off: lower unemployment comes with higher inflation and vice versa. In the long run, with adjusted expectations, the curve is generally viewed as vertical at the natural rate of unemployment. The interest-investment relationship is the investment demand curve, and the tax rate-revenue relationship is the Laffer curve.",
+    "difficulty": "medium",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Macroeconomics (MS 3.1)"
   }
 ]
