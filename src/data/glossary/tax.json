@@ -1,0 +1,272 @@
+[
+  {
+    "id": "gl-tax-001",
+    "subjectCode": "TAX",
+    "answer": "LEVY",
+    "clue": "Legislative act of imposing a tax",
+    "meaning": "To impose a tax; also the act of imposing one",
+    "reference": "Principles of taxation",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "gl-tax-002",
+    "subjectCode": "TAX",
+    "answer": "SITUS",
+    "clue": "Place of taxation",
+    "meaning": "The place or jurisdiction with the right to impose and collect a tax",
+    "reference": "Principles of taxation",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "gl-tax-003",
+    "subjectCode": "TAX",
+    "answer": "EXEMPTION",
+    "clue": "Grant of immunity from a tax burden",
+    "meaning": "Immunity from a tax others bear; construed strictly against the taxpayer",
+    "reference": "Principles of taxation",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "gl-tax-004",
+    "subjectCode": "TAX",
+    "answer": "EVASION",
+    "clue": "Illegal means of escaping tax",
+    "meaning": "Use of illegal means to escape paying taxes",
+    "reference": "Principles of taxation",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "gl-tax-005",
+    "subjectCode": "TAX",
+    "answer": "AVOIDANCE",
+    "clue": "Legal way of reducing taxes",
+    "meaning": "Use of legal means to reduce or avoid taxes",
+    "reference": "Principles of taxation",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "gl-tax-006",
+    "subjectCode": "TAX",
+    "answer": "VAT",
+    "clue": "12% tax on sales and importations (abbr.)",
+    "meaning": "Value-added tax: an indirect 12% tax on sales and importations",
+    "reference": "NIRC Secs. 106-108",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "gl-tax-007",
+    "subjectCode": "TAX",
+    "answer": "DONOR",
+    "clue": "Person who pays the 6% tax on gifts above P250,000",
+    "meaning": "The giver; liable for a 6% tax on yearly gifts above P250,000",
+    "reference": "NIRC Sec. 99",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "gl-tax-008",
+    "subjectCode": "TAX",
+    "answer": "ESTATE",
+    "clue": "Property left by a decedent, taxed at 6% of the net amount",
+    "meaning": "A decedent's property; taxed at 6% of the net amount after deductions",
+    "reference": "NIRC Sec. 84",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "gl-tax-009",
+    "subjectCode": "TAX",
+    "answer": "DECEDENT",
+    "clue": "Person who died, whose estate is taxed",
+    "meaning": "The deceased person whose net estate is subject to estate tax",
+    "reference": "NIRC Sec. 85",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "gl-tax-010",
+    "subjectCode": "TAX",
+    "answer": "MCIT",
+    "clue": "2% of gross income, paid if higher than regular tax (abbr.)",
+    "meaning": "Minimum corporate income tax: 2% of gross income from 4th year after start",
+    "reference": "NIRC Sec. 27(E)",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "gl-tax-011",
+    "subjectCode": "TAX",
+    "answer": "CREDITABLE",
+    "clue": "Withholding tax credited against income tax due",
+    "meaning": "Describes withholding tax credited against the income tax due",
+    "reference": "NIRC Sec. 57(B); RR 2-98",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "gl-tax-012",
+    "subjectCode": "TAX",
+    "answer": "FINAL",
+    "clue": "Withholding tax that fully settles the tax on the income",
+    "meaning": "Describes withholding tax that fully settles the tax on that income",
+    "reference": "NIRC Sec. 57(A)",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "gl-tax-013",
+    "subjectCode": "TAX",
+    "answer": "DEFICIENCY",
+    "clue": "Tax due that exceeds what was paid or declared",
+    "meaning": "Excess of the correct tax over the tax shown or paid",
+    "reference": "NIRC Sec. 56(B)",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "gl-tax-014",
+    "subjectCode": "TAX",
+    "answer": "ASSESSMENT",
+    "clue": "BIR notice and demand for unpaid tax",
+    "meaning": "Written notice and demand by the BIR for payment of a tax deficiency",
+    "reference": "NIRC Sec. 228",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "gl-tax-015",
+    "subjectCode": "TAX",
+    "answer": "PROTEST",
+    "clue": "Challenge to an assessment filed within 30 days",
+    "meaning": "Taxpayer's administrative challenge to an assessment, within 30 days",
+    "reference": "NIRC Sec. 228",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "gl-tax-016",
+    "subjectCode": "TAX",
+    "answer": "REFUND",
+    "clue": "Return of tax erroneously paid, claimed within 2 years",
+    "meaning": "Return of tax erroneously or excessively collected, claimed within 2 years",
+    "reference": "NIRC Sec. 229",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "gl-tax-017",
+    "subjectCode": "TAX",
+    "answer": "SURCHARGE",
+    "clue": "Civil penalty of 25% (10% micro/small; 50% fraud or willful non-filing)",
+    "meaning": "Civil penalty generally at 25% (10% micro/small; 50% willful non-filing/fraud)",
+    "reference": "NIRC Sec. 248; RA 11976 Sec. 45",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "gl-tax-018",
+    "subjectCode": "TAX",
+    "answer": "COMPROMISE",
+    "clue": "Settling a tax for less than the amount due",
+    "meaning": "Settling for less than the tax due, for doubtful validity or inability to pay",
+    "reference": "NIRC Sec. 204(A)",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "gl-tax-019",
+    "subjectCode": "TAX",
+    "answer": "ABATEMENT",
+    "clue": "Cancellation of a tax liability",
+    "meaning": "Cancellation of a tax liability, e.g. when unjust or costs exceed the tax",
+    "reference": "NIRC Sec. 204(B)",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "gl-tax-020",
+    "subjectCode": "TAX",
+    "answer": "DISTRAINT",
+    "clue": "Seizing personal property to collect delinquent tax",
+    "meaning": "Seizure of a delinquent taxpayer's personal property to collect taxes",
+    "reference": "NIRC Sec. 205",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "gl-tax-021",
+    "subjectCode": "TAX",
+    "answer": "EXCISE",
+    "clue": "Tax on goods like alcohol, tobacco and fuel",
+    "meaning": "Tax on certain goods for domestic sale, e.g. alcohol, tobacco and fuel",
+    "reference": "NIRC Title VI",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "gl-tax-022",
+    "subjectCode": "TAX",
+    "answer": "PERCENTAGE",
+    "clue": "3% business tax on non-VAT persons: ___ tax",
+    "meaning": "Business tax on gross sales of persons not subject to VAT, generally 3%",
+    "reference": "NIRC Sec. 116",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "gl-tax-023",
+    "subjectCode": "TAX",
+    "answer": "FRINGE",
+    "clue": "___ benefit: perk to managers taxed at 35% of grossed-up value",
+    "meaning": "Perk to managers/supervisors, generally taxed at 35% of grossed-up value",
+    "reference": "NIRC Sec. 33",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "gl-tax-024",
+    "subjectCode": "TAX",
+    "answer": "DEMINIMIS",
+    "clue": "Small-value employee benefits exempt from tax",
+    "meaning": "Small-value employee benefits exempt from income and fringe benefit tax",
+    "reference": "NIRC Sec. 33(C)(4); RR 2-98 as amended by RR 29-2025",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "gl-tax-025",
+    "subjectCode": "TAX",
+    "answer": "RESIDENT",
+    "clue": "Alien living here without definite intent to leave: ___ alien",
+    "meaning": "Describes an alien living in the Philippines; taxed on Philippine income only",
+    "reference": "NIRC Sec. 22(F)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "gl-tax-026",
+    "subjectCode": "TAX",
+    "answer": "OSD",
+    "clue": "40% deduction in place of itemized deductions (abbr.)",
+    "meaning": "Optional standard deduction: 40% in place of itemized deductions",
+    "reference": "NIRC Sec. 34(L)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "gl-tax-027",
+    "subjectCode": "TAX",
+    "answer": "GPP",
+    "clue": "Professionals' partnership not subject to income tax (abbr.)",
+    "meaning": "General professional partnership: not taxed; partners taxed on their shares",
+    "reference": "NIRC Sec. 26",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "gl-tax-028",
+    "subjectCode": "TAX",
+    "answer": "RPT",
+    "clue": "Local tax on land and buildings (abbr.)",
+    "meaning": "Real property tax: up to 1% (provinces) or 2% (cities) of assessed value",
+    "reference": "RA 7160 Sec. 233",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "gl-tax-029",
+    "subjectCode": "TAX",
+    "answer": "COMMUNITY",
+    "clue": "Local ___ tax: P5 basic plus a tax based on income",
+    "meaning": "Local tax of P5 basic plus P1 per P1,000 of income (additional tax up to P5,000)",
+    "reference": "RA 7160 Sec. 157",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "gl-tax-030",
+    "subjectCode": "TAX",
+    "answer": "TRAIN",
+    "clue": "Law (RA 10963) that introduced the 8% income tax option",
+    "meaning": "Tax Reform for Acceleration and Inclusion Act (RA 10963), effective 2018",
+    "reference": "RA 10963",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  }
+]

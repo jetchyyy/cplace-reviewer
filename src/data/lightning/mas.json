@@ -1,0 +1,272 @@
+[
+  {
+    "id": "lt-mas-001",
+    "subjectCode": "MAS",
+    "statement": "Total fixed costs stay constant within the relevant range.",
+    "isTrue": true,
+    "correction": "Fixed costs in total do not change with activity in the relevant range.",
+    "reference": "Cost behavior",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "lt-mas-002",
+    "subjectCode": "MAS",
+    "statement": "Variable cost per unit rises as production volume rises.",
+    "isTrue": false,
+    "correction": "Variable cost per unit is constant; the total changes.",
+    "reference": "Cost behavior",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "lt-mas-003",
+    "subjectCode": "MAS",
+    "statement": "Breakeven units = total fixed costs / contribution margin per unit.",
+    "isTrue": true,
+    "correction": "This is the breakeven formula in units.",
+    "reference": "CVP analysis",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "lt-mas-004",
+    "subjectCode": "MAS",
+    "statement": "The margin of safety is breakeven sales minus actual sales.",
+    "isTrue": false,
+    "correction": "It is actual (or budgeted) sales minus breakeven sales.",
+    "reference": "CVP analysis",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "lt-mas-005",
+    "subjectCode": "MAS",
+    "statement": "Degree of operating leverage = contribution margin / operating income.",
+    "isTrue": true,
+    "correction": "DOL measures how sensitive income is to changes in sales.",
+    "reference": "CVP analysis",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "lt-mas-006",
+    "subjectCode": "MAS",
+    "statement": "Sunk costs are relevant in make-or-buy decisions.",
+    "isTrue": false,
+    "correction": "Sunk costs are never relevant.",
+    "reference": "Relevant costing",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "lt-mas-007",
+    "subjectCode": "MAS",
+    "statement": "Unavoidable fixed costs are irrelevant when deciding whether to drop a segment.",
+    "isTrue": true,
+    "correction": "They continue whether or not the segment is dropped.",
+    "reference": "Relevant costing",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "lt-mas-008",
+    "subjectCode": "MAS",
+    "statement": "With idle capacity, a special order must cover allocated fixed costs to be accepted.",
+    "isTrue": false,
+    "correction": "Only incremental costs need to be covered.",
+    "reference": "Relevant costing",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "lt-mas-009",
+    "subjectCode": "MAS",
+    "statement": "A flexible budget is adjusted to the actual level of activity.",
+    "isTrue": true,
+    "correction": "It shows what costs should be at actual activity.",
+    "reference": "Budgeting",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "lt-mas-010",
+    "subjectCode": "MAS",
+    "statement": "The cash budget is usually prepared before the sales budget.",
+    "isTrue": false,
+    "correction": "The sales budget comes first; the cash budget depends on it.",
+    "reference": "Budgeting",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "lt-mas-011",
+    "subjectCode": "MAS",
+    "statement": "Units to produce = budgeted sales + desired ending finished goods - beginning finished goods.",
+    "isTrue": true,
+    "correction": "This is the production budget formula.",
+    "reference": "Budgeting",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "lt-mas-012",
+    "subjectCode": "MAS",
+    "statement": "A favorable variance is always good for the company.",
+    "isTrue": false,
+    "correction": "It may hide problems, e.g. cheaper, poor-quality materials.",
+    "reference": "Standard costing",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "lt-mas-013",
+    "subjectCode": "MAS",
+    "statement": "The payback period ignores the time value of money.",
+    "isTrue": true,
+    "correction": "Simple payback does not discount cash flows.",
+    "reference": "Capital budgeting",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "lt-mas-014",
+    "subjectCode": "MAS",
+    "statement": "A project with a negative NPV earns more than the required rate of return.",
+    "isTrue": false,
+    "correction": "A negative NPV means it earns less than the required rate.",
+    "reference": "Capital budgeting",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "lt-mas-015",
+    "subjectCode": "MAS",
+    "statement": "IRR is the discount rate at which NPV equals zero.",
+    "isTrue": true,
+    "correction": "This is the definition of IRR.",
+    "reference": "Capital budgeting",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "lt-mas-016",
+    "subjectCode": "MAS",
+    "statement": "Residual income discourages managers from accepting projects above the minimum return.",
+    "isTrue": false,
+    "correction": "Residual income encourages such projects; ROI can discourage them.",
+    "reference": "Performance measurement",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "lt-mas-017",
+    "subjectCode": "MAS",
+    "statement": "A profit center manager is responsible for both revenues and costs.",
+    "isTrue": true,
+    "correction": "That is what distinguishes a profit center.",
+    "reference": "Responsibility accounting",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "lt-mas-018",
+    "subjectCode": "MAS",
+    "statement": "The balanced scorecard measures only financial performance.",
+    "isTrue": false,
+    "correction": "It has financial, customer, internal process and learning and growth perspectives.",
+    "reference": "Strategic management",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "lt-mas-019",
+    "subjectCode": "MAS",
+    "statement": "Just-in-time aims to keep inventory low by producing only as needed.",
+    "isTrue": true,
+    "correction": "JIT reduces waste and inventory carrying costs.",
+    "reference": "Strategic management",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "lt-mas-020",
+    "subjectCode": "MAS",
+    "statement": "Under absorption costing, fixed manufacturing overhead is a period cost.",
+    "isTrue": false,
+    "correction": "It is a product cost under absorption costing.",
+    "reference": "Product costing",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "lt-mas-021",
+    "subjectCode": "MAS",
+    "statement": "When production exceeds sales, absorption costing income is higher than variable costing income.",
+    "isTrue": true,
+    "correction": "Some fixed overhead is deferred in ending inventory.",
+    "reference": "Product costing",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "lt-mas-022",
+    "subjectCode": "MAS",
+    "statement": "The current ratio excludes inventory.",
+    "isTrue": false,
+    "correction": "The quick (acid-test) ratio excludes inventory; the current ratio includes it.",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "lt-mas-023",
+    "subjectCode": "MAS",
+    "statement": "Under the high-low method, variable rate = change in cost / change in activity.",
+    "isTrue": true,
+    "correction": "This isolates the variable cost per unit.",
+    "reference": "Cost behavior",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "lt-mas-024",
+    "subjectCode": "MAS",
+    "statement": "EOQ increases when carrying cost per unit increases.",
+    "isTrue": false,
+    "correction": "A higher carrying cost lowers the EOQ.",
+    "reference": "Inventory management",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "lt-mas-025",
+    "subjectCode": "MAS",
+    "statement": "The theory of constraints focuses on managing the bottleneck to raise throughput.",
+    "isTrue": true,
+    "correction": "Throughput is limited by the constraint.",
+    "reference": "Theory of constraints",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "lt-mas-026",
+    "subjectCode": "MAS",
+    "statement": "When demand is price elastic, raising the price increases total revenue.",
+    "isTrue": false,
+    "correction": "With elastic demand, a price increase reduces total revenue because quantity falls proportionally more.",
+    "reference": "Microeconomics: price elasticity",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "lt-mas-027",
+    "subjectCode": "MAS",
+    "statement": "Market price is generally a suitable transfer price when a competitive outside market exists.",
+    "isTrue": true,
+    "correction": "Market-based prices support goal congruence in that case.",
+    "reference": "Transfer pricing",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "lt-mas-028",
+    "subjectCode": "MAS",
+    "statement": "Higher financial leverage always lowers a company's risk.",
+    "isTrue": false,
+    "correction": "More fixed financing costs increase risk.",
+    "reference": "Financial management",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "lt-mas-029",
+    "subjectCode": "MAS",
+    "statement": "Target costing subtracts the desired profit from a target price to set an allowable cost.",
+    "isTrue": true,
+    "correction": "Target cost = target price - desired profit.",
+    "reference": "Strategic management",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "lt-mas-030",
+    "subjectCode": "MAS",
+    "statement": "Return on investment equals sales divided by average operating assets.",
+    "isTrue": false,
+    "correction": "That is asset turnover; ROI is operating income / average operating assets.",
+    "reference": "Performance measurement",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  }
+]

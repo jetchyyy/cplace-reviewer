@@ -1,0 +1,272 @@
+[
+  {
+    "id": "lt-aud-001",
+    "subjectCode": "AUD",
+    "statement": "An audit provides reasonable, not absolute, assurance.",
+    "isTrue": true,
+    "correction": "Inherent limitations make absolute assurance impossible.",
+    "reference": "PSA 200.5",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "lt-aud-002",
+    "subjectCode": "AUD",
+    "statement": "Detection risk can be reduced to zero by doing more procedures.",
+    "isTrue": false,
+    "correction": "Detection risk can be reduced but never eliminated.",
+    "reference": "PSA 200 A44-A45",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "lt-aud-003",
+    "subjectCode": "AUD",
+    "statement": "Audit risk is a function of the risks of material misstatement and detection risk.",
+    "isTrue": true,
+    "correction": "AR = RMM x DR.",
+    "reference": "PSA 200 A34",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "lt-aud-004",
+    "subjectCode": "AUD",
+    "statement": "When the assessed risk of material misstatement is high, the auditor accepts a higher detection risk.",
+    "isTrue": false,
+    "correction": "Higher assessed risk means a LOWER acceptable detection risk.",
+    "reference": "PSA 200 A43",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "lt-aud-005",
+    "subjectCode": "AUD",
+    "statement": "Negative confirmations give less persuasive evidence than positive confirmations.",
+    "isTrue": true,
+    "correction": "A non-response to a negative request does not prove the balance is correct.",
+    "reference": "PSA 505.15, A23",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "lt-aud-006",
+    "subjectCode": "AUD",
+    "statement": "Observing the inventory count mainly tests the valuation assertion.",
+    "isTrue": false,
+    "correction": "It mainly tests existence.",
+    "reference": "PSA 501",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "lt-aud-007",
+    "subjectCode": "AUD",
+    "statement": "Vouching from recorded entries to documents tests existence or occurrence.",
+    "isTrue": true,
+    "correction": "Starting from the records tests whether recorded items are real.",
+    "reference": "Audit evidence",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "lt-aud-008",
+    "subjectCode": "AUD",
+    "statement": "Lapping is mainly concealed through year-end transfers between bank accounts.",
+    "isTrue": false,
+    "correction": "That describes kiting; lapping applies later collections to earlier accounts.",
+    "reference": "Audit of cash and receivables",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "lt-aud-009",
+    "subjectCode": "AUD",
+    "statement": "A disclaimer is issued when possible effects of a scope limitation are material and pervasive.",
+    "isTrue": true,
+    "correction": "Material and pervasive inability to obtain evidence leads to a disclaimer.",
+    "reference": "PSA 705 (Revised).9",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "lt-aud-010",
+    "subjectCode": "AUD",
+    "statement": "An Emphasis of Matter paragraph modifies the auditor's opinion.",
+    "isTrue": false,
+    "correction": "It draws attention to a matter but does not modify the opinion.",
+    "reference": "PSA 706 (Revised).8-9",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "lt-aud-011",
+    "subjectCode": "AUD",
+    "statement": "Key audit matters must be communicated in auditor's reports on publicly traded (listed) entities.",
+    "isTrue": true,
+    "correction": "PSA 701 applies to publicly traded entities, the term replacing \"listed entities\" for periods beginning on or after December 15, 2026.",
+    "reference": "PSA 701.5",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "lt-aud-012",
+    "subjectCode": "AUD",
+    "statement": "The auditor is responsible for preparing the financial statements.",
+    "isTrue": false,
+    "correction": "Management is responsible for preparing them.",
+    "reference": "PSA 200.4",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "lt-aud-013",
+    "subjectCode": "AUD",
+    "statement": "Professional skepticism includes being alert to evidence that contradicts other evidence.",
+    "isTrue": true,
+    "correction": "It includes alertness to contradictory evidence and possible fraud.",
+    "reference": "PSA 200 A20",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "lt-aud-014",
+    "subjectCode": "AUD",
+    "statement": "Threats to independence arise only from financial interests in the client.",
+    "isTrue": false,
+    "correction": "Threats include self-interest, self-review, advocacy, familiarity and intimidation.",
+    "reference": "Code of Ethics 120.6",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "lt-aud-015",
+    "subjectCode": "AUD",
+    "statement": "Auditing records the firm itself prepared creates a self-review threat.",
+    "isTrue": true,
+    "correction": "The firm would evaluate its own work.",
+    "reference": "Code of Ethics 120.6",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "lt-aud-016",
+    "subjectCode": "AUD",
+    "statement": "An audit team member may keep an immaterial direct financial interest in the audit client.",
+    "isTrue": false,
+    "correction": "No direct financial interest is allowed, regardless of materiality.",
+    "reference": "Code of Ethics R510.4",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "lt-aud-017",
+    "subjectCode": "AUD",
+    "statement": "Sampling risk exists because the auditor examines less than the whole population.",
+    "isTrue": true,
+    "correction": "A sample may not represent the population.",
+    "reference": "PSA 530.5",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "lt-aud-018",
+    "subjectCode": "AUD",
+    "statement": "A higher tolerable misstatement requires a larger sample.",
+    "isTrue": false,
+    "correction": "Higher tolerable misstatement allows a SMALLER sample.",
+    "reference": "PSA 530 Appendix 3",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "lt-aud-019",
+    "subjectCode": "AUD",
+    "statement": "Analytical procedures are required near the end of the audit for the overall conclusion.",
+    "isTrue": true,
+    "correction": "PSA 520 requires them in forming an overall conclusion.",
+    "reference": "PSA 520.6",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "lt-aud-020",
+    "subjectCode": "AUD",
+    "statement": "Analytical procedures may never be used as substantive procedures.",
+    "isTrue": false,
+    "correction": "Substantive analytical procedures are allowed and often used.",
+    "reference": "PSA 520.5",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "lt-aud-021",
+    "subjectCode": "AUD",
+    "statement": "Written representations do not replace other audit evidence the auditor needs.",
+    "isTrue": true,
+    "correction": "They support but do not substitute for other evidence.",
+    "reference": "PSA 580.4",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "lt-aud-022",
+    "subjectCode": "AUD",
+    "statement": "Facts discovered after the auditor's report date can never require auditor action.",
+    "isTrue": false,
+    "correction": "If such facts would have changed the report, the auditor must respond.",
+    "reference": "PSA 560.10-17",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "lt-aud-023",
+    "subjectCode": "AUD",
+    "statement": "Segregation of duties separates authorization, recording and custody of assets.",
+    "isTrue": true,
+    "correction": "No one person should control all three.",
+    "reference": "Internal control",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "lt-aud-024",
+    "subjectCode": "AUD",
+    "statement": "General IT controls apply only to a single application such as payroll.",
+    "isTrue": false,
+    "correction": "Information processing (application) controls are specific; general IT controls cover the whole IT environment.",
+    "reference": "PSA 315 (Revised 2019)",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "lt-aud-025",
+    "subjectCode": "AUD",
+    "statement": "Check digits are an example of an information processing (application) control over input.",
+    "isTrue": true,
+    "correction": "They validate codes such as account numbers on entry.",
+    "reference": "IT controls",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "lt-aud-026",
+    "subjectCode": "AUD",
+    "statement": "Under PSA 700 (Revised), only reports on publicly traded entities put the Opinion section first.",
+    "isTrue": false,
+    "correction": "PSA 700 requires the Opinion section first in all auditor's reports.",
+    "reference": "PSA 700 (Revised), para. 23",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "lt-aud-027",
+    "subjectCode": "AUD",
+    "statement": "Fraud risk factors include incentive or pressure, opportunity and rationalization.",
+    "isTrue": true,
+    "correction": "These are the three conditions often present when fraud occurs.",
+    "reference": "PSA 240 A1",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "lt-aud-028",
+    "subjectCode": "AUD",
+    "statement": "An auditor must detect every fraud, however small.",
+    "isTrue": false,
+    "correction": "The auditor aims to detect material misstatement due to fraud, with reasonable assurance.",
+    "reference": "PSA 240.5",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "lt-aud-029",
+    "subjectCode": "AUD",
+    "statement": "Audit documentation should let an experienced auditor with no link to the audit understand the work.",
+    "isTrue": true,
+    "correction": "This is the PSA 230 standard for documentation.",
+    "reference": "PSA 230.8",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "lt-aud-030",
+    "subjectCode": "AUD",
+    "statement": "Analyzing repairs and maintenance expense mainly detects overstated PPE.",
+    "isTrue": false,
+    "correction": "It mainly detects capital expenditures wrongly expensed, i.e. understated PPE.",
+    "reference": "Audit of PPE",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  }
+]

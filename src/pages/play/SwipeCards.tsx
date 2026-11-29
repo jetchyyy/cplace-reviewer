@@ -15,7 +15,7 @@ import { dueCardIds, loadSrs, reviewCard, saveSrs, type SrsState } from '../../g
 import { dateKey } from '../../game/random';
 import { recordStudyActivity } from '../../lib/activity';
 import type { Mission } from '../../game/missions';
-import glossaryRaw from '../../data/glossary.json';
+import glossaryRaw from '../../data/glossary';
 import flashcardsRaw from '../../data/flashcards';
 import type { Flashcard, GlossaryEntry } from '../../types';
 

@@ -14,7 +14,7 @@ import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { seededRandom, shuffleWith } from '../../game/random';
 import { recordStudyActivity } from '../../lib/activity';
-import glossaryRaw from '../../data/glossary.json';
+import glossaryRaw from '../../data/glossary';
 import type { GlossaryEntry } from '../../types';
 
 const GLOSSARY = glossaryRaw as GlossaryEntry[];

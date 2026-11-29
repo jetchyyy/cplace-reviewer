@@ -1,0 +1,272 @@
+[
+  {
+    "id": "gl-mas-001",
+    "subjectCode": "MAS",
+    "answer": "VARIABLE",
+    "clue": "Cost whose total moves in proportion to activity",
+    "meaning": "Cost whose total changes in proportion to the level of activity",
+    "reference": "Cost behavior",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "gl-mas-002",
+    "subjectCode": "MAS",
+    "answer": "FIXED",
+    "clue": "Cost whose total stays the same within the relevant range",
+    "meaning": "Cost whose total stays constant within the relevant range",
+    "reference": "Cost behavior",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "gl-mas-003",
+    "subjectCode": "MAS",
+    "answer": "BREAKEVEN",
+    "clue": "Sales level where total revenue equals total cost",
+    "meaning": "Sales level at which total revenue equals total cost; profit is zero",
+    "reference": "CVP analysis",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "gl-mas-004",
+    "subjectCode": "MAS",
+    "answer": "MARGIN",
+    "clue": "Contribution ___: sales minus variable costs",
+    "meaning": "Sales less variable costs; available to cover fixed costs and profit",
+    "reference": "CVP analysis",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "gl-mas-005",
+    "subjectCode": "MAS",
+    "answer": "LEVERAGE",
+    "clue": "Degree of operating ___: contribution margin over operating income",
+    "meaning": "Use of fixed costs that magnifies the effect of sales changes on income",
+    "reference": "CVP analysis",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "gl-mas-006",
+    "subjectCode": "MAS",
+    "answer": "RELEVANT",
+    "clue": "Future costs that differ between alternatives",
+    "meaning": "Future costs or revenues that differ among alternatives",
+    "reference": "Relevant costing",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "gl-mas-007",
+    "subjectCode": "MAS",
+    "answer": "SUNK",
+    "clue": "Past cost that no decision can change",
+    "meaning": "A past cost that cannot be changed and is irrelevant to decisions",
+    "reference": "Relevant costing",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "gl-mas-008",
+    "subjectCode": "MAS",
+    "answer": "AVOIDABLE",
+    "clue": "Cost eliminated if a segment or activity is dropped",
+    "meaning": "Cost that is eliminated by choosing one alternative over another",
+    "reference": "Relevant costing",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "gl-mas-009",
+    "subjectCode": "MAS",
+    "answer": "BUDGET",
+    "clue": "Quantitative expression of management's plans",
+    "meaning": "A quantitative plan of action for a future period",
+    "reference": "Budgeting",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "gl-mas-010",
+    "subjectCode": "MAS",
+    "answer": "FLEXIBLE",
+    "clue": "Budget adjusted to the actual level of activity",
+    "meaning": "Budget prepared for the actual level of activity achieved",
+    "reference": "Budgeting",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "gl-mas-011",
+    "subjectCode": "MAS",
+    "answer": "MASTER",
+    "clue": "Comprehensive set of operating and financial budgets: ___ budget",
+    "meaning": "Comprehensive budget combining all operating and financial budgets",
+    "reference": "Budgeting",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "gl-mas-012",
+    "subjectCode": "MAS",
+    "answer": "VARIANCE",
+    "clue": "Difference between actual and budgeted or standard results",
+    "meaning": "Difference between actual and budgeted or standard amounts",
+    "reference": "Standard costing",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "gl-mas-013",
+    "subjectCode": "MAS",
+    "answer": "PAYBACK",
+    "clue": "Years needed to recover an investment from cash inflows",
+    "meaning": "Time needed to recover the initial investment from net cash inflows",
+    "reference": "Capital budgeting",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "gl-mas-014",
+    "subjectCode": "MAS",
+    "answer": "NPV",
+    "clue": "Present value of inflows less the investment (abbr.)",
+    "meaning": "Net present value: PV of cash inflows less PV of cash outflows",
+    "reference": "Capital budgeting",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "gl-mas-015",
+    "subjectCode": "MAS",
+    "answer": "IRR",
+    "clue": "Discount rate that makes NPV zero (abbr.)",
+    "meaning": "Internal rate of return: the rate at which NPV equals zero",
+    "reference": "Capital budgeting",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "gl-mas-016",
+    "subjectCode": "MAS",
+    "answer": "ROI",
+    "clue": "Operating income over average operating assets (abbr.)",
+    "meaning": "Return on investment: operating income / average operating assets",
+    "reference": "Performance measurement",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "gl-mas-017",
+    "subjectCode": "MAS",
+    "answer": "RESIDUAL",
+    "clue": "Income above a minimum required return: ___ income",
+    "meaning": "Operating income less the minimum required return on operating assets",
+    "reference": "Performance measurement",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "gl-mas-018",
+    "subjectCode": "MAS",
+    "answer": "TRANSFER",
+    "clue": "Price charged between divisions of one company: ___ price",
+    "meaning": "Describes the price charged for goods or services between divisions",
+    "reference": "Transfer pricing",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "gl-mas-019",
+    "subjectCode": "MAS",
+    "answer": "PROFIT",
+    "clue": "Center accountable for both revenues and costs: ___ center",
+    "meaning": "Center whose manager is responsible for both revenues and costs",
+    "reference": "Responsibility accounting",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "gl-mas-020",
+    "subjectCode": "MAS",
+    "answer": "SCORECARD",
+    "clue": "Balanced ___: four perspectives of performance",
+    "meaning": "Balanced tool with financial, customer, internal process, learning and growth views",
+    "reference": "Strategic management",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "gl-mas-021",
+    "subjectCode": "MAS",
+    "answer": "KAIZEN",
+    "clue": "Continuous improvement in small steps",
+    "meaning": "Continuous, incremental improvement of processes",
+    "reference": "Strategic management",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "gl-mas-022",
+    "subjectCode": "MAS",
+    "answer": "JIT",
+    "clue": "Producing only as needed to keep inventory low (abbr.)",
+    "meaning": "Just-in-time: producing or buying only when needed to minimize inventory",
+    "reference": "Strategic management",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "gl-mas-023",
+    "subjectCode": "MAS",
+    "answer": "BENCHMARK",
+    "clue": "To compare performance against the best practices of others",
+    "meaning": "To compare processes and results against leading organizations' best practices",
+    "reference": "Strategic management",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "gl-mas-024",
+    "subjectCode": "MAS",
+    "answer": "LIQUIDITY",
+    "clue": "Ability to meet short-term obligations",
+    "meaning": "Ability to meet short-term obligations as they fall due",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "gl-mas-025",
+    "subjectCode": "MAS",
+    "answer": "SOLVENCY",
+    "clue": "Ability to meet long-term obligations",
+    "meaning": "Ability to meet long-term obligations",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "gl-mas-026",
+    "subjectCode": "MAS",
+    "answer": "QUICK",
+    "clue": "Acid-test ratio: ___ assets over current liabilities",
+    "meaning": "Acid-test ratio: cash, marketable securities and receivables over current liabilities",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "gl-mas-027",
+    "subjectCode": "MAS",
+    "answer": "EOQ",
+    "clue": "Order size that minimizes ordering and carrying costs (abbr.)",
+    "meaning": "Economic order quantity: minimizes total ordering and carrying costs",
+    "reference": "Inventory management",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "gl-mas-028",
+    "subjectCode": "MAS",
+    "answer": "THROUGHPUT",
+    "clue": "Theory of constraints: sales minus direct materials",
+    "meaning": "In theory of constraints, sales revenue less direct materials cost",
+    "reference": "Theory of constraints",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "gl-mas-029",
+    "subjectCode": "MAS",
+    "answer": "ABSORPTION",
+    "clue": "Costing that treats fixed overhead as a product cost",
+    "meaning": "Costing that includes fixed manufacturing overhead in product cost",
+    "reference": "Product costing",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "gl-mas-030",
+    "subjectCode": "MAS",
+    "answer": "WACC",
+    "clue": "Overall required return from weighted costs of debt and equity (abbr.)",
+    "meaning": "Weighted average cost of capital: blended cost of all long-term financing",
+    "reference": "Cost of capital",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  }
+]

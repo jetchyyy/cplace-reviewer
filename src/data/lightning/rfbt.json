@@ -1,0 +1,272 @@
+[
+  {
+    "id": "lt-rfbt-001",
+    "subjectCode": "RFBT",
+    "statement": "Law, contracts, quasi-contracts, delicts and quasi-delicts are the sources of obligations.",
+    "isTrue": true,
+    "correction": "These are the five sources under Art. 1157.",
+    "reference": "Civil Code Art. 1157",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
+  },
+  {
+    "id": "lt-rfbt-002",
+    "subjectCode": "RFBT",
+    "statement": "When there are several debtors, the obligation is presumed solidary.",
+    "isTrue": false,
+    "correction": "It is presumed joint; solidarity must be expressly stated or required by law.",
+    "reference": "Civil Code Art. 1207",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
+  },
+  {
+    "id": "lt-rfbt-003",
+    "subjectCode": "RFBT",
+    "statement": "A creditor may demand the entire amount from any one solidary debtor.",
+    "isTrue": true,
+    "correction": "Each solidary debtor is liable for the whole obligation.",
+    "reference": "Civil Code Art. 1216",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
+  },
+  {
+    "id": "lt-rfbt-004",
+    "subjectCode": "RFBT",
+    "statement": "Novation is presumed whenever the terms of an obligation change.",
+    "isTrue": false,
+    "correction": "Novation is never presumed; it must be express or the old and new obligations incompatible.",
+    "reference": "Civil Code Art. 1292",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
+  },
+  {
+    "id": "lt-rfbt-005",
+    "subjectCode": "RFBT",
+    "statement": "Consent obtained through fraud makes a contract voidable.",
+    "isTrue": true,
+    "correction": "Vitiated consent makes the contract voidable.",
+    "reference": "Civil Code Arts. 1330, 1390",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
+  },
+  {
+    "id": "lt-rfbt-006",
+    "subjectCode": "RFBT",
+    "statement": "A void contract can be ratified by the parties.",
+    "isTrue": false,
+    "correction": "Void contracts cannot be ratified.",
+    "reference": "Civil Code Art. 1409",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
+  },
+  {
+    "id": "lt-rfbt-007",
+    "subjectCode": "RFBT",
+    "statement": "An action to declare a void contract inexistent does not prescribe.",
+    "isTrue": true,
+    "correction": "It is imprescriptible.",
+    "reference": "Civil Code Art. 1410",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
+  },
+  {
+    "id": "lt-rfbt-008",
+    "subjectCode": "RFBT",
+    "statement": "An oral sale of land worth P2,000,000 is void.",
+    "isTrue": false,
+    "correction": "It is unenforceable under the Statute of Frauds, not void.",
+    "reference": "Civil Code Art. 1403(2)",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
+  },
+  {
+    "id": "lt-rfbt-009",
+    "subjectCode": "RFBT",
+    "statement": "In a sale, ownership passes to the buyer upon delivery.",
+    "isTrue": true,
+    "correction": "Ownership is transferred by actual or constructive delivery.",
+    "reference": "Civil Code Art. 1477",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
+  },
+  {
+    "id": "lt-rfbt-010",
+    "subjectCode": "RFBT",
+    "statement": "Earnest money is separate from the price.",
+    "isTrue": false,
+    "correction": "Earnest money is part of the price and proof of perfection.",
+    "reference": "Civil Code Art. 1482",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
+  },
+  {
+    "id": "lt-rfbt-011",
+    "subjectCode": "RFBT",
+    "statement": "Pactum commissorium is void.",
+    "isTrue": true,
+    "correction": "Under Art. 2088 (applicable to real estate mortgages), the creditor cannot automatically appropriate the mortgaged property upon default (movable collateral is now governed by RA 11057 / PPSA).",
+    "reference": "Civil Code Art. 2088; RA 11057 Secs. 54, 66",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
+  },
+  {
+    "id": "lt-rfbt-012",
+    "subjectCode": "RFBT",
+    "statement": "Under the Personal Property Security Act (PPSA), a security interest over movable property can only be perfected by delivering possession to the creditor.",
+    "isTrue": false,
+    "correction": "Under the PPSA, a security interest may be perfected by notice registration (grantor keeps possession), possession or control.",
+    "reference": "RA 11057 (PPSA) Sec. 12",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
+  },
+  {
+    "id": "lt-rfbt-013",
+    "subjectCode": "RFBT",
+    "statement": "A guarantor generally has the benefit of excussion.",
+    "isTrue": true,
+    "correction": "The creditor must first exhaust the debtor's property.",
+    "reference": "Civil Code Art. 2058",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
+  },
+  {
+    "id": "lt-rfbt-014",
+    "subjectCode": "RFBT",
+    "statement": "A surety may require the creditor to exhaust the debtor's property first.",
+    "isTrue": false,
+    "correction": "A surety is solidarily bound and has no benefit of excussion.",
+    "reference": "Civil Code Arts. 2047, 2059",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
+  },
+  {
+    "id": "lt-rfbt-015",
+    "subjectCode": "RFBT",
+    "statement": "Commodatum is essentially gratuitous.",
+    "isTrue": true,
+    "correction": "If compensation is involved, it is a lease, not commodatum.",
+    "reference": "Civil Code Art. 1933",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
+  },
+  {
+    "id": "lt-rfbt-016",
+    "subjectCode": "RFBT",
+    "statement": "As among partners, an industrial partner shares in partnership losses.",
+    "isTrue": false,
+    "correction": "An industrial partner is not liable for losses as among partners.",
+    "reference": "Civil Code Art. 1797",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)"
+  },
+  {
+    "id": "lt-rfbt-017",
+    "subjectCode": "RFBT",
+    "statement": "A limited partner who takes part in controlling the business becomes liable as a general partner.",
+    "isTrue": true,
+    "correction": "Participating in control removes limited liability.",
+    "reference": "Civil Code Art. 1848",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)"
+  },
+  {
+    "id": "lt-rfbt-018",
+    "subjectCode": "RFBT",
+    "statement": "A corporation must have at least five incorporators under the Revised Corporation Code.",
+    "isTrue": false,
+    "correction": "It may have one to fifteen incorporators.",
+    "reference": "RA 11232 Sec. 10",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
+  },
+  {
+    "id": "lt-rfbt-019",
+    "subjectCode": "RFBT",
+    "statement": "Corporations have perpetual existence unless their articles provide otherwise.",
+    "isTrue": true,
+    "correction": "The Revised Corporation Code made existence perpetual by default.",
+    "reference": "RA 11232 Sec. 11",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
+  },
+  {
+    "id": "lt-rfbt-020",
+    "subjectCode": "RFBT",
+    "statement": "Banks and insurance companies may be organized as One Person Corporations.",
+    "isTrue": false,
+    "correction": "They cannot incorporate as OPCs.",
+    "reference": "RA 11232 Sec. 116",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
+  },
+  {
+    "id": "lt-rfbt-021",
+    "subjectCode": "RFBT",
+    "statement": "A dissenting stockholder may exercise the appraisal right in a merger.",
+    "isTrue": true,
+    "correction": "Merger or consolidation is one of the instances for appraisal.",
+    "reference": "RA 11232 Sec. 80",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
+  },
+  {
+    "id": "lt-rfbt-022",
+    "subjectCode": "RFBT",
+    "statement": "A primary cooperative may be registered with fewer than 15 members.",
+    "isTrue": false,
+    "correction": "At least 15 natural persons are needed.",
+    "reference": "RA 9520 Art. 10",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)"
+  },
+  {
+    "id": "lt-rfbt-023",
+    "subjectCode": "RFBT",
+    "statement": "Under BP 22, knowledge of insufficient funds is presumed if the drawer does not pay within five banking days after notice of dishonor.",
+    "isTrue": true,
+    "correction": "This is the prima facie presumption of knowledge.",
+    "reference": "BP 22 Sec. 2",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "lt-rfbt-024",
+    "subjectCode": "RFBT",
+    "statement": "Under AMLA, a covered transaction is any cash transaction over P100,000.",
+    "isTrue": false,
+    "correction": "Generally it is a cash transaction over P500,000 within one banking day.",
+    "reference": "RA 9160 as amended",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "lt-rfbt-025",
+    "subjectCode": "RFBT",
+    "statement": "A patent for an invention lasts 20 years from the filing date.",
+    "isTrue": true,
+    "correction": "The patent term runs from the filing date of the application.",
+    "reference": "RA 8293 Sec. 54",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "lt-rfbt-026",
+    "subjectCode": "RFBT",
+    "statement": "Copyright protection requires registration with the IPO.",
+    "isTrue": false,
+    "correction": "Works are protected from the moment of creation.",
+    "reference": "RA 8293 Sec. 172.2",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "lt-rfbt-027",
+    "subjectCode": "RFBT",
+    "statement": "Health records are sensitive personal information under the Data Privacy Act.",
+    "isTrue": true,
+    "correction": "Health information is listed as sensitive personal information.",
+    "reference": "RA 10173 Sec. 3(l)",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "lt-rfbt-028",
+    "subjectCode": "RFBT",
+    "statement": "PDIC insures deposits up to P500,000 per depositor per bank in 2026.",
+    "isTrue": false,
+    "correction": "Coverage is P1,000,000 since March 15, 2025.",
+    "reference": "RA 3591 as amended by RA 11840",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "lt-rfbt-029",
+    "subjectCode": "RFBT",
+    "statement": "Under the Maceda Law, a residential real estate buyer who paid at least two years of installments gets at least 50% of total payments back on cancellation.",
+    "isTrue": true,
+    "correction": "The Maceda Law grants a cash surrender value of at least 50%.",
+    "reference": "RA 6552 Sec. 3(b)",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
+  },
+  {
+    "id": "lt-rfbt-030",
+    "subjectCode": "RFBT",
+    "statement": "An oral agreement that cannot be performed within one year is enforceable.",
+    "isTrue": false,
+    "correction": "It must be in writing to be enforceable.",
+    "reference": "Civil Code Art. 1403(2)(a)",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
+  }
+]

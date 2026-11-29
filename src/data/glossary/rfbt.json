@@ -1,0 +1,272 @@
+[
+  {
+    "id": "gl-rfbt-001",
+    "subjectCode": "RFBT",
+    "answer": "OBLIGATION",
+    "clue": "Juridical necessity to give, to do or not to do",
+    "meaning": "A juridical necessity to give, to do or not to do",
+    "reference": "Civil Code Art. 1156",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
+  },
+  {
+    "id": "gl-rfbt-002",
+    "subjectCode": "RFBT",
+    "answer": "SOLIDARY",
+    "clue": "Each debtor may be made to pay the whole debt",
+    "meaning": "Obligation where each debtor is liable for the entire prestation",
+    "reference": "Civil Code Art. 1207",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
+  },
+  {
+    "id": "gl-rfbt-003",
+    "subjectCode": "RFBT",
+    "answer": "JOINT",
+    "clue": "Presumed multiple-party obligation; each pays only a share",
+    "meaning": "Obligation where each debtor answers only for a proportionate share",
+    "reference": "Civil Code Arts. 1207-1208",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
+  },
+  {
+    "id": "gl-rfbt-004",
+    "subjectCode": "RFBT",
+    "answer": "NOVATION",
+    "clue": "Ending an obligation by substituting a new one",
+    "meaning": "Extinguishing an obligation by changing its object, parties or terms",
+    "reference": "Civil Code Art. 1291",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
+  },
+  {
+    "id": "gl-rfbt-005",
+    "subjectCode": "RFBT",
+    "answer": "CONFUSION",
+    "clue": "Extinguishment when creditor and debtor become the same person",
+    "meaning": "Merger of creditor and debtor in one person, extinguishing the obligation",
+    "reference": "Civil Code Art. 1275",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
+  },
+  {
+    "id": "gl-rfbt-006",
+    "subjectCode": "RFBT",
+    "answer": "CONSENT",
+    "clue": "Meeting of offer and acceptance on thing and cause",
+    "meaning": "Meeting of the offer and acceptance on the thing and cause of a contract",
+    "reference": "Civil Code Art. 1319",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
+  },
+  {
+    "id": "gl-rfbt-007",
+    "subjectCode": "RFBT",
+    "answer": "VOIDABLE",
+    "clue": "Valid until annulled, e.g. consent through fraud",
+    "meaning": "Contract valid until annulled, e.g. where consent was vitiated",
+    "reference": "Civil Code Art. 1390",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
+  },
+  {
+    "id": "gl-rfbt-008",
+    "subjectCode": "RFBT",
+    "answer": "VOID",
+    "clue": "Inexistent from the start; cannot be ratified",
+    "meaning": "Contract inexistent from the start; cannot be ratified; action does not prescribe",
+    "reference": "Civil Code Arts. 1409-1410",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
+  },
+  {
+    "id": "gl-rfbt-009",
+    "subjectCode": "RFBT",
+    "answer": "EARNEST",
+    "clue": "___ money: given as part of the price and proof of a perfected sale",
+    "meaning": "Money given as part of the price and proof of perfection of a sale",
+    "reference": "Civil Code Art. 1482",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
+  },
+  {
+    "id": "gl-rfbt-010",
+    "subjectCode": "RFBT",
+    "answer": "EVICTION",
+    "clue": "Losing the thing bought by final judgment due to a prior right",
+    "meaning": "Buyer's loss of the thing by final judgment based on a right prior to the sale",
+    "reference": "Civil Code Art. 1548",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
+  },
+  {
+    "id": "gl-rfbt-011",
+    "subjectCode": "RFBT",
+    "answer": "REDEMPTION",
+    "clue": "Seller's reserved right to buy back the thing sold",
+    "meaning": "Right to repurchase; conventional when the seller reserves it",
+    "reference": "Civil Code Art. 1601",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
+  },
+  {
+    "id": "gl-rfbt-012",
+    "subjectCode": "RFBT",
+    "answer": "PLEDGE",
+    "clue": "Repealed Civil Code security over movables delivered to the creditor (now PPSA)",
+    "meaning": "Repealed Civil Code security over movables (replaced by RA 11057 / PPSA)",
+    "reference": "RA 11057 Secs. 12, 66 (repealing Civil Code Arts. 2085-2123 as to movables)",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
+  },
+  {
+    "id": "gl-rfbt-013",
+    "subjectCode": "RFBT",
+    "answer": "MORTGAGE",
+    "clue": "Security over real property; debtor keeps possession",
+    "meaning": "Security over immovables or real rights; the debtor keeps possession",
+    "reference": "Civil Code Art. 2124",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
+  },
+  {
+    "id": "gl-rfbt-014",
+    "subjectCode": "RFBT",
+    "answer": "GUARANTY",
+    "clue": "Binding oneself to pay if the debtor does not",
+    "meaning": "Contract where a guarantor pays if the principal debtor fails to",
+    "reference": "Civil Code Art. 2047",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
+  },
+  {
+    "id": "gl-rfbt-015",
+    "subjectCode": "RFBT",
+    "answer": "EXCUSSION",
+    "clue": "Guarantor's right to have the debtor's property exhausted first",
+    "meaning": "Guarantor's right to require the debtor's property be exhausted first",
+    "reference": "Civil Code Art. 2058",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
+  },
+  {
+    "id": "gl-rfbt-016",
+    "subjectCode": "RFBT",
+    "answer": "COMMODATUM",
+    "clue": "Gratuitous loan of a thing to be used and returned",
+    "meaning": "Gratuitous loan of a non-consumable thing; ownership stays with the lender",
+    "reference": "Civil Code Art. 1933",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
+  },
+  {
+    "id": "gl-rfbt-017",
+    "subjectCode": "RFBT",
+    "answer": "INDUSTRIAL",
+    "clue": "Partner who contributes only services",
+    "meaning": "Partner who contributes industry or services only",
+    "reference": "Civil Code Art. 1789",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)"
+  },
+  {
+    "id": "gl-rfbt-018",
+    "subjectCode": "RFBT",
+    "answer": "LIMITED",
+    "clue": "Partner liable only up to his capital contribution",
+    "meaning": "Partner whose liability is capped at his capital contribution",
+    "reference": "Civil Code Art. 1843",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)"
+  },
+  {
+    "id": "gl-rfbt-019",
+    "subjectCode": "RFBT",
+    "answer": "PERFECTION",
+    "clue": "PPSA step that makes a security interest effective against third parties",
+    "meaning": "Making a security interest effective against third parties, e.g. by registration",
+    "reference": "RA 11057 Sec. 12",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
+  },
+  {
+    "id": "gl-rfbt-020",
+    "subjectCode": "RFBT",
+    "answer": "QUORUM",
+    "clue": "Majority of the board needed to transact business",
+    "meaning": "Minimum number of directors or members needed to transact business",
+    "reference": "RA 11232 Secs. 51-52",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
+  },
+  {
+    "id": "gl-rfbt-021",
+    "subjectCode": "RFBT",
+    "answer": "BYLAWS",
+    "clue": "Rules for a corporation's internal government",
+    "meaning": "Rules adopted for the internal government and management of a corporation",
+    "reference": "RA 11232 Secs. 45-47",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
+  },
+  {
+    "id": "gl-rfbt-022",
+    "subjectCode": "RFBT",
+    "answer": "PROXY",
+    "clue": "Written authority to vote another stockholder's shares",
+    "meaning": "Written authorization for another person to vote a stockholder's shares",
+    "reference": "RA 11232 Sec. 57",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
+  },
+  {
+    "id": "gl-rfbt-023",
+    "subjectCode": "RFBT",
+    "answer": "APPRAISAL",
+    "clue": "Dissenting stockholder's right to be paid the fair value of shares",
+    "meaning": "Dissenter's right to demand payment of the fair value of shares",
+    "reference": "RA 11232 Sec. 80",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
+  },
+  {
+    "id": "gl-rfbt-024",
+    "subjectCode": "RFBT",
+    "answer": "OPC",
+    "clue": "Corporation with a single stockholder (abbr.)",
+    "meaning": "One Person Corporation: a corporation with a single stockholder",
+    "reference": "RA 11232 Sec. 116",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
+  },
+  {
+    "id": "gl-rfbt-025",
+    "subjectCode": "RFBT",
+    "answer": "SURPLUS",
+    "clue": "Cooperative excess savings allocated under Art. 86: net ___",
+    "meaning": "Cooperative excess of members' payments over costs (not profit), Art. 86",
+    "reference": "RA 9520 Arts. 85-86",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)"
+  },
+  {
+    "id": "gl-rfbt-026",
+    "subjectCode": "RFBT",
+    "answer": "DRAWER",
+    "clue": "Issuer of a check, liable under BP 22 if dishonored",
+    "meaning": "Person who issues a check; liable under BP 22 if dishonored for lack of funds",
+    "reference": "BP 22 Sec. 1",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "gl-rfbt-027",
+    "subjectCode": "RFBT",
+    "answer": "COVERED",
+    "clue": "Cash transaction over P500,000 in one banking day: ___ transaction",
+    "meaning": "Generally cash/monetary instrument over P500k/day under AMLA (P5M/P7.5M)",
+    "reference": "RA 9160 Sec. 3(b) as amended by RA 10927, RA 11521",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "gl-rfbt-028",
+    "subjectCode": "RFBT",
+    "answer": "PATENT",
+    "clue": "Right over an invention, 20 years from filing",
+    "meaning": "Exclusive right over an invention for 20 years from the filing date",
+    "reference": "RA 8293 Sec. 54",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "gl-rfbt-029",
+    "subjectCode": "RFBT",
+    "answer": "COPYRIGHT",
+    "clue": "Protection of original literary and artistic works",
+    "meaning": "Protection of original works, generally for the author's life plus 50 years",
+    "reference": "RA 8293 Secs. 172, 213",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "gl-rfbt-030",
+    "subjectCode": "RFBT",
+    "answer": "CONTROLLER",
+    "clue": "Under the DPA, the one who decides how personal data is processed",
+    "meaning": "Person or body that decides the collection and processing of personal data",
+    "reference": "RA 10173 Sec. 3(h)",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  }
+]

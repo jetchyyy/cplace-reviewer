@@ -1,0 +1,272 @@
+[
+  {
+    "id": "gl-far-001",
+    "subjectCode": "FAR",
+    "answer": "ASSET",
+    "clue": "Present economic resource controlled because of past events",
+    "meaning": "A present economic resource controlled by the entity as a result of past events",
+    "reference": "Conceptual Framework 4.3",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "gl-far-002",
+    "subjectCode": "FAR",
+    "answer": "LIABILITY",
+    "clue": "Present obligation to transfer an economic resource",
+    "meaning": "A present obligation to transfer an economic resource as a result of past events",
+    "reference": "Conceptual Framework 4.26",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "gl-far-003",
+    "subjectCode": "FAR",
+    "answer": "EQUITY",
+    "clue": "Residual interest after deducting all liabilities",
+    "meaning": "The residual interest in the assets after deducting all liabilities",
+    "reference": "Conceptual Framework 4.63",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "gl-far-004",
+    "subjectCode": "FAR",
+    "answer": "INCOME",
+    "clue": "Equity increases other than contributions from owners",
+    "meaning": "Asset increases or liability decreases that raise equity, excluding owner contributions",
+    "reference": "Conceptual Framework 4.68",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "gl-far-005",
+    "subjectCode": "FAR",
+    "answer": "EXPENSES",
+    "clue": "Equity decreases other than distributions to owners",
+    "meaning": "Asset decreases or liability increases that reduce equity, excluding owner distributions",
+    "reference": "Conceptual Framework 4.69",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "gl-far-006",
+    "subjectCode": "FAR",
+    "answer": "RELEVANCE",
+    "clue": "Fundamental quality: able to make a difference in decisions",
+    "meaning": "Information capable of making a difference in decisions; predictive or confirmatory",
+    "reference": "Conceptual Framework 2.6",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "gl-far-007",
+    "subjectCode": "FAR",
+    "answer": "MATERIAL",
+    "clue": "Omission could reasonably influence users' decisions",
+    "meaning": "Information whose omission or misstatement could reasonably influence decisions",
+    "reference": "PAS 1.7; Conceptual Framework 2.11",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "gl-far-008",
+    "subjectCode": "FAR",
+    "answer": "NEUTRAL",
+    "clue": "Faithful representation: without bias in selection or presentation",
+    "meaning": "Without bias in the selection or presentation of financial information",
+    "reference": "Conceptual Framework 2.15",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "gl-far-009",
+    "subjectCode": "FAR",
+    "answer": "ACCRUAL",
+    "clue": "Basis recording effects when they occur, not when cash moves",
+    "meaning": "Basis that records transactions when they occur, not when cash is received or paid",
+    "reference": "PAS 1.27",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "gl-far-010",
+    "subjectCode": "FAR",
+    "answer": "INVENTORY",
+    "clue": "Assets held for sale in the ordinary course of business",
+    "meaning": "Assets held for sale, in production for sale, or as materials for production",
+    "reference": "PAS 2.6",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "gl-far-011",
+    "subjectCode": "FAR",
+    "answer": "NRV",
+    "clue": "Selling price less costs to complete and costs to sell (abbr.)",
+    "meaning": "Net realizable value: estimated selling price less costs to complete and sell",
+    "reference": "PAS 2.6",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "gl-far-012",
+    "subjectCode": "FAR",
+    "answer": "FIFO",
+    "clue": "Cost formula: goods bought earliest are sold first (abbr.)",
+    "meaning": "First-in, first-out: items purchased first are assumed sold first",
+    "reference": "PAS 2.25",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "gl-far-013",
+    "subjectCode": "FAR",
+    "answer": "DEPLETION",
+    "clue": "Allocation of the cost of a wasting natural resource",
+    "meaning": "Systematic allocation of the cost of natural resources as they are extracted",
+    "reference": "PFRS 6 (exploration & evaluation); PAS 8.10-12 (PAS 16.3(d) excludes minerals)",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "gl-far-014",
+    "subjectCode": "FAR",
+    "answer": "GOODWILL",
+    "clue": "Unidentified future benefits recognized in a business combination",
+    "meaning": "Future benefits from assets in a business combination not separately identified",
+    "reference": "PFRS 3 Appendix A",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "gl-far-015",
+    "subjectCode": "FAR",
+    "answer": "IMPAIRMENT",
+    "clue": "Loss when carrying amount exceeds recoverable amount",
+    "meaning": "Loss when an asset's carrying amount exceeds its recoverable amount",
+    "reference": "PAS 36.6, 8",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "gl-far-016",
+    "subjectCode": "FAR",
+    "answer": "AMORTIZE",
+    "clue": "Allocate an intangible asset's cost over its useful life",
+    "meaning": "To systematically allocate an intangible's depreciable amount over its useful life",
+    "reference": "PAS 38.97",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "gl-far-017",
+    "subjectCode": "FAR",
+    "answer": "PROVISION",
+    "clue": "Liability of uncertain timing or amount",
+    "meaning": "A liability of uncertain timing or amount",
+    "reference": "PAS 37.10",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "gl-far-018",
+    "subjectCode": "FAR",
+    "answer": "CONTINGENT",
+    "clue": "Possible obligation, disclosed not recognized: ___ liability",
+    "meaning": "Describes a possible obligation or asset that depends on uncertain future events",
+    "reference": "PAS 37.10",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "gl-far-019",
+    "subjectCode": "FAR",
+    "answer": "LESSEE",
+    "clue": "Party that obtains the right to use an underlying asset",
+    "meaning": "Party that gets the right to use an asset for a period in exchange for payment",
+    "reference": "PFRS 16 Appendix A",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "gl-far-020",
+    "subjectCode": "FAR",
+    "answer": "LESSOR",
+    "clue": "Party that provides the right to use an underlying asset",
+    "meaning": "Party that gives the right to use an asset for a period in exchange for payment",
+    "reference": "PFRS 16 Appendix A",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "gl-far-021",
+    "subjectCode": "FAR",
+    "answer": "DIVIDEND",
+    "clue": "Distribution of profits to shareholders",
+    "meaning": "Distribution of profits to equity holders in proportion to their holdings",
+    "reference": "PFRS 9 Appendix A",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "gl-far-022",
+    "subjectCode": "FAR",
+    "answer": "TREASURY",
+    "clue": "Own shares reacquired and held: ___ shares",
+    "meaning": "Describes an entity's own shares reacquired and held, deducted from equity",
+    "reference": "PAS 32.33",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "gl-far-023",
+    "subjectCode": "FAR",
+    "answer": "DILUTION",
+    "clue": "Reduction in EPS from assumed conversion of potential shares",
+    "meaning": "Reduction in EPS from assuming conversion or exercise of potential ordinary shares",
+    "reference": "PAS 33.5",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "gl-far-024",
+    "subjectCode": "FAR",
+    "answer": "DEFERRED",
+    "clue": "Tax arising from temporary differences: ___ tax",
+    "meaning": "Describes taxes payable or recoverable in future periods from temporary differences",
+    "reference": "PAS 12.5",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "gl-far-025",
+    "subjectCode": "FAR",
+    "answer": "REVENUE",
+    "clue": "Income arising in the course of ordinary activities",
+    "meaning": "Income arising in the course of an entity's ordinary activities",
+    "reference": "PFRS 15 Appendix A",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "gl-far-026",
+    "subjectCode": "FAR",
+    "answer": "CONTRACT",
+    "clue": "Agreement creating enforceable rights and obligations",
+    "meaning": "Agreement between two or more parties that creates enforceable rights and obligations",
+    "reference": "PFRS 15.10",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "gl-far-027",
+    "subjectCode": "FAR",
+    "answer": "EFFECTIVE",
+    "clue": "___ interest method: uses the rate discounting cash flows to carrying amount",
+    "meaning": "Interest method using the rate that exactly discounts estimated future cash flows",
+    "reference": "PFRS 9 Appendix A",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "gl-far-028",
+    "subjectCode": "FAR",
+    "answer": "FVOCI",
+    "clue": "Category with fair value changes in other comprehensive income (abbr.)",
+    "meaning": "Fair value through other comprehensive income, a PFRS 9 measurement category",
+    "reference": "PFRS 9 4.1.2A, 5.7.5",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "gl-far-029",
+    "subjectCode": "FAR",
+    "answer": "EQUIVALENT",
+    "clue": "Short-term, highly liquid investment: cash ___",
+    "meaning": "Short-term, highly liquid investment readily convertible to a known amount of cash",
+    "reference": "PAS 7.6",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "gl-far-030",
+    "subjectCode": "FAR",
+    "answer": "RECEIVABLE",
+    "clue": "Right to consideration that is unconditional",
+    "meaning": "A right to consideration that is unconditional except for the passage of time",
+    "reference": "PFRS 15.108",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  }
+]

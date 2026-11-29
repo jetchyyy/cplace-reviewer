@@ -1,0 +1,272 @@
+[
+  {
+    "id": "lt-tax-001",
+    "subjectCode": "TAX",
+    "statement": "The power of taxation is inherent in the State and exists even without a constitutional grant.",
+    "isTrue": true,
+    "correction": "Taxation is an inherent power; the Constitution only limits it.",
+    "reference": "Principles of taxation",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "lt-tax-002",
+    "subjectCode": "TAX",
+    "statement": "Tax evasion is a legal way of reducing taxes.",
+    "isTrue": false,
+    "correction": "Evasion is illegal; avoidance is the legal way.",
+    "reference": "Principles of taxation",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "lt-tax-003",
+    "subjectCode": "TAX",
+    "statement": "Tax exemptions are construed strictly against the taxpayer.",
+    "isTrue": true,
+    "correction": "Exemptions are construed strictissimi juris against the claimant.",
+    "reference": "Principles of taxation",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "lt-tax-004",
+    "subjectCode": "TAX",
+    "statement": "The regular corporate income tax rate for domestic corporations in 2026 is 30%.",
+    "isTrue": false,
+    "correction": "It is 25%, or 20% for qualifying MSME domestic corporations and RBEs under the Enhanced Deductions Regime.",
+    "reference": "NIRC Sec. 27(A) as amended by RA 11534 and RA 12066",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "lt-tax-005",
+    "subjectCode": "TAX",
+    "statement": "MCIT applies from the fourth taxable year after a corporation starts operations.",
+    "isTrue": true,
+    "correction": "MCIT starts on the fourth taxable year following commencement of business.",
+    "reference": "NIRC Sec. 27(E)",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "lt-tax-006",
+    "subjectCode": "TAX",
+    "statement": "The MCIT rate in 2026 is 1% of gross income.",
+    "isTrue": false,
+    "correction": "The temporary 1% rate ended June 30, 2023; it is 2%.",
+    "reference": "NIRC Sec. 27(E); RA 11534",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "lt-tax-007",
+    "subjectCode": "TAX",
+    "statement": "The estate tax rate under the TRAIN Law is 6% of the net estate.",
+    "isTrue": true,
+    "correction": "TRAIN set a flat 6% rate.",
+    "reference": "NIRC Sec. 84",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "lt-tax-008",
+    "subjectCode": "TAX",
+    "statement": "Donations to relatives are exempt from donor's tax.",
+    "isTrue": false,
+    "correction": "Donor's tax is imposed on the donor at 6% of annual net gifts above P250,000, regardless of whether the donee is a relative or stranger (subject to Sec. 101 exemptions).",
+    "reference": "NIRC Sec. 99",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "lt-tax-009",
+    "subjectCode": "TAX",
+    "statement": "The standard deduction for a citizen or resident decedent is P5,000,000.",
+    "isTrue": true,
+    "correction": "TRAIN raised it to P5,000,000.",
+    "reference": "NIRC Sec. 86(A)(1)",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "lt-tax-010",
+    "subjectCode": "TAX",
+    "statement": "The family home deduction has no limit.",
+    "isTrue": false,
+    "correction": "It is limited to P10,000,000.",
+    "reference": "NIRC Sec. 86(A)(7)",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "lt-tax-011",
+    "subjectCode": "TAX",
+    "statement": "The VAT rate on sales of goods and services is 12%.",
+    "isTrue": true,
+    "correction": "12% applies to sales of goods, properties and services.",
+    "reference": "NIRC Secs. 106, 108",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "lt-tax-012",
+    "subjectCode": "TAX",
+    "statement": "The VAT registration threshold is P1,919,500 of annual gross sales.",
+    "isTrue": false,
+    "correction": "It is P3,000,000.",
+    "reference": "NIRC Sec. 109(1)(CC)",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "lt-tax-013",
+    "subjectCode": "TAX",
+    "statement": "Individuals who opt for the 8% income tax are exempt from the 3% percentage tax.",
+    "isTrue": true,
+    "correction": "The 8% tax is in lieu of graduated income tax and percentage tax.",
+    "reference": "NIRC Sec. 24(A)(2)(b)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "lt-tax-014",
+    "subjectCode": "TAX",
+    "statement": "Purely compensation income earners may opt for the 8% income tax.",
+    "isTrue": false,
+    "correction": "Only self-employed individuals and professionals may opt for it.",
+    "reference": "NIRC Sec. 24(A)(2)(b)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "lt-tax-015",
+    "subjectCode": "TAX",
+    "statement": "Interest on peso bank deposits of individuals is subject to a 20% final tax.",
+    "isTrue": true,
+    "correction": "This is the general final tax rate on bank interest.",
+    "reference": "NIRC Sec. 24(B)(1)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "lt-tax-016",
+    "subjectCode": "TAX",
+    "statement": "A protest against a final assessment must be filed within 60 days from receipt.",
+    "isTrue": false,
+    "correction": "The protest must be filed within 30 days; for a request for reinvestigation, supporting documents follow within 60 days from filing.",
+    "reference": "NIRC Sec. 228",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "lt-tax-017",
+    "subjectCode": "TAX",
+    "statement": "A taxpayer may appeal the CIR's denial of a protest to the CTA within 30 days from receipt.",
+    "isTrue": true,
+    "correction": "Appeal to the CTA is within 30 days from receipt of the decision.",
+    "reference": "NIRC Sec. 228",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "lt-tax-018",
+    "subjectCode": "TAX",
+    "statement": "The ordinary period to assess taxes is five years from filing the return.",
+    "isTrue": false,
+    "correction": "It is three years from the deadline or actual filing, whichever is later.",
+    "reference": "NIRC Sec. 203",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "lt-tax-019",
+    "subjectCode": "TAX",
+    "statement": "The surcharge for late payment is generally 25%, and 50% for willful neglect or fraud.",
+    "isTrue": true,
+    "correction": "These are the general surcharge rates (lower rates apply to micro and small taxpayers).",
+    "reference": "NIRC Sec. 248; RA 11976",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "lt-tax-020",
+    "subjectCode": "TAX",
+    "statement": "De minimis benefits are subject to the 35% fringe benefit tax.",
+    "isTrue": false,
+    "correction": "De minimis benefits are exempt.",
+    "reference": "NIRC Sec. 33(C)(4); RR 2-98 as amended by RR 29-2025",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "lt-tax-021",
+    "subjectCode": "TAX",
+    "statement": "Fringe benefits of managerial employees are taxed at 35% of their grossed-up value.",
+    "isTrue": true,
+    "correction": "The employer pays the fringe benefit tax.",
+    "reference": "NIRC Sec. 33",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "lt-tax-022",
+    "subjectCode": "TAX",
+    "statement": "A general professional partnership pays income tax at 25% of its net income.",
+    "isTrue": false,
+    "correction": "A GPP is exempt; partners are taxed on their distributive shares.",
+    "reference": "NIRC Sec. 26",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "lt-tax-023",
+    "subjectCode": "TAX",
+    "statement": "Provinces may impose real property tax of up to 1% of assessed value.",
+    "isTrue": true,
+    "correction": "Cities and Metro Manila municipalities may impose up to 2%.",
+    "reference": "RA 7160 Sec. 233",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "lt-tax-024",
+    "subjectCode": "TAX",
+    "statement": "Local government units may impose income tax on individuals.",
+    "isTrue": false,
+    "correction": "LGUs cannot levy income tax except on banks and financial institutions.",
+    "reference": "RA 7160 Sec. 133(a)",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "lt-tax-025",
+    "subjectCode": "TAX",
+    "statement": "Minimum wage earners' minimum wage, holiday and overtime pay are exempt from income tax.",
+    "isTrue": true,
+    "correction": "These are exempt for statutory minimum wage earners.",
+    "reference": "NIRC Sec. 24(A)(2)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "lt-tax-026",
+    "subjectCode": "TAX",
+    "statement": "13th month pay and other benefits are fully taxable whatever the amount.",
+    "isTrue": false,
+    "correction": "They are exempt up to P90,000.",
+    "reference": "NIRC Sec. 32(B)(7)(e)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "lt-tax-027",
+    "subjectCode": "TAX",
+    "statement": "Under the EOPT Act, VAT on services is based on gross sales rather than gross receipts.",
+    "isTrue": true,
+    "correction": "RA 11976 shifted VAT on services to an accrual (gross sales) basis.",
+    "reference": "RA 11976",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "lt-tax-028",
+    "subjectCode": "TAX",
+    "statement": "The stock transaction tax on listed shares is 0.6% in 2026.",
+    "isTrue": false,
+    "correction": "CMEPA cut it to 0.1% from July 1, 2025.",
+    "reference": "NIRC Sec. 127 as amended by RA 12214",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "lt-tax-029",
+    "subjectCode": "TAX",
+    "statement": "A claim for refund of tax wrongly paid must be filed with the CIR within two years from payment.",
+    "isTrue": true,
+    "correction": "This is the two-year period under Sec. 229.",
+    "reference": "NIRC Sec. 229",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "lt-tax-030",
+    "subjectCode": "TAX",
+    "statement": "Congress may apply any tax law retroactively without limit.",
+    "isTrue": false,
+    "correction": "Tax laws are generally prospective; retroactivity must be express and not harsh or oppressive.",
+    "reference": "Principles of taxation",
+    "topic": "Principles of Taxation & Tax Administration"
+  }
+]

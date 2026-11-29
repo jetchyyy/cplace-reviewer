@@ -13,7 +13,7 @@ import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { shuffleWith } from '../../game/random';
 import { recordStudyActivity } from '../../lib/activity';
-import lightningRaw from '../../data/lightning.json';
+import lightningRaw from '../../data/lightning';
 import type { LightningItem } from '../../types';
 
 const ITEMS = lightningRaw as LightningItem[];

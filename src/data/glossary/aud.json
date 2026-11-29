@@ -1,0 +1,272 @@
+[
+  {
+    "id": "gl-aud-001",
+    "subjectCode": "AUD",
+    "answer": "ASSERTION",
+    "clue": "Management's implied claim about items in the financial statements",
+    "meaning": "Representations by management, explicit or not, embodied in the financial statements",
+    "reference": "PSA 315 (Revised 2019)",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "gl-aud-002",
+    "subjectCode": "AUD",
+    "answer": "EXISTENCE",
+    "clue": "Assertion that recorded assets and liabilities actually exist",
+    "meaning": "Assertion that recorded assets, liabilities and equity interests actually exist",
+    "reference": "PSA 315 (Revised 2019)",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "gl-aud-003",
+    "subjectCode": "AUD",
+    "answer": "CUTOFF",
+    "clue": "Assertion that transactions are recorded in the correct period",
+    "meaning": "Assertion that transactions are recorded in the correct accounting period",
+    "reference": "PSA 315 (Revised 2019)",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "gl-aud-004",
+    "subjectCode": "AUD",
+    "answer": "INHERENT",
+    "clue": "Susceptibility to misstatement before controls: ___ risk",
+    "meaning": "Susceptibility of an assertion to misstatement before considering controls",
+    "reference": "PSA 200.13",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "gl-aud-005",
+    "subjectCode": "AUD",
+    "answer": "DETECTION",
+    "clue": "Risk that procedures fail to find a material misstatement",
+    "meaning": "Risk that the auditor's procedures will not detect a material misstatement",
+    "reference": "PSA 200.13",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "gl-aud-006",
+    "subjectCode": "AUD",
+    "answer": "SAMPLING",
+    "clue": "Applying procedures to less than 100% of a population",
+    "meaning": "Applying audit procedures to less than 100% of the items in a population",
+    "reference": "PSA 530.5",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "gl-aud-007",
+    "subjectCode": "AUD",
+    "answer": "VOUCHING",
+    "clue": "Going from recorded entries back to supporting documents",
+    "meaning": "Tracing recorded entries to supporting documents; tests existence or occurrence",
+    "reference": "Audit evidence",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "gl-aud-008",
+    "subjectCode": "AUD",
+    "answer": "TRACING",
+    "clue": "Following source documents forward to the records",
+    "meaning": "Following source documents forward to the records; tests completeness",
+    "reference": "Audit evidence",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "gl-aud-009",
+    "subjectCode": "AUD",
+    "answer": "SKEPTICISM",
+    "clue": "Questioning mind and critical assessment of evidence",
+    "meaning": "An attitude with a questioning mind and critical assessment of audit evidence",
+    "reference": "PSA 200.13",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "gl-aud-010",
+    "subjectCode": "AUD",
+    "answer": "INTEGRITY",
+    "clue": "Fundamental principle: straightforward and honest",
+    "meaning": "Being straightforward and honest in all professional and business relationships",
+    "reference": "Code of Ethics 110.1",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "gl-aud-011",
+    "subjectCode": "AUD",
+    "answer": "ADVOCACY",
+    "clue": "Threat from promoting a client's position",
+    "meaning": "Threat of promoting a client's position to the point that objectivity is compromised",
+    "reference": "Code of Ethics 120.6",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "gl-aud-012",
+    "subjectCode": "AUD",
+    "answer": "COOLING",
+    "clue": "Required time off an engagement after rotation: ___-off period",
+    "meaning": "Period a rotated key audit partner may not serve on the engagement",
+    "reference": "Code of Ethics Section 540",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "gl-aud-013",
+    "subjectCode": "AUD",
+    "answer": "ENGAGEMENT",
+    "clue": "Terms of the audit are documented in the ___ letter",
+    "meaning": "Describes the letter that documents the agreed terms of the audit",
+    "reference": "PSA 210",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "gl-aud-014",
+    "subjectCode": "AUD",
+    "answer": "ADVERSE",
+    "clue": "Opinion when misstatements are material and pervasive",
+    "meaning": "Opinion expressed when misstatements are both material and pervasive",
+    "reference": "PSA 705 (Revised).8",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "gl-aud-015",
+    "subjectCode": "AUD",
+    "answer": "DISCLAIMER",
+    "clue": "No opinion due to a pervasive inability to obtain evidence",
+    "meaning": "Not expressing an opinion due to a possibly pervasive inability to get evidence",
+    "reference": "PSA 705 (Revised).9",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "gl-aud-016",
+    "subjectCode": "AUD",
+    "answer": "QUALIFIED",
+    "clue": "Opinion when effects are material but not pervasive",
+    "meaning": "Opinion expressed when effects are material but not pervasive",
+    "reference": "PSA 705 (Revised).7",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "gl-aud-017",
+    "subjectCode": "AUD",
+    "answer": "EMPHASIS",
+    "clue": "___ of Matter: paragraph on a properly disclosed matter fundamental to users",
+    "meaning": "Paragraph on a disclosed matter fundamental to users' understanding",
+    "reference": "PSA 706 (Revised)",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "gl-aud-018",
+    "subjectCode": "AUD",
+    "answer": "KAM",
+    "clue": "Most significant matters reported for publicly traded entities (abbr.)",
+    "meaning": "Key audit matters: matters of most significance in the current audit",
+    "reference": "PSA 701",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "gl-aud-019",
+    "subjectCode": "AUD",
+    "answer": "LAPPING",
+    "clue": "Hiding a shortage by applying later collections to earlier accounts",
+    "meaning": "Covering a cash shortage by applying later customer collections to earlier accounts",
+    "reference": "Audit of receivables",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "gl-aud-020",
+    "subjectCode": "AUD",
+    "answer": "KITING",
+    "clue": "Hiding a shortage by exploiting the float between bank accounts",
+    "meaning": "Concealing a cash shortage by exploiting the float in bank transfers",
+    "reference": "Audit of cash",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "gl-aud-021",
+    "subjectCode": "AUD",
+    "answer": "INQUIRY",
+    "clue": "Seeking information from knowledgeable persons",
+    "meaning": "Seeking information from knowledgeable persons inside or outside the entity",
+    "reference": "PSA 500 A22",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "gl-aud-022",
+    "subjectCode": "AUD",
+    "answer": "PERVASIVE",
+    "clue": "Effects not confined to specific elements of the statements",
+    "meaning": "Effects not confined to specific elements, or fundamental to understanding",
+    "reference": "PSA 705 (Revised).5",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "gl-aud-023",
+    "subjectCode": "AUD",
+    "answer": "FRAUD",
+    "clue": "Intentional act involving deception for an unjust advantage",
+    "meaning": "An intentional act involving deception to obtain an unjust or illegal advantage",
+    "reference": "PSA 240.11",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "gl-aud-024",
+    "subjectCode": "AUD",
+    "answer": "ERROR",
+    "clue": "Unintentional misstatement, including omissions",
+    "meaning": "An unintentional misstatement in the financial statements, including omissions",
+    "reference": "PSA 240.2",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "gl-aud-025",
+    "subjectCode": "AUD",
+    "answer": "CAATS",
+    "clue": "Computer-assisted audit techniques (abbr.)",
+    "meaning": "Computer-assisted audit techniques, e.g. test data and audit software",
+    "reference": "IT auditing",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "gl-aud-026",
+    "subjectCode": "AUD",
+    "answer": "PARALLEL",
+    "clue": "Reprocessing client data with the auditor's own program: ___ simulation",
+    "meaning": "Reprocessing client data with auditor-controlled software and comparing results",
+    "reference": "IT auditing",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "gl-aud-027",
+    "subjectCode": "AUD",
+    "answer": "ANALYTICAL",
+    "clue": "Procedures evaluating plausible relationships among data",
+    "meaning": "Evaluating financial information through plausible relationships among data",
+    "reference": "PSA 520.4",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "gl-aud-028",
+    "subjectCode": "AUD",
+    "answer": "SUBSEQUENT",
+    "clue": "Events between period end and report date: ___ events",
+    "meaning": "Describes events between the period end and the date of the auditor's report",
+    "reference": "PSA 560",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "gl-aud-029",
+    "subjectCode": "AUD",
+    "answer": "EVIDENCE",
+    "clue": "Information the auditor uses to reach conclusions",
+    "meaning": "Information used by the auditor to arrive at the conclusions behind the opinion",
+    "reference": "PSA 500.5",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "gl-aud-030",
+    "subjectCode": "AUD",
+    "answer": "CUSTODY",
+    "clue": "Duty that should be separate from authorization and recording",
+    "meaning": "Physical control of assets; segregated from authorization and recording",
+    "reference": "Internal control",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  }
+]

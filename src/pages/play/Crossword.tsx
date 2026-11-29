@@ -14,7 +14,7 @@ import { generateCrossword, type PlacedWord } from '../../game/crossword';
 import { dateKey } from '../../game/random';
 import { crosswordReward } from '../../game/xp';
 import { recordStudyActivity } from '../../lib/activity';
-import glossaryRaw from '../../data/glossary.json';
+import glossaryRaw from '../../data/glossary';
 import type { GlossaryEntry } from '../../types';
 
 const GLOSSARY = glossaryRaw as GlossaryEntry[];

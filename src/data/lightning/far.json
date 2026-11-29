@@ -1,0 +1,272 @@
+[
+  {
+    "id": "lt-far-001",
+    "subjectCode": "FAR",
+    "statement": "Going concern is the underlying assumption stated in the 2018 Conceptual Framework.",
+    "isTrue": true,
+    "correction": "Chapter 3 states that financial statements are normally prepared on a going concern basis.",
+    "reference": "Conceptual Framework 3.9",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "lt-far-002",
+    "subjectCode": "FAR",
+    "statement": "Under PAS 2, inventories are measured at the higher of cost and net realizable value.",
+    "isTrue": false,
+    "correction": "Inventories are measured at the LOWER of cost and net realizable value.",
+    "reference": "PAS 2.9",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "lt-far-003",
+    "subjectCode": "FAR",
+    "statement": "LIFO is an acceptable cost formula under PAS 2.",
+    "isTrue": false,
+    "correction": "PAS 2 allows only specific identification, FIFO and weighted average.",
+    "reference": "PAS 2.23-25",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "lt-far-004",
+    "subjectCode": "FAR",
+    "statement": "Internally incurred research costs are always expensed under PAS 38.",
+    "isTrue": true,
+    "correction": "Expenditure on research is recognized as an expense when incurred.",
+    "reference": "PAS 38.54",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "lt-far-005",
+    "subjectCode": "FAR",
+    "statement": "Internally generated goodwill may be recognized as an asset.",
+    "isTrue": false,
+    "correction": "Internally generated goodwill is never recognized as an asset.",
+    "reference": "PAS 38.48",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "lt-far-006",
+    "subjectCode": "FAR",
+    "statement": "Goodwill acquired in a business combination is not amortized but tested for impairment at least annually.",
+    "isTrue": true,
+    "correction": "Goodwill is tested for impairment annually and is not amortized.",
+    "reference": "PAS 36.10; PFRS 3",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "lt-far-007",
+    "subjectCode": "FAR",
+    "statement": "A contingent liability is recognized when an outflow is possible but not probable.",
+    "isTrue": false,
+    "correction": "A contingent liability is disclosed, not recognized.",
+    "reference": "PAS 37.27-28",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "lt-far-008",
+    "subjectCode": "FAR",
+    "statement": "A provision is recognized when there is a present obligation, a probable outflow and a reliable estimate.",
+    "isTrue": true,
+    "correction": "These are the three recognition criteria for a provision.",
+    "reference": "PAS 37.14",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "lt-far-009",
+    "subjectCode": "FAR",
+    "statement": "Under PFRS 16, lessees classify leases as finance leases or operating leases.",
+    "isTrue": false,
+    "correction": "Lessees apply a single model and recognize a right-of-use asset and lease liability; only lessors classify leases.",
+    "reference": "PFRS 16.22, 61",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "lt-far-010",
+    "subjectCode": "FAR",
+    "statement": "A lessee may elect not to recognize a right-of-use asset for a short-term lease of 12 months or less.",
+    "isTrue": true,
+    "correction": "Short-term leases and leases of low-value assets may be expensed.",
+    "reference": "PFRS 16.5",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "lt-far-011",
+    "subjectCode": "FAR",
+    "statement": "A revaluation surplus on property, plant and equipment is recognized in profit or loss.",
+    "isTrue": false,
+    "correction": "A revaluation increase goes to OCI and accumulates in equity, unless it reverses a previous decrease.",
+    "reference": "PAS 16.39",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "lt-far-012",
+    "subjectCode": "FAR",
+    "statement": "A change in an accounting estimate is applied prospectively.",
+    "isTrue": true,
+    "correction": "Changes in estimates affect the current and future periods only.",
+    "reference": "PAS 8.36",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "lt-far-013",
+    "subjectCode": "FAR",
+    "statement": "A material prior-period error is corrected prospectively.",
+    "isTrue": false,
+    "correction": "Material prior-period errors are corrected retrospectively by restating comparatives.",
+    "reference": "PAS 8.42",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "lt-far-014",
+    "subjectCode": "FAR",
+    "statement": "Dividends declared after the reporting period are not recognized as a liability at the reporting date.",
+    "isTrue": true,
+    "correction": "No obligation exists at the reporting date; they are disclosed.",
+    "reference": "PAS 10.12-13",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "lt-far-015",
+    "subjectCode": "FAR",
+    "statement": "Treasury shares are presented as an asset.",
+    "isTrue": false,
+    "correction": "Treasury shares are deducted from equity.",
+    "reference": "PAS 32.33",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "lt-far-016",
+    "subjectCode": "FAR",
+    "statement": "Under PFRS 15, revenue is recognized when or as a performance obligation is satisfied.",
+    "isTrue": true,
+    "correction": "Revenue is recognized as control of goods or services transfers.",
+    "reference": "PFRS 15.31",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "lt-far-017",
+    "subjectCode": "FAR",
+    "statement": "PFRS 15 has six steps for recognizing revenue.",
+    "isTrue": false,
+    "correction": "PFRS 15 has five steps.",
+    "reference": "PFRS 15 IN7",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "lt-far-018",
+    "subjectCode": "FAR",
+    "statement": "Basic EPS uses the weighted average number of ordinary shares outstanding during the period.",
+    "isTrue": true,
+    "correction": "The denominator is the weighted average ordinary shares outstanding.",
+    "reference": "PAS 33.19",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "lt-far-019",
+    "subjectCode": "FAR",
+    "statement": "A share dividend issued during the year is weighted only from its issue date.",
+    "isTrue": false,
+    "correction": "Share dividends are treated as outstanding from the start of the earliest period presented.",
+    "reference": "PAS 33.28",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "lt-far-020",
+    "subjectCode": "FAR",
+    "statement": "Deferred tax assets and liabilities are not discounted.",
+    "isTrue": true,
+    "correction": "PAS 12 prohibits discounting deferred tax.",
+    "reference": "PAS 12.53",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "lt-far-021",
+    "subjectCode": "FAR",
+    "statement": "Remeasurements of a net defined benefit liability are recognized in profit or loss.",
+    "isTrue": false,
+    "correction": "Remeasurements (e.g. actuarial gains and losses) are recognized in OCI.",
+    "reference": "PAS 19.120",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "lt-far-022",
+    "subjectCode": "FAR",
+    "statement": "A cash equivalent normally has a maturity of three months or less from the date of acquisition.",
+    "isTrue": true,
+    "correction": "Three months or less from acquisition is the usual guide.",
+    "reference": "PAS 7.7",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "lt-far-023",
+    "subjectCode": "FAR",
+    "statement": "Fair value gains on equity investments at FVOCI are reclassified to profit or loss when sold.",
+    "isTrue": false,
+    "correction": "They are never recycled to profit or loss; they may be transferred within equity.",
+    "reference": "PFRS 9 5.7.5, B5.7.1",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "lt-far-024",
+    "subjectCode": "FAR",
+    "statement": "PFRS 9 uses an expected credit loss model for impairment of financial assets.",
+    "isTrue": true,
+    "correction": "PFRS 9 replaced the incurred loss model with expected credit losses.",
+    "reference": "PFRS 9 5.5",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "lt-far-025",
+    "subjectCode": "FAR",
+    "statement": "Land is depreciated over its estimated useful life.",
+    "isTrue": false,
+    "correction": "Land generally has an unlimited useful life and is not depreciated.",
+    "reference": "PAS 16.58",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "lt-far-026",
+    "subjectCode": "FAR",
+    "statement": "Borrowing costs directly attributable to a qualifying asset are capitalized.",
+    "isTrue": true,
+    "correction": "They form part of the cost of the qualifying asset.",
+    "reference": "PAS 23.8",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "lt-far-027",
+    "subjectCode": "FAR",
+    "statement": "Biological assets are always measured at cost.",
+    "isTrue": false,
+    "correction": "They are measured at fair value less costs to sell, unless fair value cannot be measured reliably.",
+    "reference": "PAS 41.12, 30",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "lt-far-028",
+    "subjectCode": "FAR",
+    "statement": "Investment property may be measured using either the fair value model or the cost model.",
+    "isTrue": true,
+    "correction": "An entity chooses one model and applies it to all investment property.",
+    "reference": "PAS 40.30",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "lt-far-029",
+    "subjectCode": "FAR",
+    "statement": "A complete set of financial statements consists only of a statement of financial position and an income statement.",
+    "isTrue": false,
+    "correction": "It also includes comprehensive income, changes in equity, cash flows, notes and comparatives.",
+    "reference": "PAS 1.10",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "lt-far-030",
+    "subjectCode": "FAR",
+    "statement": "Notes to financial statements include material accounting policy information.",
+    "isTrue": true,
+    "correction": "Entities disclose material accounting policy information in the notes.",
+    "reference": "PAS 1.10, 117",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  }
+]

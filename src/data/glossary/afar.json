@@ -1,0 +1,272 @@
+[
+  {
+    "id": "gl-afar-001",
+    "subjectCode": "AFAR",
+    "answer": "PARTNER",
+    "clue": "Co-owner who shares in profits and losses of a firm",
+    "meaning": "A co-owner of a partnership who shares in its profits and losses",
+    "reference": "Civil Code Art. 1767",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "gl-afar-002",
+    "subjectCode": "AFAR",
+    "answer": "BONUS",
+    "clue": "Admission method that shifts capital among partners, no goodwill",
+    "meaning": "Method that transfers capital among partners without recording goodwill",
+    "reference": "Partnership accounting",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "gl-afar-003",
+    "subjectCode": "AFAR",
+    "answer": "LIQUIDATE",
+    "clue": "Convert assets to cash, pay creditors, distribute the rest",
+    "meaning": "To convert assets to cash, settle liabilities and distribute any remainder",
+    "reference": "Civil Code Art. 1839",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "gl-afar-004",
+    "subjectCode": "AFAR",
+    "answer": "INSOLVENT",
+    "clue": "Unable to pay debts as they fall due",
+    "meaning": "Unable to pay debts as they fall due, or liabilities exceed assets",
+    "reference": "RA 10142 (FRIA) Sec. 4",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "gl-afar-005",
+    "subjectCode": "AFAR",
+    "answer": "ACQUIRER",
+    "clue": "Entity that obtains control of the acquiree",
+    "meaning": "The entity that obtains control of the acquiree in a business combination",
+    "reference": "PFRS 3 Appendix A",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "gl-afar-006",
+    "subjectCode": "AFAR",
+    "answer": "CONTROL",
+    "clue": "Power, variable returns and ability to use power to affect them",
+    "meaning": "Power over an investee, exposure to variable returns and ability to affect them",
+    "reference": "PFRS 10.7",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "gl-afar-007",
+    "subjectCode": "AFAR",
+    "answer": "PARENT",
+    "clue": "Entity that controls one or more entities",
+    "meaning": "An entity that controls one or more entities",
+    "reference": "PFRS 10 Appendix A",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "gl-afar-008",
+    "subjectCode": "AFAR",
+    "answer": "SUBSIDIARY",
+    "clue": "Entity controlled by another entity",
+    "meaning": "An entity that is controlled by another entity",
+    "reference": "PFRS 10 Appendix A",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "gl-afar-009",
+    "subjectCode": "AFAR",
+    "answer": "NCI",
+    "clue": "Equity in a subsidiary not attributable to the parent (abbr.)",
+    "meaning": "Non-controlling interest: equity in a subsidiary not attributable to the parent",
+    "reference": "PFRS 10 Appendix A",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "gl-afar-010",
+    "subjectCode": "AFAR",
+    "answer": "ASSOCIATE",
+    "clue": "Investee over which the investor has significant influence",
+    "meaning": "An entity over which the investor has significant influence",
+    "reference": "PAS 28.3",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "gl-afar-011",
+    "subjectCode": "AFAR",
+    "answer": "VENTURE",
+    "clue": "Joint arrangement giving rights to net assets: joint ___",
+    "meaning": "Joint arrangement whose parties with joint control have rights to its net assets",
+    "reference": "PFRS 11.16",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "gl-afar-012",
+    "subjectCode": "AFAR",
+    "answer": "FUNCTIONAL",
+    "clue": "Currency of the primary economic environment: ___ currency",
+    "meaning": "Describes the currency of the primary economic environment of the entity",
+    "reference": "PAS 21.8",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "gl-afar-013",
+    "subjectCode": "AFAR",
+    "answer": "MONETARY",
+    "clue": "Items received or paid in a fixed number of currency units",
+    "meaning": "Describes items received or paid in fixed or determinable currency units",
+    "reference": "PAS 21.8, 16",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "gl-afar-014",
+    "subjectCode": "AFAR",
+    "answer": "SPOT",
+    "clue": "Exchange rate for immediate delivery: ___ rate",
+    "meaning": "The exchange rate for immediate delivery",
+    "reference": "PAS 21.8",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "gl-afar-015",
+    "subjectCode": "AFAR",
+    "answer": "FRANCHISE",
+    "clue": "Licence to use a brand and business system for fees",
+    "meaning": "Licence giving rights to use a brand and business system in exchange for fees",
+    "reference": "PFRS 15 B52-B63",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "gl-afar-016",
+    "subjectCode": "AFAR",
+    "answer": "CONSIGNEE",
+    "clue": "Party holding goods for sale on behalf of the owner",
+    "meaning": "Agent who holds and sells goods for the owner (consignor) for a commission",
+    "reference": "PFRS 15 B77-B78",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "gl-afar-017",
+    "subjectCode": "AFAR",
+    "answer": "AGENT",
+    "clue": "Arranges for another party to provide goods; recognizes a net fee",
+    "meaning": "Entity that arranges for another party to provide goods; recognizes a net fee",
+    "reference": "PFRS 15 B36",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "gl-afar-018",
+    "subjectCode": "AFAR",
+    "answer": "OVERHEAD",
+    "clue": "Indirect manufacturing costs",
+    "meaning": "Indirect manufacturing costs other than direct materials and direct labor",
+    "reference": "Cost accounting",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "gl-afar-019",
+    "subjectCode": "AFAR",
+    "answer": "SPOILAGE",
+    "clue": "Units not meeting standards, discarded or sold for salvage",
+    "meaning": "Unacceptable units that are discarded or sold for salvage value (not reworked)",
+    "reference": "Cost accounting",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "gl-afar-020",
+    "subjectCode": "AFAR",
+    "answer": "EQUIVALENT",
+    "clue": "Partially completed units stated as whole units: ___ units",
+    "meaning": "Partially completed units restated as a number of whole units of work",
+    "reference": "Process costing",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "gl-afar-021",
+    "subjectCode": "AFAR",
+    "answer": "ACTIVITY",
+    "clue": "ABC assigns overhead using ___ cost drivers",
+    "meaning": "A task that consumes resources; used to assign overhead in ABC",
+    "reference": "Activity-based costing",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "gl-afar-022",
+    "subjectCode": "AFAR",
+    "answer": "DERIVATIVE",
+    "clue": "Contract valued from an underlying, needing little initial investment",
+    "meaning": "Financial instrument whose value changes with an underlying and is settled later",
+    "reference": "PFRS 9 Appendix A",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "gl-afar-023",
+    "subjectCode": "AFAR",
+    "answer": "HEDGE",
+    "clue": "Using an instrument to offset changes in value or cash flows of another item",
+    "meaning": "Designated relationship where an instrument offsets a risk of the hedged item",
+    "reference": "PFRS 9 Chapter 6",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "gl-afar-024",
+    "subjectCode": "AFAR",
+    "answer": "ALLOTMENT",
+    "clue": "DBM authority for an agency to incur obligations",
+    "meaning": "Authorization from the DBM allowing an agency to incur obligations",
+    "reference": "GAM for NGAs",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "gl-afar-025",
+    "subjectCode": "AFAR",
+    "answer": "OBLIGATION",
+    "clue": "Agency commitment to pay, charged against an allotment",
+    "meaning": "A commitment of a government agency to pay, charged against an allotment",
+    "reference": "GAM for NGAs",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "gl-afar-026",
+    "subjectCode": "AFAR",
+    "answer": "NCA",
+    "clue": "DBM cash authority to pay maturing obligations (abbr.)",
+    "meaning": "Notice of Cash Allocation: DBM cash authority to pay maturing obligations",
+    "reference": "GAM for NGAs",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "gl-afar-027",
+    "subjectCode": "AFAR",
+    "answer": "SUBSIDY",
+    "clue": "Account credited on receipt of NCA: ___ from National Government",
+    "meaning": "Account credited when an agency receives NCA from National Government",
+    "reference": "GAM for NGAs",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "gl-afar-028",
+    "subjectCode": "AFAR",
+    "answer": "BUDGET",
+    "clue": "IPSAS 24 requires comparing ___ and actual amounts",
+    "meaning": "The approved financial plan compared with actual amounts in public sector reporting",
+    "reference": "IPSAS 24",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "gl-afar-029",
+    "subjectCode": "AFAR",
+    "answer": "LIQUIDATOR",
+    "clue": "Officer appointed to convert a debtor's assets and pay creditors",
+    "meaning": "Person appointed to take over, convert and distribute a debtor's assets",
+    "reference": "RA 10142 (FRIA)",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "gl-afar-030",
+    "subjectCode": "AFAR",
+    "answer": "BRANCH",
+    "clue": "Unit whose books carry a Home Office reciprocal account",
+    "meaning": "Unit whose books carry a Home Office account, reciprocal to the head office investment",
+    "reference": "Home office and branch accounting",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  }
+]

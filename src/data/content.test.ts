@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
-import glossaryRaw from './glossary.json';
-import lightningRaw from './lightning.json';
+import glossaryRaw from './glossary';
+import lightningRaw from './lightning';
 import { SUBJECT_CODES, type GlossaryEntry, type LightningItem } from '../types';
 
 const glossary = glossaryRaw as GlossaryEntry[];
