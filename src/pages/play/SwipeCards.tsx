@@ -6,6 +6,7 @@ import { PageWrapper } from '../../components/layout/PageWrapper';
 import { Button } from '../../components/common/Button';
 import { Card } from '../../components/common/Card';
 import { GameHeader } from '../../components/play/GameHeader';
+import { byTopic } from '../../lib/topics';
 import { GameReview } from '../../components/play/GameReview';
 import type { ReviewItem } from '../../game/review';
 import { useGameProgress } from '../../hooks/useGameProgress';
@@ -24,23 +25,24 @@ interface SwipeCard {
   prompt: string;
   answer: string;
   detail?: string;
+  topic?: string;
 }
 
 const ALL_CARDS: SwipeCard[] = [
-  ...(glossaryRaw as GlossaryEntry[]).map((g) => ({ id: g.id, subject: g.subjectCode, prompt: g.clue, answer: g.answer, detail: g.meaning })),
-  ...(flashcardsRaw as Flashcard[]).map((f) => ({ id: f.id, subject: f.subjectCode, prompt: f.question, answer: f.answer })),
+  ...(glossaryRaw as GlossaryEntry[]).map((g) => ({ id: g.id, subject: g.subjectCode, prompt: g.clue, answer: g.answer, detail: g.meaning, topic: g.topic })),
+  ...(flashcardsRaw as Flashcard[]).map((f) => ({ id: f.id, subject: f.subjectCode, prompt: f.question, answer: f.answer, topic: f.topic })),
 ];
 const SESSION_SIZE = 20;
 const storage = () => (typeof localStorage === 'undefined' ? { getItem: () => null, setItem: () => undefined } : localStorage);
 
 export const SwipeCards: React.FC = () => {
   const navigate = useNavigate();
-  const { subject, query } = usePlayFilters();
+  const { subject, topic, query } = usePlayFilters();
   const { record } = useGameProgress();
   const reduceMotion = useReducedMotion();
   const today = dateKey();
 
-  const cards = useMemo(() => ALL_CARDS.filter((c) => subject === 'ALL' || c.subject === subject), [subject]);
+  const cards = useMemo(() => byTopic(ALL_CARDS.filter((c) => subject === 'ALL' || c.subject === subject), topic), [subject, topic]);
   const [srs, setSrs] = useState<SrsState>(() => loadSrs(storage()));
   const [deck] = useState<string[]>(() => dueCardIds(cards.map((c) => c.id), loadSrs(storage()), today).slice(0, SESSION_SIZE));
   const [pos, setPos] = useState(0);

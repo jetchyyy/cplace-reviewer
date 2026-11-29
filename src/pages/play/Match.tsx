@@ -6,6 +6,8 @@ import { PageWrapper } from '../../components/layout/PageWrapper';
 import { Button } from '../../components/common/Button';
 import { Card } from '../../components/common/Card';
 import { GameHeader } from '../../components/play/GameHeader';
+import { NotEnoughItems } from '../../components/play/NotEnoughItems';
+import { byTopic } from '../../lib/topics';
 import { GameReview } from '../../components/play/GameReview';
 import type { ReviewItem } from '../../game/review';
 import { useGameProgress } from '../../hooks/useGameProgress';
@@ -21,16 +23,16 @@ const fmt = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '
 
 export const Match: React.FC = () => {
   const navigate = useNavigate();
-  const { subject, query } = usePlayFilters();
+  const { subject, topic, query } = usePlayFilters();
   const { progress, record } = useGameProgress();
   const reduceMotion = useReducedMotion();
 
   const [round, setRound] = useState(0);
   const entries = useMemo(() => {
     const rng = seededRandom(`match:${subject}:${Date.now()}:${round}`);
-    const pool = GLOSSARY.filter((g) => subject === 'ALL' || g.subjectCode === subject);
+    const pool = byTopic(GLOSSARY.filter((g) => subject === 'ALL' || g.subjectCode === subject), topic);
     return shuffleWith(rng, pool).slice(0, PAIRS);
-  }, [subject, round]);
+  }, [subject, topic, round]);
   const terms = useMemo(() => shuffleWith(Math.random, entries), [entries]);
   const meanings = useMemo(() => shuffleWith(Math.random, entries), [entries]);
 
@@ -97,10 +99,7 @@ export const Match: React.FC = () => {
     return (
       <PageWrapper>
         <GameHeader title="Match" onExit={exit} />
-        <Card className="p-8 text-center max-w-md mx-auto">
-          <p className="font-semibold text-slate-800 dark:text-slate-100">Not enough terms for this subject yet.</p>
-          <Button className="mt-5" onClick={exit}>Back to Play</Button>
-        </Card>
+        <NotEnoughItems what="terms" onExit={exit} />
       </PageWrapper>
     );
   }

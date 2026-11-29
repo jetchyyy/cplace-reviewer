@@ -5,6 +5,7 @@ import { PageWrapper } from '../../components/layout/PageWrapper';
 import { Button } from '../../components/common/Button';
 import { Card } from '../../components/common/Card';
 import { GameHeader } from '../../components/play/GameHeader';
+import { NotEnoughItems } from '../../components/play/NotEnoughItems';
 import { GameQuestion } from '../../components/play/GameQuestion';
 import { GameReview } from '../../components/play/GameReview';
 import type { ReviewItem } from '../../game/review';
@@ -21,9 +22,9 @@ type Phase = 'setup' | 'play' | 'done';
 
 export const QuickRun: React.FC = () => {
   const navigate = useNavigate();
-  const { subject, type, query } = usePlayFilters();
+  const { subject, type, topic, query } = usePlayFilters();
   const { record } = useGameProgress();
-  const pool = useMemo(() => getPool(subject, type), [subject, type]);
+  const pool = useMemo(() => getPool(subject, type, topic), [subject, type, topic]);
 
   const [phase, setPhase] = useState<Phase>('setup');
   const [questions, setQuestions] = useState<Question[]>([]);
@@ -87,11 +88,7 @@ export const QuickRun: React.FC = () => {
     return (
       <PageWrapper>
         <GameHeader title="Quick Run" onExit={exit} />
-        <Card className="p-8 text-center max-w-md mx-auto">
-          <p className="font-semibold text-slate-800 dark:text-slate-100">No questions match these filters.</p>
-          <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">Pick another subject or question type on the Play page.</p>
-          <Button className="mt-5" onClick={exit}>Back to Play</Button>
-        </Card>
+        <NotEnoughItems what="questions" onExit={exit} />
       </PageWrapper>
     );
   }

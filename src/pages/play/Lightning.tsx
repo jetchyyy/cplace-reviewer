@@ -5,6 +5,8 @@ import { PageWrapper } from '../../components/layout/PageWrapper';
 import { Button } from '../../components/common/Button';
 import { Card } from '../../components/common/Card';
 import { GameHeader } from '../../components/play/GameHeader';
+import { NotEnoughItems } from '../../components/play/NotEnoughItems';
+import { byTopic } from '../../lib/topics';
 import { GameReview } from '../../components/play/GameReview';
 import type { ReviewItem } from '../../game/review';
 import { useGameProgress } from '../../hooks/useGameProgress';
@@ -22,9 +24,9 @@ type Phase = 'ready' | 'play' | 'done';
 
 export const Lightning: React.FC = () => {
   const navigate = useNavigate();
-  const { subject, query } = usePlayFilters();
+  const { subject, topic, query } = usePlayFilters();
   const { progress, record } = useGameProgress();
-  const pool = useMemo(() => ITEMS.filter((i) => subject === 'ALL' || i.subjectCode === subject), [subject]);
+  const pool = useMemo(() => byTopic(ITEMS.filter((i) => subject === 'ALL' || i.subjectCode === subject), topic), [subject, topic]);
 
   const [phase, setPhase] = useState<Phase>('ready');
   const [deck, setDeck] = useState<LightningItem[]>([]);
@@ -120,6 +122,15 @@ export const Lightning: React.FC = () => {
       <Timer className="w-4 h-4" aria-hidden />{secs}s
     </span>
   );
+
+  if (pool.length === 0) {
+    return (
+      <PageWrapper>
+        <GameHeader title="Lightning" onExit={exit} />
+        <NotEnoughItems what="statements" onExit={exit} />
+      </PageWrapper>
+    );
+  }
 
   if (phase === 'ready') {
     return (

@@ -234,16 +234,46 @@ export const Subjects: React.FC = () => {
               <BookOpen className="w-5 h-5 text-blue-600" />
               Syllabus & Exam Coverage
             </h3>
+            <p className="-mt-2 mb-4 text-xs text-slate-500 dark:text-slate-400">
+              Study one topic at a time: Practice drills its questions, Play opens every game on that topic.
+            </p>
             
             <ul className="space-y-3.5 pl-1">
-              {selectedSubject.coverage.map((item, idx) => (
-                <li key={idx} className="flex items-start gap-3 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
-                  <span className="flex items-center justify-center w-5 h-5 rounded-full bg-blue-50 dark:bg-blue-950/20 text-blue-600 dark:text-blue-400 font-bold shrink-0 text-[10px]">
-                    {idx + 1}
-                  </span>
-                  <span className="pt-0.5">{item}</span>
-                </li>
-              ))}
+              {selectedSubject.coverage.map((item, idx) => {
+                const count = filterByQuestionType(questionsMap[selectedSubject.id] ?? [], questionType).filter((q) => q.topic === item).length;
+                const params = new URLSearchParams({ subject: selectedSubject.id, type: questionType, topic: item }).toString();
+                const playParams = new URLSearchParams({ subject: selectedSubject.code, type: questionType, topic: item }).toString();
+                return (
+                  <li key={idx} className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+                    <div className="flex items-start gap-3 flex-1 min-w-0">
+                      <span className="flex items-center justify-center w-5 h-5 rounded-full bg-blue-50 dark:bg-blue-950/20 text-blue-600 dark:text-blue-400 font-bold shrink-0 text-[10px]">
+                        {idx + 1}
+                      </span>
+                      <span className="pt-0.5">
+                        {item}
+                        <span className="ml-1.5 text-slate-500 dark:text-slate-400">· {count} question{count === 1 ? '' : 's'}</span>
+                      </span>
+                    </div>
+                    <div className="flex gap-2 pl-8 sm:pl-0 shrink-0">
+                      <button
+                        onClick={() => navigate(`/practice?${params}`)}
+                        disabled={count === 0}
+                        className="min-h-[36px] px-3 rounded-lg text-[11px] font-semibold bg-slate-900 text-slate-50 dark:bg-blue-500 dark:text-slate-900 disabled:opacity-40"
+                        aria-label={`Practice ${item}`}
+                      >
+                        Practice
+                      </button>
+                      <button
+                        onClick={() => navigate(`/play?${playParams}`)}
+                        className="min-h-[36px] px-3 rounded-lg text-[11px] font-semibold border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-blue-500"
+                        aria-label={`Play games on ${item}`}
+                      >
+                        Play
+                      </button>
+                    </div>
+                  </li>
+                );
+              })}
             </ul>
           </Card>
         </div>

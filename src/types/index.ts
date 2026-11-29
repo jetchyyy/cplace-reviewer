@@ -107,6 +107,8 @@ export interface GlossaryEntry {
   clue: string;
   meaning: string;
   reference: string;
+  /** Official syllabus topic (one of the subject's coverage strings). */
+  topic?: string;
 }
 
 export interface LightningItem {
@@ -116,4 +118,6 @@ export interface LightningItem {
   isTrue: boolean;
   correction: string;
   reference: string;
+  /** Official syllabus topic (one of the subject's coverage strings). */
+  topic?: string;
 }

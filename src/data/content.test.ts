@@ -68,3 +68,17 @@ describe('flashcards', () => {
     }
   });
 });
+
+import subjectsRaw from './subjects.json';
+
+describe('topic tags', () => {
+  const coverage = Object.fromEntries((subjectsRaw as { code: string; coverage: string[] }[]).map((s) => [s.code, s.coverage]));
+  it('every glossary term and lightning statement has an official topic of its subject', () => {
+    for (const item of [...glossary, ...lightning]) {
+      expect(coverage[item.subjectCode], item.id).toContain(item.topic);
+    }
+  });
+  it('every flashcard topic is an official topic of its subject', () => {
+    for (const f of FLASHCARDS) expect(coverage[f.subjectCode], f.id).toContain(f.topic);
+  });
+});

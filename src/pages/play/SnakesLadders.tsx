@@ -6,6 +6,7 @@ import { Button } from '../../components/common/Button';
 import { Card } from '../../components/common/Card';
 import { Ody } from '../../components/common/Ody';
 import { GameHeader } from '../../components/play/GameHeader';
+import { NotEnoughItems } from '../../components/play/NotEnoughItems';
 import { GameQuestion } from '../../components/play/GameQuestion';
 import { GameReview } from '../../components/play/GameReview';
 import type { ReviewItem } from '../../game/review';
@@ -30,9 +31,9 @@ import {
 
 export const SnakesLadders: React.FC = () => {
   const navigate = useNavigate();
-  const { subject, type, query } = usePlayFilters();
+  const { subject, type, topic, query } = usePlayFilters();
   const { record } = useGameProgress();
-  const pool = useMemo(() => getPool(subject, type), [subject, type]);
+  const pool = useMemo(() => getPool(subject, type, topic), [subject, type, topic]);
   const questionById = useMemo(() => new Map(pool.map((q) => [q.id, q])), [pool]);
 
   const [saved, setSaved] = useState<SnlState | null>(() => {
@@ -212,11 +213,7 @@ export const SnakesLadders: React.FC = () => {
     return (
       <PageWrapper>
         <GameHeader title="Snakes & Ladders" onExit={exit} />
-        <Card className="p-8 text-center max-w-md mx-auto">
-          <p className="font-semibold text-slate-800 dark:text-slate-100">No questions match this filter.</p>
-          <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">Try All subjects or All question types on Play.</p>
-          <Button className="mt-5" onClick={exit}>Back to Play</Button>
-        </Card>
+        <NotEnoughItems what="questions" onExit={exit} />
       </PageWrapper>
     );
   }

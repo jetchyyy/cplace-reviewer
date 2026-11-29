@@ -9,6 +9,8 @@ import { QuestionCard } from '../components/quiz/QuestionCard';
 import { useQuiz } from '../hooks/useQuiz';
 import { shuffleArray } from '../lib/utils';
 import { QUESTION_TYPE_LABELS, filterByQuestionType, parseQuestionType } from '../lib/questionCategory';
+import { parseTopic } from '../lib/topics';
+import type { SubjectCode } from '../types';
 import { Question } from '../types';
 import { recordEvents } from '../game/store';
 import { subjectOf } from '../data/questionBank';
@@ -38,13 +40,15 @@ export const Practice: React.FC = () => {
   const [checked, setChecked] = useState<Record<number, boolean>>({});
   const [combo, setCombo] = useState(0);
   const questionType = parseQuestionType(searchParams.get('type'));
+  const topic = parseTopic((searchParams.get('subject') || 'far').toUpperCase() as SubjectCode, searchParams.get('topic'));
 
   useEffect(() => {
     const sub = searchParams.get('subject') || 'far';
     setSubjectId(sub);
 
     const subjectPool = questionsMap[sub] || (farData as Question[]);
-    const filtered = filterByQuestionType(subjectPool, questionType);
+    const typed = filterByQuestionType(subjectPool, questionType);
+    const filtered = topic ? typed.filter((q) => q.topic === topic) : typed;
     const fullPool = filtered.length > 0 ? filtered : subjectPool;
     // Practice mode shuffles the entire pool for endless studying
     const shuffled = shuffleArray(fullPool).map(q => {
@@ -62,7 +66,7 @@ export const Practice: React.FC = () => {
 
     setPracticeQuestions(shuffled);
     setIsReady(true);
-  }, [searchParams, questionType]);
+  }, [searchParams, questionType, topic]);
 
   const {
     currentIdx,
@@ -129,7 +133,7 @@ export const Practice: React.FC = () => {
         </button>
 
         <span className="text-[10px] font-bold text-teal-600 bg-teal-50 dark:bg-teal-950/20 px-3 py-1.5 rounded-xl border border-teal-200/50 select-none uppercase tracking-wider">
-          Practice Mode{questionType !== 'all' && <> &bull; {QUESTION_TYPE_LABELS[questionType]}</>} &bull; Graded: {score} Correct
+          Practice Mode{questionType !== 'all' && <> &bull; {QUESTION_TYPE_LABELS[questionType]}</>}{topic && <> &bull; {topic}</>} &bull; Graded: {score} Correct
         </span>
       </div>
 

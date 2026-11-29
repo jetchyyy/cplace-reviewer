@@ -2,11 +2,14 @@ import React from 'react';
 import { SUBJECT_CODES } from '../../types';
 import { QUESTION_TYPE_LABELS, type QuestionTypeFilter } from '../../lib/questionCategory';
 import type { PlaySubject } from '../../hooks/usePlayFilters';
+import { topicsFor } from '../../lib/topics';
+import { getPool } from '../../data/questionBank';
 
 interface PlayFiltersProps {
   subject: PlaySubject;
   type: QuestionTypeFilter;
-  onChange(next: { subject?: PlaySubject; type?: QuestionTypeFilter }): void;
+  topic: string | null;
+  onChange(next: { subject?: PlaySubject; type?: QuestionTypeFilter; topic?: string | null }): void;
 }
 
 const chip = (active: boolean) =>
@@ -16,7 +19,7 @@ const chip = (active: boolean) =>
       : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-slate-300'
   }`;
 
-export const PlayFilters: React.FC<PlayFiltersProps> = ({ subject, type, onChange }) => (
+export const PlayFilters: React.FC<PlayFiltersProps> = ({ subject, type, topic, onChange }) => (
   <div className="space-y-3">
     <div role="radiogroup" aria-label="Subject" className="flex flex-wrap gap-2">
       {(['ALL', ...SUBJECT_CODES] as PlaySubject[]).map((s) => (
@@ -32,6 +35,23 @@ export const PlayFilters: React.FC<PlayFiltersProps> = ({ subject, type, onChang
         </button>
       ))}
     </div>
+    {subject !== 'ALL' && (
+      <label className="block">
+        <span className="block text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-500 dark:text-slate-400 mb-1">Topic</span>
+        <select
+          value={topic ?? ''}
+          onChange={(e) => onChange({ topic: e.target.value || null })}
+          className="w-full min-h-[44px] rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3 py-2 text-sm text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        >
+          <option value="">Whole subject ({getPool(subject, type).length} questions)</option>
+          {topicsFor(subject).map((t) => (
+            <option key={t} value={t}>
+              {t} ({getPool(subject, type, t).length})
+            </option>
+          ))}
+        </select>
+      </label>
+    )}
   </div>
 );
 export default PlayFilters;

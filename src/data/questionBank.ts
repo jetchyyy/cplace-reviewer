@@ -17,9 +17,11 @@ export const QUESTIONS_BY_SUBJECT: Record<SubjectCode, Question[]> = {
   MAS: mas as Question[],
 };
 
-export function getPool(subject: SubjectCode | 'ALL', type: QuestionTypeFilter): Question[] {
+/** Questions for a subject (or all), question type and, optionally, one syllabus topic. */
+export function getPool(subject: SubjectCode | 'ALL', type: QuestionTypeFilter, topic: string | null = null): Question[] {
   const base = subject === 'ALL' ? SUBJECT_CODES.flatMap((s) => QUESTIONS_BY_SUBJECT[s]) : QUESTIONS_BY_SUBJECT[subject] ?? [];
-  return filterByQuestionType(base, type);
+  const typed = filterByQuestionType(base, type);
+  return topic ? typed.filter((q) => q.topic === topic) : typed;
 }
 
 export function subjectOf(questionId: string): SubjectCode {

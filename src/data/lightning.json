@@ -5,7 +5,8 @@
     "statement": "Going concern is the underlying assumption stated in the 2018 Conceptual Framework.",
     "isTrue": true,
     "correction": "Chapter 3 states that financial statements are normally prepared on a going concern basis.",
-    "reference": "Conceptual Framework 3.9"
+    "reference": "Conceptual Framework 3.9",
+    "topic": "Conceptual Framework & Accounting Process"
   },
   {
     "id": "lt-far-002",
@@ -13,7 +14,8 @@
     "statement": "Under PAS 2, inventories are measured at the higher of cost and net realizable value.",
     "isTrue": false,
     "correction": "Inventories are measured at the LOWER of cost and net realizable value.",
-    "reference": "PAS 2.9"
+    "reference": "PAS 2.9",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
   },
   {
     "id": "lt-far-003",
@@ -21,7 +23,8 @@
     "statement": "LIFO is an acceptable cost formula under PAS 2.",
     "isTrue": false,
     "correction": "PAS 2 allows only specific identification, FIFO and weighted average.",
-    "reference": "PAS 2.23-25"
+    "reference": "PAS 2.23-25",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
   },
   {
     "id": "lt-far-004",
@@ -29,7 +32,8 @@
     "statement": "Internally incurred research costs are always expensed under PAS 38.",
     "isTrue": true,
     "correction": "Expenditure on research is recognized as an expense when incurred.",
-    "reference": "PAS 38.54"
+    "reference": "PAS 38.54",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
   },
   {
     "id": "lt-far-005",
@@ -37,7 +41,8 @@
     "statement": "Internally generated goodwill may be recognized as an asset.",
     "isTrue": false,
     "correction": "Internally generated goodwill is never recognized as an asset.",
-    "reference": "PAS 38.48"
+    "reference": "PAS 38.48",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
   },
   {
     "id": "lt-far-006",
@@ -45,7 +50,8 @@
     "statement": "Goodwill acquired in a business combination is not amortized but tested for impairment at least annually.",
     "isTrue": true,
     "correction": "Goodwill is tested for impairment annually and is not amortized.",
-    "reference": "PAS 36.10; PFRS 3"
+    "reference": "PAS 36.10; PFRS 3",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
   },
   {
     "id": "lt-far-007",
@@ -53,7 +59,8 @@
     "statement": "A contingent liability is recognized when an outflow is possible but not probable.",
     "isTrue": false,
     "correction": "A contingent liability is disclosed, not recognized.",
-    "reference": "PAS 37.27-28"
+    "reference": "PAS 37.27-28",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
   },
   {
     "id": "lt-far-008",
@@ -61,7 +68,8 @@
     "statement": "A provision is recognized when there is a present obligation, a probable outflow and a reliable estimate.",
     "isTrue": true,
     "correction": "These are the three recognition criteria for a provision.",
-    "reference": "PAS 37.14"
+    "reference": "PAS 37.14",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
   },
   {
     "id": "lt-far-009",
@@ -69,7 +77,8 @@
     "statement": "Under PFRS 16, lessees classify leases as finance leases or operating leases.",
     "isTrue": false,
     "correction": "Lessees apply a single model and recognize a right-of-use asset and lease liability; only lessors classify leases.",
-    "reference": "PFRS 16.22, 61"
+    "reference": "PFRS 16.22, 61",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
   },
   {
     "id": "lt-far-010",
@@ -77,7 +86,8 @@
     "statement": "A lessee may elect not to recognize a right-of-use asset for a short-term lease of 12 months or less.",
     "isTrue": true,
     "correction": "Short-term leases and leases of low-value assets may be expensed.",
-    "reference": "PFRS 16.5"
+    "reference": "PFRS 16.5",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
   },
   {
     "id": "lt-far-011",
@@ -85,7 +95,8 @@
     "statement": "A revaluation surplus on property, plant and equipment is recognized in profit or loss.",
     "isTrue": false,
     "correction": "A revaluation increase goes to OCI and accumulates in equity, unless it reverses a previous decrease.",
-    "reference": "PAS 16.39"
+    "reference": "PAS 16.39",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
   },
   {
     "id": "lt-far-012",
@@ -93,7 +104,8 @@
     "statement": "A change in an accounting estimate is applied prospectively.",
     "isTrue": true,
     "correction": "Changes in estimates affect the current and future periods only.",
-    "reference": "PAS 8.36"
+    "reference": "PAS 8.36",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
   },
   {
     "id": "lt-far-013",
@@ -101,7 +113,8 @@
     "statement": "A material prior-period error is corrected prospectively.",
     "isTrue": false,
     "correction": "Material prior-period errors are corrected retrospectively by restating comparatives.",
-    "reference": "PAS 8.42"
+    "reference": "PAS 8.42",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
   },
   {
     "id": "lt-far-014",
@@ -109,7 +122,8 @@
     "statement": "Dividends declared after the reporting period are not recognized as a liability at the reporting date.",
     "isTrue": true,
     "correction": "No obligation exists at the reporting date; they are disclosed.",
-    "reference": "PAS 10.12-13"
+    "reference": "PAS 10.12-13",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
   },
   {
     "id": "lt-far-015",
@@ -117,7 +131,8 @@
     "statement": "Treasury shares are presented as an asset.",
     "isTrue": false,
     "correction": "Treasury shares are deducted from equity.",
-    "reference": "PAS 32.33"
+    "reference": "PAS 32.33",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
   },
   {
     "id": "lt-far-016",
@@ -125,7 +140,8 @@
     "statement": "Under PFRS 15, revenue is recognized when or as a performance obligation is satisfied.",
     "isTrue": true,
     "correction": "Revenue is recognized as control of goods or services transfers.",
-    "reference": "PFRS 15.31"
+    "reference": "PFRS 15.31",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
   },
   {
     "id": "lt-far-017",
@@ -133,7 +149,8 @@
     "statement": "PFRS 15 has six steps for recognizing revenue.",
     "isTrue": false,
     "correction": "PFRS 15 has five steps.",
-    "reference": "PFRS 15 IN7"
+    "reference": "PFRS 15 IN7",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
   },
   {
     "id": "lt-far-018",
@@ -141,7 +158,8 @@
     "statement": "Basic EPS uses the weighted average number of ordinary shares outstanding during the period.",
     "isTrue": true,
     "correction": "The denominator is the weighted average ordinary shares outstanding.",
-    "reference": "PAS 33.19"
+    "reference": "PAS 33.19",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
   },
   {
     "id": "lt-far-019",
@@ -149,7 +167,8 @@
     "statement": "A share dividend issued during the year is weighted only from its issue date.",
     "isTrue": false,
     "correction": "Share dividends are treated as outstanding from the start of the earliest period presented.",
-    "reference": "PAS 33.28"
+    "reference": "PAS 33.28",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
   },
   {
     "id": "lt-far-020",
@@ -157,7 +176,8 @@
     "statement": "Deferred tax assets and liabilities are not discounted.",
     "isTrue": true,
     "correction": "PAS 12 prohibits discounting deferred tax.",
-    "reference": "PAS 12.53"
+    "reference": "PAS 12.53",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
   },
   {
     "id": "lt-far-021",
@@ -165,7 +185,8 @@
     "statement": "Remeasurements of a net defined benefit liability are recognized in profit or loss.",
     "isTrue": false,
     "correction": "Remeasurements (e.g. actuarial gains and losses) are recognized in OCI.",
-    "reference": "PAS 19.120"
+    "reference": "PAS 19.120",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
   },
   {
     "id": "lt-far-022",
@@ -173,7 +194,8 @@
     "statement": "A cash equivalent normally has a maturity of three months or less from the date of acquisition.",
     "isTrue": true,
     "correction": "Three months or less from acquisition is the usual guide.",
-    "reference": "PAS 7.7"
+    "reference": "PAS 7.7",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
   },
   {
     "id": "lt-far-023",
@@ -181,7 +203,8 @@
     "statement": "Fair value gains on equity investments at FVOCI are reclassified to profit or loss when sold.",
     "isTrue": false,
     "correction": "They are never recycled to profit or loss; they may be transferred within equity.",
-    "reference": "PFRS 9 5.7.5, B5.7.1"
+    "reference": "PFRS 9 5.7.5, B5.7.1",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
   },
   {
     "id": "lt-far-024",
@@ -189,7 +212,8 @@
     "statement": "PFRS 9 uses an expected credit loss model for impairment of financial assets.",
     "isTrue": true,
     "correction": "PFRS 9 replaced the incurred loss model with expected credit losses.",
-    "reference": "PFRS 9 5.5"
+    "reference": "PFRS 9 5.5",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
   },
   {
     "id": "lt-far-025",
@@ -197,7 +221,8 @@
     "statement": "Land is depreciated over its estimated useful life.",
     "isTrue": false,
     "correction": "Land generally has an unlimited useful life and is not depreciated.",
-    "reference": "PAS 16.58"
+    "reference": "PAS 16.58",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
   },
   {
     "id": "lt-far-026",
@@ -205,7 +230,8 @@
     "statement": "Borrowing costs directly attributable to a qualifying asset are capitalized.",
     "isTrue": true,
     "correction": "They form part of the cost of the qualifying asset.",
-    "reference": "PAS 23.8"
+    "reference": "PAS 23.8",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
   },
   {
     "id": "lt-far-027",
@@ -213,7 +239,8 @@
     "statement": "Biological assets are always measured at cost.",
     "isTrue": false,
     "correction": "They are measured at fair value less costs to sell, unless fair value cannot be measured reliably.",
-    "reference": "PAS 41.12, 30"
+    "reference": "PAS 41.12, 30",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
   },
   {
     "id": "lt-far-028",
@@ -221,7 +248,8 @@
     "statement": "Investment property may be measured using either the fair value model or the cost model.",
     "isTrue": true,
     "correction": "An entity chooses one model and applies it to all investment property.",
-    "reference": "PAS 40.30"
+    "reference": "PAS 40.30",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
   },
   {
     "id": "lt-far-029",
@@ -229,7 +257,8 @@
     "statement": "A complete set of financial statements consists only of a statement of financial position and an income statement.",
     "isTrue": false,
     "correction": "It also includes comprehensive income, changes in equity, cash flows, notes and comparatives.",
-    "reference": "PAS 1.10"
+    "reference": "PAS 1.10",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
   },
   {
     "id": "lt-far-030",
@@ -237,7 +266,8 @@
     "statement": "Notes to financial statements include material accounting policy information.",
     "isTrue": true,
     "correction": "Entities disclose material accounting policy information in the notes.",
-    "reference": "PAS 1.10, 117"
+    "reference": "PAS 1.10, 117",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
   },
   {
     "id": "lt-afar-001",
@@ -245,7 +275,8 @@
     "statement": "Without an agreement on sharing, capitalist partners share profits and losses in proportion to their capital contributions.",
     "isTrue": true,
     "correction": "Capitalist partners share by contribution; an industrial partner gets a just and equitable share of profits.",
-    "reference": "Civil Code Art. 1797"
+    "reference": "Civil Code Art. 1797",
+    "topic": "Partnership Accounting"
   },
   {
     "id": "lt-afar-002",
@@ -253,7 +284,8 @@
     "statement": "An industrial partner shares in partnership losses like capitalist partners.",
     "isTrue": false,
     "correction": "As among partners, an industrial partner is not liable for losses.",
-    "reference": "Civil Code Art. 1797"
+    "reference": "Civil Code Art. 1797",
+    "topic": "Partnership Accounting"
   },
   {
     "id": "lt-afar-003",
@@ -261,7 +293,8 @@
     "statement": "Under the bonus method, no goodwill is recorded when a partner is admitted.",
     "isTrue": true,
     "correction": "Capital is reallocated among partners; total capital equals net assets contributed.",
-    "reference": "Partnership accounting"
+    "reference": "Partnership accounting",
+    "topic": "Partnership Accounting"
   },
   {
     "id": "lt-afar-004",
@@ -269,7 +302,8 @@
     "statement": "Acquisition-related costs in a business combination are added to goodwill.",
     "isTrue": false,
     "correction": "They are expensed when incurred (debt/equity issue costs follow PAS 32/PFRS 9).",
-    "reference": "PFRS 3.53"
+    "reference": "PFRS 3.53",
+    "topic": "Business Combinations (PFRS 3)"
   },
   {
     "id": "lt-afar-005",
@@ -277,7 +311,8 @@
     "statement": "A gain on bargain purchase is recognized in profit or loss by the acquirer.",
     "isTrue": true,
     "correction": "After reassessment, the remaining gain goes to profit or loss on acquisition date.",
-    "reference": "PFRS 3.34-36"
+    "reference": "PFRS 3.34-36",
+    "topic": "Business Combinations (PFRS 3)"
   },
   {
     "id": "lt-afar-006",
@@ -285,7 +320,8 @@
     "statement": "Non-controlling interest is presented as a liability in consolidated statements.",
     "isTrue": false,
     "correction": "NCI is presented within equity, separately from the parent's equity.",
-    "reference": "PFRS 10.22"
+    "reference": "PFRS 10.22",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
   },
   {
     "id": "lt-afar-007",
@@ -293,7 +329,8 @@
     "statement": "Unrealized profit in intragroup inventory is eliminated in consolidation.",
     "isTrue": true,
     "correction": "Intragroup balances, transactions and unrealized profits are eliminated in full.",
-    "reference": "PFRS 10 B86"
+    "reference": "PFRS 10 B86",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
   },
   {
     "id": "lt-afar-008",
@@ -301,7 +338,8 @@
     "statement": "An investor holding 20% or more of the voting power is presumed NOT to have significant influence.",
     "isTrue": false,
     "correction": "Holding 20% or more is presumed to give significant influence unless clearly shown otherwise.",
-    "reference": "PAS 28.5"
+    "reference": "PAS 28.5",
+    "topic": "Joint Arrangements (PFRS 11)"
   },
   {
     "id": "lt-afar-009",
@@ -309,7 +347,8 @@
     "statement": "Under the equity method, dividends received from an associate reduce the investment.",
     "isTrue": true,
     "correction": "Distributions reduce the carrying amount of the investment.",
-    "reference": "PAS 28.10"
+    "reference": "PAS 28.10",
+    "topic": "Joint Arrangements (PFRS 11)"
   },
   {
     "id": "lt-afar-010",
@@ -317,7 +356,8 @@
     "statement": "Foreign currency monetary items are translated at historical rates at each reporting date.",
     "isTrue": false,
     "correction": "Monetary items are translated using the closing rate.",
-    "reference": "PAS 21.23"
+    "reference": "PAS 21.23",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
   },
   {
     "id": "lt-afar-011",
@@ -325,7 +365,8 @@
     "statement": "Exchange differences on settling monetary items are recognized in profit or loss.",
     "isTrue": true,
     "correction": "They are recognized in profit or loss in the period they arise.",
-    "reference": "PAS 21.28"
+    "reference": "PAS 21.28",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
   },
   {
     "id": "lt-afar-012",
@@ -333,7 +374,8 @@
     "statement": "A joint operator accounts for its interest using the equity method.",
     "isTrue": false,
     "correction": "A joint operator recognizes its share of assets, liabilities, revenues and expenses.",
-    "reference": "PFRS 11.20"
+    "reference": "PFRS 11.20",
+    "topic": "Joint Arrangements (PFRS 11)"
   },
   {
     "id": "lt-afar-013",
@@ -341,7 +383,8 @@
     "statement": "A joint venturer accounts for its interest using the equity method.",
     "isTrue": true,
     "correction": "Interests in joint ventures use the equity method under PAS 28.",
-    "reference": "PFRS 11.24"
+    "reference": "PFRS 11.24",
+    "topic": "Joint Arrangements (PFRS 11)"
   },
   {
     "id": "lt-afar-014",
@@ -349,7 +392,8 @@
     "statement": "A consignor recognizes revenue when it ships goods to the consignee.",
     "isTrue": false,
     "correction": "Revenue is recognized when control passes, usually when the consignee sells to a customer.",
-    "reference": "PFRS 15 B77-B78"
+    "reference": "PFRS 15 B77-B78",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
   },
   {
     "id": "lt-afar-015",
@@ -357,7 +401,8 @@
     "statement": "Construction revenue may be recognized over time if the customer controls the asset as it is built.",
     "isTrue": true,
     "correction": "This is one of the criteria for satisfying a performance obligation over time.",
-    "reference": "PFRS 15.35(b)"
+    "reference": "PFRS 15.35(b)",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
   },
   {
     "id": "lt-afar-016",
@@ -365,7 +410,8 @@
     "statement": "Abnormal spoilage is included in the cost of good units produced.",
     "isTrue": false,
     "correction": "Abnormal spoilage is charged as a period loss.",
-    "reference": "Cost accounting"
+    "reference": "Cost accounting",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
   },
   {
     "id": "lt-afar-017",
@@ -373,7 +419,8 @@
     "statement": "Normal spoilage is generally treated as part of the cost of good units.",
     "isTrue": true,
     "correction": "Normal spoilage is an inherent cost of production.",
-    "reference": "Cost accounting"
+    "reference": "Cost accounting",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
   },
   {
     "id": "lt-afar-018",
@@ -381,7 +428,8 @@
     "statement": "Under weighted average, beginning work in process counts only the work done this period.",
     "isTrue": false,
     "correction": "That is FIFO; weighted average combines beginning WIP with current work.",
-    "reference": "Process costing"
+    "reference": "Process costing",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
   },
   {
     "id": "lt-afar-019",
@@ -389,7 +437,8 @@
     "statement": "Activity-based costing assigns overhead using multiple activity cost drivers.",
     "isTrue": true,
     "correction": "ABC uses several drivers rather than one plant-wide rate.",
-    "reference": "Activity-based costing"
+    "reference": "Activity-based costing",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
   },
   {
     "id": "lt-afar-020",
@@ -397,7 +446,8 @@
     "statement": "In a cash flow hedge, the effective portion of the hedging gain or loss is recognized directly in profit or loss.",
     "isTrue": false,
     "correction": "The effective portion goes to OCI (cash flow hedge reserve); only the ineffective portion goes to profit or loss.",
-    "reference": "PFRS 9 6.5.11"
+    "reference": "PFRS 9 6.5.11",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
   },
   {
     "id": "lt-afar-021",
@@ -405,7 +455,8 @@
     "statement": "In separate financial statements, investments in subsidiaries may be carried at cost, under PFRS 9, or using the equity method.",
     "isTrue": true,
     "correction": "PAS 27 allows any of these three, applied consistently to each category of investment.",
-    "reference": "PAS 27.10"
+    "reference": "PAS 27.10",
+    "topic": "Separate Financial Statements (PAS 27)"
   },
   {
     "id": "lt-afar-022",
@@ -413,7 +464,8 @@
     "statement": "A Notice of Cash Allocation authorizes an agency to incur obligations.",
     "isTrue": false,
     "correction": "An allotment authorizes obligations; the NCA is the authority to pay them.",
-    "reference": "GAM for NGAs"
+    "reference": "GAM for NGAs",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
   },
   {
     "id": "lt-afar-023",
@@ -421,7 +473,8 @@
     "statement": "The GAM for National Government Agencies prescribes the accrual basis of accounting.",
     "isTrue": true,
     "correction": "The GAM (COA Circular 2015-007) adopts the accrual basis.",
-    "reference": "GAM for NGAs"
+    "reference": "GAM for NGAs",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
   },
   {
     "id": "lt-afar-024",
@@ -429,7 +482,8 @@
     "statement": "In liquidation, unsecured creditors with priority are paid after unsecured creditors without priority.",
     "isTrue": false,
     "correction": "Creditors with priority are paid before those without priority.",
-    "reference": "Corporate liquidation"
+    "reference": "Corporate liquidation",
+    "topic": "Corporate Liquidation"
   },
   {
     "id": "lt-afar-025",
@@ -437,7 +491,8 @@
     "statement": "Fully secured creditors are paid from the proceeds of the assets pledged to them.",
     "isTrue": true,
     "correction": "Any excess goes to the free assets for other creditors.",
-    "reference": "Corporate liquidation"
+    "reference": "Corporate liquidation",
+    "topic": "Corporate Liquidation"
   },
   {
     "id": "lt-afar-026",
@@ -445,7 +500,8 @@
     "statement": "Under PFRS 10, control requires owning more than 50% of the voting shares.",
     "isTrue": false,
     "correction": "Control can exist without a majority, e.g. through contractual rights or de facto power.",
-    "reference": "PFRS 10.B41-B46"
+    "reference": "PFRS 10.B41-B46",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
   },
   {
     "id": "lt-afar-027",
@@ -453,7 +509,8 @@
     "statement": "Under the full goodwill method, goodwill includes the portion attributable to NCI.",
     "isTrue": true,
     "correction": "Measuring NCI at fair value includes NCI's share of goodwill.",
-    "reference": "PFRS 3.19"
+    "reference": "PFRS 3.19",
+    "topic": "Business Combinations (PFRS 3)"
   },
   {
     "id": "lt-afar-028",
@@ -461,7 +518,8 @@
     "statement": "The Investment in Branch account appears in the combined financial statements.",
     "isTrue": false,
     "correction": "Reciprocal Home Office and Branch accounts are eliminated.",
-    "reference": "Home office and branch accounting"
+    "reference": "Home office and branch accounting",
+    "topic": "Home Office, Branch, and Agency Transactions"
   },
   {
     "id": "lt-afar-029",
@@ -469,7 +527,8 @@
     "statement": "Paying a retiring partner more than his capital balance can be treated as a bonus to him.",
     "isTrue": true,
     "correction": "Under the bonus method the excess is charged to the remaining partners' capital.",
-    "reference": "Partnership accounting"
+    "reference": "Partnership accounting",
+    "topic": "Partnership Accounting"
   },
   {
     "id": "lt-afar-030",
@@ -477,7 +536,8 @@
     "statement": "A partnership is dissolved only when all partners agree to dissolve it.",
     "isTrue": false,
     "correction": "Dissolution also results from events like withdrawal, death or insolvency of a partner.",
-    "reference": "Civil Code Arts. 1828, 1830"
+    "reference": "Civil Code Arts. 1828, 1830",
+    "topic": "Partnership Accounting"
   },
   {
     "id": "lt-aud-001",
@@ -485,7 +545,8 @@
     "statement": "An audit provides reasonable, not absolute, assurance.",
     "isTrue": true,
     "correction": "Inherent limitations make absolute assurance impossible.",
-    "reference": "PSA 200.5"
+    "reference": "PSA 200.5",
+    "topic": "Fundamentals of Auditing and Assurance Services"
   },
   {
     "id": "lt-aud-002",
@@ -493,7 +554,8 @@
     "statement": "Detection risk can be reduced to zero by doing more procedures.",
     "isTrue": false,
     "correction": "Detection risk can be reduced but never eliminated.",
-    "reference": "PSA 200 A44-A45"
+    "reference": "PSA 200 A44-A45",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
   },
   {
     "id": "lt-aud-003",
@@ -501,7 +563,8 @@
     "statement": "Audit risk is a function of the risks of material misstatement and detection risk.",
     "isTrue": true,
     "correction": "AR = RMM x DR.",
-    "reference": "PSA 200 A34"
+    "reference": "PSA 200 A34",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
   },
   {
     "id": "lt-aud-004",
@@ -509,7 +572,8 @@
     "statement": "When the assessed risk of material misstatement is high, the auditor accepts a higher detection risk.",
     "isTrue": false,
     "correction": "Higher assessed risk means a LOWER acceptable detection risk.",
-    "reference": "PSA 200 A43"
+    "reference": "PSA 200 A43",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
   },
   {
     "id": "lt-aud-005",
@@ -517,7 +581,8 @@
     "statement": "Negative confirmations give less persuasive evidence than positive confirmations.",
     "isTrue": true,
     "correction": "A non-response to a negative request does not prove the balance is correct.",
-    "reference": "PSA 505.15, A23"
+    "reference": "PSA 505.15, A23",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
   },
   {
     "id": "lt-aud-006",
@@ -525,7 +590,8 @@
     "statement": "Observing the inventory count mainly tests the valuation assertion.",
     "isTrue": false,
     "correction": "It mainly tests existence.",
-    "reference": "PSA 501"
+    "reference": "PSA 501",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
   },
   {
     "id": "lt-aud-007",
@@ -533,7 +599,8 @@
     "statement": "Vouching from recorded entries to documents tests existence or occurrence.",
     "isTrue": true,
     "correction": "Starting from the records tests whether recorded items are real.",
-    "reference": "Audit evidence"
+    "reference": "Audit evidence",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
   },
   {
     "id": "lt-aud-008",
@@ -541,7 +608,8 @@
     "statement": "Lapping is mainly concealed through year-end transfers between bank accounts.",
     "isTrue": false,
     "correction": "That describes kiting; lapping applies later collections to earlier accounts.",
-    "reference": "Audit of cash and receivables"
+    "reference": "Audit of cash and receivables",
+    "topic": "Audit of Cash and Cash Equivalents"
   },
   {
     "id": "lt-aud-009",
@@ -549,7 +617,8 @@
     "statement": "A disclaimer is issued when possible effects of a scope limitation are material and pervasive.",
     "isTrue": true,
     "correction": "Material and pervasive inability to obtain evidence leads to a disclaimer.",
-    "reference": "PSA 705 (Revised).9"
+    "reference": "PSA 705 (Revised).9",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
   },
   {
     "id": "lt-aud-010",
@@ -557,7 +626,8 @@
     "statement": "An Emphasis of Matter paragraph modifies the auditor's opinion.",
     "isTrue": false,
     "correction": "It draws attention to a matter but does not modify the opinion.",
-    "reference": "PSA 706 (Revised).8-9"
+    "reference": "PSA 706 (Revised).8-9",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
   },
   {
     "id": "lt-aud-011",
@@ -565,7 +635,8 @@
     "statement": "Key audit matters must be communicated in auditor's reports on publicly traded (listed) entities.",
     "isTrue": true,
     "correction": "PSA 701 applies to publicly traded entities, the term replacing \"listed entities\" for periods beginning on or after December 15, 2026.",
-    "reference": "PSA 701.5"
+    "reference": "PSA 701.5",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
   },
   {
     "id": "lt-aud-012",
@@ -573,7 +644,8 @@
     "statement": "The auditor is responsible for preparing the financial statements.",
     "isTrue": false,
     "correction": "Management is responsible for preparing them.",
-    "reference": "PSA 200.4"
+    "reference": "PSA 200.4",
+    "topic": "Fundamentals of Auditing and Assurance Services"
   },
   {
     "id": "lt-aud-013",
@@ -581,7 +653,8 @@
     "statement": "Professional skepticism includes being alert to evidence that contradicts other evidence.",
     "isTrue": true,
     "correction": "It includes alertness to contradictory evidence and possible fraud.",
-    "reference": "PSA 200 A20"
+    "reference": "PSA 200 A20",
+    "topic": "Fundamentals of Auditing and Assurance Services"
   },
   {
     "id": "lt-aud-014",
@@ -589,7 +662,8 @@
     "statement": "Threats to independence arise only from financial interests in the client.",
     "isTrue": false,
     "correction": "Threats include self-interest, self-review, advocacy, familiarity and intimidation.",
-    "reference": "Code of Ethics 120.6"
+    "reference": "Code of Ethics 120.6",
+    "topic": "Governance, Professional Ethics, and Quality Management"
   },
   {
     "id": "lt-aud-015",
@@ -597,7 +671,8 @@
     "statement": "Auditing records the firm itself prepared creates a self-review threat.",
     "isTrue": true,
     "correction": "The firm would evaluate its own work.",
-    "reference": "Code of Ethics 120.6"
+    "reference": "Code of Ethics 120.6",
+    "topic": "Governance, Professional Ethics, and Quality Management"
   },
   {
     "id": "lt-aud-016",
@@ -605,7 +680,8 @@
     "statement": "An audit team member may keep an immaterial direct financial interest in the audit client.",
     "isTrue": false,
     "correction": "No direct financial interest is allowed, regardless of materiality.",
-    "reference": "Code of Ethics R510.4"
+    "reference": "Code of Ethics R510.4",
+    "topic": "Governance, Professional Ethics, and Quality Management"
   },
   {
     "id": "lt-aud-017",
@@ -613,7 +689,8 @@
     "statement": "Sampling risk exists because the auditor examines less than the whole population.",
     "isTrue": true,
     "correction": "A sample may not represent the population.",
-    "reference": "PSA 530.5"
+    "reference": "PSA 530.5",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
   },
   {
     "id": "lt-aud-018",
@@ -621,7 +698,8 @@
     "statement": "A higher tolerable misstatement requires a larger sample.",
     "isTrue": false,
     "correction": "Higher tolerable misstatement allows a SMALLER sample.",
-    "reference": "PSA 530 Appendix 3"
+    "reference": "PSA 530 Appendix 3",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
   },
   {
     "id": "lt-aud-019",
@@ -629,7 +707,8 @@
     "statement": "Analytical procedures are required near the end of the audit for the overall conclusion.",
     "isTrue": true,
     "correction": "PSA 520 requires them in forming an overall conclusion.",
-    "reference": "PSA 520.6"
+    "reference": "PSA 520.6",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
   },
   {
     "id": "lt-aud-020",
@@ -637,7 +716,8 @@
     "statement": "Analytical procedures may never be used as substantive procedures.",
     "isTrue": false,
     "correction": "Substantive analytical procedures are allowed and often used.",
-    "reference": "PSA 520.5"
+    "reference": "PSA 520.5",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
   },
   {
     "id": "lt-aud-021",
@@ -645,7 +725,8 @@
     "statement": "Written representations do not replace other audit evidence the auditor needs.",
     "isTrue": true,
     "correction": "They support but do not substitute for other evidence.",
-    "reference": "PSA 580.4"
+    "reference": "PSA 580.4",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
   },
   {
     "id": "lt-aud-022",
@@ -653,7 +734,8 @@
     "statement": "Facts discovered after the auditor's report date can never require auditor action.",
     "isTrue": false,
     "correction": "If such facts would have changed the report, the auditor must respond.",
-    "reference": "PSA 560.10-17"
+    "reference": "PSA 560.10-17",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
   },
   {
     "id": "lt-aud-023",
@@ -661,7 +743,8 @@
     "statement": "Segregation of duties separates authorization, recording and custody of assets.",
     "isTrue": true,
     "correction": "No one person should control all three.",
-    "reference": "Internal control"
+    "reference": "Internal control",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
   },
   {
     "id": "lt-aud-024",
@@ -669,7 +752,8 @@
     "statement": "General IT controls apply only to a single application such as payroll.",
     "isTrue": false,
     "correction": "Information processing (application) controls are specific; general IT controls cover the whole IT environment.",
-    "reference": "PSA 315 (Revised 2019)"
+    "reference": "PSA 315 (Revised 2019)",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
   },
   {
     "id": "lt-aud-025",
@@ -677,7 +761,8 @@
     "statement": "Check digits are an example of an information processing (application) control over input.",
     "isTrue": true,
     "correction": "They validate codes such as account numbers on entry.",
-    "reference": "IT controls"
+    "reference": "IT controls",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
   },
   {
     "id": "lt-aud-026",
@@ -685,7 +770,8 @@
     "statement": "Under PSA 700 (Revised), only reports on publicly traded entities put the Opinion section first.",
     "isTrue": false,
     "correction": "PSA 700 requires the Opinion section first in all auditor's reports.",
-    "reference": "PSA 700 (Revised), para. 23"
+    "reference": "PSA 700 (Revised), para. 23",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
   },
   {
     "id": "lt-aud-027",
@@ -693,7 +779,8 @@
     "statement": "Fraud risk factors include incentive or pressure, opportunity and rationalization.",
     "isTrue": true,
     "correction": "These are the three conditions often present when fraud occurs.",
-    "reference": "PSA 240 A1"
+    "reference": "PSA 240 A1",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
   },
   {
     "id": "lt-aud-028",
@@ -701,7 +788,8 @@
     "statement": "An auditor must detect every fraud, however small.",
     "isTrue": false,
     "correction": "The auditor aims to detect material misstatement due to fraud, with reasonable assurance.",
-    "reference": "PSA 240.5"
+    "reference": "PSA 240.5",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
   },
   {
     "id": "lt-aud-029",
@@ -709,7 +797,8 @@
     "statement": "Audit documentation should let an experienced auditor with no link to the audit understand the work.",
     "isTrue": true,
     "correction": "This is the PSA 230 standard for documentation.",
-    "reference": "PSA 230.8"
+    "reference": "PSA 230.8",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
   },
   {
     "id": "lt-aud-030",
@@ -717,7 +806,8 @@
     "statement": "Analyzing repairs and maintenance expense mainly detects overstated PPE.",
     "isTrue": false,
     "correction": "It mainly detects capital expenditures wrongly expensed, i.e. understated PPE.",
-    "reference": "Audit of PPE"
+    "reference": "Audit of PPE",
+    "topic": "Audit of PPE, Intangibles, and Investments"
   },
   {
     "id": "lt-tax-001",
@@ -725,7 +815,8 @@
     "statement": "The power of taxation is inherent in the State and exists even without a constitutional grant.",
     "isTrue": true,
     "correction": "Taxation is an inherent power; the Constitution only limits it.",
-    "reference": "Principles of taxation"
+    "reference": "Principles of taxation",
+    "topic": "Principles of Taxation & Tax Administration"
   },
   {
     "id": "lt-tax-002",
@@ -733,7 +824,8 @@
     "statement": "Tax evasion is a legal way of reducing taxes.",
     "isTrue": false,
     "correction": "Evasion is illegal; avoidance is the legal way.",
-    "reference": "Principles of taxation"
+    "reference": "Principles of taxation",
+    "topic": "Principles of Taxation & Tax Administration"
   },
   {
     "id": "lt-tax-003",
@@ -741,7 +833,8 @@
     "statement": "Tax exemptions are construed strictly against the taxpayer.",
     "isTrue": true,
     "correction": "Exemptions are construed strictissimi juris against the claimant.",
-    "reference": "Principles of taxation"
+    "reference": "Principles of taxation",
+    "topic": "Principles of Taxation & Tax Administration"
   },
   {
     "id": "lt-tax-004",
@@ -749,7 +842,8 @@
     "statement": "The regular corporate income tax rate for domestic corporations in 2026 is 30%.",
     "isTrue": false,
     "correction": "It is 25%, or 20% for qualifying MSME domestic corporations and RBEs under the Enhanced Deductions Regime.",
-    "reference": "NIRC Sec. 27(A) as amended by RA 11534 and RA 12066"
+    "reference": "NIRC Sec. 27(A) as amended by RA 11534 and RA 12066",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
   },
   {
     "id": "lt-tax-005",
@@ -757,7 +851,8 @@
     "statement": "MCIT applies from the fourth taxable year after a corporation starts operations.",
     "isTrue": true,
     "correction": "MCIT starts on the fourth taxable year following commencement of business.",
-    "reference": "NIRC Sec. 27(E)"
+    "reference": "NIRC Sec. 27(E)",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
   },
   {
     "id": "lt-tax-006",
@@ -765,7 +860,8 @@
     "statement": "The MCIT rate in 2026 is 1% of gross income.",
     "isTrue": false,
     "correction": "The temporary 1% rate ended June 30, 2023; it is 2%.",
-    "reference": "NIRC Sec. 27(E); RA 11534"
+    "reference": "NIRC Sec. 27(E); RA 11534",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
   },
   {
     "id": "lt-tax-007",
@@ -773,7 +869,8 @@
     "statement": "The estate tax rate under the TRAIN Law is 6% of the net estate.",
     "isTrue": true,
     "correction": "TRAIN set a flat 6% rate.",
-    "reference": "NIRC Sec. 84"
+    "reference": "NIRC Sec. 84",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
   },
   {
     "id": "lt-tax-008",
@@ -781,7 +878,8 @@
     "statement": "Donations to relatives are exempt from donor's tax.",
     "isTrue": false,
     "correction": "Donor's tax is imposed on the donor at 6% of annual net gifts above P250,000, regardless of whether the donee is a relative or stranger (subject to Sec. 101 exemptions).",
-    "reference": "NIRC Sec. 99"
+    "reference": "NIRC Sec. 99",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
   },
   {
     "id": "lt-tax-009",
@@ -789,7 +887,8 @@
     "statement": "The standard deduction for a citizen or resident decedent is P5,000,000.",
     "isTrue": true,
     "correction": "TRAIN raised it to P5,000,000.",
-    "reference": "NIRC Sec. 86(A)(1)"
+    "reference": "NIRC Sec. 86(A)(1)",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
   },
   {
     "id": "lt-tax-010",
@@ -797,7 +896,8 @@
     "statement": "The family home deduction has no limit.",
     "isTrue": false,
     "correction": "It is limited to P10,000,000.",
-    "reference": "NIRC Sec. 86(A)(7)"
+    "reference": "NIRC Sec. 86(A)(7)",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
   },
   {
     "id": "lt-tax-011",
@@ -805,7 +905,8 @@
     "statement": "The VAT rate on sales of goods and services is 12%.",
     "isTrue": true,
     "correction": "12% applies to sales of goods, properties and services.",
-    "reference": "NIRC Secs. 106, 108"
+    "reference": "NIRC Secs. 106, 108",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
   },
   {
     "id": "lt-tax-012",
@@ -813,7 +914,8 @@
     "statement": "The VAT registration threshold is P1,919,500 of annual gross sales.",
     "isTrue": false,
     "correction": "It is P3,000,000.",
-    "reference": "NIRC Sec. 109(1)(CC)"
+    "reference": "NIRC Sec. 109(1)(CC)",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
   },
   {
     "id": "lt-tax-013",
@@ -821,7 +923,8 @@
     "statement": "Individuals who opt for the 8% income tax are exempt from the 3% percentage tax.",
     "isTrue": true,
     "correction": "The 8% tax is in lieu of graduated income tax and percentage tax.",
-    "reference": "NIRC Sec. 24(A)(2)(b)"
+    "reference": "NIRC Sec. 24(A)(2)(b)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
   },
   {
     "id": "lt-tax-014",
@@ -829,7 +932,8 @@
     "statement": "Purely compensation income earners may opt for the 8% income tax.",
     "isTrue": false,
     "correction": "Only self-employed individuals and professionals may opt for it.",
-    "reference": "NIRC Sec. 24(A)(2)(b)"
+    "reference": "NIRC Sec. 24(A)(2)(b)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
   },
   {
     "id": "lt-tax-015",
@@ -837,7 +941,8 @@
     "statement": "Interest on peso bank deposits of individuals is subject to a 20% final tax.",
     "isTrue": true,
     "correction": "This is the general final tax rate on bank interest.",
-    "reference": "NIRC Sec. 24(B)(1)"
+    "reference": "NIRC Sec. 24(B)(1)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
   },
   {
     "id": "lt-tax-016",
@@ -845,7 +950,8 @@
     "statement": "A protest against a final assessment must be filed within 60 days from receipt.",
     "isTrue": false,
     "correction": "The protest must be filed within 30 days; for a request for reinvestigation, supporting documents follow within 60 days from filing.",
-    "reference": "NIRC Sec. 228"
+    "reference": "NIRC Sec. 228",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
   },
   {
     "id": "lt-tax-017",
@@ -853,7 +959,8 @@
     "statement": "A taxpayer may appeal the CIR's denial of a protest to the CTA within 30 days from receipt.",
     "isTrue": true,
     "correction": "Appeal to the CTA is within 30 days from receipt of the decision.",
-    "reference": "NIRC Sec. 228"
+    "reference": "NIRC Sec. 228",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
   },
   {
     "id": "lt-tax-018",
@@ -861,7 +968,8 @@
     "statement": "The ordinary period to assess taxes is five years from filing the return.",
     "isTrue": false,
     "correction": "It is three years from the deadline or actual filing, whichever is later.",
-    "reference": "NIRC Sec. 203"
+    "reference": "NIRC Sec. 203",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
   },
   {
     "id": "lt-tax-019",
@@ -869,7 +977,8 @@
     "statement": "The surcharge for late payment is generally 25%, and 50% for willful neglect or fraud.",
     "isTrue": true,
     "correction": "These are the general surcharge rates (lower rates apply to micro and small taxpayers).",
-    "reference": "NIRC Sec. 248; RA 11976"
+    "reference": "NIRC Sec. 248; RA 11976",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
   },
   {
     "id": "lt-tax-020",
@@ -877,7 +986,8 @@
     "statement": "De minimis benefits are subject to the 35% fringe benefit tax.",
     "isTrue": false,
     "correction": "De minimis benefits are exempt.",
-    "reference": "NIRC Sec. 33(C)(4); RR 2-98 as amended by RR 29-2025"
+    "reference": "NIRC Sec. 33(C)(4); RR 2-98 as amended by RR 29-2025",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
   },
   {
     "id": "lt-tax-021",
@@ -885,7 +995,8 @@
     "statement": "Fringe benefits of managerial employees are taxed at 35% of their grossed-up value.",
     "isTrue": true,
     "correction": "The employer pays the fringe benefit tax.",
-    "reference": "NIRC Sec. 33"
+    "reference": "NIRC Sec. 33",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
   },
   {
     "id": "lt-tax-022",
@@ -893,7 +1004,8 @@
     "statement": "A general professional partnership pays income tax at 25% of its net income.",
     "isTrue": false,
     "correction": "A GPP is exempt; partners are taxed on their distributive shares.",
-    "reference": "NIRC Sec. 26"
+    "reference": "NIRC Sec. 26",
+    "topic": "Partnerships, Estates & Trusts Taxation"
   },
   {
     "id": "lt-tax-023",
@@ -901,7 +1013,8 @@
     "statement": "Provinces may impose real property tax of up to 1% of assessed value.",
     "isTrue": true,
     "correction": "Cities and Metro Manila municipalities may impose up to 2%.",
-    "reference": "RA 7160 Sec. 233"
+    "reference": "RA 7160 Sec. 233",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
   },
   {
     "id": "lt-tax-024",
@@ -909,7 +1022,8 @@
     "statement": "Local government units may impose income tax on individuals.",
     "isTrue": false,
     "correction": "LGUs cannot levy income tax except on banks and financial institutions.",
-    "reference": "RA 7160 Sec. 133(a)"
+    "reference": "RA 7160 Sec. 133(a)",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
   },
   {
     "id": "lt-tax-025",
@@ -917,7 +1031,8 @@
     "statement": "Minimum wage earners' minimum wage, holiday and overtime pay are exempt from income tax.",
     "isTrue": true,
     "correction": "These are exempt for statutory minimum wage earners.",
-    "reference": "NIRC Sec. 24(A)(2)"
+    "reference": "NIRC Sec. 24(A)(2)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
   },
   {
     "id": "lt-tax-026",
@@ -925,7 +1040,8 @@
     "statement": "13th month pay and other benefits are fully taxable whatever the amount.",
     "isTrue": false,
     "correction": "They are exempt up to P90,000.",
-    "reference": "NIRC Sec. 32(B)(7)(e)"
+    "reference": "NIRC Sec. 32(B)(7)(e)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
   },
   {
     "id": "lt-tax-027",
@@ -933,7 +1049,8 @@
     "statement": "Under the EOPT Act, VAT on services is based on gross sales rather than gross receipts.",
     "isTrue": true,
     "correction": "RA 11976 shifted VAT on services to an accrual (gross sales) basis.",
-    "reference": "RA 11976"
+    "reference": "RA 11976",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
   },
   {
     "id": "lt-tax-028",
@@ -941,7 +1058,8 @@
     "statement": "The stock transaction tax on listed shares is 0.6% in 2026.",
     "isTrue": false,
     "correction": "CMEPA cut it to 0.1% from July 1, 2025.",
-    "reference": "NIRC Sec. 127 as amended by RA 12214"
+    "reference": "NIRC Sec. 127 as amended by RA 12214",
+    "topic": "Percentage Taxes"
   },
   {
     "id": "lt-tax-029",
@@ -949,7 +1067,8 @@
     "statement": "A claim for refund of tax wrongly paid must be filed with the CIR within two years from payment.",
     "isTrue": true,
     "correction": "This is the two-year period under Sec. 229.",
-    "reference": "NIRC Sec. 229"
+    "reference": "NIRC Sec. 229",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
   },
   {
     "id": "lt-tax-030",
@@ -957,7 +1076,8 @@
     "statement": "Congress may apply any tax law retroactively without limit.",
     "isTrue": false,
     "correction": "Tax laws are generally prospective; retroactivity must be express and not harsh or oppressive.",
-    "reference": "Principles of taxation"
+    "reference": "Principles of taxation",
+    "topic": "Principles of Taxation & Tax Administration"
   },
   {
     "id": "lt-rfbt-001",
@@ -965,7 +1085,8 @@
     "statement": "Law, contracts, quasi-contracts, delicts and quasi-delicts are the sources of obligations.",
     "isTrue": true,
     "correction": "These are the five sources under Art. 1157.",
-    "reference": "Civil Code Art. 1157"
+    "reference": "Civil Code Art. 1157",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
   },
   {
     "id": "lt-rfbt-002",
@@ -973,7 +1094,8 @@
     "statement": "When there are several debtors, the obligation is presumed solidary.",
     "isTrue": false,
     "correction": "It is presumed joint; solidarity must be expressly stated or required by law.",
-    "reference": "Civil Code Art. 1207"
+    "reference": "Civil Code Art. 1207",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
   },
   {
     "id": "lt-rfbt-003",
@@ -981,7 +1103,8 @@
     "statement": "A creditor may demand the entire amount from any one solidary debtor.",
     "isTrue": true,
     "correction": "Each solidary debtor is liable for the whole obligation.",
-    "reference": "Civil Code Art. 1216"
+    "reference": "Civil Code Art. 1216",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
   },
   {
     "id": "lt-rfbt-004",
@@ -989,7 +1112,8 @@
     "statement": "Novation is presumed whenever the terms of an obligation change.",
     "isTrue": false,
     "correction": "Novation is never presumed; it must be express or the old and new obligations incompatible.",
-    "reference": "Civil Code Art. 1292"
+    "reference": "Civil Code Art. 1292",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
   },
   {
     "id": "lt-rfbt-005",
@@ -997,7 +1121,8 @@
     "statement": "Consent obtained through fraud makes a contract voidable.",
     "isTrue": true,
     "correction": "Vitiated consent makes the contract voidable.",
-    "reference": "Civil Code Arts. 1330, 1390"
+    "reference": "Civil Code Arts. 1330, 1390",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
   },
   {
     "id": "lt-rfbt-006",
@@ -1005,7 +1130,8 @@
     "statement": "A void contract can be ratified by the parties.",
     "isTrue": false,
     "correction": "Void contracts cannot be ratified.",
-    "reference": "Civil Code Art. 1409"
+    "reference": "Civil Code Art. 1409",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
   },
   {
     "id": "lt-rfbt-007",
@@ -1013,7 +1139,8 @@
     "statement": "An action to declare a void contract inexistent does not prescribe.",
     "isTrue": true,
     "correction": "It is imprescriptible.",
-    "reference": "Civil Code Art. 1410"
+    "reference": "Civil Code Art. 1410",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
   },
   {
     "id": "lt-rfbt-008",
@@ -1021,7 +1148,8 @@
     "statement": "An oral sale of land worth P2,000,000 is void.",
     "isTrue": false,
     "correction": "It is unenforceable under the Statute of Frauds, not void.",
-    "reference": "Civil Code Art. 1403(2)"
+    "reference": "Civil Code Art. 1403(2)",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
   },
   {
     "id": "lt-rfbt-009",
@@ -1029,7 +1157,8 @@
     "statement": "In a sale, ownership passes to the buyer upon delivery.",
     "isTrue": true,
     "correction": "Ownership is transferred by actual or constructive delivery.",
-    "reference": "Civil Code Art. 1477"
+    "reference": "Civil Code Art. 1477",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
   },
   {
     "id": "lt-rfbt-010",
@@ -1037,7 +1166,8 @@
     "statement": "Earnest money is separate from the price.",
     "isTrue": false,
     "correction": "Earnest money is part of the price and proof of perfection.",
-    "reference": "Civil Code Art. 1482"
+    "reference": "Civil Code Art. 1482",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
   },
   {
     "id": "lt-rfbt-011",
@@ -1045,7 +1175,8 @@
     "statement": "Pactum commissorium is void.",
     "isTrue": true,
     "correction": "Under Art. 2088 (applicable to real estate mortgages), the creditor cannot automatically appropriate the mortgaged property upon default (movable collateral is now governed by RA 11057 / PPSA).",
-    "reference": "Civil Code Art. 2088; RA 11057 Secs. 54, 66"
+    "reference": "Civil Code Art. 2088; RA 11057 Secs. 54, 66",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
   },
   {
     "id": "lt-rfbt-012",
@@ -1053,7 +1184,8 @@
     "statement": "Under the Personal Property Security Act (PPSA), a security interest over movable property can only be perfected by delivering possession to the creditor.",
     "isTrue": false,
     "correction": "Under the PPSA, a security interest may be perfected by notice registration (grantor keeps possession), possession or control.",
-    "reference": "RA 11057 (PPSA) Sec. 12"
+    "reference": "RA 11057 (PPSA) Sec. 12",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
   },
   {
     "id": "lt-rfbt-013",
@@ -1061,7 +1193,8 @@
     "statement": "A guarantor generally has the benefit of excussion.",
     "isTrue": true,
     "correction": "The creditor must first exhaust the debtor's property.",
-    "reference": "Civil Code Art. 2058"
+    "reference": "Civil Code Art. 2058",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
   },
   {
     "id": "lt-rfbt-014",
@@ -1069,7 +1202,8 @@
     "statement": "A surety may require the creditor to exhaust the debtor's property first.",
     "isTrue": false,
     "correction": "A surety is solidarily bound and has no benefit of excussion.",
-    "reference": "Civil Code Arts. 2047, 2059"
+    "reference": "Civil Code Arts. 2047, 2059",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
   },
   {
     "id": "lt-rfbt-015",
@@ -1077,7 +1211,8 @@
     "statement": "Commodatum is essentially gratuitous.",
     "isTrue": true,
     "correction": "If compensation is involved, it is a lease, not commodatum.",
-    "reference": "Civil Code Art. 1933"
+    "reference": "Civil Code Art. 1933",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
   },
   {
     "id": "lt-rfbt-016",
@@ -1085,7 +1220,8 @@
     "statement": "As among partners, an industrial partner shares in partnership losses.",
     "isTrue": false,
     "correction": "An industrial partner is not liable for losses as among partners.",
-    "reference": "Civil Code Art. 1797"
+    "reference": "Civil Code Art. 1797",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)"
   },
   {
     "id": "lt-rfbt-017",
@@ -1093,7 +1229,8 @@
     "statement": "A limited partner who takes part in controlling the business becomes liable as a general partner.",
     "isTrue": true,
     "correction": "Participating in control removes limited liability.",
-    "reference": "Civil Code Art. 1848"
+    "reference": "Civil Code Art. 1848",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)"
   },
   {
     "id": "lt-rfbt-018",
@@ -1101,7 +1238,8 @@
     "statement": "A corporation must have at least five incorporators under the Revised Corporation Code.",
     "isTrue": false,
     "correction": "It may have one to fifteen incorporators.",
-    "reference": "RA 11232 Sec. 10"
+    "reference": "RA 11232 Sec. 10",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
   },
   {
     "id": "lt-rfbt-019",
@@ -1109,7 +1247,8 @@
     "statement": "Corporations have perpetual existence unless their articles provide otherwise.",
     "isTrue": true,
     "correction": "The Revised Corporation Code made existence perpetual by default.",
-    "reference": "RA 11232 Sec. 11"
+    "reference": "RA 11232 Sec. 11",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
   },
   {
     "id": "lt-rfbt-020",
@@ -1117,7 +1256,8 @@
     "statement": "Banks and insurance companies may be organized as One Person Corporations.",
     "isTrue": false,
     "correction": "They cannot incorporate as OPCs.",
-    "reference": "RA 11232 Sec. 116"
+    "reference": "RA 11232 Sec. 116",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
   },
   {
     "id": "lt-rfbt-021",
@@ -1125,7 +1265,8 @@
     "statement": "A dissenting stockholder may exercise the appraisal right in a merger.",
     "isTrue": true,
     "correction": "Merger or consolidation is one of the instances for appraisal.",
-    "reference": "RA 11232 Sec. 80"
+    "reference": "RA 11232 Sec. 80",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
   },
   {
     "id": "lt-rfbt-022",
@@ -1133,7 +1274,8 @@
     "statement": "A primary cooperative may be registered with fewer than 15 members.",
     "isTrue": false,
     "correction": "At least 15 natural persons are needed.",
-    "reference": "RA 9520 Art. 10"
+    "reference": "RA 9520 Art. 10",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)"
   },
   {
     "id": "lt-rfbt-023",
@@ -1141,7 +1283,8 @@
     "statement": "Under BP 22, knowledge of insufficient funds is presumed if the drawer does not pay within five banking days after notice of dishonor.",
     "isTrue": true,
     "correction": "This is the prima facie presumption of knowledge.",
-    "reference": "BP 22 Sec. 2"
+    "reference": "BP 22 Sec. 2",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
   },
   {
     "id": "lt-rfbt-024",
@@ -1149,7 +1292,8 @@
     "statement": "Under AMLA, a covered transaction is any cash transaction over P100,000.",
     "isTrue": false,
     "correction": "Generally it is a cash transaction over P500,000 within one banking day.",
-    "reference": "RA 9160 as amended"
+    "reference": "RA 9160 as amended",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
   },
   {
     "id": "lt-rfbt-025",
@@ -1157,7 +1301,8 @@
     "statement": "A patent for an invention lasts 20 years from the filing date.",
     "isTrue": true,
     "correction": "The patent term runs from the filing date of the application.",
-    "reference": "RA 8293 Sec. 54"
+    "reference": "RA 8293 Sec. 54",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
   },
   {
     "id": "lt-rfbt-026",
@@ -1165,7 +1310,8 @@
     "statement": "Copyright protection requires registration with the IPO.",
     "isTrue": false,
     "correction": "Works are protected from the moment of creation.",
-    "reference": "RA 8293 Sec. 172.2"
+    "reference": "RA 8293 Sec. 172.2",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
   },
   {
     "id": "lt-rfbt-027",
@@ -1173,7 +1319,8 @@
     "statement": "Health records are sensitive personal information under the Data Privacy Act.",
     "isTrue": true,
     "correction": "Health information is listed as sensitive personal information.",
-    "reference": "RA 10173 Sec. 3(l)"
+    "reference": "RA 10173 Sec. 3(l)",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
   },
   {
     "id": "lt-rfbt-028",
@@ -1181,7 +1328,8 @@
     "statement": "PDIC insures deposits up to P500,000 per depositor per bank in 2026.",
     "isTrue": false,
     "correction": "Coverage is P1,000,000 since March 15, 2025.",
-    "reference": "RA 3591 as amended by RA 11840"
+    "reference": "RA 3591 as amended by RA 11840",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
   },
   {
     "id": "lt-rfbt-029",
@@ -1189,7 +1337,8 @@
     "statement": "Under the Maceda Law, a residential real estate buyer who paid at least two years of installments gets at least 50% of total payments back on cancellation.",
     "isTrue": true,
     "correction": "The Maceda Law grants a cash surrender value of at least 50%.",
-    "reference": "RA 6552 Sec. 3(b)"
+    "reference": "RA 6552 Sec. 3(b)",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
   },
   {
     "id": "lt-rfbt-030",
@@ -1197,7 +1346,8 @@
     "statement": "An oral agreement that cannot be performed within one year is enforceable.",
     "isTrue": false,
     "correction": "It must be in writing to be enforceable.",
-    "reference": "Civil Code Art. 1403(2)(a)"
+    "reference": "Civil Code Art. 1403(2)(a)",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
   },
   {
     "id": "lt-mas-001",
@@ -1205,7 +1355,8 @@
     "statement": "Total fixed costs stay constant within the relevant range.",
     "isTrue": true,
     "correction": "Fixed costs in total do not change with activity in the relevant range.",
-    "reference": "Cost behavior"
+    "reference": "Cost behavior",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
   },
   {
     "id": "lt-mas-002",
@@ -1213,7 +1364,8 @@
     "statement": "Variable cost per unit rises as production volume rises.",
     "isTrue": false,
     "correction": "Variable cost per unit is constant; the total changes.",
-    "reference": "Cost behavior"
+    "reference": "Cost behavior",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
   },
   {
     "id": "lt-mas-003",
@@ -1221,7 +1373,8 @@
     "statement": "Breakeven units = total fixed costs / contribution margin per unit.",
     "isTrue": true,
     "correction": "This is the breakeven formula in units.",
-    "reference": "CVP analysis"
+    "reference": "CVP analysis",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
   },
   {
     "id": "lt-mas-004",
@@ -1229,7 +1382,8 @@
     "statement": "The margin of safety is breakeven sales minus actual sales.",
     "isTrue": false,
     "correction": "It is actual (or budgeted) sales minus breakeven sales.",
-    "reference": "CVP analysis"
+    "reference": "CVP analysis",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
   },
   {
     "id": "lt-mas-005",
@@ -1237,7 +1391,8 @@
     "statement": "Degree of operating leverage = contribution margin / operating income.",
     "isTrue": true,
     "correction": "DOL measures how sensitive income is to changes in sales.",
-    "reference": "CVP analysis"
+    "reference": "CVP analysis",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
   },
   {
     "id": "lt-mas-006",
@@ -1245,7 +1400,8 @@
     "statement": "Sunk costs are relevant in make-or-buy decisions.",
     "isTrue": false,
     "correction": "Sunk costs are never relevant.",
-    "reference": "Relevant costing"
+    "reference": "Relevant costing",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
   },
   {
     "id": "lt-mas-007",
@@ -1253,7 +1409,8 @@
     "statement": "Unavoidable fixed costs are irrelevant when deciding whether to drop a segment.",
     "isTrue": true,
     "correction": "They continue whether or not the segment is dropped.",
-    "reference": "Relevant costing"
+    "reference": "Relevant costing",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
   },
   {
     "id": "lt-mas-008",
@@ -1261,7 +1418,8 @@
     "statement": "With idle capacity, a special order must cover allocated fixed costs to be accepted.",
     "isTrue": false,
     "correction": "Only incremental costs need to be covered.",
-    "reference": "Relevant costing"
+    "reference": "Relevant costing",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
   },
   {
     "id": "lt-mas-009",
@@ -1269,7 +1427,8 @@
     "statement": "A flexible budget is adjusted to the actual level of activity.",
     "isTrue": true,
     "correction": "It shows what costs should be at actual activity.",
-    "reference": "Budgeting"
+    "reference": "Budgeting",
+    "topic": "Master & Flexible Budgeting"
   },
   {
     "id": "lt-mas-010",
@@ -1277,7 +1436,8 @@
     "statement": "The cash budget is usually prepared before the sales budget.",
     "isTrue": false,
     "correction": "The sales budget comes first; the cash budget depends on it.",
-    "reference": "Budgeting"
+    "reference": "Budgeting",
+    "topic": "Master & Flexible Budgeting"
   },
   {
     "id": "lt-mas-011",
@@ -1285,7 +1445,8 @@
     "statement": "Units to produce = budgeted sales + desired ending finished goods - beginning finished goods.",
     "isTrue": true,
     "correction": "This is the production budget formula.",
-    "reference": "Budgeting"
+    "reference": "Budgeting",
+    "topic": "Master & Flexible Budgeting"
   },
   {
     "id": "lt-mas-012",
@@ -1293,7 +1454,8 @@
     "statement": "A favorable variance is always good for the company.",
     "isTrue": false,
     "correction": "It may hide problems, e.g. cheaper, poor-quality materials.",
-    "reference": "Standard costing"
+    "reference": "Standard costing",
+    "topic": "Standard Costing & Variance Analysis"
   },
   {
     "id": "lt-mas-013",
@@ -1301,7 +1463,8 @@
     "statement": "The payback period ignores the time value of money.",
     "isTrue": true,
     "correction": "Simple payback does not discount cash flows.",
-    "reference": "Capital budgeting"
+    "reference": "Capital budgeting",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
   },
   {
     "id": "lt-mas-014",
@@ -1309,7 +1472,8 @@
     "statement": "A project with a negative NPV earns more than the required rate of return.",
     "isTrue": false,
     "correction": "A negative NPV means it earns less than the required rate.",
-    "reference": "Capital budgeting"
+    "reference": "Capital budgeting",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
   },
   {
     "id": "lt-mas-015",
@@ -1317,7 +1481,8 @@
     "statement": "IRR is the discount rate at which NPV equals zero.",
     "isTrue": true,
     "correction": "This is the definition of IRR.",
-    "reference": "Capital budgeting"
+    "reference": "Capital budgeting",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
   },
   {
     "id": "lt-mas-016",
@@ -1325,7 +1490,8 @@
     "statement": "Residual income discourages managers from accepting projects above the minimum return.",
     "isTrue": false,
     "correction": "Residual income encourages such projects; ROI can discourage them.",
-    "reference": "Performance measurement"
+    "reference": "Performance measurement",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
   },
   {
     "id": "lt-mas-017",
@@ -1333,7 +1499,8 @@
     "statement": "A profit center manager is responsible for both revenues and costs.",
     "isTrue": true,
     "correction": "That is what distinguishes a profit center.",
-    "reference": "Responsibility accounting"
+    "reference": "Responsibility accounting",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
   },
   {
     "id": "lt-mas-018",
@@ -1341,7 +1508,8 @@
     "statement": "The balanced scorecard measures only financial performance.",
     "isTrue": false,
     "correction": "It has financial, customer, internal process and learning and growth perspectives.",
-    "reference": "Strategic management"
+    "reference": "Strategic management",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
   },
   {
     "id": "lt-mas-019",
@@ -1349,7 +1517,8 @@
     "statement": "Just-in-time aims to keep inventory low by producing only as needed.",
     "isTrue": true,
     "correction": "JIT reduces waste and inventory carrying costs.",
-    "reference": "Strategic management"
+    "reference": "Strategic management",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
   },
   {
     "id": "lt-mas-020",
@@ -1357,7 +1526,8 @@
     "statement": "Under absorption costing, fixed manufacturing overhead is a period cost.",
     "isTrue": false,
     "correction": "It is a product cost under absorption costing.",
-    "reference": "Product costing"
+    "reference": "Product costing",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
   },
   {
     "id": "lt-mas-021",
@@ -1365,7 +1535,8 @@
     "statement": "When production exceeds sales, absorption costing income is higher than variable costing income.",
     "isTrue": true,
     "correction": "Some fixed overhead is deferred in ending inventory.",
-    "reference": "Product costing"
+    "reference": "Product costing",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
   },
   {
     "id": "lt-mas-022",
@@ -1373,7 +1544,8 @@
     "statement": "The current ratio excludes inventory.",
     "isTrue": false,
     "correction": "The quick (acid-test) ratio excludes inventory; the current ratio includes it.",
-    "reference": "Financial statement analysis"
+    "reference": "Financial statement analysis",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
   },
   {
     "id": "lt-mas-023",
@@ -1381,7 +1553,8 @@
     "statement": "Under the high-low method, variable rate = change in cost / change in activity.",
     "isTrue": true,
     "correction": "This isolates the variable cost per unit.",
-    "reference": "Cost behavior"
+    "reference": "Cost behavior",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
   },
   {
     "id": "lt-mas-024",
@@ -1389,7 +1562,8 @@
     "statement": "EOQ increases when carrying cost per unit increases.",
     "isTrue": false,
     "correction": "A higher carrying cost lowers the EOQ.",
-    "reference": "Inventory management"
+    "reference": "Inventory management",
+    "topic": "Working Capital Management & Short-Term Financing"
   },
   {
     "id": "lt-mas-025",
@@ -1397,7 +1571,8 @@
     "statement": "The theory of constraints focuses on managing the bottleneck to raise throughput.",
     "isTrue": true,
     "correction": "Throughput is limited by the constraint.",
-    "reference": "Theory of constraints"
+    "reference": "Theory of constraints",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
   },
   {
     "id": "lt-mas-026",
@@ -1405,7 +1580,8 @@
     "statement": "When demand is price elastic, raising the price increases total revenue.",
     "isTrue": false,
     "correction": "With elastic demand, a price increase reduces total revenue because quantity falls proportionally more.",
-    "reference": "Microeconomics: price elasticity"
+    "reference": "Microeconomics: price elasticity",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
   },
   {
     "id": "lt-mas-027",
@@ -1413,7 +1589,8 @@
     "statement": "Market price is generally a suitable transfer price when a competitive outside market exists.",
     "isTrue": true,
     "correction": "Market-based prices support goal congruence in that case.",
-    "reference": "Transfer pricing"
+    "reference": "Transfer pricing",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
   },
   {
     "id": "lt-mas-028",
@@ -1421,7 +1598,8 @@
     "statement": "Higher financial leverage always lowers a company's risk.",
     "isTrue": false,
     "correction": "More fixed financing costs increase risk.",
-    "reference": "Financial management"
+    "reference": "Financial management",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
   },
   {
     "id": "lt-mas-029",
@@ -1429,7 +1607,8 @@
     "statement": "Target costing subtracts the desired profit from a target price to set an allowable cost.",
     "isTrue": true,
     "correction": "Target cost = target price - desired profit.",
-    "reference": "Strategic management"
+    "reference": "Strategic management",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
   },
   {
     "id": "lt-mas-030",
@@ -1437,6 +1616,7 @@
     "statement": "Return on investment equals sales divided by average operating assets.",
     "isTrue": false,
     "correction": "That is asset turnover; ROI is operating income / average operating assets.",
-    "reference": "Performance measurement"
+    "reference": "Performance measurement",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
   }
 ]

@@ -5,6 +5,8 @@ import { PageWrapper } from '../../components/layout/PageWrapper';
 import { Button } from '../../components/common/Button';
 import { Card } from '../../components/common/Card';
 import { GameHeader } from '../../components/play/GameHeader';
+import { NotEnoughItems } from '../../components/play/NotEnoughItems';
+import { byTopic } from '../../lib/topics';
 import { GameReview } from '../../components/play/GameReview';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
@@ -37,15 +39,15 @@ function saveLetters(seed: string, letters: Record<string, string>) {
 
 export const Crossword: React.FC = () => {
   const navigate = useNavigate();
-  const { subject, query } = usePlayFilters();
+  const { subject, topic, query } = usePlayFilters();
   const { record } = useGameProgress();
-  const [seed, setSeed] = useState(() => `daily:${subject}:${dateKey()}`);
-  useEffect(() => setSeed(`daily:${subject}:${dateKey()}`), [subject]);
+  const [seed, setSeed] = useState(() => `daily:${subject}:${topic ?? 'all'}:${dateKey()}`);
+  useEffect(() => setSeed(`daily:${subject}:${topic ?? 'all'}:${dateKey()}`), [subject, topic]);
 
   const puzzle = useMemo(() => {
-    const entries = GLOSSARY.filter((g) => subject === 'ALL' || g.subjectCode === subject).map((g) => ({ id: g.id, answer: g.answer, clue: g.clue }));
+    const entries = byTopic(GLOSSARY.filter((g) => subject === 'ALL' || g.subjectCode === subject), topic).map((g) => ({ id: g.id, answer: g.answer, clue: g.clue }));
     return generateCrossword(entries, seed);
-  }, [subject, seed]);
+  }, [subject, topic, seed]);
 
   const cellWords = useMemo(() => {
     const m = new Map<string, number[]>();
@@ -189,10 +191,7 @@ export const Crossword: React.FC = () => {
     return (
       <PageWrapper>
         <GameHeader title="Crossword" onExit={exit} />
-        <Card className="p-8 text-center max-w-md mx-auto">
-          <p className="font-semibold text-slate-800 dark:text-slate-100">Not enough terms to build a crossword for this subject.</p>
-          <Button className="mt-5" onClick={exit}>Back to Play</Button>
-        </Card>
+        <NotEnoughItems what="terms" onExit={exit} />
       </PageWrapper>
     );
   }

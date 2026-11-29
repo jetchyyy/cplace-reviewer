@@ -5,7 +5,8 @@
     "answer": "ASSET",
     "clue": "Present economic resource controlled because of past events",
     "meaning": "A present economic resource controlled by the entity as a result of past events",
-    "reference": "Conceptual Framework 4.3"
+    "reference": "Conceptual Framework 4.3",
+    "topic": "Conceptual Framework & Accounting Process"
   },
   {
     "id": "gl-far-002",
@@ -13,7 +14,8 @@
     "answer": "LIABILITY",
     "clue": "Present obligation to transfer an economic resource",
     "meaning": "A present obligation to transfer an economic resource as a result of past events",
-    "reference": "Conceptual Framework 4.26"
+    "reference": "Conceptual Framework 4.26",
+    "topic": "Conceptual Framework & Accounting Process"
   },
   {
     "id": "gl-far-003",
@@ -21,7 +23,8 @@
     "answer": "EQUITY",
     "clue": "Residual interest after deducting all liabilities",
     "meaning": "The residual interest in the assets after deducting all liabilities",
-    "reference": "Conceptual Framework 4.63"
+    "reference": "Conceptual Framework 4.63",
+    "topic": "Conceptual Framework & Accounting Process"
   },
   {
     "id": "gl-far-004",
@@ -29,7 +32,8 @@
     "answer": "INCOME",
     "clue": "Equity increases other than contributions from owners",
     "meaning": "Asset increases or liability decreases that raise equity, excluding owner contributions",
-    "reference": "Conceptual Framework 4.68"
+    "reference": "Conceptual Framework 4.68",
+    "topic": "Conceptual Framework & Accounting Process"
   },
   {
     "id": "gl-far-005",
@@ -37,7 +41,8 @@
     "answer": "EXPENSES",
     "clue": "Equity decreases other than distributions to owners",
     "meaning": "Asset decreases or liability increases that reduce equity, excluding owner distributions",
-    "reference": "Conceptual Framework 4.69"
+    "reference": "Conceptual Framework 4.69",
+    "topic": "Conceptual Framework & Accounting Process"
   },
   {
     "id": "gl-far-006",
@@ -45,7 +50,8 @@
     "answer": "RELEVANCE",
     "clue": "Fundamental quality: able to make a difference in decisions",
     "meaning": "Information capable of making a difference in decisions; predictive or confirmatory",
-    "reference": "Conceptual Framework 2.6"
+    "reference": "Conceptual Framework 2.6",
+    "topic": "Conceptual Framework & Accounting Process"
   },
   {
     "id": "gl-far-007",
@@ -53,7 +59,8 @@
     "answer": "MATERIAL",
     "clue": "Omission could reasonably influence users' decisions",
     "meaning": "Information whose omission or misstatement could reasonably influence decisions",
-    "reference": "PAS 1.7; Conceptual Framework 2.11"
+    "reference": "PAS 1.7; Conceptual Framework 2.11",
+    "topic": "Conceptual Framework & Accounting Process"
   },
   {
     "id": "gl-far-008",
@@ -61,7 +68,8 @@
     "answer": "NEUTRAL",
     "clue": "Faithful representation: without bias in selection or presentation",
     "meaning": "Without bias in the selection or presentation of financial information",
-    "reference": "Conceptual Framework 2.15"
+    "reference": "Conceptual Framework 2.15",
+    "topic": "Conceptual Framework & Accounting Process"
   },
   {
     "id": "gl-far-009",
@@ -69,7 +77,8 @@
     "answer": "ACCRUAL",
     "clue": "Basis recording effects when they occur, not when cash moves",
     "meaning": "Basis that records transactions when they occur, not when cash is received or paid",
-    "reference": "PAS 1.27"
+    "reference": "PAS 1.27",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
   },
   {
     "id": "gl-far-010",
@@ -77,7 +86,8 @@
     "answer": "INVENTORY",
     "clue": "Assets held for sale in the ordinary course of business",
     "meaning": "Assets held for sale, in production for sale, or as materials for production",
-    "reference": "PAS 2.6"
+    "reference": "PAS 2.6",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
   },
   {
     "id": "gl-far-011",
@@ -85,7 +95,8 @@
     "answer": "NRV",
     "clue": "Selling price less costs to complete and costs to sell (abbr.)",
     "meaning": "Net realizable value: estimated selling price less costs to complete and sell",
-    "reference": "PAS 2.6"
+    "reference": "PAS 2.6",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
   },
   {
     "id": "gl-far-012",
@@ -93,7 +104,8 @@
     "answer": "FIFO",
     "clue": "Cost formula: goods bought earliest are sold first (abbr.)",
     "meaning": "First-in, first-out: items purchased first are assumed sold first",
-    "reference": "PAS 2.25"
+    "reference": "PAS 2.25",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
   },
   {
     "id": "gl-far-013",
@@ -101,7 +113,8 @@
     "answer": "DEPLETION",
     "clue": "Allocation of the cost of a wasting natural resource",
     "meaning": "Systematic allocation of the cost of natural resources as they are extracted",
-    "reference": "PFRS 6 (exploration & evaluation); PAS 8.10-12 (PAS 16.3(d) excludes minerals)"
+    "reference": "PFRS 6 (exploration & evaluation); PAS 8.10-12 (PAS 16.3(d) excludes minerals)",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
   },
   {
     "id": "gl-far-014",
@@ -109,7 +122,8 @@
     "answer": "GOODWILL",
     "clue": "Unidentified future benefits recognized in a business combination",
     "meaning": "Future benefits from assets in a business combination not separately identified",
-    "reference": "PFRS 3 Appendix A"
+    "reference": "PFRS 3 Appendix A",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
   },
   {
     "id": "gl-far-015",
@@ -117,7 +131,8 @@
     "answer": "IMPAIRMENT",
     "clue": "Loss when carrying amount exceeds recoverable amount",
     "meaning": "Loss when an asset's carrying amount exceeds its recoverable amount",
-    "reference": "PAS 36.6, 8"
+    "reference": "PAS 36.6, 8",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
   },
   {
     "id": "gl-far-016",
@@ -125,7 +140,8 @@
     "answer": "AMORTIZE",
     "clue": "Allocate an intangible asset's cost over its useful life",
     "meaning": "To systematically allocate an intangible's depreciable amount over its useful life",
-    "reference": "PAS 38.97"
+    "reference": "PAS 38.97",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
   },
   {
     "id": "gl-far-017",
@@ -133,7 +149,8 @@
     "answer": "PROVISION",
     "clue": "Liability of uncertain timing or amount",
     "meaning": "A liability of uncertain timing or amount",
-    "reference": "PAS 37.10"
+    "reference": "PAS 37.10",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
   },
   {
     "id": "gl-far-018",
@@ -141,7 +158,8 @@
     "answer": "CONTINGENT",
     "clue": "Possible obligation, disclosed not recognized: ___ liability",
     "meaning": "Describes a possible obligation or asset that depends on uncertain future events",
-    "reference": "PAS 37.10"
+    "reference": "PAS 37.10",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
   },
   {
     "id": "gl-far-019",
@@ -149,7 +167,8 @@
     "answer": "LESSEE",
     "clue": "Party that obtains the right to use an underlying asset",
     "meaning": "Party that gets the right to use an asset for a period in exchange for payment",
-    "reference": "PFRS 16 Appendix A"
+    "reference": "PFRS 16 Appendix A",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
   },
   {
     "id": "gl-far-020",
@@ -157,7 +176,8 @@
     "answer": "LESSOR",
     "clue": "Party that provides the right to use an underlying asset",
     "meaning": "Party that gives the right to use an asset for a period in exchange for payment",
-    "reference": "PFRS 16 Appendix A"
+    "reference": "PFRS 16 Appendix A",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
   },
   {
     "id": "gl-far-021",
@@ -165,7 +185,8 @@
     "answer": "DIVIDEND",
     "clue": "Distribution of profits to shareholders",
     "meaning": "Distribution of profits to equity holders in proportion to their holdings",
-    "reference": "PFRS 9 Appendix A"
+    "reference": "PFRS 9 Appendix A",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
   },
   {
     "id": "gl-far-022",
@@ -173,7 +194,8 @@
     "answer": "TREASURY",
     "clue": "Own shares reacquired and held: ___ shares",
     "meaning": "Describes an entity's own shares reacquired and held, deducted from equity",
-    "reference": "PAS 32.33"
+    "reference": "PAS 32.33",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
   },
   {
     "id": "gl-far-023",
@@ -181,7 +203,8 @@
     "answer": "DILUTION",
     "clue": "Reduction in EPS from assumed conversion of potential shares",
     "meaning": "Reduction in EPS from assuming conversion or exercise of potential ordinary shares",
-    "reference": "PAS 33.5"
+    "reference": "PAS 33.5",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
   },
   {
     "id": "gl-far-024",
@@ -189,7 +212,8 @@
     "answer": "DEFERRED",
     "clue": "Tax arising from temporary differences: ___ tax",
     "meaning": "Describes taxes payable or recoverable in future periods from temporary differences",
-    "reference": "PAS 12.5"
+    "reference": "PAS 12.5",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
   },
   {
     "id": "gl-far-025",
@@ -197,7 +221,8 @@
     "answer": "REVENUE",
     "clue": "Income arising in the course of ordinary activities",
     "meaning": "Income arising in the course of an entity's ordinary activities",
-    "reference": "PFRS 15 Appendix A"
+    "reference": "PFRS 15 Appendix A",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
   },
   {
     "id": "gl-far-026",
@@ -205,7 +230,8 @@
     "answer": "CONTRACT",
     "clue": "Agreement creating enforceable rights and obligations",
     "meaning": "Agreement between two or more parties that creates enforceable rights and obligations",
-    "reference": "PFRS 15.10"
+    "reference": "PFRS 15.10",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
   },
   {
     "id": "gl-far-027",
@@ -213,7 +239,8 @@
     "answer": "EFFECTIVE",
     "clue": "___ interest method: uses the rate discounting cash flows to carrying amount",
     "meaning": "Interest method using the rate that exactly discounts estimated future cash flows",
-    "reference": "PFRS 9 Appendix A"
+    "reference": "PFRS 9 Appendix A",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
   },
   {
     "id": "gl-far-028",
@@ -221,7 +248,8 @@
     "answer": "FVOCI",
     "clue": "Category with fair value changes in other comprehensive income (abbr.)",
     "meaning": "Fair value through other comprehensive income, a PFRS 9 measurement category",
-    "reference": "PFRS 9 4.1.2A, 5.7.5"
+    "reference": "PFRS 9 4.1.2A, 5.7.5",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
   },
   {
     "id": "gl-far-029",
@@ -229,7 +257,8 @@
     "answer": "EQUIVALENT",
     "clue": "Short-term, highly liquid investment: cash ___",
     "meaning": "Short-term, highly liquid investment readily convertible to a known amount of cash",
-    "reference": "PAS 7.6"
+    "reference": "PAS 7.6",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
   },
   {
     "id": "gl-far-030",
@@ -237,7 +266,8 @@
     "answer": "RECEIVABLE",
     "clue": "Right to consideration that is unconditional",
     "meaning": "A right to consideration that is unconditional except for the passage of time",
-    "reference": "PFRS 15.108"
+    "reference": "PFRS 15.108",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
   },
   {
     "id": "gl-afar-001",
@@ -245,7 +275,8 @@
     "answer": "PARTNER",
     "clue": "Co-owner who shares in profits and losses of a firm",
     "meaning": "A co-owner of a partnership who shares in its profits and losses",
-    "reference": "Civil Code Art. 1767"
+    "reference": "Civil Code Art. 1767",
+    "topic": "Partnership Accounting"
   },
   {
     "id": "gl-afar-002",
@@ -253,7 +284,8 @@
     "answer": "BONUS",
     "clue": "Admission method that shifts capital among partners, no goodwill",
     "meaning": "Method that transfers capital among partners without recording goodwill",
-    "reference": "Partnership accounting"
+    "reference": "Partnership accounting",
+    "topic": "Partnership Accounting"
   },
   {
     "id": "gl-afar-003",
@@ -261,7 +293,8 @@
     "answer": "LIQUIDATE",
     "clue": "Convert assets to cash, pay creditors, distribute the rest",
     "meaning": "To convert assets to cash, settle liabilities and distribute any remainder",
-    "reference": "Civil Code Art. 1839"
+    "reference": "Civil Code Art. 1839",
+    "topic": "Partnership Accounting"
   },
   {
     "id": "gl-afar-004",
@@ -269,7 +302,8 @@
     "answer": "INSOLVENT",
     "clue": "Unable to pay debts as they fall due",
     "meaning": "Unable to pay debts as they fall due, or liabilities exceed assets",
-    "reference": "RA 10142 (FRIA) Sec. 4"
+    "reference": "RA 10142 (FRIA) Sec. 4",
+    "topic": "Corporate Liquidation"
   },
   {
     "id": "gl-afar-005",
@@ -277,7 +311,8 @@
     "answer": "ACQUIRER",
     "clue": "Entity that obtains control of the acquiree",
     "meaning": "The entity that obtains control of the acquiree in a business combination",
-    "reference": "PFRS 3 Appendix A"
+    "reference": "PFRS 3 Appendix A",
+    "topic": "Business Combinations (PFRS 3)"
   },
   {
     "id": "gl-afar-006",
@@ -285,7 +320,8 @@
     "answer": "CONTROL",
     "clue": "Power, variable returns and ability to use power to affect them",
     "meaning": "Power over an investee, exposure to variable returns and ability to affect them",
-    "reference": "PFRS 10.7"
+    "reference": "PFRS 10.7",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
   },
   {
     "id": "gl-afar-007",
@@ -293,7 +329,8 @@
     "answer": "PARENT",
     "clue": "Entity that controls one or more entities",
     "meaning": "An entity that controls one or more entities",
-    "reference": "PFRS 10 Appendix A"
+    "reference": "PFRS 10 Appendix A",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
   },
   {
     "id": "gl-afar-008",
@@ -301,7 +338,8 @@
     "answer": "SUBSIDIARY",
     "clue": "Entity controlled by another entity",
     "meaning": "An entity that is controlled by another entity",
-    "reference": "PFRS 10 Appendix A"
+    "reference": "PFRS 10 Appendix A",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
   },
   {
     "id": "gl-afar-009",
@@ -309,7 +347,8 @@
     "answer": "NCI",
     "clue": "Equity in a subsidiary not attributable to the parent (abbr.)",
     "meaning": "Non-controlling interest: equity in a subsidiary not attributable to the parent",
-    "reference": "PFRS 10 Appendix A"
+    "reference": "PFRS 10 Appendix A",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
   },
   {
     "id": "gl-afar-010",
@@ -317,7 +356,8 @@
     "answer": "ASSOCIATE",
     "clue": "Investee over which the investor has significant influence",
     "meaning": "An entity over which the investor has significant influence",
-    "reference": "PAS 28.3"
+    "reference": "PAS 28.3",
+    "topic": "Joint Arrangements (PFRS 11)"
   },
   {
     "id": "gl-afar-011",
@@ -325,7 +365,8 @@
     "answer": "VENTURE",
     "clue": "Joint arrangement giving rights to net assets: joint ___",
     "meaning": "Joint arrangement whose parties with joint control have rights to its net assets",
-    "reference": "PFRS 11.16"
+    "reference": "PFRS 11.16",
+    "topic": "Joint Arrangements (PFRS 11)"
   },
   {
     "id": "gl-afar-012",
@@ -333,7 +374,8 @@
     "answer": "FUNCTIONAL",
     "clue": "Currency of the primary economic environment: ___ currency",
     "meaning": "Describes the currency of the primary economic environment of the entity",
-    "reference": "PAS 21.8"
+    "reference": "PAS 21.8",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
   },
   {
     "id": "gl-afar-013",
@@ -341,7 +383,8 @@
     "answer": "MONETARY",
     "clue": "Items received or paid in a fixed number of currency units",
     "meaning": "Describes items received or paid in fixed or determinable currency units",
-    "reference": "PAS 21.8, 16"
+    "reference": "PAS 21.8, 16",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
   },
   {
     "id": "gl-afar-014",
@@ -349,7 +392,8 @@
     "answer": "SPOT",
     "clue": "Exchange rate for immediate delivery: ___ rate",
     "meaning": "The exchange rate for immediate delivery",
-    "reference": "PAS 21.8"
+    "reference": "PAS 21.8",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
   },
   {
     "id": "gl-afar-015",
@@ -357,7 +401,8 @@
     "answer": "FRANCHISE",
     "clue": "Licence to use a brand and business system for fees",
     "meaning": "Licence giving rights to use a brand and business system in exchange for fees",
-    "reference": "PFRS 15 B52-B63"
+    "reference": "PFRS 15 B52-B63",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
   },
   {
     "id": "gl-afar-016",
@@ -365,7 +410,8 @@
     "answer": "CONSIGNEE",
     "clue": "Party holding goods for sale on behalf of the owner",
     "meaning": "Agent who holds and sells goods for the owner (consignor) for a commission",
-    "reference": "PFRS 15 B77-B78"
+    "reference": "PFRS 15 B77-B78",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
   },
   {
     "id": "gl-afar-017",
@@ -373,7 +419,8 @@
     "answer": "AGENT",
     "clue": "Arranges for another party to provide goods; recognizes a net fee",
     "meaning": "Entity that arranges for another party to provide goods; recognizes a net fee",
-    "reference": "PFRS 15 B36"
+    "reference": "PFRS 15 B36",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
   },
   {
     "id": "gl-afar-018",
@@ -381,7 +428,8 @@
     "answer": "OVERHEAD",
     "clue": "Indirect manufacturing costs",
     "meaning": "Indirect manufacturing costs other than direct materials and direct labor",
-    "reference": "Cost accounting"
+    "reference": "Cost accounting",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
   },
   {
     "id": "gl-afar-019",
@@ -389,7 +437,8 @@
     "answer": "SPOILAGE",
     "clue": "Units not meeting standards, discarded or sold for salvage",
     "meaning": "Unacceptable units that are discarded or sold for salvage value (not reworked)",
-    "reference": "Cost accounting"
+    "reference": "Cost accounting",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
   },
   {
     "id": "gl-afar-020",
@@ -397,7 +446,8 @@
     "answer": "EQUIVALENT",
     "clue": "Partially completed units stated as whole units: ___ units",
     "meaning": "Partially completed units restated as a number of whole units of work",
-    "reference": "Process costing"
+    "reference": "Process costing",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
   },
   {
     "id": "gl-afar-021",
@@ -405,7 +455,8 @@
     "answer": "ACTIVITY",
     "clue": "ABC assigns overhead using ___ cost drivers",
     "meaning": "A task that consumes resources; used to assign overhead in ABC",
-    "reference": "Activity-based costing"
+    "reference": "Activity-based costing",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
   },
   {
     "id": "gl-afar-022",
@@ -413,7 +464,8 @@
     "answer": "DERIVATIVE",
     "clue": "Contract valued from an underlying, needing little initial investment",
     "meaning": "Financial instrument whose value changes with an underlying and is settled later",
-    "reference": "PFRS 9 Appendix A"
+    "reference": "PFRS 9 Appendix A",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
   },
   {
     "id": "gl-afar-023",
@@ -421,7 +473,8 @@
     "answer": "HEDGE",
     "clue": "Using an instrument to offset changes in value or cash flows of another item",
     "meaning": "Designated relationship where an instrument offsets a risk of the hedged item",
-    "reference": "PFRS 9 Chapter 6"
+    "reference": "PFRS 9 Chapter 6",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
   },
   {
     "id": "gl-afar-024",
@@ -429,7 +482,8 @@
     "answer": "ALLOTMENT",
     "clue": "DBM authority for an agency to incur obligations",
     "meaning": "Authorization from the DBM allowing an agency to incur obligations",
-    "reference": "GAM for NGAs"
+    "reference": "GAM for NGAs",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
   },
   {
     "id": "gl-afar-025",
@@ -437,7 +491,8 @@
     "answer": "OBLIGATION",
     "clue": "Agency commitment to pay, charged against an allotment",
     "meaning": "A commitment of a government agency to pay, charged against an allotment",
-    "reference": "GAM for NGAs"
+    "reference": "GAM for NGAs",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
   },
   {
     "id": "gl-afar-026",
@@ -445,7 +500,8 @@
     "answer": "NCA",
     "clue": "DBM cash authority to pay maturing obligations (abbr.)",
     "meaning": "Notice of Cash Allocation: DBM cash authority to pay maturing obligations",
-    "reference": "GAM for NGAs"
+    "reference": "GAM for NGAs",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
   },
   {
     "id": "gl-afar-027",
@@ -453,7 +509,8 @@
     "answer": "SUBSIDY",
     "clue": "Account credited on receipt of NCA: ___ from National Government",
     "meaning": "Account credited when an agency receives NCA from National Government",
-    "reference": "GAM for NGAs"
+    "reference": "GAM for NGAs",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
   },
   {
     "id": "gl-afar-028",
@@ -461,7 +518,8 @@
     "answer": "BUDGET",
     "clue": "IPSAS 24 requires comparing ___ and actual amounts",
     "meaning": "The approved financial plan compared with actual amounts in public sector reporting",
-    "reference": "IPSAS 24"
+    "reference": "IPSAS 24",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
   },
   {
     "id": "gl-afar-029",
@@ -469,7 +527,8 @@
     "answer": "LIQUIDATOR",
     "clue": "Officer appointed to convert a debtor's assets and pay creditors",
     "meaning": "Person appointed to take over, convert and distribute a debtor's assets",
-    "reference": "RA 10142 (FRIA)"
+    "reference": "RA 10142 (FRIA)",
+    "topic": "Corporate Liquidation"
   },
   {
     "id": "gl-afar-030",
@@ -477,7 +536,8 @@
     "answer": "BRANCH",
     "clue": "Unit whose books carry a Home Office reciprocal account",
     "meaning": "Unit whose books carry a Home Office account, reciprocal to the head office investment",
-    "reference": "Home office and branch accounting"
+    "reference": "Home office and branch accounting",
+    "topic": "Home Office, Branch, and Agency Transactions"
   },
   {
     "id": "gl-aud-001",
@@ -485,7 +545,8 @@
     "answer": "ASSERTION",
     "clue": "Management's implied claim about items in the financial statements",
     "meaning": "Representations by management, explicit or not, embodied in the financial statements",
-    "reference": "PSA 315 (Revised 2019)"
+    "reference": "PSA 315 (Revised 2019)",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
   },
   {
     "id": "gl-aud-002",
@@ -493,7 +554,8 @@
     "answer": "EXISTENCE",
     "clue": "Assertion that recorded assets and liabilities actually exist",
     "meaning": "Assertion that recorded assets, liabilities and equity interests actually exist",
-    "reference": "PSA 315 (Revised 2019)"
+    "reference": "PSA 315 (Revised 2019)",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
   },
   {
     "id": "gl-aud-003",
@@ -501,7 +563,8 @@
     "answer": "CUTOFF",
     "clue": "Assertion that transactions are recorded in the correct period",
     "meaning": "Assertion that transactions are recorded in the correct accounting period",
-    "reference": "PSA 315 (Revised 2019)"
+    "reference": "PSA 315 (Revised 2019)",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
   },
   {
     "id": "gl-aud-004",
@@ -509,7 +572,8 @@
     "answer": "INHERENT",
     "clue": "Susceptibility to misstatement before controls: ___ risk",
     "meaning": "Susceptibility of an assertion to misstatement before considering controls",
-    "reference": "PSA 200.13"
+    "reference": "PSA 200.13",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
   },
   {
     "id": "gl-aud-005",
@@ -517,7 +581,8 @@
     "answer": "DETECTION",
     "clue": "Risk that procedures fail to find a material misstatement",
     "meaning": "Risk that the auditor's procedures will not detect a material misstatement",
-    "reference": "PSA 200.13"
+    "reference": "PSA 200.13",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
   },
   {
     "id": "gl-aud-006",
@@ -525,7 +590,8 @@
     "answer": "SAMPLING",
     "clue": "Applying procedures to less than 100% of a population",
     "meaning": "Applying audit procedures to less than 100% of the items in a population",
-    "reference": "PSA 530.5"
+    "reference": "PSA 530.5",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
   },
   {
     "id": "gl-aud-007",
@@ -533,7 +599,8 @@
     "answer": "VOUCHING",
     "clue": "Going from recorded entries back to supporting documents",
     "meaning": "Tracing recorded entries to supporting documents; tests existence or occurrence",
-    "reference": "Audit evidence"
+    "reference": "Audit evidence",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
   },
   {
     "id": "gl-aud-008",
@@ -541,7 +608,8 @@
     "answer": "TRACING",
     "clue": "Following source documents forward to the records",
     "meaning": "Following source documents forward to the records; tests completeness",
-    "reference": "Audit evidence"
+    "reference": "Audit evidence",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
   },
   {
     "id": "gl-aud-009",
@@ -549,7 +617,8 @@
     "answer": "SKEPTICISM",
     "clue": "Questioning mind and critical assessment of evidence",
     "meaning": "An attitude with a questioning mind and critical assessment of audit evidence",
-    "reference": "PSA 200.13"
+    "reference": "PSA 200.13",
+    "topic": "Fundamentals of Auditing and Assurance Services"
   },
   {
     "id": "gl-aud-010",
@@ -557,7 +626,8 @@
     "answer": "INTEGRITY",
     "clue": "Fundamental principle: straightforward and honest",
     "meaning": "Being straightforward and honest in all professional and business relationships",
-    "reference": "Code of Ethics 110.1"
+    "reference": "Code of Ethics 110.1",
+    "topic": "Governance, Professional Ethics, and Quality Management"
   },
   {
     "id": "gl-aud-011",
@@ -565,7 +635,8 @@
     "answer": "ADVOCACY",
     "clue": "Threat from promoting a client's position",
     "meaning": "Threat of promoting a client's position to the point that objectivity is compromised",
-    "reference": "Code of Ethics 120.6"
+    "reference": "Code of Ethics 120.6",
+    "topic": "Governance, Professional Ethics, and Quality Management"
   },
   {
     "id": "gl-aud-012",
@@ -573,7 +644,8 @@
     "answer": "COOLING",
     "clue": "Required time off an engagement after rotation: ___-off period",
     "meaning": "Period a rotated key audit partner may not serve on the engagement",
-    "reference": "Code of Ethics Section 540"
+    "reference": "Code of Ethics Section 540",
+    "topic": "Governance, Professional Ethics, and Quality Management"
   },
   {
     "id": "gl-aud-013",
@@ -581,7 +653,8 @@
     "answer": "ENGAGEMENT",
     "clue": "Terms of the audit are documented in the ___ letter",
     "meaning": "Describes the letter that documents the agreed terms of the audit",
-    "reference": "PSA 210"
+    "reference": "PSA 210",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
   },
   {
     "id": "gl-aud-014",
@@ -589,7 +662,8 @@
     "answer": "ADVERSE",
     "clue": "Opinion when misstatements are material and pervasive",
     "meaning": "Opinion expressed when misstatements are both material and pervasive",
-    "reference": "PSA 705 (Revised).8"
+    "reference": "PSA 705 (Revised).8",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
   },
   {
     "id": "gl-aud-015",
@@ -597,7 +671,8 @@
     "answer": "DISCLAIMER",
     "clue": "No opinion due to a pervasive inability to obtain evidence",
     "meaning": "Not expressing an opinion due to a possibly pervasive inability to get evidence",
-    "reference": "PSA 705 (Revised).9"
+    "reference": "PSA 705 (Revised).9",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
   },
   {
     "id": "gl-aud-016",
@@ -605,7 +680,8 @@
     "answer": "QUALIFIED",
     "clue": "Opinion when effects are material but not pervasive",
     "meaning": "Opinion expressed when effects are material but not pervasive",
-    "reference": "PSA 705 (Revised).7"
+    "reference": "PSA 705 (Revised).7",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
   },
   {
     "id": "gl-aud-017",
@@ -613,7 +689,8 @@
     "answer": "EMPHASIS",
     "clue": "___ of Matter: paragraph on a properly disclosed matter fundamental to users",
     "meaning": "Paragraph on a disclosed matter fundamental to users' understanding",
-    "reference": "PSA 706 (Revised)"
+    "reference": "PSA 706 (Revised)",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
   },
   {
     "id": "gl-aud-018",
@@ -621,7 +698,8 @@
     "answer": "KAM",
     "clue": "Most significant matters reported for publicly traded entities (abbr.)",
     "meaning": "Key audit matters: matters of most significance in the current audit",
-    "reference": "PSA 701"
+    "reference": "PSA 701",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
   },
   {
     "id": "gl-aud-019",
@@ -629,7 +707,8 @@
     "answer": "LAPPING",
     "clue": "Hiding a shortage by applying later collections to earlier accounts",
     "meaning": "Covering a cash shortage by applying later customer collections to earlier accounts",
-    "reference": "Audit of receivables"
+    "reference": "Audit of receivables",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
   },
   {
     "id": "gl-aud-020",
@@ -637,7 +716,8 @@
     "answer": "KITING",
     "clue": "Hiding a shortage by exploiting the float between bank accounts",
     "meaning": "Concealing a cash shortage by exploiting the float in bank transfers",
-    "reference": "Audit of cash"
+    "reference": "Audit of cash",
+    "topic": "Audit of Cash and Cash Equivalents"
   },
   {
     "id": "gl-aud-021",
@@ -645,7 +725,8 @@
     "answer": "INQUIRY",
     "clue": "Seeking information from knowledgeable persons",
     "meaning": "Seeking information from knowledgeable persons inside or outside the entity",
-    "reference": "PSA 500 A22"
+    "reference": "PSA 500 A22",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
   },
   {
     "id": "gl-aud-022",
@@ -653,7 +734,8 @@
     "answer": "PERVASIVE",
     "clue": "Effects not confined to specific elements of the statements",
     "meaning": "Effects not confined to specific elements, or fundamental to understanding",
-    "reference": "PSA 705 (Revised).5"
+    "reference": "PSA 705 (Revised).5",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
   },
   {
     "id": "gl-aud-023",
@@ -661,7 +743,8 @@
     "answer": "FRAUD",
     "clue": "Intentional act involving deception for an unjust advantage",
     "meaning": "An intentional act involving deception to obtain an unjust or illegal advantage",
-    "reference": "PSA 240.11"
+    "reference": "PSA 240.11",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
   },
   {
     "id": "gl-aud-024",
@@ -669,7 +752,8 @@
     "answer": "ERROR",
     "clue": "Unintentional misstatement, including omissions",
     "meaning": "An unintentional misstatement in the financial statements, including omissions",
-    "reference": "PSA 240.2"
+    "reference": "PSA 240.2",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
   },
   {
     "id": "gl-aud-025",
@@ -677,7 +761,8 @@
     "answer": "CAATS",
     "clue": "Computer-assisted audit techniques (abbr.)",
     "meaning": "Computer-assisted audit techniques, e.g. test data and audit software",
-    "reference": "IT auditing"
+    "reference": "IT auditing",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
   },
   {
     "id": "gl-aud-026",
@@ -685,7 +770,8 @@
     "answer": "PARALLEL",
     "clue": "Reprocessing client data with the auditor's own program: ___ simulation",
     "meaning": "Reprocessing client data with auditor-controlled software and comparing results",
-    "reference": "IT auditing"
+    "reference": "IT auditing",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
   },
   {
     "id": "gl-aud-027",
@@ -693,7 +779,8 @@
     "answer": "ANALYTICAL",
     "clue": "Procedures evaluating plausible relationships among data",
     "meaning": "Evaluating financial information through plausible relationships among data",
-    "reference": "PSA 520.4"
+    "reference": "PSA 520.4",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
   },
   {
     "id": "gl-aud-028",
@@ -701,7 +788,8 @@
     "answer": "SUBSEQUENT",
     "clue": "Events between period end and report date: ___ events",
     "meaning": "Describes events between the period end and the date of the auditor's report",
-    "reference": "PSA 560"
+    "reference": "PSA 560",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
   },
   {
     "id": "gl-aud-029",
@@ -709,7 +797,8 @@
     "answer": "EVIDENCE",
     "clue": "Information the auditor uses to reach conclusions",
     "meaning": "Information used by the auditor to arrive at the conclusions behind the opinion",
-    "reference": "PSA 500.5"
+    "reference": "PSA 500.5",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
   },
   {
     "id": "gl-aud-030",
@@ -717,7 +806,8 @@
     "answer": "CUSTODY",
     "clue": "Duty that should be separate from authorization and recording",
     "meaning": "Physical control of assets; segregated from authorization and recording",
-    "reference": "Internal control"
+    "reference": "Internal control",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
   },
   {
     "id": "gl-tax-001",
@@ -725,7 +815,8 @@
     "answer": "LEVY",
     "clue": "Legislative act of imposing a tax",
     "meaning": "To impose a tax; also the act of imposing one",
-    "reference": "Principles of taxation"
+    "reference": "Principles of taxation",
+    "topic": "Principles of Taxation & Tax Administration"
   },
   {
     "id": "gl-tax-002",
@@ -733,7 +824,8 @@
     "answer": "SITUS",
     "clue": "Place of taxation",
     "meaning": "The place or jurisdiction with the right to impose and collect a tax",
-    "reference": "Principles of taxation"
+    "reference": "Principles of taxation",
+    "topic": "Principles of Taxation & Tax Administration"
   },
   {
     "id": "gl-tax-003",
@@ -741,7 +833,8 @@
     "answer": "EXEMPTION",
     "clue": "Grant of immunity from a tax burden",
     "meaning": "Immunity from a tax others bear; construed strictly against the taxpayer",
-    "reference": "Principles of taxation"
+    "reference": "Principles of taxation",
+    "topic": "Principles of Taxation & Tax Administration"
   },
   {
     "id": "gl-tax-004",
@@ -749,7 +842,8 @@
     "answer": "EVASION",
     "clue": "Illegal means of escaping tax",
     "meaning": "Use of illegal means to escape paying taxes",
-    "reference": "Principles of taxation"
+    "reference": "Principles of taxation",
+    "topic": "Principles of Taxation & Tax Administration"
   },
   {
     "id": "gl-tax-005",
@@ -757,7 +851,8 @@
     "answer": "AVOIDANCE",
     "clue": "Legal way of reducing taxes",
     "meaning": "Use of legal means to reduce or avoid taxes",
-    "reference": "Principles of taxation"
+    "reference": "Principles of taxation",
+    "topic": "Principles of Taxation & Tax Administration"
   },
   {
     "id": "gl-tax-006",
@@ -765,7 +860,8 @@
     "answer": "VAT",
     "clue": "12% tax on sales and importations (abbr.)",
     "meaning": "Value-added tax: an indirect 12% tax on sales and importations",
-    "reference": "NIRC Secs. 106-108"
+    "reference": "NIRC Secs. 106-108",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
   },
   {
     "id": "gl-tax-007",
@@ -773,7 +869,8 @@
     "answer": "DONOR",
     "clue": "Person who pays the 6% tax on gifts above P250,000",
     "meaning": "The giver; liable for a 6% tax on yearly gifts above P250,000",
-    "reference": "NIRC Sec. 99"
+    "reference": "NIRC Sec. 99",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
   },
   {
     "id": "gl-tax-008",
@@ -781,7 +878,8 @@
     "answer": "ESTATE",
     "clue": "Property left by a decedent, taxed at 6% of the net amount",
     "meaning": "A decedent's property; taxed at 6% of the net amount after deductions",
-    "reference": "NIRC Sec. 84"
+    "reference": "NIRC Sec. 84",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
   },
   {
     "id": "gl-tax-009",
@@ -789,7 +887,8 @@
     "answer": "DECEDENT",
     "clue": "Person who died, whose estate is taxed",
     "meaning": "The deceased person whose net estate is subject to estate tax",
-    "reference": "NIRC Sec. 85"
+    "reference": "NIRC Sec. 85",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
   },
   {
     "id": "gl-tax-010",
@@ -797,7 +896,8 @@
     "answer": "MCIT",
     "clue": "2% of gross income, paid if higher than regular tax (abbr.)",
     "meaning": "Minimum corporate income tax: 2% of gross income from 4th year after start",
-    "reference": "NIRC Sec. 27(E)"
+    "reference": "NIRC Sec. 27(E)",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
   },
   {
     "id": "gl-tax-011",
@@ -805,7 +905,8 @@
     "answer": "CREDITABLE",
     "clue": "Withholding tax credited against income tax due",
     "meaning": "Describes withholding tax credited against the income tax due",
-    "reference": "NIRC Sec. 57(B); RR 2-98"
+    "reference": "NIRC Sec. 57(B); RR 2-98",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
   },
   {
     "id": "gl-tax-012",
@@ -813,7 +914,8 @@
     "answer": "FINAL",
     "clue": "Withholding tax that fully settles the tax on the income",
     "meaning": "Describes withholding tax that fully settles the tax on that income",
-    "reference": "NIRC Sec. 57(A)"
+    "reference": "NIRC Sec. 57(A)",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
   },
   {
     "id": "gl-tax-013",
@@ -821,7 +923,8 @@
     "answer": "DEFICIENCY",
     "clue": "Tax due that exceeds what was paid or declared",
     "meaning": "Excess of the correct tax over the tax shown or paid",
-    "reference": "NIRC Sec. 56(B)"
+    "reference": "NIRC Sec. 56(B)",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
   },
   {
     "id": "gl-tax-014",
@@ -829,7 +932,8 @@
     "answer": "ASSESSMENT",
     "clue": "BIR notice and demand for unpaid tax",
     "meaning": "Written notice and demand by the BIR for payment of a tax deficiency",
-    "reference": "NIRC Sec. 228"
+    "reference": "NIRC Sec. 228",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
   },
   {
     "id": "gl-tax-015",
@@ -837,7 +941,8 @@
     "answer": "PROTEST",
     "clue": "Challenge to an assessment filed within 30 days",
     "meaning": "Taxpayer's administrative challenge to an assessment, within 30 days",
-    "reference": "NIRC Sec. 228"
+    "reference": "NIRC Sec. 228",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
   },
   {
     "id": "gl-tax-016",
@@ -845,7 +950,8 @@
     "answer": "REFUND",
     "clue": "Return of tax erroneously paid, claimed within 2 years",
     "meaning": "Return of tax erroneously or excessively collected, claimed within 2 years",
-    "reference": "NIRC Sec. 229"
+    "reference": "NIRC Sec. 229",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
   },
   {
     "id": "gl-tax-017",
@@ -853,7 +959,8 @@
     "answer": "SURCHARGE",
     "clue": "Civil penalty of 25% (10% micro/small; 50% fraud or willful non-filing)",
     "meaning": "Civil penalty generally at 25% (10% micro/small; 50% willful non-filing/fraud)",
-    "reference": "NIRC Sec. 248; RA 11976 Sec. 45"
+    "reference": "NIRC Sec. 248; RA 11976 Sec. 45",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
   },
   {
     "id": "gl-tax-018",
@@ -861,7 +968,8 @@
     "answer": "COMPROMISE",
     "clue": "Settling a tax for less than the amount due",
     "meaning": "Settling for less than the tax due, for doubtful validity or inability to pay",
-    "reference": "NIRC Sec. 204(A)"
+    "reference": "NIRC Sec. 204(A)",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
   },
   {
     "id": "gl-tax-019",
@@ -869,7 +977,8 @@
     "answer": "ABATEMENT",
     "clue": "Cancellation of a tax liability",
     "meaning": "Cancellation of a tax liability, e.g. when unjust or costs exceed the tax",
-    "reference": "NIRC Sec. 204(B)"
+    "reference": "NIRC Sec. 204(B)",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
   },
   {
     "id": "gl-tax-020",
@@ -877,7 +986,8 @@
     "answer": "DISTRAINT",
     "clue": "Seizing personal property to collect delinquent tax",
     "meaning": "Seizure of a delinquent taxpayer's personal property to collect taxes",
-    "reference": "NIRC Sec. 205"
+    "reference": "NIRC Sec. 205",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
   },
   {
     "id": "gl-tax-021",
@@ -885,7 +995,8 @@
     "answer": "EXCISE",
     "clue": "Tax on goods like alcohol, tobacco and fuel",
     "meaning": "Tax on certain goods for domestic sale, e.g. alcohol, tobacco and fuel",
-    "reference": "NIRC Title VI"
+    "reference": "NIRC Title VI",
+    "topic": "Excise Taxes"
   },
   {
     "id": "gl-tax-022",
@@ -893,7 +1004,8 @@
     "answer": "PERCENTAGE",
     "clue": "3% business tax on non-VAT persons: ___ tax",
     "meaning": "Business tax on gross sales of persons not subject to VAT, generally 3%",
-    "reference": "NIRC Sec. 116"
+    "reference": "NIRC Sec. 116",
+    "topic": "Percentage Taxes"
   },
   {
     "id": "gl-tax-023",
@@ -901,7 +1013,8 @@
     "answer": "FRINGE",
     "clue": "___ benefit: perk to managers taxed at 35% of grossed-up value",
     "meaning": "Perk to managers/supervisors, generally taxed at 35% of grossed-up value",
-    "reference": "NIRC Sec. 33"
+    "reference": "NIRC Sec. 33",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
   },
   {
     "id": "gl-tax-024",
@@ -909,7 +1022,8 @@
     "answer": "DEMINIMIS",
     "clue": "Small-value employee benefits exempt from tax",
     "meaning": "Small-value employee benefits exempt from income and fringe benefit tax",
-    "reference": "NIRC Sec. 33(C)(4); RR 2-98 as amended by RR 29-2025"
+    "reference": "NIRC Sec. 33(C)(4); RR 2-98 as amended by RR 29-2025",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
   },
   {
     "id": "gl-tax-025",
@@ -917,7 +1031,8 @@
     "answer": "RESIDENT",
     "clue": "Alien living here without definite intent to leave: ___ alien",
     "meaning": "Describes an alien living in the Philippines; taxed on Philippine income only",
-    "reference": "NIRC Sec. 22(F)"
+    "reference": "NIRC Sec. 22(F)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
   },
   {
     "id": "gl-tax-026",
@@ -925,7 +1040,8 @@
     "answer": "OSD",
     "clue": "40% deduction in place of itemized deductions (abbr.)",
     "meaning": "Optional standard deduction: 40% in place of itemized deductions",
-    "reference": "NIRC Sec. 34(L)"
+    "reference": "NIRC Sec. 34(L)",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
   },
   {
     "id": "gl-tax-027",
@@ -933,7 +1049,8 @@
     "answer": "GPP",
     "clue": "Professionals' partnership not subject to income tax (abbr.)",
     "meaning": "General professional partnership: not taxed; partners taxed on their shares",
-    "reference": "NIRC Sec. 26"
+    "reference": "NIRC Sec. 26",
+    "topic": "Partnerships, Estates & Trusts Taxation"
   },
   {
     "id": "gl-tax-028",
@@ -941,7 +1058,8 @@
     "answer": "RPT",
     "clue": "Local tax on land and buildings (abbr.)",
     "meaning": "Real property tax: up to 1% (provinces) or 2% (cities) of assessed value",
-    "reference": "RA 7160 Sec. 233"
+    "reference": "RA 7160 Sec. 233",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
   },
   {
     "id": "gl-tax-029",
@@ -949,7 +1067,8 @@
     "answer": "COMMUNITY",
     "clue": "Local ___ tax: P5 basic plus a tax based on income",
     "meaning": "Local tax of P5 basic plus P1 per P1,000 of income (additional tax up to P5,000)",
-    "reference": "RA 7160 Sec. 157"
+    "reference": "RA 7160 Sec. 157",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
   },
   {
     "id": "gl-tax-030",
@@ -957,7 +1076,8 @@
     "answer": "TRAIN",
     "clue": "Law (RA 10963) that introduced the 8% income tax option",
     "meaning": "Tax Reform for Acceleration and Inclusion Act (RA 10963), effective 2018",
-    "reference": "RA 10963"
+    "reference": "RA 10963",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
   },
   {
     "id": "gl-rfbt-001",
@@ -965,7 +1085,8 @@
     "answer": "OBLIGATION",
     "clue": "Juridical necessity to give, to do or not to do",
     "meaning": "A juridical necessity to give, to do or not to do",
-    "reference": "Civil Code Art. 1156"
+    "reference": "Civil Code Art. 1156",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
   },
   {
     "id": "gl-rfbt-002",
@@ -973,7 +1094,8 @@
     "answer": "SOLIDARY",
     "clue": "Each debtor may be made to pay the whole debt",
     "meaning": "Obligation where each debtor is liable for the entire prestation",
-    "reference": "Civil Code Art. 1207"
+    "reference": "Civil Code Art. 1207",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
   },
   {
     "id": "gl-rfbt-003",
@@ -981,7 +1103,8 @@
     "answer": "JOINT",
     "clue": "Presumed multiple-party obligation; each pays only a share",
     "meaning": "Obligation where each debtor answers only for a proportionate share",
-    "reference": "Civil Code Arts. 1207-1208"
+    "reference": "Civil Code Arts. 1207-1208",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
   },
   {
     "id": "gl-rfbt-004",
@@ -989,7 +1112,8 @@
     "answer": "NOVATION",
     "clue": "Ending an obligation by substituting a new one",
     "meaning": "Extinguishing an obligation by changing its object, parties or terms",
-    "reference": "Civil Code Art. 1291"
+    "reference": "Civil Code Art. 1291",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
   },
   {
     "id": "gl-rfbt-005",
@@ -997,7 +1121,8 @@
     "answer": "CONFUSION",
     "clue": "Extinguishment when creditor and debtor become the same person",
     "meaning": "Merger of creditor and debtor in one person, extinguishing the obligation",
-    "reference": "Civil Code Art. 1275"
+    "reference": "Civil Code Art. 1275",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)"
   },
   {
     "id": "gl-rfbt-006",
@@ -1005,7 +1130,8 @@
     "answer": "CONSENT",
     "clue": "Meeting of offer and acceptance on thing and cause",
     "meaning": "Meeting of the offer and acceptance on the thing and cause of a contract",
-    "reference": "Civil Code Art. 1319"
+    "reference": "Civil Code Art. 1319",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
   },
   {
     "id": "gl-rfbt-007",
@@ -1013,7 +1139,8 @@
     "answer": "VOIDABLE",
     "clue": "Valid until annulled, e.g. consent through fraud",
     "meaning": "Contract valid until annulled, e.g. where consent was vitiated",
-    "reference": "Civil Code Art. 1390"
+    "reference": "Civil Code Art. 1390",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
   },
   {
     "id": "gl-rfbt-008",
@@ -1021,7 +1148,8 @@
     "answer": "VOID",
     "clue": "Inexistent from the start; cannot be ratified",
     "meaning": "Contract inexistent from the start; cannot be ratified; action does not prescribe",
-    "reference": "Civil Code Arts. 1409-1410"
+    "reference": "Civil Code Arts. 1409-1410",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)"
   },
   {
     "id": "gl-rfbt-009",
@@ -1029,7 +1157,8 @@
     "answer": "EARNEST",
     "clue": "___ money: given as part of the price and proof of a perfected sale",
     "meaning": "Money given as part of the price and proof of perfection of a sale",
-    "reference": "Civil Code Art. 1482"
+    "reference": "Civil Code Art. 1482",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
   },
   {
     "id": "gl-rfbt-010",
@@ -1037,7 +1166,8 @@
     "answer": "EVICTION",
     "clue": "Losing the thing bought by final judgment due to a prior right",
     "meaning": "Buyer's loss of the thing by final judgment based on a right prior to the sale",
-    "reference": "Civil Code Art. 1548"
+    "reference": "Civil Code Art. 1548",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
   },
   {
     "id": "gl-rfbt-011",
@@ -1045,7 +1175,8 @@
     "answer": "REDEMPTION",
     "clue": "Seller's reserved right to buy back the thing sold",
     "meaning": "Right to repurchase; conventional when the seller reserves it",
-    "reference": "Civil Code Art. 1601"
+    "reference": "Civil Code Art. 1601",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
   },
   {
     "id": "gl-rfbt-012",
@@ -1053,7 +1184,8 @@
     "answer": "PLEDGE",
     "clue": "Repealed Civil Code security over movables delivered to the creditor (now PPSA)",
     "meaning": "Repealed Civil Code security over movables (replaced by RA 11057 / PPSA)",
-    "reference": "RA 11057 Secs. 12, 66 (repealing Civil Code Arts. 2085-2123 as to movables)"
+    "reference": "RA 11057 Secs. 12, 66 (repealing Civil Code Arts. 2085-2123 as to movables)",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
   },
   {
     "id": "gl-rfbt-013",
@@ -1061,7 +1193,8 @@
     "answer": "MORTGAGE",
     "clue": "Security over real property; debtor keeps possession",
     "meaning": "Security over immovables or real rights; the debtor keeps possession",
-    "reference": "Civil Code Art. 2124"
+    "reference": "Civil Code Art. 2124",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
   },
   {
     "id": "gl-rfbt-014",
@@ -1069,7 +1202,8 @@
     "answer": "GUARANTY",
     "clue": "Binding oneself to pay if the debtor does not",
     "meaning": "Contract where a guarantor pays if the principal debtor fails to",
-    "reference": "Civil Code Art. 2047"
+    "reference": "Civil Code Art. 2047",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
   },
   {
     "id": "gl-rfbt-015",
@@ -1077,7 +1211,8 @@
     "answer": "EXCUSSION",
     "clue": "Guarantor's right to have the debtor's property exhausted first",
     "meaning": "Guarantor's right to require the debtor's property be exhausted first",
-    "reference": "Civil Code Art. 2058"
+    "reference": "Civil Code Art. 2058",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
   },
   {
     "id": "gl-rfbt-016",
@@ -1085,7 +1220,8 @@
     "answer": "COMMODATUM",
     "clue": "Gratuitous loan of a thing to be used and returned",
     "meaning": "Gratuitous loan of a non-consumable thing; ownership stays with the lender",
-    "reference": "Civil Code Art. 1933"
+    "reference": "Civil Code Art. 1933",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
   },
   {
     "id": "gl-rfbt-017",
@@ -1093,7 +1229,8 @@
     "answer": "INDUSTRIAL",
     "clue": "Partner who contributes only services",
     "meaning": "Partner who contributes industry or services only",
-    "reference": "Civil Code Art. 1789"
+    "reference": "Civil Code Art. 1789",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)"
   },
   {
     "id": "gl-rfbt-018",
@@ -1101,7 +1238,8 @@
     "answer": "LIMITED",
     "clue": "Partner liable only up to his capital contribution",
     "meaning": "Partner whose liability is capped at his capital contribution",
-    "reference": "Civil Code Art. 1843"
+    "reference": "Civil Code Art. 1843",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)"
   },
   {
     "id": "gl-rfbt-019",
@@ -1109,7 +1247,8 @@
     "answer": "PERFECTION",
     "clue": "PPSA step that makes a security interest effective against third parties",
     "meaning": "Making a security interest effective against third parties, e.g. by registration",
-    "reference": "RA 11057 Sec. 12"
+    "reference": "RA 11057 Sec. 12",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)"
   },
   {
     "id": "gl-rfbt-020",
@@ -1117,7 +1256,8 @@
     "answer": "QUORUM",
     "clue": "Majority of the board needed to transact business",
     "meaning": "Minimum number of directors or members needed to transact business",
-    "reference": "RA 11232 Secs. 51-52"
+    "reference": "RA 11232 Secs. 51-52",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
   },
   {
     "id": "gl-rfbt-021",
@@ -1125,7 +1265,8 @@
     "answer": "BYLAWS",
     "clue": "Rules for a corporation's internal government",
     "meaning": "Rules adopted for the internal government and management of a corporation",
-    "reference": "RA 11232 Secs. 45-47"
+    "reference": "RA 11232 Secs. 45-47",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
   },
   {
     "id": "gl-rfbt-022",
@@ -1133,7 +1274,8 @@
     "answer": "PROXY",
     "clue": "Written authority to vote another stockholder's shares",
     "meaning": "Written authorization for another person to vote a stockholder's shares",
-    "reference": "RA 11232 Sec. 57"
+    "reference": "RA 11232 Sec. 57",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
   },
   {
     "id": "gl-rfbt-023",
@@ -1141,7 +1283,8 @@
     "answer": "APPRAISAL",
     "clue": "Dissenting stockholder's right to be paid the fair value of shares",
     "meaning": "Dissenter's right to demand payment of the fair value of shares",
-    "reference": "RA 11232 Sec. 80"
+    "reference": "RA 11232 Sec. 80",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
   },
   {
     "id": "gl-rfbt-024",
@@ -1149,7 +1292,8 @@
     "answer": "OPC",
     "clue": "Corporation with a single stockholder (abbr.)",
     "meaning": "One Person Corporation: a corporation with a single stockholder",
-    "reference": "RA 11232 Sec. 116"
+    "reference": "RA 11232 Sec. 116",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
   },
   {
     "id": "gl-rfbt-025",
@@ -1157,7 +1301,8 @@
     "answer": "SURPLUS",
     "clue": "Cooperative excess savings allocated under Art. 86: net ___",
     "meaning": "Cooperative excess of members' payments over costs (not profit), Art. 86",
-    "reference": "RA 9520 Arts. 85-86"
+    "reference": "RA 9520 Arts. 85-86",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)"
   },
   {
     "id": "gl-rfbt-026",
@@ -1165,7 +1310,8 @@
     "answer": "DRAWER",
     "clue": "Issuer of a check, liable under BP 22 if dishonored",
     "meaning": "Person who issues a check; liable under BP 22 if dishonored for lack of funds",
-    "reference": "BP 22 Sec. 1"
+    "reference": "BP 22 Sec. 1",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
   },
   {
     "id": "gl-rfbt-027",
@@ -1173,7 +1319,8 @@
     "answer": "COVERED",
     "clue": "Cash transaction over P500,000 in one banking day: ___ transaction",
     "meaning": "Generally cash/monetary instrument over P500k/day under AMLA (P5M/P7.5M)",
-    "reference": "RA 9160 Sec. 3(b) as amended by RA 10927, RA 11521"
+    "reference": "RA 9160 Sec. 3(b) as amended by RA 10927, RA 11521",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
   },
   {
     "id": "gl-rfbt-028",
@@ -1181,7 +1328,8 @@
     "answer": "PATENT",
     "clue": "Right over an invention, 20 years from filing",
     "meaning": "Exclusive right over an invention for 20 years from the filing date",
-    "reference": "RA 8293 Sec. 54"
+    "reference": "RA 8293 Sec. 54",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
   },
   {
     "id": "gl-rfbt-029",
@@ -1189,7 +1337,8 @@
     "answer": "COPYRIGHT",
     "clue": "Protection of original literary and artistic works",
     "meaning": "Protection of original works, generally for the author's life plus 50 years",
-    "reference": "RA 8293 Secs. 172, 213"
+    "reference": "RA 8293 Secs. 172, 213",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
   },
   {
     "id": "gl-rfbt-030",
@@ -1197,7 +1346,8 @@
     "answer": "CONTROLLER",
     "clue": "Under the DPA, the one who decides how personal data is processed",
     "meaning": "Person or body that decides the collection and processing of personal data",
-    "reference": "RA 10173 Sec. 3(h)"
+    "reference": "RA 10173 Sec. 3(h)",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
   },
   {
     "id": "gl-mas-001",
@@ -1205,7 +1355,8 @@
     "answer": "VARIABLE",
     "clue": "Cost whose total moves in proportion to activity",
     "meaning": "Cost whose total changes in proportion to the level of activity",
-    "reference": "Cost behavior"
+    "reference": "Cost behavior",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
   },
   {
     "id": "gl-mas-002",
@@ -1213,7 +1364,8 @@
     "answer": "FIXED",
     "clue": "Cost whose total stays the same within the relevant range",
     "meaning": "Cost whose total stays constant within the relevant range",
-    "reference": "Cost behavior"
+    "reference": "Cost behavior",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
   },
   {
     "id": "gl-mas-003",
@@ -1221,7 +1373,8 @@
     "answer": "BREAKEVEN",
     "clue": "Sales level where total revenue equals total cost",
     "meaning": "Sales level at which total revenue equals total cost; profit is zero",
-    "reference": "CVP analysis"
+    "reference": "CVP analysis",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
   },
   {
     "id": "gl-mas-004",
@@ -1229,7 +1382,8 @@
     "answer": "MARGIN",
     "clue": "Contribution ___: sales minus variable costs",
     "meaning": "Sales less variable costs; available to cover fixed costs and profit",
-    "reference": "CVP analysis"
+    "reference": "CVP analysis",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
   },
   {
     "id": "gl-mas-005",
@@ -1237,7 +1391,8 @@
     "answer": "LEVERAGE",
     "clue": "Degree of operating ___: contribution margin over operating income",
     "meaning": "Use of fixed costs that magnifies the effect of sales changes on income",
-    "reference": "CVP analysis"
+    "reference": "CVP analysis",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
   },
   {
     "id": "gl-mas-006",
@@ -1245,7 +1400,8 @@
     "answer": "RELEVANT",
     "clue": "Future costs that differ between alternatives",
     "meaning": "Future costs or revenues that differ among alternatives",
-    "reference": "Relevant costing"
+    "reference": "Relevant costing",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
   },
   {
     "id": "gl-mas-007",
@@ -1253,7 +1409,8 @@
     "answer": "SUNK",
     "clue": "Past cost that no decision can change",
     "meaning": "A past cost that cannot be changed and is irrelevant to decisions",
-    "reference": "Relevant costing"
+    "reference": "Relevant costing",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
   },
   {
     "id": "gl-mas-008",
@@ -1261,7 +1418,8 @@
     "answer": "AVOIDABLE",
     "clue": "Cost eliminated if a segment or activity is dropped",
     "meaning": "Cost that is eliminated by choosing one alternative over another",
-    "reference": "Relevant costing"
+    "reference": "Relevant costing",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
   },
   {
     "id": "gl-mas-009",
@@ -1269,7 +1427,8 @@
     "answer": "BUDGET",
     "clue": "Quantitative expression of management's plans",
     "meaning": "A quantitative plan of action for a future period",
-    "reference": "Budgeting"
+    "reference": "Budgeting",
+    "topic": "Master & Flexible Budgeting"
   },
   {
     "id": "gl-mas-010",
@@ -1277,7 +1436,8 @@
     "answer": "FLEXIBLE",
     "clue": "Budget adjusted to the actual level of activity",
     "meaning": "Budget prepared for the actual level of activity achieved",
-    "reference": "Budgeting"
+    "reference": "Budgeting",
+    "topic": "Master & Flexible Budgeting"
   },
   {
     "id": "gl-mas-011",
@@ -1285,7 +1445,8 @@
     "answer": "MASTER",
     "clue": "Comprehensive set of operating and financial budgets: ___ budget",
     "meaning": "Comprehensive budget combining all operating and financial budgets",
-    "reference": "Budgeting"
+    "reference": "Budgeting",
+    "topic": "Master & Flexible Budgeting"
   },
   {
     "id": "gl-mas-012",
@@ -1293,7 +1454,8 @@
     "answer": "VARIANCE",
     "clue": "Difference between actual and budgeted or standard results",
     "meaning": "Difference between actual and budgeted or standard amounts",
-    "reference": "Standard costing"
+    "reference": "Standard costing",
+    "topic": "Standard Costing & Variance Analysis"
   },
   {
     "id": "gl-mas-013",
@@ -1301,7 +1463,8 @@
     "answer": "PAYBACK",
     "clue": "Years needed to recover an investment from cash inflows",
     "meaning": "Time needed to recover the initial investment from net cash inflows",
-    "reference": "Capital budgeting"
+    "reference": "Capital budgeting",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
   },
   {
     "id": "gl-mas-014",
@@ -1309,7 +1472,8 @@
     "answer": "NPV",
     "clue": "Present value of inflows less the investment (abbr.)",
     "meaning": "Net present value: PV of cash inflows less PV of cash outflows",
-    "reference": "Capital budgeting"
+    "reference": "Capital budgeting",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
   },
   {
     "id": "gl-mas-015",
@@ -1317,7 +1481,8 @@
     "answer": "IRR",
     "clue": "Discount rate that makes NPV zero (abbr.)",
     "meaning": "Internal rate of return: the rate at which NPV equals zero",
-    "reference": "Capital budgeting"
+    "reference": "Capital budgeting",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
   },
   {
     "id": "gl-mas-016",
@@ -1325,7 +1490,8 @@
     "answer": "ROI",
     "clue": "Operating income over average operating assets (abbr.)",
     "meaning": "Return on investment: operating income / average operating assets",
-    "reference": "Performance measurement"
+    "reference": "Performance measurement",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
   },
   {
     "id": "gl-mas-017",
@@ -1333,7 +1499,8 @@
     "answer": "RESIDUAL",
     "clue": "Income above a minimum required return: ___ income",
     "meaning": "Operating income less the minimum required return on operating assets",
-    "reference": "Performance measurement"
+    "reference": "Performance measurement",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
   },
   {
     "id": "gl-mas-018",
@@ -1341,7 +1508,8 @@
     "answer": "TRANSFER",
     "clue": "Price charged between divisions of one company: ___ price",
     "meaning": "Describes the price charged for goods or services between divisions",
-    "reference": "Transfer pricing"
+    "reference": "Transfer pricing",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
   },
   {
     "id": "gl-mas-019",
@@ -1349,7 +1517,8 @@
     "answer": "PROFIT",
     "clue": "Center accountable for both revenues and costs: ___ center",
     "meaning": "Center whose manager is responsible for both revenues and costs",
-    "reference": "Responsibility accounting"
+    "reference": "Responsibility accounting",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
   },
   {
     "id": "gl-mas-020",
@@ -1357,7 +1526,8 @@
     "answer": "SCORECARD",
     "clue": "Balanced ___: four perspectives of performance",
     "meaning": "Balanced tool with financial, customer, internal process, learning and growth views",
-    "reference": "Strategic management"
+    "reference": "Strategic management",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
   },
   {
     "id": "gl-mas-021",
@@ -1365,7 +1535,8 @@
     "answer": "KAIZEN",
     "clue": "Continuous improvement in small steps",
     "meaning": "Continuous, incremental improvement of processes",
-    "reference": "Strategic management"
+    "reference": "Strategic management",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
   },
   {
     "id": "gl-mas-022",
@@ -1373,7 +1544,8 @@
     "answer": "JIT",
     "clue": "Producing only as needed to keep inventory low (abbr.)",
     "meaning": "Just-in-time: producing or buying only when needed to minimize inventory",
-    "reference": "Strategic management"
+    "reference": "Strategic management",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
   },
   {
     "id": "gl-mas-023",
@@ -1381,7 +1553,8 @@
     "answer": "BENCHMARK",
     "clue": "To compare performance against the best practices of others",
     "meaning": "To compare processes and results against leading organizations' best practices",
-    "reference": "Strategic management"
+    "reference": "Strategic management",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
   },
   {
     "id": "gl-mas-024",
@@ -1389,7 +1562,8 @@
     "answer": "LIQUIDITY",
     "clue": "Ability to meet short-term obligations",
     "meaning": "Ability to meet short-term obligations as they fall due",
-    "reference": "Financial statement analysis"
+    "reference": "Financial statement analysis",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
   },
   {
     "id": "gl-mas-025",
@@ -1397,7 +1571,8 @@
     "answer": "SOLVENCY",
     "clue": "Ability to meet long-term obligations",
     "meaning": "Ability to meet long-term obligations",
-    "reference": "Financial statement analysis"
+    "reference": "Financial statement analysis",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
   },
   {
     "id": "gl-mas-026",
@@ -1405,7 +1580,8 @@
     "answer": "QUICK",
     "clue": "Acid-test ratio: ___ assets over current liabilities",
     "meaning": "Acid-test ratio: cash, marketable securities and receivables over current liabilities",
-    "reference": "Financial statement analysis"
+    "reference": "Financial statement analysis",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
   },
   {
     "id": "gl-mas-027",
@@ -1413,7 +1589,8 @@
     "answer": "EOQ",
     "clue": "Order size that minimizes ordering and carrying costs (abbr.)",
     "meaning": "Economic order quantity: minimizes total ordering and carrying costs",
-    "reference": "Inventory management"
+    "reference": "Inventory management",
+    "topic": "Working Capital Management & Short-Term Financing"
   },
   {
     "id": "gl-mas-028",
@@ -1421,7 +1598,8 @@
     "answer": "THROUGHPUT",
     "clue": "Theory of constraints: sales minus direct materials",
     "meaning": "In theory of constraints, sales revenue less direct materials cost",
-    "reference": "Theory of constraints"
+    "reference": "Theory of constraints",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
   },
   {
     "id": "gl-mas-029",
@@ -1429,7 +1607,8 @@
     "answer": "ABSORPTION",
     "clue": "Costing that treats fixed overhead as a product cost",
     "meaning": "Costing that includes fixed manufacturing overhead in product cost",
-    "reference": "Product costing"
+    "reference": "Product costing",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
   },
   {
     "id": "gl-mas-030",
@@ -1437,6 +1616,7 @@
     "answer": "WACC",
     "clue": "Overall required return from weighted costs of debt and equity (abbr.)",
     "meaning": "Weighted average cost of capital: blended cost of all long-term financing",
-    "reference": "Cost of capital"
+    "reference": "Cost of capital",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
   }
 ]
