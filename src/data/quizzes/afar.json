@@ -4290,7 +4290,7 @@
   {
     "id": "afar-269",
     "category": "problem",
-    "question": "Exporter Inc. had a US$50,000 account receivable from a sale recorded on November 15, 2026. On December 1, 2026, when the spot rate was P56.20 = $1, it entered into a 60-day forward contract to SELL US$50,000 at P56.40 = $1. The forward is NOT designated as a hedge. On December 31, 2026, the spot rate was P55.80 = $1 and the forward rate for contracts maturing on January 30, 2027 was P55.90 = $1. Ignoring discounting, what is the net effect on Exporter's December 2026 profit or loss of remeasuring the receivable and the forward contract?",
+    "question": "Exporter Inc. had a US$50,000 account receivable from a sale recorded on December 1, 2026, when the spot rate was P56.20 = $1. On the same date, it entered into a 60-day forward contract to SELL US$50,000 at P56.40 = $1. The forward is NOT designated as a hedge. On December 31, 2026, the spot rate was P55.80 = $1 and the forward rate for contracts maturing on January 30, 2027 was P55.90 = $1. Ignoring discounting, what is the net effect on Exporter's December 2026 profit or loss of remeasuring the receivable and the forward contract?",
     "options": [
       "P25,000 net gain",
       "P20,000 net loss",
@@ -4509,7 +4509,7 @@
     "explanation": "Without donor restrictions: contributions P2,000,000 + program fees P800,000 + releases from restrictions P400,000 - program expenses P2,300,000 - management and general P500,000 - fundraising P300,000 = P100,000 increase. All expenses are reported in the without-donor-restrictions class; restricted contributions and restricted investment income go to the with-donor-restrictions class.\n\nA P300,000 decrease omits the P400,000 releases, which reclassify restricted resources into the without-restrictions class when the restriction is met. P350,000 is the change in TOTAL net assets (adds the P250,000 net increase with donor restrictions: P500,000 + P150,000 - P400,000). P750,000 wrongly adds the restricted contributions and restricted investment income to the without-restrictions class.",
     "difficulty": "medium",
     "topic": "Not-for-Profit Organizations",
-    "reference": "ASU 2016-14; FASB ASC 958-225-45"
+    "reference": "ASU 2016-14; FASB ASC 958-220-45"
   },
   {
     "id": "afar-283",
@@ -4554,10 +4554,10 @@
       "It may be reported as a reduction of program expenses rather than as revenue"
     ],
     "answer": 2,
-    "explanation": "ASC 958 permits a not-for-profit organization to report donor-restricted contributions whose restrictions are met in the same reporting period as support within net assets without donor restrictions, provided it reports consistently from period to period and discloses its accounting policy.\n\nThe gross approach (record as restricted, then release) is also acceptable, but it is not the only method. A restricted gift is not a liability (unless conditional), and contributions are reported as revenue or support, not netted against expenses.",
+    "explanation": "ASC 958 permits a not-for-profit organization to report donor-restricted contributions whose restrictions are met in the same reporting period as support within net assets without donor restrictions, provided it has a similar policy for investment gains and income (if any), reports consistently from period to period, and discloses its accounting policy.\n\nThe gross approach (record as restricted, then release) is also acceptable, but it is not the only method. A restricted gift is not a liability (unless conditional), and contributions are reported as revenue or support, not netted against expenses.",
     "difficulty": "medium",
     "topic": "Not-for-Profit Organizations",
-    "reference": "FASB ASC 958-605-45-4"
+    "reference": "FASB ASC 958-605-45-4A"
   },
   {
     "id": "afar-286",
@@ -4573,7 +4573,7 @@
     "explanation": "ASU 2016-14 requires the PLACED-IN-SERVICE approach for reporting the expiration of restrictions on gifts of cash (or other assets) to be used to acquire or construct a long-lived asset, absent explicit donor stipulations. The restriction expires when the asset is placed in service, and the net assets are then reclassified to net assets without donor restrictions.\n\nReleasing over the useful life was an option before ASU 2016-14 (implying a time restriction) and is now permitted only if the donor explicitly stipulates how long the asset must be used. Releasing on receipt ignores the purpose restriction. Waiting until full depreciation or sale has no basis in ASC 958.",
     "difficulty": "medium",
     "topic": "Not-for-Profit Organizations",
-    "reference": "ASU 2016-14 (placed-in-service approach); FASB ASC 958-605"
+    "reference": "ASU 2016-14 (placed-in-service approach); FASB ASC 958-205-45-12, 958-605-45-6"
   },
   {
     "id": "afar-287",
@@ -4906,7 +4906,7 @@
       "P164,000"
     ],
     "answer": 2,
-    "explanation": "NRV of by-product = 2,000 x (P15 - P3) = P24,000\nCost assigned to M = P500,000 - P24,000 = P476,000 (P47.60 per unit)\nCOGS = 8,000 x P47.60 = P380,800\nGross profit = P640,000 - P380,800 = P259,200\n\nP240,000 ignores the by-product entirely (COGS = 8,000 x P50). P264,000 treats the by-product NRV as other income added to gross profit (the sale-date method) instead of reducing inventory cost, so part of the benefit stays in M's ending inventory under the required method. P164,000 charges all of M's cost to COGS, ignoring the 2,000 units in ending inventory.",
+    "explanation": "NRV of by-product = 2,000 x (P15 - P3) = P24,000\nCost assigned to M = P500,000 - P24,000 = P476,000 (P47.60 per unit)\nCOGS = 8,000 x P47.60 = P380,800\nGross profit = P640,000 - P380,800 = P259,200\n\nP240,000 ignores the by-product entirely (COGS = 8,000 x P50). P264,000 deducts the full P24,000 by-product NRV directly from COGS (or adds it to sales) instead of reducing M's total production cost, so part of the benefit stays in M's ending inventory under the required method. P164,000 charges all of M's cost to COGS, ignoring the 2,000 units in ending inventory.",
     "difficulty": "hard",
     "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
     "reference": "Cost Accounting (By-products - production method)"

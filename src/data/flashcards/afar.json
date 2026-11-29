@@ -899,7 +899,7 @@
     "id": "fc-afar-129",
     "subjectCode": "AFAR",
     "question": "Under PAS 29, where is the gain or loss on the net monetary position reported?",
-    "answer": "In profit or loss; holding net monetary ASSETS in hyperinflation produces a purchasing power LOSS, and net monetary LIABILITIES produce a GAIN (PAS 29.9, 28).",
+    "answer": "In profit or loss; holding net monetary ASSETS in hyperinflation produces a purchasing power LOSS, and net monetary LIABILITIES produce a GAIN (PAS 29.9, 27-28).",
     "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
   },
   {
@@ -997,7 +997,7 @@
     "id": "fc-afar-143",
     "subjectCode": "AFAR",
     "question": "What document records an obligation against an allotment in an NGA?",
-    "answer": "The Obligation Request and Status (ORS), or the Budget Utilization Request and Status (BURS) for certain funds, recorded in the RAOD.",
+    "answer": "The Obligation Request and Status (ORS), recorded in the RAOD. (For off-budgetary, retained, business-related or trust funds without allotments, the Budget Utilization Request and Status (BURS) is used and recorded in the RBUD.)",
     "topic": "Government Accounting — General Fund (GAM / IPSAS)"
   },
   {
@@ -1011,7 +1011,7 @@
     "id": "fc-afar-145",
     "subjectCode": "AFAR",
     "question": "How are inventories accounted for by NGAs under the GAM?",
-    "answer": "Using the perpetual inventory system; purchases are debited to inventory and expense is recognized upon issuance based on the Requisition and Issue Slip (RIS).",
+    "answer": "Using the perpetual inventory system; purchases are debited to inventory and expense is recognized upon issuance based on the Report of Supplies and Materials Issued (RSMI), supported by Requisition and Issue Slips (RIS).",
     "topic": "Government Accounting — General Fund (GAM / IPSAS)"
   },
   {
