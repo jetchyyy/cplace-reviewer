@@ -320,7 +320,7 @@
     "answer": "SAFEGUARD",
     "clue": "Action that reduces ethical threats to an acceptable level",
     "meaning": "Action reducing threats to fundamental principles to an acceptable level",
-    "reference": "2024 Code of Ethics 120.10",
+    "reference": "2024 Code of Ethics 120.10 A2",
     "topic": "Governance, Professional Ethics, and Quality Management"
   },
   {
@@ -336,9 +336,9 @@
     "id": "gl-aud-038",
     "subjectCode": "AUD",
     "answer": "EQR",
-    "clue": "Objective review of engagement team judgments before report date (abbr.)",
+    "clue": "Objective review of team judgments completed on/before report date (abbr.)",
     "meaning": "Engagement quality review of significant judgments and conclusions under PSQM 2",
-    "reference": "PSQM 2",
+    "reference": "PSQM 2.13(a)",
     "topic": "Governance, Professional Ethics, and Quality Management"
   },
   {
@@ -418,7 +418,7 @@
     "subjectCode": "AUD",
     "answer": "ENCRYPTION",
     "clue": "Scrambling data into ciphertext to protect it from unauthorized readers",
-    "meaning": "Converting readable data into coded form to protect confidentiality in transit",
+    "meaning": "Converting readable data into coded form to protect data at rest or in transit",
     "reference": "IT general controls",
     "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
   },
@@ -489,7 +489,7 @@
     "id": "gl-aud-055",
     "subjectCode": "AUD",
     "answer": "NEGATIVE",
-    "clue": "Confirmation asking the debtor to reply only on error: ___ confirmation",
+    "clue": "Confirmation asking the debtor to reply only if disagreeing: ___ confirmation",
     "meaning": "Confirmation requesting a reply only when the confirming party disagrees",
     "reference": "PSA 505.6",
     "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
@@ -499,7 +499,7 @@
     "subjectCode": "AUD",
     "answer": "ALLOWANCE",
     "clue": "Contra-asset account estimating expected credit losses on receivables",
-    "meaning": "Contra-receivable account capturing lifetime expected credit losses under PFRS 9",
+    "meaning": "Contra-receivable account for expected credit losses (lifetime for trade) under PFRS 9",
     "reference": "PFRS 9 / Audit of receivables",
     "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
   },
@@ -561,8 +561,8 @@
     "id": "gl-aud-063",
     "subjectCode": "AUD",
     "answer": "OBSOLETE",
-    "clue": "Outdated or slow-moving stock requiring write-down to realizable value",
-    "meaning": "Outdated or damaged stock that may need write-down to net realizable value",
+    "clue": "Outdated or slow-moving stock that may need write-down to NRV",
+    "meaning": "Outdated or superseded stock that may need write-down to net realizable value",
     "reference": "PAS 2 / Audit of inventories",
     "topic": "Audit of Inventories, Purchases, and Cost of Sales"
   },
@@ -579,8 +579,8 @@
     "id": "gl-aud-065",
     "subjectCode": "AUD",
     "answer": "GOODWILL",
-    "clue": "Indefinite-life intangible from a business combination tested yearly",
-    "meaning": "Excess acquisition cost tested for write-down annually rather than amortized",
+    "clue": "Unidentifiable asset from a business combination tested yearly for impairment",
+    "meaning": "Residual asset from a business combination tested annually for impairment, not amortized",
     "reference": "PFRS 3 / PAS 36",
     "topic": "Audit of PPE, Intangibles, and Investments"
   },
@@ -660,9 +660,9 @@
     "id": "gl-aud-074",
     "subjectCode": "AUD",
     "answer": "ACCRUAL",
-    "clue": "Liability recognized for expenses incurred but not yet paid at year-end",
-    "meaning": "Unpaid expense obligation recorded at period end to satisfy completeness",
-    "reference": "Audit of liabilities",
+    "clue": "Liability for expenses incurred but not yet billed or paid at year-end",
+    "meaning": "Unbilled, unpaid expense obligation recorded at period end for completeness",
+    "reference": "PAS 37.11 / Audit of liabilities",
     "topic": "Audit of Liabilities, Payroll, and Equity"
   },
   {
@@ -706,7 +706,7 @@
     "subjectCode": "AUD",
     "answer": "UNADJUSTED",
     "clue": "Accumulated misstatements management chose not to correct: ___ differences",
-    "meaning": "Summary of uncorrected misstatements evaluated for materiality under PSA 450",
+    "meaning": "Describes uncorrected misstatements accumulated and evaluated for materiality (PSA 450)",
     "reference": "PSA 450",
     "topic": "Completing the Audit and Post-Audit Responsibilities"
   },
@@ -742,7 +742,7 @@
     "subjectCode": "AUD",
     "answer": "COMPILE",
     "clue": "Help management prepare financial statements with no assurance under PSRS 4410",
-    "meaning": "Preparing and presenting historical financial info for management with no assurance",
+    "meaning": "Assisting management in preparing and presenting financial info with no assurance",
     "reference": "PSRS 4410 (Revised)",
     "topic": "Other Assurance, Attestation, and Related Services"
   },
@@ -769,8 +769,8 @@
     "subjectCode": "AUD",
     "answer": "PSSA",
     "clue": "Philippine Standard on Sustainability Assurance (5000 series) (abbr.)",
-    "meaning": "Philippine sustainability assurance standard (5000), effective Dec 15, 2026",
-    "reference": "PSSA 5000",
+    "meaning": "Sustainability assurance standard (5000) for periods/dates on or after Dec 15, 2026",
+    "reference": "PSSA 5000 (BOA Res. No. 44, s. 2025)",
     "topic": "Other Assurance, Attestation, and Related Services"
   }
 ]

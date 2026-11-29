@@ -299,7 +299,7 @@
   {
     "id": "lt-aud-034",
     "subjectCode": "AUD",
-    "statement": "Under PSQM 2, a former engagement partner must observe a two-year cooling-off period before serving as engagement quality reviewer on that same engagement.",
+    "statement": "Under PSQM 2, a former engagement partner must observe at least a two-year cooling-off period before serving as engagement quality reviewer on that same engagement.",
     "isTrue": true,
     "correction": "PSQM 2 requires a cooling-off period of two years (or longer if required ethically) before an engagement partner can become EQR.",
     "reference": "PSQM 2.19",
@@ -446,7 +446,7 @@
     "statement": "Cash restricted for long-term plant expansion is properly included in cash and cash equivalents under current assets.",
     "isTrue": false,
     "correction": "Cash restricted for non-current purposes is excluded from cash and cash equivalents and shown as non-current.",
-    "reference": "Audit of cash / PAS 1",
+    "reference": "Audit of cash / PAS 1.66(d); PFRS 18.99(d) (eff. 2027)",
     "topic": "Audit of Cash and Cash Equivalents"
   },
   {
@@ -472,7 +472,7 @@
     "subjectCode": "AUD",
     "statement": "Negative confirmations are appropriate as the sole substantive procedure when the risk of material misstatement for receivables is high.",
     "isTrue": false,
-    "correction": "PSA 505 allows negative confirmations alone only when RMM is low, items are many and small, expected exceptions are very low, and replies are likely if errors exist.",
+    "correction": "PSA 505 allows negative confirmations alone only when RMM is low with effective controls tested, items are many and small/homogeneous, expected exceptions are very low, and recipients are not expected to disregard requests.",
     "reference": "PSA 505.15",
     "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
   },
@@ -698,7 +698,7 @@
     "statement": "When a material uncertainty about going concern is adequately disclosed, the auditor expresses an unmodified opinion with a separate Material Uncertainty Related to Going Concern section.",
     "isTrue": true,
     "correction": "Adequate disclosure yields an unmodified opinion with that section; under PSA 570 (Revised 2024), effective for periods beginning on or after Dec 15, 2026, a Going Concern section is included even without material uncertainty.",
-    "reference": "PSA 570 (Revised).22",
+    "reference": "PSA 570 (Revised).22; PSA 570 (Revised 2024).34-35",
     "topic": "Auditor's Reports, Modifying Opinions, and Communication"
   },
   {
@@ -725,7 +725,7 @@
     "statement": "Under PSRE 2400 (Revised), a review of historical financial statements relies primarily on physical inventory counts and external receivable confirmations.",
     "isTrue": false,
     "correction": "A review relies primarily on inquiry and analytical procedures to obtain limited assurance.",
-    "reference": "PSRE 2400 (Revised).46-47",
+    "reference": "PSRE 2400 (Revised).8, 47-49",
     "topic": "Other Assurance, Attestation, and Related Services"
   },
   {
@@ -733,7 +733,7 @@
     "subjectCode": "AUD",
     "statement": "PSSA 5000 covers both limited and reasonable assurance engagements on sustainability information for periods beginning on or after December 15, 2026.",
     "isTrue": true,
-    "correction": "Adopted by AASC/BOA, PSSA 5000 applies to sustainability assurance for periods beginning on or after Dec 15, 2026 (early application permitted).",
+    "correction": "Adopted via BOA Res. No. 44, s. 2025, PSSA 5000 applies to sustainability assurance for periods beginning, or as at a date, on or after Dec 15, 2026 (early application permitted).",
     "reference": "PSSA 5000",
     "topic": "Other Assurance, Attestation, and Related Services"
   },
@@ -752,7 +752,7 @@
     "statement": "Under PSRS 4400 (Revised), independence is not automatically required for an agreed-upon procedures engagement unless required by relevant ethical requirements or agreed terms.",
     "isTrue": true,
     "correction": "PSRS 4400 (Revised) requires disclosing whether independence requirements apply rather than mandating independence in all AUPs.",
-    "reference": "PSRS 4400 (Revised).30(l)",
+    "reference": "PSRS 4400 (Revised).14, A13-A14, 30(l)",
     "topic": "Other Assurance, Attestation, and Related Services"
   }
 ]
