@@ -2282,7 +2282,7 @@
       "P340,000"
     ],
     "answer": 0,
-    "explanation": "Noncash contributions are recorded at agreed or fair values, net of liabilities assumed:\nCash P50,000\nAccounts receivable, net (P200,000 - P10,000 - P5,000) P185,000\nInventory at fair value P135,000\nLess: accrued liabilities assumed (P20,000)\nCapital credit = P350,000.\n\n(P355,000 ignores the additional P5,000 uncollectible; P370,000 ignores the liabilities assumed; P340,000 uses inventory at book value.)",
+    "explanation": "Noncash contributions are recorded at agreed or fair values, net of liabilities assumed:\nCash P50,000\nAccounts receivable, net (P200,000 - P10,000 - P5,000) P185,000\nInventory at fair value P135,000\nLess: accrued liabilities assumed (P20,000)\nCapital credit = P350,000.\n\n(P355,000 ignores the additional P5,000 uncollectible; P370,000 ignores the liabilities assumed; P340,000 uses inventory at book value and ignores the additional P5,000 uncollectible.)",
     "difficulty": "easy",
     "topic": "Partnership Accounting",
     "reference": "Civil Code Art. 1767, 1787; Partnership formation (AFAR TOS 1.0)"
@@ -2394,7 +2394,7 @@
       "P32,000"
     ],
     "answer": 2,
-    "explanation": "Loss on realization = P300,000 - P120,000 = P180,000, shared 40:40:20: A (P72,000); B (P72,000); C (P36,000).\nCapital after loss: A P48,000; B (P12,000); C P4,000.\nRight of offset: B's loan of P20,000 is offset against his P12,000 capital deficiency, leaving P8,000.\nCash available to partners = P30,000 + P120,000 - P90,000 = P60,000 = A P48,000 + B P8,000 + C P4,000.\n\n(P20,000 pays the loan in full without applying the right of offset; P32,000 ignores the loss.)",
+    "explanation": "Loss on realization = P300,000 - P120,000 = P180,000, shared 40:40:20: A (P72,000); B (P72,000); C (P36,000).\nCapital after loss: A P48,000; B (P12,000); C P4,000.\nRight of offset: B's loan of P20,000 is offset against his P12,000 capital deficiency, leaving P8,000.\nCash available to partners = P30,000 + P120,000 - P90,000 = P60,000 = A P48,000 + B P8,000 + C P4,000.\n\n(P20,000 pays the loan in full without applying the right of offset; P32,000 adds the P12,000 deficiency to the P20,000 loan instead of offsetting it.)",
     "difficulty": "medium",
     "topic": "Partnership Accounting",
     "reference": "Civil Code Art. 1839; Lump-sum liquidation - right of offset (AFAR TOS 1.0)"
@@ -2468,13 +2468,13 @@
     "category": "problem",
     "question": "Partners A, B, and D share profits 3:2:1. D, whose capital balance is P180,000, retires and is paid P150,000 from partnership cash. B's capital balance before D's retirement is P200,000. Using the bonus method, what is B's capital balance after D's retirement?",
     "options": [
-      "P205,000",
+      "P210,000",
       "P215,000",
       "P200,000",
       "P212,000"
     ],
     "answer": 3,
-    "explanation": "D is paid P30,000 less than his capital, so the P30,000 is a bonus to the remaining partners in their relative ratio 3:2.\nB's share = P30,000 x 2/5 = P12,000.\nB = P200,000 + P12,000 = P212,000.\n\n(P205,000 uses B's 2/6 share of the original ratio; P215,000 splits the bonus equally.)",
+    "explanation": "D is paid P30,000 less than his capital, so the P30,000 is a bonus to the remaining partners in their relative ratio 3:2.\nB's share = P30,000 x 2/5 = P12,000.\nB = P200,000 + P12,000 = P212,000.\n\n(P210,000 uses B's 2/6 share of the original ratio; P215,000 splits the bonus equally.)",
     "difficulty": "easy",
     "topic": "Partnership Accounting",
     "reference": "Partnership dissolution - retirement (AFAR TOS 1.0)"
@@ -2506,7 +2506,7 @@
       "P270,000"
     ],
     "answer": 2,
-    "explanation": "Capital, January 1 P240,000\nLess: drawings (P30,000)\nAdd: share in profits to date of death (P300,000 x 40%) P120,000\nAmount due to the estate = P330,000.\n\n(P360,000 ignores the drawings; P210,000 ignores the share in profits; P270,000 uses only 10% of profits.)",
+    "explanation": "Capital, January 1 P240,000\nLess: drawings (P30,000)\nAdd: share in profits to date of death (P300,000 x 40%) P120,000\nAmount due to the estate = P330,000.\n\n(P360,000 ignores the drawings; P210,000 ignores the share in profits; P270,000 pro-rates the already half-year P300,000 profit by another 6/12 (P60,000 instead of P120,000).)",
     "difficulty": "medium",
     "topic": "Partnership Accounting",
     "reference": "Civil Code Art. 1830(5); Partnership dissolution - death of a partner (AFAR TOS 1.0)"
@@ -2682,7 +2682,7 @@
       "The civil interdiction of any partner"
     ],
     "answer": 0,
-    "explanation": "Art. 1813 provides that a conveyance by a partner of his whole interest does not of itself dissolve the partnership; the assignee merely receives the assignor's share of profits. Death, insolvency, and civil interdiction of any partner are causes of dissolution under Art. 1830(5).",
+    "explanation": "Art. 1813 provides that a conveyance by a partner of his whole interest does not of itself dissolve the partnership; the assignee merely receives the assignor's share of profits. Death, insolvency, and civil interdiction of any partner are causes of dissolution under Art. 1830(5), (6), and (7).",
     "difficulty": "medium",
     "topic": "Partnership Accounting",
     "reference": "Civil Code Art. 1813, 1830"
@@ -2794,7 +2794,7 @@
       "Enforce its lien only with the written consent of a majority of the unsecured creditors"
     ],
     "answer": 0,
-    "explanation": "FRIA Sec. 114 gives the secured creditor two options: (a) waive its right under the security or lien, prove its claim in the liquidation proceedings, and share in the distribution of assets; or (b) maintain its rights under the security or lien, with the value of the property fixed by agreement or by the liquidator; any unpaid balance may be claimed as an unsecured claim.",
+    "explanation": "FRIA Sec. 114 gives the secured creditor two options: (a) waive its right under the security or lien, prove its claim in the liquidation proceedings, and share in the distribution of assets; or (b) maintain its rights under the security or lien, with the property's value fixed in a manner agreed upon by the creditor and the liquidator (any deficiency is admitted as an unsecured claim), or through sale by the liquidator or enforcement/foreclosure by the creditor.",
     "difficulty": "medium",
     "topic": "Corporate Liquidation",
     "reference": "FRIA (RA 10142) Sec. 114"
@@ -3018,7 +3018,7 @@
       "P460,000"
     ],
     "answer": 2,
-    "explanation": "Under PFRS 11.B36, a joint operator that purchases assets from the joint operation does not recognize its share of the gain until the assets are resold to a third party.\nJoint operation's gain = P500,000 - P400,000 = P100,000; Alpha's share = 60% = P60,000.\nAlpha eliminates its P60,000 share against the inventory: P500,000 - P60,000 = P440,000.\n\n(P400,000 eliminates the entire gain, including Beta's 40% share that Alpha did not earn; P460,000 eliminates only the other operator's 40% share.)",
+    "explanation": "Under PFRS 11.B36, a joint operator that purchases assets from the joint operation does not recognize its share of the gain until the assets are resold to a third party.\nJoint operation's gain = P500,000 - P400,000 = P100,000; Alpha's share = 60% = P60,000.\nAlpha eliminates its P60,000 share against the inventory: P500,000 - P60,000 = P440,000.\n\n(P400,000 eliminates the entire gain, including the other operator's 40% share that Alpha did not earn; P460,000 eliminates only the other operator's 40% share.)",
     "difficulty": "hard",
     "topic": "Joint Arrangements (PFRS 11)",
     "reference": "PFRS 11.20, B36-B37"
@@ -3370,7 +3370,7 @@
       "A lease, because the repurchase price is lower than the original selling price"
     ],
     "answer": 1,
-    "explanation": "When an entity has a forward or call option to repurchase an asset, the customer does not obtain control (PFRS 15.B66). If the repurchase price is equal to or more than the original selling price, the contract is a financing arrangement (PFRS 15.B68(b)); if less, it is a lease under PFRS 16 (B68(a)). The difference is recognized as interest.",
+    "explanation": "When an entity has a forward or call option to repurchase an asset, the customer does not obtain control (PFRS 15.B66). If the repurchase price is equal to or more than the original selling price, the contract is a financing arrangement (PFRS 15.B66(b), B68); if less, it is a lease under PFRS 16 (PFRS 15.B66(a)). The difference is recognized as interest.",
     "difficulty": "hard",
     "topic": "Revenue Recognition — Special Cases (PFRS 15)",
     "reference": "PFRS 15.B64-B69"
@@ -3722,7 +3722,7 @@
       "Goodwill P1,100,000; P600,000 gain on the land recognized in other comprehensive income"
     ],
     "answer": 1,
-    "explanation": "Consideration transferred is measured at acquisition-date fair value: land P2,600,000 + shares (50,000 x P40) P2,000,000 + cash P500,000 = P5,100,000.\nGoodwill = P5,100,000 - P4,600,000 = P500,000.\nBecause the land does not remain within the combined entity, it is remeasured to fair value and the P600,000 gain is recognized in profit or loss (PFRS 3.38).\n\n(P1,100,000 measures the land at its carrying amount.)",
+    "explanation": "Consideration transferred is measured at acquisition-date fair value: land P2,600,000 + shares (50,000 x P40) P2,000,000 + cash P500,000 = P5,100,000.\nGoodwill = P5,100,000 - P4,600,000 = P500,000.\nBecause the land does not remain within the combined entity, it is remeasured to fair value and the P600,000 gain is recognized in profit or loss (PFRS 3.38).\n\n(P1,100,000 adds the P600,000 gain on the land to goodwill; measuring the land at carrying amount would give consideration of P4,500,000, below identifiable net assets.)",
     "difficulty": "medium",
     "topic": "Business Combinations (PFRS 3)",
     "reference": "PFRS 3.32, 37-38"
@@ -3786,7 +3786,7 @@
       "P0"
     ],
     "answer": 2,
-    "explanation": "Contingent liability (present obligation, fair value reliably measurable) is recognized even if an outflow is not probable: (P300,000) (PFRS 3.23).\nIndemnification asset is recognized on the same basis as the indemnified item, limited to the contractual cap: P200,000 (PFRS 3.27-28).\nIdentifiable net assets = P5,800,000 - P300,000 + P200,000 = P5,700,000.\nGoodwill = P6,000,000 - P5,700,000 = P300,000.\n\n(P200,000 ignores both items; P500,000 omits the indemnification asset; P0 recognizes an indemnification asset for the full P300,000.)",
+    "explanation": "Contingent liability (present obligation, fair value reliably measurable) is recognized even if an outflow is not probable: (P300,000) (PFRS 3.23).\nIndemnification asset is recognized on the same basis as the indemnified item, limited to the contractual cap: P200,000 (PFRS 3.27-28).\nIdentifiable net assets = P5,800,000 - P300,000 + P200,000 = P5,700,000.\nGoodwill = P6,000,000 - P5,700,000 = P300,000.\n\n(P200,000 ignores both items; P500,000 omits the indemnification asset; P0 adds the P200,000 indemnification asset without deducting the P300,000 contingent liability.)",
     "difficulty": "hard",
     "topic": "Business Combinations (PFRS 3)",
     "reference": "PFRS 3.22-23, 27-28"
@@ -3821,7 +3821,7 @@
     "explanation": "PFRS 3.B7A-B7B: if substantially all of the fair value of the gross assets acquired is concentrated in a single identifiable asset or group of similar assets, the concentration test is met and the set is determined not to be a business - no further assessment is needed. The transaction is then accounted for as an asset acquisition (no goodwill).",
     "difficulty": "medium",
     "topic": "Business Combinations (PFRS 3)",
-    "reference": "PFRS 3.B7A-B7B, B2A"
+    "reference": "PFRS 3.2(b), B7A-B7B"
   },
   {
     "id": "afar-240",
@@ -3834,10 +3834,10 @@
       "A business combination achieved in stages"
     ],
     "answer": 2,
-    "explanation": "PFRS 3.2(c) excludes combinations of entities or businesses under common control. In the Philippines, PIC Q&A No. 2012-01 (as amended) permits such combinations to be accounted for using the pooling-of-interests method or the acquisition method, applied consistently.",
+    "explanation": "PFRS 3.2(c) excludes combinations of entities or businesses under common control. In the Philippines, PIC Q&A No. 2011-02 permits such combinations to be accounted for using the pooling-of-interests method or, where the transaction has commercial substance, the acquisition method, applied consistently (with pooling mechanics guided by PIC Q&A No. 2012-01, as amended).",
     "difficulty": "easy",
     "topic": "Business Combinations (PFRS 3)",
-    "reference": "PFRS 3.2; PIC Q&A No. 2012-01"
+    "reference": "PFRS 3.2(c); PIC Q&A No. 2011-02; PIC Q&A No. 2012-01"
   },
   {
     "id": "afar-241",
@@ -4026,7 +4026,7 @@
       "Financial statements of an investment entity that measures all its subsidiaries at fair value through profit or loss"
     ],
     "answer": 1,
-    "explanation": "PAS 27.7 states that financial statements in which the equity method is applied (as an investor's primary statements) are not separate financial statements, and neither are the financial statements of an entity that has no subsidiary, associate, or joint venture. Separate statements are those presented in addition to consolidated statements or equity-method statements, or as the only statements of exempt entities (PAS 27.6, 8, 8A).",
+    "explanation": "Under PAS 27.6, separate financial statements are those presented in addition to consolidated financial statements or in addition to an investor's primary equity-method financial statements, so those primary equity-method statements are not separate financial statements. Under PAS 27.7, the financial statements of an entity with no subsidiary, associate, or joint venture are also not separate financial statements. Separate statements are those presented in addition to consolidated statements or equity-method statements, or as the only statements of exempt entities (PAS 27.6, 8, 8A).",
     "difficulty": "medium",
     "topic": "Separate Financial Statements (PAS 27)",
     "reference": "PAS 27.4, 6-8A"
