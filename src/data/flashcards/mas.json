@@ -278,5 +278,495 @@
     "question": "Compare the four Market Structures and state the universal Profit-Maximization and Short-Run Shutdown rules.",
     "answer": "Perfect Competition (many price takers), Monopolistic Competition (differentiated products), Oligopoly (few interdependent firms), Monopoly (single seller). Maximize profit where MR = MC; shut down in the short run if Price < Average Variable Cost (AVC).",
     "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "fc-mas-041",
+    "subjectCode": "MAS",
+    "question": "What are the IMA's four overarching ethical principles?",
+    "answer": "Honesty, Fairness, Objectivity and Responsibility.",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "fc-mas-042",
+    "subjectCode": "MAS",
+    "question": "What does the IMA Competence standard require?",
+    "answer": "Keep knowledge and skills up to date; follow laws, regulations and technical standards; give decision support that is accurate, clear, concise and timely; recognize and help manage risk; and recognize and communicate professional limitations.",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "fc-mas-043",
+    "subjectCode": "MAS",
+    "question": "What does the IMA Confidentiality standard require?",
+    "answer": "Keep information confidential unless disclosure is authorized or legally required; inform relevant parties about the proper use of confidential information and monitor compliance; never use confidential information for unethical or illegal advantage.",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "fc-mas-044",
+    "subjectCode": "MAS",
+    "question": "What does the IMA Integrity standard require?",
+    "answer": "Mitigate actual conflicts of interest and avoid apparent ones; avoid conduct that would prevent carrying out duties ethically; avoid any activity that might discredit the profession; and contribute to a positive ethical culture.",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "fc-mas-045",
+    "subjectCode": "MAS",
+    "question": "What does the IMA Credibility standard require?",
+    "answer": "Communicate information fairly and objectively; disclose all relevant information that could influence users' understanding; and report delays or deficiencies in information, timeliness, processing or internal controls.",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "fc-mas-046",
+    "subjectCode": "MAS",
+    "question": "Under the IMA Statement, what is the first step in resolving an ethical issue?",
+    "answer": "Follow the organization's established policies on resolving such issues. If they do not resolve it, discuss it with your supervisor (or the next higher level if the supervisor is involved), and you may consult the IMA ethics helpline or your own attorney.",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "fc-mas-047",
+    "subjectCode": "MAS",
+    "question": "What are the five fundamental principles of the Code of Ethics for Professional Accountants in the Philippines?",
+    "answer": "Integrity, objectivity, professional competence and due care, confidentiality, and professional behavior.",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "fc-mas-048",
+    "subjectCode": "MAS",
+    "question": "Name the five categories of threats under the Code of Ethics' conceptual framework.",
+    "answer": "Self-interest, self-review, advocacy, familiarity and intimidation threats.",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "fc-mas-049",
+    "subjectCode": "MAS",
+    "question": "What are the three steps of the Code of Ethics' conceptual framework?",
+    "answer": "Identify threats to compliance with the fundamental principles, evaluate whether they are at an acceptable level, and address them (eliminate the circumstances, apply safeguards, or decline or end the activity).",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "fc-mas-050",
+    "subjectCode": "MAS",
+    "question": "What is the difference between line and staff authority, and where does the management accountant fit?",
+    "answer": "Line authority is direct responsibility for the main goals (production, sales); staff authority is advisory and supporting. Management accountants mostly hold staff roles; the controller has line authority only over the controller's own department.",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "fc-mas-051",
+    "subjectCode": "MAS",
+    "question": "Distinguish committed fixed costs from discretionary fixed costs.",
+    "answer": "Committed fixed costs come from long-term investments in capacity (depreciation, leases, property taxes) and are hard to change. Discretionary fixed costs are set by yearly management decisions (advertising, R&D, training) and can be cut in the short run.",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "fc-mas-052",
+    "subjectCode": "MAS",
+    "question": "What is a mixed (semivariable) cost? Give an example.",
+    "answer": "A cost with both a fixed and a variable element, such as an electricity bill with a fixed monthly charge plus a charge per kilowatt-hour.",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "fc-mas-053",
+    "subjectCode": "MAS",
+    "question": "What is a step cost?",
+    "answer": "A cost that stays constant over a range of activity and then jumps to a new level when activity passes that range, such as one supervisor for every 20 workers.",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "fc-mas-054",
+    "subjectCode": "MAS",
+    "question": "What is the relevant range?",
+    "answer": "The range of activity within which assumed cost behavior holds: total fixed costs stay constant and variable cost per unit stays constant.",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "fc-mas-055",
+    "subjectCode": "MAS",
+    "question": "How do fixed and variable costs behave in total and per unit as volume rises within the relevant range?",
+    "answer": "Variable cost: total rises, per unit is constant. Fixed cost: total is constant, per unit falls.",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "fc-mas-056",
+    "subjectCode": "MAS",
+    "question": "What is the cumulative average-time learning curve model?",
+    "answer": "Each time cumulative output doubles, the cumulative average time per unit falls to the learning rate (such as 80%) of the previous average. Total time = cumulative units x cumulative average time.",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "fc-mas-057",
+    "subjectCode": "MAS",
+    "question": "When is the industrial engineering method of cost estimation most useful?",
+    "answer": "When there is no historical data (such as a new product), because it estimates costs from a study of the physical inputs each unit of output should need.",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "fc-mas-058",
+    "subjectCode": "MAS",
+    "question": "State the formula reconciling absorption and variable costing net income.",
+    "answer": "Absorption NI = Variable NI + fixed overhead in ending inventory - fixed overhead in beginning inventory. With a constant rate: difference = change in inventory units x fixed overhead per unit.",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "fc-mas-059",
+    "subjectCode": "MAS",
+    "question": "When production exceeds sales, which costing method reports higher income, and why?",
+    "answer": "Absorption costing, because part of the fixed manufacturing overhead is deferred in ending inventory instead of being expensed.",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "fc-mas-060",
+    "subjectCode": "MAS",
+    "question": "Why is variable costing not allowed for external reporting under PFRS?",
+    "answer": "PAS 2 requires fixed production overheads to be allocated to inventory based on normal capacity, while variable costing expenses them as period costs.",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "fc-mas-061",
+    "subjectCode": "MAS",
+    "question": "State the breakeven point in units formula.",
+    "answer": "Breakeven units = Total fixed costs / Contribution margin per unit.",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "fc-mas-062",
+    "subjectCode": "MAS",
+    "question": "How do you compute the units needed to earn a target profit stated as a percentage of sales?",
+    "answer": "Units = Fixed costs / (CM per unit - target profit % x selling price).",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "fc-mas-063",
+    "subjectCode": "MAS",
+    "question": "How do you convert a target after-tax profit into a pretax target?",
+    "answer": "Pretax profit = After-tax profit / (1 - tax rate). Then units = (Fixed costs + pretax profit) / CM per unit.",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "fc-mas-064",
+    "subjectCode": "MAS",
+    "question": "Do income taxes change the breakeven point?",
+    "answer": "No. At breakeven there is no income and no tax. Taxes affect only the sales needed to reach an after-tax target profit.",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "fc-mas-065",
+    "subjectCode": "MAS",
+    "question": "State the relationship among margin of safety ratio, CM ratio and profit ratio.",
+    "answer": "Operating profit ratio = Margin of safety ratio x CM ratio. Also, operating income = Margin of safety (pesos) x CM ratio.",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "fc-mas-066",
+    "subjectCode": "MAS",
+    "question": "What is the cash breakeven point?",
+    "answer": "Cash breakeven = (Fixed costs - non-cash fixed costs such as depreciation) / CM per unit.",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "fc-mas-067",
+    "subjectCode": "MAS",
+    "question": "How does a shift in sales mix toward higher-CM-ratio products affect breakeven sales pesos?",
+    "answer": "It raises the weighted-average CM ratio, so breakeven sales pesos fall (fixed costs unchanged).",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "fc-mas-068",
+    "subjectCode": "MAS",
+    "question": "What is the indifference point between two cost structures?",
+    "answer": "The volume at which both alternatives give the same total cost or profit: set the two cost (or profit) equations equal and solve for volume.",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "fc-mas-069",
+    "subjectCode": "MAS",
+    "question": "How does DOL behave as sales rise above breakeven?",
+    "answer": "DOL = CM / Operating income. It is highest just above breakeven and falls toward 1 as sales increase.",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "fc-mas-070",
+    "subjectCode": "MAS",
+    "question": "List the key assumptions of CVP analysis.",
+    "answer": "Linear revenue and cost behavior within the relevant range; costs can be split into fixed and variable; constant selling price; constant sales mix; and (for manufacturers) no change in inventory, so production equals sales.",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "fc-mas-071",
+    "subjectCode": "MAS",
+    "question": "What is budgetary slack and what causes it?",
+    "answer": "Deliberately understating revenues or overstating costs in a budget so it is easier to meet. It is a risk of participative budgeting when managers are evaluated against the budget.",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "fc-mas-072",
+    "subjectCode": "MAS",
+    "question": "Distinguish operating budgets from financial budgets.",
+    "answer": "Operating budgets: sales, production, materials, labor, overhead, selling and administrative expenses, and the budgeted income statement. Financial budgets: cash budget, capital expenditures budget and budgeted balance sheet.",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "fc-mas-073",
+    "subjectCode": "MAS",
+    "question": "State the merchandise purchases budget formula.",
+    "answer": "Purchases = Budgeted cost of goods sold + desired ending inventory - beginning inventory.",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "fc-mas-074",
+    "subjectCode": "MAS",
+    "question": "What are the main sections of a cash budget?",
+    "answer": "Beginning cash balance + cash receipts = cash available; less cash disbursements = excess (deficiency); then financing (borrowings, repayments, interest) to reach the ending cash balance and minimum required balance.",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "fc-mas-075",
+    "subjectCode": "MAS",
+    "question": "Why is depreciation excluded from the cash budget?",
+    "answer": "Depreciation is a non-cash expense. Only the cash paid for assets (when purchased) appears in the cash budget.",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "fc-mas-076",
+    "subjectCode": "MAS",
+    "question": "How do you compute budgeted accounts receivable at period-end?",
+    "answer": "Add the uncollected portions of each month's credit sales still outstanding at the end of the period (for example, 50% of the last month's sales plus 15% of the month before).",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "fc-mas-077",
+    "subjectCode": "MAS",
+    "question": "Split the static-budget variance into its two components.",
+    "answer": "Static-budget variance = Sales-volume variance (static vs. flexible budget at actual output) + Flexible-budget variance (actual vs. flexible budget at actual output).",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "fc-mas-078",
+    "subjectCode": "MAS",
+    "question": "What is kaizen budgeting?",
+    "answer": "A budgeting approach that builds expected continuous improvements (cost reductions) into each period's budget figures.",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "fc-mas-079",
+    "subjectCode": "MAS",
+    "question": "What is activity-based budgeting (ABB)?",
+    "answer": "Budgeting the cost of activities needed to produce and sell, by forecasting the demand for each activity and multiplying by activity cost rates.",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "fc-mas-080",
+    "subjectCode": "MAS",
+    "question": "What is the difference between participative and imposed (top-down) budgeting?",
+    "answer": "Participative budgets are prepared with input from the managers who must carry them out (better commitment, risk of slack). Imposed budgets are set by top management (faster, but may lower motivation).",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "fc-mas-081",
+    "subjectCode": "MAS",
+    "question": "Distinguish ideal standards from practical (attainable) standards.",
+    "answer": "Ideal standards assume perfect conditions with no breakdowns or waste and may discourage workers. Practical standards allow for normal downtime, rest and spoilage and can be met by reasonably efficient workers.",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "fc-mas-082",
+    "subjectCode": "MAS",
+    "question": "How is the standard quantity per unit set when there is normal waste?",
+    "answer": "Standard input = Required output content / (1 - normal waste % of input). Normal waste and spoilage are built into the standard.",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "fc-mas-083",
+    "subjectCode": "MAS",
+    "question": "What goes into the standard price per unit of material?",
+    "answer": "Purchase price net of cash discounts expected to be taken, plus freight-in and receiving costs.",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "fc-mas-084",
+    "subjectCode": "MAS",
+    "question": "Who is usually responsible for materials price and quantity variances?",
+    "answer": "Price variance: purchasing manager. Quantity (usage) variance: production supervisor, unless poor-quality materials bought by purchasing caused the excess usage.",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "fc-mas-085",
+    "subjectCode": "MAS",
+    "question": "State the materials mix and yield variance formulas.",
+    "answer": "Mix = (Actual total input at actual mix - actual total input at standard mix) x standard prices. Yield = (Actual total input - standard input allowed for actual output) x weighted-average standard price per input unit.",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "fc-mas-086",
+    "subjectCode": "MAS",
+    "question": "State the variable overhead spending and efficiency variance formulas.",
+    "answer": "Spending = Actual VOH - (Actual hours x standard VOH rate). Efficiency = (Actual hours - standard hours allowed) x standard VOH rate.",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "fc-mas-087",
+    "subjectCode": "MAS",
+    "question": "What are the three variances in three-way overhead analysis?",
+    "answer": "Spending (actual overhead - budget at actual hours), efficiency (variable rate x (actual hours - standard hours)), and volume (budgeted fixed overhead - fixed overhead applied).",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "fc-mas-088",
+    "subjectCode": "MAS",
+    "question": "What is the two-way controllable (budget) variance?",
+    "answer": "Actual total overhead - flexible budget based on standard hours allowed for actual output (budgeted fixed + standard hours x variable rate).",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "fc-mas-089",
+    "subjectCode": "MAS",
+    "question": "How are standard cost variances disposed of at year-end?",
+    "answer": "Immaterial variances are closed to cost of goods sold. Material variances are prorated among work in process, finished goods and cost of goods sold.",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "fc-mas-090",
+    "subjectCode": "MAS",
+    "question": "What is management by exception?",
+    "answer": "Focusing management attention only on significant deviations from standards or budgets, so effort goes where corrective action is needed.",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "fc-mas-091",
+    "subjectCode": "MAS",
+    "question": "Name the four levels of the ABC cost hierarchy with an example each.",
+    "answer": "Unit-level (machine power per unit), batch-level (setups), product-sustaining (product design), facility-sustaining (plant security, plant manager salary).",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "fc-mas-092",
+    "subjectCode": "MAS",
+    "question": "What is product-cost cross-subsidization?",
+    "answer": "When a volume-based costing system overcosts high-volume, simple products and undercosts low-volume, complex products, so one product carries costs caused by another.",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "fc-mas-093",
+    "subjectCode": "MAS",
+    "question": "List the five focusing steps of the theory of constraints.",
+    "answer": "(1) Identify the constraint, (2) exploit it, (3) subordinate everything else to it, (4) elevate it, (5) if broken, return to step 1 and avoid inertia.",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "fc-mas-094",
+    "subjectCode": "MAS",
+    "question": "How should a constrained resource be allocated under TOC?",
+    "answer": "Rank products by throughput contribution (price - direct materials) per unit of the constrained resource, and give priority to the highest.",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "fc-mas-095",
+    "subjectCode": "MAS",
+    "question": "What is backflush costing?",
+    "answer": "A simplified costing method used with JIT that delays journal entries until trigger points (such as completion or sale) and works backward to assign standard costs to output.",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "fc-mas-096",
+    "subjectCode": "MAS",
+    "question": "Name the key features of a just-in-time (JIT) system.",
+    "answer": "Production pulled by customer demand, minimal inventories, a few reliable suppliers with frequent deliveries, manufacturing cells, multi-skilled workers, quick setups and total quality control.",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "fc-mas-097",
+    "subjectCode": "MAS",
+    "question": "What is the target cost formula?",
+    "answer": "Target cost = Target (market) price - desired profit. With a markup on cost, target cost = Target price / (1 + markup %).",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "fc-mas-098",
+    "subjectCode": "MAS",
+    "question": "What is life-cycle costing and why focus on design?",
+    "answer": "Accumulating all of a product's costs from R&D and design through production, marketing and customer service. About 80% or more of these costs are committed at the design stage.",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "fc-mas-099",
+    "subjectCode": "MAS",
+    "question": "Classify these costs of quality: rework, warranty repairs, incoming inspection, supplier certification.",
+    "answer": "Rework: internal failure. Warranty repairs: external failure. Incoming inspection: appraisal. Supplier certification: prevention.",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "fc-mas-100",
+    "subjectCode": "MAS",
+    "question": "What is value engineering?",
+    "answer": "A systematic review of a product's design and production to cut costs while still meeting customer needs. It is a main tool for reaching a target cost.",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "fc-mas-101",
+    "subjectCode": "MAS",
+    "question": "Name the four types of responsibility centers and what each manager controls.",
+    "answer": "Cost center: costs. Revenue center: revenues. Profit center: revenues and costs. Investment center: revenues, costs and invested assets.",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "fc-mas-102",
+    "subjectCode": "MAS",
+    "question": "What is the controllability principle?",
+    "answer": "Managers should be evaluated only on revenues, costs and assets they can significantly influence.",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "fc-mas-103",
+    "subjectCode": "MAS",
+    "question": "Why can ROI cause goal incongruence, and how does residual income help?",
+    "answer": "A manager judged on ROI may reject a project earning above the cost of capital but below the division's current ROI. Under RI, any project returning more than the required rate raises RI.",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "fc-mas-104",
+    "subjectCode": "MAS",
+    "question": "What is the minimum transfer price when the seller has only partial idle capacity?",
+    "answer": "Variable cost per unit + (contribution margin lost on displaced outside sales / units transferred).",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "fc-mas-105",
+    "subjectCode": "MAS",
+    "question": "From the company's view, when should an internal transfer take place?",
+    "answer": "When the selling division's incremental cost plus opportunity cost is lower than the buying division's outside purchase price. The transfer price itself only moves profit between divisions.",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "fc-mas-106",
+    "subjectCode": "MAS",
+    "question": "What is dual transfer pricing and its main drawback?",
+    "answer": "The seller is credited with one price (such as market) and the buyer is charged another (such as variable cost). The sum of divisional profits exceeds company profit, and the seller has less incentive to control costs.",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "fc-mas-107",
+    "subjectCode": "MAS",
+    "question": "What is the drawback of full-cost transfer pricing?",
+    "answer": "The seller's fixed costs become variable costs to the buyer, which can cause suboptimal decisions; it also gives the seller no profit incentive and can pass inefficiencies on.",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "fc-mas-108",
+    "subjectCode": "MAS",
+    "question": "How does EVA differ from residual income?",
+    "answer": "EVA uses after-tax operating income, the weighted-average cost of capital and invested capital (total assets - current liabilities). RI typically uses pretax operating income, a minimum required rate and operating assets.",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "fc-mas-109",
+    "subjectCode": "MAS",
+    "question": "What is the cause-and-effect chain in the balanced scorecard?",
+    "answer": "Learning and growth improvements drive internal business process improvements, which drive customer results, which drive financial results.",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "fc-mas-110",
+    "subjectCode": "MAS",
+    "question": "How does using net book value vs. gross book value affect ROI?",
+    "answer": "With net book value, ROI rises as assets depreciate even with no improvement, which may discourage replacing old assets. Gross book value reduces this effect.",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
   }
 ]
