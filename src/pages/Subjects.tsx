@@ -235,7 +235,7 @@ export const Subjects: React.FC = () => {
               Syllabus & Exam Coverage
             </h3>
             <p className="-mt-2 mb-4 text-xs text-slate-500 dark:text-slate-400">
-              Study one topic at a time: Practice drills its questions, Play opens every game on that topic.
+              Study one topic at a time: Study opens its notes, Practice drills its questions, Play opens every game on that topic.
             </p>
             
             <ul className="space-y-3.5 pl-1">
@@ -255,6 +255,13 @@ export const Subjects: React.FC = () => {
                       </span>
                     </div>
                     <div className="flex gap-2 pl-8 sm:pl-0 shrink-0">
+                      <button
+                        onClick={() => navigate(`/resources?${new URLSearchParams({ tab: 'topics', subject: selectedSubject.code, topic: item }).toString()}`)}
+                        className="min-h-[36px] px-3 rounded-lg text-[11px] font-semibold border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-blue-500"
+                        aria-label={`Study notes for ${item}`}
+                      >
+                        Study
+                      </button>
                       <button
                         onClick={() => navigate(`/practice?${params}`)}
                         disabled={count === 0}

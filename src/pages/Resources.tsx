@@ -1,13 +1,24 @@
-import React, { useState } from 'react';
-import { BookOpen, FileText, Activity, Key, Scale, Award } from 'lucide-react';
+import React from 'react';
+import { useSearchParams } from 'react-router-dom';
+import { BookOpen, FileText, Activity, Key, Scale, Award, ListTree } from 'lucide-react';
+import { TopicStudy } from '../components/resources/TopicStudy';
 import { PageWrapper } from '../components/layout/PageWrapper';
 import { Card } from '../components/common/Card';
 import formulasData from '../data/formulas.json';
 
 export const Resources: React.FC = () => {
-  const [activeTab, setActiveTab] = useState<'formulas' | 'tax' | 'audit' | 'mnemonics'>('formulas');
+  type Tab = 'topics' | 'formulas' | 'tax' | 'audit' | 'mnemonics';
+  const [params, setParams] = useSearchParams();
+  const rawTab = params.get('tab');
+  const activeTab: Tab = (['topics', 'formulas', 'tax', 'audit', 'mnemonics'] as const).includes(rawTab as Tab) ? (rawTab as Tab) : 'topics';
+  const setActiveTab = (tab: Tab) => {
+    const p = new URLSearchParams(params);
+    p.set('tab', tab);
+    setParams(p, { replace: true });
+  };
 
   const tabs = [
+    { id: 'topics', label: 'By Topic', icon: ListTree },
     { id: 'formulas', label: 'Accounting Formulas', icon: Activity },
     { id: 'tax', label: 'Tax Rates Summary', icon: Scale },
     { id: 'audit', label: 'Audit Checklists', icon: FileText },
@@ -22,7 +33,7 @@ export const Resources: React.FC = () => {
           Study Resources
         </h2>
         <p className="text-xs text-slate-400 font-medium mt-0.5">
-          Reference lists for accounting equations, tax schedules, auditing checklists, and helpful memory mnemonics.
+          Study any syllabus topic by reading its key facts, terms and flashcards, or browse formulas, tax tables, audit checklists and mnemonics.
         </p>
       </div>
 
@@ -33,7 +44,7 @@ export const Resources: React.FC = () => {
           return (
             <button
               key={tab.id}
-              onClick={() => setActiveTab(tab.id as any)}
+              onClick={() => setActiveTab(tab.id as Tab)}
               className={`flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold transition-all shrink-0 ${
                 activeTab === tab.id
                   ? 'bg-blue-600 text-white shadow-sm shadow-blue-500/10'
@@ -49,7 +60,8 @@ export const Resources: React.FC = () => {
 
       {/* Tab Panels */}
       <div className="space-y-6">
-        
+        {activeTab === 'topics' && <TopicStudy />}
+
         {/* Formulas Panel */}
         {activeTab === 'formulas' && (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
