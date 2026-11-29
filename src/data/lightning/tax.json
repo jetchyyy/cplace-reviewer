@@ -268,5 +268,446 @@
     "correction": "Tax laws are generally prospective; retroactivity must be express and not harsh or oppressive.",
     "reference": "Principles of taxation",
     "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "lt-tax-031",
+    "subjectCode": "TAX",
+    "statement": "Under the EOPT Act, a micro taxpayer is one with annual gross sales of less than P3,000,000.",
+    "isTrue": true,
+    "correction": "EOPT classifies taxpayers as micro (<P3M), small (P3M to <P20M), medium (P20M to <P1B), and large (>=P1B).",
+    "reference": "NIRC Sec. 21(b) as amended by RA 11976",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "lt-tax-032",
+    "subjectCode": "TAX",
+    "statement": "Under the EOPT Act, filing a tax return in the wrong Revenue District Office still triggers a 25% surcharge.",
+    "isTrue": false,
+    "correction": "The EOPT Act repealed the 25% wrong-venue surcharge and allows file-and-pay anywhere.",
+    "reference": "NIRC Sec. 248(A) as amended by RA 11976",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "lt-tax-033",
+    "subjectCode": "TAX",
+    "statement": "Under the EOPT Act, the CIR has 180 days from submission of complete documents to decide a Sec. 229 refund claim.",
+    "isTrue": true,
+    "correction": "RA 11976 gives the CIR 180 days to act, after which the taxpayer has 30 days to appeal inaction to the CTA.",
+    "reference": "NIRC Secs. 204(C), 229 as amended by RA 11976",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals"
+  },
+  {
+    "id": "lt-tax-034",
+    "subjectCode": "TAX",
+    "statement": "A domestic corporation qualifies for the 20% MSME corporate income tax rate only if net taxable income does not exceed P5,000,000 and total assets excluding land do not exceed P100,000,000.",
+    "isTrue": true,
+    "correction": "Both the P5,000,000 net taxable income and P100,000,000 asset (excluding land) thresholds must be met.",
+    "reference": "NIRC Sec. 27(A) as amended by RA 11534",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "lt-tax-035",
+    "subjectCode": "TAX",
+    "statement": "Domestic corporations are still subject to the 10% improperly accumulated earnings tax in 2026.",
+    "isTrue": false,
+    "correction": "The CREATE Act (RA 11534) repealed the 10% improperly accumulated earnings tax.",
+    "reference": "RA 11534 repealing NIRC Sec. 29",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "lt-tax-036",
+    "subjectCode": "TAX",
+    "statement": "Profits remitted by a Philippine branch of a foreign corporation to its head office are generally subject to a 15% branch profit remittance tax.",
+    "isTrue": true,
+    "correction": "BPRT is 15% of total profits applied or earmarked for remittance without deduction for the tax component.",
+    "reference": "NIRC Sec. 28(A)(5)",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "lt-tax-037",
+    "subjectCode": "TAX",
+    "statement": "A general business partnership, whether registered or unregistered, is taxed as a corporation under the NIRC.",
+    "isTrue": true,
+    "correction": "Section 22(B) defines corporation to include partnerships except general professional partnerships.",
+    "reference": "NIRC Sec. 22(B)",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "lt-tax-038",
+    "subjectCode": "TAX",
+    "statement": "Estates and trusts are still entitled to a P20,000 personal exemption from taxable income in 2026.",
+    "isTrue": false,
+    "correction": "The TRAIN Law repealed Section 62, eliminating the P20,000 personal exemption for estates and trusts.",
+    "reference": "RA 10963 repealing NIRC Sec. 62",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "lt-tax-039",
+    "subjectCode": "TAX",
+    "statement": "The income of a revocable trust is included in the taxable income of the grantor rather than taxed to the trust.",
+    "isTrue": true,
+    "correction": "Where the grantor retains the power to revest title, trust income is taxed to the grantor.",
+    "reference": "NIRC Sec. 63",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "lt-tax-040",
+    "subjectCode": "TAX",
+    "statement": "An estate settled extrajudicially is taxed as a separate fiduciary taxpayer using individual graduated rates.",
+    "isTrue": false,
+    "correction": "Only an estate under judicial administration is a separate taxable entity; heirs of an extrajudicial estate report their shares individually.",
+    "reference": "NIRC Sec. 60(A)(3)",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "lt-tax-041",
+    "subjectCode": "TAX",
+    "statement": "A joint venture formed for a construction project by PCAB-licensed contractors with a PCAB joint venture license is excluded from corporate income tax.",
+    "isTrue": true,
+    "correction": "Construction and government-contracted energy joint ventures meeting statutory rules are excluded under Sec. 22(B).",
+    "reference": "NIRC Sec. 22(B); RR 10-2012",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "lt-tax-042",
+    "subjectCode": "TAX",
+    "statement": "Under the EOPT Act, an expense is disallowed as an income tax deduction if the taxpayer failed to withhold the required tax.",
+    "isTrue": false,
+    "correction": "RA 11976 repealed Section 34(K), so failure to withhold no longer disallows the expense deduction (though withholding penalties still apply).",
+    "reference": "RA 11976 repealing NIRC Sec. 34(K)",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "lt-tax-043",
+    "subjectCode": "TAX",
+    "statement": "Under the EOPT Act, the obligation to deduct and withhold tax arises at the time the income becomes payable.",
+    "isTrue": true,
+    "correction": "Amended Section 58(C) fixes the timing of withholding when the income becomes payable.",
+    "reference": "NIRC Sec. 58(C) as amended by RA 11976",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "lt-tax-044",
+    "subjectCode": "TAX",
+    "statement": "Under CMEPA, interest earned by a resident citizen on a foreign currency deposit (FCDU) account is taxed at 15% final withholding tax in 2026.",
+    "isTrue": false,
+    "correction": "CMEPA harmonized FCDU interest tax to 20% final withholding tax starting July 1, 2025.",
+    "reference": "NIRC Sec. 24(B)(1) as amended by RA 12214",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "lt-tax-045",
+    "subjectCode": "TAX",
+    "statement": "An employee with purely compensation income from a single employer whose tax was correctly withheld qualifies for substituted filing using BIR Form 2316.",
+    "isTrue": true,
+    "correction": "Qualified single-employer compensation earners need not file an individual ITR under Section 51-A.",
+    "reference": "NIRC Sec. 51-A; RR 2-98",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "lt-tax-046",
+    "subjectCode": "TAX",
+    "statement": "E-marketplace operators must withhold creditable tax on online merchants even if the merchant's annual gross remittances do not exceed P500,000.",
+    "isTrue": false,
+    "correction": "RR 16-2023 exempts online merchants with annual gross remittances not exceeding P500,000 (upon submitting a sworn declaration).",
+    "reference": "RR 16-2023",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "lt-tax-047",
+    "subjectCode": "TAX",
+    "statement": "Quarterly remittance returns for expanded and final withholding taxes (BIR Forms 1601-EQ and 1601-FQ) are due on or before the last day of the month following the close of the quarter.",
+    "isTrue": true,
+    "correction": "1601-EQ and 1601-FQ are filed quarterly by the last day of the month after each taxable quarter.",
+    "reference": "NIRC Sec. 58(A); RR 11-2018",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "lt-tax-048",
+    "subjectCode": "TAX",
+    "statement": "The estate tax return (BIR Form 1801) must be filed within one year from the decedent's death.",
+    "isTrue": true,
+    "correction": "TRAIN extended the estate tax filing deadline from six months to one year from death.",
+    "reference": "NIRC Sec. 90(B)",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "lt-tax-049",
+    "subjectCode": "TAX",
+    "statement": "A donor's tax return must be filed within 60 days after the date the gift is made.",
+    "isTrue": false,
+    "correction": "The donor's tax return (BIR Form 1800) must be filed within 30 days after the gift is made.",
+    "reference": "NIRC Sec. 103(B)",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "lt-tax-050",
+    "subjectCode": "TAX",
+    "statement": "Under RA 12023, a VAT-registered Philippine business buying digital services from a nonresident digital service provider must withhold and remit the 12% VAT via reverse charge.",
+    "isTrue": true,
+    "correction": "B2B digital services from NRDSPs use the reverse charge mechanism, remitted within 10 days after month-end.",
+    "reference": "NIRC Sec. 114(C); RA 12023",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "lt-tax-051",
+    "subjectCode": "TAX",
+    "statement": "A VAT-exempt seller can claim input VAT credits or refunds on purchases used in its VAT-exempt sales.",
+    "isTrue": false,
+    "correction": "Only VAT-registered sellers with taxable or zero-rated sales may credit input VAT; for exempt sales, input VAT becomes part of cost or expense.",
+    "reference": "NIRC Secs. 109, 110",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "lt-tax-052",
+    "subjectCode": "TAX",
+    "statement": "Under the EOPT Act, a VAT-registered seller may deduct output VAT on uncollected credit sales in the next quarter after the agreed credit term lapses.",
+    "isTrue": true,
+    "correction": "Section 110(D) allows an output VAT credit on uncollected receivables if the output VAT was paid and not claimed as bad debt.",
+    "reference": "NIRC Sec. 110(D); RA 11976",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "lt-tax-053",
+    "subjectCode": "TAX",
+    "statement": "Quarterly percentage tax returns (BIR Form 2551Q) are generally due within 25 days after the end of each taxable quarter.",
+    "isTrue": true,
+    "correction": "Percentage tax returns are filed and paid quarterly within 25 days after each quarter-end.",
+    "reference": "NIRC Sec. 128(A)(1)",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "lt-tax-054",
+    "subjectCode": "TAX",
+    "statement": "Domestic common carriers transporting passengers by land are subject to 12% VAT rather than the 3% common carrier's tax.",
+    "isTrue": false,
+    "correction": "Domestic land carriers of passengers pay the 3% common carrier's tax under Section 117 (air, sea, and cargo carriers are subject to VAT if above threshold).",
+    "reference": "NIRC Sec. 117",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "lt-tax-055",
+    "subjectCode": "TAX",
+    "statement": "Overseas dispatches, messages or conversations originating from the Philippines are generally subject to a 10% percentage tax.",
+    "isTrue": true,
+    "correction": "Section 120 imposes a 10% overseas communications tax on the amount paid for such services.",
+    "reference": "NIRC Sec. 120",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "lt-tax-056",
+    "subjectCode": "TAX",
+    "statement": "Life insurance companies pay a 5% percentage tax on total premiums collected.",
+    "isTrue": false,
+    "correction": "Life insurance premiums are subject to a 2% percentage tax under Section 123.",
+    "reference": "NIRC Sec. 123",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "lt-tax-057",
+    "subjectCode": "TAX",
+    "statement": "Operators of jai-alai and racetracks are subject to a 30% amusement tax on their gross receipts.",
+    "isTrue": true,
+    "correction": "Section 125 imposes 30% on jai-alai/racetracks, 18% on cockpits/cabarets/clubs, 15% on pro basketball, and 10% on boxing.",
+    "reference": "NIRC Sec. 125",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "lt-tax-058",
+    "subjectCode": "TAX",
+    "statement": "Purely electric vehicles are exempt from the excise tax on automobiles, while hybrid vehicles pay 50% of the applicable rate.",
+    "isTrue": true,
+    "correction": "Section 149 exempts purely electric vehicles and grants a 50% excise tax reduction to hybrids.",
+    "reference": "NIRC Sec. 149",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "lt-tax-059",
+    "subjectCode": "TAX",
+    "statement": "Non-invasive cosmetic treatments such as facials and botox injections are subject to the 5% excise tax on cosmetic procedures.",
+    "isTrue": false,
+    "correction": "Only invasive cosmetic procedures solely for appearance enhancement are subject to the 5% excise tax; non-invasive and reconstructive procedures are exempt.",
+    "reference": "NIRC Sec. 150-A; RR 2-2019",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "lt-tax-060",
+    "subjectCode": "TAX",
+    "statement": "Sweetened beverages using high-fructose corn syrup are subject to a P12 per liter excise tax, compared to P6 per liter for purely caloric or non-caloric sweeteners.",
+    "isTrue": true,
+    "correction": "Section 150-B imposes P12/liter on HFCS-sweetened drinks and P6/liter on regular caloric or non-caloric sweetened beverages.",
+    "reference": "NIRC Sec. 150-B; RR 20-2018",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "lt-tax-061",
+    "subjectCode": "TAX",
+    "statement": "All milk products and 100% natural fruit juices are subject to the P6 per liter sweetened beverage excise tax.",
+    "isTrue": false,
+    "correction": "All milk products and 100% natural fruit or vegetable juices are exempt from sweetened beverage excise tax.",
+    "reference": "NIRC Sec. 150-B",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "lt-tax-062",
+    "subjectCode": "TAX",
+    "statement": "Non-essential goods such as jewelry, perfumes and pleasure yachts are subject to a 20% ad valorem excise tax.",
+    "isTrue": true,
+    "correction": "Section 150 levies a 20% tax based on wholesale price or importation value net of excise and VAT.",
+    "reference": "NIRC Sec. 150",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "lt-tax-063",
+    "subjectCode": "TAX",
+    "statement": "Under RA 12253, large-scale metallic mining companies may deduct the Windfall Profits Tax when computing regular corporate income tax.",
+    "isTrue": false,
+    "correction": "RA 12253 explicitly makes the 1% to 10% Windfall Profits Tax non-deductible for corporate income tax purposes.",
+    "reference": "NIRC Sec. 151-B; RA 12253",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "lt-tax-064",
+    "subjectCode": "TAX",
+    "statement": "Under CMEPA, both the original issue of shares of stock and debt instruments are subject to a unified 0.75% documentary stamp tax.",
+    "isTrue": true,
+    "correction": "RA 12214 set DST at 75% of 1% (0.75%) on original share issues and debt instruments effective July 1, 2025.",
+    "reference": "NIRC Secs. 174, 179 as amended by RA 12214",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "lt-tax-065",
+    "subjectCode": "TAX",
+    "statement": "If one party to a taxable document is exempt from documentary stamp tax, the entire document becomes exempt from DST.",
+    "isTrue": false,
+    "correction": "Under Section 173, when one party is exempt, the other non-exempt party becomes directly liable for the DST.",
+    "reference": "NIRC Sec. 173",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "lt-tax-066",
+    "subjectCode": "TAX",
+    "statement": "A deed of sale of real property is subject to documentary stamp tax of P15 for every P1,000 of the consideration or fair market value, whichever is higher.",
+    "isTrue": true,
+    "correction": "Section 196 imposes P15 per P1,000 (1.5%) based on the higher of selling price or fair market value.",
+    "reference": "NIRC Sec. 196",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "lt-tax-067",
+    "subjectCode": "TAX",
+    "statement": "Failure to pay documentary stamp tax on a deed of sale renders the contract void and unenforceable between the parties.",
+    "isTrue": false,
+    "correction": "The contract remains valid, but under Section 201 it cannot be recorded or admitted as evidence in court until the DST is paid.",
+    "reference": "NIRC Sec. 201",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "lt-tax-068",
+    "subjectCode": "TAX",
+    "statement": "Documentary stamp tax returns are generally filed and paid within five days after the close of the month when the taxable document was executed.",
+    "isTrue": true,
+    "correction": "Under RR 6-2001 (reaffirmed by RMC 67-2024), BIR Form 2000 / 2000-OT is due within 5 days following month-end.",
+    "reference": "NIRC Sec. 200(B); RR 6-2001; RMC 67-2024",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "lt-tax-069",
+    "subjectCode": "TAX",
+    "statement": "Under CMEPA, the original issuance and redemption of mutual fund shares and UITF participation certificates are subject to 0.75% DST.",
+    "isTrue": false,
+    "correction": "RA 12214 exempts the original issuance, redemption, or transfer of mutual fund shares and UITF certificates from DST.",
+    "reference": "NIRC Sec. 199 as amended by RA 12214; RR 19-2025",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "lt-tax-070",
+    "subjectCode": "TAX",
+    "statement": "Provinces, cities and Metro Manila municipalities may levy an additional 1% real property tax exclusively for the Special Education Fund.",
+    "isTrue": true,
+    "correction": "Section 235 authorizes an annual 1% SEF tax on assessed value alongside basic RPT.",
+    "reference": "RA 7160 Sec. 235",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "lt-tax-071",
+    "subjectCode": "TAX",
+    "statement": "Local business taxes are due annually on or before April 15, matching the national income tax deadline.",
+    "isTrue": false,
+    "correction": "Local taxes, fees and charges are payable within the first 20 days of January (or of each subsequent quarter).",
+    "reference": "RA 7160 Sec. 167",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "lt-tax-072",
+    "subjectCode": "TAX",
+    "statement": "An owner disputing a real property assessment may appeal to the Local Board of Assessment Appeals within 60 days from receipt of the notice.",
+    "isTrue": true,
+    "correction": "Section 226 gives property owners 60 days from receipt of written notice of assessment to appeal to the LBAA.",
+    "reference": "RA 7160 Sec. 226",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "lt-tax-073",
+    "subjectCode": "TAX",
+    "statement": "Local government units may levy an idle land tax of up to 10% of the assessed value of unutilized land.",
+    "isTrue": false,
+    "correction": "The additional ad valorem tax on idle lands cannot exceed 5% of the assessed value.",
+    "reference": "RA 7160 Sec. 236",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "lt-tax-074",
+    "subjectCode": "TAX",
+    "statement": "Under CREATE MORE, registered business enterprises under the Enhanced Deductions Regime pay a 20% corporate income tax on their registered activities.",
+    "isTrue": true,
+    "correction": "RA 12066 reduced the CIT rate for RBEs under EDR to 20% and doubled the additional power expense deduction to 100%.",
+    "reference": "NIRC Secs. 27(A), 294(C) as amended by RA 12066",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "lt-tax-075",
+    "subjectCode": "TAX",
+    "statement": "Under CREATE MORE, export enterprises paying the 5% Special Corporate Income Tax are also required to pay the 2% RBE Local Tax.",
+    "isTrue": false,
+    "correction": "The 5% SCIT is in lieu of all national and local taxes; the up-to-2% RBELT applies only during ITH or EDR.",
+    "reference": "NIRC Secs. 294(B), 294(F); RA 12066",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "lt-tax-076",
+    "subjectCode": "TAX",
+    "statement": "A registered Barangay Micro Business Enterprise with total assets not exceeding P3,000,000 excluding land is exempt from income tax on its operations.",
+    "isTrue": true,
+    "correction": "RA 9178 grants BMBEs income tax exemption on operational income, though licensed professionals are excluded.",
+    "reference": "RA 9178",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "lt-tax-077",
+    "subjectCode": "TAX",
+    "statement": "For VAT-registered establishments, the 20% senior citizen or PWD discount is computed directly on the VAT-inclusive selling price.",
+    "isTrue": false,
+    "correction": "The 12% VAT is first removed from the selling price, and the 20% discount is then applied to the VAT-exclusive price.",
+    "reference": "RA 9994; RA 10754",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "lt-tax-078",
+    "subjectCode": "TAX",
+    "statement": "Under RMO 14-2021, a withholding agent may directly apply preferential tax treaty rates upon receiving the nonresident's Tax Residency Certificate and later file a Request for Confirmation.",
+    "isTrue": true,
+    "correction": "RMO 14-2021 allows direct treaty rate application with a subsequent Request for Confirmation filed with BIR ITAD.",
+    "reference": "RMO 14-2021",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "lt-tax-079",
+    "subjectCode": "TAX",
+    "statement": "Establishments that grant the mandatory 20% senior citizen or PWD discount may claim the discount directly as a tax credit against their income tax due.",
+    "isTrue": false,
+    "correction": "The 20% senior citizen and PWD sales discount is claimed as a tax deduction from gross income, not as a tax credit.",
+    "reference": "RA 9994; RA 10754",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
   }
 ]
