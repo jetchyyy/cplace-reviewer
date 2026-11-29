@@ -268,5 +268,491 @@
     "correction": "It mainly detects capital expenditures wrongly expensed, i.e. understated PPE.",
     "reference": "Audit of PPE",
     "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "lt-aud-031",
+    "subjectCode": "AUD",
+    "statement": "Every assurance engagement involves only two parties: the practitioner and the client.",
+    "isTrue": false,
+    "correction": "Assurance engagements are three-party relationships involving a practitioner, a responsible party, and intended users.",
+    "reference": "Philippine Framework for Assurance Engagements",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "lt-aud-032",
+    "subjectCode": "AUD",
+    "statement": "Operational audits evaluate the economy, efficiency, and effectiveness of an entity's operations.",
+    "isTrue": true,
+    "correction": "Operational (performance) audits focus on economy, efficiency, and effectiveness.",
+    "reference": "Fundamentals of Auditing",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "lt-aud-033",
+    "subjectCode": "AUD",
+    "statement": "In an attestation engagement, the practitioner always measures the subject matter directly without a responsible party's evaluation.",
+    "isTrue": false,
+    "correction": "In an attestation engagement, a party other than the practitioner measures or evaluates the subject matter against criteria.",
+    "reference": "PSAE 3000 (Revised).12",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "lt-aud-034",
+    "subjectCode": "AUD",
+    "statement": "Under PSQM 2, a former engagement partner must observe a two-year cooling-off period before serving as engagement quality reviewer on that same engagement.",
+    "isTrue": true,
+    "correction": "PSQM 2 requires a cooling-off period of two years (or longer if required ethically) before an engagement partner can become EQR.",
+    "reference": "PSQM 2.19",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "lt-aud-035",
+    "subjectCode": "AUD",
+    "statement": "Under the 2024 Code of Ethics, a public interest entity's engagement partner who served seven cumulative years faces a two-year cooling-off period.",
+    "isTrue": false,
+    "correction": "A PIE engagement partner faces a 5-year cooling-off period (3 years for EQR; 2 years for other key audit partners).",
+    "reference": "2024 Code of Ethics R540.11-R540.13",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "lt-aud-036",
+    "subjectCode": "AUD",
+    "statement": "PSQM 1 requires a firm's system of quality management to operate continuously and iteratively through eight interconnected components.",
+    "isTrue": true,
+    "correction": "PSQM 1 replaced PSQC 1 with a risk-based system built on eight interconnected components.",
+    "reference": "PSQM 1.6",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "lt-aud-037",
+    "subjectCode": "AUD",
+    "statement": "Performance materiality is set lower than materiality for the financial statements as a whole.",
+    "isTrue": true,
+    "correction": "It is set lower to reduce the probability that uncorrected and undetected misstatements exceed overall materiality.",
+    "reference": "PSA 320.9",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "lt-aud-038",
+    "subjectCode": "AUD",
+    "statement": "A well-designed internal control system completely eliminates the risk of management override and collusion.",
+    "isTrue": false,
+    "correction": "Management override, collusion, and human error are inherent limitations that controls cannot eliminate.",
+    "reference": "PSA 315 (Revised 2019)",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "lt-aud-039",
+    "subjectCode": "AUD",
+    "statement": "Significant deficiencies in internal control identified during an audit must be communicated in writing to those charged with governance.",
+    "isTrue": true,
+    "correction": "PSA 265 requires timely written communication of significant deficiencies to those charged with governance.",
+    "reference": "PSA 265.9",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "lt-aud-040",
+    "subjectCode": "AUD",
+    "statement": "If the auditor does not plan to rely on controls, there is no need to obtain an understanding of the entity's internal control system.",
+    "isTrue": false,
+    "correction": "The auditor must understand the components of internal control in every audit to assess risks of material misstatement.",
+    "reference": "PSA 315 (Revised 2019)",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "lt-aud-041",
+    "subjectCode": "AUD",
+    "statement": "Tests of controls are required when the auditor plans to rely on their operating effectiveness or when substantive procedures alone cannot provide sufficient evidence.",
+    "isTrue": true,
+    "correction": "PSA 330 requires tests of controls in both circumstances.",
+    "reference": "PSA 330.8",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "lt-aud-042",
+    "subjectCode": "AUD",
+    "statement": "Evaluating the design and implementation of a control proves its operating effectiveness throughout the audit period.",
+    "isTrue": false,
+    "correction": "Design and implementation show a control exists and is used; operating effectiveness requires testing over the period.",
+    "reference": "PSA 315 (Revised 2019)",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "lt-aud-043",
+    "subjectCode": "AUD",
+    "statement": "When a client uses a computerized accounting system, the overall objective of a financial statement audit changes.",
+    "isTrue": false,
+    "correction": "The overall objective and scope of an audit remain the same in both manual and computerized environments.",
+    "reference": "PSA 200 / IT auditing",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "lt-aud-044",
+    "subjectCode": "AUD",
+    "statement": "In the test data approach, the auditor processes simulated valid and invalid transactions through the client's application program.",
+    "isTrue": true,
+    "correction": "Test data uses auditor-created transactions to check whether programmed controls operate as intended.",
+    "reference": "IT auditing (CAATs)",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "lt-aud-045",
+    "subjectCode": "AUD",
+    "statement": "Using an integrated test facility (ITF) requires no steps to remove dummy transactions from client records.",
+    "isTrue": false,
+    "correction": "Dummy ITF transactions must be reversed or stripped out so they do not contaminate live financial statements.",
+    "reference": "IT auditing (CAATs)",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "lt-aud-046",
+    "subjectCode": "AUD",
+    "statement": "Program change controls are general IT controls that help prevent unauthorized modifications to production software.",
+    "isTrue": true,
+    "correction": "General IT controls cover access, program changes, program development, and computer operations.",
+    "reference": "PSA 315 (Revised 2019)",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "lt-aud-047",
+    "subjectCode": "AUD",
+    "statement": "A bank transfer schedule is primarily used to detect kiting around year-end.",
+    "isTrue": true,
+    "correction": "Comparing book and bank dates across interbank transfers uncovers kiting.",
+    "reference": "Audit of cash",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "lt-aud-048",
+    "subjectCode": "AUD",
+    "statement": "The petty cash fund should be counted by the auditor without the custodian present so the custodian cannot interfere.",
+    "isTrue": false,
+    "correction": "The custodian must be present throughout the count and sign a receipt confirming the cash was returned intact.",
+    "reference": "Audit of cash",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "lt-aud-049",
+    "subjectCode": "AUD",
+    "statement": "A cutoff bank statement is sent directly by the bank to the auditor to verify year-end reconciling items.",
+    "isTrue": true,
+    "correction": "It covers a short post-year-end period to verify deposits in transit and outstanding checks.",
+    "reference": "Audit of cash",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "lt-aud-050",
+    "subjectCode": "AUD",
+    "statement": "Cash restricted for long-term plant expansion is properly included in cash and cash equivalents under current assets.",
+    "isTrue": false,
+    "correction": "Cash restricted for non-current purposes is excluded from cash and cash equivalents and shown as non-current.",
+    "reference": "Audit of cash / PAS 1",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "lt-aud-051",
+    "subjectCode": "AUD",
+    "statement": "Standard bank confirmation requests verify both deposit balances and loan or credit arrangements with the bank.",
+    "isTrue": true,
+    "correction": "Standard bank confirmations cover deposits, loans, restrictions, and contingent liabilities.",
+    "reference": "PSA 505 / Audit of cash",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "lt-aud-052",
+    "subjectCode": "AUD",
+    "statement": "Sending external confirmations for accounts receivable primarily tests the existence and rights assertions.",
+    "isTrue": true,
+    "correction": "Confirmations give strong evidence of existence and rights, though limited evidence on collectibility.",
+    "reference": "PSA 505 / Audit of receivables",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "lt-aud-053",
+    "subjectCode": "AUD",
+    "statement": "Negative confirmations are appropriate as the sole substantive procedure when the risk of material misstatement for receivables is high.",
+    "isTrue": false,
+    "correction": "PSA 505 allows negative confirmations alone only when RMM is low, items are many and small, expected exceptions are very low, and replies are likely if errors exist.",
+    "reference": "PSA 505.15",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "lt-aud-054",
+    "subjectCode": "AUD",
+    "statement": "When a debtor does not reply to a positive confirmation, the auditor performs alternative procedures such as checking subsequent cash collections.",
+    "isTrue": true,
+    "correction": "Alternative procedures include examining subsequent cash receipts, shipping documents, and sales invoices.",
+    "reference": "PSA 505.12",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "lt-aud-055",
+    "subjectCode": "AUD",
+    "statement": "Tracing shipping documents forward to sales invoices and the sales journal primarily tests the occurrence of recorded sales.",
+    "isTrue": false,
+    "correction": "Tracing forward from shipping documents tests completeness; vouching backward from the sales journal tests occurrence.",
+    "reference": "Audit of revenue cycle",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "lt-aud-056",
+    "subjectCode": "AUD",
+    "statement": "Reviewing credit memos issued shortly after year-end helps detect fictitious sales recorded before year-end and later reversed.",
+    "isTrue": true,
+    "correction": "Unusual post-year-end returns or credit memos can indicate channel stuffing or premature revenue recognition.",
+    "reference": "Audit of revenue cycle",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "lt-aud-057",
+    "subjectCode": "AUD",
+    "statement": "The credit department should both approve customer credit limits and authorize write-offs of uncollectible accounts.",
+    "isTrue": false,
+    "correction": "Write-offs should be authorized by an independent official, separate from credit approval and accounting.",
+    "reference": "Revenue cycle internal control",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "lt-aud-058",
+    "subjectCode": "AUD",
+    "statement": "Goods shipped FOB shipping point before year-end belong in the buyer's year-end inventory even if still in transit.",
+    "isTrue": true,
+    "correction": "Title passes to the buyer upon delivery to the carrier under FOB shipping point.",
+    "reference": "Audit of inventories",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "lt-aud-059",
+    "subjectCode": "AUD",
+    "statement": "Inventory held on consignment by the client as consignee should be included in the client's year-end inventory balance.",
+    "isTrue": false,
+    "correction": "Consigned goods belong to the consignor and must be excluded from the consignee's inventory.",
+    "reference": "Audit of inventories",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "lt-aud-060",
+    "subjectCode": "AUD",
+    "statement": "Three-way matching compares the purchase order, receiving report, and vendor invoice before approving payment.",
+    "isTrue": true,
+    "correction": "Three-way matching helps prevent paying for unauthorized or unreceived goods.",
+    "reference": "Purchases cycle internal control",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "lt-aud-061",
+    "subjectCode": "AUD",
+    "statement": "Under PSA 501, when material inventory is held by a third-party warehouse, a telephone inquiry of management alone is sufficient audit evidence.",
+    "isTrue": false,
+    "correction": "PSA 501 requires requesting third-party confirmation and/or performing inspection or other appropriate procedures.",
+    "reference": "PSA 501.8",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "lt-aud-062",
+    "subjectCode": "AUD",
+    "statement": "Counting selected inventory items from the warehouse floor and tracing them to client count sheets tests completeness.",
+    "isTrue": true,
+    "correction": "Floor-to-sheet tests completeness; sheet-to-floor tests existence.",
+    "reference": "PSA 501 / Audit of inventories",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "lt-aud-063",
+    "subjectCode": "AUD",
+    "statement": "When marketable securities are held by an independent custodian, the auditor normally confirms them directly with the custodian.",
+    "isTrue": true,
+    "correction": "Direct confirmation with the custodian provides reliable evidence of existence and rights.",
+    "reference": "PSA 505 / Audit of investments",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "lt-aud-064",
+    "subjectCode": "AUD",
+    "statement": "Because depreciation is a recurring estimate, auditors do not test depreciation expense during a continuing audit.",
+    "isTrue": false,
+    "correction": "Auditors test depreciation via analytical procedures or recalculation and evaluate useful lives and methods.",
+    "reference": "PSA 540 (Revised) / Audit of PPE",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "lt-aud-065",
+    "subjectCode": "AUD",
+    "statement": "Touring the plant and inspecting idle or scrapped machinery helps detect unrecorded PPE retirements.",
+    "isTrue": true,
+    "correction": "Physical tours and reviewing insurance or property tax reductions help uncover unrecorded disposals.",
+    "reference": "Audit of PPE",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "lt-aud-066",
+    "subjectCode": "AUD",
+    "statement": "Under PAS 38, research phase costs for an internally generated intangible asset are capitalized if management expects future profits.",
+    "isTrue": false,
+    "correction": "Research costs are always expensed as incurred; only qualifying development costs are capitalized.",
+    "reference": "PAS 38.54-57",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "lt-aud-067",
+    "subjectCode": "AUD",
+    "statement": "When auditing equity-method investments, auditors examine audited financial statements of the investee to verify the investor's share of profit.",
+    "isTrue": true,
+    "correction": "Investee financial statements support valuation and the investor's share of profit or loss under PAS 28.",
+    "reference": "PAS 28 / Audit of investments",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "lt-aud-068",
+    "subjectCode": "AUD",
+    "statement": "The primary audit focus for accounts payable is completeness, to detect understated or unrecorded liabilities.",
+    "isTrue": true,
+    "correction": "Liabilities carry higher risk of understatement, making completeness the main focus.",
+    "reference": "Audit of liabilities",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "lt-aud-069",
+    "subjectCode": "AUD",
+    "statement": "Searching for unrecorded liabilities is done primarily by vouching recorded accounts payable back to purchase orders.",
+    "isTrue": false,
+    "correction": "It primarily examines subsequent cash disbursements and unmatched receiving reports or vendor invoices after year-end.",
+    "reference": "Audit of liabilities",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "lt-aud-070",
+    "subjectCode": "AUD",
+    "statement": "Segregating human resources from payroll preparation helps prevent fictitious employees and unauthorized pay raises.",
+    "isTrue": true,
+    "correction": "HR authorizes hiring and pay rates, payroll computes wages, and treasury distributes pay.",
+    "reference": "Payroll cycle internal control",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "lt-aud-071",
+    "subjectCode": "AUD",
+    "statement": "Auditors must confirm 100% of accounts payable balances in every audit because confirmations are mandatory for liabilities.",
+    "isTrue": false,
+    "correction": "Accounts payable confirmations are not mandatory; auditors often rely on vendor statements and subsequent disbursements.",
+    "reference": "Audit of liabilities",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "lt-aud-072",
+    "subjectCode": "AUD",
+    "statement": "Reviewing minutes of board of directors' meetings provides evidence on authorized dividends, debt issuances, and share transactions.",
+    "isTrue": true,
+    "correction": "Board minutes document key financing and equity authorizations.",
+    "reference": "Audit of liabilities and equity",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "lt-aud-073",
+    "subjectCode": "AUD",
+    "statement": "When a client uses an independent stock transfer agent and registrar, the auditor must still inspect every individual stockholder's certificate.",
+    "isTrue": false,
+    "correction": "The auditor confirms shares authorized, issued, and outstanding directly with the independent registrar or transfer agent.",
+    "reference": "Audit of equity",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "lt-aud-074",
+    "subjectCode": "AUD",
+    "statement": "Written representations from management may be dated after the auditor's report date as long as they arrive before the financial statements are issued.",
+    "isTrue": false,
+    "correction": "Written representations must be dated as near as practicable to, but not after, the date of the auditor's report.",
+    "reference": "PSA 580.14",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "lt-aud-075",
+    "subjectCode": "AUD",
+    "statement": "Ordinarily, the final audit file should be assembled within 60 days after the date of the auditor's report.",
+    "isTrue": true,
+    "correction": "PSA 230 A21 specifies that final audit file assembly ordinarily should not exceed 60 days after the report date.",
+    "reference": "PSA 230.14, A21",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "lt-aud-076",
+    "subjectCode": "AUD",
+    "statement": "Dual dating an auditor's report extends the auditor's responsibility for all subsequent events through the later date.",
+    "isTrue": false,
+    "correction": "Dual dating limits the auditor's subsequent-event responsibility after the original report date solely to the specific event disclosed.",
+    "reference": "PSA 560.12, A13",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "lt-aud-077",
+    "subjectCode": "AUD",
+    "statement": "When the auditor disclaims an opinion on the financial statements, the report must still include a Key Audit Matters section for a publicly traded entity.",
+    "isTrue": false,
+    "correction": "PSA 705 prohibits a Key Audit Matters section when disclaiming an opinion, unless required by law or regulation.",
+    "reference": "PSA 705 (Revised).29",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "lt-aud-078",
+    "subjectCode": "AUD",
+    "statement": "When a material uncertainty about going concern is adequately disclosed, the auditor expresses an unmodified opinion with a separate Material Uncertainty Related to Going Concern section.",
+    "isTrue": true,
+    "correction": "Adequate disclosure yields an unmodified opinion with that section; under PSA 570 (Revised 2024), effective for periods beginning on or after Dec 15, 2026, a Going Concern section is included even without material uncertainty.",
+    "reference": "PSA 570 (Revised).22",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "lt-aud-079",
+    "subjectCode": "AUD",
+    "statement": "In a compilation engagement under PSRS 4410 (Revised), the practitioner provides limited assurance on the compiled financial statements.",
+    "isTrue": false,
+    "correction": "A compilation is a non-assurance related service; the practitioner expresses no opinion or assurance.",
+    "reference": "PSRS 4410 (Revised)",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "lt-aud-080",
+    "subjectCode": "AUD",
+    "statement": "In an agreed-upon procedures engagement under PSRS 4400 (Revised), the practitioner reports factual findings and leaves users to draw their own conclusions.",
+    "isTrue": true,
+    "correction": "An AUP engagement provides no assurance; the report states procedures performed and factual findings.",
+    "reference": "PSRS 4400 (Revised)",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "lt-aud-081",
+    "subjectCode": "AUD",
+    "statement": "Under PSRE 2400 (Revised), a review of historical financial statements relies primarily on physical inventory counts and external receivable confirmations.",
+    "isTrue": false,
+    "correction": "A review relies primarily on inquiry and analytical procedures to obtain limited assurance.",
+    "reference": "PSRE 2400 (Revised).46-47",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "lt-aud-082",
+    "subjectCode": "AUD",
+    "statement": "PSSA 5000 covers both limited and reasonable assurance engagements on sustainability information for periods beginning on or after December 15, 2026.",
+    "isTrue": true,
+    "correction": "Adopted by AASC/BOA, PSSA 5000 applies to sustainability assurance for periods beginning on or after Dec 15, 2026 (early application permitted).",
+    "reference": "PSSA 5000",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "lt-aud-083",
+    "subjectCode": "AUD",
+    "statement": "Under PSAE 3400, a financial forecast is based solely on hypothetical what-if assumptions rather than best-estimate assumptions.",
+    "isTrue": false,
+    "correction": "A forecast uses best-estimate assumptions; a projection uses hypothetical assumptions or a mix of both.",
+    "reference": "PSAE 3400.4-5",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "lt-aud-084",
+    "subjectCode": "AUD",
+    "statement": "Under PSRS 4400 (Revised), independence is not automatically required for an agreed-upon procedures engagement unless required by relevant ethical requirements or agreed terms.",
+    "isTrue": true,
+    "correction": "PSRS 4400 (Revised) requires disclosing whether independence requirements apply rather than mandating independence in all AUPs.",
+    "reference": "PSRS 4400 (Revised).30(l)",
+    "topic": "Other Assurance, Attestation, and Related Services"
   }
 ]
