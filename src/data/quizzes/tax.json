@@ -2078,5 +2078,2117 @@
     "difficulty": "medium",
     "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)",
     "reference": "RA 7160 (Local Government Code) Sec. 150(b)"
+  },
+  {
+    "id": "tax-131",
+    "category": "theory",
+    "question": "Which theory justifies taxation on the basis that the State and its people have reciprocal obligations: the people support the government with taxes, and the government protects them and provides public services?",
+    "options": [
+      "Benefits-received (symbiotic relationship) theory",
+      "Ability-to-pay theory",
+      "Doctrine of equitable recoupment",
+      "Theory of tax capitalization"
+    ],
+    "answer": 0,
+    "explanation": "The benefits-received theory (also called the symbiotic relationship or benefit-protection theory) explains WHY the State taxes: taxpayers receive protection and public services in exchange for the taxes they pay. The ability-to-pay theory is a basis for apportioning the burden (e.g., progressive rates), not the justification for the power itself. Equitable recoupment is a doctrine (not followed in the Philippines) allowing a time-barred refund to be offset against a tax due. Capitalization is a form of escape from taxation.",
+    "difficulty": "easy",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "Tax principles; CIR v. Algue, Inc., G.R. No. L-28896 (1988)"
+  },
+  {
+    "id": "tax-132",
+    "category": "theory",
+    "question": "Which correctly lists the aspects (stages) of taxation in proper sequence, and correctly describes the first stage?",
+    "options": [
+      "Assessment, levy, collection; the assessment is legislative in character",
+      "Levy, assessment, collection; the levy (imposition) is executive in character",
+      "Levy, collection, assessment; the collection is legislative in character",
+      "Levy, assessment, collection; the levy (imposition) is legislative in character"
+    ],
+    "answer": 3,
+    "explanation": "Taxation proceeds in three stages: (1) levy or imposition, done by Congress through a tax law (legislative act); (2) assessment, the determination of the correct tax liability; and (3) collection, the actual payment or enforcement. Assessment and collection are administrative (executive) functions performed by the BIR and other tax agencies.",
+    "difficulty": "easy",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "1987 Constitution, Art. VI, Sec. 28; NIRC Sec. 2"
+  },
+  {
+    "id": "tax-133",
+    "category": "theory",
+    "question": "A tax law that is clear, convenient to comply with, and capable of being enforced effectively at minimal cost to the government and taxpayers satisfies which canon of a sound tax system?",
+    "options": [
+      "Fiscal adequacy",
+      "Administrative feasibility",
+      "Theoretical justice",
+      "Uniformity"
+    ],
+    "answer": 1,
+    "explanation": "The canons of a sound tax system are: (1) fiscal adequacy - sources of revenue must be sufficient to meet government expenditures; (2) administrative feasibility - tax laws must be capable of convenient, just and effective administration, free from confusion and at reasonable cost; and (3) theoretical justice (equality) - the tax burden should be proportionate to the taxpayer's ability to pay. Uniformity is a constitutional limitation, not one of the three canons.",
+    "difficulty": "easy",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "Adam Smith's canons of taxation; Chavez v. Ongpin, G.R. No. 76778 (1990)"
+  },
+  {
+    "id": "tax-134",
+    "category": "theory",
+    "question": "Under the 1987 Constitution, which statement on the passage of tax laws is CORRECT?",
+    "options": [
+      "Revenue bills must originate exclusively in the Senate, which may then be amended by the House",
+      "Once a revenue bill is passed by the House, the Senate may only approve or reject it without amendment",
+      "Revenue bills must originate exclusively in the House of Representatives, but the Senate may propose or concur with amendments",
+      "A revenue bill approved by both Houses becomes law immediately, without need of presentment to the President"
+    ],
+    "answer": 2,
+    "explanation": "Art. VI, Sec. 24 requires that appropriation, revenue or tariff bills originate exclusively in the House of Representatives, but the Senate may propose or concur with amendments. In Tolentino v. Secretary of Finance (the EVAT case), the Supreme Court held that the Senate may even propose an entirely substitute bill, as long as the initiative came from the House. All bills, including revenue bills, must still be presented to the President, who may veto particular items of a revenue or tariff bill (Art. VI, Sec. 27(2)).",
+    "difficulty": "medium",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "1987 Constitution, Art. VI, Secs. 24 and 27(2); Tolentino v. Secretary of Finance, G.R. No. 115455 (1994)"
+  },
+  {
+    "id": "tax-135",
+    "category": "theory",
+    "question": "What vote is required for Congress to pass a law granting a tax exemption?",
+    "options": [
+      "Concurrence of two-thirds of all the Members of Congress",
+      "Majority of the Members present, there being a quorum",
+      "Three-fourths of all the Members of each House voting separately",
+      "Concurrence of a majority of all the Members of Congress"
+    ],
+    "answer": 3,
+    "explanation": "Art. VI, Sec. 28(4) of the 1987 Constitution provides that no law granting any tax exemption shall be passed without the concurrence of a MAJORITY OF ALL the Members of Congress (not merely of those present). The higher absolute-majority requirement reflects the policy that exemptions are not favored.",
+    "difficulty": "easy",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "1987 Constitution, Art. VI, Sec. 28(4)"
+  },
+  {
+    "id": "tax-136",
+    "category": "theory",
+    "question": "Which of the following taxing powers may Congress, by law, delegate to the President under the 1987 Constitution?",
+    "options": [
+      "Fixing, within specified limits, tariff rates, import and export quotas, and tonnage and wharfage dues",
+      "Fixing the regular corporate income tax rate within a range set by law",
+      "Granting a general tax amnesty through an executive order",
+      "Imposing VAT on a new class of services through an executive order"
+    ],
+    "answer": 0,
+    "explanation": "Art. VI, Sec. 28(2) allows Congress, by law, to authorize the President to fix, within specified limits and subject to limitations and restrictions it may impose, tariff rates, import and export quotas, tonnage and wharfage dues, and other duties or imposts within the framework of the national development program. This is an exception to the non-delegability of the taxing power. Income tax rates, amnesties and new internal revenue taxes require an act of Congress.",
+    "difficulty": "medium",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "1987 Constitution, Art. VI, Sec. 28(2); CMTA (RA 10863) Sec. 1608"
+  },
+  {
+    "id": "tax-137",
+    "category": "theory",
+    "question": "Which statement correctly describes the constitutional tax exemption of non-stock, non-profit educational institutions under Art. XIV, Sec. 4(3) of the 1987 Constitution?",
+    "options": [
+      "Only real property taxes on their land and buildings are exempt; their income is taxed at 10%",
+      "All their income is exempt regardless of how it is used, because the exemption is based solely on the nature of the institution",
+      "All their revenues and assets actually, directly and exclusively used for educational purposes are exempt from taxes and duties",
+      "The exemption applies only if a law granting it is passed by a majority of all the Members of Congress"
+    ],
+    "answer": 2,
+    "explanation": "Art. XIV, Sec. 4(3) is self-executing: ALL revenues and assets of non-stock, non-profit educational institutions used actually, directly and exclusively for educational purposes are exempt from taxes and duties. In CIR v. De La Salle University (2016), the Court applied a use test - income (including from non-educational sources such as rentals) is exempt if it is proven to be actually, directly and exclusively used for educational purposes. By contrast, the 10% rate in Sec. 27(B) applies to PROPRIETARY educational institutions, and the exemption of religious and charitable entities under Art. VI, Sec. 28(3) covers only property taxes.",
+    "difficulty": "hard",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "1987 Constitution, Art. XIV, Sec. 4(3); CIR v. De La Salle University, G.R. No. 196596 (2016)"
+  },
+  {
+    "id": "tax-138",
+    "category": "theory",
+    "question": "The constitutional requirement that a tax must operate with the same force and effect in every place where the subject of it is found refers to:",
+    "options": [
+      "Progressivity of taxation",
+      "Uniformity of taxation",
+      "Due process of law",
+      "Territoriality of taxation"
+    ],
+    "answer": 1,
+    "explanation": "Art. VI, Sec. 28(1) requires that the rule of taxation be uniform and equitable. Uniformity means that all taxable articles or kinds of property of the same class are taxed at the same rate, so the tax operates with the same force and effect wherever the subject is found. Progressivity refers to rates increasing with the tax base; territoriality is an inherent limitation restricting taxation to subjects within the State's jurisdiction.",
+    "difficulty": "easy",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "1987 Constitution, Art. VI, Sec. 28(1)"
+  },
+  {
+    "id": "tax-139",
+    "category": "theory",
+    "question": "For a classification in a tax law to satisfy the equal protection and uniformity clauses, which of the following is NOT a requisite?",
+    "options": [
+      "It must apply only to conditions existing at the time the law was enacted",
+      "It must rest on substantial distinctions that make real differences",
+      "It must be germane to the purpose of the law",
+      "It must apply equally to all members of the same class"
+    ],
+    "answer": 0,
+    "explanation": "A valid classification must: (1) be based on substantial distinctions which make real differences; (2) be germane to the purposes of the law; (3) NOT be limited to existing conditions only, but apply to future conditions as well; and (4) apply equally to all members of the same class. A classification confined to existing conditions only is therefore invalid.",
+    "difficulty": "hard",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "1987 Constitution, Art. III, Sec. 1 and Art. VI, Sec. 28(1); Ormoc Sugar Co. v. Treasurer of Ormoc City, G.R. No. L-23794 (1968)"
+  },
+  {
+    "id": "tax-140",
+    "category": "theory",
+    "question": "Art. VI, Sec. 28(1) of the 1987 Constitution directs Congress to evolve what kind of system of taxation?",
+    "options": [
+      "A regressive system of taxation",
+      "A proportional (flat) system of taxation",
+      "A consumption-based system of taxation",
+      "A progressive system of taxation"
+    ],
+    "answer": 3,
+    "explanation": "Art. VI, Sec. 28(1) states that the rule of taxation shall be uniform and equitable and that Congress shall evolve a PROGRESSIVE system of taxation, i.e., one where the tax rate increases as the tax base increases (e.g., the graduated income tax rates of individuals). This is a directive, so regressive taxes such as VAT are not unconstitutional per se (Tolentino v. Secretary of Finance).",
+    "difficulty": "easy",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "1987 Constitution, Art. VI, Sec. 28(1)"
+  },
+  {
+    "id": "tax-141",
+    "category": "theory",
+    "question": "Which of the following is an INDIRECT tax?",
+    "options": [
+      "Income tax",
+      "Value-added tax",
+      "Donor's tax",
+      "Estate tax"
+    ],
+    "answer": 1,
+    "explanation": "An indirect tax is one whose burden can be shifted or passed on to another person (e.g., the seller passes VAT on to the buyer as part of the price). Income, donor's and estate taxes are direct taxes: the person on whom the tax is imposed by law also bears its burden.",
+    "difficulty": "easy",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "NIRC Secs. 105 and 106"
+  },
+  {
+    "id": "tax-142",
+    "category": "theory",
+    "question": "Which statement correctly distinguishes a tax from a license fee?",
+    "options": [
+      "A license fee may be imposed in any amount without limit, while a tax is limited to the cost of regulation",
+      "Both a tax and a license fee may be imposed only by Congress and never by local government units",
+      "A tax is imposed mainly to raise revenue, while a license fee is imposed under police power to regulate; non-payment of a license fee generally makes the business illegal, while non-payment of a tax does not",
+      "A tax is imposed only on property, while a license fee is imposed only on persons"
+    ],
+    "answer": 2,
+    "explanation": "A tax is an exercise of the taxing power, generally unlimited in amount, imposed to raise revenue; failure to pay it does not make the taxed act or business illegal. A license fee is an exercise of police power, imposed to regulate, and its amount is limited to the cost of regulation, issuance of the license and inspection; engaging in the business without paying it makes the activity illegal. LGUs may impose both under the Local Government Code.",
+    "difficulty": "medium",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "Progressive Development Corp. v. Quezon City, G.R. No. 36081 (1989); RA 7160 Secs. 129 and 147"
+  },
+  {
+    "id": "tax-143",
+    "category": "theory",
+    "question": "A city levies a charge on lots adjoining a newly constructed road, apportioned according to the increase in value of each lot because of the road. Which statement is CORRECT about this charge?",
+    "options": [
+      "It is a toll, because it is a demand of ownership by the city for the use of its road",
+      "It is a tax on persons based on their ability to pay, so it is a personal liability of the owner",
+      "It is a license fee under police power, limited to the cost of regulating the road",
+      "It is a special assessment: levied only on land, based on the special benefit received, and not a personal liability of the owner"
+    ],
+    "answer": 3,
+    "explanation": "A special assessment (special levy) is an enforced proportional contribution from owners of LANDS especially benefited by a public improvement. It is levied only on land, is based wholly on the benefit accruing to the land, is not a personal liability of the owner (it is a charge on the land itself), and is exceptional as to time and place. A toll is a charge for the use of another's property, based on ownership, not sovereignty.",
+    "difficulty": "medium",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "RA 7160 (Local Government Code) Secs. 240-245"
+  },
+  {
+    "id": "tax-144",
+    "category": "theory",
+    "question": "A corporation has a P500,000 deficiency income tax assessment that is final and executory. It also has a P600,000 receivable from a government agency for supplies it delivered. May the corporation offset its tax liability against the receivable?",
+    "options": [
+      "No; taxes are not ordinary debts, so they generally cannot be the subject of set-off or compensation against claims against the government",
+      "Yes; legal compensation takes place automatically because both parties are debtors and creditors of each other",
+      "Yes, provided the corporation first obtains a favorable ruling from the Commission on Audit",
+      "Yes, but only up to 50% of the tax liability, with the balance payable in cash"
+    ],
+    "answer": 0,
+    "explanation": "As a rule, taxes cannot be subject to compensation or set-off because the government and the taxpayer are not creditors and debtors of each other: taxes arise by law, are not contracts, and are the lifeblood of government (Philex Mining Corp. v. CIR; Francia v. IAC). A claim against the government is not a ground to withhold payment of taxes. This is distinct from the statutory tax credit/refund remedies under Secs. 204(C) and 229 of the NIRC.",
+    "difficulty": "medium",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "Philex Mining Corp. v. CIR, G.R. No. 125704 (1998); NIRC Sec. 204(C)"
+  },
+  {
+    "id": "tax-145",
+    "category": "theory",
+    "question": "Which of the following is NOT an element of tax evasion as laid down by the Supreme Court?",
+    "options": [
+      "The end to be achieved is the payment of less than the tax known to be due, or no tax at all",
+      "An accompanying state of mind described as evil, in bad faith, willful, or deliberate and not accidental",
+      "The BIR must have issued an assessment before the taxpayer completed the scheme",
+      "A course of action or failure of action that is unlawful"
+    ],
+    "answer": 2,
+    "explanation": "In CIR v. Estate of Benigno Toda, Jr., the Supreme Court held that tax evasion connotes the integration of three factors: (1) the end to be achieved, i.e., payment of less than that known by the taxpayer to be legally due, or non-payment of tax when it is shown that a tax is due; (2) an accompanying state of mind which is evil, in bad faith, willful, or deliberate and not accidental; and (3) a course of action or failure of action which is unlawful. A prior assessment is not an element.",
+    "difficulty": "medium",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "CIR v. Estate of Benigno Toda, Jr., G.R. No. 147188 (2004)"
+  },
+  {
+    "id": "tax-146",
+    "category": "theory",
+    "question": "A cigarette manufacturer, to keep its retail prices unchanged after an excise tax increase, compels its tobacco-leaf suppliers to accept lower prices to compensate for the tax. This form of escape from taxation is called:",
+    "options": [
+      "Forward shifting",
+      "Backward shifting",
+      "Onward shifting",
+      "Tax capitalization"
+    ],
+    "answer": 1,
+    "explanation": "Shifting is the transfer of the burden of a tax by the person on whom it is imposed to another. In BACKWARD shifting, the burden is transferred from the consumer or purchaser through the factors of distribution to the factors of production (e.g., to suppliers through lower purchase prices). Forward shifting passes it to the buyer/consumer; onward shifting passes it through several successive transfers. Capitalization is the reduction in the price of the taxed object equal to the capitalized value of future taxes.",
+    "difficulty": "easy",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "Tax principles on escape from taxation"
+  },
+  {
+    "id": "tax-147",
+    "category": "theory",
+    "question": "A manufacturer faced with a new tax decides not to raise its selling price, and instead absorbs the tax by improving its production methods and cutting waste so that its profits are maintained. This is an example of:",
+    "options": [
+      "Transformation",
+      "Tax evasion",
+      "Onward shifting",
+      "Tax exemption"
+    ],
+    "answer": 0,
+    "explanation": "Transformation is a form of escape from taxation where the manufacturer or producer upon whom the tax has been imposed pays the tax and endeavors to recoup the amount through improved production processes, greater efficiency, or reduced costs, instead of shifting it to others. It is legal, unlike tax evasion, and does not involve passing the burden to buyers or suppliers.",
+    "difficulty": "easy",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "Tax principles on escape from taxation"
+  },
+  {
+    "id": "tax-148",
+    "category": "theory",
+    "question": "Under Sec. 42 of the NIRC, which of the following is treated as income from sources WITHIN the Philippines?",
+    "options": [
+      "Compensation of a resident citizen for consulting services physically performed in Singapore for a Philippine company",
+      "Gain from the sale of goods purchased in the Philippines and sold (title passing) in Japan",
+      "Dividends from a foreign corporation that derived only 30% of its gross income from Philippine sources for the preceding three years",
+      "Royalties paid by a foreign licensee for the privilege of using a patent within the Philippines"
+    ],
+    "answer": 3,
+    "explanation": "Under Sec. 42: royalties are sourced where the property or privilege is USED (here, within the Philippines), regardless of who pays them. Compensation for services is sourced where the services are performed (Singapore = without). Gains from personal property purchased within and sold without the Philippines are treated as derived entirely from the country where sold. Dividends from a foreign corporation are Philippine-sourced only if at least 50% of its gross income for the preceding three-year period was from Philippine sources (and then only proportionately).",
+    "difficulty": "hard",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "NIRC Sec. 42(A)(2)(b), (A)(3), (A)(4) and (E)"
+  },
+  {
+    "id": "tax-149",
+    "category": "theory",
+    "question": "The principle of mobilia sequuntur personam means that, for tax purposes, the situs of intangible personal property is generally:",
+    "options": [
+      "The place where the property is physically kept",
+      "The domicile of the owner",
+      "The place where the contract creating it was executed",
+      "The place where the debtor last paid interest"
+    ],
+    "answer": 1,
+    "explanation": "Mobilia sequuntur personam ('movables follow the person') means that intangible personal property is taxable at the domicile of its owner. The rule is not absolute: it yields when the property has acquired a business situs elsewhere, or when the law fixes a different situs (e.g., Sec. 104 on intangibles with Philippine situs for transfer tax purposes). Real property, in contrast, is taxed where it is located (lex situs).",
+    "difficulty": "easy",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "NIRC Sec. 104; Wells Fargo Bank v. Collector, G.R. No. 46720 (1940)"
+  },
+  {
+    "id": "tax-150",
+    "category": "theory",
+    "question": "Which statement on double taxation in the Philippines is CORRECT?",
+    "options": [
+      "Double taxation in any form is expressly prohibited by the 1987 Constitution",
+      "Imposing a national percentage tax and a local business tax on the same business is invalid direct double taxation",
+      "The Constitution does not expressly prohibit double taxation; indirect double taxation is allowed, while direct duplicate taxation may be struck down if it violates equal protection or uniformity",
+      "Tax treaties are the main cause of international double taxation and are therefore discouraged"
+    ],
+    "answer": 2,
+    "explanation": "There is no constitutional provision expressly prohibiting double taxation. Indirect double taxation (where any of the elements of direct duplicate taxation is absent, e.g., taxes imposed by different taxing authorities such as the national government and an LGU) is not legally objectionable. Direct duplicate taxation - same subject, same purpose, same taxing authority, same jurisdiction, same period, same kind of tax - is objectionable and may be invalidated under the equal protection and uniformity clauses. Tax treaties are a means of AVOIDING international double taxation.",
+    "difficulty": "hard",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "City of Manila v. Coca-Cola Bottlers Phils., G.R. No. 181845 (2009); Villanueva v. City of Iloilo, G.R. No. L-26521 (1968)"
+  },
+  {
+    "id": "tax-151",
+    "category": "theory",
+    "question": "How does a tax amnesty differ from a tax exemption?",
+    "options": [
+      "A tax amnesty operates prospectively, while a tax exemption covers only past liabilities",
+      "Both are construed liberally in favor of the taxpayer because they are acts of grace",
+      "A tax amnesty may be granted by the CIR, while a tax exemption may be granted only by Congress",
+      "A tax amnesty is a general pardon covering past tax liabilities or violations, while a tax exemption is an immunity from tax liability that generally operates prospectively"
+    ],
+    "answer": 3,
+    "explanation": "A tax amnesty is a general pardon or intentional overlooking by the State of its authority to impose penalties on persons otherwise guilty of evasion or violation of a revenue law; it covers PAST liabilities. A tax exemption is an immunity from the civil liability imposed on others, generally applying prospectively. Both are construed strictly against the taxpayer (strictissimi juris) and both require legislative authority; the CIR cannot grant an amnesty.",
+    "difficulty": "medium",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "CIR v. Marubeni Corp., G.R. No. 137377 (2001); 1987 Constitution, Art. VI, Sec. 28(4)"
+  },
+  {
+    "id": "tax-152",
+    "category": "theory",
+    "question": "Under Sec. 246 of the NIRC, a revocation or modification of a BIR ruling is generally not given retroactive effect if it would prejudice the taxpayer. In which case may it be applied retroactively?",
+    "options": [
+      "When the taxpayer acted in bad faith",
+      "Whenever the revocation would increase government revenue",
+      "When the revocation is made within three years from the issuance of the ruling",
+      "When the revocation is approved by the Secretary of Finance"
+    ],
+    "answer": 0,
+    "explanation": "Sec. 246 provides that any revocation, modification or reversal of rules, regulations, rulings or circulars shall not be given retroactive application if it will be prejudicial to taxpayers, EXCEPT: (a) where the taxpayer deliberately misstates or omits material facts from his return or any document required of him by the BIR; (b) where the facts subsequently gathered by the BIR are materially different from the facts on which the ruling is based; or (c) where the taxpayer acted in bad faith.",
+    "difficulty": "hard",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "NIRC Sec. 246"
+  },
+  {
+    "id": "tax-153",
+    "category": "theory",
+    "question": "Who promulgates revenue regulations needed for the effective enforcement of the National Internal Revenue Code?",
+    "options": [
+      "The Commissioner of Internal Revenue alone, without need of approval",
+      "The President, upon recommendation of the Secretary of Finance",
+      "The Secretary of Finance, upon recommendation of the Commissioner of Internal Revenue",
+      "The Congressional Oversight Committee on taxation"
+    ],
+    "answer": 2,
+    "explanation": "Under Sec. 244 of the NIRC, the Secretary of Finance, upon recommendation of the Commissioner, promulgates all needful rules and regulations (Revenue Regulations) for the effective enforcement of the Code. The CIR, on the other hand, issues interpretative rulings and Revenue Memorandum Orders/Circulars under his power to interpret the tax laws (Sec. 4), and the power to recommend rules is non-delegable (Sec. 7).",
+    "difficulty": "easy",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "NIRC Secs. 4, 7 and 244"
+  },
+  {
+    "id": "tax-154",
+    "category": "theory",
+    "question": "Which of the following powers of the Commissioner of Internal Revenue MAY be delegated to subordinate officials?",
+    "options": [
+      "Recommending the promulgation of rules and regulations to the Secretary of Finance",
+      "Compromise of assessments where the basic deficiency tax is P500,000 or less, through the regional evaluation boards",
+      "Issuing rulings of first impression, or reversing, revoking or modifying existing rulings of the BIR",
+      "Assigning internal revenue officers to establishments where articles subject to excise tax are produced or kept"
+    ],
+    "answer": 1,
+    "explanation": "Sec. 7 allows the CIR to delegate his powers to subordinates with the rank equivalent to a division chief or higher, EXCEPT: (a) the power to recommend the promulgation of rules and regulations; (b) the power to issue rulings of first impression or to reverse, revoke or modify any existing ruling; (c) the power to compromise or abate tax liabilities - except that assessments involving basic deficiency tax of P500,000 or less, and minor criminal violations, may be compromised by the regional evaluation boards; and (d) the power to assign or reassign IROs to establishments where articles subject to excise tax are produced or kept.",
+    "difficulty": "hard",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "NIRC Sec. 7"
+  },
+  {
+    "id": "tax-155",
+    "category": "theory",
+    "question": "In which case may the CIR inquire into the bank deposits of a taxpayer notwithstanding the Bank Secrecy Law (RA 1405)?",
+    "options": [
+      "To determine the gross estate of a decedent",
+      "To verify the income of any taxpayer selected for routine audit",
+      "To check the deposits of a VAT-registered seller whose declared sales decreased",
+      "Upon request of a city treasurer to determine a taxpayer's local business tax base"
+    ],
+    "answer": 0,
+    "explanation": "Sec. 6(F) authorizes the CIR to inquire into bank deposits of: (1) a decedent, to determine his gross estate; (2) a taxpayer who has filed an application for compromise of his tax liability by reason of financial incapacity (which requires a waiver of bank secrecy); and (3) a specific taxpayer, upon request of a foreign tax authority under an international tax treaty or convention for exchange of information. Routine audits do not fall within these exceptions.",
+    "difficulty": "medium",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "NIRC Sec. 6(F); RA 10021"
+  },
+  {
+    "id": "tax-156",
+    "category": "problem",
+    "question": "Sari Trading, a SMALL taxpayer under the EOPT Act (annual gross sales of P8,000,000), failed to pay P150,000 of income tax on its due date. There was no fraud. It paid the tax voluntarily exactly 6 months late. How much must it pay in total (ignore compromise penalties)?",
+    "options": [
+      "P196,500",
+      "P174,000",
+      "P192,000",
+      "P169,500"
+    ],
+    "answer": 3,
+    "explanation": "Under the EOPT Act (RA 11976) and RR 6-2024, micro and small taxpayers enjoy reduced civil penalties: a 10% surcharge (instead of 25%) and interest at 50% of the regular rate, i.e., 6% per annum (instead of 12%). The 50% fraud surcharge is not reduced.\n\nBasic tax P150,000\nSurcharge (10% x P150,000) P15,000\nInterest (6% x P150,000 x 6/12) P4,500\nTotal P169,500\n\nP196,500 applies the regular 25%/12% rates for medium and large taxpayers; P174,000 and P192,000 mix the reduced and regular rates.",
+    "difficulty": "medium",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Secs. 248 and 249 as amended by RA 11976 (EOPT); RR 6-2024; RR 8-2024"
+  },
+  {
+    "id": "tax-157",
+    "category": "problem",
+    "question": "A MEDIUM taxpayer corporation filed a fraudulent 2024 income tax return, resulting in a deficiency income tax of P400,000 that was originally due on April 15, 2025. Upon receipt of the Preliminary Assessment Notice, it paid the deficiency in full on October 15, 2026, exactly 18 months after the due date. How much did it pay in total (ignore compromise penalties)?",
+    "options": [
+      "P572,000",
+      "P672,000",
+      "P708,000",
+      "P636,000"
+    ],
+    "answer": 1,
+    "explanation": "For a false or fraudulent return willfully filed, the surcharge is 50% of the tax or deficiency (Sec. 248(B)). Deficiency interest is 12% per annum (double the legal interest rate under BSP Circular 799) on the unpaid amount of TAX, from the date prescribed for payment until full payment (Sec. 249).\n\nDeficiency tax P400,000\nSurcharge (50% x P400,000) P200,000\nInterest (12% x P400,000 x 18/12) P72,000\nTotal P672,000\n\nP572,000 uses the 25% ordinary surcharge; P708,000 wrongly computes interest on the tax plus surcharge; P636,000 uses the 6% interest that applies only to micro and small taxpayers.",
+    "difficulty": "hard",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Secs. 248(B) and 249 as amended by RA 10963 and RA 11976"
+  },
+  {
+    "id": "tax-158",
+    "category": "problem",
+    "question": "A domestic corporation received a final assessment for basic deficiency income tax of P800,000, plus surcharge and interest of P300,000. It has been suffering a surplus deficit that impaired its paid-up capital by more than 50%, and it applies for a compromise on the ground of financial incapacity. What is the minimum compromise amount that the BIR may accept on this ground?",
+    "options": [
+      "P320,000",
+      "P110,000",
+      "P80,000",
+      "P440,000"
+    ],
+    "answer": 2,
+    "explanation": "Under Sec. 204(A) and RR 30-2002 (as amended by RR 9-2013), the minimum compromise rate is 10% of the BASIC ASSESSED TAX for financial incapacity, and 40% of the basic assessed tax for other cases (e.g., doubtful validity).\n\nMinimum compromise = 10% x P800,000 = P80,000\n\nThe rate applies to the basic tax only, not to surcharges and interest. Offers below the minimum rates, or cases where the basic tax involved exceeds P1,000,000, require approval of the Evaluation Board.",
+    "difficulty": "medium",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Sec. 204(A); RR 30-2002 as amended by RR 9-2013"
+  },
+  {
+    "id": "tax-159",
+    "category": "problem",
+    "question": "Gina, a calendar-year individual taxpayer, should have filed her 2023 annual income tax return on April 15, 2024, but filed it late on June 30, 2024. The return was neither false nor fraudulent. What is the last day for the BIR to issue an assessment for her 2023 income tax?",
+    "options": [
+      "April 15, 2027",
+      "April 15, 2029",
+      "June 30, 2034",
+      "June 30, 2027"
+    ],
+    "answer": 3,
+    "explanation": "Under Sec. 203, internal revenue taxes must be assessed within three years after the last day prescribed by law for filing the return, OR from the day the return was actually filed, WHICHEVER IS LATER. Because Gina filed late (June 30, 2024), the three years run from the actual filing date:\n\nJune 30, 2024 + 3 years = June 30, 2027\n\nApril 15, 2027 counts from the original deadline, which applies only to returns filed on or before the deadline. The 10-year period (Sec. 222) applies only to false or fraudulent returns or failure to file.",
+    "difficulty": "medium",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Secs. 203 and 222(a)"
+  },
+  {
+    "id": "tax-160",
+    "category": "problem",
+    "question": "Bayani Corp., a calendar-year corporation, made quarterly income tax payments for 2024 that exceeded its annual income tax due. It filed its final adjustment (annual) return on April 15, 2025, choosing the option to be refunded. Its last quarterly return for 2024 was filed on November 29, 2024. What is the last day for filing its written administrative claim for refund with the BIR?",
+    "options": [
+      "April 15, 2027",
+      "November 29, 2026",
+      "December 31, 2026",
+      "April 15, 2026"
+    ],
+    "answer": 0,
+    "explanation": "Under Secs. 204(C) and 229, a claim for refund of erroneously or excessively paid tax must be filed in writing with the Commissioner within TWO YEARS from the date of payment. For excess quarterly income tax payments of corporations, the tax is deemed paid, and the two-year period counted, from the filing of the final adjustment return, because only then can the actual annual liability (and the overpayment) be determined (CIR v. TMX Sales; CIR v. Philamlife).\n\nApril 15, 2025 + 2 years = April 15, 2027\n\nIf the CIR denies the claim or fails to act within 180 days from submission of complete documents, the taxpayer may appeal to the CTA within 30 days.",
+    "difficulty": "hard",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Secs. 76, 204(C) and 229 as amended by RA 11976; CIR v. TMX Sales, G.R. No. 83736 (1992)"
+  },
+  {
+    "id": "tax-161",
+    "category": "problem",
+    "question": "A LARGE taxpayer's income tax per return was P500,000, due on April 15, 2026. It paid only P200,000 on the due date and paid the balance exactly 8 months later. There was no fraud. How much did it pay on the second payment date (ignore compromise penalties)?",
+    "options": [
+      "P449,000",
+      "P415,000",
+      "P399,000",
+      "P411,000"
+    ],
+    "answer": 2,
+    "explanation": "The 25% surcharge applies to the amount NOT paid on time (Sec. 248(A)(2)), and 12% annual interest runs on the unpaid amount of tax from the due date until full payment (Sec. 249).\n\nUnpaid balance (P500,000 - P200,000) P300,000\nSurcharge (25% x P300,000) P75,000\nInterest (12% x P300,000 x 8/12) P24,000\nTotal second payment P399,000\n\nP449,000 imposes the surcharge on the full tax; P415,000 computes interest on the full tax; P411,000 charges a full year of interest.",
+    "difficulty": "medium",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Secs. 248(A) and 249 as amended by RA 10963 and RA 11976"
+  },
+  {
+    "id": "tax-162",
+    "category": "theory",
+    "question": "Under Sec. 219 of the NIRC, when does the government's tax lien on a delinquent taxpayer's property become valid against a mortgagee, purchaser or judgment creditor?",
+    "options": [
+      "Automatically upon the due date of the tax, even without any notice",
+      "Only when notice of the lien has been filed by the CIR with the Register of Deeds of the province or city where the property is located",
+      "Only after the property has been sold at public auction",
+      "Only after a final judgment of the Court of Tax Appeals"
+    ],
+    "answer": 1,
+    "explanation": "Under Sec. 219, an unpaid tax is a lien in favor of the government on all property and rights of the taxpayer from the time the assessment is made by the CIR until paid, with interest, penalties and costs. However, the lien is NOT valid against any mortgagee, purchaser or judgment creditor until notice of the lien is filed by the Commissioner in the office of the Register of Deeds of the province or city where the property is located.",
+    "difficulty": "easy",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Sec. 219"
+  },
+  {
+    "id": "tax-163",
+    "category": "theory",
+    "question": "The CIR may place under constructive distraint the property of a taxpayer who:",
+    "options": [
+      "Is intending to leave the Philippines or to remove his property from the Philippines, even if not yet delinquent",
+      "Has been delinquent in paying tax for at least 30 days, as a prerequisite to any distraint",
+      "Has filed a timely protest against a Final Assessment Notice",
+      "Has applied for a compromise on the ground of doubtful validity"
+    ],
+    "answer": 0,
+    "explanation": "Constructive distraint under Sec. 206 is a preventive remedy against a taxpayer who is not necessarily delinquent. It may be placed on the property of a delinquent taxpayer or any taxpayer who, in the CIR's opinion, is retiring from any business subject to tax, is intending to leave the Philippines or to remove his property therefrom, hides or conceals his property, or performs any act tending to obstruct the proceedings for collecting the tax. The taxpayer is required to sign a receipt and is prohibited from disposing of the property.",
+    "difficulty": "medium",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Sec. 206"
+  },
+  {
+    "id": "tax-164",
+    "category": "theory",
+    "question": "Under Sec. 205 of the NIRC, the summary remedy of distraint of personal property may NOT be availed of where the amount of tax involved is:",
+    "options": [
+      "Not more than P1,000",
+      "Not more than P10,000",
+      "Not more than P500,000",
+      "Not more than P100"
+    ],
+    "answer": 3,
+    "explanation": "Sec. 205 provides that the remedy by distraint of personal property and levy on realty, and the remedy by judicial action, may be pursued simultaneously or successively; but the remedy by distraint shall not be availed of where the amount of tax involved is not more than One hundred pesos (P100).",
+    "difficulty": "easy",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Sec. 205"
+  },
+  {
+    "id": "tax-165",
+    "category": "theory",
+    "question": "Real property levied upon and sold at public auction for delinquent internal revenue taxes may be redeemed by the taxpayer within what period?",
+    "options": [
+      "Six months from the date of the sale",
+      "One year from the date of the sale",
+      "Two years from the date of the sale",
+      "Five years from the date of the levy"
+    ],
+    "answer": 1,
+    "explanation": "Under Sec. 214, the delinquent taxpayer (or anyone for him) may redeem the property within ONE YEAR from the date of sale by paying the amount of the public taxes, penalties and interest from the date of delinquency to the date of sale, plus interest on the purchase price from the date of purchase to the date of redemption. Possession and the right to rentals remain with the owner during the redemption period.",
+    "difficulty": "easy",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Sec. 214"
+  },
+  {
+    "id": "tax-166",
+    "category": "theory",
+    "question": "At the public auction of a delinquent taxpayer's real property levied for unpaid taxes, there is no bidder, or the highest bid is insufficient to pay the taxes, penalties and costs. What must the officer conducting the sale do?",
+    "options": [
+      "Conduct a second auction at half the minimum bid price",
+      "Release the property from the levy and file a collection suit instead",
+      "Declare the property forfeited to the Government in satisfaction of the claim",
+      "Turn over the property to the local government unit where it is located"
+    ],
+    "answer": 2,
+    "explanation": "Under Sec. 215, in case there is no bidder for real property exposed for sale, or if the highest bid is for an amount insufficient to pay the taxes, penalties and costs, the Revenue District Officer conducting the sale shall declare the property forfeited to the Government in satisfaction of the claim. The taxpayer may still redeem the forfeited property within one year from the date of forfeiture (Sec. 215).",
+    "difficulty": "medium",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Secs. 215 and 216"
+  },
+  {
+    "id": "tax-167",
+    "category": "theory",
+    "question": "Which of the following does NOT suspend the running of the statute of limitations on assessment and collection under Sec. 223 of the NIRC?",
+    "options": [
+      "The taxpayer cannot be located at the address given in the return",
+      "The warrant of distraint or levy is duly served, but no property could be located",
+      "The taxpayer is out of the Philippines",
+      "A protest that is merely a request for reconsideration of the assessment"
+    ],
+    "answer": 3,
+    "explanation": "Sec. 223 suspends the prescriptive period: (1) when the CIR is prohibited from making the assessment or beginning distraint, levy or court proceedings, and for 60 days thereafter; (2) when the taxpayer requests a REINVESTIGATION which is GRANTED by the Commissioner; (3) when the taxpayer cannot be located at the address in the return (unless he informs the CIR of a change of address); (4) when the warrant of distraint or levy is duly served and no property could be located; and (5) when the taxpayer is out of the Philippines. A request for RECONSIDERATION (re-evaluation on existing records, no new evidence) does not suspend the period (BPI v. CIR, 2005).",
+    "difficulty": "hard",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Sec. 223; BPI v. CIR, G.R. No. 139736 (2005)"
+  },
+  {
+    "id": "tax-168",
+    "category": "theory",
+    "question": "Under Sec. 281 of the NIRC, within what period must criminal actions for violations of the Tax Code be instituted?",
+    "options": [
+      "Within five years from the day of commission of the violation or, if not known at that time, from its discovery and the institution of judicial proceedings",
+      "Within three years from the last day for filing the return",
+      "Within ten years from the discovery of the falsity, fraud or omission",
+      "At any time, because criminal tax actions are imprescriptible"
+    ],
+    "answer": 0,
+    "explanation": "Sec. 281 provides that all violations of any provision of the Tax Code prescribe after FIVE years. Prescription begins from the day of the commission of the violation, and if not known at that time, from the discovery thereof and the institution of judicial proceedings for its investigation and punishment. The running is interrupted when proceedings are instituted against the guilty persons, and does not run while the offender is absent from the Philippines.",
+    "difficulty": "easy",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Sec. 281"
+  },
+  {
+    "id": "tax-169",
+    "category": "theory",
+    "question": "Which of the following is required for a valid waiver of the statute of limitations that extends the BIR's period to assess?",
+    "options": [
+      "It may be executed even after the prescriptive period has lapsed, as long as the taxpayer voluntarily signs it",
+      "It is effective upon the taxpayer's signature alone, without need of acceptance by the BIR",
+      "It must be executed before the original prescriptive period expires and must indicate a definite date until which the assessment may be made",
+      "It may extend the period indefinitely until the BIR completes its audit"
+    ],
+    "answer": 2,
+    "explanation": "A waiver is a bilateral agreement that derogates the taxpayer's right to security against prolonged investigation, so it is strictly construed. Under RMO 20-90, as relaxed by RMO 14-2016, and jurisprudence (CIR v. Kudos Metal Corp.), the waiver must be executed BEFORE the expiration of the period to assess, must state the agreed date within which the BIR may assess (a definite expiry date), must be signed by the taxpayer or its duly authorized representative, and must be accepted by the CIR or authorized revenue official, also within the prescriptive period. A waiver executed after prescription is void.",
+    "difficulty": "hard",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Sec. 222(b); RMO 14-2016; CIR v. Kudos Metal Corp., G.R. No. 178087 (2010)"
+  },
+  {
+    "id": "tax-170",
+    "category": "theory",
+    "question": "Under Sec. 204(B) of the NIRC, the CIR may ABATE or cancel a tax liability when:",
+    "options": [
+      "The taxpayer is financially incapable of paying the tax",
+      "The administration and collection costs involved do not justify the collection of the amount due",
+      "A reasonable doubt exists as to the validity of the assessment",
+      "The taxpayer offers to pay at least 40% of the basic assessed tax"
+    ],
+    "answer": 1,
+    "explanation": "Sec. 204(B) allows the CIR to abate or cancel a tax liability when: (1) the tax or any portion thereof appears to be unjustly or excessively assessed; or (2) the administration and collection costs involved do not justify the collection of the amount due. Financial incapacity and doubtful validity are grounds for COMPROMISE under Sec. 204(A), where the minimum rates are 10% and 40% of the basic assessed tax, respectively.",
+    "difficulty": "medium",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Sec. 204(A) and (B); RR 13-2001"
+  },
+  {
+    "id": "tax-171",
+    "category": "theory",
+    "question": "Under RR 30-2002, as amended, which of the following tax cases may NOT be the subject of a compromise settlement?",
+    "options": [
+      "Criminal violations already filed in court",
+      "Delinquent accounts",
+      "Cases under administrative protest after issuance of the final assessment notice",
+      "Civil tax cases being disputed before the courts"
+    ],
+    "answer": 0,
+    "explanation": "RR 30-2002 (as amended by RR 8-2004 and RR 9-2013) allows compromise of, among others: delinquent accounts; cases under administrative protest; civil tax cases disputed before the courts; collection cases filed in courts; and criminal violations NOT yet filed in court (other than those involving fraud). Compromise is NOT allowed for: withholding tax cases (unless the applicant invokes provisions of law that cast doubt on the obligation to withhold); criminal tax fraud cases confirmed as such; CRIMINAL VIOLATIONS ALREADY FILED IN COURT; delinquent accounts with an approved schedule of installment payments; and estate tax cases where compromise is sought on the ground of financial incapacity of the estate, among others.",
+    "difficulty": "hard",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Sec. 204(A); RR 30-2002 as amended by RR 9-2013"
+  },
+  {
+    "id": "tax-172",
+    "category": "theory",
+    "question": "A taxpayer receives a Final Decision on Disputed Assessment (FDDA) denying its protest, issued by the Regional Director as the CIR's duly authorized representative. What may the taxpayer do?",
+    "options": [
+      "Appeal to the Secretary of Finance within 15 days from receipt of the FDDA",
+      "Appeal directly to the Supreme Court by petition for review on certiorari",
+      "Appeal to the Court of Tax Appeals within 60 days from receipt of the FDDA",
+      "Either file a request for reconsideration with the CIR, or appeal to the Court of Tax Appeals, within 30 days from receipt of the FDDA"
+    ],
+    "answer": 3,
+    "explanation": "Under Sec. 228 and RR 18-2013, a taxpayer adversely affected by the decision of the CIR's duly authorized representative may, within 30 days from receipt, either (a) file an administrative appeal (request for reconsideration) with the Commissioner, or (b) appeal to the CTA by petition for review. If the decision is the CIR's own, the remedy is an appeal to the CTA within 30 days from receipt. Failure to act within the period makes the decision final, executory and demandable.",
+    "difficulty": "medium",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Sec. 228; RR 18-2013; RA 9282"
+  },
+  {
+    "id": "tax-173",
+    "category": "theory",
+    "question": "What is the effect if a taxpayer fails to file a protest against a Final Assessment Notice (FAN/FLD) within 30 days from receipt?",
+    "options": [
+      "The assessment is automatically cancelled",
+      "The assessment becomes final, executory and demandable",
+      "The BIR must re-issue a Preliminary Assessment Notice",
+      "The prescriptive period to assess is extended by another three years"
+    ],
+    "answer": 1,
+    "explanation": "Under Sec. 228, the taxpayer must protest the FAN/FLD administratively within 30 days from receipt. If no protest is filed within that period, the assessment becomes final, executory and demandable, and the taxpayer can no longer dispute its correctness; the BIR may proceed with collection by distraint, levy or judicial action.",
+    "difficulty": "easy",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Sec. 228; RR 18-2013"
+  },
+  {
+    "id": "tax-174",
+    "category": "theory",
+    "question": "How is a decision of a Division of the Court of Tax Appeals appealed?",
+    "options": [
+      "By petition for review with the Court of Appeals under Rule 43 within 15 days",
+      "By petition for review on certiorari directly with the Supreme Court within 30 days",
+      "By first filing a motion for reconsideration or new trial with the Division, then a petition for review with the CTA en banc within 15 days from receipt of the resolution",
+      "By appeal to the CTA en banc within 30 days, without need of a motion for reconsideration"
+    ],
+    "answer": 2,
+    "explanation": "Under RA 9282 and the Revised Rules of the CTA, a party adversely affected by a decision of a CTA Division must first file a timely motion for reconsideration or new trial with the Division; thereafter, it may file a petition for review with the CTA en banc within 15 days from receipt of the resolution. Decisions of the CTA en banc are appealable to the Supreme Court by petition for review on certiorari under Rule 45 within 15 days. The CTA is co-equal with the Court of Appeals, so appeals do not go to the CA.",
+    "difficulty": "medium",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "RA 1125 as amended by RA 9282, Sec. 18; Revised Rules of the CTA, Rule 8"
+  },
+  {
+    "id": "tax-175",
+    "category": "theory",
+    "question": "Under RA 9282, which court has jurisdiction over a criminal case for willful failure to pay tax where the principal amount of taxes involved, exclusive of charges and penalties, is P800,000?",
+    "options": [
+      "The CTA in Division, in the exercise of its exclusive original jurisdiction",
+      "The CTA en banc, in the exercise of its exclusive original jurisdiction",
+      "The Sandiganbayan, because the offense involves government revenue",
+      "The regular trial courts (MTC/RTC), with appellate jurisdiction lodged in the CTA"
+    ],
+    "answer": 3,
+    "explanation": "Under Sec. 7(b) of RA 1125 as amended by RA 9282, the CTA has exclusive ORIGINAL jurisdiction over criminal offenses arising from violations of the NIRC where the principal amount of taxes and fees, exclusive of charges and penalties, is P1,000,000 or more. Where the principal amount is LESS than P1,000,000 (or none is specified), the offense is tried by the regular courts (MTC, MeTC or RTC), and the CTA exercises appellate jurisdiction over their decisions.",
+    "difficulty": "medium",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "RA 1125 as amended by RA 9282, Sec. 7(b) and (c)"
+  },
+  {
+    "id": "tax-176",
+    "category": "theory",
+    "question": "Under Sec. 11 of RA 1125, as amended, when may the Court of Tax Appeals suspend the collection of a tax that is the subject of an appeal?",
+    "options": [
+      "When collection may jeopardize the interest of the Government and/or the taxpayer, in which case the taxpayer may be required to deposit the amount claimed or file a surety bond of not more than double the amount",
+      "Never, because the lifeblood doctrine absolutely prohibits injunctions against tax collection",
+      "Automatically upon the filing of a petition for review, without need of bond",
+      "Only upon a prior order of the Supreme Court in a petition for certiorari"
+    ],
+    "answer": 0,
+    "explanation": "As a rule, no court may issue an injunction to restrain the collection of national internal revenue taxes (Sec. 218). The exception is Sec. 11 of RA 1125 (as amended by RA 9282): an appeal to the CTA does not suspend collection, but when in the CTA's opinion collection may jeopardize the interest of the Government and/or the taxpayer, the Court at any stage of the proceeding may suspend collection and require the taxpayer either to deposit the amount claimed or to file a surety bond for not more than double the amount with the Court.",
+    "difficulty": "hard",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Sec. 218; RA 1125 as amended by RA 9282, Sec. 11"
+  },
+  {
+    "id": "tax-177",
+    "category": "theory",
+    "question": "A corporation with excess quarterly income tax payments marked the option 'to be carried over as a tax credit for next year' in its annual return. The following year it wants to claim a cash refund of the same excess instead. Is this allowed?",
+    "options": [
+      "Yes, provided the refund claim is filed within two years from filing the annual return",
+      "Yes, but only after the carry-over has been unused for three consecutive years",
+      "No; once the carry-over option is chosen it is irrevocable, and the excess may only be carried over to succeeding taxable years until fully utilized",
+      "Yes, if the Commissioner gives written consent to the change of option"
+    ],
+    "answer": 2,
+    "explanation": "Under Sec. 76, once the option to carry over and apply the excess quarterly income tax against income tax due for succeeding taxable years has been made, such option is IRREVOCABLE for that taxable period, and no application for cash refund or issuance of a tax credit certificate is allowed. The excess may be carried over until fully utilized (it does not expire after three years).",
+    "difficulty": "easy",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Sec. 76; University Physicians Services Inc. v. CIR, G.R. No. 205955 (2018)"
+  },
+  {
+    "id": "tax-178",
+    "category": "theory",
+    "question": "Under the EOPT Act (RA 11976), a taxpayer files its return and pays the tax on time, but through an authorized agent bank outside the jurisdiction of its Revenue District Office. What is the consequence?",
+    "options": [
+      "A 25% surcharge is imposed for filing with the wrong venue",
+      "No surcharge is imposed; under the 'file and pay anywhere' rule, returns may be filed and taxes paid electronically or manually with any authorized agent bank, revenue district office or authorized tax software provider",
+      "The return is considered not filed, so a 50% surcharge is imposed",
+      "The payment is valid, but the taxpayer must pay a P1,000 compromise penalty per return"
+    ],
+    "answer": 1,
+    "explanation": "The EOPT Act amended the filing and payment provisions of the NIRC (e.g., Sec. 51 on individual returns and Sec. 56 on payment of income tax) to allow returns to be filed and taxes paid electronically or manually with any authorized agent bank, revenue district office through a revenue collection officer, or authorized tax software provider, regardless of the taxpayer's RDO. It also deleted from Sec. 248(A) the 25% surcharge for filing a return with an internal revenue officer other than the one with whom it is required to be filed.",
+    "difficulty": "medium",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "RA 11976 (EOPT); NIRC Sec. 248(A) as amended; RR 4-2024"
+  },
+  {
+    "id": "tax-179",
+    "category": "theory",
+    "question": "A revenue officer who was not named in any Letter of Authority (LOA) examined a taxpayer's books under a mere Letter Notice, which led to the issuance of a deficiency assessment. What is the status of the assessment?",
+    "options": [
+      "It is void, because the examination of a taxpayer must be authorized by a valid LOA naming the revenue officer",
+      "It is valid, as long as a PAN and FAN were properly issued to the taxpayer",
+      "It is valid if the taxpayer did not object to the examination during the audit",
+      "It is voidable only at the option of the Commissioner"
+    ],
+    "answer": 0,
+    "explanation": "An LOA is the authority given to a revenue officer to examine a taxpayer's books; it is required by Secs. 6(A), 10(c) and 13 of the NIRC. In Medicard Philippines v. CIR (2017), the Supreme Court held that an assessment issued without a valid LOA (e.g., based only on a Letter Notice) violates the taxpayer's right to due process and is void. Likewise, a revenue officer not named in the LOA, or reassigned without a new LOA, has no authority to examine (CIR v. McDonald's Philippines Realty Corp., 2021).",
+    "difficulty": "hard",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Secs. 6(A), 10(c) and 13; Medicard Philippines v. CIR, G.R. No. 222743 (2017)"
+  },
+  {
+    "id": "tax-180",
+    "category": "theory",
+    "question": "Under Sec. 228 of the NIRC, what is the consequence if the taxpayer is not informed in writing of the law and the facts on which an assessment is based?",
+    "options": [
+      "The assessment remains valid but the surcharge is waived",
+      "The taxpayer's period to protest is extended to 60 days",
+      "The assessment becomes final after 30 days",
+      "The assessment is void"
+    ],
+    "answer": 3,
+    "explanation": "Sec. 228 expressly requires that the taxpayer be informed in writing of the law and the facts on which the assessment is made; OTHERWISE, THE ASSESSMENT SHALL BE VOID. This is a due process requirement, and a void assessment bears no valid fruit, so it cannot become final and executory.",
+    "difficulty": "easy",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Sec. 228; CIR v. Avon Products Manufacturing, G.R. No. 201398 (2018)"
+  },
+  {
+    "id": "tax-181",
+    "category": "theory",
+    "question": "Decisions of the Commissioner of Internal Revenue on disputed assessments and claims for refund are appealable to:",
+    "options": [
+      "The Secretary of Finance",
+      "The Court of Tax Appeals (in Division)",
+      "The Court of Appeals",
+      "The Regional Trial Court where the taxpayer resides"
+    ],
+    "answer": 1,
+    "explanation": "Under Sec. 7(a)(1) of RA 1125 as amended by RA 9282, the CTA has exclusive appellate jurisdiction to review by appeal decisions of the CIR in cases involving disputed assessments, refunds of internal revenue taxes, fees or other charges, penalties, or other matters arising under the NIRC, as well as the CIR's inaction within the period fixed by law. The appeal is filed with a CTA Division within 30 days from receipt of the decision.",
+    "difficulty": "easy",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "RA 1125 as amended by RA 9282, Sec. 7(a)(1)"
+  },
+  {
+    "id": "tax-182",
+    "category": "problem",
+    "question": "In 2026, Mario, a resident citizen, sold his principal residence (land and house) for P6,000,000. The zonal value of the property was P8,000,000. Within 18 months, he used P4,500,000 of the proceeds to build a new principal residence, and he duly notified the BIR within 30 days of the sale. He has not availed of the exemption in the past 10 years. How much capital gains tax is due?",
+    "options": [
+      "P90,000",
+      "P480,000",
+      "P120,000",
+      "P360,000"
+    ],
+    "answer": 2,
+    "explanation": "Under Sec. 24(D)(2), the sale of a principal residence by a natural person is exempt from the 6% CGT if the proceeds are FULLY utilized in acquiring or constructing a new principal residence within 18 months, the CIR is notified within 30 days, and the exemption is availed of only once every 10 years. If only PART of the proceeds is used, the unutilized portion is subject to CGT (RR 13-99, as amended by RR 14-2000):\n\nUnutilized proceeds = P6,000,000 - P4,500,000 = P1,500,000\nTaxable portion = (P1,500,000 / P6,000,000) x higher of GSP or FMV (P8,000,000) = P2,000,000\nCGT = P2,000,000 x 6% = P120,000\n\nP90,000 wrongly applies 6% to the unutilized cash instead of the proportionate share of the higher zonal value.",
+    "difficulty": "hard",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
+    "reference": "NIRC Sec. 24(D)(2); RR 13-99 as amended by RR 14-2000"
+  },
+  {
+    "id": "tax-183",
+    "category": "problem",
+    "question": "Mr. Tanaka, a nonresident alien NOT engaged in trade or business in the Philippines, earned the following Philippine-source income in 2026: rentals from a condominium unit in Makati, P800,000; and cash dividends from a domestic corporation, P200,000. How much is his total Philippine income tax?",
+    "options": [
+      "P240,000",
+      "P142,500",
+      "P220,000",
+      "P250,000"
+    ],
+    "answer": 3,
+    "explanation": "A nonresident alien NOT engaged in trade or business (NRA-NETB) is taxed at a flat 25% on the entire GROSS amount of income received from all sources within the Philippines, such as rentals, dividends, compensation and other fixed or determinable income, without deductions (Sec. 25(B)). Only capital gains on shares and real property are taxed under the CGT rules.\n\nRentals P800,000 x 25% = P200,000\nDividends P200,000 x 25% = P50,000\nTotal P250,000\n\nP240,000 applies the 20% dividend rate of an NRA engaged in trade or business; P220,000 applies the 10% rate for citizens and resident aliens; P142,500 uses graduated rates, which apply only to an NRA engaged in trade or business.",
+    "difficulty": "medium",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
+    "reference": "NIRC Sec. 25(A) and (B)"
+  },
+  {
+    "id": "tax-184",
+    "category": "problem",
+    "question": "In 2026, Rina, a resident citizen, received the following: a P8,000 cash prize from a radio contest; PCSO sweepstakes winnings of P500,000; and Lotto winnings of P9,000. How much total FINAL tax applies to these receipts?",
+    "options": [
+      "P100,000",
+      "P101,600",
+      "P101,800",
+      "P103,400"
+    ],
+    "answer": 0,
+    "explanation": "Under Sec. 24(B)(1) as amended by TRAIN:\n- Prizes exceeding P10,000 and other winnings (including PCSO and Lotto winnings exceeding P10,000) are subject to a 20% final tax.\n- Prizes of P10,000 or less are NOT subject to final tax; they are included in taxable income subject to the graduated rates.\n- PCSO and Lotto winnings of P10,000 or less are exempt.\n\nP8,000 contest prize - graduated rates (no final tax)\nP500,000 PCSO winnings x 20% = P100,000\nP9,000 Lotto winnings - exempt\nTotal final tax = P100,000",
+    "difficulty": "medium",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
+    "reference": "NIRC Sec. 24(B)(1) as amended by RA 10963; RR 8-2018"
+  },
+  {
+    "id": "tax-185",
+    "category": "theory",
+    "question": "Which of the following retirement or separation benefits received in 2026 is EXCLUDED from gross income?",
+    "options": [
+      "Separation pay received by an employee who voluntarily resigned to join a competitor",
+      "Retirement pay of a 45-year-old employee with 15 years of service, under a BIR-approved reasonable private benefit plan",
+      "Retirement pay of a 52-year-old employee with 12 years of service with the same employer, under a BIR-approved reasonable private benefit plan, availed of for the first time",
+      "Retirement pay of a 55-year-old employee with 8 years of service, under a BIR-approved reasonable private benefit plan"
+    ],
+    "answer": 2,
+    "explanation": "Under Sec. 32(B)(6)(a), retirement benefits received under RA 7641 or a reasonable private benefit plan are excluded if: the plan is approved by the BIR; the retiring official or employee has been in the service of the SAME employer for at least 10 years; he is not less than 50 years of age at retirement; and the benefit is availed of only once. Separation pay is excluded only if the separation is due to death, sickness, other physical disability, or any cause BEYOND the employee's control (Sec. 32(B)(6)(b)) - not voluntary resignation.",
+    "difficulty": "medium",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
+    "reference": "NIRC Sec. 32(B)(6)(a) and (b); RA 7641"
+  },
+  {
+    "id": "tax-186",
+    "category": "theory",
+    "question": "Which of the following individuals may NOT avail of the 8% optional income tax rate?",
+    "options": [
+      "A non-VAT-registered freelance graphic artist with annual gross sales of P1,500,000",
+      "A partner of a general professional partnership, with respect to his distributive share in the partnership's net income",
+      "A non-VAT-registered sari-sari store owner with annual gross sales of P2,500,000",
+      "A mixed-income earner whose non-VAT-registered business has annual gross sales of P2,000,000"
+    ],
+    "answer": 1,
+    "explanation": "The 8% optional rate under Secs. 24(A)(2)(b) and (c) is available to self-employed individuals and professionals (including mixed-income earners for their business income) whose gross sales and other non-operating income do not exceed the P3,000,000 VAT threshold and who are not VAT-registered. Under RR 8-2018, it is NOT available to: VAT-registered taxpayers; taxpayers subject to other percentage taxes under Title V (except Sec. 116); partners of a general professional partnership, since their distributive share is already net of the GPP's deductions; and those whose gross sales exceed P3,000,000.",
+    "difficulty": "medium",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
+    "reference": "NIRC Sec. 24(A)(2)(b) and (c); RR 8-2018"
+  },
+  {
+    "id": "tax-187",
+    "category": "theory",
+    "question": "Andres, a Filipino seaman, worked all of 2026 as a member of the complement of a foreign ocean-going vessel engaged exclusively in international trade, and received his salary abroad from the foreign shipowner. How is his compensation for these services taxed in the Philippines?",
+    "options": [
+      "It is not subject to Philippine income tax, because he is treated as an overseas contract worker taxable only on income from Philippine sources",
+      "It is taxable at the graduated rates, because citizens are taxable on their worldwide income",
+      "It is subject to a 25% final tax on the gross amount of compensation",
+      "It is taxable only on the portion remitted to his family in the Philippines"
+    ],
+    "answer": 0,
+    "explanation": "Under Sec. 23(C), a nonresident citizen is taxable only on income derived from sources within the Philippines. Sec. 22(E)(4) and Sec. 23(C) treat an overseas contract worker as a nonresident citizen, and expressly include a Filipino seaman who is a citizen of the Philippines and receives compensation for services rendered abroad as a member of the complement of a vessel engaged exclusively in international trade. His foreign-sourced compensation is therefore not subject to Philippine income tax; income from Philippine sources (e.g., rentals of a house in Manila) remains taxable.",
+    "difficulty": "hard",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
+    "reference": "NIRC Secs. 22(E), 23(C)"
+  },
+  {
+    "id": "tax-188",
+    "category": "problem",
+    "question": "For taxable year 2026, Lakbay Corp., a domestic corporation, had taxable income of P5,200,000. Its total assets, excluding the land on which its office stands, amount to P60,000,000. It is in its 8th year of operations and its MCIT is lower than its RCIT. How much is its income tax due?",
+    "options": [
+      "P1,040,000",
+      "P1,050,000",
+      "P1,000,000",
+      "P1,300,000"
+    ],
+    "answer": 3,
+    "explanation": "Under Sec. 27(A) as amended by CREATE, the 20% rate applies only to domestic corporations whose net taxable income does NOT exceed P5,000,000 AND whose total assets (excluding land on which the office, plant and equipment are situated) do NOT exceed P100,000,000. Both conditions must be met. Lakbay's taxable income of P5,200,000 exceeds P5,000,000, so the 25% rate applies to its ENTIRE taxable income:\n\nP5,200,000 x 25% = P1,300,000\n\nThe rates are not graduated; there is no split of 20% on the first P5,000,000 and 25% on the excess.",
+    "difficulty": "easy",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
+    "reference": "NIRC Sec. 27(A) as amended by RA 11534 (CREATE); RR 5-2021"
+  },
+  {
+    "id": "tax-189",
+    "category": "problem",
+    "question": "Malinis Corp., a domestic trading company in its 10th year of operations with total assets of P120,000,000 (excluding land), reported the following for 2026: net sales P60,000,000; cost of sales P40,000,000; operating expenses (excluding entertainment) P15,000,000; and actual entertainment, amusement and recreation (EAR) expenses of P400,000, all duly substantiated. How much is its income tax due?",
+    "options": [
+      "P1,150,000",
+      "P1,175,000",
+      "P940,000",
+      "P1,225,000"
+    ],
+    "answer": 1,
+    "explanation": "Under Sec. 34(A)(1)(a)(iv) and RR 10-2002, EAR expenses are deductible only up to 0.5% of NET SALES for sellers of goods (1% of net revenue for sellers of services).\n\nEAR ceiling = 0.5% x P60,000,000 = P300,000 (actual P400,000, so only P300,000 is deductible)\n\nNet sales P60,000,000\nLess: cost of sales (P40,000,000)\nGross income P20,000,000\nLess: operating expenses (P15,000,000)\nLess: EAR, limited (P300,000)\nTaxable income P4,700,000\n\nAlthough taxable income does not exceed P5,000,000, total assets exceed P100,000,000, so the 25% rate applies:\nP4,700,000 x 25% = P1,175,000\n(MCIT of 2% x P20,000,000 = P400,000 is lower.)",
+    "difficulty": "hard",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
+    "reference": "NIRC Secs. 27(A), 27(E) and 34(A)(1)(a)(iv); RR 10-2002"
+  },
+  {
+    "id": "tax-190",
+    "category": "problem",
+    "question": "In 2026, a domestic shipping company paid a nonresident foreign corporation P2,000,000 as charter fees for a vessel, and P1,000,000 as rentals for cargo-handling machinery leased from the same foreign corporation. Both leases were approved by the appropriate government agencies. How much final tax must be withheld on these payments?",
+    "options": [
+      "P750,000",
+      "P135,000",
+      "P165,000",
+      "P225,000"
+    ],
+    "answer": 2,
+    "explanation": "Special rates for nonresident foreign corporations under Sec. 28(B)(5):\n- Rentals, charter and other fees from leases of VESSELS chartered by Philippine nationals (approved by MARINA): 4.5% of gross rentals\n- Rentals from leases of AIRCRAFT, MACHINERY and OTHER EQUIPMENT (approved by the BOI): 7.5% of gross rentals\n\nVessel charter: P2,000,000 x 4.5% = P90,000\nMachinery rental: P1,000,000 x 7.5% = P75,000\nTotal final tax = P165,000\n\nThe general 25% rate on gross income applies only to income not covered by a special rate.",
+    "difficulty": "medium",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
+    "reference": "NIRC Sec. 28(B)(1) and (5)(b)-(c) as amended by RA 11534"
+  },
+  {
+    "id": "tax-191",
+    "category": "problem",
+    "question": "Pantay Corp., a domestic corporation, sold a vacant lot in Cebu that it held as a capital asset (not used in business) for P10,000,000. At the time of sale, the BIR zonal value was P12,000,000 and the fair market value per the assessor was P9,000,000. The lot cost P7,000,000. How much income tax is due on the sale?",
+    "options": [
+      "P600,000",
+      "P750,000",
+      "P300,000",
+      "P720,000"
+    ],
+    "answer": 3,
+    "explanation": "Under Sec. 27(D)(5), a domestic corporation's gain on the sale of LANDS and/or BUILDINGS that are capital assets (not actually used in its business) is subject to a final capital gains tax of 6% based on the gross selling price or the fair market value (the higher of the zonal value and the assessor's value), whichever is HIGHER. The actual gain or loss is irrelevant.\n\nHighest value = zonal value P12,000,000\nCGT = P12,000,000 x 6% = P720,000\n\nIf the lot were an ordinary asset, the gain would instead be included in taxable income subject to RCIT and creditable withholding tax.",
+    "difficulty": "medium",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
+    "reference": "NIRC Sec. 27(D)(5) and Sec. 6(E)"
+  },
+  {
+    "id": "tax-192",
+    "category": "problem",
+    "question": "The Philippine branch of Global Tech Inc., a foreign corporation, had Philippine taxable income of P8,000,000 for 2026, and total assets of P50,000,000. During the year it remitted P3,000,000 of profits to its head office. The branch is not registered with any investment promotion agency. How much is the total of its regular corporate income tax and branch profit remittance tax for 2026?",
+    "options": [
+      "P2,450,000",
+      "P2,050,000",
+      "P3,200,000",
+      "P2,900,000"
+    ],
+    "answer": 0,
+    "explanation": "A resident foreign corporation (branch) is subject to the 25% RCIT on its Philippine taxable income (Sec. 28(A)(1)). The 20% MSME rate is available only to DOMESTIC corporations. Profits remitted (or earmarked for remittance) by a branch to its head office are subject to a 15% branch profit remittance tax (BPRT) based on the TOTAL PROFITS APPLIED OR EARMARKED for remittance, without deduction of the tax component (Sec. 28(A)(5)).\n\nRCIT = P8,000,000 x 25% = P2,000,000\nBPRT = P3,000,000 x 15% = P450,000\nTotal = P2,450,000\n\nP2,050,000 wrongly applies the 20% MSME rate; P3,200,000 and P2,900,000 compute BPRT on profits not actually remitted.",
+    "difficulty": "hard",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
+    "reference": "NIRC Sec. 28(A)(1) and (A)(5) as amended by RA 11534"
+  },
+  {
+    "id": "tax-193",
+    "category": "theory",
+    "question": "Under the CREATE Act, how is a nonresident foreign corporation taxed on income such as royalties, rentals and management fees received from sources within the Philippines (assuming no special rate or treaty applies)?",
+    "options": [
+      "30% of the gross income",
+      "25% of the net taxable income",
+      "25% of the gross income",
+      "20% of the net taxable income"
+    ],
+    "answer": 2,
+    "explanation": "Sec. 28(B)(1), as amended by CREATE, imposes on nonresident foreign corporations a tax of 25% (formerly 30%) of the GROSS income received during each taxable year from all sources within the Philippines, such as interests, dividends, rents, royalties, salaries, premiums, annuities and other fixed or determinable annual, periodic or casual gains. Because the NRFC has no business presence here, no deductions are allowed; the tax is collected through final withholding.",
+    "difficulty": "easy",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
+    "reference": "NIRC Sec. 28(B)(1) as amended by RA 11534"
+  },
+  {
+    "id": "tax-194",
+    "category": "theory",
+    "question": "Bagong Simula Corp. registered with the BIR in March 2022 but commenced its business operations only in June 2023. Beginning what taxable year will it first be subject to the minimum corporate income tax (MCIT), if MCIT exceeds its RCIT?",
+    "options": [
+      "Taxable year 2026",
+      "Taxable year 2027",
+      "Taxable year 2025",
+      "Taxable year 2028"
+    ],
+    "answer": 1,
+    "explanation": "Under Sec. 27(E)(1), the MCIT of 2% of gross income is imposed on a corporation beginning on the FOURTH taxable year immediately following the year in which it COMMENCED ITS BUSINESS OPERATIONS (not the year of BIR or SEC registration).\n\nYear of commencement: 2023\nFirst taxable year following: 2024; second: 2025; third: 2026; fourth: 2027\n\nTherefore, MCIT first applies for taxable year 2027. Taxable year 2026 wrongly counts from the 2022 registration.",
+    "difficulty": "hard",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
+    "reference": "NIRC Sec. 27(E)(1); RR 9-98"
+  },
+  {
+    "id": "tax-195",
+    "category": "theory",
+    "question": "Under Sec. 27(E)(3) of the NIRC, on what grounds may the Secretary of Finance suspend the imposition of the MCIT on a corporation?",
+    "options": [
+      "The corporation suffers losses on account of prolonged labor dispute, force majeure, or legitimate business reverses",
+      "The corporation is in its first three years of operations",
+      "The corporation's gross income is less than P5,000,000",
+      "The corporation's RCIT for the year is zero because of NOLCO"
+    ],
+    "answer": 0,
+    "explanation": "Sec. 27(E)(3) authorizes the Secretary of Finance, upon recommendation of the Commissioner, to suspend the imposition of the MCIT on any corporation which suffers losses on account of prolonged labor dispute, or because of force majeure, or because of legitimate business reverses. The first three years after commencement are simply outside the MCIT's coverage (it begins on the fourth taxable year), and having zero RCIT because of NOLCO is precisely when MCIT usually applies.",
+    "difficulty": "medium",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
+    "reference": "NIRC Sec. 27(E)(3); RR 9-98"
+  },
+  {
+    "id": "tax-196",
+    "category": "theory",
+    "question": "Under the Capital Markets Efficiency Promotion Act (CMEPA, RA 12214), effective July 1, 2025, how is the net capital gain of a DOMESTIC corporation from the sale of shares of a FOREIGN corporation that are not listed and traded on a stock exchange taxed?",
+    "options": [
+      "Included in taxable income subject to the 25% RCIT",
+      "0.1% stock transaction tax on the gross selling price",
+      "Exempt, because the shares are of a foreign corporation",
+      "15% final capital gains tax on the net capital gain"
+    ],
+    "answer": 3,
+    "explanation": "CMEPA amended Secs. 24(C) and 27(D)(2) so that the 15% final tax on net capital gains from the sale, barter, exchange or other disposition of shares not traded through a local stock exchange now covers shares of both DOMESTIC and FOREIGN corporations when sold by resident citizens and domestic corporations. Previously, gains on unlisted foreign shares were included in regular taxable income. The 0.1% stock transaction tax under Sec. 127 applies to shares listed and traded through a stock exchange.",
+    "difficulty": "hard",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
+    "reference": "NIRC Sec. 27(D)(2) as amended by RA 12214 (CMEPA)"
+  },
+  {
+    "id": "tax-197",
+    "category": "problem",
+    "question": "A general professional partnership (GPP) of three equal CPA partners had gross sales of P6,000,000 and direct costs of services of P1,000,000 in 2026, and elected the optional standard deduction (OSD). Partner Carla has no other income. How much is Carla's income tax due on her distributive share?",
+    "options": [
+      "P202,500",
+      "P152,500",
+      "P80,000",
+      "P62,500"
+    ],
+    "answer": 1,
+    "explanation": "A GPP is not subject to income tax as an entity, but it computes its net income as if it were a corporation; each partner then reports his distributive share at the graduated rates (Sec. 26). For a GPP, the 40% OSD is based on its GROSS INCOME (gross sales less direct costs), and the OSD may be claimed only once - either by the GPP or by the partners - so Carla may no longer deduct OSD from her share (RR 16-2008; RR 8-2018). Partners of a GPP also cannot avail of the 8% rate.\n\nGross sales P6,000,000\nLess: direct costs (P1,000,000)\nGross income P5,000,000\nLess: OSD (40% x P5,000,000) (P2,000,000)\nNet income P3,000,000\nCarla's 1/3 share P1,000,000\n\nTax: P102,500 + 25% x (P1,000,000 - P800,000) = P152,500",
+    "difficulty": "hard",
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Secs. 26 and 34(L); RR 16-2008; RR 8-2018"
+  },
+  {
+    "id": "tax-198",
+    "category": "problem",
+    "question": "Tindahan ng Bayan, a business partnership (not a GPP), had taxable income of P3,000,000 in 2026. Its total assets, excluding land, are P30,000,000. Leo, a resident citizen, owns 30% of the partnership. How much final tax applies to Leo's share in the partnership's net income for 2026?",
+    "options": [
+      "P67,500",
+      "P90,000",
+      "P72,000",
+      "P144,000"
+    ],
+    "answer": 2,
+    "explanation": "A business partnership is taxed as a corporation (Sec. 22(B)). Because its taxable income does not exceed P5,000,000 and its total assets (excluding land) do not exceed P100,000,000, the 20% rate under CREATE applies. A resident citizen partner's share in the after-tax income is subject to the 10% final tax (Sec. 24(B)(2)), and is deemed constructively received in the same year whether or not distributed (Sec. 73(D)).\n\nTaxable income P3,000,000\nLess: corporate income tax (20%) (P600,000)\nNet income after tax P2,400,000\nLeo's 30% share P720,000\nFinal tax (10%) P72,000\n\nP67,500 uses the 25% rate; P90,000 applies the final tax to the pre-tax share.",
+    "difficulty": "medium",
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Secs. 22(B), 24(B)(2), 27(A) and 73(D) as amended by RA 11534"
+  },
+  {
+    "id": "tax-199",
+    "category": "problem",
+    "question": "Teresa, a resident citizen, had taxable compensation income of P600,000 in 2026. She is also the grantor of a trust in favor of her nephew, but she reserved the power to revoke the trust and revest the trust property in herself at any time. The trust earned taxable income of P300,000 in 2026. How much is Teresa's income tax due for 2026?",
+    "options": [
+      "P62,500",
+      "P70,000",
+      "P137,500",
+      "P127,500"
+    ],
+    "answer": 3,
+    "explanation": "Under Sec. 63, where the grantor retains the power to revest in himself title to any part of the corpus of the trust, the income of that part of the trust is included in computing the GRANTOR's taxable income. The revocable trust is not treated as a separate taxable entity.\n\nCompensation income P600,000\nAdd: income of revocable trust P300,000\nTaxable income P900,000\n\nTax: P102,500 + 25% x (P900,000 - P800,000) = P127,500\n\nP70,000 wrongly taxes the trust separately at graduated rates.",
+    "difficulty": "medium",
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Sec. 63"
+  },
+  {
+    "id": "tax-200",
+    "category": "problem",
+    "question": "In 2026, Nilo, a resident citizen, had taxable compensation income of P500,000. He also received from the administrator of his late father's estate (under judicial settlement) P300,000 representing estate income distributed to him during the year, and P200,000 in cash as an advance on his inheritance from the estate's corpus. How much is Nilo's income tax due for 2026?",
+    "options": [
+      "P102,500",
+      "P42,500",
+      "P72,500",
+      "P152,500"
+    ],
+    "answer": 0,
+    "explanation": "Income of an estate under judicial settlement that is distributed (or distributable currently) to an heir is deductible by the estate and is included in the heir's taxable income (Secs. 61(A) and 61(B)). An inheritance from the corpus of the estate, however, is excluded from gross income (Sec. 32(B)(3)); it is subject to estate tax instead.\n\nCompensation income P500,000\nAdd: estate income distributed P300,000\nTaxable income P800,000\n\nTax: P22,500 + 20% x (P800,000 - P400,000) = P102,500\n\nP152,500 wrongly includes the P200,000 inheritance; P72,500 wrongly applies a 10% final tax to the distributed income.",
+    "difficulty": "hard",
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Secs. 32(B)(3), 60 and 61"
+  },
+  {
+    "id": "tax-201",
+    "category": "problem",
+    "question": "An irrevocable trust created by Don Pedro earned taxable income of P700,000 in 2026 (before any distribution). Under the trust instrument, P200,000 of the year's income was distributable currently, and was in fact paid, to the beneficiary. How much income tax is due from the trust?",
+    "options": [
+      "P82,500",
+      "P125,000",
+      "P42,500",
+      "P0; the trust is not a taxable entity"
+    ],
+    "answer": 2,
+    "explanation": "An irrevocable trust is a separate taxable entity, taxed in the same manner as an individual at the graduated rates (Sec. 60). In computing its taxable income, the trust deducts the amount of income for the taxable year which is to be distributed currently to the beneficiary; that amount is taxed to the beneficiary instead (Sec. 61).\n\nTrust income P700,000\nLess: income distributable currently to beneficiary (P200,000)\nTaxable income of the trust P500,000\n\nTax: P22,500 + 20% x (P500,000 - P400,000) = P42,500\n\nP125,000 wrongly taxes the trust at the corporate rate of 25%.",
+    "difficulty": "medium",
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Secs. 60 and 61"
+  },
+  {
+    "id": "tax-202",
+    "category": "problem",
+    "question": "Three siblings inherited several lots and, instead of partitioning them, pooled the inheritance under one management, used the rental income to acquire more properties, and leased these out for profit over several years. Their combined net income from this activity in 2026 was P6,000,000. How much income tax is due on this income for 2026?",
+    "options": [
+      "P1,207,500",
+      "P1,500,000",
+      "P1,200,000",
+      "P0; the siblings are merely co-owners of inherited property"
+    ],
+    "answer": 1,
+    "explanation": "When heirs keep an inheritance undivided and use the property and its income as a common fund in a series of profit-seeking transactions, they create an UNREGISTERED PARTNERSHIP, which is taxable as a corporation (Ona v. CIR; Evangelista v. Collector). A mere co-ownership that only shares rentals is not a taxable entity, and an isolated transaction (Obillos v. CIR) does not create a partnership.\n\nThe unregistered partnership's taxable income exceeds P5,000,000, so the 25% RCIT applies:\nP6,000,000 x 25% = P1,500,000\n\nP1,207,500 taxes each sibling separately at graduated rates, as if a mere co-ownership; P1,200,000 applies the 20% rate, which is unavailable since taxable income exceeds P5,000,000.",
+    "difficulty": "hard",
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Secs. 22(B) and 27(A); Ona v. CIR, G.R. No. L-19342 (1972); Evangelista v. Collector, G.R. No. L-9996 (1957)"
+  },
+  {
+    "id": "tax-203",
+    "category": "problem",
+    "question": "Two domestic corporations formed an unincorporated joint venture to develop and sell a residential subdivision (not a construction project for a client, and not an energy operation). The JV earned taxable income of P4,000,000 in 2026; its total assets exceed P100,000,000. The JV distributed its entire after-tax income equally to the two co-venturers. How much is the total income tax due on the JV's 2026 income, including any tax on the distributions to the co-venturers?",
+    "options": [
+      "P1,000,000",
+      "P1,300,000",
+      "P800,000",
+      "P0"
+    ],
+    "answer": 0,
+    "explanation": "Only joint ventures or consortia formed for undertaking CONSTRUCTION PROJECTS, or engaging in petroleum, coal, geothermal and other energy operations under a service contract with the Government, are excluded from the term 'corporation' (Sec. 22(B); RR 10-2012). A JV for real estate development is a taxable corporation.\n\nJV income tax: P4,000,000 x 25% = P1,000,000 (assets exceed P100,000,000, so the 20% rate is unavailable)\n\nThe after-tax income distributed to the DOMESTIC corporate co-venturers is treated like an inter-corporate dividend, which is not subject to income tax (Sec. 27(D)(4)).\n\nTotal = P1,000,000\n\nP1,300,000 wrongly applies a 10% final tax to the distributions.",
+    "difficulty": "medium",
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Secs. 22(B), 27(A) and 27(D)(4); RR 10-2012"
+  },
+  {
+    "id": "tax-204",
+    "category": "problem",
+    "question": "Atty. Luna is a partner in a general professional partnership of lawyers. Her distributive share in the GPP's 2026 net income (after the GPP's itemized deductions) was P1,200,000, from which the GPP withheld creditable withholding tax of P180,000. She has no other income. How much is her income tax still payable for 2026?",
+    "options": [
+      "P202,500",
+      "P82,500",
+      "P0; her share was subjected to final tax",
+      "P22,500"
+    ],
+    "answer": 3,
+    "explanation": "A GPP partner's distributive share is taxed at the graduated rates in the partner's individual return (Sec. 26). The tax withheld by the GPP on the share is CREDITABLE (not final), so it is deducted from the tax due.\n\nDistributive share P1,200,000\nTax due: P102,500 + 25% x (P1,200,000 - P800,000) = P202,500\nLess: creditable withholding tax (P180,000)\nTax still payable P22,500\n\nP202,500 ignores the tax credit; the share is not subject to final tax, unlike a partner's share in a taxable business partnership.",
+    "difficulty": "medium",
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Sec. 26; RR 2-98 as amended"
+  },
+  {
+    "id": "tax-205",
+    "category": "theory",
+    "question": "In which of the following situations is an UNREGISTERED PARTNERSHIP, taxable as a corporation, created?",
+    "options": [
+      "Co-owners of an inherited apartment building merely collect and divide its rentals",
+      "Heirs keep their inheritance undivided under one management and use its income to buy and lease additional properties for profit over several years",
+      "Two friends jointly buy two lots and, after several years, sell them in a single isolated transaction",
+      "Three lawyers form a partnership solely to practice their profession"
+    ],
+    "answer": 1,
+    "explanation": "An unregistered partnership exists when two or more persons contribute money, property or industry to a common fund and engage in a series of transactions with the intention of dividing profits (Evangelista v. Collector; Ona v. CIR). A co-ownership that merely shares the income of inherited property is not a taxable entity, and an isolated purchase and sale does not by itself establish a partnership (Obillos v. CIR; Pascual and Dragon v. CIR). A partnership formed solely to practice a common profession is a GPP, which is not subject to income tax as an entity.",
+    "difficulty": "medium",
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Sec. 22(B); Obillos v. CIR, G.R. No. L-68118 (1985); Ona v. CIR, G.R. No. L-19342 (1972)"
+  },
+  {
+    "id": "tax-206",
+    "category": "theory",
+    "question": "Which of the following is a general professional partnership (GPP) for income tax purposes?",
+    "options": [
+      "A partnership of doctors that operates a hospital with a pharmacy selling medicines to the public",
+      "A partnership of engineers that designs buildings and also sells construction materials",
+      "A partnership of three CPAs formed solely to render audit, tax and advisory services",
+      "A partnership of CPAs that also operates a bookstore selling review materials for profit"
+    ],
+    "answer": 2,
+    "explanation": "Under Sec. 22(B), a GPP is a partnership formed by persons for the SOLE PURPOSE of exercising their common profession, no part of the income of which is derived from engaging in any trade or business. Once a partnership derives income from a trade or business (selling medicines, construction materials or books), it is a business partnership taxable as a corporation.",
+    "difficulty": "easy",
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Sec. 22(B) and Sec. 26"
+  },
+  {
+    "id": "tax-207",
+    "category": "theory",
+    "question": "Who is responsible for filing the income tax return of an estate under judicial administration?",
+    "options": [
+      "Each heir separately, in proportion to his share in the estate",
+      "The surviving spouse only",
+      "The clerk of the probate court",
+      "The executor or administrator, as fiduciary of the estate"
+    ],
+    "answer": 3,
+    "explanation": "Under Sec. 65, the fiduciary (guardian, trustee, executor, administrator, receiver or other person acting in a fiduciary capacity) is responsible for making and filing the income tax return of the estate or trust for which he acts, and is subject to all the provisions of the Code that apply to individuals. The estate is taxed like an individual at the graduated rates.",
+    "difficulty": "easy",
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Secs. 60 and 65"
+  },
+  {
+    "id": "tax-208",
+    "category": "theory",
+    "question": "Which of the following trusts is EXEMPT from income tax under Sec. 60(B) of the NIRC?",
+    "options": [
+      "A trust forming part of a pension, stock bonus or profit-sharing plan of an employer for the exclusive benefit of some or all of its employees",
+      "A trust whose income is accumulated for unborn or unascertained beneficiaries",
+      "A trust administered by a bank for the benefit of the grantor's minor child",
+      "A trust whose income may be distributed to the grantor in the discretion of the trustee"
+    ],
+    "answer": 0,
+    "explanation": "Sec. 60(B) exempts an employees' trust which forms part of a pension, stock bonus or profit-sharing plan of an employer for the benefit of some or all of its employees, if contributions are made to the trust for the purpose of distributing the corpus and income to employees under the plan, and no part of the corpus or income may be used for purposes other than the exclusive benefit of the employees. Other trusts are taxable entities (or, in the case of grantor trusts under Secs. 63-64, their income is taxed to the grantor).",
+    "difficulty": "easy",
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Sec. 60(B)"
+  },
+  {
+    "id": "tax-209",
+    "category": "theory",
+    "question": "Under Sec. 63 of the NIRC, the income of a trust is included in computing the taxable income of the GRANTOR where the trust income:",
+    "options": [
+      "Is distributed currently to the grantor's adult son as the named beneficiary",
+      "Is accumulated under an irrevocable trust for the grantor's grandchildren",
+      "May, in the grantor's discretion, be distributed to the grantor or applied to pay premiums on policies insuring the grantor's life (other than policies for charitable purposes)",
+      "Is managed by a bank acting as trustee for a fee"
+    ],
+    "answer": 2,
+    "explanation": "Sec. 63 taxes the grantor on trust income that, in the discretion of the grantor or of any person not having a substantial adverse interest, is or may be: (1) held or accumulated for future distribution to the grantor; (2) distributed to the grantor; or (3) applied to the payment of premiums upon policies of insurance on the life of the grantor (except policies payable to charitable beneficiaries). Sec. 63 also covers trusts where the grantor has the power to revest the corpus in himself. Income for other beneficiaries under an irrevocable trust is taxed to the trust or the beneficiary.",
+    "difficulty": "hard",
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Sec. 63"
+  },
+  {
+    "id": "tax-210",
+    "category": "theory",
+    "question": "When is a partner's share in the net income of a taxable business partnership deemed received by the partner for income tax purposes?",
+    "options": [
+      "Only when the share is actually distributed in cash to the partner",
+      "In the same taxable year the partnership's taxable income is declared, whether or not it is actually distributed",
+      "Only upon the dissolution and liquidation of the partnership",
+      "Never, because the partnership has already paid corporate income tax on it"
+    ],
+    "answer": 1,
+    "explanation": "Under Sec. 73(D), the taxable income declared by a partnership subject to tax under Sec. 27(A), after deducting the corporate income tax, shall be deemed to have been actually or constructively received by the partners in the same taxable year and shall be taxed to them in their individual capacity, WHETHER ACTUALLY DISTRIBUTED OR NOT. For individual partners, the share is subject to the 10% final tax under Sec. 24(B)(2).",
+    "difficulty": "medium",
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Secs. 24(B)(2) and 73(D)"
+  },
+  {
+    "id": "tax-211",
+    "category": "problem",
+    "question": "Galing Corp. leases a residential condominium unit for P130,000 a month and lets its managerial employee live there rent-free. The unit is not located inside or adjacent to the business premises. How much is the monthly fringe benefit tax?",
+    "options": [
+      "P35,000",
+      "P70,000",
+      "P22,750",
+      "P45,500"
+    ],
+    "answer": 0,
+    "explanation": "Under RR 3-98, where the employer LEASES a residential property for the use of its managerial or supervisory employee, the value of the fringe benefit is 50% of the monthly rental. The FBT is 35% of the grossed-up monetary value (monetary value divided by 65%).\n\nMonetary value = P130,000 x 50% = P65,000\nGrossed-up value = P65,000 / 65% = P100,000\nFBT = P100,000 x 35% = P35,000\n\nP70,000 uses the full rental; P22,750 omits the gross-up; P45,500 applies 35% to the full rental without gross-up.",
+    "difficulty": "medium",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "NIRC Sec. 33(A) as amended by RA 10963; RR 3-98, Sec. 2.33(B)(1)"
+  },
+  {
+    "id": "tax-212",
+    "category": "problem",
+    "question": "A domestic corporation granted a fringe benefit with a monetary value of P150,000 to its managerial employee who is a nonresident alien NOT engaged in trade or business in the Philippines. How much is the fringe benefit tax?",
+    "options": [
+      "P37,500",
+      "P52,500",
+      "P80,769.23",
+      "P50,000"
+    ],
+    "answer": 3,
+    "explanation": "Under Sec. 33(A) and Sec. 25(B), a fringe benefit granted to a nonresident alien NOT engaged in trade or business is subject to FBT at 25%, computed on the grossed-up monetary value obtained by dividing the actual monetary value by 75% (100% - 25%).\n\nGrossed-up value = P150,000 / 75% = P200,000\nFBT = P200,000 x 25% = P50,000\n\nThe 35% rate with a 65% gross-up (P80,769.23) applies to citizens, resident aliens and nonresident aliens engaged in trade or business.",
+    "difficulty": "medium",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "NIRC Secs. 25(B) and 33(A); RR 3-98"
+  },
+  {
+    "id": "tax-213",
+    "category": "problem",
+    "question": "Joy, a resident citizen employee with a single employer, has taxable compensation income of P1,000,000 for 2026. Her employer withheld a total of P130,000 from January to November 2026. In the year-end adjustment, how much should the employer withhold from her December 2026 compensation?",
+    "options": [
+      "P152,500",
+      "P22,500",
+      "P12,708.33",
+      "P0"
+    ],
+    "answer": 1,
+    "explanation": "Under the cumulative (annualized) withholding system, the employer computes the annual tax due on the employee's total taxable compensation at the graduated rates, and withholds in December (year-end adjustment) the difference between the annual tax due and the taxes already withheld from January to November.\n\nAnnual tax due: P102,500 + 25% x (P1,000,000 - P800,000) = P152,500\nLess: taxes withheld January-November (P130,000)\nDecember withholding P22,500\n\nAny over-withholding would instead be refunded to the employee not later than January 25 of the following year.",
+    "difficulty": "easy",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "NIRC Secs. 24(A)(2)(a) and 79; RR 2-98 as amended by RR 11-2018, Sec. 2.79(B)(5)"
+  },
+  {
+    "id": "tax-214",
+    "category": "problem",
+    "question": "In 2026, a domestic corporation made these payments: (1) P400,000 consulting fee to a nonresident alien not engaged in trade or business, for services he rendered while in Manila for two weeks; (2) P600,000 to a nonresident foreign corporation for technical services performed entirely in Singapore; and (3) P200,000 interest on a foreign loan from a nonresident foreign bank. No tax treaty applies. How much Philippine final income tax must be withheld in total?",
+    "options": [
+      "P290,000",
+      "P150,000",
+      "P140,000",
+      "P120,000"
+    ],
+    "answer": 2,
+    "explanation": "Withholding applies only to Philippine-source income of nonresidents:\n(1) Compensation for services performed in the Philippines is Philippine-sourced (Sec. 42(A)(3)). An NRA not engaged in trade or business is taxed at 25% of gross: P400,000 x 25% = P100,000\n(2) Services performed entirely abroad are income from sources WITHOUT the Philippines; a nonresident foreign corporation is not subject to Philippine income tax on it: P0\n(3) Interest on foreign loans of a nonresident foreign corporation (Philippine-sourced because the debtor is a resident) is subject to 20% final tax (Sec. 28(B)(5)(a)): P200,000 x 20% = P40,000\n\nTotal final tax withheld = P140,000",
+    "difficulty": "hard",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "NIRC Secs. 25(B), 28(B)(5)(a), 42 and 57(A)"
+  },
+  {
+    "id": "tax-215",
+    "category": "problem",
+    "question": "In 2026, a domestic publishing corporation paid the following to Prof. Cruz, a resident citizen: royalties on his textbook, P300,000; royalties for the use of a patent he owns (he is not engaged in business), P200,000; and cash dividends on his shares in the corporation, P100,000. How much final withholding tax should the corporation withhold?",
+    "options": [
+      "P120,000",
+      "P60,000",
+      "P90,000",
+      "P80,000"
+    ],
+    "answer": 3,
+    "explanation": "Final taxes on passive income of resident citizens (Sec. 24(B)):\n- Royalties on books, other literary works and musical compositions: 10%\n- Other (passive) royalties: 20%\n- Cash dividends from a domestic corporation: 10%\n\nBook royalties P300,000 x 10% = P30,000\nPatent royalties P200,000 x 20% = P40,000\nDividends P100,000 x 10% = P10,000\nTotal final withholding tax P80,000",
+    "difficulty": "medium",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "NIRC Sec. 24(B)(1) and (B)(2) as amended by RA 10963 and RA 12214; Sec. 57(A)"
+  },
+  {
+    "id": "tax-216",
+    "category": "problem",
+    "question": "In 2026, Ruta Corp. purchased a car for P1,950,000 and registered it in the name of its supervisory employee, who uses it for both business and personal purposes. How much fringe benefit tax is due on this benefit?",
+    "options": [
+      "P1,050,000",
+      "P682,500",
+      "P210,000",
+      "P105,000"
+    ],
+    "answer": 0,
+    "explanation": "Under RR 3-98, where the employer purchases a motor vehicle IN THE NAME OF THE EMPLOYEE, the value of the fringe benefit is the entire ACQUISITION COST of the vehicle (no amortization). The FBT is 35% of the grossed-up value.\n\nMonetary value = P1,950,000\nGrossed-up value = P1,950,000 / 65% = P3,000,000\nFBT = P3,000,000 x 35% = P1,050,000\n\nThe 5-year amortization (P210,000) applies where the employer purchases on installment in the employee's name; the 50% factor applies to a fleet of vehicles owned and maintained by the employer for the use of the business and the employees.",
+    "difficulty": "hard",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "NIRC Sec. 33 as amended by RA 10963; RR 3-98, Sec. 2.33(B)(2)"
+  },
+  {
+    "id": "tax-217",
+    "category": "theory",
+    "question": "Which of the following income payments is subject to FINAL withholding tax?",
+    "options": [
+      "Professional fees paid to a lawyer",
+      "Rentals paid to a corporate lessor for office space",
+      "Interest on a peso savings deposit of a resident individual in a Philippine bank",
+      "Payments to a general contractor for building repairs"
+    ],
+    "answer": 2,
+    "explanation": "Interest on bank deposits of citizens and resident aliens is subject to a 20% final tax withheld by the bank (Sec. 24(B)(1)); the income is no longer reported in the payee's income tax return. Professional fees, rentals and payments to contractors are subject to CREDITABLE (expanded) withholding tax, which the payee deducts from its income tax due in its return.",
+    "difficulty": "easy",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "NIRC Secs. 24(B)(1) and 57; RR 2-98 as amended by RR 11-2018"
+  },
+  {
+    "id": "tax-218",
+    "category": "theory",
+    "question": "Which employee qualifies for SUBSTITUTED FILING, so that the employer's BIR Form 2316 serves in lieu of the employee's annual income tax return?",
+    "options": [
+      "An employee who worked for two successive employers during the same year",
+      "An employee who received purely compensation income from only one employer in the Philippines for the year, with the tax correctly withheld",
+      "An employee who also earned rental income from a house he leases out",
+      "An employee whose employer under-withheld the tax due for the year"
+    ],
+    "answer": 1,
+    "explanation": "Under Sec. 51-A and RR 2-98 as amended, substituted filing applies to individuals receiving PURELY compensation income, regardless of amount, from only ONE employer in the Philippines for the calendar year, the income tax of whom has been withheld CORRECTLY by the employer (tax due equals tax withheld). The employer's annual information return (BIR Form 1604-C) and the Certificate of Compensation Payment/Tax Withheld (BIR Form 2316) take the place of the employee's return. Employees with multiple employers in the year, those with non-compensation income, and those with incorrect withholding must file their own returns.",
+    "difficulty": "medium",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "NIRC Sec. 51-A; RR 2-98 as amended by RR 11-2018"
+  },
+  {
+    "id": "tax-219",
+    "category": "theory",
+    "question": "Which of the following is subject to the fringe benefit tax (FBT)?",
+    "options": [
+      "Housing furnished to a supervisory employee in a condominium leased by the employer, located away from the business premises",
+      "Housing furnished to a managerial employee inside the employer's factory compound for the employer's convenience",
+      "A rice subsidy to a supervisory employee within the de minimis ceiling",
+      "A car given to a rank-and-file employee for personal use"
+    ],
+    "answer": 0,
+    "explanation": "FBT under Sec. 33 applies to fringe benefits granted to MANAGERIAL or SUPERVISORY employees, unless the benefit is: required by the nature of, or necessary to, the employer's business, or for the convenience or advantage of the employer (e.g., housing inside or adjacent to the business premises); a de minimis benefit; a contribution to retirement, insurance or hospitalization plans; or otherwise exempt. Fringe benefits to RANK-AND-FILE employees are not subject to FBT; they are treated as compensation income subject to the regular withholding tax on compensation.",
+    "difficulty": "hard",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "NIRC Sec. 33(A) and (C); RR 3-98; RR 29-2025"
+  },
+  {
+    "id": "tax-220",
+    "category": "theory",
+    "question": "Which BIR form does an employer issue to an employee showing the employee's compensation and the income tax withheld for the year?",
+    "options": [
+      "BIR Form 2307",
+      "BIR Form 1700",
+      "BIR Form 2306",
+      "BIR Form 2316"
+    ],
+    "answer": 3,
+    "explanation": "BIR Form 2316 (Certificate of Compensation Payment/Tax Withheld) is issued by the employer to each employee on or before January 31 of the following year (or upon separation). For employees qualified for substituted filing, it serves in lieu of the annual income tax return. BIR Form 2307 is the certificate of creditable tax withheld at source (for EWT), BIR Form 2306 is the certificate of final tax withheld at source, and BIR Form 1700 is the annual income tax return for purely compensation earners.",
+    "difficulty": "easy",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "NIRC Secs. 51-A and 83; RR 2-98 as amended"
+  },
+  {
+    "id": "tax-221",
+    "category": "theory",
+    "question": "Which statement on the obligations of a withholding agent is CORRECT?",
+    "options": [
+      "The withholding agent is liable only if the payee fails to pay the tax himself",
+      "Taxes withheld are held in trust for the government; a withholding agent who fails to withhold or remit is personally liable for the tax and may also be held criminally liable",
+      "Withheld taxes become the agent's own funds until remitted, so the agent may use them in its operations",
+      "A withholding agent who fails to remit may always settle by compromise, since the tax is the payee's liability"
+    ],
+    "answer": 1,
+    "explanation": "Under Sec. 58(D) and Sec. 251, taxes deducted and withheld are held in a special fund in trust for the Government until paid. Any withholding agent who fails to withhold or remit is personally liable for the tax not withheld or remitted, plus penalties, and may be criminally liable under Secs. 255 and 272 (e.g., failure to remit). Withholding tax cases generally cannot be compromised (RR 30-2002), unless the applicant invokes provisions of law that cast doubt on the obligation to withhold.",
+    "difficulty": "medium",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "NIRC Secs. 58(D), 251 and 255; RR 30-2002"
+  },
+  {
+    "id": "tax-222",
+    "category": "theory",
+    "question": "Under the tax-sparing rule of Sec. 28(B)(5)(b) as amended by CREATE, cash dividends paid by a domestic corporation to a nonresident foreign corporation are subject to the reduced 15% final tax (instead of 25%) if:",
+    "options": [
+      "The foreign corporation owns at least 20% of the domestic corporation for at least two years",
+      "The dividends are reinvested in the Philippines within the next taxable year",
+      "The foreign corporation's country of domicile does not tax such dividends, or allows a credit for taxes deemed paid in the Philippines equivalent to at least 10%",
+      "The foreign corporation registers with the SEC as a resident foreign corporation"
+    ],
+    "answer": 2,
+    "explanation": "Under the tax-sparing rule, dividends received by a NONRESIDENT foreign corporation from a domestic corporation are subject to 15% final tax, provided the country in which the NRFC is domiciled shall allow a credit against the tax due from the NRFC for taxes deemed to have been paid in the Philippines equivalent to 10% (the difference between the 25% regular rate and the 15% rate), or does not impose any income tax on such dividends. Otherwise, the 25% rate (or a lower treaty rate) applies. The 20% ownership/reinvestment conditions relate to the exemption of foreign-sourced dividends received by domestic corporations.",
+    "difficulty": "medium",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "NIRC Sec. 28(B)(5)(b) as amended by RA 11534; RMO 46-2020"
+  },
+  {
+    "id": "tax-223",
+    "category": "problem",
+    "question": "Lito, a single resident citizen with no family home, died in 2026 leaving a gross estate of P12,000,000. His estate paid the following: duly substantiated claims against the estate, P800,000; funeral expenses, P300,000; and medical expenses during his last illness, P500,000. How much is the estate tax due?",
+    "options": [
+      "P324,000",
+      "P342,000",
+      "P672,000",
+      "P372,000"
+    ],
+    "answer": 3,
+    "explanation": "Under the TRAIN Law (RA 10963), funeral expenses, judicial expenses and medical expenses are NO LONGER deductible from the gross estate. The allowable deductions here are the claims against the estate and the P5,000,000 standard deduction.\n\nGross estate P12,000,000\nLess: claims against the estate (P800,000)\nLess: standard deduction (P5,000,000)\nNet taxable estate P6,200,000\n\nEstate tax = P6,200,000 x 6% = P372,000\n\nP324,000 and P342,000 wrongly deduct funeral and/or medical expenses under the pre-TRAIN rules.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Secs. 84 and 86(A) as amended by RA 10963; RR 12-2018"
+  },
+  {
+    "id": "tax-224",
+    "category": "problem",
+    "question": "Mr. Wong, a nonresident alien, died in 2026. His gross estate situated in the Philippines is P8,000,000, while his entire gross estate (wherever situated) is P20,000,000. Claims against his entire estate total P2,000,000. The executor duly declared the foreign assets in the estate tax return. How much is the Philippine estate tax due?",
+    "options": [
+      "P402,000",
+      "P330,000",
+      "P132,000",
+      "P450,000"
+    ],
+    "answer": 0,
+    "explanation": "For a nonresident alien decedent, only property situated in the Philippines is included in the gross estate. Ordinary deductions (claims, losses, indebtedness, taxes) are allowed only in the PROPORTION that the Philippine gross estate bears to the entire gross estate, provided the executor discloses the value of the entire gross estate in the return. The standard deduction is only P500,000, and no family home deduction is allowed (Sec. 86(B)).\n\nProportionate claims = P2,000,000 x (P8,000,000 / P20,000,000) = P800,000\n\nPhilippine gross estate P8,000,000\nLess: proportionate claims (P800,000)\nLess: standard deduction for NRA (P500,000)\nNet taxable estate P6,700,000\n\nEstate tax = P6,700,000 x 6% = P402,000",
+    "difficulty": "hard",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Secs. 85 and 86(B) as amended by RA 10963"
+  },
+  {
+    "id": "tax-225",
+    "category": "problem",
+    "question": "Nena, an unmarried resident citizen who was the head of a family with qualified dependents, died in 2026. Her gross estate of P30,000,000 includes her exclusive family home, valued at P12,000,000, which was duly certified by the barangay captain as the family home. Claims against the estate amount to P2,000,000. How much is the estate tax due?",
+    "options": [
+      "P660,000",
+      "P1,020,000",
+      "P780,000",
+      "P1,380,000"
+    ],
+    "answer": 2,
+    "explanation": "The family home deduction is the fair market value of the decedent's interest in the family home, but NOT EXCEEDING P10,000,000 (Sec. 86(A)(4) as amended by TRAIN). Since the home is Nena's exclusive property, her full interest is P12,000,000, capped at P10,000,000.\n\nGross estate P30,000,000\nLess: claims against the estate (P2,000,000)\nLess: family home (capped) (P10,000,000)\nLess: standard deduction (P5,000,000)\nNet taxable estate P13,000,000\n\nEstate tax = P13,000,000 x 6% = P780,000\n\nP660,000 ignores the cap; P1,020,000 wrongly halves an exclusive family home.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 86(A)(4) and (5) as amended by RA 10963; RR 12-2018"
+  },
+  {
+    "id": "tax-226",
+    "category": "problem",
+    "question": "Ramon, a resident citizen, died in 2026 owning property (other than insurance) worth P10,000,000. He also left the following life insurance policies on his own life: P3,000,000 payable to his estate; P2,000,000 payable to his son, who was designated as an IRREVOCABLE beneficiary; and P1,000,000 payable to his wife, who was designated as a REVOCABLE beneficiary. How much is his gross estate?",
+    "options": [
+      "P16,000,000",
+      "P14,000,000",
+      "P13,000,000",
+      "P12,000,000"
+    ],
+    "answer": 1,
+    "explanation": "Under Sec. 85(E), proceeds of life insurance taken out by the decedent on his own life are included in the gross estate if: (1) payable to his estate, executor or administrator, regardless of whether the designation is revocable; or (2) payable to a beneficiary designated REVOCABLY. Proceeds payable to an IRREVOCABLY designated beneficiary are excluded.\n\nProperty other than insurance P10,000,000\nInsurance payable to the estate P3,000,000\nInsurance payable to wife (revocable) P1,000,000\nGross estate P14,000,000\n\nThe P2,000,000 payable to the son as irrevocable beneficiary is excluded.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 85(E)"
+  },
+  {
+    "id": "tax-227",
+    "category": "problem",
+    "question": "Two years before he died in 2026, Mang Pilo sold his house to his son for P2,000,000, when its fair market value was P4,000,000. Under their arrangement, Mang Pilo kept living in the house and collected the rentals of its upper floor until his death. The house was worth P5,000,000 at his death. How much should be included in his gross estate on account of this transfer?",
+    "options": [
+      "P3,000,000",
+      "P5,000,000",
+      "P2,000,000",
+      "P0, because the house was sold, not donated"
+    ],
+    "answer": 0,
+    "explanation": "A transfer under which the decedent retained for his life the possession or enjoyment of, or the right to the income from, the property is a transfer intended to take effect in possession or enjoyment at or after death, includible in the gross estate (Sec. 85(B)). Where such a transfer is made for less than adequate and full consideration in money or money's worth, only the EXCESS of the fair market value AT THE TIME OF DEATH over the consideration received is included (Sec. 85(G)).\n\nFMV at death P5,000,000\nLess: consideration received (P2,000,000)\nAmount included in gross estate P3,000,000\n\nP2,000,000 wrongly uses the value at the time of the transfer.",
+    "difficulty": "hard",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 85(B) and (G)"
+  },
+  {
+    "id": "tax-228",
+    "category": "problem",
+    "question": "Dr. Santos, a resident citizen, died in 2026. His entire gross estate (Philippines and Country X) is P30,000,000 and his entire net taxable estate is P20,000,000. His property in Country X has a gross value of P6,000,000 and a net taxable value of P5,000,000, on which an estate tax equivalent to P400,000 was paid to Country X. How much is the Philippine estate tax still payable after the allowable foreign tax credit?",
+    "options": [
+      "P800,000",
+      "P1,200,000",
+      "P960,000",
+      "P900,000"
+    ],
+    "answer": 3,
+    "explanation": "Citizens and residents are taxed on their entire estate wherever situated, but may credit estate taxes paid to a foreign country, subject to limits (Sec. 86(E)). The credit for any one country cannot exceed the Philippine estate tax multiplied by the ratio of the NET estate in that country to the ENTIRE NET estate.\n\nPhilippine estate tax (P20,000,000 x 6%) P1,200,000\nLimit: P1,200,000 x (P5,000,000 / P20,000,000) = P300,000\nAllowable credit = lower of foreign tax paid (P400,000) or limit (P300,000) = P300,000\n\nEstate tax payable = P1,200,000 - P300,000 = P900,000\n\nP800,000 credits the full foreign tax; P960,000 wrongly computes the limit using GROSS estate values.",
+    "difficulty": "hard",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 86(E)"
+  },
+  {
+    "id": "tax-229",
+    "category": "problem",
+    "question": "Ana died in 2026 with a gross estate of P10,000,000, including a condominium unit she inherited from her mother 3 years and 6 months before her death. Estate tax was paid on her mother's estate. The unit was valued at P2,500,000 in her mother's estate and P2,000,000 at Ana's death; it is not mortgaged. Ana's estate has claims against the estate of P1,000,000 and no transfers for public use. How much is the vanishing deduction?",
+    "options": [
+      "P800,000",
+      "P720,000",
+      "P1,080,000",
+      "P900,000"
+    ],
+    "answer": 1,
+    "explanation": "Vanishing deduction (property previously taxed) under Sec. 86(A)(2):\n\nStep 1 - Initial value: LOWER of value in the prior estate (P2,500,000) and value at present death (P2,000,000) = P2,000,000\nStep 2 - Less proportionate share of deductions for losses, indebtedness, taxes and claims (ELIT) and transfers for public use:\n  P1,000,000 x (P2,000,000 / P10,000,000) = (P200,000)\nStep 3 - Net value = P1,800,000\nStep 4 - Rate for more than 3 but not more than 4 years = 40%\n\nVanishing deduction = P1,800,000 x 40% = P720,000\n\nP800,000 omits the ELIT reduction; P1,080,000 uses the 60% rate for 2-3 years.",
+    "difficulty": "hard",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 86(A)(2) as amended by RA 10963"
+  },
+  {
+    "id": "tax-230",
+    "category": "problem",
+    "question": "Berto, a single resident citizen with no family home, died on February 1, 2026 leaving a gross estate of P9,000,000, which includes a warehouse valued at P2,000,000. Four months after his death, during the settlement of the estate, a typhoon destroyed the warehouse, and the estate collected P1,200,000 from the insurer. The loss was not claimed as an income tax deduction. There are no other deductions except the standard deduction. How much is the estate tax due?",
+    "options": [
+      "P120,000",
+      "P240,000",
+      "P192,000",
+      "P168,000"
+    ],
+    "answer": 2,
+    "explanation": "Losses incurred during the settlement of the estate arising from fires, storms, shipwreck or other casualties, or from robbery, theft or embezzlement, are deductible when NOT COMPENSATED by insurance or otherwise, not claimed as an income tax deduction, and incurred not later than the last day for payment of the estate tax (Sec. 86(A)(1)).\n\nLoss = P2,000,000 - P1,200,000 insurance = P800,000\n\nGross estate P9,000,000\nLess: casualty loss (net of insurance) (P800,000)\nLess: standard deduction (P5,000,000)\nNet taxable estate P3,200,000\n\nEstate tax = P3,200,000 x 6% = P192,000",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 86(A)(1) as amended by RA 10963; RR 12-2018"
+  },
+  {
+    "id": "tax-231",
+    "category": "problem",
+    "question": "Jose, a resident citizen married in 1985 under the conjugal partnership of gains, died in 2026. His gross estate consists of exclusive property of P6,000,000 and conjugal property of P14,000,000 (including their conjugal family home worth P4,000,000). Conjugal obligations (claims against the estate) amount to P2,000,000. How much is the estate tax due?",
+    "options": [
+      "P180,000",
+      "P240,000",
+      "P660,000",
+      "P300,000"
+    ],
+    "answer": 3,
+    "explanation": "Gross estate (P6,000,000 + P14,000,000) P20,000,000\nLess: ordinary deduction - conjugal claims (P2,000,000)\nLess: special deductions:\n  Family home (1/2 of conjugal P4,000,000) (P2,000,000)\n  Standard deduction (P5,000,000)\nLess: share of surviving spouse:\n  (Conjugal property P14,000,000 - conjugal obligations P2,000,000) x 1/2 (P6,000,000)\nNet taxable estate P5,000,000\n\nEstate tax = P5,000,000 x 6% = P300,000\n\nThe surviving spouse's share is one-half of the NET conjugal property (after conjugal obligations), and only the decedent's half of a conjugal family home is deductible.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Secs. 85 and 86(A)(4), (5) and (C) as amended by RA 10963"
+  },
+  {
+    "id": "tax-232",
+    "category": "problem",
+    "question": "Carmen, a single resident citizen with no family home, died in 2026 leaving a gross estate of P7,000,000 and duly substantiated claims against the estate of P500,000. How much is the estate tax due?",
+    "options": [
+      "P90,000",
+      "P390,000",
+      "P120,000",
+      "P420,000"
+    ],
+    "answer": 0,
+    "explanation": "Gross estate P7,000,000\nLess: claims against the estate (P500,000)\nLess: standard deduction (P5,000,000)\nNet taxable estate P1,500,000\n\nEstate tax = P1,500,000 x 6% = P90,000\n\nThe P5,000,000 standard deduction is allowed to the estate of a citizen or resident without need of substantiation (Sec. 86(A)(5)).",
+    "difficulty": "easy",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Secs. 84 and 86(A) as amended by RA 10963"
+  },
+  {
+    "id": "tax-233",
+    "category": "problem",
+    "question": "Elmer, a single resident citizen employee with no family home, died in 2026 leaving property worth P8,000,000. As a consequence of his death, his heirs also received P1,000,000 from his private employer under RA 4917. There are no other deductions except the standard deduction. How much is the estate tax due?",
+    "options": [
+      "P240,000",
+      "P120,000",
+      "P180,000",
+      "P480,000"
+    ],
+    "answer": 2,
+    "explanation": "Under Sec. 86(A)(6), the amount received by the heirs from the decedent's employer as a consequence of the death of the decedent-employee in accordance with RA 4917 is deductible, PROVIDED that such amount is included in the gross estate.\n\nProperty P8,000,000\nAdd: death benefit under RA 4917 P1,000,000\nGross estate P9,000,000\nLess: amount received under RA 4917 (P1,000,000)\nLess: standard deduction (P5,000,000)\nNet taxable estate P3,000,000\n\nEstate tax = P3,000,000 x 6% = P180,000\n\nP240,000 includes the benefit without deducting it.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 86(A)(6) as amended by RA 10963; RA 4917"
+  },
+  {
+    "id": "tax-234",
+    "category": "theory",
+    "question": "Which of the following is NOT included in the gross estate of a Filipino citizen who resided in the Philippines?",
+    "options": [
+      "A house and lot he owned in California",
+      "Proceeds of life insurance on his life payable to his son, who was designated as irrevocable beneficiary",
+      "Shares of stock in a domestic corporation",
+      "Proceeds of life insurance on his life payable to his estate"
+    ],
+    "answer": 1,
+    "explanation": "The gross estate of a citizen or resident includes all property, real or personal, tangible or intangible, WHEREVER SITUATED (Sec. 85), so the California house and the domestic shares are included. Life insurance proceeds payable to the estate are included, but proceeds payable to a beneficiary designated IRREVOCABLY are excluded (Sec. 85(E)).",
+    "difficulty": "easy",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 85 and 85(E)"
+  },
+  {
+    "id": "tax-235",
+    "category": "theory",
+    "question": "For estate tax purposes, which of the following intangible properties of a nonresident alien decedent is NOT deemed located in the Philippines under Sec. 104?",
+    "options": [
+      "Shares of a foreign corporation that derives 60% of its business from the Philippines and has not acquired a business situs here",
+      "Shares of stock issued by a domestic corporation",
+      "A franchise that must be exercised in the Philippines",
+      "Shares of a foreign corporation at least 85% of whose business is located in the Philippines"
+    ],
+    "answer": 0,
+    "explanation": "Sec. 104 deems the following intangibles as located in the Philippines: (1) franchises which must be exercised in the Philippines; (2) shares, obligations or bonds issued by a domestic corporation; (3) shares, obligations or bonds issued by a foreign corporation 85% of the business of which is located in the Philippines; (4) shares, obligations or bonds issued by a foreign corporation if they have acquired a business situs in the Philippines; and (5) shares or rights in any partnership, business or industry established in the Philippines. A foreign corporation with only 60% of its business here, and no business situs, does not qualify.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 104"
+  },
+  {
+    "id": "tax-236",
+    "category": "theory",
+    "question": "Under the reciprocity rule of Sec. 104, no Philippine estate tax is collected on the intangible personal property of a nonresident alien decedent if:",
+    "options": [
+      "The decedent was a citizen of a country with which the Philippines has a tax treaty, regardless of its laws",
+      "The intangibles consist of shares of a domestic corporation listed on the Philippine Stock Exchange",
+      "The decedent stayed in the Philippines for less than 180 days in the year of death",
+      "The foreign country of which he was a resident at death did not impose transfer tax on intangibles of Filipino citizens not residing there, or allowed a similar exemption"
+    ],
+    "answer": 3,
+    "explanation": "Sec. 104 provides that no estate or donor's tax shall be collected on intangible personal property (a) if the decedent at the time of death was a RESIDENT of a foreign country which at that time did not impose a transfer tax of any character on intangible personal property of citizens of the Philippines not residing in that country, or (b) if the laws of the foreign country of which the decedent was a resident allow a similar exemption from transfer or death taxes on intangible personal property owned by Filipino citizens not residing there. The rule does not depend on a tax treaty, on listing, or on days of stay.",
+    "difficulty": "hard",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 104"
+  },
+  {
+    "id": "tax-237",
+    "category": "theory",
+    "question": "Under the TRAIN Law, which of the following is NO LONGER deductible from the gross estate of a resident decedent?",
+    "options": [
+      "Claims against the estate",
+      "Funeral expenses",
+      "Unpaid mortgage on property included in the gross estate",
+      "Transfers for public use to the government"
+    ],
+    "answer": 1,
+    "explanation": "RA 10963 (TRAIN) removed funeral expenses, judicial expenses and medical expenses as deductions from the gross estate, replacing them with a higher standard deduction of P5,000,000. Claims against the estate, unpaid mortgages, losses, taxes, transfers for public use, property previously taxed, the family home, amounts received under RA 4917, and the share of the surviving spouse remain deductible.",
+    "difficulty": "easy",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 86(A) as amended by RA 10963"
+  },
+  {
+    "id": "tax-238",
+    "category": "theory",
+    "question": "Under RR 12-2018, which requirement applies to a claim against the estate arising from a loan to the decedent?",
+    "options": [
+      "The creditor must be a relative of the decedent within the fourth degree",
+      "The loan must have been contracted at least 5 years before the death of the decedent",
+      "The debt instrument must have been notarized when the loan was incurred (except loans from financial institutions where notarization is not customary), and if the loan was contracted within 3 years before death, a statement showing the disposition of the proceeds must be submitted",
+      "The claim is deductible only if the creditor files a collection case against the estate"
+    ],
+    "answer": 2,
+    "explanation": "Under Sec. 86(A)(1)(c) and RR 12-2018, claims against the estate must be personal obligations of the decedent existing at the time of death, contracted in good faith and for adequate consideration. The debt instrument must have been duly notarized at the time the indebtedness was incurred, except for loans granted by financial institutions where notarization is not part of their business practice. If the loan was contracted within three years before death, the executor or administrator must submit a statement showing the disposition of the proceeds of the loan.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 86(A)(1) as amended by RA 10963; RR 12-2018"
+  },
+  {
+    "id": "tax-239",
+    "category": "theory",
+    "question": "Which of the following deductions is NOT allowed to the estate of a nonresident alien decedent?",
+    "options": [
+      "Standard deduction of P500,000",
+      "Proportionate share of claims against the estate, if the entire gross estate is disclosed",
+      "Transfers for public use to the Philippine government",
+      "Family home deduction"
+    ],
+    "answer": 3,
+    "explanation": "Under Sec. 86(B), the estate of a nonresident alien may deduct: (1) the proportion of ELIT (claims, losses, indebtedness, taxes) that the Philippine gross estate bears to the entire gross estate, provided the executor discloses the entire gross estate; (2) the share of the surviving spouse; (3) transfers for public use; (4) property previously taxed (Philippine property); and (5) a standard deduction of P500,000. The family home deduction and the P5,000,000 standard deduction are available only to citizens and residents.",
+    "difficulty": "easy",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 86(B) as amended by RA 10963"
+  },
+  {
+    "id": "tax-240",
+    "category": "theory",
+    "question": "If payment of the estate tax on the due date would impose undue hardship on an estate that is being settled EXTRAJUDICIALLY, the CIR may extend the time of payment for a period not exceeding:",
+    "options": [
+      "Two years",
+      "Five years",
+      "Thirty days",
+      "One year"
+    ],
+    "answer": 0,
+    "explanation": "Under Sec. 91(B), where the CIR finds that payment on the due date would impose undue hardship upon the estate or any of the heirs, he may extend the time for payment for a period not to exceed FIVE years if the estate is settled through the courts, or TWO years if settled extrajudicially. Separately, the CIR may grant, in meritorious cases, an extension not exceeding 30 days for FILING the return (Sec. 90(C)). Sec. 91(C) also allows payment by installment within two years from the statutory date of payment, without civil penalty and interest, where available cash is insufficient.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Secs. 90(C) and 91(B)-(C) as amended by RA 10963"
+  },
+  {
+    "id": "tax-241",
+    "category": "theory",
+    "question": "Which of the following transmissions is EXEMPT from estate tax under Sec. 87 of the NIRC?",
+    "options": [
+      "The transmission of property to the decedent's children under his will",
+      "Property passing under a general power of appointment exercised by the decedent by will",
+      "The merger of the usufruct in the owner of the naked title",
+      "A transfer made by the decedent in contemplation of death"
+    ],
+    "answer": 2,
+    "explanation": "Sec. 87 exempts: (a) the merger of the usufruct in the owner of the naked title; (b) the transmission or delivery of the inheritance or legacy by the fiduciary heir or legatee to the fideicommissary; (c) the transmission from the first heir, legatee or donee in favor of another beneficiary in accordance with the decedent's desire; and (d) bequests, devises, legacies or transfers to social welfare, cultural and charitable institutions, no part of the net income of which inures to any individual, provided not more than 30% is used for administration. Property passing under a general power of appointment and transfers in contemplation of death are INCLUDED in the gross estate (Sec. 85).",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Secs. 85 and 87"
+  },
+  {
+    "id": "tax-242",
+    "category": "theory",
+    "question": "Spouses married in 2010 without a marriage settlement (absolute community of property). The husband died in 2026. Which of the following is the husband's EXCLUSIVE property for estate tax purposes?",
+    "options": [
+      "A car he bought before the marriage",
+      "A lot he inherited from his father during the marriage, the will being silent on whether it forms part of the community",
+      "Jewelry he acquired before the marriage for his personal use",
+      "Savings from his salary earned during the marriage"
+    ],
+    "answer": 1,
+    "explanation": "Under the absolute community of property (Family Code, Arts. 91-92), all property owned by the spouses at the time of the marriage or acquired thereafter forms part of the community, EXCEPT: (1) property acquired during the marriage by gratuitous title (inheritance or donation) and its fruits and income, unless the donor or testator expressly provides that it shall form part of the community; (2) property for personal and exclusive use of either spouse, EXCEPT jewelry; and (3) property acquired before the marriage by a spouse who has legitimate descendants by a former marriage. Hence the inherited lot is exclusive, while the pre-marriage car, the jewelry, and salary savings are community property.",
+    "difficulty": "hard",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "Family Code, Arts. 91-92; NIRC Secs. 85 and 86(C)"
+  },
+  {
+    "id": "tax-243",
+    "category": "problem",
+    "question": "In 2026, spouses Ben and Lisa jointly donated P1,000,000 of their community (conjugal) cash to their son. Neither made any other gift during the year. How much donor's tax is due from EACH spouse?",
+    "options": [
+      "P15,000",
+      "P45,000",
+      "P30,000",
+      "P22,500"
+    ],
+    "answer": 0,
+    "explanation": "When spouses donate community or conjugal property, each spouse is treated as a separate donor of one-half of the property, and each is entitled to the P250,000 annual exemption.\n\nGift per spouse = P1,000,000 / 2 = P500,000\nDonor's tax per spouse = (P500,000 - P250,000) x 6% = P15,000\n\nP45,000 treats the gift as made by a single donor; P30,000 is the combined tax of both spouses; P22,500 splits the single-donor tax incorrectly.",
+    "difficulty": "easy",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 99(A) as amended by RA 10963; RR 12-2018"
+  },
+  {
+    "id": "tax-244",
+    "category": "problem",
+    "question": "In 2026, Lourdes made the following cash gifts: P200,000 to her niece in March, P300,000 to a friend in July, and P400,000 to her godson in November. How much donor's tax is due on the November gift?",
+    "options": [
+      "P9,000",
+      "P39,000",
+      "P54,000",
+      "P24,000"
+    ],
+    "answer": 3,
+    "explanation": "Donor's tax is computed on the basis of the TOTAL net gifts made during the calendar year in excess of P250,000; the tax on each later gift is the tax on cumulative net gifts less the donor's tax paid on prior gifts of the same year (Sec. 99(A)).\n\nMarch: P200,000 - within P250,000 exemption = P0\nJuly: (P500,000 - P250,000) x 6% = P15,000 - P0 = P15,000\nNovember: cumulative P900,000\n  Tax on cumulative: (P900,000 - P250,000) x 6% = P39,000\n  Less: tax paid on prior gifts (P15,000)\n  Donor's tax due on November gift = P24,000",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 99(A) as amended by RA 10963; RR 12-2018"
+  },
+  {
+    "id": "tax-245",
+    "category": "problem",
+    "question": "In 2026, Rey donated a parcel of land to his cousin. The fair market value per the assessor's schedule is P3,000,000 and the BIR zonal value is P3,200,000. The land is mortgaged for P1,000,000, and the cousin expressly assumed the mortgage under the deed of donation. Rey made no other gifts in 2026. How much is the donor's tax?",
+    "options": [
+      "P177,000",
+      "P117,000",
+      "P105,000",
+      "P132,000"
+    ],
+    "answer": 1,
+    "explanation": "Real property donated is valued at the HIGHER of the fair market value as determined by the CIR (zonal value) or the assessor (Secs. 88(B) and 102). An encumbrance on the property that is assumed by the donee reduces the gift, since the donor is relieved of the obligation.\n\nValue of the land (higher: zonal) P3,200,000\nLess: mortgage assumed by the donee (P1,000,000)\nNet gift P2,200,000\nLess: annual exemption (P250,000)\nTaxable net gift P1,950,000\n\nDonor's tax = P1,950,000 x 6% = P117,000",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Secs. 88(B), 99(A), 101 and 102; RR 12-2018"
+  },
+  {
+    "id": "tax-246",
+    "category": "problem",
+    "question": "In 2026, Sonia, a resident citizen, made the following donations: P1,000,000 to a PCNC-accredited non-stock, non-profit charitable foundation that uses not more than 30% of donations for administration; P500,000 to the City of Iloilo for a public library; and P600,000 to a friend. How much donor's tax is due for 2026?",
+    "options": [
+      "P111,000",
+      "P51,000",
+      "P21,000",
+      "P36,000"
+    ],
+    "answer": 2,
+    "explanation": "Exempt gifts under Sec. 101(A): (1) gifts to or for the use of the National Government or any entity created by any of its agencies not conducted for profit, or to any POLITICAL SUBDIVISION of the Government (the city); and (2) gifts to accredited non-government organizations, non-stock non-profit educational, charitable, religious, cultural or social welfare corporations, institutions or foundations, provided not more than 30% of the gifts is used for administration purposes.\n\nTaxable gift: P600,000 to a friend\nDonor's tax = (P600,000 - P250,000) x 6% = P21,000\n\nP36,000 ignores the P250,000 exemption.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Secs. 99(A) and 101(A)(2)-(3) as amended by RA 10963"
+  },
+  {
+    "id": "tax-247",
+    "category": "problem",
+    "question": "When her husband died in 2026, Mrs. Reyes (the surviving spouse) executed a deed in which she renounced her one-half share in their dissolved conjugal partnership, worth P4,000,000, in favor of their children. She made no other gifts in 2026. How much donor's tax is due from her?",
+    "options": [
+      "P0, because a renunciation is never a donation",
+      "P240,000",
+      "P112,500",
+      "P225,000"
+    ],
+    "answer": 3,
+    "explanation": "Under RR 12-2018, the renunciation by the surviving spouse of his or her share in the conjugal partnership or absolute community after the dissolution of the marriage, in favor of the heirs of the deceased spouse or any other person, is subject to donor's tax. (This share is the spouse's OWN property, not part of the decedent's estate.) In contrast, a GENERAL renunciation by an heir of his or her share in the hereditary estate is not subject to donor's tax, unless specifically made in favor of identified heirs to the exclusion of other co-heirs.\n\nDonor's tax = (P4,000,000 - P250,000) x 6% = P225,000",
+    "difficulty": "hard",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 98 as amended by RA 10963; RR 12-2018"
+  },
+  {
+    "id": "tax-248",
+    "category": "problem",
+    "question": "In February 2026, Tess gave P150,000 cash to her cousin. In September 2026, she condoned, out of pure liberality, a P800,000 loan she had earlier extended to a friend. How much donor's tax is due on the condonation?",
+    "options": [
+      "P42,000",
+      "P33,000",
+      "P48,000",
+      "P57,000"
+    ],
+    "answer": 0,
+    "explanation": "A condonation or remission of a debt made out of liberality (not in exchange for services or other consideration) is a donation subject to donor's tax. Donor's tax is computed on cumulative net gifts for the calendar year.\n\nFebruary gift: P150,000 (within the P250,000 exemption; tax P0)\nCumulative net gifts: P150,000 + P800,000 = P950,000\nTax on cumulative: (P950,000 - P250,000) x 6% = P42,000\nLess: tax on prior gift (P0)\nDonor's tax due on the condonation = P42,000\n\nP33,000 ignores the earlier gift in the same year, which already used part of the P250,000 exemption.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Secs. 98 and 99(A) as amended by RA 10963; Civil Code Art. 1270; RR 12-2018"
+  },
+  {
+    "id": "tax-249",
+    "category": "problem",
+    "question": "In 2026, Mr. Smith, a nonresident alien, donated the following to his Filipina niece: a condominium unit in Makati worth P5,000,000; shares of stock of a domestic corporation worth P2,000,000; and a house in Texas worth P6,000,000. His country of residence imposes transfer taxes on intangibles of nonresident Filipinos and grants no reciprocal exemption. How much Philippine donor's tax is due?",
+    "options": [
+      "P765,000",
+      "P285,000",
+      "P405,000",
+      "P420,000"
+    ],
+    "answer": 2,
+    "explanation": "A nonresident alien donor is subject to Philippine donor's tax only on property SITUATED IN THE PHILIPPINES (Sec. 104, which excludes property situated outside the Philippines from the gross gifts of a nonresident alien). Shares of a domestic corporation are intangibles deemed located in the Philippines (Sec. 104), and since the reciprocity exemption does not apply, they are taxable. The house in Texas is outside the Philippines.\n\nCondominium unit (Makati) P5,000,000\nShares of domestic corporation P2,000,000\nTotal gifts with Philippine situs P7,000,000\nLess: exemption (P250,000)\nTaxable P6,750,000\n\nDonor's tax = P6,750,000 x 6% = P405,000",
+    "difficulty": "hard",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Secs. 98, 99(A) and 104 as amended by RA 10963"
+  },
+  {
+    "id": "tax-250",
+    "category": "problem",
+    "question": "In 2026, Cora, a resident citizen, sold a vacant lot held as a capital asset to her nephew for P2,000,000, although its zonal value was P3,500,000 (higher than the assessor's value). What is the total of the capital gains tax and donor's tax arising from this sale?",
+    "options": [
+      "P195,000",
+      "P210,000",
+      "P285,000",
+      "P120,000"
+    ],
+    "answer": 1,
+    "explanation": "Sec. 100 treats a transfer of property for less than adequate and full consideration as a gift to the extent of the excess of FMV over the consideration, BUT it expressly excepts real property referred to in Sec. 24(D) - real property in the Philippines held as a capital asset, which is subject to the 6% CGT on the higher of the gross selling price or FMV. Since the CGT is already based on the higher value, no donor's tax is imposed on the difference.\n\nCGT = P3,500,000 x 6% = P210,000\nDonor's tax = P0\nTotal = P210,000\n\nP285,000 wrongly adds donor's tax of P75,000 on the P1,500,000 difference; P195,000 computes CGT on the selling price plus donor's tax.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Secs. 24(D) and 100 as amended by RA 10963; RR 12-2018"
+  },
+  {
+    "id": "tax-251",
+    "category": "problem",
+    "question": "In 2026, Jun donated P2,000,000 in cash to his best friend, who is not related to him. This was his only gift for the year. How much donor's tax is due?",
+    "options": [
+      "P105,000",
+      "P120,000",
+      "P600,000",
+      "P90,000"
+    ],
+    "answer": 0,
+    "explanation": "Under the TRAIN Law, the donor's tax is a flat 6% on total net gifts in excess of P250,000 per calendar year, regardless of whether the donee is a relative or a stranger (the former 30% rate on gifts to strangers was abolished).\n\nDonor's tax = (P2,000,000 - P250,000) x 6% = P105,000\n\nP120,000 ignores the exemption; P600,000 applies the repealed 30% stranger rate.",
+    "difficulty": "easy",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 99(A) as amended by RA 10963"
+  },
+  {
+    "id": "tax-252",
+    "category": "problem",
+    "question": "In 2026, Liza, a resident citizen, made two gifts to her cousin on the same day: real property in Japan (net gift P4,000,000), on which she paid Japanese gift tax equivalent to P300,000, and real property in the Philippines (net gift P2,000,000). She made no other gifts in 2026. How much Philippine donor's tax is payable after the foreign tax credit?",
+    "options": [
+      "P45,000",
+      "P345,000",
+      "P105,000",
+      "P115,000"
+    ],
+    "answer": 3,
+    "explanation": "A citizen or resident donor is taxed on gifts of property wherever situated, but may credit donor's taxes paid to a foreign country, limited to the Philippine donor's tax multiplied by the ratio of the net gifts in that country to the entire net gifts (Sec. 101(C)).\n\nTotal net gifts P6,000,000\nPhilippine donor's tax: (P6,000,000 - P250,000) x 6% = P345,000\nLimit: P345,000 x (P4,000,000 / P6,000,000) = P230,000\nAllowable credit = lower of P300,000 paid or P230,000 limit = P230,000\nDonor's tax payable = P345,000 - P230,000 = P115,000\n\nP45,000 credits the full foreign tax; P105,000 taxes only the Philippine property.",
+    "difficulty": "hard",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Secs. 98, 99(A), 101(C) and 104 as amended by RA 10963"
+  },
+  {
+    "id": "tax-253",
+    "category": "problem",
+    "question": "In 2026, Gino donated 10,000 shares of a company listed on the Philippine Stock Exchange to his nephew. On the date of the gift, the shares traded at a high of P120, a low of P100, and closed at P115 per share. He made no other gifts in 2026. How much is the donor's tax?",
+    "options": [
+      "P54,000",
+      "P51,000",
+      "P57,000",
+      "P45,000"
+    ],
+    "answer": 1,
+    "explanation": "Gifts are valued at fair market value at the time of the gift (Sec. 102), using the same valuation rules as for estate tax (RR 12-2018). For shares listed and traded on the stock exchange, the FMV is the ARITHMETIC MEAN between the highest and lowest quotation on the date of the gift (or the nearest date if none on that day).\n\nFMV per share = (P120 + P100) / 2 = P110\nValue of gift = 10,000 x P110 = P1,100,000\nDonor's tax = (P1,100,000 - P250,000) x 6% = P51,000\n\nP54,000 uses the closing price; P57,000 the high; P45,000 the low.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Secs. 88 and 102 as amended by RA 10963; RR 12-2018"
+  },
+  {
+    "id": "tax-254",
+    "category": "theory",
+    "question": "When is a donation considered complete (perfected), so that the donor's tax attaches?",
+    "options": [
+      "When the donee registers the donated property in his name",
+      "When the donor dies",
+      "When the donor learns of the donee's acceptance of the donation",
+      "When the deed is notarized, even if the donee has not accepted"
+    ],
+    "answer": 2,
+    "explanation": "Under RR 12-2018 and Art. 734 of the Civil Code, the donation is perfected from the moment the donor knows of the acceptance by the donee; it is completed by the delivery, either actually or constructively, of the donated property to the donee. Thus, the law in force at the time of the PERFECTION or COMPLETION of the donation applies, and the 30-day period to file the donor's tax return runs from the date of the gift. A transfer that takes effect only upon the donor's death is a donation mortis causa subject to estate tax instead.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 99; RR 12-2018; Civil Code Art. 734"
+  },
+  {
+    "id": "tax-255",
+    "category": "theory",
+    "question": "An heir executed a deed renouncing her share in her late father's hereditary estate specifically in favor of her brother, to the exclusion of her other co-heirs. For donor's tax purposes, this renunciation is:",
+    "options": [
+      "Not subject to donor's tax, because any renunciation of inheritance is exempt",
+      "Subject to estate tax only, as part of the father's estate",
+      "Subject to capital gains tax on the value of the share renounced",
+      "Subject to donor's tax, because it was made in favor of an identified heir to the exclusion of the other co-heirs"
+    ],
+    "answer": 3,
+    "explanation": "Under RR 12-2018, a GENERAL renunciation by an heir (including the surviving spouse) of his or her share in the hereditary estate, which simply accrues to all co-heirs, is not subject to donor's tax. But a renunciation made SPECIFICALLY and categorically in favor of identified heir/s to the exclusion or disadvantage of the other co-heirs is a donation subject to donor's tax. The father's estate remains separately subject to estate tax.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 98 as amended by RA 10963; RR 12-2018"
+  },
+  {
+    "id": "tax-256",
+    "category": "theory",
+    "question": "How are cash contributions to a candidate for an elective office, used for campaign purposes and duly reported to the COMELEC, treated for donor's tax purposes?",
+    "options": [
+      "They are exempt from donor's tax, being governed by the Omnibus Election Code, as amended",
+      "They are subject to donor's tax at 6% in excess of P250,000",
+      "They are subject to donor's tax at 30%, because the candidate is a stranger",
+      "They are deductible by the contributor as business expenses"
+    ],
+    "answer": 0,
+    "explanation": "Sec. 99(B), as amended by TRAIN, provides that contributions in cash or in kind to any candidate, political party or coalition of parties for campaign purposes shall be governed by the Election Code, as amended. Under RA 7166 (Sec. 13), contributions duly reported to the COMELEC are not subject to donor's tax. Such contributions are not deductible as business expenses of the contributor.",
+    "difficulty": "easy",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 99(B) as amended by RA 10963; RA 7166, Sec. 13; RR 12-2018"
+  },
+  {
+    "id": "tax-257",
+    "category": "theory",
+    "question": "The donor's tax is a tax imposed on:",
+    "options": [
+      "The property donated itself, as a property tax",
+      "The donee's receipt of the gift as taxable income",
+      "The privilege of transmitting property gratuitously by way of gift inter vivos",
+      "The privilege of receiving property by succession"
+    ],
+    "answer": 2,
+    "explanation": "The donor's tax is an excise tax on the PRIVILEGE of the donor to transfer property by way of gift inter vivos; it is not a tax on the property itself (Sec. 98; RR 12-2018). The donor is the person liable. Gifts received are excluded from the donee's gross income (Sec. 32(B)(3)), and property received by succession is subject to estate tax.",
+    "difficulty": "easy",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Secs. 32(B)(3) and 98 as amended by RA 10963"
+  },
+  {
+    "id": "tax-258",
+    "category": "theory",
+    "question": "Which of the following gifts made in 2026 is EXEMPT from donor's tax?",
+    "options": [
+      "A donation of P500,000 to the donor's sister on the occasion of her wedding",
+      "A donation of a lot to a city government for use as a public park",
+      "A donation of P1,000,000 to a foundation not accredited by the PCNC",
+      "A donation of equipment to a privately owned hospital operated for profit"
+    ],
+    "answer": 1,
+    "explanation": "Gifts to or for the use of the National Government or any entity created by any of its agencies not conducted for profit, or to any political subdivision of the Government (such as a city), are exempt (Sec. 101(A)(2)). Gifts on account of marriage are no longer exempt after TRAIN, gifts to non-accredited foundations are taxable, and gifts to profit-oriented entities are taxable.",
+    "difficulty": "easy",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 101(A) as amended by RA 10963; RR 12-2018"
+  },
+  {
+    "id": "tax-259",
+    "category": "theory",
+    "question": "Under Sec. 101(A)(3), gifts to an accredited non-government organization or non-stock, non-profit charitable institution are exempt from donor's tax provided that:",
+    "options": [
+      "Not more than 30% of the gifts is used by the donee for administration purposes",
+      "Not more than 50% of the gifts is used by the donee for administration purposes",
+      "The donee has been in existence for at least 10 years",
+      "The donor is a domestic corporation and not an individual"
+    ],
+    "answer": 0,
+    "explanation": "Sec. 101(A)(3) exempts gifts in favor of an educational and/or charitable, religious, cultural or social welfare corporation, institution, accredited non-government organization, trust or philanthropic organization or research institution or organization, PROVIDED that not more than 30% of said gifts shall be used by such donee for administration purposes. The donee must also be a non-stock, non-profit entity, none of whose income inures to the benefit of any individual, and must be duly accredited (e.g., by the PCNC).",
+    "difficulty": "hard",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 101(A)(3) as amended by RA 10963"
+  },
+  {
+    "id": "tax-260",
+    "category": "theory",
+    "question": "A deed of donation provides that the transfer of a house to the donee shall take effect only upon the death of the donor, and the donor retains ownership until then. How is this transfer taxed?",
+    "options": [
+      "It is a donation inter vivos, subject to donor's tax upon execution of the deed",
+      "It is subject to both donor's tax and estate tax",
+      "It is exempt from both donor's tax and estate tax",
+      "It is a donation mortis causa, subject to estate tax upon the donor's death"
+    ],
+    "answer": 3,
+    "explanation": "A donation mortis causa (one that takes effect upon the death of the donor, with ownership retained until death) partakes of the nature of a testamentary disposition. It is subject to ESTATE tax and must comply with the formalities of a will. Only donations inter vivos, which take effect during the lifetime of the donor, are subject to donor's tax.",
+    "difficulty": "easy",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Secs. 84, 85(B) and 98; Civil Code Arts. 728-729"
+  },
+  {
+    "id": "tax-261",
+    "category": "theory",
+    "question": "Under RR 12-2018, if community property is donated to the couple's nephew and ONLY the husband signs the deed of donation, how is the donor's tax imposed?",
+    "options": [
+      "Each spouse is treated as a donor of one-half, so each claims a P250,000 exemption",
+      "The husband is treated as the only donor for donor's tax purposes, without prejudice to the wife's right to question the validity of the donation",
+      "The donation is void, so no donor's tax is due",
+      "The wife alone is liable for the donor's tax because she did not consent"
+    ],
+    "answer": 1,
+    "explanation": "RR 12-2018 provides that if what was donated is a conjugal or community property and only the husband signed the deed of donation, there is only ONE donor for donor's tax purposes, without prejudice to the right of the wife to question the validity of the donation without her consent pursuant to the Family Code (Arts. 98 and 125, which generally prohibit a spouse from donating community property without the other's consent, except moderate donations for charity or family occasions). When BOTH spouses sign, each is a donor of one-half.",
+    "difficulty": "hard",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 98; RR 12-2018; Family Code Arts. 98 and 125"
+  },
+  {
+    "id": "tax-262",
+    "category": "theory",
+    "question": "For donor's tax purposes, property donated is valued as of what date?",
+    "options": [
+      "The date of registration of the transfer with the Register of Deeds",
+      "December 31 of the year of the gift",
+      "The date of the gift",
+      "The date the donor's tax return is filed"
+    ],
+    "answer": 2,
+    "explanation": "Under Sec. 102, if the gift is made in property, the fair market value AT THE TIME OF THE GIFT is considered the amount of the gift. For real property, the value is the higher of the zonal value and the assessor's fair market value (Sec. 88(B)); listed shares are valued at the mean of the highest and lowest quotations on the date of the gift.",
+    "difficulty": "easy",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Secs. 88(B) and 102 as amended by RA 10963"
   }
 ]

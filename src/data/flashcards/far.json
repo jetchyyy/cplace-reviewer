@@ -278,5 +278,453 @@
     "question": "What major simplifications are available under PFRS for Small Entities compared to Full PFRS?",
     "answer": "Under PFRS for Small Entities, entities may choose the taxes payable method (no deferred taxes), lessees expense all lease payments straight-line without recognizing ROU assets or lease liabilities, and all borrowing costs and R&D costs are expensed as incurred.",
     "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "fc-far-041",
+    "subjectCode": "FAR",
+    "question": "Which body issues IFRS Accounting Standards, and which issues IFRS Sustainability Disclosure Standards?",
+    "answer": "The IASB issues IFRS Accounting Standards; the ISSB (created 2021) issues IFRS Sustainability Disclosure Standards (IFRS S1 and S2, June 2023). Both are independent boards under the IFRS Foundation.",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "fc-far-042",
+    "subjectCode": "FAR",
+    "question": "What does the IFRS Interpretations Committee do, and what approval do its interpretations need?",
+    "answer": "It interprets IFRS Accounting Standards for newly identified or conflicting-practice issues; its interpretations (IFRICs) must be ratified by the IASB before issue.",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "fc-far-043",
+    "subjectCode": "FAR",
+    "question": "What is the three-tier governance structure of the IFRS Foundation?",
+    "answer": "Monitoring Board (public capital market authorities) -> Trustees (governance, funding, appointments) -> independent standard-setting boards (IASB and ISSB).",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "fc-far-044",
+    "subjectCode": "FAR",
+    "question": "Under RA 9298, what rating is needed to pass the CPALE?",
+    "answer": "A general average of 75%, with no grade lower than 65% in any subject; conditional credit is given for subjects passed if a majority are passed.",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "fc-far-045",
+    "subjectCode": "FAR",
+    "question": "Under PAS 8, what is the hierarchy when no PFRS specifically applies?",
+    "answer": "Management's judgment, referring first to PFRS dealing with similar and related issues, then to the Conceptual Framework definitions and recognition/measurement concepts; it may also consider other standard-setters' pronouncements, literature and industry practice if consistent.",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "fc-far-046",
+    "subjectCode": "FAR",
+    "question": "Which body can revoke or suspend a CPA's certificate of registration under RA 9298?",
+    "answer": "The Professional Regulatory Board of Accountancy (BOA), after notice and hearing; its decision may be appealed to the PRC.",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "fc-far-047",
+    "subjectCode": "FAR",
+    "question": "What is the minimum work experience required for appointment to the BOA under RA 9298?",
+    "answer": "At least 10 years of work experience as a registered CPA in any scope of practice of accountancy.",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "fc-far-048",
+    "subjectCode": "FAR",
+    "question": "What is the role of the SEC in Philippine financial reporting?",
+    "answer": "Regulates corporations: requires filing of annual audited FS, prescribes the reporting framework per entity class (Revised SRC Rule 68), accredits external auditors of regulated entities and may grant reliefs. It does not write PFRS (FSRSC does).",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "fc-far-049",
+    "subjectCode": "FAR",
+    "question": "What does RA 10912 require of CPAs?",
+    "answer": "Continuing Professional Development (CPD) compliance as a condition for renewing the Professional Identification Card every 3 years, for CPAs in all sectors.",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "fc-far-050",
+    "subjectCode": "FAR",
+    "question": "How does the 2018 Conceptual Framework define income and expenses?",
+    "answer": "Income: increases in assets or decreases in liabilities that increase equity, other than contributions from equity holders. Expenses: decreases in assets or increases in liabilities that decrease equity, other than distributions to equity holders.",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "fc-far-051",
+    "subjectCode": "FAR",
+    "question": "What are the three components of a perfectly faithful representation?",
+    "answer": "Complete, neutral and free from error. Free from error does not mean perfectly accurate; reasonable, clearly described estimates qualify.",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "fc-far-052",
+    "subjectCode": "FAR",
+    "question": "Distinguish consolidated, unconsolidated and combined financial statements under the Conceptual Framework.",
+    "answer": "Consolidated: parent and subsidiaries as one entity. Unconsolidated: parent alone. Combined: two or more entities not all linked by a parent-subsidiary relationship.",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "fc-far-053",
+    "subjectCode": "FAR",
+    "question": "Give the formula for profit under the capital (net worth) comparison method.",
+    "answer": "Profit = Ending capital - Beginning capital + Withdrawals - Additional investments.",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "fc-far-054",
+    "subjectCode": "FAR",
+    "question": "How do you convert cash paid for expenses to accrual-basis expense?",
+    "answer": "Cash paid - increase (or + decrease) in prepaid expenses + increase (or - decrease) in accrued expenses payable.",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "fc-far-055",
+    "subjectCode": "FAR",
+    "question": "Asset method vs expense method for prepayments: what is the year-end adjusting entry?",
+    "answer": "Asset method: debit Expense, credit Prepaid for the EXPIRED portion. Expense method: debit Prepaid, credit Expense for the UNEXPIRED portion.",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "fc-far-056",
+    "subjectCode": "FAR",
+    "question": "Liability method vs income method for advance collections: what is the year-end adjusting entry?",
+    "answer": "Liability method: debit Unearned Revenue, credit Revenue for the EARNED portion. Income method: debit Revenue, credit Unearned Revenue for the UNEARNED portion.",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "fc-far-057",
+    "subjectCode": "FAR",
+    "question": "Name errors that a trial balance will NOT detect.",
+    "answer": "Omitting an entire entry, recording an entry twice, posting the right amount to the wrong account on the same side, compensating errors, and recording a wrong amount on both sides.",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "fc-far-058",
+    "subjectCode": "FAR",
+    "question": "What are the recognition criteria for assets and liabilities under the 2018 Conceptual Framework?",
+    "answer": "Recognize an item meeting the definition of an element only if recognition provides relevant information and a faithful representation, subject to the cost constraint; there is no 'probable inflow' threshold.",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "fc-far-059",
+    "subjectCode": "FAR",
+    "question": "When is PFRS 18 effective, and what does it replace?",
+    "answer": "Annual periods beginning on or after January 1, 2027 (early application permitted, retrospective); it replaces PAS 1 and amends PAS 7 and PAS 8.",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "fc-far-060",
+    "subjectCode": "FAR",
+    "question": "What are the five categories of income and expenses in the statement of profit or loss under PFRS 18?",
+    "answer": "Operating, investing, financing, income taxes and discontinued operations.",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "fc-far-061",
+    "subjectCode": "FAR",
+    "question": "What two new subtotals does PFRS 18 require?",
+    "answer": "Operating profit or loss, and profit or loss before financing and income taxes (in addition to profit or loss).",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "fc-far-062",
+    "subjectCode": "FAR",
+    "question": "What is a management-defined performance measure (MPM) under PFRS 18?",
+    "answer": "A subtotal of income and expenses used in public communications outside the FS, showing management's view of performance, not specified by PFRS; disclosed in one note and reconciled to the most comparable PFRS subtotal with tax and NCI effects.",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "fc-far-063",
+    "subjectCode": "FAR",
+    "question": "Under PAS 7 as amended by PFRS 18, how are interest and dividends classified by a typical (non-financial) entity?",
+    "answer": "Interest paid and dividends paid: financing. Interest received and dividends received: investing. Indirect method starts from operating profit.",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "fc-far-064",
+    "subjectCode": "FAR",
+    "question": "What is PAS 8's new title under PFRS 18?",
+    "answer": "'Basis of Preparation of Financial Statements' (from January 1, 2027); some general PAS 1 requirements move into it.",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "fc-far-065",
+    "subjectCode": "FAR",
+    "question": "What are counterbalancing errors?",
+    "answer": "Errors that self-correct over two periods (e.g., inventory or accrual misstatements): they misstate profit of two consecutive years in opposite directions, but retained earnings is correct at the end of the second year.",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "fc-far-066",
+    "subjectCode": "FAR",
+    "question": "Direct method: how is cash paid to suppliers computed?",
+    "answer": "Cost of goods sold + increase (- decrease) in inventory = purchases; purchases + decrease (- increase) in trade payables = cash paid.",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "fc-far-067",
+    "subjectCode": "FAR",
+    "question": "Are dividends declared after the reporting period recognized as a liability?",
+    "answer": "No. They are a non-adjusting event (PAS 10.12); no obligation existed at year-end, so they are only disclosed.",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "fc-far-068",
+    "subjectCode": "FAR",
+    "question": "Under PAS 10, what happens if management decides after the reporting period to liquidate the entity?",
+    "answer": "The FS must not be prepared on a going concern basis; the deterioration is pervasive and changes the basis of accounting (PAS 10.14).",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "fc-far-069",
+    "subjectCode": "FAR",
+    "question": "Who owns goods in transit at year-end under FOB shipping point vs FOB destination?",
+    "answer": "FOB shipping point: the buyer (title passes on shipment). FOB destination: the seller until delivery.",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "fc-far-070",
+    "subjectCode": "FAR",
+    "question": "Who includes consigned goods in inventory?",
+    "answer": "The consignor (owner), at cost plus freight to the consignee; the consignee excludes them.",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "fc-far-071",
+    "subjectCode": "FAR",
+    "question": "When may different cost formulas be used under PAS 2?",
+    "answer": "Only for inventories of a different nature or use; geographical location or tax rules alone do not justify a different formula.",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "fc-far-072",
+    "subjectCode": "FAR",
+    "question": "How does the moving-average method work?",
+    "answer": "Under a perpetual system, a new average unit cost is computed after every purchase; each sale is costed at the current average.",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "fc-far-073",
+    "subjectCode": "FAR",
+    "question": "Retail method: average cost vs conventional (conservative) ratio?",
+    "answer": "Average: cost / retail including net markups AND net markdowns. Conventional: excludes net markdowns from the denominator, giving a lower ratio (approximates lower of cost and NRV).",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "fc-far-074",
+    "subjectCode": "FAR",
+    "question": "What is the accounting for a loss on a non-cancellable purchase commitment?",
+    "answer": "Recognize a loss and liability when the price falls below the contract price (onerous contract); a later recovery is recognized as a gain, limited to the loss previously recognized.",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "fc-far-075",
+    "subjectCode": "FAR",
+    "question": "When are raw materials written down below cost under PAS 2?",
+    "answer": "Only if the finished products they go into are expected to sell below cost; then replacement cost may be the best measure of NRV.",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "fc-far-076",
+    "subjectCode": "FAR",
+    "question": "How is NRV determined for inventory held to satisfy firm sales contracts?",
+    "answer": "Contract price for the contracted quantity; general selling prices for any excess quantity.",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "fc-far-077",
+    "subjectCode": "FAR",
+    "question": "How is a financing element in a deferred-payment inventory purchase treated?",
+    "answer": "Recognized as interest expense over the financing period; inventory is recorded at the cash price.",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "fc-far-078",
+    "subjectCode": "FAR",
+    "question": "What is the cost of goods sold formula for a manufacturer?",
+    "answer": "Raw materials used + direct labor + overhead = total manufacturing cost; +/- change in WIP = cost of goods manufactured; +/- change in finished goods = COGS.",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "fc-far-079",
+    "subjectCode": "FAR",
+    "question": "What items are NOT cash even if found in the cash drawer?",
+    "answer": "Postage stamps (supplies), IOUs (receivables), post-dated checks (receivables), NSF checks, and expense vouchers. Manager's checks, traveler's checks and money orders ARE cash.",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "fc-far-080",
+    "subjectCode": "FAR",
+    "question": "How is the deposits in transit at month-end computed?",
+    "answer": "Beginning DIT + book receipts - (bank deposits - bank credit memos not yet in the books, + bank errors) = ending DIT.",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "fc-far-081",
+    "subjectCode": "FAR",
+    "question": "Under PFRS 9, when is a transferred receivable derecognized?",
+    "answer": "If substantially all risks and rewards are transferred: derecognize. If retained: keep and record a liability. If neither: derecognize if control is lost; otherwise keep to the extent of continuing involvement.",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "fc-far-082",
+    "subjectCode": "FAR",
+    "question": "Assignment vs factoring of receivables?",
+    "answer": "Assignment: receivables pledged as collateral for a loan; they remain recognized (equity = assigned AR - loan balance). Factoring without recourse: outright sale; receivables derecognized.",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "fc-far-083",
+    "subjectCode": "FAR",
+    "question": "How is a credit-impaired (Stage 3) loan's impairment loss measured?",
+    "answer": "Gross carrying amount (principal + accrued interest) minus PV of expected cash flows discounted at the ORIGINAL effective interest rate.",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "fc-far-084",
+    "subjectCode": "FAR",
+    "question": "What is the formula for 12-month ECL?",
+    "answer": "Exposure at default x 12-month probability of default x loss given default (discounted at the EIR). Lifetime ECL uses lifetime PD.",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "fc-far-085",
+    "subjectCode": "FAR",
+    "question": "What is a POCI financial asset and how is interest computed?",
+    "answer": "Purchased or originated credit-impaired asset; no day-one allowance; interest = credit-adjusted EIR x amortized cost; allowance = cumulative change in lifetime ECL.",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "fc-far-086",
+    "subjectCode": "FAR",
+    "question": "How does the equity method treat an associate's cumulative preference shares held by others?",
+    "answer": "Deduct the preference dividend for the period from the associate's profit before computing the investor's share, whether or not declared (PAS 28.37).",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "fc-far-087",
+    "subjectCode": "FAR",
+    "question": "What is the limit on recognizing an associate's losses?",
+    "answer": "Up to the investor's interest (equity-method carrying amount plus long-term interests forming part of the net investment); further losses only to the extent of legal/constructive obligations.",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "fc-far-088",
+    "subjectCode": "FAR",
+    "question": "How is a reclassification of financial assets measured under PFRS 9?",
+    "answer": "Prospectively from the reclassification date. AC->FVPL: FV, difference to P&L. AC->FVOCI: FV, difference to OCI. FVOCI->AC: back to AC, OCI reversed against the asset.",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "fc-far-089",
+    "subjectCode": "FAR",
+    "question": "How is a transfer from owner-occupied property (cost model) to investment property at fair value accounted for?",
+    "answer": "Depreciate/impair under PAS 16 up to the change date; the difference between carrying amount and fair value is treated like a PAS 16 revaluation (increase to OCI, decrease to P&L).",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "fc-far-090",
+    "subjectCode": "FAR",
+    "question": "How is a transfer from investment property at fair value to owner-occupied property measured?",
+    "answer": "The property's deemed cost for subsequent PAS 16 accounting is its fair value at the date of change in use; fair value change up to that date goes to P&L.",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "fc-far-091",
+    "subjectCode": "FAR",
+    "question": "How is an exchange of PPE measured under PAS 16?",
+    "answer": "With commercial substance: at fair value of the asset given up (unless the new asset's FV is more clearly evident), gain/loss recognized. Without commercial substance (or FV unreliable): at carrying amount of the asset given up.",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "fc-far-092",
+    "subjectCode": "FAR",
+    "question": "When is capitalization of borrowing costs suspended and when does it cease?",
+    "answer": "Suspended during extended periods when active development stops (not for necessary temporary delays). Ceases when substantially all activities to prepare the asset for use or sale are complete.",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "fc-far-093",
+    "subjectCode": "FAR",
+    "question": "Which costs of a self-constructed asset are excluded from its cost?",
+    "answer": "Abnormal waste, general/administrative overhead not directly attributable, staff training, start-up and initial operating losses. Sample sale proceeds go to P&L, not a cost deduction.",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "fc-far-094",
+    "subjectCode": "FAR",
+    "question": "How are government grants for biological assets treated under PAS 41?",
+    "answer": "For assets at FV less costs to sell: unconditional grants in P&L when receivable; conditional grants in P&L when conditions are met. If the asset is at cost, PAS 20 applies.",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "fc-far-095",
+    "subjectCode": "FAR",
+    "question": "How are transaction costs on acquiring investment property treated?",
+    "answer": "Included in initial cost (PAS 40.20-21), under both the cost and fair value models; under the FV model they reduce the first fair value gain.",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "fc-far-096",
+    "subjectCode": "FAR",
+    "question": "Which assets require an annual impairment test regardless of indicators?",
+    "answer": "Goodwill, intangible assets with indefinite useful lives, and intangible assets not yet available for use.",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "fc-far-097",
+    "subjectCode": "FAR",
+    "question": "What cash flows are excluded from value in use?",
+    "answer": "Financing cash flows, income taxes, uncommitted future restructurings, and future improvements or enhancements to performance.",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "fc-far-098",
+    "subjectCode": "FAR",
+    "question": "What is the ceiling on reversing an impairment loss (other than goodwill)?",
+    "answer": "The carrying amount that would have existed (net of depreciation/amortization) had no impairment been recognized. Goodwill impairment is never reversed.",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "fc-far-099",
+    "subjectCode": "FAR",
+    "question": "How is a CGU impairment loss allocated when an asset's FVLCD is known?",
+    "answer": "Goodwill first, then pro rata on carrying amounts; no asset goes below the highest of its FVLCD, value in use and zero; any excess is reallocated to the other assets.",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "fc-far-100",
+    "subjectCode": "FAR",
+    "question": "How is an impairment loss on a revalued asset recognized?",
+    "answer": "In OCI against the asset's revaluation surplus first; any excess goes to profit or loss.",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "fc-far-101",
+    "subjectCode": "FAR",
+    "question": "Which acquired intangibles are recognized separately from goodwill in a business combination?",
+    "answer": "Identifiable ones (separable or contractual-legal), e.g., trademarks, customer lists, in-process R&D. An assembled workforce is not recognized; it is part of goodwill.",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "fc-far-102",
+    "subjectCode": "FAR",
+    "question": "When may intangible assets use the revaluation model?",
+    "answer": "Only when fair value is determined by reference to an active market (e.g., transferable taxi or fishing licenses, production quotas); not for brands, patents or trademarks.",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "fc-far-103",
+    "subjectCode": "FAR",
+    "question": "How are website development costs treated under SIC-32?",
+    "answer": "Planning stage: expense. Application, infrastructure, graphic design and non-advertising content development: capitalize if PAS 38 criteria are met. Advertising content and operating costs: expense.",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "fc-far-104",
+    "subjectCode": "FAR",
+    "question": "How is an intangible asset bought on deferred payment terms measured?",
+    "answer": "At the cash price equivalent (PV of payments) plus directly attributable costs; the difference is interest expense over the credit period (PAS 38.32).",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
   }
 ]
