@@ -283,7 +283,7 @@
     "subjectCode": "AFAR",
     "answer": "INDUSTRIAL",
     "clue": "Partner who contributes services rather than money or property",
-    "meaning": "Describes a partner contributing industry or services, exempt from losses",
+    "meaning": "Describes a partner contributing only services; exempt from losses as among partners",
     "reference": "Civil Code Arts. 1789, 1797",
     "topic": "Partnership Accounting"
   },
@@ -318,7 +318,7 @@
     "id": "gl-afar-036",
     "subjectCode": "AFAR",
     "answer": "ESTATE",
-    "clue": "Net assets of an insolvent debtor administered in liquidation",
+    "clue": "Pool of an insolvent debtor's non-exempt assets administered by a liquidator",
     "meaning": "Pool of a liquidating debtor's assets and claims managed for creditors",
     "reference": "RA 10142 (FRIA) Sec. 113",
     "topic": "Corporate Liquidation"
@@ -327,7 +327,7 @@
     "id": "gl-afar-037",
     "subjectCode": "AFAR",
     "answer": "RECOVERY",
-    "clue": "Expected percentage paid to unsecured creditors without priority",
+    "clue": "Estimated ___ percentage: expected payout to unsecured creditors",
     "meaning": "Estimated proportion of claims that unsecured general creditors will collect",
     "reference": "Corporate liquidation",
     "topic": "Corporate Liquidation"
@@ -354,7 +354,7 @@
     "id": "gl-afar-040",
     "subjectCode": "AFAR",
     "answer": "VEHICLE",
-    "clue": "Separate ___: distinct legal entity structuring a joint arrangement",
+    "clue": "Separate ___: separately identifiable financial structure in a joint arrangement",
     "meaning": "Separately identifiable financial structure such as a corporation or trust",
     "reference": "PFRS 11 Appendix A",
     "topic": "Joint Arrangements (PFRS 11)"
@@ -445,7 +445,7 @@
     "subjectCode": "AFAR",
     "answer": "GOODWILL",
     "clue": "Asset for future economic benefits not individually identified",
-    "meaning": "Residual excess of consideration and NCI over net identifiable assets",
+    "meaning": "Excess of consideration, NCI and prior interest over net identifiable assets",
     "reference": "PFRS 3.32, Appendix A",
     "topic": "Business Combinations (PFRS 3)"
   },
@@ -507,8 +507,8 @@
     "id": "gl-afar-057",
     "subjectCode": "AFAR",
     "answer": "DIVIDEND",
-    "clue": "Distribution from a subsidiary booked in profit or loss when right arises",
-    "meaning": "Profit distribution recognized in income when the investor's right is established",
+    "clue": "Subsidiary distribution in P&L under cost or PFRS 9 when the right arises",
+    "meaning": "Profit distribution in P&L under cost or PFRS 9; reduces investment under equity method",
     "reference": "PAS 27.12",
     "topic": "Separate Financial Statements (PAS 27)"
   },
@@ -525,8 +525,8 @@
     "id": "gl-afar-059",
     "subjectCode": "AFAR",
     "answer": "IMPAIRMENT",
-    "clue": "Write-down when an investment's carrying amount exceeds recoverable value",
-    "meaning": "Reduction in carrying amount of a cost-method investment under PAS 36",
+    "clue": "Write-down when an investment's carrying amount exceeds recoverable amount",
+    "meaning": "Reduction in carrying amount of a cost- or equity-method investment under PAS 36",
     "reference": "PAS 27.10; PAS 36",
     "topic": "Separate Financial Statements (PAS 27)"
   },
@@ -572,7 +572,7 @@
     "answer": "FORWARD",
     "clue": "Over-the-counter contract to buy or sell at a fixed future price",
     "meaning": "Private agreement obligating exchange of an asset at a preset future rate",
-    "reference": "PFRS 9 B2.1",
+    "reference": "PFRS 9 BA.1",
     "topic": "Derivatives and Hedging Accounting (PFRS 9)"
   },
   {
@@ -581,7 +581,7 @@
     "answer": "OPTION",
     "clue": "Contract granting the right, without obligation, to buy or sell",
     "meaning": "Derivative giving its holder the right, but not obligation, to transact",
-    "reference": "PFRS 9 B2.1",
+    "reference": "PFRS 9 BA.1",
     "topic": "Derivatives and Hedging Accounting (PFRS 9)"
   },
   {
@@ -590,7 +590,7 @@
     "answer": "SWAP",
     "clue": "Agreement to exchange cash flow streams like fixed for floating rates",
     "meaning": "Derivative contract exchanging periodic cash flows like interest or currencies",
-    "reference": "PFRS 9 B2.1",
+    "reference": "PFRS 9 BA.1",
     "topic": "Derivatives and Hedging Accounting (PFRS 9)"
   },
   {

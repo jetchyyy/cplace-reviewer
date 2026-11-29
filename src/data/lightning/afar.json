@@ -308,9 +308,9 @@
   {
     "id": "lt-afar-035",
     "subjectCode": "AFAR",
-    "statement": "Estimated deficiency to unsecured creditors is computed as total assets minus total liabilities.",
+    "statement": "Estimated deficiency to unsecured creditors is computed as total liabilities minus the historical carrying (book) value of total assets.",
     "isTrue": false,
-    "correction": "Estimated deficiency equals net free assets minus total unsecured liabilities without priority.",
+    "correction": "Estimated deficiency uses estimated realizable values, not book values: unsecured liabilities without priority minus net free assets (or total liabilities minus assets at realizable value).",
     "reference": "Corporate liquidation",
     "topic": "Corporate Liquidation"
   },
@@ -389,7 +389,7 @@
   {
     "id": "lt-afar-044",
     "subjectCode": "AFAR",
-    "statement": "When the home office bills a branch above cost, the branch's reported net income is understated relative to true branch income.",
+    "statement": "When the home office bills a branch above cost and the branch sells those goods, the branch's reported net income is understated relative to true branch income.",
     "isTrue": true,
     "correction": "Higher billed inventory raises the branch's cost of sales; true branch income adds back the realized markup.",
     "reference": "Home office and branch accounting",
@@ -416,7 +416,7 @@
   {
     "id": "lt-afar-047",
     "subjectCode": "AFAR",
-    "statement": "Goodwill recognized in a business combination is amortized over its estimated useful life not exceeding ten years.",
+    "statement": "Under PFRS 3, goodwill recognized in a business combination is amortized over its estimated useful life not exceeding ten years.",
     "isTrue": false,
     "correction": "Under PFRS 3 and PAS 36, goodwill is not amortized; it is tested for impairment at least annually.",
     "reference": "PFRS 3; PAS 36.10",

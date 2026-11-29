@@ -373,7 +373,7 @@
     "subjectCode": "FAR",
     "statement": "Bank overdrafts are always deducted from cash on the statement of financial position.",
     "isTrue": false,
-    "correction": "Bank overdrafts are generally presented as current liabilities unless legally offsettable under PAS 32 or repayable on demand as an integral part of cash management in PAS 7.",
+    "correction": "On the statement of financial position, overdrafts are current liabilities unless PAS 32.42 offsetting criteria are met; PAS 7.8 applies only to cash and cash equivalents in the statement of cash flows.",
     "reference": "PAS 7.8; PAS 32.42",
     "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
   },
@@ -623,7 +623,7 @@
   {
     "id": "lt-far-070",
     "subjectCode": "FAR",
-    "statement": "Under PAS 12, deferred tax assets and liabilities are always classified as non-current on a classified statement of financial position.",
+    "statement": "Under PAS 1, deferred tax assets and liabilities are always classified as non-current on a classified statement of financial position.",
     "isTrue": true,
     "correction": "PAS 1 prohibits classifying deferred tax assets or liabilities as current assets or current liabilities.",
     "reference": "PAS 1.56; PAS 12",
