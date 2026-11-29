@@ -740,5 +740,474 @@
     "question": "What is the maximum term of a voting trust and of a proxy (RA 11232 Secs. 57, 58)?",
     "answer": "A voting trust may not exceed five years at any one time, except one required as a condition of a loan, which may exceed five years but expires automatically upon full payment of the loan. A proxy is valid only for the meeting intended unless otherwise provided, and never for more than five years at any one time.",
     "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
+  },
+  {
+    "id": "fc-rfbt-107",
+    "subjectCode": "RFBT",
+    "question": "Define \"insolvent\" under FRIA (RA 10142 Sec. 4).",
+    "answer": "A debtor that is generally unable to pay its liabilities as they fall due in the ordinary course of business, OR whose liabilities are greater than its assets.",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "fc-rfbt-108",
+    "subjectCode": "RFBT",
+    "question": "Which entities are excluded from the definition of \"debtor\" under FRIA (RA 10142 Sec. 4)?",
+    "answer": "Banks, insurance companies, pre-need companies, and national and local government agencies or units.",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "fc-rfbt-109",
+    "subjectCode": "RFBT",
+    "question": "What approvals does a stock corporation need to file a voluntary rehabilitation petition under FRIA Sec. 12?",
+    "answer": "Majority vote of the board of directors, plus authorization by stockholders representing at least 2/3 of the outstanding capital stock in a meeting called for the purpose.",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "fc-rfbt-110",
+    "subjectCode": "RFBT",
+    "question": "Within what period must the court issue a Commencement Order under FRIA Sec. 16?",
+    "answer": "Within five (5) working days from the filing of the petition, if the petition is sufficient in form and substance.",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "fc-rfbt-111",
+    "subjectCode": "RFBT",
+    "question": "Name the key effects of a Commencement Order under FRIA Sec. 17.",
+    "answer": "Vests the rehabilitation receiver with powers; voids extrajudicial seizure/foreclosure of debtor's property; voids set-offs after the commencement date; voids liens perfected after the commencement date; consolidates all proceedings by and against the debtor in the rehabilitation court.",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "fc-rfbt-112",
+    "subjectCode": "RFBT",
+    "question": "When is a rehabilitation plan deemed approved by a class of creditors under FRIA?",
+    "answer": "When members of the class holding more than 50% of the total claims of that class vote in favor of the plan.",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "fc-rfbt-113",
+    "subjectCode": "RFBT",
+    "question": "What are the requisites for court \"cram-down\" of a rehabilitation plan rejected by creditors under FRIA?",
+    "answer": "(1) Plan complies with the Act; (2) rehabilitation receiver recommends confirmation; (3) owners/shareholders lose at least their controlling interest; (4) objecting class would likely receive compensation with a net present value greater than in liquidation.",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "fc-rfbt-114",
+    "subjectCode": "RFBT",
+    "question": "What is the threshold for creditors to file involuntary liquidation of a juridical debtor under FRIA Sec. 91?",
+    "answer": "Three or more creditors whose aggregate claims are at least P1,000,000 or at least 25% of the subscribed capital stock or partners' contributions, whichever is higher.",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "fc-rfbt-115",
+    "subjectCode": "RFBT",
+    "question": "What votes are needed to approve an individual debtor's proposed agreement in suspension of payments under FRIA?",
+    "answer": "At least 2/3 of the creditors voting must unite on the proposal, AND their claims must amount to at least 3/5 of the debtor's total liabilities stated in the petition.",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "fc-rfbt-116",
+    "subjectCode": "RFBT",
+    "question": "State the effects of a Liquidation Order on a juridical debtor (FRIA Sec. 113).",
+    "answer": "Debtor deemed dissolved; title to non-exempt assets vests in the liquidator; contracts deemed terminated/breached unless the liquidator affirms within 90 days and the other party agrees; no separate collection suits for unsecured claims; no foreclosure for 180 days.",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
+  },
+  {
+    "id": "fc-rfbt-117",
+    "subjectCode": "RFBT",
+    "question": "How does PDIC treat a depositor's deposits in different branches of the same bank, and in different banks?",
+    "answer": "Deposits in the same right and capacity in all branches of the same bank are added together and insured up to P1,000,000; the P1,000,000 maximum applies separately per bank.",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "fc-rfbt-118",
+    "subjectCode": "RFBT",
+    "question": "How is the \"insured deposit\" computed if the depositor has an obligation to the closed bank (RA 3591 as amended)?",
+    "answer": "Insured deposit = deposits net of the depositor's obligations to the bank as of closure, but not exceeding the P1,000,000 MDIC (net first, then apply the cap).",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "fc-rfbt-119",
+    "subjectCode": "RFBT",
+    "question": "Which deposits does PDIC NOT insure (RA 3591 as amended by RA 9576)?",
+    "answer": "Investment products (bonds, securities, trust/UITF); fictitious or fraudulent accounts; accounts from unsafe and unsound banking practices; deposits found to be proceeds of unlawful activity under the AMLA.",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "fc-rfbt-120",
+    "subjectCode": "RFBT",
+    "question": "What is the range of the fine under BP 22?",
+    "answer": "Not less than the amount of the check but not more than double its amount, in no case exceeding P200,000 (alternatively or with imprisonment of 30 days to 1 year).",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "fc-rfbt-121",
+    "subjectCode": "RFBT",
+    "question": "What is the prescriptive period for BP 22 violations, and why?",
+    "answer": "Four years, under Act No. 3326, because BP 22 is punished by imprisonment of more than one month but less than two years.",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "fc-rfbt-122",
+    "subjectCode": "RFBT",
+    "question": "Does RA 1405 bar garnishment of a peso deposit to satisfy a judgment?",
+    "answer": "No. Garnishment is not the \"examination or inquiry\" prohibited by RA 1405 (China Banking Corp. v. Ortega); but foreign currency deposits are exempt from garnishment under RA 6426.",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "fc-rfbt-123",
+    "subjectCode": "RFBT",
+    "question": "When may the CIR inquire into bank deposits under NIRC Sec. 6(F)?",
+    "answer": "(1) Deposits of a decedent, to determine the gross estate; (2) deposits of a taxpayer applying for compromise due to financial incapacity, who must waive RA 1405 in writing; (3) upon foreign tax authority request under a tax treaty (RA 10021).",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "fc-rfbt-124",
+    "subjectCode": "RFBT",
+    "question": "What are the TILA (RA 3765) criminal penalty, prescriptive period for civil action, and effect on the contract?",
+    "answer": "Willful violation: fine of P1,000 to P5,000, or 6 months to 1 year imprisonment, or both. Civil action: within 1 year from the violation. The contract remains valid and enforceable.",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
+  },
+  {
+    "id": "fc-rfbt-125",
+    "subjectCode": "RFBT",
+    "question": "List the circumstances that make a transaction \"suspicious\" under AMLA Sec. 3(b-1).",
+    "answer": "No underlying legal/trade obligation or economic justification; client not properly identified; amount not commensurate with business or financial capacity; structured to avoid reporting; deviation from client's profile; related to an unlawful activity; or analogous circumstances. Reportable regardless of amount.",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "fc-rfbt-126",
+    "subjectCode": "RFBT",
+    "question": "What is the covered transaction threshold for jewelry dealers / dealers in precious metals and stones?",
+    "answer": "Cash transactions in excess of P1,000,000 (RA 10365).",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "fc-rfbt-127",
+    "subjectCode": "RFBT",
+    "question": "Who compose the AMLC (RA 9160 Sec. 7)?",
+    "answer": "BSP Governor (Chairperson), Insurance Commissioner and SEC Chairperson (members).",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "fc-rfbt-128",
+    "subjectCode": "RFBT",
+    "question": "How does the AMLC obtain a bank inquiry order under Sec. 11 as amended by RA 10167?",
+    "answer": "Ex parte application to the Court of Appeals, upon probable cause; the CA must act within 24 hours. No notice to the depositor.",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "fc-rfbt-129",
+    "subjectCode": "RFBT",
+    "question": "Describe civil forfeiture under the AMLA.",
+    "answer": "In rem action filed by the AMLC through the OSG in the RTC; independent of criminal prosecution; preponderance of evidence (A.M. No. 05-11-04-SC).",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "fc-rfbt-130",
+    "subjectCode": "RFBT",
+    "question": "What is the penalty for money laundering under Sec. 4(a)-(d), as amended by RA 10365?",
+    "answer": "Imprisonment of 7 to 14 years and a fine of not less than P3,000,000 but not more than twice the value of the property involved.",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "fc-rfbt-131",
+    "subjectCode": "RFBT",
+    "question": "What does AMLA Sec. 16 (political harassment) prohibit?",
+    "answer": "Filing an ML case against, or freezing/attaching/forfeiting assets of, a candidate for electoral office to his prejudice during an election period.",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "fc-rfbt-132",
+    "subjectCode": "RFBT",
+    "question": "What changes did RA 11521 (2021) make to the AMLA?",
+    "answer": "Added real estate developers/brokers (cash > P7.5M) and offshore gaming operators as covered persons; made tax evasion > P25M per taxable year a predicate crime; empowered AMLC to implement targeted financial sanctions and strengthened its investigative powers.",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "fc-rfbt-133",
+    "subjectCode": "RFBT",
+    "question": "Which customer accounts are prohibited and which are allowed under AMLA Sec. 9(a)?",
+    "answer": "Prohibited: anonymous accounts, accounts under fictitious names, and similar accounts. Allowed: peso and foreign currency non-checking numbered accounts, if the customer's true identity is established.",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "fc-rfbt-134",
+    "subjectCode": "RFBT",
+    "question": "How are terrorism-financing funds frozen (RA 10168 / RA 11479)?",
+    "answer": "AMLC itself issues an ex parte freeze order for up to 20 days, extendible by the Court of Appeals up to 6 months.",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
+  },
+  {
+    "id": "fc-rfbt-135",
+    "subjectCode": "RFBT",
+    "question": "What is the term of a trademark registration, and when is the post-registration declaration of actual use due (RA 8293)?",
+    "answer": "10 years, renewable every 10 years; declaration of actual use within 1 year from the 5th anniversary of registration (plus the DAU within 3 years from filing of the application).",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "fc-rfbt-136",
+    "subjectCode": "RFBT",
+    "question": "How is the copyright term computed for an individual author (RA 8293 Secs. 213-214)?",
+    "answer": "Life of the author plus 50 years, counted from January 1 of the year following the author's death.",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "fc-rfbt-137",
+    "subjectCode": "RFBT",
+    "question": "What are the terms of protection for utility models and industrial designs (RA 8293)?",
+    "answer": "Utility model: 7 years from filing, non-renewable. Industrial design: 5 years, renewable for two consecutive 5-year periods (maximum 15 years).",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "fc-rfbt-138",
+    "subjectCode": "RFBT",
+    "question": "What are the four fair-use factors under RA 8293 Sec. 185?",
+    "answer": "(1) Purpose and character of the use; (2) nature of the work; (3) amount and substantiality of the portion used; (4) effect on the potential market or value of the work.",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "fc-rfbt-139",
+    "subjectCode": "RFBT",
+    "question": "Distinguish trademark infringement from unfair competition (RA 8293 Secs. 155, 168).",
+    "answer": "Infringement: registered mark required; fraudulent intent not essential. Unfair competition: passing off goods/business as another's; no registration required; fraudulent intent essential.",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "fc-rfbt-140",
+    "subjectCode": "RFBT",
+    "question": "What is the patent grace period for an inventor's own disclosure (RA 8293 Sec. 25)?",
+    "answer": "Disclosure by the inventor within 12 months before the filing or priority date does not destroy novelty.",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "fc-rfbt-141",
+    "subjectCode": "RFBT",
+    "question": "Who owns a commissioned work and its copyright under RA 8293 Sec. 178.4?",
+    "answer": "The person who commissioned and paid for it owns the work; the creator keeps the copyright unless there is a written stipulation to the contrary.",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "fc-rfbt-142",
+    "subjectCode": "RFBT",
+    "question": "State the lawful criteria for processing personal information under RA 10173 Sec. 12.",
+    "answer": "Consent; performance of a contract with the data subject; legal obligation of the controller; vital interests of the data subject; national emergency/public order; legitimate interests of the controller or third party (unless overridden by the data subject's rights).",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "fc-rfbt-143",
+    "subjectCode": "RFBT",
+    "question": "What are the penalties for unauthorized processing under RA 10173 Sec. 25?",
+    "answer": "Personal information: 1-3 years and P500,000-P2,000,000. Sensitive personal information: 3-6 years and P500,000-P4,000,000.",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)"
+  },
+  {
+    "id": "fc-rfbt-144",
+    "subjectCode": "RFBT",
+    "question": "What is the duration of the implied warranty on new consumer products (RA 7394 Art. 67)?",
+    "answer": "Not less than 60 days nor more than 1 year following the sale.",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "fc-rfbt-145",
+    "subjectCode": "RFBT",
+    "question": "What is a pyramid sales scheme under the Consumer Act (Art. 53), and is it allowed?",
+    "answer": "A chain distribution plan where participants are compensated mainly for recruiting others rather than for sales to consumers; it is prohibited.",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "fc-rfbt-146",
+    "subjectCode": "RFBT",
+    "question": "What is the nature of a manufacturer's liability for defective products under RA 7394 Art. 97, and its defenses?",
+    "answer": "Strict liability (independent of fault). Defenses: did not place the product on the market; the defect does not exist; or the consumer or a third party is solely at fault.",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "fc-rfbt-147",
+    "subjectCode": "RFBT",
+    "question": "What is the market-share presumption of dominance under RA 10667 Sec. 27?",
+    "answer": "Rebuttable presumption of dominance at a market share of at least 50% (unless the PCC sets a new threshold). Dominance itself is lawful; only its abuse is prohibited.",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "fc-rfbt-148",
+    "subjectCode": "RFBT",
+    "question": "Give examples of abuse of dominant position under RA 10667 Sec. 27.",
+    "answer": "Predatory pricing (selling below cost to drive out competitors); imposing barriers to entry; unjustified price discrimination; tying/bundling conditions; limiting production or markets to the prejudice of consumers.",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "fc-rfbt-149",
+    "subjectCode": "RFBT",
+    "question": "What are the statutory base administrative fines under RA 10667 Sec. 29?",
+    "answer": "First offense: up to P100M; second offense: P100M to P250M (as adjusted by the PCC).",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "fc-rfbt-150",
+    "subjectCode": "RFBT",
+    "question": "What are the criminal penalties for per se cartel agreements under RA 10667 Sec. 30?",
+    "answer": "Imprisonment of 2 to 7 years and a fine of P50M to P250M, imposed on responsible officers for Sec. 14(a) and (b) agreements (price fixing, bid rigging, output limitation, market allocation).",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "fc-rfbt-151",
+    "subjectCode": "RFBT",
+    "question": "What does the PCC Leniency Program (RA 10667 Sec. 35) grant?",
+    "answer": "Immunity from suit or reduced fines for a cartel participant that voluntarily discloses the agreement and fully cooperates, subject to conditions.",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "fc-rfbt-152",
+    "subjectCode": "RFBT",
+    "question": "What is the PCC merger review period under RA 10667 Sec. 17?",
+    "answer": "30 days initial review, plus up to 60 days if more information is needed; total not to exceed 90 days from notification. Inaction = deemed approved.",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "fc-rfbt-153",
+    "subjectCode": "RFBT",
+    "question": "Which agreements are subject to the rule of reason (not per se) under RA 10667 Sec. 14(c)?",
+    "answer": "Agreements other than those in Sec. 14(a) and (b) that have the object or effect of substantially preventing, restricting or lessening competition, unless they contribute to improving production, distribution or technical/economic progress while allowing consumers a fair share of the benefits.",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
+  },
+  {
+    "id": "fc-rfbt-154",
+    "subjectCode": "RFBT",
+    "question": "What is the Anti-Red Tape Authority (ARTA)?",
+    "answer": "The agency created under RA 11032 Sec. 17, attached to the Office of the President, that implements and oversees anti-red tape and ease-of-doing-business policy and investigates violations.",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "fc-rfbt-155",
+    "subjectCode": "RFBT",
+    "question": "What must a Citizen's Charter contain under RA 11032 Sec. 6?",
+    "answer": "Checklist of requirements; step-by-step procedure; person/office responsible for each step; maximum processing time; documents to present; fees; and procedure for filing complaints.",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "fc-rfbt-156",
+    "subjectCode": "RFBT",
+    "question": "May the processing periods under RA 11032 be extended?",
+    "answer": "Yes, only once, for the same number of days, as stated in the Citizen's Charter, with prior written notice to the applicant of the reason and new release date (e.g., highly technical: 20 + 20 = 40 working days max).",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "fc-rfbt-157",
+    "subjectCode": "RFBT",
+    "question": "What are the penalties for violations of RA 11032 Sec. 21?",
+    "answer": "1st offense: 6 months suspension. 2nd offense (or fixing): dismissal, perpetual disqualification, forfeiture of retirement benefits, imprisonment of 1-6 years, and fine of P500,000-P2,000,000.",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "fc-rfbt-158",
+    "subjectCode": "RFBT",
+    "question": "What is the Central Business Portal (CBP)?",
+    "answer": "The DICT-run online system under RA 11032 that receives business registration and permit applications and links the agencies involved, so applicants need not go to each office.",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "fc-rfbt-159",
+    "subjectCode": "RFBT",
+    "question": "What is the effect of the Approved Budget for the Contract (ABC) in government procurement?",
+    "answer": "It is the ceiling for acceptable bids; bids exceeding the ABC are not accepted (RA 12009).",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "fc-rfbt-160",
+    "subjectCode": "RFBT",
+    "question": "If the lowest calculated bidder fails post-qualification, what does the BAC do?",
+    "answer": "It post-qualifies the bidder with the next lowest calculated bid, and so on, until a bidder passes; if none passes, it declares a failure of bidding.",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "fc-rfbt-161",
+    "subjectCode": "RFBT",
+    "question": "What is the required composition of the Bids and Awards Committee under RA 12009?",
+    "answer": "Five (5) or seven (7) members designated by the Head of the Procuring Entity, chaired by an official at least a third-ranking permanent official of the procuring entity other than the HoPE; 1-year renewable term (RA 12009 Sec. 41).",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "fc-rfbt-162",
+    "subjectCode": "RFBT",
+    "question": "What is PhilGEPS and the PhilGEPS eMarketplace under RA 12009?",
+    "answer": "PhilGEPS is the single portal and official source of government procurement information; the eMarketplace is its online platform for buying common-use supplies and other goods/services, including from the DBM Procurement Service.",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "fc-rfbt-163",
+    "subjectCode": "RFBT",
+    "question": "Name transparency features of the New Government Procurement Act (RA 12009).",
+    "answer": "Beneficial ownership disclosure by bidders; publication through PhilGEPS; observers in BAC proceedings; MEARB value-for-money evaluation.",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
+  },
+  {
+    "id": "fc-rfbt-164",
+    "subjectCode": "RFBT",
+    "question": "What separation pay is due for redundancy or labor-saving devices (Labor Code Art. 298)?",
+    "answer": "At least 1 month pay or 1 month pay per year of service, whichever is higher; a fraction of at least 6 months counts as 1 year.",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
+  },
+  {
+    "id": "fc-rfbt-165",
+    "subjectCode": "RFBT",
+    "question": "What separation pay is due for retrenchment or closure not due to serious losses (Art. 298)?",
+    "answer": "1 month pay or at least 1/2 month pay per year of service, whichever is higher; a fraction of at least 6 months counts as 1 year. No separation pay if closure is due to serious business losses.",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
+  },
+  {
+    "id": "fc-rfbt-166",
+    "subjectCode": "RFBT",
+    "question": "How is retirement pay computed under Labor Code Art. 302 (RA 7641)?",
+    "answer": "Age 60-65 with at least 5 years of service: 1/2 month salary per year of service, where 1/2 month = 22.5 days (15 days + 2.5 days of 13th month + 5 days SIL).",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
+  },
+  {
+    "id": "fc-rfbt-167",
+    "subjectCode": "RFBT",
+    "question": "What are the just causes for termination under Labor Code Art. 297?",
+    "answer": "Serious misconduct/willful disobedience; gross and habitual neglect; fraud or willful breach of trust; crime against the employer, his family or representative; analogous causes.",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
+  },
+  {
+    "id": "fc-rfbt-168",
+    "subjectCode": "RFBT",
+    "question": "What are the authorized causes for termination under Labor Code Arts. 298-299?",
+    "answer": "Installation of labor-saving devices, redundancy, retrenchment, closure or cessation of business (Art. 298); and disease not curable within 6 months whose continued employment is prejudicial (Art. 299). All require 30-day notice to the employee and DOLE (except disease), and separation pay as provided.",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
+  },
+  {
+    "id": "fc-rfbt-169",
+    "subjectCode": "RFBT",
+    "question": "What is the maximum period of probationary employment (Labor Code Art. 296)?",
+    "answer": "Six (6) months from the start of work, unless covered by an apprenticeship agreement stipulating a longer period; an employee allowed to work after probation is deemed regular.",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
+  },
+  {
+    "id": "fc-rfbt-170",
+    "subjectCode": "RFBT",
+    "question": "What are the pay rates for work on a regular holiday and a special non-working day (first 8 hours)?",
+    "answer": "Regular holiday worked: 200% of daily wage (unworked: 100%). Special non-working day worked: 130% (unworked: no work, no pay unless policy provides otherwise).",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
+  },
+  {
+    "id": "fc-rfbt-171",
+    "subjectCode": "RFBT",
+    "question": "What does RA 11210 (Expanded Maternity Leave Law) grant?",
+    "answer": "105 days paid leave for live birth (any mode of delivery); +15 days for solo parents; 60 days for miscarriage/emergency termination; option to allocate up to 7 days to the father. SSS: at least 3 monthly contributions in the 12 months before the semester of contingency.",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
+  },
+  {
+    "id": "fc-rfbt-172",
+    "subjectCode": "RFBT",
+    "question": "When is an SSS member entitled to a monthly retirement pension (RA 11199)?",
+    "answer": "At least 120 monthly contributions, and either age 60 and separated from employment/self-employment, or age 65. Fewer than 120 contributions: lump sum.",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
+  },
+  {
+    "id": "fc-rfbt-173",
+    "subjectCode": "RFBT",
+    "question": "What is the penalty for late remittance of SSS contributions under RA 11199 Sec. 22(a)?",
+    "answer": "2% per month on the unremitted contributions from the due date until paid (reduced from 3% under the old law).",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
   }
 ]
