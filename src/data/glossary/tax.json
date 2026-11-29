@@ -268,5 +268,455 @@
     "meaning": "Tax Reform for Acceleration and Inclusion Act (RA 10963), effective 2018",
     "reference": "RA 10963",
     "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "gl-tax-031",
+    "subjectCode": "TAX",
+    "answer": "LIFEBLOOD",
+    "clue": "Doctrine that taxes are essential for government survival",
+    "meaning": "Principle that taxes are vital to the State; collection cannot be unduly halted",
+    "reference": "Principles of taxation",
+    "topic": "Principles of Taxation & Tax Administration"
+  },
+  {
+    "id": "gl-tax-032",
+    "subjectCode": "TAX",
+    "answer": "PASSIVE",
+    "clue": "Income like bank interest or dividends taxed at final rates",
+    "meaning": "Income earned without active effort, generally subject to final withholding tax",
+    "reference": "NIRC Sec. 24(B) as amended by RA 12214",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)"
+  },
+  {
+    "id": "gl-tax-033",
+    "subjectCode": "TAX",
+    "answer": "RCIT",
+    "clue": "25% regular corporate income tax, or 20% for MSMEs (abbr.)",
+    "meaning": "Regular corporate income tax: 25% of net income, or 20% for qualifying MSMEs",
+    "reference": "NIRC Sec. 27(A) as amended by RA 11534",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "gl-tax-034",
+    "subjectCode": "TAX",
+    "answer": "BPRT",
+    "clue": "15% tax on profits remitted by a Philippine branch abroad (abbr.)",
+    "meaning": "Branch profit remittance tax: 15% on profits sent by a local branch to its head office",
+    "reference": "NIRC Sec. 28(A)(5)",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "gl-tax-035",
+    "subjectCode": "TAX",
+    "answer": "NOLCO",
+    "clue": "Net operating loss carried over for 3 years (abbr.)",
+    "meaning": "Net operating loss carry-over deducted from gross income in the next 3 years",
+    "reference": "NIRC Sec. 34(D)(3)",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "gl-tax-036",
+    "subjectCode": "TAX",
+    "answer": "DIVIDEND",
+    "clue": "Corporate profit share exempt when paid between domestic firms",
+    "meaning": "Distribution of corporate earnings; generally exempt between domestic corporations",
+    "reference": "NIRC Sec. 27(D)(4)",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "gl-tax-037",
+    "subjectCode": "TAX",
+    "answer": "NRFC",
+    "clue": "Foreign corporation not doing business here, taxed at 25% gross (abbr.)",
+    "meaning": "Nonresident foreign corporation: taxed at 25% final tax on Philippine gross income",
+    "reference": "NIRC Sec. 28(B)(1)",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)"
+  },
+  {
+    "id": "gl-tax-038",
+    "subjectCode": "TAX",
+    "answer": "TRUST",
+    "clue": "Arrangement where a fiduciary holds property for a beneficiary",
+    "meaning": "Fiduciary arrangement managing assets; taxed like an individual if irrevocable",
+    "reference": "NIRC Sec. 60",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "gl-tax-039",
+    "subjectCode": "TAX",
+    "answer": "GRANTOR",
+    "clue": "Creator of a trust, taxed on income of a revocable one",
+    "meaning": "Person who establishes a trust and remains taxable if it is revocable",
+    "reference": "NIRC Sec. 63",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "gl-tax-040",
+    "subjectCode": "TAX",
+    "answer": "FIDUCIARY",
+    "clue": "Executor, administrator or trustee who files a trust or estate return",
+    "meaning": "Guardian, trustee, executor or administrator managing property and filing returns",
+    "reference": "NIRC Secs. 22(J), 65",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "gl-tax-041",
+    "subjectCode": "TAX",
+    "answer": "REVOCABLE",
+    "clue": "Type of trust whose income is taxed to the grantor, not the trust",
+    "meaning": "Describes a trust whose creator can revest title; income is taxed to the creator",
+    "reference": "NIRC Sec. 63",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "gl-tax-042",
+    "subjectCode": "TAX",
+    "answer": "CONSORTIUM",
+    "clue": "Construction or energy joint venture excluded from corporate tax",
+    "meaning": "Joint venture for construction or energy contracts excluded from corporate tax",
+    "reference": "NIRC Sec. 22(B)",
+    "topic": "Partnerships, Estates & Trusts Taxation"
+  },
+  {
+    "id": "gl-tax-043",
+    "subjectCode": "TAX",
+    "answer": "AGENT",
+    "clue": "Payor required to deduct and remit tax at source: withholding ___",
+    "meaning": "Payor legally obliged to deduct, withhold and remit taxes to the BIR",
+    "reference": "NIRC Secs. 22(K), 57",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "gl-tax-044",
+    "subjectCode": "TAX",
+    "answer": "ALPHALIST",
+    "clue": "Alphabetical list of payees attached to withholding returns",
+    "meaning": "BIR schedule listing employees or payees, income paid and taxes withheld",
+    "reference": "RR 2-98 as amended",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "gl-tax-045",
+    "subjectCode": "TAX",
+    "answer": "PAYABLE",
+    "clue": "Under EOPT, withholding applies when income becomes ___",
+    "meaning": "Status triggering the duty to deduct and withhold tax under the EOPT Act",
+    "reference": "NIRC Sec. 58(C) as amended by RA 11976",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "gl-tax-046",
+    "subjectCode": "TAX",
+    "answer": "REMITTANCE",
+    "clue": "Act of paying withheld taxes over to the BIR",
+    "meaning": "Transfer of deducted taxes by the withholding agent to the BIR",
+    "reference": "NIRC Sec. 58(A)",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)"
+  },
+  {
+    "id": "gl-tax-047",
+    "subjectCode": "TAX",
+    "answer": "DONEE",
+    "clue": "Recipient of a gift inter vivos",
+    "meaning": "Person who receives a gratuitous transfer during the giver's lifetime",
+    "reference": "NIRC Sec. 98",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "gl-tax-048",
+    "subjectCode": "TAX",
+    "answer": "VANISHING",
+    "clue": "___ deduction: estate relief for property taxed within 5 years",
+    "meaning": "Estate deduction (100% down to 20%) for property previously taxed within 5 years",
+    "reference": "NIRC Sec. 86(A)(5)",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "gl-tax-049",
+    "subjectCode": "TAX",
+    "answer": "CONJUGAL",
+    "clue": "Share of surviving spouse deducted to get net taxable estate",
+    "meaning": "Marital property regime; the surviving spouse's half is deducted from net estate",
+    "reference": "NIRC Sec. 86(C)",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)"
+  },
+  {
+    "id": "gl-tax-050",
+    "subjectCode": "TAX",
+    "answer": "INPUT",
+    "clue": "VAT paid on purchases, credited against VAT on sales",
+    "meaning": "VAT paid on domestic purchases or imports, credited against tax on sales",
+    "reference": "NIRC Sec. 110(A)",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "gl-tax-051",
+    "subjectCode": "TAX",
+    "answer": "OUTPUT",
+    "clue": "12% VAT charged by a registered seller on taxable sales",
+    "meaning": "VAT due on the sale or lease of taxable goods, properties or services",
+    "reference": "NIRC Sec. 110(A)",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "gl-tax-052",
+    "subjectCode": "TAX",
+    "answer": "ZERORATED",
+    "clue": "Export sales taxed at 0% VAT with creditable input tax",
+    "meaning": "Taxable at 0% VAT while allowing credit or refund of related input VAT",
+    "reference": "NIRC Secs. 106(A)(2), 108(B)",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "gl-tax-053",
+    "subjectCode": "TAX",
+    "answer": "NRDSP",
+    "clue": "Foreign digital service provider subject to 12% VAT (abbr.)",
+    "meaning": "Nonresident digital service provider required to register if PH sales exceed P3M",
+    "reference": "NIRC Sec. 108-A; RA 12023",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "gl-tax-054",
+    "subjectCode": "TAX",
+    "answer": "INVOICE",
+    "clue": "Primary document substantiating output and input VAT under EOPT",
+    "meaning": "Sales document replacing official receipts as primary VAT evidence under EOPT",
+    "reference": "NIRC Sec. 113 as amended by RA 11976",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions"
+  },
+  {
+    "id": "gl-tax-055",
+    "subjectCode": "TAX",
+    "answer": "CARRIER",
+    "clue": "Domestic land passenger or international cargo ___ taxed at 3%",
+    "meaning": "Transport operator subject to 3% common or international percentage tax",
+    "reference": "NIRC Secs. 117-118",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "gl-tax-056",
+    "subjectCode": "TAX",
+    "answer": "FRANCHISE",
+    "clue": "Tax of 2% on gas/water utilities or 3% on non-VAT broadcasters",
+    "meaning": "Percentage tax of 2% on gas/water utilities and 3% on <=P10M broadcasters",
+    "reference": "NIRC Sec. 119",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "gl-tax-057",
+    "subjectCode": "TAX",
+    "answer": "AMUSEMENT",
+    "clue": "Percentage tax on cockpits (18%), pro basketball (15%) or racetracks (30%)",
+    "meaning": "Tax of 10% to 30% on gross receipts of boxing, basketball, clubs and racetracks",
+    "reference": "NIRC Sec. 125",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "gl-tax-058",
+    "subjectCode": "TAX",
+    "answer": "OVERSEAS",
+    "clue": "10% tax on ___ dispatch or call originating from the Philippines",
+    "meaning": "Describes dispatches or calls sent abroad from the Philippines, taxed at 10%",
+    "reference": "NIRC Sec. 120",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "gl-tax-059",
+    "subjectCode": "TAX",
+    "answer": "STT",
+    "clue": "0.1% tax on sales of listed shares under CMEPA (abbr.)",
+    "meaning": "Stock transaction tax: 0.1% of gross selling price on listed shares via PSE",
+    "reference": "NIRC Sec. 127 as amended by RA 12214",
+    "topic": "Percentage Taxes"
+  },
+  {
+    "id": "gl-tax-060",
+    "subjectCode": "TAX",
+    "answer": "SPECIFIC",
+    "clue": "Excise tax based on weight, volume or physical unit",
+    "meaning": "Excise tax computed per unit of weight, volume or quantity, as on fuel or drinks",
+    "reference": "NIRC Sec. 129",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "gl-tax-061",
+    "subjectCode": "TAX",
+    "answer": "ADVALOREM",
+    "clue": "Excise tax based on selling price or specified value",
+    "meaning": "Excise tax imposed as a percentage of selling price or market value",
+    "reference": "NIRC Sec. 129",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "gl-tax-062",
+    "subjectCode": "TAX",
+    "answer": "COSMETIC",
+    "clue": "Invasive ___ procedures are subject to a 5% excise tax",
+    "meaning": "Describes invasive aesthetic procedures taxed at 5% on gross receipts",
+    "reference": "NIRC Sec. 150-A",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "gl-tax-063",
+    "subjectCode": "TAX",
+    "answer": "ROYALTY",
+    "clue": "Large-scale metallic mining levy under RA 12253",
+    "meaning": "5% inside mineral reservations or 1%-5% margin-based outside under RA 12253",
+    "reference": "NIRC Sec. 151-A; RA 12253",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "gl-tax-064",
+    "subjectCode": "TAX",
+    "answer": "WINDFALL",
+    "clue": "___ profits tax: 1%-10% tiered mining levy when margin exceeds 30%",
+    "meaning": "Tiered 1%-10% non-deductible mining tax imposed when profit margin exceeds 30%",
+    "reference": "NIRC Sec. 151-B; RA 12253",
+    "topic": "Excise Taxes"
+  },
+  {
+    "id": "gl-tax-065",
+    "subjectCode": "TAX",
+    "answer": "DST",
+    "clue": "Tax on documents, loan agreements, shares and deeds (abbr.)",
+    "meaning": "Documentary stamp tax: excise tax on legal instruments, rights and transfers",
+    "reference": "NIRC Sec. 173",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "gl-tax-066",
+    "subjectCode": "TAX",
+    "answer": "STAMP",
+    "clue": "Documentary ___ tax, payable within 5 days after month-end",
+    "meaning": "Mark or payment proving tax on legal instruments; required for court admission",
+    "reference": "NIRC Secs. 173, 200-201; RR 6-2001",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "gl-tax-067",
+    "subjectCode": "TAX",
+    "answer": "DEED",
+    "clue": "___ of sale of real property, taxed at P15 per P1,000 (1.5%)",
+    "meaning": "Written realty conveyance taxed at P15 per P1,000 of price or FMV, whichever is higher",
+    "reference": "NIRC Sec. 196",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "gl-tax-068",
+    "subjectCode": "TAX",
+    "answer": "MORTGAGE",
+    "clue": "Security instrument taxed at P40 first P5,000, then P20 per P5,000",
+    "meaning": "Property security contract taxed at P40 on first P5,000 and P20 per P5,000 excess",
+    "reference": "NIRC Sec. 195",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "gl-tax-069",
+    "subjectCode": "TAX",
+    "answer": "LEASE",
+    "clue": "Rental contract taxed at P6 first P2,000 and P2 per P1,000 excess",
+    "meaning": "Agreement to rent land or buildings taxed at P6 first P2,000, P2 per P1,000 after",
+    "reference": "NIRC Sec. 194",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "gl-tax-070",
+    "subjectCode": "TAX",
+    "answer": "CMEPA",
+    "clue": "RA 12214 cutting DST on original share issues to 0.75% (abbr.)",
+    "meaning": "Capital Markets Efficiency Promotion Act: unified 0.75% DST on shares and debt",
+    "reference": "RA 12214; NIRC Secs. 174, 179",
+    "topic": "Documentary Stamp Tax (DST)"
+  },
+  {
+    "id": "gl-tax-071",
+    "subjectCode": "TAX",
+    "answer": "SEF",
+    "clue": "Additional 1% real property tax for local school boards (abbr.)",
+    "meaning": "Special Education Fund tax: additional 1% levy on assessed value of real property",
+    "reference": "RA 7160 Sec. 235",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "gl-tax-072",
+    "subjectCode": "TAX",
+    "answer": "IDLE",
+    "clue": "Unutilized land subject to up to 5% extra local tax: ___ land",
+    "meaning": "Describes uncultivated or unimproved land taxed up to 5% of assessed value",
+    "reference": "RA 7160 Sec. 236",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "gl-tax-073",
+    "subjectCode": "TAX",
+    "answer": "LBT",
+    "clue": "Local tax on business gross sales, due Jan 20 or quarterly (abbr.)",
+    "meaning": "Local business tax imposed by cities and municipalities on gross sales or receipts",
+    "reference": "RA 7160 Secs. 143, 167",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "gl-tax-074",
+    "subjectCode": "TAX",
+    "answer": "LBAA",
+    "clue": "Board where real property assessments are appealed within 60 days (abbr.)",
+    "meaning": "Local Board of Assessment Appeals: hears property valuation appeals within 60 days",
+    "reference": "RA 7160 Sec. 226",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
+  },
+  {
+    "id": "gl-tax-075",
+    "subjectCode": "TAX",
+    "answer": "SCIT",
+    "clue": "5% tax on gross income earned in lieu of all taxes (abbr.)",
+    "meaning": "Special corporate income tax: 5% on gross income earned for export RBEs",
+    "reference": "NIRC Sec. 294(B); RA 12066",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "gl-tax-076",
+    "subjectCode": "TAX",
+    "answer": "EDR",
+    "clue": "CREATE MORE incentive regime with 20% CIT and extra deductions (abbr.)",
+    "meaning": "Enhanced Deductions Regime: 20% CIT plus extra deductions for power and training",
+    "reference": "NIRC Sec. 294(C); RA 12066",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "gl-tax-077",
+    "subjectCode": "TAX",
+    "answer": "ITH",
+    "clue": "Time-bound exemption from corporate income tax for RBEs (abbr.)",
+    "meaning": "Income tax holiday: multi-year income tax exemption granted to registered projects",
+    "reference": "NIRC Sec. 294(A); RA 12066",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "gl-tax-078",
+    "subjectCode": "TAX",
+    "answer": "BMBE",
+    "clue": "Micro enterprise with <=P3M assets exempt from income tax (abbr.)",
+    "meaning": "Barangay micro business enterprise: <=P3M assets ex-land, exempt from income tax",
+    "reference": "RA 9178",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "gl-tax-079",
+    "subjectCode": "TAX",
+    "answer": "RBELT",
+    "clue": "Up to 2% local tax on RBE gross income under CREATE MORE (abbr.)",
+    "meaning": "RBE local tax: up to 2% of gross income in lieu of local taxes during ITH or EDR",
+    "reference": "NIRC Sec. 294(F); RA 12066",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
+  },
+  {
+    "id": "gl-tax-080",
+    "subjectCode": "TAX",
+    "answer": "TREATY",
+    "clue": "Bilateral pact relieving double taxation on cross-border income",
+    "meaning": "International tax agreement setting preferential rates and permanent establishment rules",
+    "reference": "NIRC Sec. 32(B)(5); RMO 14-2021",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
   }
 ]
