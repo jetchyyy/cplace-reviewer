@@ -363,7 +363,7 @@
     "id": "gl-mas-041",
     "subjectCode": "MAS",
     "answer": "CVP",
-    "clue": "Analysis linking cost, volume and profit for short-run planning (abbr.)",
+    "clue": "Analysis linking prices, volume of activity and costs to profit (abbr.)",
     "meaning": "Study of how changes in costs, prices and volume affect operating income",
     "reference": "CVP analysis",
     "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
@@ -381,7 +381,7 @@
     "id": "gl-mas-043",
     "subjectCode": "MAS",
     "answer": "STATIC",
-    "clue": "Fixed budget prepared for only one planned level of activity",
+    "clue": "Fixed budget prepared for one planned activity level, unlike a flexible budget",
     "meaning": "Budget based on a single planned volume and not adjusted for actual activity",
     "reference": "Budgeting",
     "topic": "Master & Flexible Budgeting"
@@ -462,7 +462,7 @@
     "id": "gl-mas-052",
     "subjectCode": "MAS",
     "answer": "BOTTLENECK",
-    "clue": "Limiting resource or operation that restricts total system output",
+    "clue": "Process constraint whose limited capacity restricts total system output",
     "meaning": "Constraint in a process whose limited capacity determines maximum output",
     "reference": "Theory of constraints",
     "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
@@ -525,7 +525,7 @@
     "id": "gl-mas-059",
     "subjectCode": "MAS",
     "answer": "ROE",
-    "clue": "Net income divided by average common shareholders' equity (abbr.)",
+    "clue": "Net income divided by average shareholders' equity (abbr.)",
     "meaning": "Return on equity: profitability earned per peso of shareholders' investment",
     "reference": "Financial statement analysis",
     "topic": "Financial Management Fundamentals & Financial Statement Analysis"
@@ -588,7 +588,7 @@
     "id": "gl-mas-066",
     "subjectCode": "MAS",
     "answer": "HURDLE",
-    "clue": "Minimum required rate of return a project must earn: ___ rate",
+    "clue": "Minimum return a project must clear, also called the cutoff rate: ___ rate",
     "meaning": "Minimum acceptable discount rate used to screen capital investment projects",
     "reference": "Capital budgeting",
     "topic": "Capital Budgeting & Long-Term Investment Decisions"
@@ -633,7 +633,7 @@
     "id": "gl-mas-071",
     "subjectCode": "MAS",
     "answer": "DFL",
-    "clue": "Degree of financial leverage: % change in EPS over % change in EBIT (abbr.)",
+    "clue": "Ratio of % change in EPS to % change in EBIT (abbr.)",
     "meaning": "Sensitivity of earnings per share to changes in operating income (EBIT)",
     "reference": "Financial leverage",
     "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
@@ -660,7 +660,7 @@
     "id": "gl-mas-074",
     "subjectCode": "MAS",
     "answer": "PSEI",
-    "clue": "Main benchmark index of the 30 largest listed firms on the PSE (abbr.)",
+    "clue": "Main benchmark index of 30 actively traded blue-chip Philippine stocks (abbr.)",
     "meaning": "Philippine Stock Exchange Index tracking the 30 most active blue-chip listed stocks",
     "reference": "Philippine Stock Exchange",
     "topic": "Financial Markets & the Philippine Stock Exchange"
@@ -732,7 +732,7 @@
     "id": "gl-mas-082",
     "subjectCode": "MAS",
     "answer": "GDP",
-    "clue": "Total market value of final goods produced within a country's borders (abbr.)",
+    "clue": "Market value of final goods and services produced within a country (abbr.)",
     "meaning": "Gross domestic product: market value of final goods and services made domestically",
     "reference": "Macroeconomics",
     "topic": "Economic Concepts (Microeconomics & Macroeconomics)"

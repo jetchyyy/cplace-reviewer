@@ -308,7 +308,7 @@
   {
     "id": "lt-mas-035",
     "subjectCode": "MAS",
-    "statement": "Under IMA ethical standards, management accountants must keep information confidential unless legally required to disclose it.",
+    "statement": "Under IMA ethical standards, management accountants must keep information confidential unless disclosure is authorized or legally required.",
     "isTrue": true,
     "correction": "Confidentiality requires refraining from disclosing information except when authorized or legally obligated.",
     "reference": "IMA Statement of Ethical Professional Practice",
@@ -326,9 +326,9 @@
   {
     "id": "lt-mas-037",
     "subjectCode": "MAS",
-    "statement": "When sales exceed production, absorption costing reports higher operating income than variable costing.",
-    "isTrue": false,
-    "correction": "When sales exceed production, inventory declines and previously deferred fixed overhead is expensed, making variable costing income higher.",
+    "statement": "Under variable costing, fixed manufacturing overhead is expensed in full in the period incurred rather than assigned to inventory.",
+    "isTrue": true,
+    "correction": "Variable costing treats fixed manufacturing overhead as a period cost and includes only variable manufacturing costs in product cost.",
     "reference": "Variable vs. absorption costing",
     "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
   },
@@ -344,9 +344,9 @@
   {
     "id": "lt-mas-039",
     "subjectCode": "MAS",
-    "statement": "Shifting the sales mix toward products with lower contribution margin ratios lowers the breakeven point.",
+    "statement": "Shifting the sales mix toward products with lower contribution margin ratios lowers breakeven sales in pesos.",
     "isTrue": false,
-    "correction": "A shift toward lower-CM-ratio products reduces the weighted-average CM ratio and raises the breakeven point.",
+    "correction": "A shift toward lower-CM-ratio products reduces the weighted-average CM ratio and raises breakeven sales in pesos.",
     "reference": "CVP analysis: sales mix",
     "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
   },
@@ -578,7 +578,7 @@
   {
     "id": "lt-mas-065",
     "subjectCode": "MAS",
-    "statement": "Forgoing a 2/10, net 30 cash discount carries an annualized cost of roughly 36% to 37%.",
+    "statement": "Forgoing a 2/10, net 30 cash discount carries a nominal annualized cost of roughly 37%.",
     "isTrue": true,
     "correction": "Cost of forgoing discount = (2/98) x (360/20) = 36.73% (or 37.24% using a 365-day year).",
     "reference": "Trade credit",
@@ -596,7 +596,7 @@
   {
     "id": "lt-mas-067",
     "subjectCode": "MAS",
-    "statement": "For mutually exclusive projects of different sizes or lifespans, NPV is generally preferred over IRR.",
+    "statement": "For mutually exclusive projects of different sizes or cash flow timing, NPV is generally preferred over IRR.",
     "isTrue": true,
     "correction": "NPV directly measures wealth creation and assumes reinvestment at the cost of capital.",
     "reference": "Capital budgeting: NPV vs. IRR",
@@ -742,7 +742,7 @@
     "subjectCode": "MAS",
     "statement": "Expansionary monetary policy involves the central bank raising reserve requirements and selling government securities.",
     "isTrue": false,
-    "correction": "Raising reserve requirements and selling securities are contractionary; expansionary policy lowers reserves and buys securities.",
+    "correction": "Raising reserve requirements and selling securities are contractionary; expansionary policy lowers reserve requirements and buys securities.",
     "reference": "Monetary policy",
     "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
   },
