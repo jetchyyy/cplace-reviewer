@@ -787,7 +787,7 @@
     "id": "fc-tax-113",
     "subjectCode": "TAX",
     "question": "How is the excise tax on distilled spirits computed under RA 11467?",
-    "answer": "22% ad valorem on net retail price, plus a specific tax per proof liter: P59.00 in 2023, up 6% a year from 2024 (about P70.27 for 2026). Proof liters = liters x proof / 100.",
+    "answer": "22% ad valorem on net retail price, plus a specific tax per proof liter: P59.00 in 2023, P66.00 in 2024, then up 6% a year from January 1, 2025 (P69.96 for 2025; P74.16 for 2026). Proof liters = liters x proof / 100.",
     "topic": "Excise Taxes"
   },
   {
@@ -821,7 +821,7 @@
   {
     "id": "fc-tax-118",
     "subjectCode": "TAX",
-    "question": "Which cosmetic procedures are outside the 5% excise tax of Sec. 150-B?",
+    "question": "Which cosmetic procedures are outside the 5% excise tax of Sec. 150-A?",
     "answer": "Procedures that correct deformities from congenital or developmental defects, accidents or trauma, or disfiguring diseases, tumors, viruses or infections, and cases covered by the National Health Insurance Program.",
     "topic": "Excise Taxes"
   },
@@ -829,7 +829,7 @@
     "id": "fc-tax-119",
     "subjectCode": "TAX",
     "question": "Which beverages are exempt from the sweetened beverage excise tax?",
-    "answer": "Milk products, 100% natural fruit and vegetable juices, meal replacement and medically indicated beverages, ground and instant coffee, and drinks sweetened purely with coconut sap sugar or purely with steviol glycosides (Sec. 150-A).",
+    "answer": "Milk products, 100% natural fruit and vegetable juices, meal replacement and medically indicated beverages, ground and instant coffee, and drinks sweetened purely with coconut sap sugar or purely with steviol glycosides (Sec. 150-B).",
     "topic": "Excise Taxes"
   },
   {
@@ -857,7 +857,7 @@
     "id": "fc-tax-123",
     "subjectCode": "TAX",
     "question": "Who pays the 3% percentage tax under Sec. 116, and who is exempt?",
-    "answer": "Non-VAT-registered persons whose gross sales do not exceed P3,000,000 (VAT-exempt under Sec. 109(1)): 3% of quarterly gross sales. Exempt: cooperatives, self-employed and professionals with yearly gross sales of P500,000 or less, and 8% income tax electees.",
+    "answer": "Non-VAT-registered persons whose gross sales do not exceed P3,000,000 (VAT-exempt under Sec. 109(1)): 3% of quarterly gross sales. Exempt: cooperatives, and self-employed individuals or professionals who elect the 8% income tax option. (TRAIN's proposed P500,000 exemption was vetoed.)",
     "topic": "Percentage Taxes"
   },
   {
@@ -871,7 +871,7 @@
     "id": "fc-tax-125",
     "subjectCode": "TAX",
     "question": "How are international air carriers and shipping lines taxed under Sec. 118?",
-    "answer": "3% on receipts from transporting CARGO from the Philippines to another country (RA 10378). Passenger revenue is not covered. Carriers still pay 2.5% Gross Philippine Billings income tax.",
+    "answer": "3% on quarterly gross sales from transporting CARGO from the Philippines to another country (RA 10378; base updated by RA 11976). Passenger revenue is not covered. Carriers still pay 2.5% Gross Philippine Billings income tax.",
     "topic": "Percentage Taxes"
   },
   {
@@ -885,7 +885,7 @@
     "id": "fc-tax-127",
     "subjectCode": "TAX",
     "question": "What is the overseas communications tax under Sec. 120, and who is exempt?",
-    "answer": "10% of the amount paid for overseas calls or messages originating in the Philippines, paid by the person paying for the service. Exempt: the government, diplomatic services, international organizations under treaties, and news services.",
+    "answer": "10% of the amount billed for overseas calls or messages originating in the Philippines (Sec. 120(A), as amended by RA 11976), paid by the person paying for the service. Exempt: the government, diplomatic services, international organizations under treaties, and news services.",
     "topic": "Percentage Taxes"
   },
   {
@@ -934,7 +934,7 @@
     "id": "fc-tax-134",
     "subjectCode": "TAX",
     "question": "How is DST computed on a mortgage under Sec. 195?",
-    "answer": "P40 if the amount secured does not exceed P5,000, plus P20 for every additional P5,000 (or fraction). The debt instrument it secures pays its own DST under Sec. 179.",
+    "answer": "P40 if the amount secured does not exceed P5,000, plus P20 for every additional P5,000 (or fraction). If it is executed at the same time as the loan agreement or promissory note for the same loan, only one DST is imposed, on whichever yields the higher tax (Sec. 179 as amended by CMEPA; RR 19-2025).",
     "topic": "Documentary Stamp Tax (DST)"
   },
   {
@@ -983,7 +983,7 @@
     "id": "fc-tax-141",
     "subjectCode": "TAX",
     "question": "If a loan agreement and a promissory note are signed for the same loan, how many DSTs are due?",
-    "answer": "Only one: Sec. 179 imposes DST on either the loan agreement or the promissory note. A separate mortgage still pays its own DST under Sec. 195.",
+    "answer": "Only one: Sec. 179 imposes DST on either the loan agreement or the promissory note. Under CMEPA (RA 12214) and RR 19-2025, the single-DST rule also covers a mortgage or other security executed at the same time for the same loan (whichever yields the higher tax).",
     "topic": "Documentary Stamp Tax (DST)"
   },
   {
@@ -997,7 +997,7 @@
     "id": "fc-tax-143",
     "subjectCode": "TAX",
     "question": "Name key items LGUs may NOT tax under Sec. 133 of the Local Government Code.",
-    "answer": "Income tax (except on banks and financial institutions), DST, estate and donor's taxes, customs duties, goods in transit, NIRC excise and petroleum taxes, VAT or percentage taxes on sales (unless the Code allows), exported products, BMBEs and cooperatives, and the national government.",
+    "answer": "Income tax (except on banks and financial institutions), DST, estate and donor's taxes, customs duties, goods in transit, NIRC excise and petroleum taxes, VAT or percentage taxes on sales (unless the Code allows), exported products, countryside and barangay business enterprises (RA 6810) and cooperatives, and the national government.",
     "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)"
   },
   {
@@ -1094,8 +1094,8 @@
   {
     "id": "fc-tax-157",
     "subjectCode": "TAX",
-    "question": "What transitory rule did CREATE give enterprises already enjoying the 5% tax on gross income?",
-    "answer": "They may keep the 5% tax on gross income earned for 10 years from CREATE's effectivity. Enterprises with only an ITH may finish its remaining period.",
+    "question": "What transitory rule applies to enterprises that already enjoyed the 5% tax on gross income before CREATE?",
+    "answer": "CREATE originally gave 10 years; CREATE MORE (RA 12066) lets them keep the 5% tax on gross income, with its local tax exemptions, until December 31, 2034. Enterprises with only an ITH may finish its remaining period.",
     "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)"
   },
   {
