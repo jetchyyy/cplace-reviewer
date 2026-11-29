@@ -309,7 +309,7 @@
     "id": "gl-rfbt-035",
     "subjectCode": "RFBT",
     "answer": "RECTO",
-    "clue": "Civil Code rule giving alternative remedies in installment sales of movables",
+    "clue": "___ Law: alternative remedies in installment sales of movables (Art. 1484)",
     "meaning": "Art. 1484 rule giving alternative remedies on installment sales of movables",
     "reference": "Civil Code Art. 1484",
     "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
@@ -318,7 +318,7 @@
     "id": "gl-rfbt-036",
     "subjectCode": "RFBT",
     "answer": "MACEDA",
-    "clue": "RA 6552 protecting installment buyers of residential realty",
+    "clue": "___ Law: RA 6552 protecting installment buyers of residential realty",
     "meaning": "Realty Installment Buyer Act granting grace periods and cash surrender value",
     "reference": "RA 6552",
     "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)"
@@ -410,7 +410,7 @@
     "answer": "INDEMNITY",
     "clue": "Insurance principle limiting property recovery to actual loss",
     "meaning": "Rule that property insurance compensates actual loss only, never a profit",
-    "reference": "RA 10607 Sec. 96",
+    "reference": "RA 10607 Secs. 2(a), 17-18, 96",
     "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)"
   },
   {
@@ -418,7 +418,7 @@
     "subjectCode": "RFBT",
     "answer": "RESERVE",
     "clue": "Cooperative ___ fund: at least 10% of net surplus kept for stability",
-    "meaning": "Mandatory fund from cooperative net surplus (at least 10%) to absorb losses",
+    "meaning": "Fund from net surplus (10%+, or 50%+ in first 5 years) to absorb cooperative losses",
     "reference": "RA 9520 Art. 86(1)",
     "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)"
   },
@@ -464,14 +464,14 @@
     "answer": "LIQUIDATOR",
     "clue": "Officer who sells an insolvent debtor's assets and pays creditors",
     "meaning": "Officer appointed in insolvency to wind up, sell assets and distribute proceeds",
-    "reference": "RA 10142 Sec. 115",
+    "reference": "RA 10142 Secs. 4(t), 115, 119",
     "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
   },
   {
     "id": "gl-rfbt-053",
     "subjectCode": "RFBT",
     "answer": "STANDSTILL",
-    "clue": "Temporary halt on claims during out-of-court rehab talks (max 120 days)",
+    "clue": "___ period: halt on claims during out-of-court rehab talks (max 120 days)",
     "meaning": "Temporary moratorium on claims during out-of-court restructuring negotiations",
     "reference": "RA 10142 Sec. 85",
     "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)"
@@ -480,9 +480,9 @@
     "id": "gl-rfbt-054",
     "subjectCode": "RFBT",
     "answer": "PDIC",
-    "clue": "State deposit insurer covering up to P1,000,000 per depositor per bank",
+    "clue": "State deposit insurer covering up to P1,000,000 per depositor per bank (abbr.)",
     "meaning": "Philippine Deposit Insurance Corporation insuring bank deposits up to P1,000,000",
-    "reference": "RA 3591 as amended by RA 11840",
+    "reference": "RA 3591 as amended by RA 11840; PDIC RI No. 2025-01",
     "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
   },
   {
@@ -498,7 +498,7 @@
     "id": "gl-rfbt-056",
     "subjectCode": "RFBT",
     "answer": "SECRECY",
-    "clue": "RA 1405 rule making Philippine peso bank deposits confidential",
+    "clue": "Bank ___: RA 1405 rule making peso bank deposits confidential",
     "meaning": "Absolute confidentiality of peso bank deposits under RA 1405, subject to exceptions",
     "reference": "RA 1405 Sec. 2",
     "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)"
@@ -526,7 +526,7 @@
     "subjectCode": "RFBT",
     "answer": "AMLC",
     "clue": "Philippines' financial intelligence unit implementing RA 9160 (abbr.)",
-    "meaning": "Anti-Money Laundering Council, the agency investigating and freezing dirty funds",
+    "meaning": "Anti-Money Laundering Council: FIU that investigates and petitions the CA to freeze funds",
     "reference": "RA 9160 Sec. 7",
     "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
   },
@@ -561,8 +561,8 @@
     "id": "gl-rfbt-063",
     "subjectCode": "RFBT",
     "answer": "PREDICATE",
-    "clue": "Underlying unlawful activity whose proceeds are laundered",
-    "meaning": "Underlying unlawful offense whose criminal proceeds give rise to money laundering",
+    "clue": "___ offense: underlying unlawful activity whose proceeds are laundered",
+    "meaning": "Underlying unlawful activity (offense or crime) whose proceeds are laundered",
     "reference": "RA 9160 Sec. 3(i) as amended",
     "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
   },
@@ -597,7 +597,7 @@
     "id": "gl-rfbt-067",
     "subjectCode": "RFBT",
     "answer": "WARRANTY",
-    "clue": "Assurance on consumer goods; implied minimum is 60 days to 1 year",
+    "clue": "Assurance on consumer goods; standalone implied duration is 60 days to 1 year",
     "meaning": "Express or implied guarantee of quality and fitness on consumer goods",
     "reference": "RA 7394 Art. 68",
     "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
@@ -633,8 +633,8 @@
     "id": "gl-rfbt-071",
     "subjectCode": "RFBT",
     "answer": "DOMINANT",
-    "clue": "Market position presumed at 50% share; abusing it violates RA 10667",
-    "meaning": "Strong market position (presumed at 50% share) whose abuse is prohibited",
+    "clue": "___ position: market power presumed at 50% share; abusing it violates RA 10667",
+    "meaning": "Strong market power (presumed at 50% share) whose abuse is prohibited",
     "reference": "RA 10667 Secs. 15, 27",
     "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)"
   },
@@ -662,7 +662,7 @@
     "answer": "PHILGEPS",
     "clue": "Single electronic portal and e-marketplace for Philippine public bidding",
     "meaning": "Centralized government electronic procurement portal and e-marketplace",
-    "reference": "RA 12009",
+    "reference": "RA 12009 Sec. 20",
     "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
   },
   {
@@ -671,7 +671,7 @@
     "answer": "GPPB",
     "clue": "Policy-making body overseeing Philippine government procurement (abbr.)",
     "meaning": "Government Procurement Policy Board setting public procurement rules and standards",
-    "reference": "RA 12009",
+    "reference": "RA 12009 Sec. 91",
     "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
   },
   {
@@ -742,7 +742,7 @@
     "subjectCode": "RFBT",
     "answer": "WISP",
     "clue": "Mandatory SSS provident fund boosting retirement savings (abbr.)",
-    "meaning": "Workers' Investment and Savings Program, mandatory SSS retirement provident fund",
+    "meaning": "Mandatory SSS provident fund for MSC over P20,000; adds retirement, disability, death pay",
     "reference": "RA 11199 Sec. 4(a)(2)",
     "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
   },
@@ -750,8 +750,8 @@
     "id": "gl-rfbt-084",
     "subjectCode": "RFBT",
     "answer": "MATERNITY",
-    "clue": "105-day paid leave benefit for live childbirth under RA 11210 and SSS",
-    "meaning": "Paid 105-day leave (120 for solo parents; 60 for miscarriage) for female workers",
+    "clue": "___ leave: 105-day paid benefit for live childbirth under RA 11210 and SSS",
+    "meaning": "Paid 105-day leave (120 for solo parents; 60 for miscarriage or ETP) for female workers",
     "reference": "RA 11210 Sec. 3; RA 11199",
     "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)"
   }

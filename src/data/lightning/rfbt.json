@@ -335,9 +335,9 @@
   {
     "id": "lt-rfbt-038",
     "subjectCode": "RFBT",
-    "statement": "A partnership where immovable property is contributed is void unless a signed inventory is attached to a public instrument.",
+    "statement": "Under Civil Code Art. 1773, a partnership where immovable property is contributed is void as against third persons unless a signed inventory is attached to a public instrument.",
     "isTrue": true,
-    "correction": "Under Art. 1773, failure to execute a public instrument with a signed inventory renders it void.",
+    "correction": "Under Art. 1773, failure to attach a signed inventory to a public instrument renders the partnership void as to third persons (though still enforceable inter se under jurisprudence).",
     "reference": "Civil Code Arts. 1771, 1773",
     "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)"
   },
@@ -353,7 +353,7 @@
   {
     "id": "lt-rfbt-040",
     "subjectCode": "RFBT",
-    "statement": "A stipulation excluding one or more partners from any share in the profits or losses is void.",
+    "statement": "As a general rule, a stipulation excluding one or more partners from any share in the profits or losses is void.",
     "isTrue": true,
     "correction": "Such a pactum leonina is void under Art. 1799 (except exempting an industrial partner from losses).",
     "reference": "Civil Code Art. 1799",
@@ -373,7 +373,7 @@
     "subjectCode": "RFBT",
     "statement": "Under the Revised Corporation Code, stock corporations are no longer required to have a minimum capital stock unless special laws provide otherwise.",
     "isTrue": true,
-    "correction": "RA 11232 Sec. 12 removed the 25% subscription and 25% paid-up minimum capital requirement.",
+    "correction": "RA 11232 Sec. 12 requires no minimum capital stock unless a special law does, and dropped the old 25%/25% incorporation rule (25%/25% still applies to capital increases under Sec. 37).",
     "reference": "RA 11232 Sec. 12",
     "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)"
   },
@@ -535,8 +535,8 @@
     "subjectCode": "RFBT",
     "statement": "A Regional Trial Court may issue an ex parte AMLA freeze order upon verified petition of the AMLC.",
     "isTrue": false,
-    "correction": "Only the Court of Appeals may issue an AMLA freeze order, effective immediately for 20 days (up to 6 months).",
-    "reference": "RA 9160 Sec. 10 as amended",
+    "correction": "An RTC cannot issue an AMLA freeze order; the Court of Appeals issues freeze orders on AMLC petition (Sec. 10(a)), while the AMLC itself may issue ex parte freeze orders for targeted financial sanctions (Sec. 10(b)).",
+    "reference": "RA 9160 Sec. 10 as amended by RA 11521",
     "topic": "Anti-Money Laundering Act (RA 9160 as amended)"
   },
   {
@@ -659,9 +659,9 @@
   {
     "id": "lt-rfbt-074",
     "subjectCode": "RFBT",
-    "statement": "Under RA 12009, government agencies are no longer required to use competitive bidding as a primary mode of procurement.",
-    "isTrue": false,
-    "correction": "Competitive bidding remains the primary mode unless another statutory mode is justified.",
+    "statement": "Under RA 12009, government agencies are no longer required to use competitive bidding as a mandatory default mode and instead adopt a fit-for-purpose approach across statutory modes.",
+    "isTrue": true,
+    "correction": "RA 12009 Sec. 26 replaced RA 9184's default competitive-bidding rule with a fit-for-purpose approach across 11 modes, though agencies may still opt for competitive bidding under Sec. 27.",
     "reference": "RA 12009 Secs. 26-27",
     "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)"
   },
