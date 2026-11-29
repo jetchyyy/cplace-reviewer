@@ -268,5 +268,491 @@
     "meaning": "Weighted average cost of capital: blended cost of all long-term financing",
     "reference": "Cost of capital",
     "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "gl-mas-031",
+    "subjectCode": "MAS",
+    "answer": "CONTROLLER",
+    "clue": "Chief management accountant handling reporting, budgets and internal controls",
+    "meaning": "Staff officer overseeing accounting records, budgets, reporting and internal controls",
+    "reference": "Controller vs. treasurer",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "gl-mas-032",
+    "subjectCode": "MAS",
+    "answer": "TREASURER",
+    "clue": "Officer managing cash, financing, credit, insurance and investor relations",
+    "meaning": "Financial officer responsible for cash, capital raising, banking and risk coverage",
+    "reference": "Controller vs. treasurer",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "gl-mas-033",
+    "subjectCode": "MAS",
+    "answer": "STAFF",
+    "clue": "Advisory role supporting line managers without direct operating command",
+    "meaning": "Support function providing advice and information rather than direct operating command",
+    "reference": "Line vs. staff functions",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "gl-mas-034",
+    "subjectCode": "MAS",
+    "answer": "INTEGRITY",
+    "clue": "IMA ethical standard requiring avoidance of conflicts of interest",
+    "meaning": "Ethical standard requiring mitigation of conflicts and refraining from discrediting acts",
+    "reference": "IMA Statement of Ethical Professional Practice",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "gl-mas-035",
+    "subjectCode": "MAS",
+    "answer": "COMPETENCE",
+    "clue": "IMA ethical standard requiring continuous professional development",
+    "meaning": "Ethical standard on maintaining skills, following laws and giving clear recommendations",
+    "reference": "IMA Statement of Ethical Professional Practice",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "gl-mas-036",
+    "subjectCode": "MAS",
+    "answer": "PLANNING",
+    "clue": "Management function of setting goals and choosing actions to achieve them",
+    "meaning": "Setting organizational goals and selecting courses of action to attain them",
+    "reference": "Management functions",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "gl-mas-037",
+    "subjectCode": "MAS",
+    "answer": "MIXED",
+    "clue": "Cost with both a fixed base and a variable component",
+    "meaning": "Semivariable cost containing both a fixed element and a variable element",
+    "reference": "Cost behavior",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "gl-mas-038",
+    "subjectCode": "MAS",
+    "answer": "REGRESSION",
+    "clue": "Least-squares statistical method to split fixed and variable costs",
+    "meaning": "Least-squares method fitting a cost line using all data points to separate cost elements",
+    "reference": "Cost segregation",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "gl-mas-039",
+    "subjectCode": "MAS",
+    "answer": "COMMITTED",
+    "clue": "Long-term fixed cost like depreciation that is hard to cut quickly",
+    "meaning": "Fixed cost tied to long-term capacity that cannot be reduced easily in the short run",
+    "reference": "Cost behavior",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "gl-mas-040",
+    "subjectCode": "MAS",
+    "answer": "SAFETY",
+    "clue": "Margin of ___: excess of actual or budgeted sales over breakeven sales",
+    "meaning": "Cushion by which budgeted or actual sales can drop before incurring a loss",
+    "reference": "CVP analysis",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "gl-mas-041",
+    "subjectCode": "MAS",
+    "answer": "CVP",
+    "clue": "Analysis linking cost, volume and profit for short-run planning (abbr.)",
+    "meaning": "Study of how changes in costs, prices and volume affect operating income",
+    "reference": "CVP analysis",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "gl-mas-042",
+    "subjectCode": "MAS",
+    "answer": "SHUTDOWN",
+    "clue": "Sales level where operating loss equals the loss from closing temporarily",
+    "meaning": "Volume at which continuing operations yields the same loss as temporary closure",
+    "reference": "CVP analysis",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "gl-mas-043",
+    "subjectCode": "MAS",
+    "answer": "STATIC",
+    "clue": "Fixed budget prepared for only one planned level of activity",
+    "meaning": "Budget based on a single planned volume and not adjusted for actual activity",
+    "reference": "Budgeting",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "gl-mas-044",
+    "subjectCode": "MAS",
+    "answer": "SLACK",
+    "clue": "Deliberate understating of revenues or overstating of costs in a budget",
+    "meaning": "Padding a budget by underestimating revenue or overestimating expenses",
+    "reference": "Behavioral budgeting",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "gl-mas-045",
+    "subjectCode": "MAS",
+    "answer": "ROLLING",
+    "clue": "Continuous budget that adds a new period as the current one ends",
+    "meaning": "Continuous 12-month budget updated by adding a new month or quarter as one passes",
+    "reference": "Budgeting",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "gl-mas-046",
+    "subjectCode": "MAS",
+    "answer": "STANDARD",
+    "clue": "Predetermined benchmark cost per unit of input or output",
+    "meaning": "Carefully predetermined unit cost used as a benchmark to evaluate actual costs",
+    "reference": "Standard costing",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "gl-mas-047",
+    "subjectCode": "MAS",
+    "answer": "EFFICIENCY",
+    "clue": "Labor variance measuring actual hours versus standard hours allowed",
+    "meaning": "Variance from using more or fewer labor hours than the standard allowed for output",
+    "reference": "Labor variances",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "gl-mas-048",
+    "subjectCode": "MAS",
+    "answer": "SPENDING",
+    "clue": "Overhead variance comparing actual overhead with budget at actual hours",
+    "meaning": "Difference between actual overhead incurred and budgeted overhead for actual inputs",
+    "reference": "Overhead variances",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "gl-mas-049",
+    "subjectCode": "MAS",
+    "answer": "VOLUME",
+    "clue": "Fixed overhead variance due to actual output differing from denominator level",
+    "meaning": "Difference between budgeted fixed overhead and fixed overhead applied to output",
+    "reference": "Overhead variances",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "gl-mas-050",
+    "subjectCode": "MAS",
+    "answer": "YIELD",
+    "clue": "Input variance measuring output obtained from total actual input quantity",
+    "meaning": "Variance showing whether total inputs used produced more or less output than expected",
+    "reference": "Mix and yield variances",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "gl-mas-051",
+    "subjectCode": "MAS",
+    "answer": "ABC",
+    "clue": "Costing that assigns overhead via activities and cost drivers (abbr.)",
+    "meaning": "Activity-based costing: allocates overhead to products using multiple activity drivers",
+    "reference": "Activity-based costing",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "gl-mas-052",
+    "subjectCode": "MAS",
+    "answer": "BOTTLENECK",
+    "clue": "Limiting resource or operation that restricts total system output",
+    "meaning": "Constraint in a process whose limited capacity determines maximum output",
+    "reference": "Theory of constraints",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "gl-mas-053",
+    "subjectCode": "MAS",
+    "answer": "EVA",
+    "clue": "After-tax operating profit minus capital charge using WACC (abbr.)",
+    "meaning": "Economic value added: NOPAT less invested capital times weighted cost of capital",
+    "reference": "Performance measurement",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "gl-mas-054",
+    "subjectCode": "MAS",
+    "answer": "PERT",
+    "clue": "Network technique using optimistic, most likely and pessimistic times (abbr.)",
+    "meaning": "Program evaluation and review technique using three time estimates for project scheduling",
+    "reference": "PERT/CPM",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "gl-mas-055",
+    "subjectCode": "MAS",
+    "answer": "CPM",
+    "clue": "Network method finding the longest path and crashing costs (abbr.)",
+    "meaning": "Critical path method focusing on deterministic times and time-cost tradeoffs",
+    "reference": "PERT/CPM",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "gl-mas-056",
+    "subjectCode": "MAS",
+    "answer": "MARKUP",
+    "clue": "Amount or percentage added to cost to arrive at a selling price",
+    "meaning": "Percentage or peso addition over cost used to set selling prices in cost-plus pricing",
+    "reference": "Pricing decisions",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "gl-mas-057",
+    "subjectCode": "MAS",
+    "answer": "DUPONT",
+    "clue": "Model splitting ROE into profit margin, asset turnover and leverage",
+    "meaning": "Framework breaking return on equity into net margin, asset turnover and equity multiplier",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "gl-mas-058",
+    "subjectCode": "MAS",
+    "answer": "TURNOVER",
+    "clue": "Activity ratio measuring how efficiently assets generate sales",
+    "meaning": "Efficiency metric showing how many times an asset or inventory cycles in a year",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "gl-mas-059",
+    "subjectCode": "MAS",
+    "answer": "ROE",
+    "clue": "Net income divided by average common shareholders' equity (abbr.)",
+    "meaning": "Return on equity: profitability earned per peso of shareholders' investment",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "gl-mas-060",
+    "subjectCode": "MAS",
+    "answer": "FLOAT",
+    "clue": "Difference between cash balance per bank and cash balance per books",
+    "meaning": "Funds tied up in check clearing, causing bank and book cash balances to differ",
+    "reference": "Cash management",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "gl-mas-061",
+    "subjectCode": "MAS",
+    "answer": "LOCKBOX",
+    "clue": "Bank-managed post office box used to speed up customer collections",
+    "meaning": "Collection system where customer payments go to regional bank boxes to cut mail delay",
+    "reference": "Cash management",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "gl-mas-062",
+    "subjectCode": "MAS",
+    "answer": "FACTORING",
+    "clue": "Outright sale of accounts receivable to a financing institution",
+    "meaning": "Short-term financing by selling accounts receivable outright to a third party",
+    "reference": "Short-term financing",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "gl-mas-063",
+    "subjectCode": "MAS",
+    "answer": "BAUMOL",
+    "clue": "Cash management model that applies the EOQ formula to cash balances",
+    "meaning": "Model determining optimal cash transfer size by balancing trading and holding costs",
+    "reference": "Cash management",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "gl-mas-064",
+    "subjectCode": "MAS",
+    "answer": "HEDGING",
+    "clue": "Matching working capital policy pairing asset life with financing term",
+    "meaning": "Financing temporary assets with short-term debt and permanent assets with long-term funds",
+    "reference": "Working capital policy",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "gl-mas-065",
+    "subjectCode": "MAS",
+    "answer": "ARR",
+    "clue": "Average annual accounting income divided by investment (abbr.)",
+    "meaning": "Accounting rate of return: uses accrual net income rather than cash flows",
+    "reference": "Capital budgeting",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "gl-mas-066",
+    "subjectCode": "MAS",
+    "answer": "HURDLE",
+    "clue": "Minimum required rate of return a project must earn: ___ rate",
+    "meaning": "Minimum acceptable discount rate used to screen capital investment projects",
+    "reference": "Capital budgeting",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "gl-mas-067",
+    "subjectCode": "MAS",
+    "answer": "SHIELD",
+    "clue": "Depreciation tax ___: tax savings equal to depreciation times tax rate",
+    "meaning": "Reduction in income tax outflow caused by a tax-deductible non-cash charge",
+    "reference": "Capital budgeting",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "gl-mas-068",
+    "subjectCode": "MAS",
+    "answer": "CAPM",
+    "clue": "Model pricing equity cost from risk-free rate, beta and market premium (abbr.)",
+    "meaning": "Capital asset pricing model linking expected return to systematic market risk",
+    "reference": "Cost of capital",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "gl-mas-069",
+    "subjectCode": "MAS",
+    "answer": "BETA",
+    "clue": "Measure of a stock's systematic risk relative to the market",
+    "meaning": "Index of a security's sensitivity to overall market movements",
+    "reference": "Risk and return",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "gl-mas-070",
+    "subjectCode": "MAS",
+    "answer": "FLOTATION",
+    "clue": "Underwriting and issue expenses incurred when selling new securities",
+    "meaning": "Costs of issuing new stock or bonds, which raise the cost of external capital",
+    "reference": "Cost of capital",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "gl-mas-071",
+    "subjectCode": "MAS",
+    "answer": "DFL",
+    "clue": "Degree of financial leverage: % change in EPS over % change in EBIT (abbr.)",
+    "meaning": "Sensitivity of earnings per share to changes in operating income (EBIT)",
+    "reference": "Financial leverage",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "gl-mas-072",
+    "subjectCode": "MAS",
+    "answer": "SYSTEMATIC",
+    "clue": "Market-wide risk that cannot be eliminated through diversification",
+    "meaning": "Non-diversifiable market risk caused by macroeconomic factors affecting all firms",
+    "reference": "Risk and return",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "gl-mas-073",
+    "subjectCode": "MAS",
+    "answer": "IPO",
+    "clue": "First public sale of a private company's shares (abbr.)",
+    "meaning": "Initial public offering: primary-market sale when a firm first lists shares publicly",
+    "reference": "Primary markets",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "gl-mas-074",
+    "subjectCode": "MAS",
+    "answer": "PSEI",
+    "clue": "Main benchmark index of the 30 largest listed firms on the PSE (abbr.)",
+    "meaning": "Philippine Stock Exchange Index tracking the 30 most active blue-chip listed stocks",
+    "reference": "Philippine Stock Exchange",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "gl-mas-075",
+    "subjectCode": "MAS",
+    "answer": "PRIMARY",
+    "clue": "Market where issuers sell newly created securities to raise capital",
+    "meaning": "Market for new security issues where proceeds flow directly to the issuing firm",
+    "reference": "Financial markets",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "gl-mas-076",
+    "subjectCode": "MAS",
+    "answer": "SECONDARY",
+    "clue": "Market where investors trade previously issued securities among themselves",
+    "meaning": "Trading venue for existing securities that provides liquidity without raising new funds",
+    "reference": "Financial markets",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "gl-mas-077",
+    "subjectCode": "MAS",
+    "answer": "COUPON",
+    "clue": "Periodic stated interest paid on a bond based on its face value",
+    "meaning": "Stated periodic interest payment promised by a bond issuer to bondholders",
+    "reference": "Bond markets",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "gl-mas-078",
+    "subjectCode": "MAS",
+    "answer": "EMH",
+    "clue": "Theory that asset prices fully reflect all available information (abbr.)",
+    "meaning": "Efficient market hypothesis: market prices rapidly incorporate available information",
+    "reference": "Market efficiency",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "gl-mas-079",
+    "subjectCode": "MAS",
+    "answer": "ELASTICITY",
+    "clue": "Responsiveness of quantity demanded or supplied to a change in price",
+    "meaning": "Percentage change in quantity divided by percentage change in price or income",
+    "reference": "Microeconomics",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "gl-mas-080",
+    "subjectCode": "MAS",
+    "answer": "OLIGOPOLY",
+    "clue": "Market structure dominated by a few interdependent sellers",
+    "meaning": "Market with few large firms whose pricing and output decisions affect each other",
+    "reference": "Market structures",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "gl-mas-081",
+    "subjectCode": "MAS",
+    "answer": "MONOPOLY",
+    "clue": "Market with a single seller and high barriers to entry",
+    "meaning": "Market structure where one firm is the sole seller of a unique product",
+    "reference": "Market structures",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "gl-mas-082",
+    "subjectCode": "MAS",
+    "answer": "GDP",
+    "clue": "Total market value of final goods produced within a country's borders (abbr.)",
+    "meaning": "Gross domestic product: market value of final goods and services made domestically",
+    "reference": "Macroeconomics",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "gl-mas-083",
+    "subjectCode": "MAS",
+    "answer": "INFLATION",
+    "clue": "Sustained rise in the general price level that erodes purchasing power",
+    "meaning": "Persistent increase in the overall price level of goods and services in an economy",
+    "reference": "Macroeconomics",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "gl-mas-084",
+    "subjectCode": "MAS",
+    "answer": "FISCAL",
+    "clue": "Government policy using taxation and public spending to steer the economy",
+    "meaning": "Use of government spending and taxes to influence aggregate demand and employment",
+    "reference": "Macroeconomic policy",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
   }
 ]

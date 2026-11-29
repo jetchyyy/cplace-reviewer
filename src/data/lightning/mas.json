@@ -268,5 +268,491 @@
     "correction": "That is asset turnover; ROI is operating income / average operating assets.",
     "reference": "Performance measurement",
     "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "lt-mas-031",
+    "subjectCode": "MAS",
+    "statement": "Management accounting reports must strictly follow PFRS for internal decisions.",
+    "isTrue": false,
+    "correction": "Management accounting is not bound by PFRS; it focuses on relevance and usefulness to internal managers.",
+    "reference": "Management vs. financial accounting",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "lt-mas-032",
+    "subjectCode": "MAS",
+    "statement": "The controller normally holds a staff function rather than direct line authority over production.",
+    "isTrue": true,
+    "correction": "Controllers advise and support line managers without direct command over operating departments.",
+    "reference": "Line vs. staff functions",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "lt-mas-033",
+    "subjectCode": "MAS",
+    "statement": "Raising long-term capital and managing bank relations are primary duties of the controller.",
+    "isTrue": false,
+    "correction": "Raising capital, cash management and banking relations are primary duties of the treasurer.",
+    "reference": "Controller vs. treasurer",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "lt-mas-034",
+    "subjectCode": "MAS",
+    "statement": "Management accounting emphasizes future-oriented and segment-level information more than financial accounting.",
+    "isTrue": true,
+    "correction": "Financial accounting focuses on historical company-wide reports, while management accounting emphasizes future segment data.",
+    "reference": "Management vs. financial accounting",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "lt-mas-035",
+    "subjectCode": "MAS",
+    "statement": "Under IMA ethical standards, management accountants must keep information confidential unless legally required to disclose it.",
+    "isTrue": true,
+    "correction": "Confidentiality requires refraining from disclosing information except when authorized or legally obligated.",
+    "reference": "IMA Statement of Ethical Professional Practice",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "lt-mas-036",
+    "subjectCode": "MAS",
+    "statement": "Under IMA ethical resolution guidelines, an accountant should report an unresolved issue directly to the media first.",
+    "isTrue": false,
+    "correction": "Follow the organization's established policies and escalate internally; disclosing outside is improper unless legally required.",
+    "reference": "IMA Statement of Ethical Professional Practice",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "lt-mas-037",
+    "subjectCode": "MAS",
+    "statement": "When sales exceed production, absorption costing reports higher operating income than variable costing.",
+    "isTrue": false,
+    "correction": "When sales exceed production, inventory declines and previously deferred fixed overhead is expensed, making variable costing income higher.",
+    "reference": "Variable vs. absorption costing",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "lt-mas-038",
+    "subjectCode": "MAS",
+    "statement": "Breakeven sales in pesos equal total fixed costs divided by the contribution margin ratio.",
+    "isTrue": true,
+    "correction": "Dividing fixed costs by the CM ratio directly gives breakeven revenue.",
+    "reference": "CVP analysis",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "lt-mas-039",
+    "subjectCode": "MAS",
+    "statement": "Shifting the sales mix toward products with lower contribution margin ratios lowers the breakeven point.",
+    "isTrue": false,
+    "correction": "A shift toward lower-CM-ratio products reduces the weighted-average CM ratio and raises the breakeven point.",
+    "reference": "CVP analysis: sales mix",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "lt-mas-040",
+    "subjectCode": "MAS",
+    "statement": "To compute target sales for an after-tax profit, divide after-tax profit by the tax rate before adding fixed costs.",
+    "isTrue": false,
+    "correction": "Convert after-tax profit to pre-tax profit by dividing by (1 minus the tax rate), not by the tax rate.",
+    "reference": "CVP analysis: target profit",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "lt-mas-041",
+    "subjectCode": "MAS",
+    "statement": "Zero-based budgeting requires managers to justify every expense from scratch rather than adjusting last year's figures.",
+    "isTrue": true,
+    "correction": "Under ZBB, all activities start from a zero base and must be justified each cycle.",
+    "reference": "Zero-based budgeting",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "lt-mas-042",
+    "subjectCode": "MAS",
+    "statement": "Depreciation expense is included as a cash disbursement in the cash budget.",
+    "isTrue": false,
+    "correction": "Depreciation is a non-cash expense and is excluded from the cash budget.",
+    "reference": "Cash budget",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "lt-mas-043",
+    "subjectCode": "MAS",
+    "statement": "A static budget is ideal for evaluating cost control when actual volume differs sharply from planned volume.",
+    "isTrue": false,
+    "correction": "A flexible budget should be used because a static budget mixes volume differences with cost control performance.",
+    "reference": "Flexible budgeting",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "lt-mas-044",
+    "subjectCode": "MAS",
+    "statement": "The direct materials purchase price variance is best isolated at the time of purchase rather than at the time of usage.",
+    "isTrue": true,
+    "correction": "Isolating the price variance at purchase gives timely feedback to the purchasing department.",
+    "reference": "Direct materials variances",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "lt-mas-045",
+    "subjectCode": "MAS",
+    "statement": "The fixed overhead volume variance measures how well managers controlled fixed overhead spending.",
+    "isTrue": false,
+    "correction": "The fixed overhead volume variance measures capacity utilization; spending control is measured by the budget (spending) variance.",
+    "reference": "Overhead variances",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "lt-mas-046",
+    "subjectCode": "MAS",
+    "statement": "In two-way overhead variance analysis, the controllable variance equals actual overhead minus budget allowed based on standard hours.",
+    "isTrue": true,
+    "correction": "Two-way analysis splits total overhead variance into controllable (budget) variance and volume variance.",
+    "reference": "Overhead variances",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "lt-mas-047",
+    "subjectCode": "MAS",
+    "statement": "Ideal standards are generally preferred over practical standards for motivating employees and budgeting.",
+    "isTrue": false,
+    "correction": "Practical (currently attainable) standards are preferred because ideal standards allow no normal downtime and often demotivate staff.",
+    "reference": "Standard costing",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "lt-mas-048",
+    "subjectCode": "MAS",
+    "statement": "The labor rate variance equals actual hours multiplied by the difference between actual rate and standard rate.",
+    "isTrue": true,
+    "correction": "Labor rate variance = AH x (AR - SR).",
+    "reference": "Labor variances",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "lt-mas-049",
+    "subjectCode": "MAS",
+    "statement": "Under activity-based costing, machine setup is classified as a unit-level activity.",
+    "isTrue": false,
+    "correction": "Machine setup is a batch-level activity because it is performed each time a batch is run, regardless of batch size.",
+    "reference": "Activity-based costing",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "lt-mas-050",
+    "subjectCode": "MAS",
+    "statement": "Warranty repairs and product recalls are classified as appraisal costs in a cost of quality report.",
+    "isTrue": false,
+    "correction": "Warranty claims and recalls occur after delivery and are external failure costs, not appraisal costs.",
+    "reference": "Cost of quality",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "lt-mas-051",
+    "subjectCode": "MAS",
+    "statement": "Traditional volume-based costing tends to undercost high-volume simple products and overcost low-volume complex products.",
+    "isTrue": false,
+    "correction": "Traditional costing usually overcosts high-volume simple products and undercosts low-volume complex products.",
+    "reference": "Activity-based costing",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "lt-mas-052",
+    "subjectCode": "MAS",
+    "statement": "When the selling division has idle capacity, the minimum transfer price equals its incremental outlay cost per unit.",
+    "isTrue": true,
+    "correction": "With idle capacity, opportunity cost of lost outside sales is zero, so minimum transfer price equals outlay cost.",
+    "reference": "Transfer pricing",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "lt-mas-053",
+    "subjectCode": "MAS",
+    "statement": "Joint costs incurred before the split-off point are irrelevant to a sell-or-process-further decision.",
+    "isTrue": true,
+    "correction": "Joint costs are sunk at split-off; compare only incremental revenue against separable processing costs.",
+    "reference": "Relevant costing: sell or process further",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "lt-mas-054",
+    "subjectCode": "MAS",
+    "statement": "With a single constrained resource, a firm should prioritize the product with the highest contribution margin per unit.",
+    "isTrue": false,
+    "correction": "Prioritize the product with the highest contribution margin per unit of the scarce resource.",
+    "reference": "Relevant costing: scarce resources",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "lt-mas-055",
+    "subjectCode": "MAS",
+    "statement": "In PERT/CPM network analysis, activities on the critical path have zero slack time.",
+    "isTrue": true,
+    "correction": "Any delay in a critical path activity delays the entire project, so its slack is zero.",
+    "reference": "PERT/CPM",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "lt-mas-056",
+    "subjectCode": "MAS",
+    "statement": "The primary goal of financial management is to maximize short-term accounting net income.",
+    "isTrue": false,
+    "correction": "The primary goal of financial management is to maximize shareholders' wealth (market value of shares).",
+    "reference": "Financial management fundamentals",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "lt-mas-057",
+    "subjectCode": "MAS",
+    "statement": "Vertical analysis expresses each income statement item as a percentage of net sales.",
+    "isTrue": true,
+    "correction": "Common-size income statements use net sales as the 100% base; balance sheets use total assets.",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "lt-mas-058",
+    "subjectCode": "MAS",
+    "statement": "In the DuPont model, return on equity equals net profit margin times asset turnover times the equity multiplier.",
+    "isTrue": true,
+    "correction": "ROE = (Net Income / Sales) x (Sales / Assets) x (Assets / Equity).",
+    "reference": "DuPont analysis",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "lt-mas-059",
+    "subjectCode": "MAS",
+    "statement": "Inventory turnover is computed by dividing net credit sales by average inventory.",
+    "isTrue": false,
+    "correction": "Inventory turnover equals cost of goods sold divided by average inventory.",
+    "reference": "Activity ratios",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "lt-mas-060",
+    "subjectCode": "MAS",
+    "statement": "The times interest earned ratio measures a firm's ability to cover interest charges from operating income.",
+    "isTrue": true,
+    "correction": "Times interest earned = EBIT divided by interest expense.",
+    "reference": "Solvency ratios",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "lt-mas-061",
+    "subjectCode": "MAS",
+    "statement": "The cash conversion cycle equals days inventory outstanding plus days sales outstanding minus days payable outstanding.",
+    "isTrue": true,
+    "correction": "CCC = DIO + DSO - DPO, measuring days cash is tied up in operations.",
+    "reference": "Working capital management",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "lt-mas-062",
+    "subjectCode": "MAS",
+    "statement": "A compensating balance requirement lowers the effective interest rate on a bank loan.",
+    "isTrue": false,
+    "correction": "A compensating balance reduces usable loan proceeds, which raises the effective interest rate.",
+    "reference": "Short-term financing",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "lt-mas-063",
+    "subjectCode": "MAS",
+    "statement": "Reorder point equals normal daily usage multiplied by lead time, plus any safety stock.",
+    "isTrue": true,
+    "correction": "ROP = (Average daily demand x Lead time) + Safety stock.",
+    "reference": "Inventory management",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "lt-mas-064",
+    "subjectCode": "MAS",
+    "statement": "Under a conservative working capital policy, permanent current assets are financed mainly with short-term debt.",
+    "isTrue": false,
+    "correction": "A conservative policy uses long-term financing for permanent and even part of temporary current assets; aggressive uses short-term debt.",
+    "reference": "Working capital policy",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "lt-mas-065",
+    "subjectCode": "MAS",
+    "statement": "Forgoing a 2/10, net 30 cash discount carries an annualized cost of roughly 36% to 37%.",
+    "isTrue": true,
+    "correction": "Cost of forgoing discount = (2/98) x (360/20) = 36.73% (or 37.24% using a 365-day year).",
+    "reference": "Trade credit",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "lt-mas-066",
+    "subjectCode": "MAS",
+    "statement": "The accounting rate of return method evaluates projects using discounted after-tax cash flows.",
+    "isTrue": false,
+    "correction": "ARR uses accrual accounting net income and ignores the time value of money.",
+    "reference": "Capital budgeting",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "lt-mas-067",
+    "subjectCode": "MAS",
+    "statement": "For mutually exclusive projects of different sizes or lifespans, NPV is generally preferred over IRR.",
+    "isTrue": true,
+    "correction": "NPV directly measures wealth creation and assumes reinvestment at the cost of capital.",
+    "reference": "Capital budgeting: NPV vs. IRR",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "lt-mas-068",
+    "subjectCode": "MAS",
+    "statement": "The profitability index of an acceptable project with positive NPV is less than 1.0.",
+    "isTrue": false,
+    "correction": "When NPV is positive, PV of inflows exceeds initial outlay, so the profitability index is greater than 1.0.",
+    "reference": "Profitability index",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "lt-mas-069",
+    "subjectCode": "MAS",
+    "statement": "The after-tax cost of debt is lower than its pre-tax cost because interest expense is tax-deductible.",
+    "isTrue": true,
+    "correction": "After-tax cost of debt equals pre-tax cost of debt multiplied by (1 minus the tax rate).",
+    "reference": "Cost of capital",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "lt-mas-070",
+    "subjectCode": "MAS",
+    "statement": "Systematic risk can be completely eliminated by holding a well-diversified portfolio.",
+    "isTrue": false,
+    "correction": "Diversification eliminates unsystematic (company-specific) risk, not systematic (market) risk.",
+    "reference": "Risk and return",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "lt-mas-071",
+    "subjectCode": "MAS",
+    "statement": "The degree of combined leverage equals the degree of operating leverage multiplied by the degree of financial leverage.",
+    "isTrue": true,
+    "correction": "DCL = DOL x DFL, measuring EPS sensitivity to changes in sales.",
+    "reference": "Leverage",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "lt-mas-072",
+    "subjectCode": "MAS",
+    "statement": "Preferred dividends are tax-deductible, so the cost of preferred stock is multiplied by (1 minus the tax rate).",
+    "isTrue": false,
+    "correction": "Preferred dividends are not tax-deductible, so no tax adjustment is applied to the cost of preferred stock.",
+    "reference": "Cost of capital",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "lt-mas-073",
+    "subjectCode": "MAS",
+    "statement": "The cost of newly issued common stock exceeds the cost of retained earnings because of flotation costs.",
+    "isTrue": true,
+    "correction": "Flotation costs reduce net issue proceeds, making new external equity costlier than retained earnings.",
+    "reference": "Cost of capital",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "lt-mas-074",
+    "subjectCode": "MAS",
+    "statement": "Money markets trade short-term debt instruments maturing in one year or less.",
+    "isTrue": true,
+    "correction": "Money markets cover short-term instruments like T-bills and commercial paper; capital markets cover long-term securities.",
+    "reference": "Financial markets",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "lt-mas-075",
+    "subjectCode": "MAS",
+    "statement": "When a shareholder sells listed shares on the Philippine Stock Exchange, the issuing corporation receives the cash proceeds.",
+    "isTrue": false,
+    "correction": "Trading existing shares occurs in the secondary market; proceeds go to the selling investor, not the issuer.",
+    "reference": "Primary vs. secondary markets",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "lt-mas-076",
+    "subjectCode": "MAS",
+    "statement": "Bond prices move inversely with changes in market interest rates.",
+    "isTrue": true,
+    "correction": "When market yields rise, the present value of fixed bond cash flows falls, lowering the bond's price.",
+    "reference": "Bond valuation",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "lt-mas-077",
+    "subjectCode": "MAS",
+    "statement": "Under the semi-strong form of market efficiency, investors can consistently earn abnormal returns using published financial statements.",
+    "isTrue": false,
+    "correction": "Semi-strong efficiency holds that all publicly available information, including financial statements, is already reflected in prices.",
+    "reference": "Efficient market hypothesis",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "lt-mas-078",
+    "subjectCode": "MAS",
+    "statement": "The PSEi is the main stock market index of the Philippine Stock Exchange, composed of 30 blue-chip companies.",
+    "isTrue": true,
+    "correction": "The PSEi tracks the 30 largest and most actively traded listed firms meeting PSE criteria.",
+    "reference": "Philippine Stock Exchange",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "lt-mas-079",
+    "subjectCode": "MAS",
+    "statement": "An investor who buys shares on the ex-dividend date is entitled to receive the newly declared dividend.",
+    "isTrue": false,
+    "correction": "Buyers on or after the ex-dividend date do not receive the declared dividend; one must buy before the ex-dividend date.",
+    "reference": "Dividend policy and markets",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "lt-mas-080",
+    "subjectCode": "MAS",
+    "statement": "A firm maximizes profit by producing at the output where marginal revenue equals marginal cost.",
+    "isTrue": true,
+    "correction": "As long as MR exceeds MC, extra units add to profit; profit is maximized where MR = MC.",
+    "reference": "Microeconomics: profit maximization",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "lt-mas-081",
+    "subjectCode": "MAS",
+    "statement": "Under perfect competition, an individual firm faces a downward-sloping demand curve and sets its own price.",
+    "isTrue": false,
+    "correction": "A perfectly competitive firm is a price taker facing a perfectly elastic (horizontal) demand curve.",
+    "reference": "Market structures",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "lt-mas-082",
+    "subjectCode": "MAS",
+    "statement": "Gross domestic product measures final goods and services produced within a country's borders regardless of producer nationality.",
+    "isTrue": true,
+    "correction": "GDP is location-based (within borders), while GNP/GNI is nationality-based.",
+    "reference": "Macroeconomics: national income",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "lt-mas-083",
+    "subjectCode": "MAS",
+    "statement": "Expansionary monetary policy involves the central bank raising reserve requirements and selling government securities.",
+    "isTrue": false,
+    "correction": "Raising reserve requirements and selling securities are contractionary; expansionary policy lowers reserves and buys securities.",
+    "reference": "Monetary policy",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "lt-mas-084",
+    "subjectCode": "MAS",
+    "statement": "Positive cross-price elasticity of demand indicates that two goods are substitutes.",
+    "isTrue": true,
+    "correction": "When the price of one good rises and demand for another rises, cross-elasticity is positive (substitutes); complements are negative.",
+    "reference": "Microeconomics: elasticity",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
   }
 ]
