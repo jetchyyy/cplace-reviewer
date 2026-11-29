@@ -51,7 +51,7 @@ export const App: React.FC = () => {
 
   return (
     <Router>
-      <div className="flex h-screen w-screen overflow-hidden bg-slate-50 dark:bg-slate-950 font-sans text-slate-800 dark:text-slate-100 transition-colors duration-200">
+      <div className="flex h-screen supports-[height:100dvh]:h-dvh w-full overflow-hidden bg-slate-50 dark:bg-slate-950 font-sans text-slate-800 dark:text-slate-100 transition-colors duration-200">
         
         {/* DESKTOP SIDEBAR */}
         <div className="hidden md:block h-full shrink-0">
@@ -66,7 +66,7 @@ export const App: React.FC = () => {
               onClick={toggleMobileMenu}
               className="absolute inset-0 bg-slate-900/60 backdrop-blur-sm transition-opacity"
             />
-            <div className="relative flex flex-col w-64 h-full animate-slide-in">
+            <div className="relative flex flex-col w-64 h-full animate-slide-in pt-[env(safe-area-inset-top)] bg-white dark:bg-slate-900">
               <Sidebar streak={streak} onClose={toggleMobileMenu} />
             </div>
           </div>
@@ -76,7 +76,7 @@ export const App: React.FC = () => {
         <div className="flex-1 flex flex-col h-full overflow-hidden">
           <Navbar onMenuClick={toggleMobileMenu} streak={streak} />
           
-          <main className="flex-1 overflow-y-auto flex flex-col">
+          <main className="flex-1 overflow-y-auto overscroll-contain flex flex-col pb-[env(safe-area-inset-bottom)]">
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/play" element={<Play />} />

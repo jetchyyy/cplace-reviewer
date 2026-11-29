@@ -108,3 +108,12 @@
   -ms-overflow-style: none;  /* IE and Edge */
   scrollbar-width: none;  /* Firefox */
 }
+
+/* iOS Safari zooms the page when a form control under 16px gets focus, and the
+   zoom sticks after the picker closes (cut-off, shifted layout). Keep controls at
+   16px on phones. Unlayered so it wins over Tailwind's text-* utilities. */
+@media (max-width: 767px) {
+  input, select, textarea {
+    font-size: 16px;
+  }
+}
