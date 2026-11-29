@@ -268,5 +268,509 @@
     "meaning": "Physical control of assets; segregated from authorization and recording",
     "reference": "Internal control",
     "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "gl-aud-031",
+    "subjectCode": "AUD",
+    "answer": "ASSURANCE",
+    "clue": "Engagement enhancing user confidence in subject matter info",
+    "meaning": "Practitioner's conclusion enhancing intended users' confidence in an evaluation",
+    "reference": "Philippine Framework for Assurance Engagements",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "gl-aud-032",
+    "subjectCode": "AUD",
+    "answer": "CRITERIA",
+    "clue": "Benchmarks used to evaluate or measure the subject matter",
+    "meaning": "Benchmarks used to evaluate or measure a subject matter, such as PFRS",
+    "reference": "Philippine Framework for Assurance Engagements",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "gl-aud-033",
+    "subjectCode": "AUD",
+    "answer": "JUDGMENT",
+    "clue": "Applying training and experience to audit decisions: professional ___",
+    "meaning": "Applying relevant training, knowledge, and experience to audit decisions",
+    "reference": "PSA 200.13",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "gl-aud-034",
+    "subjectCode": "AUD",
+    "answer": "AASC",
+    "clue": "Philippine standard-setting council for auditing and assurance (abbr.)",
+    "meaning": "Auditing and Assurance Standards Council, promulgating PSAs and related rules",
+    "reference": "RA 9298 / AASC Preface",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "gl-aud-035",
+    "subjectCode": "AUD",
+    "answer": "COMPLIANCE",
+    "clue": "Audit evaluating adherence to laws or contracts: ___ audit",
+    "meaning": "Audit testing whether an entity adheres to specific laws, rules, or contracts",
+    "reference": "Fundamentals of Auditing",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "gl-aud-036",
+    "subjectCode": "AUD",
+    "answer": "SAFEGUARD",
+    "clue": "Action that reduces ethical threats to an acceptable level",
+    "meaning": "Action reducing threats to fundamental principles to an acceptable level",
+    "reference": "2024 Code of Ethics 120.10",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "gl-aud-037",
+    "subjectCode": "AUD",
+    "answer": "NOCLAR",
+    "clue": "Non-compliance with laws and regulations under the Ethics Code (abbr.)",
+    "meaning": "Acts of omission or commission contrary to prevailing laws or regulations",
+    "reference": "2024 Code of Ethics Section 360",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "gl-aud-038",
+    "subjectCode": "AUD",
+    "answer": "EQR",
+    "clue": "Objective review of engagement team judgments before report date (abbr.)",
+    "meaning": "Engagement quality review of significant judgments and conclusions under PSQM 2",
+    "reference": "PSQM 2",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "gl-aud-039",
+    "subjectCode": "AUD",
+    "answer": "COSO",
+    "clue": "Framework with five components of internal control (abbr.)",
+    "meaning": "Committee of Sponsoring Organizations framework with five control components",
+    "reference": "Internal control / PSA 315 (Revised 2019)",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "gl-aud-040",
+    "subjectCode": "AUD",
+    "answer": "COLLUSION",
+    "clue": "Two or more people acting together to defeat segregation of duties",
+    "meaning": "Secret cooperation among personnel that circumvents segregated controls",
+    "reference": "PSA 315 (Revised 2019)",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "gl-aud-041",
+    "subjectCode": "AUD",
+    "answer": "OVERRIDE",
+    "clue": "Management bypassing prescribed controls: management ___",
+    "meaning": "Deliberate circumvention of established controls by management",
+    "reference": "PSA 240 / PSA 315 (Revised 2019)",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "gl-aud-042",
+    "subjectCode": "AUD",
+    "answer": "FLOWCHART",
+    "clue": "Visual diagram mapping documents, data flows, and control points",
+    "meaning": "Symbolic diagram illustrating document flows, processing steps, and controls",
+    "reference": "Internal control documentation",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "gl-aud-043",
+    "subjectCode": "AUD",
+    "answer": "PREVENTIVE",
+    "clue": "Control designed to stop errors before they occur: ___ control",
+    "meaning": "Control intended to deter errors or fraud before transactions are processed",
+    "reference": "Internal control",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "gl-aud-044",
+    "subjectCode": "AUD",
+    "answer": "HASH",
+    "clue": "Sum of non-financial codes like IDs to verify batch completeness: ___ total",
+    "meaning": "Batch control total summing non-financial numeric fields to spot missing items",
+    "reference": "IT controls",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "gl-aud-045",
+    "subjectCode": "AUD",
+    "answer": "ITF",
+    "clue": "Dummy entity inside a live system used to test processing continuously (abbr.)",
+    "meaning": "Integrated test facility: dummy unit embedded in a live system to test controls",
+    "reference": "IT auditing",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "gl-aud-046",
+    "subjectCode": "AUD",
+    "answer": "FIREWALL",
+    "clue": "Hardware or software barrier blocking unauthorized network traffic",
+    "meaning": "Network security barrier filtering traffic between trusted and untrusted zones",
+    "reference": "IT general controls",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "gl-aud-047",
+    "subjectCode": "AUD",
+    "answer": "ENCRYPTION",
+    "clue": "Scrambling data into ciphertext to protect it from unauthorized readers",
+    "meaning": "Converting readable data into coded form to protect confidentiality in transit",
+    "reference": "IT general controls",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "gl-aud-048",
+    "subjectCode": "AUD",
+    "answer": "IMPREST",
+    "clue": "Fixed-balance petty cash system replenished by vouchers: ___ system",
+    "meaning": "Fixed-balance petty cash system where disbursements are replaced by vouchers",
+    "reference": "Audit of cash",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "gl-aud-049",
+    "subjectCode": "AUD",
+    "answer": "FLOAT",
+    "clue": "Time lag between check deposit and clearing at the bank",
+    "meaning": "Delay between check issuance or deposit and bank clearing, exploited in kiting",
+    "reference": "Audit of cash",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "gl-aud-050",
+    "subjectCode": "AUD",
+    "answer": "PROOF",
+    "clue": "Four-column bank reconciliation testing receipts and payments: ___ of cash",
+    "meaning": "Four-column bank reconciliation tying beginning, receipts, payments, and end",
+    "reference": "Audit of cash",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "gl-aud-051",
+    "subjectCode": "AUD",
+    "answer": "LOCKBOX",
+    "clue": "Bank-managed post office box receiving customer payments directly",
+    "meaning": "Bank post-office box arrangement that speeds collections and limits cash handling",
+    "reference": "Audit of cash",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "gl-aud-052",
+    "subjectCode": "AUD",
+    "answer": "NSF",
+    "clue": "Customer check returned by the bank for lacking funds (abbr.)",
+    "meaning": "Non-sufficient funds check returned unpaid by the bank; a book reconciling item",
+    "reference": "Audit of cash",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "gl-aud-053",
+    "subjectCode": "AUD",
+    "answer": "AGING",
+    "clue": "Schedule grouping receivables by days past due: ___ schedule",
+    "meaning": "Categorizing receivables by how long they are past due to evaluate collectibility",
+    "reference": "Audit of receivables",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "gl-aud-054",
+    "subjectCode": "AUD",
+    "answer": "POSITIVE",
+    "clue": "Confirmation asking the debtor to reply in all cases: ___ confirmation",
+    "meaning": "Confirmation requesting a reply in all cases, whether agreeing or disagreeing",
+    "reference": "PSA 505.6",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "gl-aud-055",
+    "subjectCode": "AUD",
+    "answer": "NEGATIVE",
+    "clue": "Confirmation asking the debtor to reply only on error: ___ confirmation",
+    "meaning": "Confirmation requesting a reply only when the confirming party disagrees",
+    "reference": "PSA 505.6",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "gl-aud-056",
+    "subjectCode": "AUD",
+    "answer": "ALLOWANCE",
+    "clue": "Contra-asset account estimating expected credit losses on receivables",
+    "meaning": "Contra-receivable account capturing lifetime expected credit losses under PFRS 9",
+    "reference": "PFRS 9 / Audit of receivables",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "gl-aud-057",
+    "subjectCode": "AUD",
+    "answer": "REMITTANCE",
+    "clue": "Advice sent with a customer payment listing paid invoices: ___ advice",
+    "meaning": "Document accompanying a customer payment that identifies the invoices paid",
+    "reference": "Revenue cycle",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "gl-aud-058",
+    "subjectCode": "AUD",
+    "answer": "VOUCHER",
+    "clue": "Document package matching purchase order, receiving report, and invoice",
+    "meaning": "Authorization packet combining purchase order, receiving report, and bill",
+    "reference": "Purchases cycle",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "gl-aud-059",
+    "subjectCode": "AUD",
+    "answer": "NRV",
+    "clue": "Selling price less completion and selling costs used for inventory (abbr.)",
+    "meaning": "Net realizable value: ceiling for inventory valuation under PAS 2 rules",
+    "reference": "PAS 2 / Audit of inventories",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "gl-aud-060",
+    "subjectCode": "AUD",
+    "answer": "BLIND",
+    "clue": "Purchase order copy omitting quantities so receivers count goods: ___ PO",
+    "meaning": "Copy of a purchase order with quantities blacked out to force a real count",
+    "reference": "Purchases cycle internal control",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "gl-aud-061",
+    "subjectCode": "AUD",
+    "answer": "CONSIGNED",
+    "clue": "Goods held for another owner, excluded from inventory: ___ goods",
+    "meaning": "Merchandise held on another party's behalf; belongs to the consignor, not holder",
+    "reference": "Audit of inventories",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "gl-aud-062",
+    "subjectCode": "AUD",
+    "answer": "FOB",
+    "clue": "Shipping term determining when title to goods in transit passes (abbr.)",
+    "meaning": "Free on board shipping term deciding whether buyer or seller owns transit goods",
+    "reference": "Audit of inventories",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "gl-aud-063",
+    "subjectCode": "AUD",
+    "answer": "OBSOLETE",
+    "clue": "Outdated or slow-moving stock requiring write-down to realizable value",
+    "meaning": "Outdated or damaged stock that may need write-down to net realizable value",
+    "reference": "PAS 2 / Audit of inventories",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "gl-aud-064",
+    "subjectCode": "AUD",
+    "answer": "IMPAIRMENT",
+    "clue": "Write-down when an asset's carrying amount exceeds its recoverable amount",
+    "meaning": "Loss recognized when carrying amount exceeds recoverable amount under PAS 36",
+    "reference": "PAS 36 / Audit of PPE",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "gl-aud-065",
+    "subjectCode": "AUD",
+    "answer": "GOODWILL",
+    "clue": "Indefinite-life intangible from a business combination tested yearly",
+    "meaning": "Excess acquisition cost tested for write-down annually rather than amortized",
+    "reference": "PFRS 3 / PAS 36",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "gl-aud-066",
+    "subjectCode": "AUD",
+    "answer": "RETIREMENT",
+    "clue": "Removal of a fixed asset from service, tested for unrecorded disposals",
+    "meaning": "Withdrawal of a fixed asset from active use; auditors check for unrecorded ones",
+    "reference": "Audit of PPE",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "gl-aud-067",
+    "subjectCode": "AUD",
+    "answer": "CUSTODIAN",
+    "clue": "Independent third party holding securities confirmed by the auditor",
+    "meaning": "Third party holding an entity's investment securities, confirmed for existence",
+    "reference": "Audit of investments",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "gl-aud-068",
+    "subjectCode": "AUD",
+    "answer": "APPRAISAL",
+    "clue": "Independent expert valuation supporting revalued property under PAS 16",
+    "meaning": "Valuation by an independent expert used to support revalued carrying amounts",
+    "reference": "PAS 16 / PSA 500",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "gl-aud-069",
+    "subjectCode": "AUD",
+    "answer": "CAPITALIZE",
+    "clue": "Record a qualifying expenditure as an asset instead of an expense",
+    "meaning": "Recognize qualifying acquisition or betterment costs as part of asset cost",
+    "reference": "PAS 16 / Audit of PPE",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "gl-aud-070",
+    "subjectCode": "AUD",
+    "answer": "COVENANT",
+    "clue": "Loan condition whose breach can reclassify long-term debt as current",
+    "meaning": "Restriction in a debt agreement; violation may trigger immediate repayment",
+    "reference": "Audit of liabilities",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "gl-aud-071",
+    "subjectCode": "AUD",
+    "answer": "REGISTRAR",
+    "clue": "Independent agent monitoring issued shares to prevent overissuance",
+    "meaning": "Independent institution verifying share issuances do not exceed authorized limits",
+    "reference": "Audit of equity",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "gl-aud-072",
+    "subjectCode": "AUD",
+    "answer": "TREASURY",
+    "clue": "Reacquired own shares of a corporation inspected or confirmed: ___ stock",
+    "meaning": "Entity's own shares reacquired and held, deducted from total equity",
+    "reference": "Audit of equity",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "gl-aud-073",
+    "subjectCode": "AUD",
+    "answer": "GHOST",
+    "clue": "Fictitious employee kept on payroll to steal wages: ___ employee",
+    "meaning": "Non-existent worker on payroll used to siphon cash, caught by payoff observation",
+    "reference": "Audit of payroll",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "gl-aud-074",
+    "subjectCode": "AUD",
+    "answer": "ACCRUAL",
+    "clue": "Liability recognized for expenses incurred but not yet paid at year-end",
+    "meaning": "Unpaid expense obligation recorded at period end to satisfy completeness",
+    "reference": "Audit of liabilities",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "gl-aud-075",
+    "subjectCode": "AUD",
+    "answer": "PROVISION",
+    "clue": "Liability of uncertain timing or amount recognized under PAS 37",
+    "meaning": "Present obligation of uncertain timing or amount backed by a probable outflow",
+    "reference": "PAS 37 / Audit of liabilities",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "gl-aud-076",
+    "subjectCode": "AUD",
+    "answer": "LITIGATION",
+    "clue": "Lawsuits and claims confirmed via inquiry of external legal counsel",
+    "meaning": "Legal claims against the entity evaluated with legal counsel under PSA 501",
+    "reference": "PSA 501.9-10",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "gl-aud-077",
+    "subjectCode": "AUD",
+    "answer": "ASSEMBLY",
+    "clue": "Compiling the final audit file, ordinarily within 60 days after report date",
+    "meaning": "Administrative process of finalizing the audit file after the report date",
+    "reference": "PSA 230.14, A21",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "gl-aud-078",
+    "subjectCode": "AUD",
+    "answer": "RELATED",
+    "clue": "Entities or people with control or significant influence: ___ parties",
+    "meaning": "Describes parties with control or significant influence audited under PSA 550",
+    "reference": "PSA 550",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "gl-aud-079",
+    "subjectCode": "AUD",
+    "answer": "UNADJUSTED",
+    "clue": "Accumulated misstatements management chose not to correct: ___ differences",
+    "meaning": "Summary of uncorrected misstatements evaluated for materiality under PSA 450",
+    "reference": "PSA 450",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "gl-aud-080",
+    "subjectCode": "AUD",
+    "answer": "CONTINGENT",
+    "clue": "Possible obligation depending on uncertain future events: ___ liability",
+    "meaning": "Possible obligation or asset dependent on uncertain future events under PAS 37",
+    "reference": "PAS 37 / PSA 501",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "gl-aud-081",
+    "subjectCode": "AUD",
+    "answer": "REVIEW",
+    "clue": "Limited-assurance engagement on historical statements under PSRE 2400",
+    "meaning": "Limited-assurance engagement using inquiry and analytical procedures",
+    "reference": "PSRE 2400 (Revised)",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "gl-aud-082",
+    "subjectCode": "AUD",
+    "answer": "AUP",
+    "clue": "Related service reporting only factual findings with no assurance (abbr.)",
+    "meaning": "Agreed-upon procedures engagement reporting factual findings without assurance",
+    "reference": "PSRS 4400 (Revised)",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "gl-aud-083",
+    "subjectCode": "AUD",
+    "answer": "COMPILE",
+    "clue": "Help management prepare financial statements with no assurance under PSRS 4410",
+    "meaning": "Preparing and presenting historical financial info for management with no assurance",
+    "reference": "PSRS 4410 (Revised)",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "gl-aud-084",
+    "subjectCode": "AUD",
+    "answer": "FORECAST",
+    "clue": "Prospective financial info based on best-estimate assumptions under PSAE 3400",
+    "meaning": "Prospective financial info prepared using management's best-estimate assumptions",
+    "reference": "PSAE 3400.4",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "gl-aud-085",
+    "subjectCode": "AUD",
+    "answer": "PROJECTION",
+    "clue": "Prospective financial info based on hypothetical assumptions under PSAE 3400",
+    "meaning": "Prospective financial info using hypothetical what-if or mixed assumptions",
+    "reference": "PSAE 3400.5",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "gl-aud-086",
+    "subjectCode": "AUD",
+    "answer": "PSSA",
+    "clue": "Philippine Standard on Sustainability Assurance (5000 series) (abbr.)",
+    "meaning": "Philippine sustainability assurance standard (5000), effective Dec 15, 2026",
+    "reference": "PSSA 5000",
+    "topic": "Other Assurance, Attestation, and Related Services"
   }
 ]
