@@ -2906,7 +2906,7 @@
       "The practitioner may not perform the engagement unless the practitioner is independent of the entity"
     ],
     "answer": 1,
-    "explanation": "An agreed-upon procedures engagement is a related service, not an assurance engagement. The practitioner performs the procedures agreed with the engaging party and communicates the findings in a report of factual findings; users draw their own conclusions. No opinion or assurance conclusion is expressed. Under PSRS 4400 (Revised), independence is not required unless the terms of the engagement or law/regulation require it (the report states whether the practitioner is independent).",
+    "explanation": "An agreed-upon procedures engagement is a related service, not an assurance engagement. The practitioner performs the procedures agreed with the engaging party and communicates the findings in a report of factual findings; users draw their own conclusions. No opinion or assurance conclusion is expressed. Under PSRS 4400 (Revised), independence is not required unless the terms of the engagement or law/regulation require it (the report states either that the practitioner complied with relevant independence requirements or that there are no independence requirements with which the practitioner is required to comply).",
     "difficulty": "medium",
     "topic": "Fundamentals of Auditing and Assurance Services",
     "reference": "PSRS 4400 (Revised)"
@@ -2999,7 +2999,7 @@
       "Requires only compliance with its specific requirements, with no possibility of additional disclosures or departures",
       "Is used only for special purpose financial statements prepared for a specific user",
       "Allows the auditor, rather than management, to decide which accounting policies the entity should adopt",
-      "Acknowledges that management may need to provide disclosures beyond those specifically required, and, in extremely rare circumstances, to depart from a requirement of the framework to achieve fair presentation"
+      "Acknowledges that management may need to provide disclosures beyond those specifically required, or, in extremely rare circumstances, to depart from a requirement of the framework to achieve fair presentation"
     ],
     "answer": 3,
     "explanation": "PSA 200 defines a fair presentation framework as one that requires compliance with its requirements and (i) explicitly or implicitly acknowledges that it may be necessary for management to provide disclosures beyond those specifically required, or (ii) explicitly acknowledges that it may be necessary to depart from a requirement in extremely rare circumstances. A compliance framework only requires compliance with its requirements, without those acknowledgments. PFRS is a fair presentation framework.",
@@ -3210,10 +3210,10 @@
       "A chairman and eight members"
     ],
     "answer": 0,
-    "explanation": "Section 4 of RA 9298 creates the Professional Regulatory Board of Accountancy under the supervision of the Professional Regulation Commission, composed of a chairman and six (6) members, for a total of seven.",
+    "explanation": "Section 5 of RA 9298 creates the Professional Regulatory Board of Accountancy under the supervision of the Professional Regulation Commission, composed of a chairman and six (6) members, for a total of seven.",
     "difficulty": "easy",
     "topic": "Governance, Professional Ethics, and Quality Management",
-    "reference": "RA 9298, Section 4"
+    "reference": "RA 9298, Section 5"
   },
   {
     "id": "aud-202",
@@ -3898,7 +3898,7 @@
       "A 90-day treasury bill purchased on December 1, 2026"
     ],
     "answer": 3,
-    "explanation": "PAS 7 defines cash equivalents as short-term, highly liquid investments readily convertible to known amounts of cash and subject to an insignificant risk of changes in value; an investment normally qualifies only when it has a short maturity of, say, three months or less from the date of ACQUISITION. The treasury bill qualifies. The bond's original maturity was 2 years (its remaining term does not matter), the time deposit's original term is 6 months, and equity securities are generally excluded.",
+    "explanation": "PAS 7 defines cash equivalents as short-term, highly liquid investments readily convertible to known amounts of cash and subject to an insignificant risk of changes in value; an investment normally qualifies only when it has a short maturity of, say, three months or less from the date of ACQUISITION. The treasury bill qualifies. The bond had a maturity of over 2 years from its acquisition date in January 2025 (its short remaining term at the reporting date does not qualify it), the time deposit's original term is 6 months, and equity securities are generally excluded.",
     "difficulty": "medium",
     "topic": "Audit of Cash and Cash Equivalents",
     "reference": "PAS 7"
