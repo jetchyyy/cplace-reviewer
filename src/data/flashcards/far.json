@@ -726,5 +726,397 @@
     "question": "How is an intangible asset bought on deferred payment terms measured?",
     "answer": "At the cash price equivalent (PV of payments) plus directly attributable costs; the difference is interest expense over the credit period (PAS 38.32).",
     "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "fc-far-105",
+    "subjectCode": "FAR",
+    "question": "What is a financial liability under PAS 32?",
+    "answer": "A contractual obligation to deliver cash or another financial asset, or to exchange financial instruments under potentially unfavourable conditions; or a contract settled in own shares that is not 'fixed-for-fixed' (PAS 32.11).",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "fc-far-106",
+    "subjectCode": "FAR",
+    "question": "What is the 'fixed-for-fixed' condition for classifying a contract on own shares as equity?",
+    "answer": "The contract must be settled by exchanging a fixed amount of cash (or other financial asset) for a fixed number of the entity's own equity instruments. A variable number of shares worth a fixed amount is a financial liability (PAS 32.16, 21-22).",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "fc-far-107",
+    "subjectCode": "FAR",
+    "question": "How are preference shares with mandatory redemption by the issuer classified?",
+    "answer": "As a financial liability, because the issuer must deliver cash at a fixed or determinable date; substance over legal form (PAS 32.18(a), AG25).",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "fc-far-108",
+    "subjectCode": "FAR",
+    "question": "How does an issuer account for the conversion of a convertible bond?",
+    "answer": "Transfer the liability's carrying amount plus the original equity component to share capital and share premium. No gain or loss is recognized on conversion (PAS 32.AG32).",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "fc-far-109",
+    "subjectCode": "FAR",
+    "question": "How are transaction costs of issuing a compound instrument treated?",
+    "answer": "Allocated to the liability and equity components in proportion to the allocation of proceeds; the liability share reduces its carrying amount, the equity share is deducted from equity (PAS 32.38).",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "fc-far-110",
+    "subjectCode": "FAR",
+    "question": "Where do fair value changes from own credit risk go for a liability designated at FVPL?",
+    "answer": "To OCI (never recycled to profit or loss); the rest of the change goes to profit or loss, unless OCI presentation would create or enlarge an accounting mismatch (PFRS 9.5.7.7, B5.7.9).",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "fc-far-111",
+    "subjectCode": "FAR",
+    "question": "Does an in-substance defeasance extinguish a bond payable?",
+    "answer": "No. Putting assets in a trust to pay the debt does not derecognize it unless the creditor or the law legally releases the debtor from primary responsibility (PFRS 9.B3.3.1, B3.3.3).",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "fc-far-112",
+    "subjectCode": "FAR",
+    "question": "How is the gain or loss on early retirement of bonds payable computed?",
+    "answer": "Carrying amount at retirement date (updated for amortization to that date) minus the price paid excluding accrued interest; recognized in profit or loss (PFRS 9.3.3.3).",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "fc-far-113",
+    "subjectCode": "FAR",
+    "question": "If an entity reacquires its own bonds and intends to resell them, is the liability derecognized?",
+    "answer": "Yes. Repurchasing its own debt instrument extinguishes the liability even if the entity plans to reissue it soon (PFRS 9.B3.3.2).",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "fc-far-114",
+    "subjectCode": "FAR",
+    "question": "What is a constructive obligation under PAS 37?",
+    "answer": "An obligation from an entity's past practice, published policies or specific statements that has created a valid expectation in others that the entity will discharge certain responsibilities (PAS 37.10).",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "fc-far-115",
+    "subjectCode": "FAR",
+    "question": "How is a provision measured for a single obligation vs. a large population of items?",
+    "answer": "Single obligation: the individual most likely outcome (considering other outcomes). Large population (such as warranties): expected value, weighting outcomes by probabilities (PAS 37.39-40).",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "fc-far-116",
+    "subjectCode": "FAR",
+    "question": "How is the time value of money reflected in a provision?",
+    "answer": "Discount at a pre-tax rate reflecting current market assessments and risks specific to the liability; the yearly increase from unwinding the discount is a borrowing cost (PAS 37.45, 47, 60).",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "fc-far-117",
+    "subjectCode": "FAR",
+    "question": "May an entity recognize a provision for future operating losses?",
+    "answer": "No. They are not present obligations from past events; they may indicate impairment of assets instead (PAS 37.63-65).",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "fc-far-118",
+    "subjectCode": "FAR",
+    "question": "What two conditions create a constructive obligation to restructure?",
+    "answer": "(1) A detailed formal plan, and (2) a valid expectation in those affected, raised by starting to implement the plan or announcing its main features to them by the reporting date (PAS 37.72).",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "fc-far-119",
+    "subjectCode": "FAR",
+    "question": "How is an onerous contract provision measured?",
+    "answer": "At the unavoidable costs: the lower of the net cost of fulfilling the contract and any compensation or penalty for failing to fulfil it. Impairment of assets dedicated to the contract is recognized first (PAS 37.68-69).",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "fc-far-120",
+    "subjectCode": "FAR",
+    "question": "Are expected gains on disposal of assets considered in measuring a provision?",
+    "answer": "No, even if the disposal is closely linked to the event that gave rise to the provision (PAS 37.51).",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "fc-far-121",
+    "subjectCode": "FAR",
+    "question": "When is a contingent liability disclosed, and when is nothing disclosed?",
+    "answer": "Disclose it in the notes unless the possibility of an outflow is remote; it is never recognized as a liability (PAS 37.27-28, 86).",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "fc-far-122",
+    "subjectCode": "FAR",
+    "question": "Under Philippine Interpretation IFRIC 21, when is a liability for a government levy recognized?",
+    "answer": "When the obligating event occurs, that is, the activity that triggers payment as identified by the law. If the trigger is a threshold, recognize the levy only when the threshold is reached.",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "fc-far-123",
+    "subjectCode": "FAR",
+    "question": "What is an equity instrument under PAS 32?",
+    "answer": "Any contract that evidences a residual interest in the entity's assets after deducting all its liabilities; it has no contractual obligation to deliver cash or another financial asset (PAS 32.11, 16).",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "fc-far-124",
+    "subjectCode": "FAR",
+    "question": "How does Philippine Interpretation IFRIC 17 measure a dividend of non-cash assets?",
+    "answer": "Dividend payable at fair value of the assets to be distributed, remeasured at each reporting date and at settlement through equity; on settlement, fair value minus asset carrying amount goes to profit or loss.",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "fc-far-125",
+    "subjectCode": "FAR",
+    "question": "What is the control number for diluted EPS, and how are potential shares sequenced?",
+    "answer": "Profit or loss from continuing operations attributable to the parent. Potential shares are added from most dilutive (lowest incremental EPS) to least; any that would raise EPS or reduce loss per share are excluded (PAS 33.41-44).",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "fc-far-126",
+    "subjectCode": "FAR",
+    "question": "How are incremental shares from options computed under the treasury share method?",
+    "answer": "Shares under option minus (option shares x exercise price / average market price). Only in-the-money options (average price > exercise price) are dilutive (PAS 33.45-47).",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "fc-far-127",
+    "subjectCode": "FAR",
+    "question": "How is the bonus element of a rights issue reflected in EPS?",
+    "answer": "Multiply shares outstanding before the issue by: fair value per share immediately before exercise / theoretical ex-rights fair value, for all periods before the issue (PAS 33.27(b), A2).",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "fc-far-128",
+    "subjectCode": "FAR",
+    "question": "Which preference dividends are deducted from profit in basic EPS?",
+    "answer": "Cumulative: dividends required for the period, declared or not. Non-cumulative: only dividends declared for the period. Arrears of prior periods are not deducted again (PAS 33.14).",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "fc-far-129",
+    "subjectCode": "FAR",
+    "question": "What approval does a stock dividend need under the Revised Corporation Code?",
+    "answer": "Board approval plus stockholders representing at least two-thirds of outstanding capital stock at a regular or special meeting (Sec. 42).",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "fc-far-130",
+    "subjectCode": "FAR",
+    "question": "What is required before a Philippine corporation acquires treasury shares?",
+    "answer": "A legitimate corporate purpose and unrestricted retained earnings to cover the purchase; retained earnings equal to the cost of treasury shares are restricted from dividends (Revised Corporation Code, Sec. 40).",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "fc-far-131",
+    "subjectCode": "FAR",
+    "question": "How is a material prior-period error corrected?",
+    "answer": "Retrospectively: restate comparatives for the prior periods presented and adjust the opening balance of retained earnings, net of tax, for the earliest period presented (PAS 8.42).",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "fc-far-132",
+    "subjectCode": "FAR",
+    "question": "When does a contract contain a lease under PFRS 16?",
+    "answer": "When it conveys the right to control the use of an identified asset for a period in exchange for consideration: the customer gets substantially all economic benefits from use and directs the use (PFRS 16.9, B9).",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "fc-far-133",
+    "subjectCode": "FAR",
+    "question": "When is an asset NOT identified in a contract?",
+    "answer": "When the supplier has a substantive substitution right: it can practically substitute the asset throughout the period of use and would benefit economically from doing so (PFRS 16.B14).",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "fc-far-134",
+    "subjectCode": "FAR",
+    "question": "Which lease payments are included in the lease liability?",
+    "answer": "Fixed payments (less incentives receivable), variable payments based on an index or rate, amounts expected to be payable under residual value guarantees, purchase option price if reasonably certain, and termination penalties if the term reflects termination (PFRS 16.27).",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "fc-far-135",
+    "subjectCode": "FAR",
+    "question": "What is the initial cost of a right-of-use asset?",
+    "answer": "Lease liability + lease payments made at or before commencement (less incentives received) + initial direct costs + estimated dismantling and restoration costs (PFRS 16.24).",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "fc-far-136",
+    "subjectCode": "FAR",
+    "question": "Over what period is a right-of-use asset depreciated?",
+    "answer": "Over the asset's useful life if ownership transfers or a purchase option is reasonably certain to be exercised; otherwise, over the shorter of useful life and lease term (PFRS 16.31-32).",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "fc-far-137",
+    "subjectCode": "FAR",
+    "question": "In a sale and leaseback that qualifies as a sale, what does the seller-lessee recognize?",
+    "answer": "A right-of-use asset at the proportion of the old carrying amount for the right of use retained, and only the gain or loss on the rights transferred to the buyer-lessor (PFRS 16.100(a)).",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "fc-far-138",
+    "subjectCode": "FAR",
+    "question": "How is the low-value asset exemption assessed?",
+    "answer": "On an absolute basis, using the value of the asset when new, whatever its age or materiality to the lessee; examples are tablets, small PCs and telephones, not cars (PFRS 16.B3-B8).",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "fc-far-139",
+    "subjectCode": "FAR",
+    "question": "What discount rate is used for a lessee's lease liability?",
+    "answer": "The rate implicit in the lease if readily determinable; otherwise the lessee's incremental borrowing rate (PFRS 16.26).",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "fc-far-140",
+    "subjectCode": "FAR",
+    "question": "How is an equity-settled share-based payment to a non-employee supplier measured?",
+    "answer": "At the fair value of goods or services received when obtained; the fair value of equity instruments granted is used only if that cannot be estimated reliably (PFRS 2.13).",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "fc-far-141",
+    "subjectCode": "FAR",
+    "question": "How is a cash-settled share-based payment liability measured after initial recognition?",
+    "answer": "Remeasured at fair value at each reporting date and at settlement, with changes in profit or loss, spread over the vesting period for unvested awards (PFRS 2.30, 32-33).",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "fc-far-142",
+    "subjectCode": "FAR",
+    "question": "Is expense reversed when vested share options lapse unexercised?",
+    "answer": "No. After the vesting date there is no adjustment to total equity; the amount may only be transferred within equity (PFRS 2.23).",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "fc-far-143",
+    "subjectCode": "FAR",
+    "question": "What is the tax base of an asset and of a liability under PAS 12?",
+    "answer": "Asset: the amount deductible for tax against future taxable benefits (or its carrying amount if benefits are not taxable). Liability: carrying amount less amounts deductible in future; for revenue received in advance, carrying amount less revenue not taxable in future (PAS 12.7-8).",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "fc-far-144",
+    "subjectCode": "FAR",
+    "question": "When is a deferred tax asset recognized for NOLCO?",
+    "answer": "To the extent it is probable that future taxable profit will be available to use the loss (PAS 12.34-36). Philippine NOLCO generally carries over 3 years (5 years for 2020-2021 losses under Bayanihan 2).",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "fc-far-145",
+    "subjectCode": "FAR",
+    "question": "When may deferred tax assets and liabilities be offset?",
+    "answer": "Only with a legally enforceable right to set off current taxes and when they relate to the same taxation authority and taxable entity (or entities settling net or simultaneously) (PAS 12.74).",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "fc-far-146",
+    "subjectCode": "FAR",
+    "question": "Where is tax on items recognized in OCI or equity recognized?",
+    "answer": "In OCI or directly in equity, following the item it relates to, not in profit or loss (PAS 12.61A).",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "fc-far-147",
+    "subjectCode": "FAR",
+    "question": "Which deferred tax rates are used when an enacted rate change applies to future years?",
+    "answer": "The rates expected to apply when each temporary difference reverses, based on laws enacted or substantively enacted by the reporting date; deferred taxes are not discounted (PAS 12.47, 53).",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "fc-far-148",
+    "subjectCode": "FAR",
+    "question": "What is the asset ceiling under PAS 19?",
+    "answer": "The PV of economic benefits available as refunds or reductions in future contributions. A net defined benefit asset is the lower of the surplus and the ceiling; changes in the ceiling effect go to OCI (PAS 19.8, 64).",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "fc-far-149",
+    "subjectCode": "FAR",
+    "question": "When are termination benefits recognized under PAS 19?",
+    "answer": "At the earlier of when the entity can no longer withdraw the offer and when it recognizes related restructuring costs under PAS 37 (PAS 19.165).",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "fc-far-150",
+    "subjectCode": "FAR",
+    "question": "What comparative periods does PAS 34 require in an interim report?",
+    "answer": "SFP: end of current interim period and end of prior financial year. Profit or loss and OCI: current interim and year-to-date, with comparatives for the same prior-year periods. Changes in equity and cash flows: year-to-date with prior-year comparatives (PAS 34.20).",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "fc-far-151",
+    "subjectCode": "FAR",
+    "question": "What is the PFRS 8 75% test?",
+    "answer": "Total external revenue of reportable segments must be at least 75% of the entity's revenue; if not, more segments are identified as reportable (even if below 10%) until 75% is reached (PFRS 8.15).",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "fc-far-152",
+    "subjectCode": "FAR",
+    "question": "What is public accountability under PFRS for SMEs?",
+    "answer": "Debt or equity instruments traded (or being issued) in a public market, or holding assets in a fiduciary capacity for a broad group of outsiders as a primary business (such as banks, insurers, brokers, mutual funds). Such entities cannot use PFRS for SMEs (Sec. 1.3).",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "fc-far-153",
+    "subjectCode": "FAR",
+    "question": "How are goodwill and intangibles with no reliable useful life estimate treated under PFRS for SMEs?",
+    "answer": "They are amortized over management's best estimate of useful life, not exceeding 10 years (2015 edition, Secs. 18.20, 19.23).",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "fc-far-154",
+    "subjectCode": "FAR",
+    "question": "How is investment property measured under PFRS for SMEs?",
+    "answer": "At fair value through profit or loss if fair value is reliably measurable without undue cost or effort; otherwise, as PPE under the cost-depreciation-impairment model (Sec. 16.7-16.8).",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "fc-far-155",
+    "subjectCode": "FAR",
+    "question": "How are government grants recognized under PFRS for SMEs?",
+    "answer": "No future performance conditions: income when receivable. With conditions: income only when the conditions are met; amounts received earlier are a liability (Sec. 24.4).",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "fc-far-156",
+    "subjectCode": "FAR",
+    "question": "What models may an SME use for investments in associates?",
+    "answer": "Cost model (dividends as income), equity method, or fair value model (changes in profit or loss), applied to all associates (Sec. 14.4).",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "fc-far-157",
+    "subjectCode": "FAR",
+    "question": "Where do SMEs recognize actuarial gains and losses?",
+    "answer": "In profit or loss or in OCI, as a policy applied to all defined benefit plans; no deferral or corridor (Sec. 28.24).",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "fc-far-158",
+    "subjectCode": "FAR",
+    "question": "What is the fallback when PFRS for SMEs is silent?",
+    "answer": "Develop a policy using SME requirements on similar issues, then Section 2 concepts and pervasive principles; full PFRS may be considered but is not required (Secs. 10.4-10.6).",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "fc-far-159",
+    "subjectCode": "FAR",
+    "question": "When does the Third Edition of PFRS for SMEs take effect, and what is a key change?",
+    "answer": "January 1, 2027 (early application permitted). Key changes include a revised revenue section based on the PFRS 15 five-step model and PFRS 10-based control guidance; lease accounting was not aligned with PFRS 16.",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "fc-far-160",
+    "subjectCode": "FAR",
+    "question": "Which inventory cost formula is prohibited under PFRS for SMEs?",
+    "answer": "LIFO. Specific identification for non-interchangeable items; FIFO or weighted average for others (Sec. 13.17-13.18).",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
   }
 ]
