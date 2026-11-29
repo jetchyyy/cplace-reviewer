@@ -514,7 +514,7 @@
     "id": "fc-far-074",
     "subjectCode": "FAR",
     "question": "What is the accounting for a loss on a non-cancellable purchase commitment?",
-    "answer": "Recognize a loss and liability when the price falls below the contract price (onerous contract); a later recovery is recognized as a gain, limited to the loss previously recognized.",
+    "answer": "Recognize a loss and a liability (provision) only when the contract becomes onerous, i.e., unavoidable costs (lower of cost of fulfilling and any exit penalty) exceed expected economic benefits. A later reduction in the expected loss is reversed as a gain, limited to the loss previously recognized (PAS 37.66-69).",
     "topic": "Inventories & Cost of Goods Sold (PAS 2)"
   },
   {
@@ -556,7 +556,7 @@
     "id": "fc-far-080",
     "subjectCode": "FAR",
     "question": "How is the deposits in transit at month-end computed?",
-    "answer": "Beginning DIT + book receipts - (bank deposits - bank credit memos not yet in the books, + bank errors) = ending DIT.",
+    "answer": "Beginning DIT + book receipts - (bank deposits - bank credit memos not yet in the books +/- bank deposit errors) = ending DIT. Subtract bank deposit overstatements; add bank deposit understatements.",
     "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
   },
   {

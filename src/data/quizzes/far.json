@@ -2301,7 +2301,7 @@
     "explanation": "RA 9298 requires a candidate to obtain a general average of 75%, with no grade lower than 65% in any given subject, to pass the CPALE. A candidate who obtains at least 75% in a majority of subjects but fails overall is given conditional credit for the subjects passed and must retake the remaining subjects within the period allowed by law. Options requiring 75% in every subject, 70%/60%, or ignoring subject minimums misstate the statutory rule.",
     "difficulty": "medium",
     "topic": "Standard-Setting Bodies & Accountancy Regulation",
-    "reference": "RA 9298, Sec. 14 (Rating in the Licensure Examination)"
+    "reference": "RA 9298, Sec. 16 (Rating in the Licensure Examination)"
   },
   {
     "id": "far-145",
@@ -2317,7 +2317,7 @@
     "explanation": "RA 9298 vests the BOA with the power, upon notice and hearing, to revoke or suspend the certificate of registration and professional identification card of a CPA, or cancel a special/temporary permit, on grounds such as unprofessional or unethical conduct, malpractice, or violation of the law or its rules. The BOA's decision may be appealed to the PRC. The SEC can only suspend or revoke a CPA's or firm's SEC accreditation to audit SEC-regulated entities; PICPA is the accredited professional organization with no licensing power; the FSRSC only develops financial and sustainability reporting standards.",
     "difficulty": "medium",
     "topic": "Standard-Setting Bodies & Accountancy Regulation",
-    "reference": "RA 9298, Sec. 9 and Sec. 23"
+    "reference": "RA 9298, Sec. 9 and Sec. 24"
   },
   {
     "id": "far-146",
@@ -2346,10 +2346,10 @@
       "Being an incumbent officer of the SEC or the Bangko Sentral ng Pilipinas"
     ],
     "answer": 0,
-    "explanation": "RA 9298 (Sec. 5) requires, among others, that a BOA member be a citizen and resident of the Philippines, a registered CPA of good moral character with at least ten (10) years of work experience in any scope of practice of accountancy, a member in good standing of the accredited professional organization, and that he or she not have any pecuniary interest in, or be a member of the faculty or administration of, any school or review center offering programs for the CPA licensure examination at the time of appointment. Experience may be in any sector, not public practice only, and the BOA is not composed of SEC or BSP officers.",
+    "explanation": "RA 9298 (Sec. 6) requires that a BOA member, at the time of appointment, be a natural-born citizen and resident of the Philippines; a duly registered CPA with at least ten (10) years of work experience in any scope of practice of accountancy; of good moral character and not convicted of any crime involving moral turpitude; and without pecuniary interest in, and not a member of the faculty or administration of, any school or review center for the CPA licensure examination. Under the IRR, the member must also not be a director or officer of the accredited professional organization at the time of appointment. Experience may be in any sector, not public practice only, and the BOA is not composed of SEC or BSP officers.",
     "difficulty": "easy",
     "topic": "Standard-Setting Bodies & Accountancy Regulation",
-    "reference": "RA 9298, Sec. 5 (Qualifications of Members of the Board)"
+    "reference": "RA 9298, Sec. 6 (Qualifications of Members of the Professional Regulatory Board) and IRR"
   },
   {
     "id": "far-148",
@@ -2605,7 +2605,7 @@
     "explanation": "PFRS 18's consequential amendments to PAS 7 remove most of the classification options for interest and dividends. For an entity without specified main business activities (i.e., not a bank or investment entity whose main business is investing or providing financing), interest paid and dividends paid are classified as financing activities, while interest received and dividends received are classified as investing activities. The amendments also make operating profit or loss the required starting point for the indirect method of reporting cash flows from operating activities. Before PFRS 18, PAS 7 allowed policy choices for these items and the indirect method started from profit or loss.",
     "difficulty": "medium",
     "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)",
-    "reference": "PAS 7 (as amended by PFRS 18), paras. 18, 33-34"
+    "reference": "PAS 7 (as amended by PFRS 18), paras. 18, 33A, 34A"
   },
   {
     "id": "far-164",
@@ -2858,7 +2858,7 @@
       "(1) Loss of P80,000; (2) No gain or loss"
     ],
     "answer": 0,
-    "explanation": "2026: The firm, non-cancellable commitment has become onerous. Ilocos recognizes a loss and a liability (provision) for the decline: 10,000 x (P100 - P88) = P120,000.\n\n2027: When the wheat is delivered, the market price has partially recovered to P92. The liability no longer needed is reversed, and a gain on purchase commitment is recognized for the recovery, limited to the loss previously recognized: 10,000 x (P92 - P88) = P40,000. The inventory is recorded at P920,000 (P1,000,000 paid less the P80,000 net loss).\n\nNot recognizing the 2026 loss defers it improperly; ignoring the 2027 recovery understates 2027 profit.",
+    "explanation": "2026: Under PAS 37.66-68, a non-cancellable purchase commitment is onerous when the unavoidable costs (the lower of the cost of fulfilling it and any exit penalty) exceed the expected economic benefits. For raw materials this depends on whether the finished products will sell below cost, not merely on a market-price drop. Because the problem stipulates that the expected loss is measured by the price decline, Ilocos recognizes a loss and a provision of 10,000 x (P100 - P88) = P120,000.\n\n2027: When the wheat is delivered, the market price has partially recovered to P92. The liability no longer needed is reversed, and a gain on purchase commitment is recognized for the recovery, limited to the loss previously recognized: 10,000 x (P92 - P88) = P40,000. The inventory is recorded at P920,000 (P1,000,000 paid less the P80,000 net loss).\n\nNot recognizing the 2026 loss defers it improperly; ignoring the 2027 recovery understates 2027 profit.",
     "difficulty": "medium",
     "topic": "Inventories & Cost of Goods Sold (PAS 2)",
     "reference": "PAS 37, paras. 66-69 (onerous contracts)"
