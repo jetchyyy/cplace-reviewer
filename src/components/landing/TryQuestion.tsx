@@ -2,16 +2,14 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowRight, Check, RefreshCw, X } from 'lucide-react';
-import { SUBJECT_CODES, type Question } from '../../types';
-import { QUESTIONS_BY_SUBJECT, subjectOf } from '../../data/questionBank';
+import type { Question } from '../../types';
+import { SAMPLE_QUESTIONS } from 'virtual:site-data';
 import { cn } from '../../lib/utils';
 import { xpForAnswer } from '../../game/xp';
 import { EASE, EASE_EXPO } from './tokens';
 
-/** Short theory questions that fit a phone screen without scrolling. */
-const SAMPLES: Question[] = SUBJECT_CODES.flatMap((s) => QUESTIONS_BY_SUBJECT[s]).filter(
-  (q) => q.question.length <= 120 && q.options.length === 4 && q.options.every((o) => o.length <= 48),
-);
+/** Short theory questions that fit a phone screen (picked at build time). */
+const SAMPLES: Question[] = SAMPLE_QUESTIONS;
 const pick = (not?: string) => {
   const pool = SAMPLES.filter((q) => q.id !== not);
   return pool[Math.floor(Math.random() * pool.length)];
@@ -41,7 +39,7 @@ export const TryQuestion: React.FC = () => {
           transition={{ duration: 0.35, ease: EASE }}
         >
           <div className="flex items-center gap-2 mb-4 text-xs font-semibold">
-            <span className="px-2.5 py-1 rounded-full bg-blue-50 dark:bg-blue-950/40 text-blue-600 dark:text-blue-400">{subjectOf(q.id)}</span>
+            <span className="px-2.5 py-1 rounded-full bg-blue-50 dark:bg-blue-950/40 text-blue-600 dark:text-blue-400">{q.id.split('-')[0].toUpperCase()}</span>
             <span className="text-slate-400 truncate">{q.reference}</span>
           </div>
           <p className="font-display font-semibold text-lg sm:text-xl text-slate-900 dark:text-slate-50 leading-snug mb-5">{q.question}</p>

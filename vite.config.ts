@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 import { defineConfig, loadEnv, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
 import { cloudflare } from '@cloudflare/vite-plugin'
@@ -31,6 +32,48 @@ function seoFiles(siteUrl: string): Plugin {
   }
 }
 
+const SUBJECT_FILES = ['far', 'afar', 'aud', 'tax', 'rfbt', 'mas']
+const readJson = (path: string) => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'))
+
+/**
+ * `virtual:site-data`: the landing and login pages' numbers and sample questions,
+ * worked out at build time so visitors don't download the whole question bank
+ * (about 3 MB) just to see "2,041 questions".
+ */
+function siteData(): Plugin {
+  const id = 'virtual:site-data'
+  return {
+    name: 'ceepa-site-data',
+    resolveId: (source) => (source === id ? '\0' + id : undefined),
+    load(resolved) {
+      if (resolved !== '\0' + id) return
+      const count = (dir: string) =>
+        Object.fromEntries(SUBJECT_FILES.map((f) => {
+          const file = `./src/data/${dir}/${f}.json`
+          this.addWatchFile(new URL(file, import.meta.url).pathname)
+          return [f.toUpperCase(), (readJson(file) as unknown[]).length]
+        })) as Record<string, number>
+      const sum = (o: Record<string, number>) => Object.values(o).reduce((a, b) => a + b, 0)
+
+      const questionsBySubject = count('quizzes')
+      type Q = { question: string; options: string[] }
+      const samples = SUBJECT_FILES.flatMap((f) =>
+        (readJson(`./src/data/quizzes/${f}.json`) as Q[]).filter(
+          (q) => q.question.length <= 120 && q.options.length === 4 && q.options.every((o) => o.length <= 48),
+        ),
+      )
+      const stats = {
+        questions: sum(questionsBySubject),
+        questionsBySubject,
+        flashcards: sum(count('flashcards')),
+        lightning: sum(count('lightning')),
+        glossary: sum(count('glossary')),
+      }
+      return `export const STATS = ${JSON.stringify(stats)};\nexport const SAMPLE_QUESTIONS = ${JSON.stringify(samples)};\n`
+    },
+  }
+}
+
 // https://vite.dev/config/
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), 'VITE_')
@@ -40,6 +83,6 @@ export default defineConfig(({ mode }) => {
   }
   return {
     // cloudflare(): runs worker/index.ts (the /api) inside Vite in dev and builds it for deploy.
-    plugins: [react(), cloudflare(), seoFiles(siteUrl)],
+    plugins: [react(), cloudflare(), siteData(), seoFiles(siteUrl)],
   }
 })

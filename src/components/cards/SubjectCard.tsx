@@ -1,6 +1,7 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import * as Icons from 'lucide-react';
+import { BookOpen } from 'lucide-react';
+import { iconByName } from '../../lib/icons';
 import { Subject } from '../../types';
 import { Card } from '../common/Card';
 import { Button } from '../common/Button';
@@ -19,7 +20,7 @@ export const SubjectCard: React.FC<SubjectCardProps> = ({
   const navigate = useNavigate();
 
   // Dynamically resolve icon from Lucide React
-  const IconComponent = (Icons as any)[subject.iconName] || Icons.BookOpen;
+  const IconComponent = iconByName(subject.iconName, BookOpen);
 
   // Visual highlights for different subjects
   const subjectThemes: Record<string, { border: string; text: string; bg: string }> = {

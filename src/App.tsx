@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { Suspense, lazy, useState, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import Sidebar from './components/layout/Sidebar';
 import Navbar from './components/layout/Navbar';
@@ -6,38 +6,42 @@ import Footer from './components/layout/Footer';
 import BottomNav from './components/layout/BottomNav';
 
 // Pages
-import Home from './pages/Home';
-import Subjects from './pages/Subjects';
-import Quiz from './pages/Quiz';
-import Practice from './pages/Practice';
-import MockExam from './pages/MockExam';
-import Flashcards from './pages/Flashcards';
-import Mistakes from './pages/Mistakes';
-import Analytics from './pages/Analytics';
-import Resources from './pages/Resources';
-import AboutCPA from './pages/AboutCPA';
-import Settings from './pages/Settings';
-import NotFound from './pages/NotFound';
-import Landing from './pages/Landing';
-import Login from './pages/Login';
-import Signup from './pages/Signup';
-import ForgotPassword from './pages/ForgotPassword';
-import ResetPassword from './pages/ResetPassword';
-import AuthConfirm from './pages/AuthConfirm';
+// Each page is its own file, downloaded when first opened, so the landing
+// page doesn't wait for the quiz, games and charts.
+const Home = lazy(() => import('./pages/Home'));
+const Subjects = lazy(() => import('./pages/Subjects'));
+const Quiz = lazy(() => import('./pages/Quiz'));
+const Practice = lazy(() => import('./pages/Practice'));
+const MockExam = lazy(() => import('./pages/MockExam'));
+const Flashcards = lazy(() => import('./pages/Flashcards'));
+const Mistakes = lazy(() => import('./pages/Mistakes'));
+const Analytics = lazy(() => import('./pages/Analytics'));
+const Resources = lazy(() => import('./pages/Resources'));
+const AboutCPA = lazy(() => import('./pages/AboutCPA'));
+const Settings = lazy(() => import('./pages/Settings'));
+const NotFound = lazy(() => import('./pages/NotFound'));
+const Landing = lazy(() => import('./pages/Landing'));
+const Login = lazy(() => import('./pages/Login'));
+const Signup = lazy(() => import('./pages/Signup'));
+const ForgotPassword = lazy(() => import('./pages/ForgotPassword'));
+const ResetPassword = lazy(() => import('./pages/ResetPassword'));
+const AuthConfirm = lazy(() => import('./pages/AuthConfirm'));
+const Play = lazy(() => import('./pages/Play'));
+const QuickRun = lazy(() => import('./pages/play/QuickRun'));
+const SwipeCards = lazy(() => import('./pages/play/SwipeCards'));
+const Match = lazy(() => import('./pages/play/Match'));
+const Lightning = lazy(() => import('./pages/play/Lightning'));
+const Crossword = lazy(() => import('./pages/play/Crossword'));
+const SnakesLadders = lazy(() => import('./pages/play/SnakesLadders'));
+
 import { useSession } from './lib/auth';
 import { AuthProvider } from './components/auth/AuthProvider';
 import { BrandMark } from './components/common/BrandMark';
-import Play from './pages/Play';
-import QuickRun from './pages/play/QuickRun';
-import SwipeCards from './pages/play/SwipeCards';
-import Match from './pages/play/Match';
-import Lightning from './pages/play/Lightning';
-import Crossword from './pages/play/Crossword';
-import SnakesLadders from './pages/play/SnakesLadders';
 
 export const App: React.FC = () => (
   <AuthProvider>
     <Router>
+      <Suspense fallback={<Splash />}>
       <Routes>
         <Route path="/welcome" element={<Landing />} />
         <Route path="/login" element={<Login />} />
@@ -47,6 +51,7 @@ export const App: React.FC = () => (
         <Route path="/auth/confirm" element={<AuthConfirm />} />
         <Route path="/*" element={<RequireSession><AppShell /></RequireSession>} />
       </Routes>
+      </Suspense>
     </Router>
   </AuthProvider>
 );
@@ -58,6 +63,12 @@ const RequireSession: React.FC<{ children: React.ReactNode }> = ({ children }) =
   if (status !== 'ready') return <Splash />;
   return <>{children}</>;
 };
+
+const PageSpinner: React.FC = () => (
+  <div className="flex-1 flex items-center justify-center py-24" role="status" aria-label="Loading">
+    <div className="w-8 h-8 rounded-full border-[3px] border-slate-200 dark:border-slate-800 border-t-blue-500 animate-spin" />
+  </div>
+);
 
 const Splash: React.FC = () => (
   <div className="min-h-dvh flex flex-col items-center justify-center gap-5 bg-slate-50 dark:bg-slate-950" role="status" aria-label="Loading your progress">
@@ -114,6 +125,8 @@ const AppShell: React.FC = () => {
           <Navbar streak={streak} />
           
           <main className="flex-1 overflow-y-auto overscroll-contain flex flex-col md:pb-[env(safe-area-inset-bottom)]">
+            {/* Inside the shell, keep the sidebar and top bar while a page loads. */}
+            <Suspense fallback={<PageSpinner />}>
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/play" element={<Play />} />
@@ -135,6 +148,7 @@ const AppShell: React.FC = () => {
               <Route path="/settings" element={<Settings />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
+            </Suspense>
             <Footer />
           </main>
           <BottomNav onMore={toggleMobileMenu} moreOpen={isMobileMenuOpen} />

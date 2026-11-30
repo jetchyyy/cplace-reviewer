@@ -66,6 +66,17 @@
     }
   </script>
 
+  <style>
+    html, body { margin: 0; background: #F9F8F3; }
+    html.dark, html.dark body { background: #0C1A26; }
+    .boot { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; }
+    .boot-mark { font: 800 28px/1 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; letter-spacing: -0.03em; color: #152839; }
+    html.dark .boot-mark { color: #F9F8F3; }
+    .boot-spin { width: 30px; height: 30px; border-radius: 50%; border: 3px solid #DCE1E8; border-top-color: #FF6F07; animation: boot-spin .8s linear infinite; }
+    html.dark .boot-spin { border-color: #22374B; border-top-color: #FF6F07; }
+    @keyframes boot-spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .boot-spin { animation-duration: 2.4s; } }
+  </style>
   <script>
     try {
       if (JSON.parse(localStorage.getItem('cpa-reviewer-theme')) === 'dark') document.documentElement.classList.add('dark');
@@ -75,7 +86,13 @@
 
 <body>
   <noscript>CEEPA needs JavaScript to run. Please enable it in your browser settings.</noscript>
-  <div id="root"></div>
+  <div id="root">
+    <!-- Shown instantly while the app downloads; React replaces it on start. -->
+    <div class="boot" role="status" aria-label="Loading CEEPA">
+      <div class="boot-mark">CEEPA</div>
+      <div class="boot-spin"></div>
+    </div>
+  </div>
   <script type="module" src="/src/main.tsx"></script>
   <script>
     if ('serviceWorker' in navigator) {

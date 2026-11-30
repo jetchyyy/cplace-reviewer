@@ -1,5 +1,5 @@
 import React from 'react';
-import * as Icons from 'lucide-react';
+import { iconByName } from '../../lib/icons';
 import { Card } from '../common/Card';
 import { cn } from '../../lib/utils';
 
@@ -20,7 +20,7 @@ export const StatisticsCard: React.FC<StatisticsCardProps> = ({
   bgColorClass = "bg-blue-50 dark:bg-blue-950/20",
   className,
 }) => {
-  const IconComponent = (Icons as any)[iconName] || Icons.HelpCircle;
+  const IconComponent = iconByName(iconName);
 
   return (
     <Card className={cn("p-5 flex items-center gap-4", className)}>

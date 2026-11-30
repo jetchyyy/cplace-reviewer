@@ -1,5 +1,6 @@
 import React from 'react';
-import * as Icons from 'lucide-react';
+import { Award } from 'lucide-react';
+import { iconByName } from '../../lib/icons';
 import { BADGES } from '../../game/badges';
 import { Card } from '../common/Card';
 
@@ -11,7 +12,7 @@ export const BadgeShelf: React.FC<{ earned: string[] }> = ({ earned }) => {
       <p className="text-xs text-slate-500 dark:text-slate-400 mb-4">{owned.size} of {BADGES.length} earned</p>
       <ul className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-3">
         {BADGES.map((b) => {
-          const Icon = (Icons as unknown as Record<string, React.ComponentType<{ className?: string }>>)[b.icon] ?? Icons.Award;
+          const Icon = iconByName(b.icon, Award);
           const has = owned.has(b.id);
           return (
             <li
