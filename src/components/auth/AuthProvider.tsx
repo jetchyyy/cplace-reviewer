@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { api } from '../../lib/api';
-import { AuthContext, type AuthStatus, type Session } from '../../lib/auth';
+import { AuthContext, SUSPENDED_FLAG, type AuthStatus, type Session } from '../../lib/auth';
 import {
   LAST_USER_KEY,
   applyProfile,
@@ -11,7 +11,7 @@ import {
   takePendingProfile,
   toApiProfile,
 } from '../../lib/sync';
-import type { MeResponse } from '../../shared/sync-keys';
+import type { Announcement, MeResponse } from '../../shared/sync-keys';
 
 /**
  * Asks the Worker who is signed in (the session is an HttpOnly cookie), puts the
@@ -20,6 +20,7 @@ import type { MeResponse } from '../../shared/sync-keys';
 export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [status, setStatus] = useState<AuthStatus>('loading');
   const [session, setSession] = useState<Session | null>(null);
+  const [announcement, setAnnouncement] = useState<Announcement | null>(null);
   const stopSyncRef = useRef<(() => void) | null>(null);
   const sessionRef = useRef<Session | null>(null);
 
@@ -67,21 +68,37 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       return reset(false);
     }
 
-    if (!me.user) return reset(sessionRef.current !== null);
+    if (!me.user) {
+      if (me.suspended) {
+        try {
+          sessionStorage.setItem(SUSPENDED_FLAG, '1');
+        } catch {
+          /* ignore */
+        }
+      }
+      return reset(sessionRef.current !== null || Boolean(me.suspended));
+    }
 
     setStatus('syncing');
     applyRemoteState(me.state ?? []);
     let profile = me.profile;
-    const pending = takePendingProfile(); // answers from a Google sign-up that just finished
+    const pending = takePendingProfile(); // answers from a Google sign-up that just finished (Terms already accepted there)
     if (pending) {
       const p = toApiProfile(pending);
-      await api('/api/profile', { method: 'PUT', body: p }).catch((e) => console.warn('Could not save onboarding answers.', e));
+      await api('/api/profile', { method: 'PUT', body: { ...p, acceptTerms: true } }).catch((e) => console.warn('Could not save onboarding answers.', e));
       profile = { ...p, firstName: profile?.firstName ?? '' };
     }
     applyProfile(profile);
     await pushState().catch((e) => console.warn('First sync failed; will retry.', e)); // uploads pre-login progress
 
-    begin({ userId: me.user.id, name: me.user.name, email: me.user.email });
+    setAnnouncement(me.announcement ?? null);
+    begin({
+      userId: me.user.id,
+      name: me.user.name,
+      email: me.user.email,
+      role: me.user.role ?? 'user',
+      needsOnboarding: !profile?.status,
+    });
   }, [begin, reset]);
 
   useEffect(() => {
@@ -102,7 +119,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     reset(true);
   }, [reset]);
 
-  const value = useMemo(() => ({ status, session, signOut, refresh }), [status, session, signOut, refresh]);
+  const value = useMemo(() => ({ status, session, signOut, refresh, announcement }), [status, session, signOut, refresh, announcement]);
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 };
 

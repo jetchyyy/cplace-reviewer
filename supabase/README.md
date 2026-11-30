@@ -5,6 +5,17 @@ Supabase dashboard → **SQL Editor** → paste and run each file in `migrations
 in order (or `supabase db push` with the CLI):
 1. `20261130000000_init.sql`: tables, row-level security, profile trigger
 2. `20261130000001_grants.sql`: table permissions for signed-in users
+3. `20261130000002_admin.sql`: admin roles, suspension, question reports,
+   feedback, announcements, audit log and the admin reporting functions
+
+Then make yourself the first admin (use your CEEPA account's email):
+
+```sql
+update public.profiles set role = 'admin'
+where id = (select id from auth.users where email = 'you@example.com');
+```
+
+After that, add other staff from the dashboard: `/admin` → Team & audit log.
 
 It creates `profiles` and `user_state`, turns on row-level security (each user can
 only read and write their own rows), and a trigger that creates the profile from
@@ -15,12 +26,20 @@ The browser never talks to Supabase: the Cloudflare Worker (`worker/index.ts`)
 holds the key and keeps the login session in HttpOnly cookies.
 
 - **Local:** copy `.dev.vars.example` to `.dev.vars` and fill in both values.
-- **Production:** `npx wrangler secret put SUPABASE_URL` and
-  `npx wrangler secret put SUPABASE_KEY`, or Workers → ceepa-app → Settings →
-  Variables and Secrets (type: Secret).
+- **Production:** `npx wrangler secret put SUPABASE_URL`,
+  `npx wrangler secret put SUPABASE_KEY` and
+  `npx wrangler secret put SUPABASE_SECRET_KEY`, or Workers → ceepa-app →
+  Settings → Variables and Secrets (type: Secret).
 
-Use the publishable key (`sb_publishable_…`) or legacy anon key. Never the
-`service_role` / secret key.
+| Secret | Value | Used for |
+|---|---|---|
+| `SUPABASE_URL` | `https://<project-ref>.supabase.co` | everything |
+| `SUPABASE_KEY` | publishable key (`sb_publishable_…`) or legacy anon key | sign-in and user data (row-level security applies) |
+| `SUPABASE_SECRET_KEY` | secret key (`sb_secret_…`) or legacy service_role key | admin dashboard, "Delete my account", "Download my data", testimonials |
+
+The secret key bypasses row-level security. It stays on the Worker, is only used
+after the Worker checks the caller is an admin (or acting on their own account),
+and must never be put in the app or committed.
 
 ## 3. Authentication → URL Configuration
 - **Site URL:** `https://ceepa.odysseyph.com`

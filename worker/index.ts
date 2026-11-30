@@ -1,25 +1,32 @@
 /**
  * CEEPA Worker: serves the app's static files and a small /api in front of Supabase.
  *
- * The browser never talks to Supabase. The Supabase key lives here as a secret,
+ * The browser never talks to Supabase. The Supabase keys live here as secrets,
  * and the login session lives in HttpOnly cookies that page scripts cannot read.
- * Row-level security in Postgres still applies: every query runs as the signed-in user.
+ * Row-level security in Postgres still applies: user queries run as the signed-in user.
+ * Admin queries use the secret key, and only after the caller is checked to be staff.
  */
 import { createServerClient, parseCookieHeader, serializeCookieHeader } from '@supabase/ssr';
-import type { EmailOtpType, SupabaseClient } from '@supabase/supabase-js';
-import { isSyncedKey, STATUSES, SUBJECTS, type ApiProfile, type MeResponse } from '../src/shared/sync-keys';
+import { createClient, type EmailOtpType, type SupabaseClient, type User } from '@supabase/supabase-js';
+import { isSyncedKey, STATUSES, SUBJECTS, type ApiProfile, type MeResponse, type Role } from '../src/shared/sync-keys';
 
 interface Env {
   ASSETS: Fetcher;
   SUPABASE_URL: string;
+  /** Publishable (or legacy anon) key: user requests, row-level security applies. */
   SUPABASE_KEY: string;
-  /** Cloudflare rate limiting binding for the auth endpoints (see wrangler.jsonc). */
+  /** Secret (service_role) key: admin dashboard, account deletion and testimonials only. */
+  SUPABASE_SECRET_KEY?: string;
+  /** Cloudflare rate limiting binding (see wrangler.jsonc). */
   AUTH_LIMITER?: RateLimit;
 }
 
 const MAX_BODY = 2_000_000;
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
+const QUESTION_ID_RE = /^[a-z]{2,4}-[0-9a-z-]{1,40}$/;
 const OTP_TYPES: EmailOtpType[] = ['signup', 'email', 'recovery', 'invite', 'magiclink', 'email_change'];
+const REPORT_REASONS = ['wrong-answer', 'unclear', 'outdated', 'typo', 'other'];
 
 class HttpError extends Error {
   status: number;
@@ -37,8 +44,8 @@ export default {
     const cookies: string[] = [];
     try {
       guard(request, url);
-      const supabase = supabaseFor(request, env, url, cookies);
-      const res = await route(request, url, env, supabase);
+      const sb = supabaseFor(request, env, url, cookies);
+      const res = url.pathname.startsWith('/api/admin/') ? await adminRoute(request, url, env, sb) : await route(request, url, env, sb);
       for (const c of cookies) res.headers.append('Set-Cookie', c);
       return res;
     } catch (e) {
@@ -79,11 +86,23 @@ function supabaseFor(request: Request, env: Env, url: URL, out: string[]): Supab
   });
 }
 
+/** Client with the secret key. Bypasses row-level security, so callers must check permissions first. */
+function serviceClient(env: Env): SupabaseClient {
+  if (!env.SUPABASE_SECRET_KEY) throw new HttpError(503, 'The admin key (SUPABASE_SECRET_KEY) is not set on the Worker.');
+  return createClient(env.SUPABASE_URL, env.SUPABASE_SECRET_KEY, { auth: { persistSession: false, autoRefreshToken: false } });
+}
+
+// ---------------------------------------------------------------------------
+// User routes
+// ---------------------------------------------------------------------------
+
 async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): Promise<Response> {
   const path = url.pathname;
   const method = request.method;
 
-  if (path.startsWith('/api/auth/') && method === 'POST') await rateLimit(request, env, path);
+  if (method === 'POST' && (path.startsWith('/api/auth/') || path === '/api/reports' || path === '/api/feedback')) {
+    await rateLimit(request, env, path);
+  }
 
   switch (`${method} ${path}`) {
     case 'GET /api/me':
@@ -98,9 +117,10 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
     }
 
     case 'POST /api/auth/signup': {
-      const b = await body<{ email: string; password: string; profile: Partial<ApiProfile> }>(request);
+      const b = await body<{ email: string; password: string; profile: Partial<ApiProfile>; acceptTerms: boolean }>(request);
       if (!EMAIL_RE.test(b.email ?? '')) throw new HttpError(400, 'Enter a valid email address.');
       if (typeof b.password !== 'string' || b.password.length < 8) throw new HttpError(400, 'Use at least 8 characters for your password.');
+      if (b.acceptTerms !== true) throw new HttpError(400, 'Please agree to the Terms and Privacy Policy.');
       const p = cleanProfile(b.profile ?? {});
       // The database trigger turns this metadata into the profile row.
       const { data, error } = await sb.auth.signUp({
@@ -115,6 +135,7 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
             target_exam: p.targetExam,
             focus_subjects: p.focusSubjects,
             daily_questions: p.dailyQuestions,
+            terms_accepted: true,
           },
         },
       });
@@ -174,9 +195,9 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
 
     case 'PUT /api/profile': {
       const user = await requireUser(sb);
-      const p = cleanProfile(await body<Partial<ApiProfile>>(request));
+      const b = await body<Partial<ApiProfile> & { acceptTerms?: boolean }>(request);
+      const p = cleanProfile(b);
       const row: Record<string, unknown> = {
-        id: user.id,
         status: p.status,
         year_level: p.yearLevel,
         target_exam: p.targetExam,
@@ -184,8 +205,13 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
         daily_questions: p.dailyQuestions,
       };
       if (p.firstName) row.first_name = p.firstName;
-      const { error } = await sb.from('profiles').upsert(row);
+      if (b.acceptTerms === true) row.terms_accepted_at = new Date().toISOString();
+      const { data, error } = await sb.from('profiles').update(row).eq('id', user.id).select('id');
       if (error) throw new HttpError(400, 'Could not save your profile.');
+      if (!data?.length) {
+        const { error: insertError } = await sb.from('profiles').insert({ id: user.id, ...row });
+        if (insertError) throw new HttpError(400, 'Could not save your profile.');
+      }
       return json({ ok: true });
     }
 
@@ -202,6 +228,67 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
         const { error } = await sb.from('user_state').delete().eq('user_id', user.id).in('key', deletes);
         if (error) throw new HttpError(400, 'Could not save progress.');
       }
+      await sb.rpc('touch_last_active');
+      return json({ ok: true });
+    }
+
+    case 'POST /api/reports': {
+      const user = await requireUser(sb);
+      const b = await body<{ questionId: string; reason: string; note?: string }>(request);
+      if (typeof b.questionId !== 'string' || !QUESTION_ID_RE.test(b.questionId)) throw new HttpError(400, 'Invalid question.');
+      if (!REPORT_REASONS.includes(b.reason)) throw new HttpError(400, 'Pick a reason.');
+      const note = typeof b.note === 'string' ? b.note.trim().slice(0, 500) : '';
+      const { error } = await sb.from('question_reports').insert({ user_id: user.id, question_id: b.questionId, reason: b.reason, note: note || null });
+      if (error) throw new HttpError(400, 'Could not send the report.');
+      return json({ ok: true });
+    }
+
+    case 'POST /api/feedback': {
+      const user = await requireUser(sb);
+      const b = await body<{ rating?: number; message: string; allowTestimonial?: boolean; displayName?: string; displayRole?: string }>(request);
+      const message = typeof b.message === 'string' ? b.message.trim() : '';
+      if (!message || message.length > 1000) throw new HttpError(400, 'Write a message (up to 1,000 characters).');
+      const rating = Number.isInteger(b.rating) && (b.rating as number) >= 1 && (b.rating as number) <= 5 ? b.rating : null;
+      const allow = b.allowTestimonial === true;
+      const { error } = await sb.from('feedback').insert({
+        user_id: user.id,
+        rating,
+        message,
+        allow_testimonial: allow,
+        display_name: allow && typeof b.displayName === 'string' ? b.displayName.trim().slice(0, 40) || null : null,
+        display_role: allow && typeof b.displayRole === 'string' ? b.displayRole.trim().slice(0, 60) || null : null,
+      });
+      if (error) throw new HttpError(400, 'Could not send your feedback.');
+      return json({ ok: true });
+    }
+
+    case 'GET /api/testimonials': {
+      if (!env.SUPABASE_SECRET_KEY) return json({ items: [] }, 200, 'public, max-age=300');
+      const { data } = await serviceClient(env)
+        .from('feedback')
+        .select('message, rating, display_name, display_role')
+        .eq('status', 'approved')
+        .eq('allow_testimonial', true)
+        .order('created_at', { ascending: false })
+        .limit(6);
+      const items = (data ?? []).map((f) => ({ quote: f.message, rating: f.rating, name: f.display_name || 'CEEPA reviewee', role: f.display_role || 'CPALE reviewee' }));
+      return json({ items }, 200, 'public, max-age=300');
+    }
+
+    case 'GET /api/account/export': {
+      const user = await requireUser(sb);
+      return download(`ceepa-my-data-${today()}.json`, await exportUser(serviceClient(env), user.id));
+    }
+
+    case 'POST /api/account/delete': {
+      const user = await requireUser(sb);
+      const { confirm } = await body<{ confirm: string }>(request);
+      if (confirm !== 'DELETE') throw new HttpError(400, 'Type DELETE to confirm.');
+      const svc = serviceClient(env);
+      const { error } = await svc.auth.admin.deleteUser(user.id);
+      if (error) throw new HttpError(400, 'Could not delete the account. Please contact dpo@odysseyph.com.');
+      await svc.from('audit_log').insert({ actor_id: null, actor_email: user.email, action: 'account.self_delete', target: user.id });
+      await sb.auth.signOut().catch(() => undefined);
       return json({ ok: true });
     }
 
@@ -210,23 +297,32 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
   }
 }
 
-/** Everything the app needs on load, in one round trip: who is signed in, their profile and saved progress. */
+/** Everything the app needs on load, in one round trip. */
 async function me(sb: SupabaseClient): Promise<Response> {
   const { data } = await sb.auth.getUser();
   const user = data.user;
   if (!user) return json({ user: null } satisfies MeResponse);
 
-  const [profileRes, stateRes] = await Promise.all([
-    sb.from('profiles').select('first_name, status, year_level, target_exam, focus_subjects, daily_questions').eq('id', user.id).maybeSingle(),
+  const [profileRes, stateRes, annRes] = await Promise.all([
+    // select('*') keeps working if the admin migration hasn't been run yet (no role/suspended columns).
+    sb.from('profiles').select('*').eq('id', user.id).maybeSingle(),
     sb.from('user_state').select('key, data').eq('user_id', user.id),
+    sb.from('announcements').select('id, message, link_url, link_label, tone').order('starts_at', { ascending: false }).limit(1).maybeSingle(),
   ]);
   if (profileRes.error || stateRes.error) throw new Error('Could not load account data');
 
   const r = profileRes.data;
+  if (r?.suspended) {
+    await sb.auth.signOut().catch(() => undefined);
+    return json({ user: null, suspended: true } satisfies MeResponse);
+  }
+  await sb.rpc('touch_last_active');
+
   const meta = user.user_metadata ?? {};
   const name = (r?.first_name || meta.first_name || meta.full_name || meta.name || user.email?.split('@')[0] || '') as string;
+  const a = annRes.data;
   return json({
-    user: { id: user.id, email: user.email ?? '', name: name.split(' ')[0] },
+    user: { id: user.id, email: user.email ?? '', name: name.split(' ')[0], role: ((r?.role as Role) ?? 'user') },
     profile: r
       ? {
           firstName: r.first_name,
@@ -238,7 +334,252 @@ async function me(sb: SupabaseClient): Promise<Response> {
         }
       : null,
     state: stateRes.data,
+    announcement: a ? { id: a.id, message: a.message, linkUrl: a.link_url, linkLabel: a.link_label, tone: a.tone } : null,
   } satisfies MeResponse);
+}
+
+// ---------------------------------------------------------------------------
+// Admin routes (/api/admin/*). Viewers can read; admins can also change things.
+// ---------------------------------------------------------------------------
+
+type Staff = { user: User; role: 'viewer' | 'admin'; svc: SupabaseClient };
+
+async function requireStaff(sb: SupabaseClient, env: Env, need: 'viewer' | 'admin'): Promise<Staff> {
+  const user = await requireUser(sb);
+  const svc = serviceClient(env);
+  const { data } = await svc.from('profiles').select('role, suspended').eq('id', user.id).maybeSingle();
+  const role = data?.role;
+  if (data?.suspended || (role !== 'admin' && role !== 'viewer')) throw new HttpError(403, 'Admins only.');
+  if (need === 'admin' && role !== 'admin') throw new HttpError(403, 'Your role can view but not change this.');
+  return { user, role, svc };
+}
+
+async function audit(s: Staff, action: string, target: string | null, details: Record<string, unknown> = {}) {
+  await s.svc.from('audit_log').insert({ actor_id: s.user.id, actor_email: s.user.email, action, target, details });
+}
+
+async function adminRoute(request: Request, url: URL, env: Env, sb: SupabaseClient): Promise<Response> {
+  const method = request.method;
+  const [section, id, action] = url.pathname.replace(/^\/api\/admin\//, '').split('/'); // e.g. users/<id>/suspend
+  const q = url.searchParams;
+  const s = await requireStaff(sb, env, method === 'GET' ? 'viewer' : 'admin');
+
+  if (section === 'overview' && method === 'GET') {
+    const { data, error } = await s.svc.rpc('admin_overview');
+    if (error) throw new Error(error.message);
+    return json(data);
+  }
+
+  if (section === 'users') {
+    if (!id && method === 'GET') {
+      const page = Math.max(0, Number(q.get('page') ?? 0) || 0);
+      const { data, error } = await s.svc.rpc('admin_list_users', {
+        p_search: q.get('q')?.trim() || null,
+        p_status: q.get('status') || null,
+        p_role: q.get('role') || null,
+        p_sort: q.get('sort') || 'joined',
+        p_limit: 25,
+        p_offset: page * 25,
+      });
+      if (error) throw new Error(error.message);
+      return json(data);
+    }
+    if (!id || !UUID_RE.test(id)) throw new HttpError(400, 'Invalid user.');
+
+    if (!action && method === 'GET') {
+      const { data, error } = await s.svc.rpc('admin_user_detail', { p_id: id });
+      if (error) throw new Error(error.message);
+      if (!data?.user) throw new HttpError(404, 'User not found.');
+      return json(data);
+    }
+    if (action === 'export' && method === 'GET') {
+      if (s.role !== 'admin') throw new HttpError(403, 'Only admins can export personal data.');
+      await audit(s, 'user.export', id);
+      return download(`ceepa-user-${id}.json`, await exportUser(s.svc, id));
+    }
+    if (action === 'reset' && method === 'POST') {
+      const { data } = await s.svc.auth.admin.getUserById(id);
+      const email = data.user?.email;
+      if (!email) throw new HttpError(400, 'This user has no email address.');
+      const { error } = await s.svc.auth.resetPasswordForEmail(email, { redirectTo: `${url.origin}/reset-password` });
+      if (error) throw new HttpError(400, error.message);
+      await audit(s, 'user.password_reset', id, { email });
+      return json({ ok: true });
+    }
+    if (action === 'suspend' && method === 'POST') {
+      if (id === s.user.id) throw new HttpError(400, "You can't suspend yourself.");
+      const { suspended } = await body<{ suspended: boolean }>(request);
+      const { error } = await s.svc.auth.admin.updateUserById(id, { ban_duration: suspended ? '876000h' : 'none' });
+      if (error) throw new HttpError(400, error.message);
+      await s.svc.from('profiles').update({ suspended: Boolean(suspended) }).eq('id', id);
+      await audit(s, suspended ? 'user.suspend' : 'user.unsuspend', id);
+      return json({ ok: true });
+    }
+    if (action === 'role' && method === 'POST') {
+      const { role } = await body<{ role: string }>(request);
+      if (!['user', 'viewer', 'admin'].includes(role)) throw new HttpError(400, 'Invalid role.');
+      if (role !== 'admin') {
+        const { count } = await s.svc.from('profiles').select('id', { count: 'exact', head: true }).eq('role', 'admin').neq('id', id);
+        if (!count) throw new HttpError(400, 'Keep at least one admin.');
+      }
+      const { error } = await s.svc.from('profiles').update({ role }).eq('id', id);
+      if (error) throw new HttpError(400, error.message);
+      await audit(s, 'user.role', id, { role });
+      return json({ ok: true });
+    }
+    if (!action && method === 'DELETE') {
+      if (id === s.user.id) throw new HttpError(400, "You can't delete your own account here.");
+      const { data } = await s.svc.auth.admin.getUserById(id);
+      const { error } = await s.svc.auth.admin.deleteUser(id);
+      if (error) throw new HttpError(400, error.message);
+      await audit(s, 'user.delete', id, { email: data.user?.email });
+      return json({ ok: true });
+    }
+  }
+
+  if (section === 'questions' && method === 'GET') {
+    const { data, error } = await s.svc.rpc('admin_question_stats');
+    if (error) throw new Error(error.message);
+    return json(data);
+  }
+
+  if (section === 'reports') {
+    if (!id && method === 'GET') {
+      const status = q.get('status') || 'open';
+      const { data, error } = await s.svc
+        .from('question_reports')
+        .select('id, question_id, reason, note, status, created_at, resolved_at')
+        .eq('status', status)
+        .order('created_at', { ascending: false })
+        .limit(200);
+      if (error) throw new Error(error.message);
+      return json({ items: data });
+    }
+    if (id && method === 'POST') {
+      const { status } = await body<{ status: string }>(request);
+      if (!['open', 'resolved', 'dismissed'].includes(status)) throw new HttpError(400, 'Invalid status.');
+      const done = status !== 'open';
+      const { error } = await s.svc
+        .from('question_reports')
+        .update({ status, resolved_at: done ? new Date().toISOString() : null, resolved_by: done ? s.user.id : null })
+        .eq('id', Number(id));
+      if (error) throw new HttpError(400, error.message);
+      await audit(s, 'report.' + status, id);
+      return json({ ok: true });
+    }
+  }
+
+  if (section === 'feedback') {
+    if (!id && method === 'GET') {
+      const status = q.get('status') || 'new';
+      const { data, error } = await s.svc
+        .from('feedback')
+        .select('id, rating, message, allow_testimonial, display_name, display_role, status, created_at')
+        .eq('status', status)
+        .order('created_at', { ascending: false })
+        .limit(200);
+      if (error) throw new Error(error.message);
+      return json({ items: data });
+    }
+    if (id && method === 'POST') {
+      const b = await body<{ status: string; displayName?: string; displayRole?: string }>(request);
+      if (!['new', 'reviewed', 'approved', 'hidden'].includes(b.status)) throw new HttpError(400, 'Invalid status.');
+      const { data: row } = await s.svc.from('feedback').select('allow_testimonial').eq('id', Number(id)).maybeSingle();
+      if (b.status === 'approved' && !row?.allow_testimonial) {
+        throw new HttpError(400, "This person didn't allow their feedback to be shown publicly.");
+      }
+      const patch: Record<string, unknown> = { status: b.status };
+      if (typeof b.displayName === 'string') patch.display_name = b.displayName.trim().slice(0, 40) || null;
+      if (typeof b.displayRole === 'string') patch.display_role = b.displayRole.trim().slice(0, 60) || null;
+      const { error } = await s.svc.from('feedback').update(patch).eq('id', Number(id));
+      if (error) throw new HttpError(400, error.message);
+      await audit(s, 'feedback.' + b.status, id);
+      return json({ ok: true });
+    }
+  }
+
+  if (section === 'announcements') {
+    if (!id && method === 'GET') {
+      const { data, error } = await s.svc.from('announcements').select('*').order('created_at', { ascending: false }).limit(50);
+      if (error) throw new Error(error.message);
+      return json({ items: data });
+    }
+    if (!id && method === 'POST') {
+      const a = cleanAnnouncement(await body<Record<string, unknown>>(request));
+      const { data, error } = await s.svc.from('announcements').insert({ ...a, created_by: s.user.id }).select('id').single();
+      if (error) throw new HttpError(400, error.message);
+      await audit(s, 'announcement.create', String(data.id), { message: a.message });
+      return json({ ok: true });
+    }
+    if (id && method === 'PATCH') {
+      const b = await body<Record<string, unknown>>(request);
+      const patch = 'active' in b && Object.keys(b).length === 1 ? { active: Boolean(b.active) } : cleanAnnouncement(b);
+      const { error } = await s.svc.from('announcements').update(patch).eq('id', Number(id));
+      if (error) throw new HttpError(400, error.message);
+      await audit(s, 'announcement.update', id, patch);
+      return json({ ok: true });
+    }
+    if (id && method === 'DELETE') {
+      const { error } = await s.svc.from('announcements').delete().eq('id', Number(id));
+      if (error) throw new HttpError(400, error.message);
+      await audit(s, 'announcement.delete', id);
+      return json({ ok: true });
+    }
+  }
+
+  if (section === 'audit' && method === 'GET') {
+    const page = Math.max(0, Number(q.get('page') ?? 0) || 0);
+    const { data, error } = await s.svc
+      .from('audit_log')
+      .select('id, actor_email, action, target, details, created_at')
+      .order('created_at', { ascending: false })
+      .range(page * 50, page * 50 + 49);
+    if (error) throw new Error(error.message);
+    return json({ items: data });
+  }
+
+  throw new HttpError(404, 'Not found');
+}
+
+// ---------------------------------------------------------------------------
+// Helpers
+// ---------------------------------------------------------------------------
+
+/** Everything stored about one user, for "download my data" and admin access requests. */
+async function exportUser(svc: SupabaseClient, id: string) {
+  const [{ data: auth }, profile, state, feedback, reports] = await Promise.all([
+    svc.auth.admin.getUserById(id),
+    svc.from('profiles').select('*').eq('id', id).maybeSingle(),
+    svc.from('user_state').select('key, data, updated_at').eq('user_id', id),
+    svc.from('feedback').select('rating, message, allow_testimonial, display_name, display_role, status, created_at').eq('user_id', id),
+    svc.from('question_reports').select('question_id, reason, note, status, created_at').eq('user_id', id),
+  ]);
+  const u = auth.user;
+  return {
+    exportedAt: new Date().toISOString(),
+    service: 'CEEPA by OdysseyPH IT Solutions',
+    account: u ? { id: u.id, email: u.email, signInMethod: u.app_metadata?.provider ?? 'email', createdAt: u.created_at, lastSignInAt: u.last_sign_in_at } : null,
+    profile: profile.data,
+    progress: Object.fromEntries((state.data ?? []).map((r) => [r.key, r.data])),
+    feedback: feedback.data ?? [],
+    questionReports: reports.data ?? [],
+  };
+}
+
+function cleanAnnouncement(b: Record<string, unknown>) {
+  const message = typeof b.message === 'string' ? b.message.trim() : '';
+  if (!message || message.length > 280) throw new HttpError(400, 'Write a message (up to 280 characters).');
+  const linkUrl = typeof b.linkUrl === 'string' && /^(https:\/\/|\/)/.test(b.linkUrl.trim()) ? b.linkUrl.trim() : null;
+  const date = (v: unknown) => (typeof v === 'string' && v && !Number.isNaN(Date.parse(v)) ? new Date(v).toISOString() : null);
+  return {
+    message,
+    link_url: linkUrl,
+    link_label: linkUrl && typeof b.linkLabel === 'string' ? b.linkLabel.trim().slice(0, 40) || null : null,
+    tone: ['info', 'success', 'warning'].includes(b.tone as string) ? (b.tone as string) : 'info',
+    active: b.active !== false,
+    starts_at: date(b.startsAt) ?? new Date().toISOString(),
+    ends_at: date(b.endsAt),
+  };
 }
 
 /** Whether Google sign-in is switched on in Supabase (remembered for 5 minutes per Worker instance). */
@@ -292,10 +633,22 @@ async function body<T>(request: Request): Promise<T> {
   }
 }
 
+const today = () => new Date().toISOString().slice(0, 10);
+
 function json(data: unknown, status = 200, cache = 'no-store'): Response {
   return new Response(JSON.stringify(data), {
     status,
     headers: { 'Content-Type': 'application/json', 'Cache-Control': cache },
+  });
+}
+
+function download(filename: string, data: unknown): Response {
+  return new Response(JSON.stringify(data, null, 2), {
+    headers: {
+      'Content-Type': 'application/json',
+      'Content-Disposition': `attachment; filename="${filename}"`,
+      'Cache-Control': 'no-store',
+    },
   });
 }
 

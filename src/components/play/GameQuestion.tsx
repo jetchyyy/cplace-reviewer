@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import { ReportQuestion } from '../quiz/ReportQuestion';
 import { CheckCircle2, ChevronDown, XCircle } from 'lucide-react';
 import type { Question } from '../../types';
 import { AnswerOption } from '../quiz/AnswerOption';
@@ -98,6 +99,7 @@ export const GameQuestion: React.FC<GameQuestionProps> = ({ question, onAnswered
           {showWhy && (
             <p className="mt-3 text-sm leading-relaxed whitespace-pre-line text-slate-700 dark:text-slate-300">{question.explanation}</p>
           )}
+          <ReportQuestion questionId={question.id} className="mt-4" />
         </Card>
       )}
     </div>

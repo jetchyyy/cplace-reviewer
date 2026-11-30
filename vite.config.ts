@@ -4,7 +4,7 @@ import react from '@vitejs/plugin-react'
 import { cloudflare } from '@cloudflare/vite-plugin'
 
 /** Public pages search engines should index (the rest of the app is behind login). */
-const PUBLIC_ROUTES = ['/welcome', '/login', '/signup']
+const PUBLIC_ROUTES = ['/welcome', '/login', '/signup', '/terms', '/privacy']
 
 /** Emits robots.txt and sitemap.xml for the site address in VITE_SITE_URL. */
 function seoFiles(siteUrl: string): Plugin {
@@ -18,7 +18,7 @@ function seoFiles(siteUrl: string): Plugin {
       this.emitFile({
         type: 'asset',
         fileName: 'robots.txt',
-        source: `User-agent: *\nAllow: /\n\nSitemap: ${siteUrl}/sitemap.xml\n`,
+        source: `User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api/\n\nSitemap: ${siteUrl}/sitemap.xml\n`,
       })
       this.emitFile({
         type: 'asset',

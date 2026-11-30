@@ -14,7 +14,7 @@ const isGoogleEnabled = () =>
  * The Worker starts the sign-in and handles the callback, so it is a plain page
  * navigation. `beforeRedirect` runs first (e.g. to keep onboarding answers).
  */
-export const GoogleSignIn: React.FC<{ beforeRedirect?: () => void }> = ({ beforeRedirect }) => {
+export const GoogleSignIn: React.FC<{ beforeRedirect?: () => void; disabled?: boolean }> = ({ beforeRedirect, disabled }) => {
   const [enabled, setEnabled] = useState(false);
   const [busy, setBusy] = useState(false);
 
@@ -39,7 +39,7 @@ export const GoogleSignIn: React.FC<{ beforeRedirect?: () => void }> = ({ before
       <button
         type="button"
         onClick={go}
-        disabled={busy}
+        disabled={busy || disabled}
         className="w-full h-13 inline-flex items-center justify-center gap-3 rounded-xl border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-base font-semibold text-slate-800 dark:text-slate-100 hover:border-slate-300 dark:hover:border-slate-600 active:scale-[0.98] transition disabled:opacity-60"
       >
         <svg aria-hidden viewBox="0 0 48 48" className="w-5 h-5">

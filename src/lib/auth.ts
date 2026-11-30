@@ -1,9 +1,13 @@
 import { createContext, useContext } from 'react';
+import type { Announcement, Role } from '../shared/sync-keys';
 
 export interface Session {
   userId: string;
   name: string;
   email: string;
+  role: Role;
+  /** Signed in but hasn't answered the onboarding questions yet (e.g. a new Google account). */
+  needsOnboarding: boolean;
 }
 
 /**
@@ -16,6 +20,8 @@ export interface AuthValue {
   status: AuthStatus;
   session: Session | null;
   signOut: () => Promise<void>;
+  /** Live announcement for the in-app banner, if any. */
+  announcement: Announcement | null;
   /** Re-checks the session with the server (after login, sign-up or an email link). */
   refresh: () => Promise<void>;
 }
@@ -46,3 +52,9 @@ export function friendlyAuthError(message: string): string {
   if (m.includes('fetch') || m.includes('network')) return 'No connection. Check your internet and try again.';
   return 'Something went wrong. Please try again.';
 }
+
+/** Set when an admin has suspended the account, so the login page can explain the sign-out. */
+export const SUSPENDED_FLAG = 'ceepa-suspended';
+
+/** Where privacy questions and requests go. */
+export const DPO_EMAIL = 'dpo@odysseyph.com';

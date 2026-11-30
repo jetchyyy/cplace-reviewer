@@ -1,5 +1,9 @@
 import React, { useState } from 'react';
-import { Settings as SettingsIcon, Sun, Moon, Trash2, ShieldAlert, CheckCircle2 } from 'lucide-react';
+import { Settings as SettingsIcon, Sun, Moon, Trash2, ShieldAlert, CheckCircle2, Download, Lock, UserX } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { api } from '../lib/api';
+import { DPO_EMAIL, friendlyAuthError, useSession } from '../lib/auth';
+import { pushState } from '../lib/sync';
 import { PageWrapper } from '../components/layout/PageWrapper';
 import { Card } from '../components/common/Card';
 import { Button } from '../components/common/Button';
@@ -15,6 +19,23 @@ export const Settings: React.FC = () => {
   const [difficultySetting, setDifficultySetting] = useLocalStorage<string>('cpa-settings-difficulty', 'all');
 
   const [isResetDone, setIsResetDone] = useState(false);
+  const { signOut } = useSession();
+  const [deleteText, setDeleteText] = useState('');
+  const [deleteOpen, setDeleteOpen] = useState(false);
+  const [deleting, setDeleting] = useState(false);
+  const [deleteError, setDeleteError] = useState<string | null>(null);
+
+  const deleteAccount = async () => {
+    setDeleting(true);
+    setDeleteError(null);
+    try {
+      await api('/api/account/delete', { body: { confirm: deleteText } });
+      await signOut();
+    } catch (err) {
+      setDeleteError(friendlyAuthError((err as Error).message));
+      setDeleting(false);
+    }
+  };
 
   const handleResetProgress = () => {
     if (
@@ -34,10 +55,15 @@ export const Settings: React.FC = () => {
       localStorage.removeItem('cpa-rank-seen');
       
       setIsResetDone(true);
-      setTimeout(() => {
-        setIsResetDone(false);
-        window.location.href = '/'; // Redirect to dashboard
-      }, 1500);
+      // Sync the reset to the account before reloading, or the old progress would come back.
+      void pushState()
+        .catch(() => undefined)
+        .finally(() => {
+          setTimeout(() => {
+            setIsResetDone(false);
+            window.location.href = '/'; // Redirect to dashboard
+          }, 800);
+        });
     }
   };
 
@@ -135,6 +161,54 @@ export const Settings: React.FC = () => {
               <option value="hard">Hard Computations Only</option>
             </select>
           </div>
+        </Card>
+
+        {/* Privacy and account (Data Privacy Act rights) */}
+        <Card className="p-6">
+          <h3 className="font-display font-bold text-base text-slate-800 dark:text-slate-100 mb-2 flex items-center gap-2">
+            <Lock className="w-5 h-5 shrink-0" />
+            Privacy &amp; account
+          </h3>
+          <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed mb-5">
+            Get a copy of everything CEEPA stores about you, or delete your account. Questions? Email{' '}
+            <a href={`mailto:${DPO_EMAIL}`} className="font-semibold text-blue-600 dark:text-blue-400 hover:underline">{DPO_EMAIL}</a>.
+          </p>
+          <div className="flex flex-wrap gap-3">
+            <a
+              href="/api/account/export"
+              className="inline-flex items-center h-9 px-3.5 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700"
+            >
+              <Download className="w-4 h-4 mr-1.5" />
+              Download my data
+            </a>
+            <Button variant="secondary" size="sm" onClick={() => setDeleteOpen((v) => !v)}>
+              <UserX className="w-4 h-4 mr-1.5" />
+              Delete my account
+            </Button>
+          </div>
+          {deleteOpen && (
+            <div className="mt-5 rounded-xl border-2 border-red-200 dark:border-red-900/50 p-4">
+              <p className="text-sm text-slate-700 dark:text-slate-200">
+                This permanently deletes your account, progress, feedback and settings. It can&rsquo;t be undone. Type{' '}
+                <strong>DELETE</strong> to confirm.
+              </p>
+              <input
+                value={deleteText}
+                onChange={(e) => setDeleteText(e.target.value)}
+                autoCapitalize="characters"
+                className="mt-3 w-full h-11 px-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-base"
+                aria-label="Type DELETE to confirm"
+              />
+              {deleteError && <p role="alert" className="text-sm text-red-600 dark:text-red-400 mt-2">{deleteError}</p>}
+              <Button variant="danger" size="sm" className="mt-3" disabled={deleteText !== 'DELETE' || deleting} onClick={deleteAccount}>
+                {deleting ? 'Deleting…' : 'Permanently delete my account'}
+              </Button>
+            </div>
+          )}
+          <p className="text-xs text-slate-400 mt-5 flex gap-4">
+            <Link to="/terms" className="hover:text-blue-600">Terms &amp; Conditions</Link>
+            <Link to="/privacy" className="hover:text-blue-600">Data Privacy Policy</Link>
+          </p>
         </Card>
 
         {/* Destructive reset progress */}

@@ -35,9 +35,22 @@ export interface ApiProfile {
   dailyQuestions: number;
 }
 
+export type Role = 'user' | 'viewer' | 'admin';
+
+export interface Announcement {
+  id: number;
+  message: string;
+  linkUrl: string | null;
+  linkLabel: string | null;
+  tone: 'info' | 'success' | 'warning';
+}
+
 /** GET /api/me */
 export interface MeResponse {
-  user: { id: string; email: string; name: string } | null;
+  user: { id: string; email: string; name: string; role: Role } | null;
   profile?: ApiProfile | null;
   state?: { key: string; data: unknown }[];
+  announcement?: Announcement | null;
+  /** The account was suspended by an admin (the session has been ended). */
+  suspended?: boolean;
 }

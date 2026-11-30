@@ -1,4 +1,4 @@
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { MotionConfig, motion, useMotionValueEvent, useReducedMotion, useScroll, useTransform } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight, BookOpen, Trophy, Dices, Layers, ListChecks, Moon, PenLine, Puzzle, Quote, Sun, Timer, Zap } from 'lucide-react';
@@ -6,7 +6,7 @@ import { BrandMark } from '../components/common/BrandMark';
 import { Ody } from '../components/common/Ody';
 import { useTheme } from '../hooks/useTheme';
 import { SITE_GAMES, SITE_RESOURCES, SITE_STATS, SITE_SUBJECTS } from '../data/siteStats';
-import { TESTIMONIALS } from '../data/testimonials';
+import { api } from '../lib/api';
 import { APP_NAME } from '../lib/brand';
 import { cn } from '../lib/utils';
 import { CountUp, Reveal, ScrollProgress, WordRise } from '../components/landing/motion';
@@ -32,6 +32,14 @@ const DEAL_TILT = [-6, 5, -4, 6, -5, 4];
 export const Landing: React.FC = () => {
   const { theme, toggleTheme } = useTheme();
   const reduce = useReducedMotion();
+
+  // Real, approved testimonials only (admin dashboard > Feedback). Hidden until there are some.
+  const [testimonials, setTestimonials] = useState<{ quote: string; name: string; role: string }[]>([]);
+  useEffect(() => {
+    api<{ items: { quote: string; name: string; role: string }[] }>('/api/testimonials')
+      .then((r) => setTestimonials(r.items))
+      .catch(() => undefined);
+  }, []);
 
   // Header slides away while scrolling down and returns on the way up.
   const { scrollY } = useScroll();
@@ -69,7 +77,7 @@ export const Landing: React.FC = () => {
                 ['#try', 'Try it'],
                 ['#subjects', 'Subjects'],
                 ['#games', 'Games'],
-                ['#feedback', 'Feedback'],
+                ...(testimonials.length ? [['#feedback', 'Feedback']] : []),
               ].map(([href, label]) => (
                 <a
                   key={href}
@@ -321,10 +329,11 @@ export const Landing: React.FC = () => {
           </section>
 
           {/* Testimonials */}
+          {testimonials.length > 0 && (
           <section id="feedback" className="scroll-mt-20 max-w-6xl mx-auto px-4 md:px-6 py-12">
             <SectionHead eyebrow="Feedback" title="From reviewees" />
             <div className="grid md:grid-cols-3 gap-4">
-              {TESTIMONIALS.map((t, i) => (
+              {testimonials.map((t, i) => (
                 <Reveal as="figure" key={i} delay={stagger(i, 0.1)} from={{ y: 50, rotate: i % 2 ? 3 : -3 }} duration={0.9}>
                   <motion.div
                     whileHover={{ y: -4, rotate: i % 2 ? 0.6 : -0.6 }}
@@ -341,6 +350,7 @@ export const Landing: React.FC = () => {
               ))}
             </div>
           </section>
+          )}
 
           {/* Final CTA */}
           <section className="max-w-6xl mx-auto px-4 md:px-6 pt-6 pb-16">
@@ -367,6 +377,10 @@ export const Landing: React.FC = () => {
         <footer className="bg-navy text-slate-300 pb-[env(safe-area-inset-bottom)]">
           <div className="max-w-6xl mx-auto px-4 md:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-300">
             <p>&copy; {new Date().getFullYear()} {APP_NAME} by ODC. All rights reserved.</p>
+            <div className="flex gap-4">
+              <Link to="/terms" className="hover:text-white">Terms &amp; Conditions</Link>
+              <Link to="/privacy" className="hover:text-white">Data Privacy Policy</Link>
+            </div>
             <div className="flex items-center gap-2">
               <span>Built by</span>
               <BrandMark height={32} reverse />

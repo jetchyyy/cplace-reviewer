@@ -33,7 +33,11 @@ export const AuthShell: React.FC<AuthShellProps> = ({ panelTitle, backTo = '/wel
         </div>
         <div className="relative space-y-4">
           <GreekKey trigger="mount" delay={0.3} height={16} className="text-blue-500/70" />
-          <p className="text-xs text-slate-400">&copy; {new Date().getFullYear()} {APP_NAME} by ODC</p>
+          <p className="text-xs text-slate-400">
+            &copy; {new Date().getFullYear()} {APP_NAME} by ODC ·{' '}
+            <Link to="/terms" className="hover:text-white">Terms</Link> ·{' '}
+            <Link to="/privacy" className="hover:text-white">Privacy</Link>
+          </p>
         </div>
       </aside>
 

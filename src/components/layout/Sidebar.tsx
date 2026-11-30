@@ -12,7 +12,9 @@ import {
   Flame,
   Scale,
   Gamepad2,
-  LogOut
+  LogOut,
+  MessageSquareHeart,
+  ShieldCheck
 } from 'lucide-react';
 import { useSession } from '../../lib/auth';
 import { APP_NAME, APP_TAGLINE } from '../../lib/brand';
@@ -27,7 +29,8 @@ interface SidebarProps {
 }
 
 export const Sidebar: React.FC<SidebarProps> = ({ className, onClose, streak = 0 }) => {
-  const { signOut } = useSession();
+  const { signOut, session } = useSession();
+  const isStaff = session?.role === 'admin' || session?.role === 'viewer';
   const navItems = [
     { to: '/', label: 'Home', icon: Home },
     { to: '/play', label: 'Play', icon: Gamepad2 },
@@ -37,7 +40,9 @@ export const Sidebar: React.FC<SidebarProps> = ({ className, onClose, streak = 0
     { to: '/analytics', label: 'Analytics', icon: BarChart2 },
     { to: '/resources', label: 'Resources', icon: FileText },
     { to: '/about-cpa', label: 'About CPALE', icon: Scale },
+    { to: '/feedback', label: 'Send feedback', icon: MessageSquareHeart },
     { to: '/settings', label: 'Settings', icon: Settings },
+    ...(isStaff ? [{ to: '/admin', label: 'Admin', icon: ShieldCheck }] : []),
   ];
 
   return (

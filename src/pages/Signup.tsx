@@ -30,6 +30,7 @@ import { friendlyAuthError, useSession } from '../lib/auth';
 import { api } from '../lib/api';
 import { PENDING_PROFILE_KEY, toApiProfile } from '../lib/sync';
 import { GoogleSignIn } from '../components/auth/GoogleButton';
+import { TermsConsent } from '../components/auth/TermsConsent';
 import { nextSittings, type Profile, type ReviewerStatus } from '../lib/profile';
 import { SITE_SUBJECTS } from '../data/siteStats';
 import { cn } from '../lib/utils';
@@ -58,7 +59,7 @@ const GOALS: Option<number>[] = [
   { value: 50, label: 'Intense', hint: '50 questions a day', icon: Sparkles },
 ];
 
-type StepId = 'status' | 'year' | 'exam' | 'subjects' | 'goal' | 'account' | 'done';
+type StepId = 'status' | 'year' | 'exam' | 'subjects' | 'goal' | 'account' | 'agree' | 'done';
 
 interface Answers {
   status?: ReviewerStatus;
@@ -68,9 +69,16 @@ interface Answers {
   dailyQuestions?: number;
 }
 
-export const Signup: React.FC = () => {
+/**
+ * Guided onboarding. `signup` (default): the questions, then create an account.
+ * `complete`: for someone already signed in who hasn't answered them yet (a new
+ * Google account), the same questions, then agree to the Terms.
+ */
+export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'signup' }) => {
   const navigate = useNavigate();
-  const { status, refresh } = useSession();
+  const { status, refresh, session } = useSession();
+  const completing = mode === 'complete';
+  const [agreed, setAgreed] = useState(false);
   const [busy, setBusy] = useState(false);
   /** True once sign-up succeeds, so the "signed in" redirect doesn't skip the done screen. */
   const [created, setCreated] = useState(false);
@@ -88,8 +96,8 @@ export const Signup: React.FC = () => {
 
   // Students get the year question; everyone else gets the exam date question.
   const steps: StepId[] = useMemo(
-    () => ['status', answers.status === 'student' ? 'year' : 'exam', 'subjects', 'goal', 'account', 'done'],
-    [answers.status],
+    () => ['status', answers.status === 'student' ? 'year' : 'exam', 'subjects', 'goal', completing ? 'agree' : 'account', 'done'],
+    [answers.status, completing],
   );
   const step = steps[stepIndex];
   const questionCount = steps.length - 1; // "done" is not a question
@@ -101,7 +109,13 @@ export const Signup: React.FC = () => {
     { value: 'unsure', label: 'Not sure yet', icon: HelpCircle },
   ];
 
-  if ((status === 'ready' || status === 'syncing') && !created && !busy) return <Navigate to="/" replace />;
+  if (completing) {
+    if (status === 'signed-out') return <Navigate to="/login" replace />;
+    if (status === 'ready' && session && !session.needsOnboarding && !created) return <Navigate to="/" replace />;
+  } else if ((status === 'ready' || status === 'syncing') && !created && !busy) {
+    return <Navigate to="/" replace />;
+  }
+  const firstName = completing ? (session?.name ?? '') : name.trim();
 
   const go = (delta: number) => {
     setDir(delta);
@@ -135,11 +149,12 @@ export const Signup: React.FC = () => {
     if (!name.trim()) return setError('What should we call you?');
     if (!EMAIL_RE.test(addr)) return setError('Enter a valid email address.');
     if (password.length < 8) return setError('Use at least 8 characters for your password.');
+    if (!agreed) return setError('Please tick the box to agree to the Terms and Privacy Policy.');
 
     setBusy(true);
     try {
       const { session } = await api<{ session: boolean }>('/api/auth/signup', {
-        body: { email: addr, password, profile: toApiProfile(buildProfile(), name.trim()) },
+        body: { email: addr, password, profile: toApiProfile(buildProfile(), name.trim()), acceptTerms: true },
       });
       setCreated(true);
       setNeedsConfirm(!session);
@@ -161,12 +176,28 @@ export const Signup: React.FC = () => {
     }
   };
 
+  /** Onboarding for an account that already exists: save the answers and the Terms acceptance. */
+  const completeProfile = async () => {
+    if (!agreed) return setError('Please tick the box to continue.');
+    setBusy(true);
+    try {
+      await api('/api/profile', { method: 'PUT', body: { ...toApiProfile(buildProfile()), acceptTerms: true } });
+      setCreated(true);
+      await refresh();
+      go(1);
+    } catch (err) {
+      setError(friendlyAuthError((err as Error).message));
+    } finally {
+      setBusy(false);
+    }
+  };
+
   const sittingLabel = (v?: string) => sittings.find((x) => x.value === v)?.label;
 
   const finish = () => navigate(needsConfirm ? '/login' : '/', { replace: true });
 
   return (
-    <AuthShell panelTitle="Your odyssey to CPA starts with a few taps." backTo={null}>
+    <AuthShell panelTitle={completing ? `Welcome, ${firstName || 'future CPA'}. A few taps to set you up.` : 'Your odyssey to CPA starts with a few taps.'} backTo={null}>
       <div className="w-full max-w-md mx-auto flex-1 flex flex-col pt-5 lg:pt-10">
         {/* Progress + back */}
         {step !== 'done' && (
@@ -175,7 +206,8 @@ export const Signup: React.FC = () => {
               type="button"
               onClick={() => (stepIndex === 0 ? navigate('/login') : go(-1))}
               aria-label="Back"
-              className="p-2 -ml-2 rounded-xl text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 active:scale-90 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+              disabled={completing && stepIndex === 0}
+              className="disabled:invisible p-2 -ml-2 rounded-xl text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 active:scale-90 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
             >
               <ArrowLeft className="w-5 h-5" />
             </button>
@@ -269,7 +301,8 @@ export const Signup: React.FC = () => {
 
             {step === 'account' && (
               <Question title="Last step: save your progress">
-                <GoogleSignIn beforeRedirect={keepAnswersForGoogle} />
+                <TermsConsent checked={agreed} onChange={(v) => { setAgreed(v); setError(null); }} />
+                <GoogleSignIn beforeRedirect={keepAnswersForGoogle} disabled={!agreed} />
                 <form onSubmit={createAccount} noValidate className="space-y-4">
                   <label className="block">
                     <span className="block text-sm font-medium text-slate-700 dark:text-slate-200 mb-1.5">First name</span>
@@ -323,6 +356,17 @@ export const Signup: React.FC = () => {
               </Question>
             )}
 
+            {step === 'agree' && (
+              <Question title="One last thing" sub="Please read and agree to how CEEPA works and how we handle your data.">
+                <TermsConsent checked={agreed} onChange={(v) => { setAgreed(v); setError(null); }} />
+                {error && <p role="alert" className="text-sm text-red-600 dark:text-red-400 mb-4">{error}</p>}
+                <Button variant="accent" size="lg" fullWidth onClick={completeProfile} disabled={busy || !agreed}>
+                  {busy ? 'Saving…' : 'Finish'}
+                  <ArrowRight className="w-4 h-4 ml-2" />
+                </Button>
+              </Question>
+            )}
+
             {step === 'done' && (
               <div className="flex-1 flex flex-col items-center justify-center text-center py-8">
                 <Laurel size={200} className="text-blue-500">
@@ -334,7 +378,7 @@ export const Signup: React.FC = () => {
                   transition={{ duration: 0.6, delay: 0.5, ease: EXPO }}
                   className="font-display font-bold text-3xl text-slate-900 dark:text-slate-50 tracking-tight mt-6"
                 >
-                  {needsConfirm ? <>Check your email, {name.trim()}</> : <>You&rsquo;re in, {name.trim()}!</>}
+                  {needsConfirm ? <>Check your email, {firstName}</> : completing ? <>You&rsquo;re all set, {firstName}!</> : <>You&rsquo;re in, {firstName}!</>}
                 </motion.h1>
                 <motion.p
                   initial={{ opacity: 0, y: 12 }}
@@ -378,7 +422,7 @@ export const Signup: React.FC = () => {
         )}
         <div className="hidden lg:block lg:mt-auto" />
 
-        {step === 'status' && (
+        {step === 'status' && !completing && (
           <p className="mt-6 text-center text-sm text-slate-500 dark:text-slate-400">
             Have an account?{' '}
             <Link to="/login" className="font-semibold text-blue-600 dark:text-blue-400 hover:underline">
@@ -413,6 +457,7 @@ function tipFor(step: StepId, a: Answers, sittingLabel: (v?: string) => string |
       return `At ${perDay} a day, that's ${(perDay * 30).toLocaleString('en-PH')} questions a month.`;
     }
     case 'account':
+    case 'agree':
       return 'Almost there! Your streak starts today.';
     default:
       return '';

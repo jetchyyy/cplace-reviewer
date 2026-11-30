@@ -1,4 +1,5 @@
 import React from 'react';
+import { ReportQuestion } from './ReportQuestion';
 import { Bookmark, HelpCircle } from 'lucide-react';
 import { Question } from '../../types';
 import { AnswerOption } from './AnswerOption';
@@ -100,6 +101,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
           <div className="font-sans text-xs md:text-sm leading-relaxed text-slate-600 dark:text-slate-300 space-y-2 whitespace-pre-line">
             {question.explanation}
           </div>
+          <ReportQuestion questionId={question.id} className="mt-4" />
         </Card>
       )}
     </div>
