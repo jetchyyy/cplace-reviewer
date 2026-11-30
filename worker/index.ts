@@ -152,7 +152,11 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
       return json({ ok: true });
     }
 
+    case 'GET /api/auth/providers':
+      return json({ google: await googleEnabled(env) }, 200, 'public, max-age=300');
+
     case 'GET /api/auth/google': {
+      if (!(await googleEnabled(env))) return redirect(`${url.origin}/login?error=google`);
       const { data, error } = await sb.auth.signInWithOAuth({
         provider: 'google',
         options: { redirectTo: `${url.origin}/api/auth/callback`, skipBrowserRedirect: true },
@@ -237,6 +241,20 @@ async function me(sb: SupabaseClient): Promise<Response> {
   } satisfies MeResponse);
 }
 
+/** Whether Google sign-in is switched on in Supabase (remembered for 5 minutes per Worker instance). */
+let providerCache: { google: boolean; at: number } | null = null;
+async function googleEnabled(env: Env): Promise<boolean> {
+  if (providerCache && Date.now() - providerCache.at < 300_000) return providerCache.google;
+  try {
+    const res = await fetch(`${env.SUPABASE_URL}/auth/v1/settings`, { headers: { apikey: env.SUPABASE_KEY } });
+    const settings = (await res.json()) as { external?: Record<string, boolean> };
+    providerCache = { google: Boolean(settings.external?.google), at: Date.now() };
+  } catch {
+    return false;
+  }
+  return providerCache.google;
+}
+
 async function requireUser(sb: SupabaseClient) {
   const { data } = await sb.auth.getUser();
   if (!data.user) throw new HttpError(401, 'Please log in again.');
@@ -274,10 +292,10 @@ async function body<T>(request: Request): Promise<T> {
   }
 }
 
-function json(data: unknown, status = 200): Response {
+function json(data: unknown, status = 200, cache = 'no-store'): Response {
   return new Response(JSON.stringify(data), {
     status,
-    headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' },
+    headers: { 'Content-Type': 'application/json', 'Cache-Control': cache },
   });
 }
 

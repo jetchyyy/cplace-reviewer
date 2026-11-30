@@ -29,7 +29,7 @@ import { Laurel } from '../components/common/Greek';
 import { friendlyAuthError, useSession } from '../lib/auth';
 import { api } from '../lib/api';
 import { PENDING_PROFILE_KEY, toApiProfile } from '../lib/sync';
-import { GoogleButton, OrDivider } from '../components/auth/GoogleButton';
+import { GoogleSignIn } from '../components/auth/GoogleButton';
 import { nextSittings, type Profile, type ReviewerStatus } from '../lib/profile';
 import { SITE_SUBJECTS } from '../data/siteStats';
 import { cn } from '../lib/utils';
@@ -269,8 +269,7 @@ export const Signup: React.FC = () => {
 
             {step === 'account' && (
               <Question title="Last step: save your progress">
-                <GoogleButton beforeRedirect={keepAnswersForGoogle} />
-                <OrDivider />
+                <GoogleSignIn beforeRedirect={keepAnswersForGoogle} />
                 <form onSubmit={createAccount} noValidate className="space-y-4">
                   <label className="block">
                     <span className="block text-sm font-medium text-slate-700 dark:text-slate-200 mb-1.5">First name</span>

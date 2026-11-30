@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import { Eye, EyeOff } from 'lucide-react';
 import { Button } from '../components/common/Button';
 import { AuthShell } from '../components/auth/AuthShell';
-import { GoogleButton, OrDivider } from '../components/auth/GoogleButton';
+import { GoogleSignIn } from '../components/auth/GoogleButton';
 import { EMAIL_RE, inputClass } from '../components/auth/styles';
 import { friendlyAuthError, useSession } from '../lib/auth';
 import { api } from '../lib/api';
@@ -53,8 +53,7 @@ export const Login: React.FC = () => {
           <h1 className="font-display font-bold text-3xl text-slate-900 dark:text-slate-50 tracking-tight">Log in</h1>
           <p className="text-sm text-slate-500 dark:text-slate-400 mt-2 mb-8">Welcome back, future CPA.</p>
 
-          <GoogleButton />
-          <OrDivider />
+          <GoogleSignIn />
 
           <form onSubmit={onSubmit} noValidate className="space-y-4">
             <label className="block">
