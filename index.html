@@ -67,15 +67,48 @@
   </script>
 
   <style>
+    /* Loading screens (Odyssey Brand Bible v1.0). Shared by this page and the app.
+       Linked steps: rounded shapes sharing one wall, last step orange (p.17), drawn with
+       the monogram's proportions: 272 x 360 u letters, 40 u wall, 128 u corners (p.07).
+       The logo itself is never animated beyond a fade (p.12). */
     html, body { margin: 0; background: #F9F8F3; }
     html.dark, html.dark body { background: #0C1A26; }
-    .boot { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; }
-    .boot-mark { font: 800 28px/1 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; letter-spacing: -0.03em; color: #152839; }
-    html.dark .boot-mark { color: #F9F8F3; }
-    .boot-spin { width: 30px; height: 30px; border-radius: 50%; border: 3px solid #DCE1E8; border-top-color: #FF6F07; animation: boot-spin .8s linear infinite; }
-    html.dark .boot-spin { border-color: #22374B; border-top-color: #FF6F07; }
-    @keyframes boot-spin { to { transform: rotate(360deg); } }
-    @media (prefers-reduced-motion: reduce) { .boot-spin { animation-duration: 2.4s; } }
+    .odc-load { background: #F9F8F3; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 40px; padding: 24px; box-sizing: border-box; text-align: center; }
+    .odc-load-logo { height: 72px; width: auto; animation: odc-fade .6s ease-out both; }
+    .odc-load-logo.rev, html.dark .odc-load-logo.col { display: none; }
+    html.dark .odc-load { background: #152839; }
+    html.dark .odc-load-logo.rev { display: block; }
+    .odc-load-text { margin: 0; min-height: 22px; font: 400 15px/22px Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; color: #45546A; animation: odc-fade .6s .2s ease-out both; }
+    html.dark .odc-load-text { color: #DCE1E8; }
+    .odc-steps { display: block; height: 32px; width: auto; overflow: visible; }
+    .odc-steps .wall { fill: none; stroke: #152839; stroke-width: 4; }
+    .odc-steps .fill { fill: #152839; opacity: 0; animation: odc-step 2.4s cubic-bezier(.22, 1, .36, 1) infinite; }
+    .odc-steps .fill.s2 { animation-delay: .25s; }
+    .odc-steps .fill.s3 { fill: #FF6F07; animation-delay: .5s; }
+    html.dark .odc-steps .wall { stroke: #F9F8F3; }
+    html.dark .odc-steps .fill { fill: #F9F8F3; }
+    html.dark .odc-steps .fill.s3 { fill: #FF6F07; }
+    .odc-steps.on-navy .wall { stroke: #F9F8F3; }
+    .odc-steps.on-navy .fill { fill: #F9F8F3; }
+    .odc-steps.on-navy .fill.s3 { fill: #FF6F07; }
+    /* Progress bar. Light: navy fill (orange is only 2.6:1 on Warm White, under the 3:1
+       needed for meaningful graphics, p.11/14). Dark: orange on navy (5.4:1). */
+    .odc-load-meta { display: flex; flex-direction: column; align-items: center; gap: 14px; animation: odc-fade .6s .15s ease-out both; }
+    .odc-bar { width: min(240px, 64vw); height: 8px; border-radius: 999px; background: #DCE1E8; overflow: hidden; }
+    html.dark .odc-bar { background: rgba(249, 248, 243, 0.16); }
+    .odc-bar-fill { height: 100%; width: 100%; border-radius: inherit; background: #152839; transform-origin: left center; transform: scaleX(0); transition: transform .3s cubic-bezier(.22, 1, .36, 1); }
+    html.dark .odc-bar-fill { background: #FF6F07; }
+    .odc-load-pct { margin: 0; font: 600 13px/1 Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-variant-numeric: tabular-nums; color: #45546A; }
+    html.dark .odc-load-pct { color: #DCE1E8; }
+    .odc-load .odc-load-text { animation: none; }
+    @keyframes odc-step { 0%, 8% { opacity: 0; } 22%, 70% { opacity: 1; } 88%, 100% { opacity: 0; } }
+    @keyframes odc-fade { from { opacity: 0; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .odc-load-logo, .odc-load-text, .odc-load-meta { animation: none; }
+      .odc-bar-fill { transition: none; }
+      .odc-steps .fill { animation: odc-step-calm 3s ease-in-out infinite; animation-delay: 0s !important; }
+    }
+    @keyframes odc-step-calm { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
   </style>
   <script>
     try {
@@ -88,10 +121,33 @@
   <noscript>CEEPA needs JavaScript to run. Please enable it in your browser settings.</noscript>
   <div id="root">
     <!-- Shown instantly while the app downloads; React replaces it on start. -->
-    <div class="boot" role="status" aria-label="Loading CEEPA">
-      <div class="boot-mark">CEEPA</div>
-      <div class="boot-spin"></div>
+    <div class="odc-load" id="odc-boot">
+      <img class="odc-load-logo col" src="/brand/odyssey-logo-stacked-color.svg" alt="Odyssey" width="102" height="72" />
+      <img class="odc-load-logo rev" src="/brand/odyssey-logo-stacked-reverse.svg" alt="Odyssey" width="102" height="72" />
+      <div class="odc-load-meta">
+        <div class="odc-bar" role="progressbar" aria-label="Loading CEEPA" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="odc-bar-fill"></div>
+        </div>
+        <p class="odc-load-pct">0%</p>
+        <p class="odc-load-text" aria-live="polite">Loading CEEPA</p>
+      </div>
+      <script>
+        // Before the app's code arrives the browser can't report real progress, so the
+        // bar creeps toward 60% and never claims more. The app takes over from here
+        // (src/components/common/Loader.tsx) with real milestones.
+        (function () {
+          var v = 0, root = document.getElementById('odc-boot');
+          var fill = root.querySelector('.odc-bar-fill'), pct = root.querySelector('.odc-load-pct'), bar = root.querySelector('.odc-bar');
+          function paint() { fill.style.transform = 'scaleX(' + v + ')'; var n = Math.round(v * 100); pct.textContent = n + '%'; bar.setAttribute('aria-valuenow', n); }
+          window.__ceepaProgress = function () { return v; };
+          var t = setInterval(function () {
+            if (!document.getElementById('odc-boot')) return clearInterval(t);
+            v = Math.min(0.6, v + (0.6 - v) * 0.07 + 0.003); paint();
+          }, 150);
+        })();
+      </script>
     </div>
+  </div>
   </div>
   <script type="module" src="/src/main.tsx"></script>
   <script>

@@ -42,7 +42,7 @@ const SnakesLadders = lazy(() => import('./pages/play/SnakesLadders'));
 
 import { useSession } from './lib/auth';
 import { AuthProvider } from './components/auth/AuthProvider';
-import { BrandMark } from './components/common/BrandMark';
+import { FullScreenLoader, InlineLoader } from './components/common/Loader';
 
 export const App: React.FC = () => (
   <AuthProvider>
@@ -77,18 +77,18 @@ const RequireSession: React.FC<{ children: React.ReactNode; staff?: boolean }> =
   return <>{children}</>;
 };
 
-const PageSpinner: React.FC = () => (
-  <div className="flex-1 flex items-center justify-center py-24" role="status" aria-label="Loading">
-    <div className="w-8 h-8 rounded-full border-[3px] border-slate-200 dark:border-slate-800 border-t-blue-500 animate-spin" />
-  </div>
-);
+const PageSpinner: React.FC = () => <InlineLoader label="Opening" />;
 
-const Splash: React.FC = () => (
-  <div className="min-h-dvh flex flex-col items-center justify-center gap-5 bg-slate-50 dark:bg-slate-950" role="status" aria-label="Loading your progress">
-    <BrandMark height={40} />
-    <div className="w-8 h-8 rounded-full border-[3px] border-slate-200 dark:border-slate-800 border-t-blue-500 animate-spin" />
-  </div>
-);
+/**
+ * Full-screen loader with real milestones: checking the account (to 80%), then putting
+ * the account's progress on the device (to 95%). The app replaces it when ready.
+ */
+const Splash: React.FC = () => {
+  const { status } = useSession();
+  if (status === 'loading') return <FullScreenLoader target={0.8} text="Checking your account" />;
+  if (status === 'syncing') return <FullScreenLoader target={0.95} text="Loading your progress" />;
+  return <FullScreenLoader target={0.9} text="Opening CEEPA" />;
+};
 
 const AppShell: React.FC = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);

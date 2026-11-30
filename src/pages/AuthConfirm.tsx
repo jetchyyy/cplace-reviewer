@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { AuthShell } from '../components/auth/AuthShell';
+import { InlineLoader } from '../components/common/Loader';
 import { api } from '../lib/api';
 import { useSession } from '../lib/auth';
 
@@ -48,10 +49,7 @@ export const AuthConfirm: React.FC = () => {
             </div>
           </div>
         ) : (
-          <div role="status" className="flex flex-col items-center gap-4">
-            <div className="w-8 h-8 rounded-full border-[3px] border-slate-200 dark:border-slate-800 border-t-blue-500 animate-spin" />
-            <p className="text-slate-500 dark:text-slate-400">Confirming…</p>
-          </div>
+          <InlineLoader label="Confirming your email link" />
         )}
       </div>
     </AuthShell>

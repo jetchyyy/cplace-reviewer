@@ -1,6 +1,7 @@
 import React from 'react';
 import { cn } from '../../lib/utils';
 import { useSession } from '../../lib/auth';
+import { InlineLoader } from '../../components/common/Loader';
 
 /** Shared bits for the admin pages. */
 
@@ -139,11 +140,7 @@ export const Tabs: React.FC<{ value: string; onChange: (v: string) => void; opti
   </div>
 );
 
-export const Loading: React.FC = () => (
-  <div className="py-20 flex justify-center" role="status" aria-label="Loading">
-    <div className="w-8 h-8 rounded-full border-[3px] border-slate-200 dark:border-slate-800 border-t-blue-500 animate-spin" />
-  </div>
-);
+export const Loading: React.FC = () => <InlineLoader compact />;
 
 export const ErrorNote: React.FC<{ error: string }> = ({ error }) => (
   <div role="alert" className="rounded-2xl border-2 border-red-200 dark:border-red-900/50 bg-red-50 dark:bg-red-950/30 p-4 text-sm text-red-700 dark:text-red-300">
