@@ -2,10 +2,10 @@
 // Deploy: `npm run deploy`. Local: `npm run dev` runs this Worker inside Vite.
 // Secrets (never in the app bundle): SUPABASE_URL, SUPABASE_KEY.
 //   Local: put them in .dev.vars. Production: `npx wrangler secret put SUPABASE_KEY` (and _URL),
-//   or Workers > ceepa > Settings > Variables and Secrets.
+//   or Workers > ceepa-app > Settings > Variables and Secrets.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "ceepa",
+  "name": "ceepa-app",
   "main": "worker/index.ts",
   "compatibility_date": "2026-11-01",
   "compatibility_flags": ["nodejs_compat"],

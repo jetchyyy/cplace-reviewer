@@ -14,7 +14,7 @@ holds the key and keeps the login session in HttpOnly cookies.
 
 - **Local:** copy `.dev.vars.example` to `.dev.vars` and fill in both values.
 - **Production:** `npx wrangler secret put SUPABASE_URL` and
-  `npx wrangler secret put SUPABASE_KEY`, or Workers → ceepa → Settings →
+  `npx wrangler secret put SUPABASE_KEY`, or Workers → ceepa-app → Settings →
   Variables and Secrets (type: Secret).
 
 Use the publishable key (`sb_publishable_…`) or legacy anon key. Never the
