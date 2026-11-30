@@ -11,10 +11,14 @@ import {
   Settings,
   Flame,
   Scale,
-  Gamepad2
+  Gamepad2,
+  LogOut
 } from 'lucide-react';
+import { useSession } from '../../lib/auth';
+import { APP_NAME, APP_TAGLINE } from '../../lib/brand';
 import { cn } from '../../lib/utils';
 import { BrandMark } from '../common/BrandMark';
+import { GreekKey } from '../common/Greek';
 
 interface SidebarProps {
   className?: string;
@@ -23,6 +27,7 @@ interface SidebarProps {
 }
 
 export const Sidebar: React.FC<SidebarProps> = ({ className, onClose, streak = 0 }) => {
+  const { signOut } = useSession();
   const navItems = [
     { to: '/', label: 'Home', icon: Home },
     { to: '/play', label: 'Play', icon: Gamepad2 },
@@ -47,11 +52,13 @@ export const Sidebar: React.FC<SidebarProps> = ({ className, onClose, streak = 0
         <BrandMark variant="monogram" height={32} className="shrink-0" />
         <div>
           <h1 className="font-display font-bold text-base leading-tight tracking-tight text-slate-900 dark:text-white">
-            CPALE Review
+            {APP_NAME}
           </h1>
-          <p className="text-xs text-slate-500 dark:text-slate-400 font-medium">Philippines Reviewer</p>
+          <p className="text-xs text-slate-500 dark:text-slate-400 font-medium">{APP_TAGLINE}</p>
         </div>
       </div>
+
+      <GreekKey trigger="mount" height={10} className="text-blue-500/80" />
 
       {/* Streak Badge Widget */}
       {streak > 0 && (
@@ -89,6 +96,14 @@ export const Sidebar: React.FC<SidebarProps> = ({ className, onClose, streak = 0
             </NavLink>
           );
         })}
+        <button
+          type="button"
+          onClick={signOut}
+          className="md:hidden w-full flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium text-slate-500 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800/50"
+        >
+          <LogOut className="w-5 h-5" />
+          <span>Log out</span>
+        </button>
       </nav>
 
       {/* Footer Info */}
@@ -96,7 +111,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ className, onClose, streak = 0
         <span className="text-[10px] uppercase tracking-[0.12em] font-semibold text-slate-500 dark:text-slate-400">Built by</span>
         <BrandMark variant="stacked" height={56} />
         <p className="text-[10px] text-slate-500 dark:text-slate-400 font-medium mt-1">
-          CPA Reviewer v1.0.0
+          {APP_NAME} v1.0.0
         </p>
       </div>
     </aside>

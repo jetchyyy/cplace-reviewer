@@ -1,8 +1,9 @@
 import React, { useState, useEffect } from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import Sidebar from './components/layout/Sidebar';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
+import BottomNav from './components/layout/BottomNav';
 
 // Pages
 import Home from './pages/Home';
@@ -17,6 +18,10 @@ import Resources from './pages/Resources';
 import AboutCPA from './pages/AboutCPA';
 import Settings from './pages/Settings';
 import NotFound from './pages/NotFound';
+import Landing from './pages/Landing';
+import Login from './pages/Login';
+import Signup from './pages/Signup';
+import { useSession } from './lib/auth';
 import Play from './pages/Play';
 import QuickRun from './pages/play/QuickRun';
 import SwipeCards from './pages/play/SwipeCards';
@@ -25,7 +30,24 @@ import Lightning from './pages/play/Lightning';
 import Crossword from './pages/play/Crossword';
 import SnakesLadders from './pages/play/SnakesLadders';
 
-export const App: React.FC = () => {
+export const App: React.FC = () => (
+  <Router>
+    <Routes>
+      <Route path="/welcome" element={<Landing />} />
+      <Route path="/login" element={<Login />} />
+      <Route path="/signup" element={<Signup />} />
+      <Route path="/*" element={<RequireSession><AppShell /></RequireSession>} />
+    </Routes>
+  </Router>
+);
+
+/** Signed-out visitors see the landing page first. */
+const RequireSession: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const { session } = useSession();
+  return session ? <>{children}</> : <Navigate to="/welcome" replace />;
+};
+
+const AppShell: React.FC = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [streak, setStreak] = useState(0);
 
@@ -50,7 +72,6 @@ export const App: React.FC = () => {
   };
 
   return (
-    <Router>
       <div className="flex h-screen supports-[height:100dvh]:h-dvh w-full overflow-hidden bg-slate-50 dark:bg-slate-950 font-sans text-slate-800 dark:text-slate-100 transition-colors duration-200">
         
         {/* DESKTOP SIDEBAR */}
@@ -66,7 +87,7 @@ export const App: React.FC = () => {
               onClick={toggleMobileMenu}
               className="absolute inset-0 bg-slate-900/60 backdrop-blur-sm transition-opacity"
             />
-            <div className="relative flex flex-col w-64 h-full animate-slide-in pt-[env(safe-area-inset-top)] bg-white dark:bg-slate-900">
+            <div className="relative flex flex-col w-64 h-full animate-slide-in pt-[env(safe-area-inset-top)] pb-[env(safe-area-inset-bottom)] bg-white dark:bg-slate-900">
               <Sidebar streak={streak} onClose={toggleMobileMenu} />
             </div>
           </div>
@@ -74,9 +95,9 @@ export const App: React.FC = () => {
 
         {/* MAIN BODY WRAPPER */}
         <div className="flex-1 flex flex-col h-full overflow-hidden">
-          <Navbar onMenuClick={toggleMobileMenu} streak={streak} />
+          <Navbar streak={streak} />
           
-          <main className="flex-1 overflow-y-auto overscroll-contain flex flex-col pb-[env(safe-area-inset-bottom)]">
+          <main className="flex-1 overflow-y-auto overscroll-contain flex flex-col md:pb-[env(safe-area-inset-bottom)]">
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/play" element={<Play />} />
@@ -100,10 +121,10 @@ export const App: React.FC = () => {
             </Routes>
             <Footer />
           </main>
+          <BottomNav onMore={toggleMobileMenu} moreOpen={isMobileMenuOpen} />
         </div>
 
       </div>
-    </Router>
   );
 };
 export default App;

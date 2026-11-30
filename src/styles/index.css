@@ -84,7 +84,47 @@
   }
 }
 
+/* Native-app feel on iOS / Android: no grey tap flash, no 300ms double-tap
+   delay, no rubber-band scroll of the whole page behind the app shell. */
+html {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  overscroll-behavior: none;
+}
+a, button, [role="button"], label, input, select, textarea {
+  touch-action: manipulation;
+}
+
 /* Custom animations */
+/* Greek meander field on navy panels: a slow sideways drift. */
+@keyframes meander-drift {
+  from { transform: translateX(0); }
+  to { transform: translateX(8.333%); }
+}
+.meander-drift { animation: meander-drift 40s linear infinite alternate; }
+@media (prefers-reduced-motion: reduce) {
+  .meander-drift { animation: none; }
+}
+
+/* Landing topic marquee: track holds the list twice and slides one copy. */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.marquee-track {
+  animation: marquee linear infinite;
+  will-change: transform;
+}
+.marquee:hover .marquee-track,
+.marquee:active .marquee-track {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none; }
+  .marquee > div { overflow-x: auto; }
+}
+
 @keyframes slideIn {
   from {
     transform: translateX(-100%);

@@ -16,6 +16,8 @@ import {
 import { PageWrapper } from '../components/layout/PageWrapper';
 import { Card } from '../components/common/Card';
 import { Ody } from '../components/common/Ody';
+import { MeanderField } from '../components/common/Greek';
+import { DEFAULT_DAILY_QUESTIONS, useProfile } from '../lib/profile';
 import { Button } from '../components/common/Button';
 import { StatisticsCard } from '../components/cards/StatisticsCard';
 import { SubjectCard } from '../components/cards/SubjectCard';
@@ -24,6 +26,8 @@ import { Subject, UserStats, QuizSession, Mistake } from '../types';
 
 export const Home: React.FC = () => {
   const navigate = useNavigate();
+  const { profile } = useProfile();
+  const dailyGoal = profile?.dailyQuestions ?? DEFAULT_DAILY_QUESTIONS;
   const [stats, setStats] = useState<UserStats>({
     streak: 0,
     lastActiveDate: null,
@@ -85,11 +89,9 @@ export const Home: React.FC = () => {
     <PageWrapper>
       {/* Hero Welcome Banner */}
       <div className="relative overflow-hidden bg-navy rounded-3xl p-6 md:p-10 text-warm-white mb-8 ring-1 ring-slate-800 flex items-center gap-8">
+        <MeanderField className="text-white/[0.045]" />
         <div className="relative z-10 max-w-2xl text-left">
           <Ody expression="happy" size={88} panel className="flex w-fit md:hidden mb-4" />
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-500/15 text-blue-400 font-semibold text-[10px] uppercase tracking-[0.12em] mb-4 border border-blue-500/30">
-            🇵🇭 Philippine CPALE Prep
-          </span>
           <h2 className="font-display font-bold text-3xl md:text-4xl tracking-tight leading-tight mb-2">
             Your Gateway to Becoming a Certified Public Accountant
           </h2>
@@ -112,7 +114,7 @@ export const Home: React.FC = () => {
         </div>
         
         {/* Ody welcomes the user (Happy, on a warm-white panel because the hero is navy) */}
-        <Ody expression="happy" size={150} panel className="hidden md:inline-flex shrink-0 ml-auto" />
+        <Ody expression="happy" size={150} panel className="relative hidden md:inline-flex shrink-0 ml-auto" />
       </div>
 
       {/* Main Stats Grid */}
@@ -185,13 +187,13 @@ export const Home: React.FC = () => {
                 <div className="flex justify-between items-baseline mb-2">
                   <span className="text-xs font-bold text-slate-400 uppercase">Questions Solved</span>
                   <span className="text-sm font-extrabold text-slate-700 dark:text-slate-200">
-                    {stats.totalQuestionsAttempted} / 30
+                    {stats.totalQuestionsAttempted} / {dailyGoal}
                   </span>
                 </div>
                 <div className="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
-                  <div className="h-full bg-teal-500 rounded-full" style={{ width: `${Math.min((stats.totalQuestionsAttempted / 30) * 100, 100)}%` }} />
+                  <div className="h-full bg-teal-500 rounded-full" style={{ width: `${Math.min((stats.totalQuestionsAttempted / dailyGoal) * 100, 100)}%` }} />
                 </div>
-                <span className="text-[10px] text-slate-400 font-semibold mt-2 block">Daily Goal: 30 Qs</span>
+                <span className="text-[10px] text-slate-400 font-semibold mt-2 block">Daily Goal: {dailyGoal} Qs</span>
               </div>
             </div>
           </Card>
