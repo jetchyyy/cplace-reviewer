@@ -1,13 +1,12 @@
-const CACHE_NAME = 'cpale-reviewer-v3';
+const CACHE_NAME = 'ceepa-v4';
+// Only files that exist in the production build. Hashed JS/CSS in /assets is
+// cached on first use by the fetch handler below.
 const ASSETS = [
   '/',
   '/index.html',
   '/favicon.svg',
-  '/icons.svg',
   '/icons/icon-192.png',
   '/icons/icon-512.png',
-  '/src/main.tsx',
-  '/src/App.tsx'
 ];
 
 // Install Event
@@ -53,20 +52,22 @@ self.addEventListener('fetch', (e) => {
     );
     return;
   }
+  // Everything else from this site: serve from cache, refresh it in the background,
+  // and save anything not cached yet so the app keeps working offline.
+  const url = new URL(e.request.url);
+  if (e.request.method !== 'GET' || url.origin !== self.location.origin) return;
+
   e.respondWith(
-    caches.match(e.request).then((cachedResponse) => {
-      if (cachedResponse) {
-        // Fetch fresh in background to update cache
-        fetch(e.request)
-          .then((networkResponse) => {
-            if (networkResponse.status === 200) {
-              caches.open(CACHE_NAME).then((cache) => cache.put(e.request, networkResponse));
-            }
+    caches.open(CACHE_NAME).then((cache) =>
+      cache.match(e.request).then((cached) => {
+        const network = fetch(e.request)
+          .then((res) => {
+            if (res.status === 200) cache.put(e.request, res.clone());
+            return res;
           })
-          .catch(() => { /* ignore network failure offline */ });
-        return cachedResponse;
-      }
-      return fetch(e.request);
-    })
+          .catch(() => cached);
+        return cached || network;
+      })
+    )
   );
 });

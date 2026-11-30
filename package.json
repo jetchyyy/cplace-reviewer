@@ -8,7 +8,9 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "test": "vitest run"
+    "test": "vitest run",
+    "deploy": "npm run build && npx wrangler@4 deploy",
+    "cf:preview": "npm run build && npx wrangler@4 dev"
   },
   "dependencies": {
     "clsx": "^2.1.1",

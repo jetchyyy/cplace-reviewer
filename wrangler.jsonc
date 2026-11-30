@@ -1,0 +1,14 @@
+// Cloudflare Workers (static assets) config.
+// Deploy: `npm run deploy`  ·  Local preview of the built site: `npm run cf:preview`
+// Cloudflare Pages does not use this file (Pages: build `npm run build`, output `dist`).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ceepa",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    // Unknown paths (e.g. /play/run on refresh) serve index.html so React Router handles them.
+    "not_found_handling": "single-page-application"
+  },
+  "observability": { "enabled": true }
+}
