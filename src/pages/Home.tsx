@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { liveStreak } from '../lib/activity';
 import { useNavigate } from 'react-router-dom';
 import {
   Flame,
@@ -121,7 +122,7 @@ export const Home: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
         <StatisticsCard
           title="Daily Streak"
-          value={stats.streak > 0 ? `${stats.streak} Days` : '0 Days'}
+          value={`${liveStreak(stats)} ${liveStreak(stats) === 1 ? 'Day' : 'Days'}`}
           iconName="Flame"
           iconColorClass="text-orange-500"
           bgColorClass="bg-orange-50 dark:bg-orange-950/20"

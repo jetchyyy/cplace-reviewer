@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { recordStudyActivity, logMistake, currentStreak } from './activity';
+import { recordStudyActivity, logMistake, currentStreak, liveStreak } from './activity';
 
 function memStorage(): Storage {
   const m = new Map<string, string>();
@@ -47,5 +47,19 @@ describe('logMistake', () => {
     logMistake({ questionId: 'tax-001', subjectCode: 'TAX', userAnswer: 1 }, s);
     expect(read(s, 'cpa-mistakes')).toHaveLength(1);
     expect(read(s, 'cpa-mistakes')[0]).toMatchObject({ questionId: 'tax-001', subjectCode: 'TAX', userAnswer: 2 });
+  });
+});
+
+describe('liveStreak', () => {
+  it('keeps the streak when the last study day is today or yesterday', () => {
+    expect(liveStreak({ streak: 5, lastActiveDate: '2026-11-30' }, '2026-11-30')).toBe(5);
+    expect(liveStreak({ streak: 5, lastActiveDate: '2026-11-29' }, '2026-11-30')).toBe(5);
+  });
+  it('shows 0 once a day has been missed', () => {
+    expect(liveStreak({ streak: 5, lastActiveDate: '2026-11-28' }, '2026-11-30')).toBe(0);
+  });
+  it('shows 0 with no study yet', () => {
+    expect(liveStreak(null)).toBe(0);
+    expect(liveStreak({ streak: 0, lastActiveDate: null })).toBe(0);
   });
 });

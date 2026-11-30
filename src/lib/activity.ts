@@ -93,3 +93,13 @@ export function logMistake(
   arr.push({ ...m, timestamp: Date.now() });
   writeJson(storage, MISTAKES_KEY, arr);
 }
+
+/**
+ * The streak as of today: the stored streak only updates when someone studies, so a
+ * streak whose last study day is before yesterday has already lapsed and shows as 0.
+ */
+export function liveStreak(stats: { streak?: number; lastActiveDate?: string | null } | null, today: string = dateKey()): number {
+  if (!stats?.lastActiveDate || !stats.streak) return 0;
+  const gap = daysBetween(stats.lastActiveDate, today);
+  return gap === 0 || gap === 1 ? stats.streak : 0;
+}

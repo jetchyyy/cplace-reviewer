@@ -1,4 +1,5 @@
 import React, { Suspense, lazy, useState, useEffect } from 'react';
+import { liveStreak } from './lib/activity';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import Sidebar from './components/layout/Sidebar';
 import Navbar from './components/layout/Navbar';
@@ -100,7 +101,7 @@ const AppShell: React.FC = () => {
       const storedStats = localStorage.getItem('cpa-user-stats');
       if (storedStats) {
         const stats = JSON.parse(storedStats);
-        setStreak(stats.streak || 0);
+        setStreak(liveStreak(stats));
       }
     } catch (e) {
       console.error(e);

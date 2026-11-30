@@ -1,278 +1,274 @@
-import React, { useState, useEffect } from 'react';
-import { BarChart2, TrendingUp, Clock, AlertCircle, Flame, Calendar, Award } from 'lucide-react';
+import React, { useMemo } from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowRight, Award, Calendar, Clock, Flame, Target, TrendingDown, TrendingUp } from 'lucide-react';
 import { PageWrapper } from '../components/layout/PageWrapper';
 import { Card } from '../components/common/Card';
+import { Ody } from '../components/common/Ody';
 import { ChartCard } from '../components/charts/ChartCard';
 import { SubjectRadarChart } from '../components/charts/SubjectRadarChart';
 import { PerformanceBarChart } from '../components/charts/PerformanceBarChart';
 import { StudyStreakLineChart } from '../components/charts/StudyStreakLineChart';
-import { QuizSession, UserStats, DailyActivity } from '../types';
+import { loadProgress } from '../game/progress';
+import { dateKey } from '../game/random';
+import { liveStreak } from '../lib/activity';
+import { useSession } from '../lib/auth';
+import { playQuery } from '../lib/topics';
+import { SUBJECT_CODES, type DailyActivity, type QuizSession, type UserStats } from '../types';
 
+/** The pass mark used across CEEPA (the CPALE requires 75% average). */
+const PASS = 75;
+/** Fewer answers than this in a subject isn't enough to call it strong or weak. */
+const MIN_FOR_INSIGHT = 10;
+
+const readJson = <T,>(key: string, fallback: T): T => {
+  try {
+    const raw = localStorage.getItem(key);
+    return raw ? (JSON.parse(raw) as T) : fallback;
+  } catch {
+    return fallback;
+  }
+};
+
+const studyTime = (minutes: number) => {
+  if (minutes < 60) return `${minutes} min`;
+  const h = Math.floor(minutes / 60);
+  const m = minutes % 60;
+  return m ? `${h} h ${m} min` : `${h} h`;
+};
+
+/**
+ * The signed-in user's real performance. Progress is synced from their account onto
+ * the device at login, so reading it here shows the same numbers on every device.
+ */
 export const Analytics: React.FC = () => {
-  const [stats, setStats] = useState<UserStats>({
-    streak: 5, // fallback demo values
-    lastActiveDate: null,
-    totalStudyTime: 180,
-    totalQuestionsAttempted: 140,
-    totalCorrectQuestions: 105,
-  });
+  const { session } = useSession();
 
-  const [history, setHistory] = useState<QuizSession[]>([]);
-  const [dailyAct, setDailyAct] = useState<DailyActivity[]>([]);
+  const data = useMemo(() => {
+    const stats = readJson<Partial<UserStats> | null>('cpa-user-stats', null);
+    const history = readJson<QuizSession[]>('cpa-quiz-history', []);
+    const activity = readJson<DailyActivity[]>('cpa-daily-activity', []);
+    const mistakes = readJson<unknown[]>('cpa-mistakes', []);
+    const progress = loadProgress(localStorage);
 
-  useEffect(() => {
-    // Read local data
-    try {
-      const storedStats = localStorage.getItem('cpa-user-stats');
-      if (storedStats) setStats(JSON.parse(storedStats));
+    // Per subject: every answered question in quizzes, mock exams, practice and games.
+    const subjects = SUBJECT_CODES.map((code) => {
+      const s = progress.subjectStats[code] ?? { answered: 0, correct: 0 };
+      return { code, answered: s.answered, correct: s.correct, accuracy: s.answered ? Math.round((s.correct / s.answered) * 100) : null };
+    });
 
-      const storedHistory = localStorage.getItem('cpa-quiz-history');
-      if (storedHistory) setHistory(JSON.parse(storedHistory));
+    // Last 7 calendar days, including days with no study.
+    const byDate = new Map((Array.isArray(activity) ? activity : []).map((a) => [a.date, a]));
+    const week = Array.from({ length: 7 }, (_, i) => {
+      const d = new Date();
+      d.setDate(d.getDate() - (6 - i));
+      const a = byDate.get(dateKey(d));
+      return { day: d.toLocaleDateString('en-PH', { weekday: 'short' }), minutes: a?.minutes ?? 0, questions: a?.questionsSolved ?? 0 };
+    });
 
-      const storedActivity = localStorage.getItem('cpa-daily-activity');
-      if (storedActivity) setDailyAct(JSON.parse(storedActivity));
-    } catch (e) {
-      console.error("Error reading local stats", e);
-    }
+    const answered = stats?.totalQuestionsAttempted ?? 0;
+    const correct = stats?.totalCorrectQuestions ?? 0;
+    const rated = subjects.filter((s) => s.answered >= MIN_FOR_INSIGHT && s.accuracy !== null);
+    const weakest = rated.length ? rated.reduce((a, b) => ((a.accuracy ?? 0) <= (b.accuracy ?? 0) ? a : b)) : null;
+    const strongest = rated.length > 1 ? rated.reduce((a, b) => ((a.accuracy ?? 0) >= (b.accuracy ?? 0) ? a : b)) : null;
+
+    return {
+      answered,
+      accuracy: answered ? Math.round((correct / answered) * 100) : null,
+      minutes: stats?.totalStudyTime ?? 0,
+      streak: liveStreak(stats ? { streak: stats.streak, lastActiveDate: stats.lastActiveDate } : null),
+      mistakes: Array.isArray(mistakes) ? mistakes.length : 0,
+      subjects,
+      week,
+      weekMinutes: week.reduce((n, d) => n + d.minutes, 0),
+      weekDays: week.filter((d) => d.minutes > 0 || d.questions > 0).length,
+      weakest,
+      strongest: strongest && strongest.code !== weakest?.code ? strongest : null,
+      history: [...(Array.isArray(history) ? history : [])].sort((a, b) => b.timestamp - a.timestamp).slice(0, 20),
+    };
   }, []);
 
-  // Demo fallback chart details if no history is logged yet
-  const defaultRadarData = [
-    { subject: 'FAR', score: 78 },
-    { subject: 'AFAR', score: 68 },
-    { subject: 'AUD', score: 72 },
-    { subject: 'TAX', score: 85 },
-    { subject: 'RFBT', score: 90 },
-    { subject: 'MAS', score: 74 },
-  ];
-
-  const defaultBarData = [
-    { subject: 'FAR', correct: 35, incorrect: 10 },
-    { subject: 'AFAR', correct: 20, incorrect: 10 },
-    { subject: 'AUD', correct: 25, incorrect: 8 },
-    { subject: 'TAX', correct: 40, incorrect: 7 },
-    { subject: 'RFBT', correct: 50, incorrect: 5 },
-    { subject: 'MAS', correct: 30, incorrect: 10 },
-  ];
-
-  const defaultLineData = [
-    { day: 'Mon', minutes: 30 },
-    { day: 'Tue', minutes: 45 },
-    { day: 'Wed', minutes: 20 },
-    { day: 'Thu', minutes: 60 },
-    { day: 'Fri', minutes: 40 },
-    { day: 'Sat', minutes: 90 },
-    { day: 'Sun', minutes: 50 },
-  ];
-
-  // Process actual user history if available
-  const hasUserHistory = history.length > 0;
-  
-  const getRadarData = () => {
-    if (!hasUserHistory) return defaultRadarData;
-    const subjects = ['FAR', 'AFAR', 'AUD', 'TAX', 'RFBT', 'MAS'];
-    return subjects.map(code => {
-      const subHistory = history.filter(h => h.subjectId === code);
-      const avg = subHistory.length > 0
-        ? subHistory.reduce((acc, h) => acc + (h.score / h.questions.length) * 100, 0) / subHistory.length
-        : 60; // fallback if no attempts
-      return { subject: code, score: Math.round(avg) };
-    });
-  };
-
-  const getBarData = () => {
-    if (!hasUserHistory) return defaultBarData;
-    const subjects = ['FAR', 'AFAR', 'AUD', 'TAX', 'RFBT', 'MAS'];
-    return subjects.map(code => {
-      const subHistory = history.filter(h => h.subjectId === code);
-      let correct = 0;
-      let total = 0;
-      subHistory.forEach(h => {
-        correct += h.score;
-        total += h.questions.length;
-      });
-      return {
-        subject: code,
-        correct,
-        incorrect: total - correct
-      };
-    });
-  };
-
-  const getLineData = () => {
-    if (dailyAct.length === 0) return defaultLineData;
-    // Map last 7 days of daily activity
-    return dailyAct.slice(-7).map(a => {
-      const date = new Date(a.date);
-      const dayName = date.toLocaleDateString('en-US', { weekday: 'short' });
-      return {
-        day: dayName,
-        minutes: a.minutes
-      };
-    });
-  };
-
-  const totalAttempted = stats.totalQuestionsAttempted || 140;
-  const totalCorrect = stats.totalCorrectQuestions || 105;
-  const overallAccuracy = Math.round((totalCorrect / totalAttempted) * 100);
+  const hasData = data.answered > 0 || data.minutes > 0;
+  const practiceLink = (code: string) => `/play${playQuery({ subject: code as (typeof SUBJECT_CODES)[number], type: 'all', topic: null })}`;
 
   return (
     <PageWrapper>
-      {/* Title */}
       <div className="text-left mb-8">
         <h2 className="font-display font-extrabold text-2xl text-slate-800 dark:text-slate-100">
-          Performance Analytics
+          {session?.name ? `${session.name}'s performance` : 'Your performance'}
         </h2>
-        <p className="text-xs text-slate-400 font-medium mt-0.5">
-          Real-time metrics detailing subject strengths, accuracy tracking, and weekly study consistency.
-        </p>
+        <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">Your accuracy, study time and progress by subject, from every quiz and game you&rsquo;ve played.</p>
       </div>
 
-      {/* Overview Cards Row */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
-        {/* Total hours */}
-        <Card className="p-5 flex items-center gap-4">
-          <div className="p-3 rounded-xl bg-blue-50 dark:bg-blue-950/20 text-blue-600">
-            <Clock className="w-6 h-6" />
-          </div>
-          <div>
-            <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Study Time</span>
-            <p className="text-lg font-black text-slate-800 dark:text-slate-100 mt-0.5">
-              {Math.round(stats.totalStudyTime / 60)} Hours
-            </p>
-          </div>
+      {!hasData ? (
+        <Card className="p-8 md:p-12 flex flex-col items-center text-center">
+          <Ody expression="thinking" size={110} />
+          <h3 className="font-display font-bold text-xl text-slate-900 dark:text-slate-50 mt-6">No study data yet</h3>
+          <p className="text-slate-500 dark:text-slate-400 mt-2 max-w-md">
+            Answer a few questions and your accuracy, strongest and weakest subjects and study time will show up here.
+          </p>
+          <Link to="/play" className="mt-6 inline-flex items-center h-11 px-5 rounded-xl bg-blue-500 hover:bg-blue-400 text-slate-900 font-semibold">
+            Start a quick run <ArrowRight className="w-4 h-4 ml-2" />
+          </Link>
         </Card>
-
-        {/* Accuracy */}
-        <Card className="p-5 flex items-center gap-4">
-          <div className="p-3 rounded-xl bg-teal-50 dark:bg-teal-950/20 text-teal-600">
-            <TrendingUp className="w-6 h-6" />
+      ) : (
+        <>
+          {/* Overview */}
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mb-6">
+            {[
+              { icon: Clock, label: 'Study time', value: studyTime(data.minutes), hint: `${studyTime(data.weekMinutes)} this week` },
+              {
+                icon: TrendingUp,
+                label: 'Accuracy',
+                value: data.accuracy === null ? '–' : `${data.accuracy}%`,
+                hint: data.accuracy === null ? '' : data.accuracy >= PASS ? 'At or above the 75% pass mark' : `${PASS - data.accuracy} points below 75%`,
+              },
+              { icon: Award, label: 'Questions answered', value: data.answered.toLocaleString('en-PH'), hint: `${data.mistakes} in your mistakes pool` },
+              { icon: Flame, label: 'Current streak', value: `${data.streak} ${data.streak === 1 ? 'day' : 'days'}`, hint: `Studied ${data.weekDays} of the last 7 days` },
+            ].map(({ icon: Icon, label, value, hint }) => (
+              <Card key={label} className="p-4 md:p-5">
+                <div className="flex items-center gap-2 text-slate-500 dark:text-slate-400">
+                  <Icon className="w-4 h-4" />
+                  <span className="text-xs font-semibold">{label}</span>
+                </div>
+                <p className="font-display font-bold text-2xl text-slate-900 dark:text-slate-50 mt-2 tabular-nums">{value}</p>
+                {hint && <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">{hint}</p>}
+              </Card>
+            ))}
           </div>
-          <div>
-            <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Overall Grade</span>
-            <p className="text-lg font-black text-slate-800 dark:text-slate-100 mt-0.5">
-              {overallAccuracy}%
-            </p>
+
+          {/* Strongest / weakest */}
+          {(data.weakest || data.strongest) && (
+            <div className="grid md:grid-cols-2 gap-4 md:gap-6 mb-6">
+              {data.weakest && (
+                <Card className="p-5 flex items-center gap-4">
+                  <span className="w-11 h-11 shrink-0 rounded-xl bg-blue-50 dark:bg-blue-950/40 flex items-center justify-center">
+                    <TrendingDown className="w-5 h-5 text-blue-600 dark:text-blue-400" />
+                  </span>
+                  <div className="flex-1 min-w-0">
+                    <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">Needs the most work</p>
+                    <p className="font-display font-bold text-lg text-slate-900 dark:text-slate-50">
+                      {data.weakest.code} · {data.weakest.accuracy}%
+                    </p>
+                  </div>
+                  <Link to={practiceLink(data.weakest.code)} className="shrink-0 inline-flex items-center h-10 px-4 rounded-xl bg-blue-500 hover:bg-blue-400 text-slate-900 text-sm font-semibold">
+                    Practice <ArrowRight className="w-4 h-4 ml-1.5" />
+                  </Link>
+                </Card>
+              )}
+              {data.strongest && (
+                <Card className="p-5 flex items-center gap-4">
+                  <span className="w-11 h-11 shrink-0 rounded-xl bg-green-50 dark:bg-green-950/30 flex items-center justify-center">
+                    <Target className="w-5 h-5 text-green-600 dark:text-green-400" />
+                  </span>
+                  <div>
+                    <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">Your strongest subject</p>
+                    <p className="font-display font-bold text-lg text-slate-900 dark:text-slate-50">
+                      {data.strongest.code} · {data.strongest.accuracy}%
+                    </p>
+                  </div>
+                </Card>
+              )}
+            </div>
+          )}
+
+          {/* Charts */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+            <ChartCard title="Accuracy by subject" subtitle="Pass mark is 75%. Subjects you haven't tried show 0.">
+              <SubjectRadarChart data={data.subjects.map((s) => ({ subject: s.code, score: s.accuracy ?? 0 }))} />
+            </ChartCard>
+            <ChartCard title="Correct vs incorrect" subtitle="Questions answered per subject">
+              <PerformanceBarChart data={data.subjects.map((s) => ({ subject: s.code, correct: s.correct, incorrect: s.answered - s.correct }))} />
+            </ChartCard>
+            <div className="md:col-span-2 lg:col-span-1">
+              <ChartCard title="Last 7 days" subtitle="Minutes spent studying per day">
+                <StudyStreakLineChart data={data.week.map((d) => ({ day: d.day, minutes: d.minutes }))} />
+              </ChartCard>
+            </div>
           </div>
-        </Card>
 
-        {/* Attempted */}
-        <Card className="p-5 flex items-center gap-4">
-          <div className="p-3 rounded-xl bg-purple-50 dark:bg-purple-950/20 text-purple-600">
-            <Award className="w-6 h-6" />
-          </div>
-          <div>
-            <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Questions Answered</span>
-            <p className="text-lg font-black text-slate-800 dark:text-slate-100 mt-0.5">
-              {totalAttempted} items
-            </p>
-          </div>
-        </Card>
-
-        {/* Streak */}
-        <Card className="p-5 flex items-center gap-4">
-          <div className="p-3 rounded-xl bg-orange-50 dark:bg-orange-950/20 text-orange-500">
-            <Flame className="w-6 h-6" />
-          </div>
-          <div>
-            <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Current Streak</span>
-            <p className="text-lg font-black text-slate-800 dark:text-slate-100 mt-0.5">
-              {stats.streak} Days
-            </p>
-          </div>
-        </Card>
-      </div>
-
-      {/* Recharts Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
-        
-        {/* Subject Strength Radar */}
-        <div className="lg:col-span-1">
-          <ChartCard
-            title="Subject Strength Radar"
-            subtitle="Passing mark is >= 75%"
-          >
-            <SubjectRadarChart data={getRadarData()} />
-          </ChartCard>
-        </div>
-
-        {/* Correct/Incorrect count */}
-        <div className="lg:col-span-1">
-          <ChartCard
-            title="Syllabus Accuracy Log"
-            subtitle="Correct vs. Incorrect questions count"
-          >
-            <PerformanceBarChart data={getBarData()} />
-          </ChartCard>
-        </div>
-
-        {/* Daily Study line chart */}
-        <div className="lg:col-span-1 md:col-span-2">
-          <ChartCard
-            title="Study Activity Timeline"
-            subtitle="Minutes spent studying per day"
-          >
-            <StudyStreakLineChart data={getLineData()} />
-          </ChartCard>
-        </div>
-
-      </div>
-
-      {/* History Log Table */}
-      {hasUserHistory && (
-        <Card className="p-5 overflow-hidden">
-          <h3 className="font-display font-bold text-sm text-slate-800 dark:text-slate-100 uppercase tracking-wider mb-4 flex items-center gap-2">
-            <Calendar className="w-4 h-4 text-blue-600" />
-            Session History Log
-          </h3>
-
-          <div className="overflow-x-auto">
-            <table className="w-full text-left text-xs font-semibold text-slate-500 dark:text-slate-400">
-              <thead className="bg-slate-50 dark:bg-slate-800 text-[10px] text-slate-400 uppercase tracking-wider">
-                <tr>
-                  <th className="p-3 rounded-l-lg">Date</th>
-                  <th className="p-3">Subject</th>
-                  <th className="p-3">Type</th>
-                  <th className="p-3">Score</th>
-                  <th className="p-3 rounded-r-lg">Time Spent</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
-                {history.map((session) => {
-                  const dateStr = new Date(session.timestamp).toLocaleDateString('en-US', {
-                    month: 'short',
-                    day: 'numeric',
-                    hour: '2-digit',
-                    minute: '2-digit'
-                  });
-                  const isPassed = (session.score / session.questions.length) >= 0.75;
-
-                  return (
-                    <tr key={session.id} className="hover:bg-slate-50/50 dark:hover:bg-slate-800/20">
-                      <td className="p-3 font-bold text-slate-700 dark:text-slate-300">{dateStr}</td>
-                      <td className="p-3 font-extrabold text-blue-600 dark:text-blue-400">{session.subjectId}</td>
-                      <td className="p-3">
-                        <span className={`px-2 py-0.5 rounded text-[10px] ${
-                          session.isMock
-                            ? 'bg-purple-50 text-purple-600 dark:bg-purple-950/20 dark:text-purple-400'
-                            : 'bg-blue-50 text-blue-600 dark:bg-blue-950/20 dark:text-blue-400'
-                        }`}>
-                          {session.isMock ? 'Mock Exam' : 'Graded Quiz'}
-                        </span>
+          {/* Per-subject table: the exact numbers behind the charts */}
+          <Card className="p-5 mb-8 overflow-hidden">
+            <h3 className="font-display font-bold text-base text-slate-800 dark:text-slate-100 mb-4">By subject</h3>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm">
+                <thead>
+                  <tr className="text-left text-xs text-slate-500 dark:text-slate-400 border-b border-slate-100 dark:border-slate-800">
+                    <th className="font-medium py-2 pr-4">Subject</th>
+                    <th className="font-medium py-2 pr-4 text-right">Answered</th>
+                    <th className="font-medium py-2 pr-4 text-right">Correct</th>
+                    <th className="font-medium py-2 pr-4 text-right">Accuracy</th>
+                    <th className="font-medium py-2" />
+                  </tr>
+                </thead>
+                <tbody>
+                  {data.subjects.map((s) => (
+                    <tr key={s.code} className="border-b last:border-0 border-slate-100 dark:border-slate-800">
+                      <td className="py-2.5 pr-4 font-semibold text-slate-900 dark:text-slate-50">{s.code}</td>
+                      <td className="py-2.5 pr-4 text-right tabular-nums">{s.answered.toLocaleString('en-PH')}</td>
+                      <td className="py-2.5 pr-4 text-right tabular-nums">{s.correct.toLocaleString('en-PH')}</td>
+                      <td
+                        className={`py-2.5 pr-4 text-right tabular-nums font-semibold ${
+                          s.accuracy === null ? 'text-slate-400' : s.accuracy >= PASS ? 'text-green-600 dark:text-green-400' : 'text-red-600 dark:text-red-400'
+                        }`}
+                      >
+                        {s.accuracy === null ? '–' : `${s.accuracy}%`}
                       </td>
-                      <td className="p-3">
-                        <span className={`font-bold ${isPassed ? 'text-green-600' : 'text-red-500'}`}>
-                          {session.score} / {session.questions.length} ({Math.round((session.score / session.questions.length) * 100)}%)
-                        </span>
+                      <td className="py-2.5 text-right">
+                        <Link to={practiceLink(s.code)} className="text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline whitespace-nowrap">
+                          Practice
+                        </Link>
                       </td>
-                      <td className="p-3">{Math.round(session.timeSpent / 60)}m {session.timeSpent % 60}s</td>
                     </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </div>
-        </Card>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </Card>
+
+          {/* Quiz and mock exam history */}
+          {data.history.length > 0 && (
+            <Card className="p-5 overflow-hidden">
+              <h3 className="font-display font-bold text-base text-slate-800 dark:text-slate-100 mb-4 flex items-center gap-2">
+                <Calendar className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+                Recent quizzes and mock exams
+              </h3>
+              <div className="overflow-x-auto">
+                <table className="w-full text-left text-sm">
+                  <thead>
+                    <tr className="text-xs text-slate-500 dark:text-slate-400 border-b border-slate-100 dark:border-slate-800">
+                      <th className="font-medium py-2 pr-4">Date</th>
+                      <th className="font-medium py-2 pr-4">Subject</th>
+                      <th className="font-medium py-2 pr-4">Type</th>
+                      <th className="font-medium py-2 pr-4">Score</th>
+                      <th className="font-medium py-2">Time</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {data.history.map((s) => {
+                      const total = s.questions?.length || 0;
+                      const pct = total ? Math.round((s.score / total) * 100) : 0;
+                      return (
+                        <tr key={s.id} className="border-b last:border-0 border-slate-100 dark:border-slate-800">
+                          <td className="py-2.5 pr-4 whitespace-nowrap text-slate-600 dark:text-slate-300">
+                            {new Date(s.timestamp).toLocaleDateString('en-PH', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })}
+                          </td>
+                          <td className="py-2.5 pr-4 font-semibold text-slate-900 dark:text-slate-50">{s.subjectId}</td>
+                          <td className="py-2.5 pr-4 text-slate-600 dark:text-slate-300">{s.isMock ? 'Mock exam' : 'Quiz'}</td>
+                          <td className={`py-2.5 pr-4 font-semibold whitespace-nowrap ${pct >= PASS ? 'text-green-600 dark:text-green-400' : 'text-red-600 dark:text-red-400'}`}>
+                            {s.score} / {total} ({pct}%)
+                          </td>
+                          <td className="py-2.5 whitespace-nowrap text-slate-600 dark:text-slate-300">
+                            {Math.floor(s.timeSpent / 60)}m {s.timeSpent % 60}s
+                          </td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              </div>
+            </Card>
+          )}
+        </>
       )}
     </PageWrapper>
   );
