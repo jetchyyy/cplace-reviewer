@@ -1,31 +1,48 @@
-import { useLocalStorage } from '../hooks/useLocalStorage';
+import { createContext, useContext } from 'react';
 
 export interface Session {
+  userId: string;
   name: string;
   email: string;
 }
 
-const SESSION_KEY = 'cpa-session';
-/** Name + email of the last account created on this device, so login can greet by name. TODO(db): remove. */
-export const LAST_ACCOUNT_KEY = 'cpa-last-account';
-
 /**
- * Local-only sign-in until the database is connected.
- * TODO(db): replace with real authentication (verify credentials server-side,
- * store a token instead of the profile).
+ * loading: checking for a saved login · syncing: signed in, pulling progress onto the device
+ * ready: signed in and the device is up to date · signed-out
  */
-export function useSession() {
-  const [session, setSession] = useLocalStorage<Session | null>(SESSION_KEY, null);
-  return {
-    session,
-    signIn: (s: Session) => setSession(s),
-    signOut: () => setSession(null),
-  };
+export type AuthStatus = 'loading' | 'syncing' | 'ready' | 'signed-out';
+
+export interface AuthValue {
+  status: AuthStatus;
+  session: Session | null;
+  signOut: () => Promise<void>;
+  /** Re-checks the session with the server (after login, sign-up or an email link). */
+  refresh: () => Promise<void>;
+}
+
+export const AuthContext = createContext<AuthValue | null>(null);
+
+export function useSession(): AuthValue {
+  const v = useContext(AuthContext);
+  if (!v) throw new Error('useSession must be used inside <AuthProvider>');
+  return v;
 }
 
 /** "Juan Dela Cruz" -> "JD"; falls back to the email's first letter. */
-export function initialsOf(s: Session): string {
+export function initialsOf(s: Pick<Session, 'name' | 'email'>): string {
   const parts = s.name.trim().split(/\s+/).filter(Boolean);
   const letters = parts.length ? parts.slice(0, 2).map((p) => p[0]) : [s.email[0] ?? '?'];
   return letters.join('').toUpperCase();
+}
+
+/** Plain-language versions of Supabase's auth errors. */
+export function friendlyAuthError(message: string): string {
+  const m = message.toLowerCase();
+  if (m.includes('invalid login credentials')) return 'Wrong email or password.';
+  if (m.includes('email not confirmed')) return 'Confirm your email first. Check your inbox for the link.';
+  if (m.includes('already registered') || m.includes('already been registered')) return 'That email already has an account. Log in instead.';
+  if (m.includes('rate limit') || m.includes('too many')) return 'Too many tries. Wait a minute and try again.';
+  if (m.includes('password')) return message;
+  if (m.includes('fetch') || m.includes('network')) return 'No connection. Check your internet and try again.';
+  return 'Something went wrong. Please try again.';
 }

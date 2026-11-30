@@ -1,5 +1,6 @@
 import { defineConfig, loadEnv, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
+import { cloudflare } from '@cloudflare/vite-plugin'
 
 /** Public pages search engines should index (the rest of the app is behind login). */
 const PUBLIC_ROUTES = ['/welcome', '/login', '/signup']
@@ -9,6 +10,8 @@ function seoFiles(siteUrl: string): Plugin {
   return {
     name: 'ceepa-seo-files',
     apply: 'build',
+    // Only the browser bundle gets these files, not the Worker.
+    applyToEnvironment: (environment) => environment.name === 'client',
     generateBundle() {
       const today = new Date().toISOString().slice(0, 10)
       this.emitFile({
@@ -36,6 +39,7 @@ export default defineConfig(({ mode }) => {
     throw new Error(`VITE_SITE_URL must be the site origin, like https://ceepa.example.com (got "${siteUrl}")`)
   }
   return {
-    plugins: [react(), seoFiles(siteUrl)],
+    // cloudflare(): runs worker/index.ts (the /api) inside Vite in dev and builds it for deploy.
+    plugins: [react(), cloudflare(), seoFiles(siteUrl)],
   }
 })

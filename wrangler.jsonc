@@ -1,14 +1,24 @@
-// Cloudflare Workers (static assets) config.
-// Deploy: `npm run deploy`  ·  Local preview of the built site: `npm run cf:preview`
-// Cloudflare Pages does not use this file (Pages: build `npm run build`, output `dist`).
+// Cloudflare Worker: serves the built app and the /api in front of Supabase.
+// Deploy: `npm run deploy`. Local: `npm run dev` runs this Worker inside Vite.
+// Secrets (never in the app bundle): SUPABASE_URL, SUPABASE_KEY.
+//   Local: put them in .dev.vars. Production: `npx wrangler secret put SUPABASE_KEY` (and _URL),
+//   or Workers > ceepa > Settings > Variables and Secrets.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "ceepa",
+  "main": "worker/index.ts",
   "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
   "assets": {
-    "directory": "./dist",
+    "binding": "ASSETS",
     // Unknown paths (e.g. /play/run on refresh) serve index.html so React Router handles them.
-    "not_found_handling": "single-page-application"
+    "not_found_handling": "single-page-application",
+    // Only /api reaches the Worker code; everything else is served straight from the assets.
+    "run_worker_first": ["/api/*"]
   },
+  // 10 auth attempts per minute per visitor per endpoint.
+  "ratelimits": [
+    { "name": "AUTH_LIMITER", "namespace_id": "1001", "simple": { "limit": 10, "period": 60 } }
+  ],
   "observability": { "enabled": true }
 }

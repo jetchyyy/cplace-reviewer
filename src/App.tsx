@@ -21,7 +21,12 @@ import NotFound from './pages/NotFound';
 import Landing from './pages/Landing';
 import Login from './pages/Login';
 import Signup from './pages/Signup';
+import ForgotPassword from './pages/ForgotPassword';
+import ResetPassword from './pages/ResetPassword';
+import AuthConfirm from './pages/AuthConfirm';
 import { useSession } from './lib/auth';
+import { AuthProvider } from './components/auth/AuthProvider';
+import { BrandMark } from './components/common/BrandMark';
 import Play from './pages/Play';
 import QuickRun from './pages/play/QuickRun';
 import SwipeCards from './pages/play/SwipeCards';
@@ -31,21 +36,35 @@ import Crossword from './pages/play/Crossword';
 import SnakesLadders from './pages/play/SnakesLadders';
 
 export const App: React.FC = () => (
-  <Router>
-    <Routes>
-      <Route path="/welcome" element={<Landing />} />
-      <Route path="/login" element={<Login />} />
-      <Route path="/signup" element={<Signup />} />
-      <Route path="/*" element={<RequireSession><AppShell /></RequireSession>} />
-    </Routes>
-  </Router>
+  <AuthProvider>
+    <Router>
+      <Routes>
+        <Route path="/welcome" element={<Landing />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/signup" element={<Signup />} />
+        <Route path="/forgot-password" element={<ForgotPassword />} />
+        <Route path="/reset-password" element={<ResetPassword />} />
+        <Route path="/auth/confirm" element={<AuthConfirm />} />
+        <Route path="/*" element={<RequireSession><AppShell /></RequireSession>} />
+      </Routes>
+    </Router>
+  </AuthProvider>
 );
 
-/** Signed-out visitors see the landing page first. */
+/** Signed-out visitors see the landing page first; signed-in ones wait until their progress is on the device. */
 const RequireSession: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const { session } = useSession();
-  return session ? <>{children}</> : <Navigate to="/welcome" replace />;
+  const { status } = useSession();
+  if (status === 'signed-out') return <Navigate to="/welcome" replace />;
+  if (status !== 'ready') return <Splash />;
+  return <>{children}</>;
 };
+
+const Splash: React.FC = () => (
+  <div className="min-h-dvh flex flex-col items-center justify-center gap-5 bg-slate-50 dark:bg-slate-950" role="status" aria-label="Loading your progress">
+    <BrandMark height={40} />
+    <div className="w-8 h-8 rounded-full border-[3px] border-slate-200 dark:border-slate-800 border-t-blue-500 animate-spin" />
+  </div>
+);
 
 const AppShell: React.FC = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -58,9 +77,6 @@ const AppShell: React.FC = () => {
       if (storedStats) {
         const stats = JSON.parse(storedStats);
         setStreak(stats.streak || 0);
-      } else {
-        // Default seed to make design look full
-        setStreak(5);
       }
     } catch (e) {
       console.error(e);

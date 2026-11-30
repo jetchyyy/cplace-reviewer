@@ -26,8 +26,11 @@ import { EMAIL_RE, inputClass } from '../components/auth/styles';
 import { Button } from '../components/common/Button';
 import { Ody } from '../components/common/Ody';
 import { Laurel } from '../components/common/Greek';
-import { useSession, LAST_ACCOUNT_KEY } from '../lib/auth';
-import { nextSittings, useProfile, type Profile, type ReviewerStatus } from '../lib/profile';
+import { friendlyAuthError, useSession } from '../lib/auth';
+import { api } from '../lib/api';
+import { PENDING_PROFILE_KEY, toApiProfile } from '../lib/sync';
+import { GoogleButton, OrDivider } from '../components/auth/GoogleButton';
+import { nextSittings, type Profile, type ReviewerStatus } from '../lib/profile';
 import { SITE_SUBJECTS } from '../data/siteStats';
 import { cn } from '../lib/utils';
 import type { SubjectCode } from '../types';
@@ -67,8 +70,12 @@ interface Answers {
 
 export const Signup: React.FC = () => {
   const navigate = useNavigate();
-  const { session, signIn } = useSession();
-  const { setProfile } = useProfile();
+  const { status, refresh } = useSession();
+  const [busy, setBusy] = useState(false);
+  /** True once sign-up succeeds, so the "signed in" redirect doesn't skip the done screen. */
+  const [created, setCreated] = useState(false);
+  /** Email confirmation is on in Supabase: the account exists but needs the email link. */
+  const [needsConfirm, setNeedsConfirm] = useState(false);
 
   const [answers, setAnswers] = useState<Answers>({ focusSubjects: [] });
   const [stepIndex, setStepIndex] = useState(0);
@@ -94,7 +101,7 @@ export const Signup: React.FC = () => {
     { value: 'unsure', label: 'Not sure yet', icon: HelpCircle },
   ];
 
-  if (session && step !== 'done') return <Navigate to="/" replace />;
+  if ((status === 'ready' || status === 'syncing') && !created && !busy) return <Navigate to="/" replace />;
 
   const go = (delta: number) => {
     setDir(delta);
@@ -114,36 +121,49 @@ export const Signup: React.FC = () => {
       focusSubjects: a.focusSubjects.includes(code) ? a.focusSubjects.filter((c) => c !== code) : [...a.focusSubjects, code],
     }));
 
-  const createAccount = (e: React.FormEvent) => {
+  const buildProfile = (): Profile => ({
+    status: answers.status ?? 'first-taker',
+    yearLevel: answers.status === 'student' ? answers.yearLevel : undefined,
+    targetExam: answers.status === 'student' ? undefined : answers.targetExam,
+    focusSubjects: answers.focusSubjects,
+    dailyQuestions: answers.dailyQuestions ?? 30,
+  });
+
+  const createAccount = async (e: React.FormEvent) => {
     e.preventDefault();
     const addr = email.trim();
     if (!name.trim()) return setError('What should we call you?');
     if (!EMAIL_RE.test(addr)) return setError('Enter a valid email address.');
-    if (password.length < 6) return setError('Password must be at least 6 characters.');
+    if (password.length < 8) return setError('Use at least 8 characters for your password.');
 
-    const profile: Profile = {
-      status: answers.status ?? 'first-taker',
-      yearLevel: answers.status === 'student' ? answers.yearLevel : undefined,
-      targetExam: answers.status === 'student' ? undefined : answers.targetExam,
-      focusSubjects: answers.focusSubjects,
-      dailyQuestions: answers.dailyQuestions ?? 30,
-    };
-    // TODO(db): create the account and save the profile server-side.
-    setProfile(profile);
+    setBusy(true);
     try {
-      localStorage.setItem(LAST_ACCOUNT_KEY, JSON.stringify({ name: name.trim(), email: addr }));
-    } catch {
-      /* storage unavailable */
+      const { session } = await api<{ session: boolean }>('/api/auth/signup', {
+        body: { email: addr, password, profile: toApiProfile(buildProfile(), name.trim()) },
+      });
+      setCreated(true);
+      setNeedsConfirm(!session);
+      if (session) await refresh();
+      go(1);
+    } catch (err) {
+      setError(friendlyAuthError((err as Error).message));
+    } finally {
+      setBusy(false);
     }
-    go(1);
+  };
+
+  /** Google sign-in leaves the page, so keep the answers until it comes back. */
+  const keepAnswersForGoogle = () => {
+    try {
+      localStorage.setItem(PENDING_PROFILE_KEY, JSON.stringify({ ...buildProfile(), savedAt: Date.now() }));
+    } catch {
+      /* storage blocked: the account is still created, just without the answers */
+    }
   };
 
   const sittingLabel = (v?: string) => sittings.find((x) => x.value === v)?.label;
 
-  const finish = () => {
-    signIn({ name: name.trim(), email: email.trim() });
-    navigate('/', { replace: true });
-  };
+  const finish = () => navigate(needsConfirm ? '/login' : '/', { replace: true });
 
   return (
     <AuthShell panelTitle="Your odyssey to CPA starts with a few taps." backTo={null}>
@@ -249,6 +269,8 @@ export const Signup: React.FC = () => {
 
             {step === 'account' && (
               <Question title="Last step: save your progress">
+                <GoogleButton beforeRedirect={keepAnswersForGoogle} />
+                <OrDivider />
                 <form onSubmit={createAccount} noValidate className="space-y-4">
                   <label className="block">
                     <span className="block text-sm font-medium text-slate-700 dark:text-slate-200 mb-1.5">First name</span>
@@ -282,7 +304,7 @@ export const Signup: React.FC = () => {
                         value={password}
                         onChange={(e) => { setPassword(e.target.value); setError(null); }}
                         autoComplete="new-password"
-                        placeholder="At least 6 characters"
+                        placeholder="At least 8 characters"
                       />
                       <button
                         type="button"
@@ -295,8 +317,8 @@ export const Signup: React.FC = () => {
                     </div>
                   </label>
                   {error && <p role="alert" className="text-sm text-red-600 dark:text-red-400">{error}</p>}
-                  <Button type="submit" variant="accent" size="lg" fullWidth>
-                    Create account
+                  <Button type="submit" variant="accent" size="lg" fullWidth disabled={busy}>
+                    {busy ? 'Creating account…' : 'Create account'}
                   </Button>
                 </form>
               </Question>
@@ -313,7 +335,7 @@ export const Signup: React.FC = () => {
                   transition={{ duration: 0.6, delay: 0.5, ease: EXPO }}
                   className="font-display font-bold text-3xl text-slate-900 dark:text-slate-50 tracking-tight mt-6"
                 >
-                  You&rsquo;re in, {name.trim()}!
+                  {needsConfirm ? <>Check your email, {name.trim()}</> : <>You&rsquo;re in, {name.trim()}!</>}
                 </motion.h1>
                 <motion.p
                   initial={{ opacity: 0, y: 12 }}
@@ -321,8 +343,14 @@ export const Signup: React.FC = () => {
                   transition={{ duration: 0.6, delay: 0.65, ease: EXPO }}
                   className="text-slate-500 dark:text-slate-400 mt-2"
                 >
-                  Daily goal: {answers.dailyQuestions ?? 30} questions
-                  {answers.focusSubjects.length > 0 && <> · Focus: {answers.focusSubjects.join(', ')}</>}
+                  {needsConfirm ? (
+                    <>Tap the link we sent to <span className="font-semibold text-slate-700 dark:text-slate-200">{email.trim()}</span> to start reviewing.</>
+                  ) : (
+                    <>
+                      Daily goal: {answers.dailyQuestions ?? 30} questions
+                      {answers.focusSubjects.length > 0 && <> · Focus: {answers.focusSubjects.join(', ')}</>}
+                    </>
+                  )}
                 </motion.p>
                 <motion.div
                   initial={{ opacity: 0, y: 12 }}
@@ -331,7 +359,7 @@ export const Signup: React.FC = () => {
                   className="w-full mt-8"
                 >
                   <Button variant="accent" size="lg" fullWidth onClick={finish}>
-                    Start reviewing
+                    {needsConfirm ? 'Go to log in' : 'Start reviewing'}
                     <ArrowRight className="w-4 h-4 ml-2" />
                   </Button>
                 </motion.div>

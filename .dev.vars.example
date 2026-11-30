@@ -1,0 +1,4 @@
+# Copy to .dev.vars (git-ignored) for `npm run dev`.
+# Supabase > Project Settings > API. These stay on the Worker; the browser never sees them.
+SUPABASE_URL=https://<project-ref>.supabase.co
+SUPABASE_KEY=<publishable key (sb_publishable_...) or legacy anon key>

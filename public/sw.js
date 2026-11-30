@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ceepa-v4';
+const CACHE_NAME = 'ceepa-v5';
 // Only files that exist in the production build. Hashed JS/CSS in /assets is
 // cached on first use by the fetch handler below.
 const ASSETS = [
@@ -35,6 +35,9 @@ self.addEventListener('activate', (e) => {
 
 // Fetch Event
 self.addEventListener('fetch', (e) => {
+  // The account API is always live: never cache it (it carries the login session).
+  if (new URL(e.request.url).pathname.startsWith('/api/')) return;
+
   // Pages: network first, so a new deploy shows up on the next open instead of
   // serving a stale index.html that points at old asset files. Cache is the
   // offline fallback.
