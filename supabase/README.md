@@ -1,8 +1,10 @@
 # Supabase setup
 
 ## 1. Create the tables
-Supabase dashboard → **SQL Editor** → paste and run
-`migrations/20261130000000_init.sql` (or `supabase db push` with the CLI).
+Supabase dashboard → **SQL Editor** → paste and run each file in `migrations/`
+in order (or `supabase db push` with the CLI):
+1. `20261130000000_init.sql`: tables, row-level security, profile trigger
+2. `20261130000001_grants.sql`: table permissions for signed-in users
 
 It creates `profiles` and `user_state`, turns on row-level security (each user can
 only read and write their own rows), and a trigger that creates the profile from
@@ -21,9 +23,9 @@ Use the publishable key (`sb_publishable_…`) or legacy anon key. Never the
 `service_role` / secret key.
 
 ## 3. Authentication → URL Configuration
-- **Site URL:** your live address, e.g. `https://ceepa.example.com`
+- **Site URL:** `https://ceepa.odysseyph.com`
 - **Redirect URLs:** add
-  - `https://ceepa.example.com/**`
+  - `https://ceepa.odysseyph.com/**`
   - `http://localhost:5173/**` (local development)
 
   These cover the Google sign-in return address, `/api/auth/callback`.

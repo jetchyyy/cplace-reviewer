@@ -9,6 +9,10 @@
   "main": "worker/index.ts",
   "compatibility_date": "2026-11-01",
   "compatibility_flags": ["nodejs_compat"],
+  // Served at ceepa.odysseyph.com (Cloudflare creates the DNS record and certificate on deploy).
+  "routes": [{ "pattern": "ceepa.odysseyph.com", "custom_domain": true }],
+  // Turn off the *.workers.dev address so there is one canonical site (and one login cookie).
+  "workers_dev": false,
   "assets": {
     "binding": "ASSETS",
     // Unknown paths (e.g. /play/run on refresh) serve index.html so React Router handles them.
