@@ -14,7 +14,7 @@ const isGoogleEnabled = () =>
  * The Worker starts the sign-in and handles the callback, so it is a plain page
  * navigation. `beforeRedirect` runs first (e.g. to keep onboarding answers).
  */
-export const GoogleSignIn: React.FC<{ beforeRedirect?: () => void; disabled?: boolean }> = ({ beforeRedirect, disabled }) => {
+export const GoogleSignIn: React.FC<{ beforeRedirect?: () => void; disabled?: boolean; below?: boolean }> = ({ beforeRedirect, disabled, below }) => {
   const [enabled, setEnabled] = useState(false);
   const [busy, setBusy] = useState(false);
 
@@ -34,8 +34,18 @@ export const GoogleSignIn: React.FC<{ beforeRedirect?: () => void; disabled?: bo
     window.location.assign('/api/auth/google');
   };
 
+  // "or" divider: after the button when Google comes first, before it when it sits below the email form.
+  const divider = (
+    <div className="flex items-center gap-3 my-6 text-xs font-medium text-slate-400">
+      <span className="h-px flex-1 bg-slate-200 dark:bg-slate-800" />
+      {below ? 'or' : 'or use email'}
+      <span className="h-px flex-1 bg-slate-200 dark:bg-slate-800" />
+    </div>
+  );
+
   return (
     <>
+      {below && divider}
       <button
         type="button"
         onClick={go}
@@ -50,11 +60,7 @@ export const GoogleSignIn: React.FC<{ beforeRedirect?: () => void; disabled?: bo
         </svg>
         {busy ? 'Opening Google…' : 'Continue with Google'}
       </button>
-      <div className="flex items-center gap-3 my-6 text-xs font-medium text-slate-400">
-        <span className="h-px flex-1 bg-slate-200 dark:bg-slate-800" />
-        or use email
-        <span className="h-px flex-1 bg-slate-200 dark:bg-slate-800" />
-      </div>
+      {!below && divider}
     </>
   );
 };

@@ -53,7 +53,6 @@ export const Login: React.FC = () => {
           <h1 className="font-display font-bold text-3xl text-slate-900 dark:text-slate-50 tracking-tight">Log in</h1>
           <p className="text-sm text-slate-500 dark:text-slate-400 mt-2 mb-8">Welcome back, future CPA.</p>
 
-          <GoogleSignIn />
 
           <form onSubmit={onSubmit} noValidate className="space-y-4">
             <label className="block">
@@ -102,6 +101,8 @@ export const Login: React.FC = () => {
               {busy ? 'Logging in…' : 'Log in'}
             </Button>
           </form>
+
+          <GoogleSignIn below />
 
           <p className="mt-8 text-center text-sm text-slate-500 dark:text-slate-400">
             New here?{' '}
