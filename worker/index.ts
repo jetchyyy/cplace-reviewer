@@ -277,6 +277,13 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
       return json({ name: typeof data === 'string' ? data : null }, 200, 'private, max-age=300');
     }
 
+    case 'GET /api/plans/public': {
+      // Plan cards for the landing page (no payment details). Empty until the secret key is set.
+      if (!env.SUPABASE_SECRET_KEY) return json({ plans: [] }, 200, 'public, max-age=300');
+      const { data } = await serviceClient(env).from('plans').select('*').eq('active', true).order('sort');
+      return json({ plans: (data ?? []).map(toPlan) }, 200, 'public, max-age=300');
+    }
+
     case 'GET /api/plans': {
       const user = await requireUser(sb);
       const [plans, methods, payments, profile] = await Promise.all([
@@ -325,9 +332,12 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
     }
 
     case 'POST /api/partners': {
-      const user = await requireUser(sb);
+      // Schools and councils may not have an account: visitors send through the secret key (rate-limited above).
+      const { data: who } = await sb.auth.getUser();
       const row = cleanInquiry(await body<PartnerInquiryBody>(request));
-      const { error } = await sb.from('partner_inquiries').insert({ ...row, user_id: user.id });
+      const { error } = who.user
+        ? await sb.from('partner_inquiries').insert({ ...row, user_id: who.user.id })
+        : await serviceClient(env).from('partner_inquiries').insert({ ...row, user_id: null });
       if (error) throw new HttpError(400, 'Could not send your inquiry.');
       return json({ ok: true });
     }

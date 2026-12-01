@@ -17,6 +17,10 @@ in order (or `supabase db push` with the CLI):
    **Plans & payments setup** → add at least one payment method (GCash, Maya or
    bank: account name and number; the QR code is optional). Approve payments under
    **Payments** after checking each reference number in your GCash/Maya/bank app.
+6. `20261202000000_promo_codes.sql`: promo codes (percentage or fixed peso
+   discounts). Payments now go through the `submit_payment` function.
+7. `20261202000001_keep_payment_records.sql`: payment records stay (unlinked)
+   when an account is deleted, for tax and accounting records.
 
 Then make yourself the first admin (use your CEEPA account's email):
 
