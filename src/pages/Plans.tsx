@@ -205,6 +205,7 @@ const Plans: React.FC = () => {
                         <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5 flex flex-wrap items-center gap-x-2 gap-y-0.5">
                           <span className="tabular-nums">Ref: {p.referenceNo}</span>
                           {p.methodLabel && <span>&middot; {p.methodLabel}</span>}
+                          {p.promoCode && <span>&middot; Promo {p.promoCode} (−{formatPhp(p.discountPhp)})</span>}
                           <span>&middot; {dateFmt.format(new Date(p.createdAt))}</span>
                         </p>
                       </div>

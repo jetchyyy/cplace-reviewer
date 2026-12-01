@@ -1,14 +1,14 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Check, Copy, CreditCard, Info, X } from 'lucide-react';
+import { Check, Copy, CreditCard, Info, Tag, X } from 'lucide-react';
 import { Button } from '../common/Button';
 import { inputClass } from '../auth/styles';
 import { api } from '../../lib/api';
 import { useSession } from '../../lib/auth';
 import { formatPhp } from '../../lib/plan';
 import { cn } from '../../lib/utils';
-import type { PaymentMethod, Plan, SubmitPaymentBody } from '../../shared/billing';
+import { PROMO_CODE_RE, type PaymentMethod, type Plan, type PromoQuote, type SubmitPaymentBody } from '../../shared/billing';
 
 interface CheckoutModalProps {
   plan: Plan | null;
@@ -28,6 +28,12 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, onC
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [doneDays, setDoneDays] = useState<number | null>(null);
+  // Promo code: typed text, and the server's price once applied.
+  const [promoOpen, setPromoOpen] = useState(false);
+  const [promoInput, setPromoInput] = useState('');
+  const [promo, setPromo] = useState<PromoQuote | null>(null);
+  const [promoError, setPromoError] = useState<string | null>(null);
+  const [promoBusy, setPromoBusy] = useState(false);
 
   const dialogRef = useRef<HTMLDivElement>(null);
   const previousFocusRef = useRef<HTMLElement | null>(null);
@@ -47,6 +53,10 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, onC
     setCopied(false);
     setError(null);
     setDoneDays(null);
+    setPromoOpen(false);
+    setPromoInput('');
+    setPromo(null);
+    setPromoError(null);
     const frame = window.requestAnimationFrame(() => dialogRef.current?.focus());
     return () => {
       window.cancelAnimationFrame(frame);
@@ -65,6 +75,31 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, onC
   }, [plan, onClose]);
 
   const selectedMethod = methods.find((m) => m.id === methodId) ?? methods[0] ?? null;
+  const total = promo?.finalPhp ?? plan?.pricePhp ?? null;
+  /** A 100%-off code: nothing to pay, so no payment details are needed. */
+  const free = promo !== null && total === 0;
+
+  const applyPromo = async () => {
+    if (!plan) return;
+    const code = promoInput.trim().toUpperCase();
+    if (!PROMO_CODE_RE.test(code)) return setPromoError('Enter the promo code exactly as given.');
+    setPromoBusy(true);
+    setPromoError(null);
+    try {
+      const q = await api<PromoQuote>('/api/promo/quote', { body: { planId: plan.id, code } });
+      if (q.ok) setPromo(q);
+      else setPromoError(q.error ?? 'That promo code isn’t valid.');
+    } catch (err) {
+      setPromoError((err as Error).message);
+    } finally {
+      setPromoBusy(false);
+    }
+  };
+  const removePromo = () => {
+    setPromo(null);
+    setPromoInput('');
+    setPromoError(null);
+  };
 
   const copyAccountNumber = async () => {
     if (!selectedMethod) return;
@@ -79,15 +114,15 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, onC
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!plan || !selectedMethod) return;
+    if (!plan || (!selectedMethod && !free)) return;
 
     const ref = referenceNo.trim();
     const payer = payerName.trim();
-    if (ref.length < 4 || ref.length > 60) {
+    if (!free && (ref.length < 4 || ref.length > 60)) {
       setError('Enter the reference number from your receipt (4 to 60 characters).');
       return;
     }
-    if (!payer || payer.length > 80) {
+    if (!free && (!payer || payer.length > 80)) {
       setError('Enter the name on the account you paid from.');
       return;
     }
@@ -97,10 +132,11 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, onC
     try {
       const payload: SubmitPaymentBody = {
         planId: plan.id,
-        methodId: selectedMethod.id,
-        referenceNo: ref,
-        payerName: payer,
+        methodId: selectedMethod?.id ?? 0,
+        referenceNo: free ? '' : ref,
+        payerName: free ? '' : payer,
         note: note.trim() || undefined,
+        promoCode: promo?.code,
       };
       await api('/api/payments', { body: payload });
       setDoneDays(plan.durationDays ?? 0);
@@ -194,19 +230,77 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, onC
                       </p>
                     </div>
                     <div className="text-right shrink-0">
-                      {plan.comparePhp !== null && (
+                      {(promo ? plan.pricePhp : plan.comparePhp) !== null && (
                         <p className="text-xs text-slate-400 dark:text-slate-500 line-through tabular-nums">
-                          {formatPhp(plan.comparePhp)}
+                          {formatPhp((promo ? plan.pricePhp : plan.comparePhp) ?? 0)}
                         </p>
                       )}
                       <p className="font-display font-extrabold text-2xl text-slate-900 dark:text-slate-50 tabular-nums">
-                        {plan.pricePhp !== null ? formatPhp(plan.pricePhp) : '—'}
+                        {total !== null ? formatPhp(total) : '—'}
                       </p>
                     </div>
                   </div>
 
+                  {/* Promo code */}
+                  {promo ? (
+                    <div className="rounded-2xl border border-green-200 dark:border-green-900/60 bg-green-50 dark:bg-green-950/30 p-4 flex items-center justify-between gap-3">
+                      <div className="min-w-0 text-sm">
+                        <p className="font-semibold text-green-800 dark:text-green-300 flex items-center gap-1.5">
+                          <Tag className="w-4 h-4" /> {promo.code} applied
+                        </p>
+                        <p className="text-green-700 dark:text-green-400 mt-0.5 tabular-nums">
+                          {promo.kind === 'percent' ? `${promo.value}% off` : `${formatPhp(promo.value ?? 0)} off`}: you save {formatPhp(promo.discountPhp ?? 0)}
+                        </p>
+                      </div>
+                      <button type="button" onClick={removePromo} className="text-xs font-semibold text-slate-600 dark:text-slate-300 hover:underline shrink-0">
+                        Remove
+                      </button>
+                    </div>
+                  ) : promoOpen ? (
+                    <div>
+                      <div className="flex gap-2">
+                        <input
+                          className={cn(inputClass, 'uppercase tracking-wider')}
+                          value={promoInput}
+                          onChange={(e) => {
+                            setPromoInput(e.target.value.toUpperCase().replace(/[^A-Z0-9-]/g, '').slice(0, 30));
+                            setPromoError(null);
+                          }}
+                          onKeyDown={(e) => {
+                            if (e.key === 'Enter') {
+                              e.preventDefault();
+                              void applyPromo();
+                            }
+                          }}
+                          placeholder="PROMO CODE"
+                          aria-label="Promo code"
+                          autoComplete="off"
+                          autoCapitalize="characters"
+                        />
+                        <Button type="button" variant="secondary" onClick={applyPromo} disabled={promoBusy || !promoInput} className="shrink-0">
+                          {promoBusy ? 'Checking…' : 'Apply'}
+                        </Button>
+                      </div>
+                      {promoError && <p role="alert" className="text-sm text-red-600 dark:text-red-400 mt-1.5">{promoError}</p>}
+                    </div>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={() => setPromoOpen(true)}
+                      className="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 dark:text-blue-400 hover:underline"
+                    >
+                      <Tag className="w-4 h-4" /> Have a promo code?
+                    </button>
+                  )}
+
+                  {free ? (
+                    <div className="rounded-2xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 p-4 text-sm text-slate-700 dark:text-slate-200">
+                      This code covers the full price, so there&rsquo;s nothing to pay. Submit to claim {plan.durationDays ?? ''} days of Pro; we&rsquo;ll confirm it within 24 hours.
+                    </div>
+                  ) : null}
+
                   {/* Step 2: Payment method */}
-                  {methods.length === 0 ? (
+                  {free ? null : methods.length === 0 ? (
                     <div className="rounded-2xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 p-5 flex items-start gap-3">
                       <Info className="w-5 h-5 text-blue-600 dark:text-blue-400 shrink-0 mt-0.5" />
                       <p className="text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
@@ -225,7 +319,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, onC
                     <div className="space-y-3">
                       <div className="flex items-baseline justify-between gap-2">
                         <p className="text-sm font-semibold text-slate-800 dark:text-slate-100">
-                          1. Send {plan.pricePhp !== null ? formatPhp(plan.pricePhp) : 'payment'}
+                          1. Send {total !== null ? formatPhp(total) : 'payment'}
                         </p>
                         {methods.length > 1 && (
                           <span className="text-xs text-slate-500 dark:text-slate-400">Choose a method</span>
@@ -320,6 +414,8 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, onC
 
                   {/* Step 3: Payment confirmation form */}
                   <form onSubmit={submit} className="space-y-4">
+                    {!free && (
+                    <>
                     <p className="text-sm font-semibold text-slate-800 dark:text-slate-100">
                       2. Submit your receipt details
                     </p>
@@ -360,6 +456,8 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, onC
                         required
                       />
                     </label>
+                    </>
+                    )}
 
                     <label className="block">
                       <span className="block text-sm font-medium text-slate-700 dark:text-slate-200 mb-1.5">
@@ -371,7 +469,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, onC
                         maxLength={300}
                         rows={2}
                         placeholder="Anything helpful, e.g. sent from a parent's GCash"
-                        disabled={methods.length === 0 || busy}
+                        disabled={(methods.length === 0 && !free) || busy}
                         className={cn(inputClass, 'h-auto py-3 resize-y')}
                       />
                     </label>
@@ -387,9 +485,9 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, onC
                       variant="accent"
                       size="lg"
                       fullWidth
-                      disabled={methods.length === 0 || busy}
+                      disabled={(methods.length === 0 && !free) || busy}
                     >
-                      {busy ? 'Submitting…' : 'Submit payment'}
+                      {busy ? 'Submitting…' : free ? 'Claim free Pro' : 'Submit payment'}
                     </Button>
                   </form>
                 </div>
