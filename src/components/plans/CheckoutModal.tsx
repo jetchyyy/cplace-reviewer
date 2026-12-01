@@ -1,0 +1,405 @@
+import React, { useEffect, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
+import { AnimatePresence, motion } from 'framer-motion';
+import { Check, Copy, CreditCard, Info, X } from 'lucide-react';
+import { Button } from '../common/Button';
+import { inputClass } from '../auth/styles';
+import { api } from '../../lib/api';
+import { useSession } from '../../lib/auth';
+import { formatPhp } from '../../lib/plan';
+import { cn } from '../../lib/utils';
+import type { PaymentMethod, Plan, SubmitPaymentBody } from '../../shared/billing';
+
+interface CheckoutModalProps {
+  plan: Plan | null;
+  methods: PaymentMethod[];
+  onClose: () => void;
+  onSubmitted: () => void;
+}
+
+/** Manual payment checkout dialog (full-screen sheet on phone, modal on desktop). */
+export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, onClose, onSubmitted }) => {
+  const { session } = useSession();
+  const [methodId, setMethodId] = useState<number | null>(methods[0]?.id ?? null);
+  const [referenceNo, setReferenceNo] = useState('');
+  const [payerName, setPayerName] = useState(session?.name ?? '');
+  const [note, setNote] = useState('');
+  const [copied, setCopied] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [doneDays, setDoneDays] = useState<number | null>(null);
+
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const previousFocusRef = useRef<HTMLElement | null>(null);
+  const defaultPayerRef = useRef(session?.name ?? '');
+  defaultPayerRef.current = session?.name ?? '';
+
+  const planId = plan?.id ?? null;
+
+  // Reset form and manage focus only when opening or switching plans (not when parent refreshes data).
+  useEffect(() => {
+    if (!planId) return;
+    previousFocusRef.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    setMethodId(null);
+    setReferenceNo('');
+    setPayerName(defaultPayerRef.current);
+    setNote('');
+    setCopied(false);
+    setError(null);
+    setDoneDays(null);
+    const frame = window.requestAnimationFrame(() => dialogRef.current?.focus());
+    return () => {
+      window.cancelAnimationFrame(frame);
+      previousFocusRef.current?.focus();
+    };
+  }, [planId]);
+
+  // Close on Escape.
+  useEffect(() => {
+    if (!plan) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [plan, onClose]);
+
+  const selectedMethod = methods.find((m) => m.id === methodId) ?? methods[0] ?? null;
+
+  const copyAccountNumber = async () => {
+    if (!selectedMethod) return;
+    try {
+      await navigator.clipboard.writeText(selectedMethod.accountNumber);
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 1800);
+    } catch {
+      /* clipboard blocked: account number stays visible to copy by hand */
+    }
+  };
+
+  const submit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!plan || !selectedMethod) return;
+
+    const ref = referenceNo.trim();
+    const payer = payerName.trim();
+    if (ref.length < 4 || ref.length > 60) {
+      setError('Enter the reference number from your receipt (4 to 60 characters).');
+      return;
+    }
+    if (!payer || payer.length > 80) {
+      setError('Enter the name on the account you paid from.');
+      return;
+    }
+
+    setBusy(true);
+    setError(null);
+    try {
+      const payload: SubmitPaymentBody = {
+        planId: plan.id,
+        methodId: selectedMethod.id,
+        referenceNo: ref,
+        payerName: payer,
+        note: note.trim() || undefined,
+      };
+      await api('/api/payments', { body: payload });
+      setDoneDays(plan.durationDays ?? 0);
+      onSubmitted();
+    } catch (err) {
+      setError((err as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  return (
+    <AnimatePresence>
+      {plan && (
+        <div className="fixed inset-0 z-[60] flex items-stretch sm:items-center justify-center sm:p-4">
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            className="absolute inset-0 bg-slate-950/60 backdrop-blur-[2px]"
+            onClick={onClose}
+          />
+          <motion.div
+            ref={dialogRef}
+            tabIndex={-1}
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="checkout-title"
+            initial={{ y: 24, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            exit={{ y: 24, opacity: 0 }}
+            transition={{ duration: 0.2 }}
+            className="relative flex flex-col w-full h-full sm:h-auto sm:max-h-[90dvh] sm:max-w-lg bg-white dark:bg-slate-900 sm:rounded-3xl sm:border sm:border-slate-200 dark:sm:border-slate-800 shadow-xl overflow-hidden outline-none"
+          >
+            {/* Header */}
+            <div className="flex items-center justify-between gap-3 px-5 py-4 pt-[calc(env(safe-area-inset-top)+1rem)] sm:pt-4 border-b border-slate-100 dark:border-slate-800 shrink-0">
+              <div className="flex items-center gap-2.5 min-w-0">
+                <span className="w-9 h-9 rounded-xl bg-blue-50 dark:bg-blue-950/40 flex items-center justify-center shrink-0">
+                  <CreditCard className="w-4.5 h-4.5 text-blue-600 dark:text-blue-400" />
+                </span>
+                <h2 id="checkout-title" className="font-display font-bold text-lg text-slate-900 dark:text-slate-50 truncate">
+                  {doneDays !== null ? 'Payment submitted' : `Get ${plan.name}`}
+                </h2>
+              </div>
+              <button
+                type="button"
+                onClick={onClose}
+                aria-label="Close checkout"
+                className="p-2 -mr-1 rounded-xl text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+              >
+                <X className="w-5 h-5" />
+              </button>
+            </div>
+
+            {/* Scrollable body */}
+            <div className="flex-1 overflow-y-auto overscroll-contain px-5 py-5 pb-[calc(env(safe-area-inset-bottom)+1.5rem)] sm:pb-6">
+              {doneDays !== null ? (
+                <div className="py-6 text-center space-y-4">
+                  <span className="w-12 h-12 rounded-full bg-green-500 inline-flex items-center justify-center">
+                    <Check className="w-6 h-6 text-white" strokeWidth={3} />
+                  </span>
+                  <div className="space-y-1.5">
+                    <h3 className="font-display font-bold text-xl text-slate-900 dark:text-slate-50">
+                      We got your payment details
+                    </h3>
+                    <p className="text-sm text-slate-600 dark:text-slate-300 max-w-sm mx-auto leading-relaxed">
+                      We&rsquo;ll verify your payment within 24 hours and add{' '}
+                      {doneDays > 0 ? `${doneDays} ${doneDays === 1 ? 'day' : 'days'} of Pro` : 'your Pro days'}.
+                      You&rsquo;ll see it on this page.
+                    </p>
+                  </div>
+                  <div className="pt-2">
+                    <Button variant="accent" size="lg" fullWidth onClick={onClose}>
+                      Done
+                    </Button>
+                  </div>
+                </div>
+              ) : (
+                <div className="space-y-6">
+                  {/* Step 1: Plan summary */}
+                  <div className="rounded-2xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/80 dark:border-slate-800 p-4 flex items-center justify-between gap-4">
+                    <div className="min-w-0">
+                      <p className="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
+                        Selected plan
+                      </p>
+                      <p className="font-display font-bold text-base text-slate-900 dark:text-slate-50 truncate mt-0.5">
+                        {plan.name}
+                      </p>
+                      <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+                        {plan.durationDays ? `Adds ${plan.durationDays} days of Pro` : plan.periodLabel ?? 'One-time payment'}
+                      </p>
+                    </div>
+                    <div className="text-right shrink-0">
+                      {plan.comparePhp !== null && (
+                        <p className="text-xs text-slate-400 dark:text-slate-500 line-through tabular-nums">
+                          {formatPhp(plan.comparePhp)}
+                        </p>
+                      )}
+                      <p className="font-display font-extrabold text-2xl text-slate-900 dark:text-slate-50 tabular-nums">
+                        {plan.pricePhp !== null ? formatPhp(plan.pricePhp) : '—'}
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Step 2: Payment method */}
+                  {methods.length === 0 ? (
+                    <div className="rounded-2xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 p-5 flex items-start gap-3">
+                      <Info className="w-5 h-5 text-blue-600 dark:text-blue-400 shrink-0 mt-0.5" />
+                      <p className="text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+                        Payments open soon. Message us on the{' '}
+                        <Link
+                          to="/feedback"
+                          onClick={onClose}
+                          className="font-semibold text-blue-600 dark:text-blue-400 underline underline-offset-2 hover:text-blue-700 dark:hover:text-blue-300"
+                        >
+                          Send feedback
+                        </Link>{' '}
+                        page.
+                      </p>
+                    </div>
+                  ) : (
+                    <div className="space-y-3">
+                      <div className="flex items-baseline justify-between gap-2">
+                        <p className="text-sm font-semibold text-slate-800 dark:text-slate-100">
+                          1. Send {plan.pricePhp !== null ? formatPhp(plan.pricePhp) : 'payment'}
+                        </p>
+                        {methods.length > 1 && (
+                          <span className="text-xs text-slate-500 dark:text-slate-400">Choose a method</span>
+                        )}
+                      </div>
+
+                      {methods.length > 1 && (
+                        <div className="flex flex-wrap gap-2" role="radiogroup" aria-label="Payment method">
+                          {methods.map((m) => {
+                            const active = selectedMethod?.id === m.id;
+                            return (
+                              <button
+                                key={m.id}
+                                type="button"
+                                role="radio"
+                                aria-checked={active}
+                                onClick={() => {
+                                  setMethodId(m.id);
+                                  setCopied(false);
+                                  setError(null);
+                                }}
+                                className={cn(
+                                  'px-3.5 py-2 rounded-xl border text-sm font-semibold transition-colors',
+                                  active
+                                    ? 'border-blue-500 bg-blue-50 text-blue-700 dark:bg-blue-950/40 dark:text-blue-300'
+                                    : 'border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800',
+                                )}
+                              >
+                                {m.label}
+                              </button>
+                            );
+                          })}
+                        </div>
+                      )}
+
+                      {selectedMethod && (
+                        <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950/40 p-4 space-y-3">
+                          <div className="flex items-center justify-between gap-2">
+                            <span className="text-xs font-bold uppercase tracking-wide text-blue-600 dark:text-blue-400">
+                              {selectedMethod.label}
+                            </span>
+                          </div>
+
+                          <div className="space-y-2.5 text-sm">
+                            <div>
+                              <p className="text-xs text-slate-500 dark:text-slate-400">Account name</p>
+                              <p className="font-semibold text-slate-900 dark:text-slate-50">{selectedMethod.accountName}</p>
+                            </div>
+
+                            <div>
+                              <p className="text-xs text-slate-500 dark:text-slate-400">Account number</p>
+                              <div className="flex items-center justify-between gap-2 mt-0.5">
+                                <p className="font-display font-bold text-base text-slate-900 dark:text-slate-50 tracking-wide tabular-nums break-all">
+                                  {selectedMethod.accountNumber}
+                                </p>
+                                <button
+                                  type="button"
+                                  onClick={copyAccountNumber}
+                                  className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 shrink-0 transition-colors"
+                                >
+                                  {copied ? <Check className="w-3.5 h-3.5 text-green-600 dark:text-green-400" /> : <Copy className="w-3.5 h-3.5" />}
+                                  {copied ? 'Copied' : 'Copy'}
+                                </button>
+                              </div>
+                            </div>
+
+                            {selectedMethod.instructions && (
+                              <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed pt-1 border-t border-slate-100 dark:border-slate-800">
+                                {selectedMethod.instructions}
+                              </p>
+                            )}
+                          </div>
+
+                          {selectedMethod.qrImage && (
+                            <div className="pt-2 flex flex-col items-center">
+                              <div className="bg-white p-2.5 rounded-xl border border-slate-200">
+                                <img
+                                  src={selectedMethod.qrImage}
+                                  alt={`${selectedMethod.label} QR code`}
+                                  className="w-44 h-44 object-contain"
+                                />
+                              </div>
+                              <p className="text-xs text-slate-500 dark:text-slate-400 mt-2">
+                                Scan with your {selectedMethod.label} app
+                              </p>
+                            </div>
+                          )}
+                        </div>
+                      )}
+                    </div>
+                  )}
+
+                  {/* Step 3: Payment confirmation form */}
+                  <form onSubmit={submit} className="space-y-4">
+                    <p className="text-sm font-semibold text-slate-800 dark:text-slate-100">
+                      2. Submit your receipt details
+                    </p>
+
+                    <label className="block">
+                      <span className="block text-sm font-medium text-slate-700 dark:text-slate-200 mb-1.5">
+                        Reference number
+                      </span>
+                      <input
+                        className={cn(inputClass, 'tabular-nums')}
+                        value={referenceNo}
+                        onChange={(e) => {
+                          setReferenceNo(e.target.value);
+                          setError(null);
+                        }}
+                        maxLength={60}
+                        placeholder="e.g. 9012 3456 7890"
+                        autoComplete="off"
+                        disabled={methods.length === 0 || busy}
+                        required
+                      />
+                    </label>
+
+                    <label className="block">
+                      <span className="block text-sm font-medium text-slate-700 dark:text-slate-200 mb-1.5">
+                        Name on the paying account
+                      </span>
+                      <input
+                        className={inputClass}
+                        value={payerName}
+                        onChange={(e) => {
+                          setPayerName(e.target.value);
+                          setError(null);
+                        }}
+                        maxLength={80}
+                        placeholder="Juan Dela Cruz"
+                        disabled={methods.length === 0 || busy}
+                        required
+                      />
+                    </label>
+
+                    <label className="block">
+                      <span className="block text-sm font-medium text-slate-700 dark:text-slate-200 mb-1.5">
+                        Note <span className="font-normal text-slate-400">(optional)</span>
+                      </span>
+                      <textarea
+                        value={note}
+                        onChange={(e) => setNote(e.target.value)}
+                        maxLength={300}
+                        rows={2}
+                        placeholder="Anything helpful, e.g. sent from a parent's GCash"
+                        disabled={methods.length === 0 || busy}
+                        className={cn(inputClass, 'h-auto py-3 resize-y')}
+                      />
+                    </label>
+
+                    {error && (
+                      <p role="alert" className="text-sm text-red-600 dark:text-red-400">
+                        {error}
+                      </p>
+                    )}
+
+                    <Button
+                      type="submit"
+                      variant="accent"
+                      size="lg"
+                      fullWidth
+                      disabled={methods.length === 0 || busy}
+                    >
+                      {busy ? 'Submitting…' : 'Submit payment'}
+                    </Button>
+                  </form>
+                </div>
+              )}
+            </div>
+          </motion.div>
+        </div>
+      )}
+    </AnimatePresence>
+  );
+};
+
+export default CheckoutModal;
