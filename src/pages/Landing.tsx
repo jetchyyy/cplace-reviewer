@@ -14,6 +14,8 @@ import { EASE, EASE_EXPO, stagger } from '../components/landing/tokens';
 import { TryQuestion } from '../components/landing/TryQuestion';
 import { TopicMarquee } from '../components/landing/TopicMarquee';
 import { RankClimb } from '../components/landing/RankClimb';
+import { PricingSection } from '../components/landing/PricingSection';
+import { PartnerInquirySection } from '../components/plans/PartnerInquirySection';
 import { GreekKey, Laurel, MeanderField } from '../components/common/Greek';
 
 const GAME_ICONS = [Zap, Layers, Puzzle, Timer, PenLine, Dices];
@@ -77,12 +79,14 @@ export const Landing: React.FC = () => {
                 ['#try', 'Try it'],
                 ['#subjects', 'Subjects'],
                 ['#games', 'Games'],
+                ['#pricing', 'Pricing'],
+                ['#partner', 'For schools'],
                 ...(testimonials.length ? [['#feedback', 'Feedback']] : []),
               ].map(([href, label]) => (
                 <a
                   key={href}
                   href={href}
-                  className="relative hidden md:inline px-3 py-2 text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white after:absolute after:left-3 after:right-3 after:bottom-1 after:h-0.5 after:bg-blue-500 after:origin-left after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-200"
+                  className="relative hidden md:inline whitespace-nowrap px-2.5 lg:px-3 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 after:absolute after:left-2.5 after:right-2.5 lg:after:left-3 lg:after:right-3 after:bottom-1 after:h-0.5 after:bg-blue-500 after:origin-left after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-200"
                 >
                   {label}
                 </a>
@@ -295,6 +299,19 @@ export const Landing: React.FC = () => {
               })}
             </div>
           </section>
+
+          {/* Pricing & referral strip */}
+          <section id="pricing" className="scroll-mt-20 max-w-6xl mx-auto px-4 md:px-6 py-12">
+            <SectionHead eyebrow="Pricing" title="Start free. Go Pro when you're ready." />
+            <PricingSection />
+          </section>
+
+          {/* Schools & councils */}
+          <div className="max-w-6xl mx-auto px-4 md:px-6 py-12">
+            <Reveal from={{ y: 28 }}>
+              <PartnerInquirySection />
+            </Reveal>
+          </div>
 
           {/* Study resources */}
           <section className="max-w-6xl mx-auto px-4 md:px-6 py-12">
