@@ -9,6 +9,17 @@
 import { createServerClient, parseCookieHeader, serializeCookieHeader } from '@supabase/ssr';
 import { createClient, type EmailOtpType, type SupabaseClient, type User } from '@supabase/supabase-js';
 import { isSyncedKey, STATUSES, SUBJECTS, type ApiProfile, type MeResponse, type Role } from '../src/shared/sync-keys';
+import {
+  ORG_TYPES,
+  QR_MAX_CHARS,
+  type AdminPayment,
+  type Payment,
+  type PaymentMethod,
+  type PartnerInquiry,
+  type PartnerInquiryBody,
+  type Plan,
+  type SubmitPaymentBody,
+} from '../src/shared/billing';
 
 interface Env {
   ASSETS: Fetcher;
@@ -102,7 +113,7 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
   const method = request.method;
 
   if (
-    (method === 'POST' && (path.startsWith('/api/auth/') || path === '/api/reports' || path === '/api/feedback' || path === '/api/referrals/claim')) ||
+    (method === 'POST' && (path.startsWith('/api/auth/') || path === '/api/reports' || path === '/api/feedback' || path === '/api/referrals/claim' || path === '/api/payments' || path === '/api/partners')) ||
     path === '/api/referrals/inviter'
   ) {
     await rateLimit(request, env, path);
@@ -262,6 +273,56 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
       if (!REFERRAL_CODE_RE.test(code)) return json({ name: null });
       const { data } = await sb.rpc('referral_inviter', { p_code: code });
       return json({ name: typeof data === 'string' ? data : null }, 200, 'private, max-age=300');
+    }
+
+    case 'GET /api/plans': {
+      const user = await requireUser(sb);
+      const [plans, methods, payments, profile] = await Promise.all([
+        sb.from('plans').select('*').order('sort'),
+        sb.from('payment_methods').select('*').order('sort'),
+        sb.from('payments').select('*, plans(name), payment_methods(label)').eq('user_id', user.id).order('created_at', { ascending: false }).limit(10),
+        sb.from('profiles').select('pro_until').eq('id', user.id).maybeSingle(),
+      ]);
+      if (plans.error) throw new HttpError(503, 'Plans are not set up yet.');
+      return json({
+        plans: (plans.data ?? []).map(toPlan),
+        methods: (methods.data ?? []).map(toMethod),
+        payments: (payments.data ?? []).map(toPayment),
+        proUntil: profile.data?.pro_until ?? null,
+      });
+    }
+
+    case 'POST /api/payments': {
+      const user = await requireUser(sb);
+      const b = await body<SubmitPaymentBody>(request);
+      const ref = typeof b.referenceNo === 'string' ? b.referenceNo.trim() : '';
+      const payer = typeof b.payerName === 'string' ? b.payerName.trim() : '';
+      if (ref.length < 4 || ref.length > 60) throw new HttpError(400, 'Enter the reference number from your receipt.');
+      if (!payer || payer.length > 80) throw new HttpError(400, 'Enter the name on the account you paid from.');
+      const { data: plan } = await sb.from('plans').select('id, kind, price_php').eq('id', String(b.planId ?? '')).maybeSingle();
+      if (!plan || plan.kind !== 'paid' || !plan.price_php) throw new HttpError(400, 'Pick a plan.');
+      const { data: method } = await sb.from('payment_methods').select('id').eq('id', Number(b.methodId)).maybeSingle();
+      if (!method) throw new HttpError(400, 'Pick how you paid.');
+      const { error } = await sb.from('payments').insert({
+        user_id: user.id,
+        plan_id: plan.id,
+        method_id: method.id,
+        amount_php: plan.price_php, // the price is the plan's, never the browser's
+        reference_no: ref,
+        payer_name: payer,
+        note: typeof b.note === 'string' ? b.note.trim().slice(0, 300) || null : null,
+      });
+      if (error?.code === '23505') throw new HttpError(400, 'You already have a payment waiting for review. We’ll check it soon.');
+      if (error) throw new HttpError(400, 'Could not submit your payment.');
+      return json({ ok: true });
+    }
+
+    case 'POST /api/partners': {
+      const user = await requireUser(sb);
+      const row = cleanInquiry(await body<PartnerInquiryBody>(request));
+      const { error } = await sb.from('partner_inquiries').insert({ ...row, user_id: user.id });
+      if (error) throw new HttpError(400, 'Could not send your inquiry.');
+      return json({ ok: true });
     }
 
     case 'POST /api/reports': {
@@ -570,7 +631,255 @@ async function adminRoute(request: Request, url: URL, env: Env, sb: SupabaseClie
     return json({ items: data });
   }
 
+  if (section === 'payments') {
+    if (!id && method === 'GET') {
+      const status = ['pending', 'approved', 'rejected'].includes(q.get('status') ?? '') ? q.get('status')! : 'pending';
+      const { data, error } = await s.svc
+        .from('payments')
+        .select('*, plans(name), payment_methods(label)')
+        .eq('status', status)
+        .order('created_at', { ascending: status === 'pending' })
+        .limit(200);
+      if (error) throw new Error(error.message);
+      const ids = [...new Set((data ?? []).map((r) => r.user_id as string))];
+      const { data: profiles } = ids.length
+        ? await s.svc.from('profiles').select('id, first_name, pro_until').in('id', ids)
+        : { data: [] as { id: string; first_name: string; pro_until: string | null }[] };
+      const emails = new Map<string, string | null>();
+      await Promise.all(ids.map(async (uid) => emails.set(uid, (await s.svc.auth.admin.getUserById(uid)).data.user?.email ?? null)));
+      const byId = new Map((profiles ?? []).map((p) => [p.id, p]));
+      const items: AdminPayment[] = (data ?? []).map((r) => ({
+        ...toPayment(r),
+        userId: r.user_id,
+        userEmail: emails.get(r.user_id) ?? null,
+        userName: byId.get(r.user_id)?.first_name || null,
+        proUntil: byId.get(r.user_id)?.pro_until ?? null,
+      }));
+      return json({ items });
+    }
+    if (id && method === 'POST') {
+      const b = await body<{ approve: boolean; note?: string }>(request);
+      const { data, error } = await s.svc.rpc('admin_review_payment', {
+        p_id: Number(id),
+        p_approve: b.approve === true,
+        p_admin: s.user.id,
+        p_note: typeof b.note === 'string' ? b.note.trim().slice(0, 300) || null : null,
+      });
+      if (error) throw new HttpError(400, error.code === '23505' ? 'That reference number was already approved on another payment.' : error.message);
+      await audit(s, b.approve === true ? 'payment.approve' : 'payment.reject', id, data ?? {});
+      return json(data);
+    }
+  }
+
+  if (section === 'billing' && method === 'GET') {
+    const [plans, methods] = await Promise.all([
+      s.svc.from('plans').select('*').order('sort'),
+      s.svc.from('payment_methods').select('*').order('sort'),
+    ]);
+    if (plans.error) throw new Error(plans.error.message);
+    return json({ plans: (plans.data ?? []).map(toPlan), methods: (methods.data ?? []).map(toMethod) });
+  }
+
+  if (section === 'plans' && id && method === 'PATCH') {
+    const patch = cleanPlanPatch(await body<Record<string, unknown>>(request));
+    const { error } = await s.svc.from('plans').update(patch).eq('id', id);
+    if (error) throw new HttpError(400, error.message);
+    await audit(s, 'plan.update', id, patch);
+    return json({ ok: true });
+  }
+
+  if (section === 'methods') {
+    if (!id && method === 'POST') {
+      const row = cleanMethod(await body<Record<string, unknown>>(request), false);
+      const { data, error } = await s.svc.from('payment_methods').insert(row).select('id').single();
+      if (error) throw new HttpError(400, error.message);
+      await audit(s, 'payment_method.create', String(data.id), { label: row.label });
+      return json({ ok: true, id: data.id });
+    }
+    if (id && method === 'PATCH') {
+      const row = cleanMethod(await body<Record<string, unknown>>(request), true);
+      const { error } = await s.svc.from('payment_methods').update(row).eq('id', Number(id));
+      if (error) throw new HttpError(400, error.message);
+      await audit(s, 'payment_method.update', id, { ...row, qr_image: row.qr_image === undefined ? undefined : row.qr_image ? '(image)' : null });
+      return json({ ok: true });
+    }
+    if (id && method === 'DELETE') {
+      // Keep history readable: methods used by payments are hidden instead of deleted.
+      const { count } = await s.svc.from('payments').select('id', { count: 'exact', head: true }).eq('method_id', Number(id));
+      const { error } = count
+        ? await s.svc.from('payment_methods').update({ active: false }).eq('id', Number(id))
+        : await s.svc.from('payment_methods').delete().eq('id', Number(id));
+      if (error) throw new HttpError(400, error.message);
+      await audit(s, count ? 'payment_method.hide' : 'payment_method.delete', id);
+      return json({ ok: true, hidden: Boolean(count) });
+    }
+  }
+
+  if (section === 'partners') {
+    if (!id && method === 'GET') {
+      const status = q.get('status');
+      let query = s.svc.from('partner_inquiries').select('*').order('created_at', { ascending: false }).limit(200);
+      if (status && ['new', 'contacted', 'won', 'lost'].includes(status)) query = query.eq('status', status);
+      const { data, error } = await query;
+      if (error) throw new Error(error.message);
+      const items: PartnerInquiry[] = (data ?? []).map((r) => ({
+        id: r.id,
+        orgName: r.org_name,
+        orgType: r.org_type,
+        contactName: r.contact_name,
+        contactRole: r.contact_role,
+        email: r.email,
+        phone: r.phone,
+        seats: r.seats,
+        message: r.message,
+        status: r.status,
+        createdAt: r.created_at,
+      }));
+      return json({ items });
+    }
+    if (id && method === 'POST') {
+      const { status } = await body<{ status: string }>(request);
+      if (!['new', 'contacted', 'won', 'lost'].includes(status)) throw new HttpError(400, 'Invalid status.');
+      const { error } = await s.svc.from('partner_inquiries').update({ status }).eq('id', Number(id));
+      if (error) throw new HttpError(400, error.message);
+      await audit(s, 'partner.' + status, id);
+      return json({ ok: true });
+    }
+  }
+
   throw new HttpError(404, 'Not found');
+}
+
+// ---------------------------------------------------------------------------
+// Billing helpers (database rows <-> API shapes, input cleaning)
+// ---------------------------------------------------------------------------
+
+type Row = Record<string, any>; // eslint-disable-line @typescript-eslint/no-explicit-any
+
+function toPlan(r: Row): Plan {
+  return {
+    id: r.id,
+    name: r.name,
+    kind: r.kind,
+    pricePhp: r.price_php,
+    comparePhp: r.compare_php,
+    durationDays: r.duration_days,
+    periodLabel: r.period_label,
+    tagline: r.tagline,
+    features: r.features ?? [],
+    highlight: r.highlight,
+    active: r.active,
+    sort: r.sort,
+  };
+}
+
+function toMethod(r: Row): PaymentMethod {
+  return {
+    id: r.id,
+    label: r.label,
+    accountName: r.account_name,
+    accountNumber: r.account_number,
+    instructions: r.instructions,
+    qrImage: r.qr_image,
+    active: r.active,
+    sort: r.sort,
+  };
+}
+
+function toPayment(r: Row): Payment {
+  return {
+    id: r.id,
+    planId: r.plan_id,
+    planName: r.plans?.name ?? r.plan_id,
+    methodLabel: r.payment_methods?.label ?? null,
+    amountPhp: r.amount_php,
+    referenceNo: r.reference_no,
+    payerName: r.payer_name,
+    note: r.note,
+    status: r.status,
+    daysGranted: r.days_granted,
+    adminNote: r.admin_note,
+    createdAt: r.created_at,
+    reviewedAt: r.reviewed_at,
+  };
+}
+
+const str = (v: unknown, max: number) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
+const optStr = (v: unknown, max: number) => str(v, max) || null;
+const optInt = (v: unknown, min: number, max: number) => {
+  if (v === null || v === '' || v === undefined) return null;
+  const n = Number(v);
+  if (!Number.isInteger(n) || n < min || n > max) throw new HttpError(400, `Enter a whole number from ${min} to ${max}.`);
+  return n;
+};
+
+function cleanInquiry(b: Partial<PartnerInquiryBody>) {
+  const orgName = str(b.orgName, 120);
+  const contactName = str(b.contactName, 80);
+  const email = str(b.email, 200);
+  if (orgName.length < 2) throw new HttpError(400, 'Enter your school or organization’s name.');
+  if (!(ORG_TYPES as readonly string[]).includes(b.orgType as string)) throw new HttpError(400, 'Pick what kind of organization it is.');
+  if (contactName.length < 2) throw new HttpError(400, 'Enter your name.');
+  if (!EMAIL_RE.test(email)) throw new HttpError(400, 'Enter a valid email address.');
+  return {
+    org_name: orgName,
+    org_type: b.orgType,
+    contact_name: contactName,
+    contact_role: optStr(b.contactRole, 80),
+    email,
+    phone: optStr(b.phone, 40),
+    seats: optInt(b.seats, 1, 100000),
+    message: optStr(b.message, 1000),
+  };
+}
+
+function cleanMethod(b: Row, partial: boolean) {
+  const row: Row = {};
+  const need = (k: string) => !partial || k in b;
+  if (need('label')) {
+    row.label = str(b.label, 40);
+    if (!row.label) throw new HttpError(400, 'Give the method a name, e.g. GCash.');
+  }
+  if (need('accountName')) {
+    row.account_name = str(b.accountName, 80);
+    if (!row.account_name) throw new HttpError(400, 'Enter the account name.');
+  }
+  if (need('accountNumber')) {
+    row.account_number = str(b.accountNumber, 60);
+    if (!row.account_number) throw new HttpError(400, 'Enter the account number.');
+  }
+  if (need('instructions')) row.instructions = optStr(b.instructions, 300);
+  if (need('qrImage')) {
+    const qr = b.qrImage;
+    if (qr === null || qr === '' || qr === undefined) row.qr_image = null;
+    else if (typeof qr !== 'string' || !/^data:image\/(png|jpeg|webp);base64,/.test(qr) || qr.length > QR_MAX_CHARS) {
+      throw new HttpError(400, 'Upload the QR code as a PNG, JPG or WebP image under 500 KB.');
+    } else row.qr_image = qr;
+  }
+  if ('active' in b) row.active = Boolean(b.active);
+  if ('sort' in b) row.sort = optInt(b.sort, -1000, 1000) ?? 0;
+  return row;
+}
+
+function cleanPlanPatch(b: Row) {
+  const row: Row = {};
+  if ('name' in b) {
+    row.name = str(b.name, 40);
+    if (!row.name) throw new HttpError(400, 'Give the plan a name.');
+  }
+  if ('pricePhp' in b) row.price_php = optInt(b.pricePhp, 0, 1000000);
+  if ('comparePhp' in b) row.compare_php = optInt(b.comparePhp, 0, 1000000);
+  if ('durationDays' in b) row.duration_days = optInt(b.durationDays, 1, 3650);
+  if ('periodLabel' in b) row.period_label = optStr(b.periodLabel, 40);
+  if ('tagline' in b) row.tagline = optStr(b.tagline, 120);
+  if ('features' in b) {
+    if (!Array.isArray(b.features)) throw new HttpError(400, 'Features must be a list.');
+    row.features = b.features.map((f: unknown) => str(f, 120)).filter(Boolean).slice(0, 12);
+  }
+  if ('highlight' in b) row.highlight = Boolean(b.highlight);
+  if ('active' in b) row.active = Boolean(b.active);
+  if ('sort' in b) row.sort = optInt(b.sort, -1000, 1000) ?? 0;
+  return row;
 }
 
 // ---------------------------------------------------------------------------
@@ -579,13 +888,14 @@ async function adminRoute(request: Request, url: URL, env: Env, sb: SupabaseClie
 
 /** Everything stored about one user, for "download my data" and admin access requests. */
 async function exportUser(svc: SupabaseClient, id: string) {
-  const [{ data: auth }, profile, state, feedback, reports, referrals] = await Promise.all([
+  const [{ data: auth }, profile, state, feedback, reports, referrals, payments] = await Promise.all([
     svc.auth.admin.getUserById(id),
     svc.from('profiles').select('*').eq('id', id).maybeSingle(),
     svc.from('user_state').select('key, data, updated_at').eq('user_id', id),
     svc.from('feedback').select('rating, message, allow_testimonial, display_name, display_role, status, created_at').eq('user_id', id),
     svc.from('question_reports').select('question_id, reason, note, status, created_at').eq('user_id', id),
     svc.from('referrals').select('status, referrer_days, referee_days, created_at, qualified_at').or(`referrer_id.eq.${id},referee_id.eq.${id}`),
+    svc.from('payments').select('plan_id, amount_php, reference_no, payer_name, status, days_granted, created_at, reviewed_at').eq('user_id', id),
   ]);
   const u = auth.user;
   return {
@@ -597,6 +907,7 @@ async function exportUser(svc: SupabaseClient, id: string) {
     feedback: feedback.data ?? [],
     questionReports: reports.data ?? [],
     referrals: referrals.data ?? [],
+    payments: payments.data ?? [],
   };
 }
 
