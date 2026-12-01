@@ -1,6 +1,18 @@
 import React from 'react';
 import { Link, NavLink, Route, Routes } from 'react-router-dom';
-import { ArrowLeft, FileWarning, LayoutDashboard, Megaphone, MessageSquareHeart, ScrollText, ShieldCheck, Users } from 'lucide-react';
+import {
+  ArrowLeft,
+  CreditCard,
+  FileWarning,
+  LayoutDashboard,
+  Megaphone,
+  MessageSquareHeart,
+  School,
+  ScrollText,
+  ShieldCheck,
+  Users,
+  Wallet,
+} from 'lucide-react';
 import { BrandMark } from '../../components/common/BrandMark';
 import { GreekKey, MeanderField } from '../../components/common/Greek';
 import { useTheme } from '../../hooks/useTheme';
@@ -10,6 +22,9 @@ import { Badge } from './ui';
 import Overview from './Overview';
 import UsersPage from './UsersPage';
 import UserDetail from './UserDetail';
+import Payments from './Payments';
+import Billing from './Billing';
+import Partners from './Partners';
 import Content from './Content';
 import FeedbackAdmin from './FeedbackAdmin';
 import Announcements from './Announcements';
@@ -18,6 +33,9 @@ import Team from './Team';
 const NAV = [
   { to: '/admin', label: 'Overview', icon: LayoutDashboard, end: true },
   { to: '/admin/users', label: 'Users', icon: Users, end: false },
+  { to: '/admin/payments', label: 'Payments', icon: Wallet, end: false },
+  { to: '/admin/billing', label: 'Plans & payment setup', icon: CreditCard, end: false },
+  { to: '/admin/partners', label: 'Partners', icon: School, end: false },
   { to: '/admin/content', label: 'Content', icon: FileWarning, end: false },
   { to: '/admin/feedback', label: 'Feedback', icon: MessageSquareHeart, end: false },
   { to: '/admin/announcements', label: 'Announcements', icon: Megaphone, end: false },
@@ -83,6 +101,9 @@ const AdminApp: React.FC = () => {
             <Route index element={<Overview />} />
             <Route path="users" element={<UsersPage />} />
             <Route path="users/:id" element={<UserDetail />} />
+            <Route path="payments" element={<Payments />} />
+            <Route path="billing" element={<Billing />} />
+            <Route path="partners" element={<Partners />} />
             <Route path="content" element={<Content />} />
             <Route path="feedback" element={<FeedbackAdmin />} />
             <Route path="announcements" element={<Announcements />} />
