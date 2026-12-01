@@ -12,6 +12,11 @@ in order (or `supabase db push` with the CLI):
    `update public.referral_settings set referee_days = 7, referrer_days = 7, ...;`
    To void a fraudulent referral: `update public.referrals set status = 'rejected' where id = ...;`
    (this stops it counting toward milestones; take back Pro days by editing `pro_until`).
+5. `20261201000001_billing.sql`: plans, payment methods, manual payments and
+   school/council partnership inquiries. Afterwards, in the admin dashboard:
+   **Plans & payments setup** → add at least one payment method (GCash, Maya or
+   bank: account name and number; the QR code is optional). Approve payments under
+   **Payments** after checking each reference number in your GCash/Maya/bank app.
 
 Then make yourself the first admin (use your CEEPA account's email):
 
