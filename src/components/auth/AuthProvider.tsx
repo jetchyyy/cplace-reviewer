@@ -21,6 +21,7 @@ import { clearRefCode, readRefCode } from '../../lib/referral';
 export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [status, setStatus] = useState<AuthStatus>('loading');
   const [session, setSession] = useState<Session | null>(null);
+  const [signedOutToLogin, setSignedOutToLogin] = useState(false);
   const [announcement, setAnnouncement] = useState<Announcement | null>(null);
   const stopSyncRef = useRef<(() => void) | null>(null);
   const sessionRef = useRef<Session | null>(null);
@@ -32,7 +33,10 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     sessionRef.current = null;
     // Visitors who studied before accounts existed keep their progress; it is
     // uploaded on their first sign-in.
-    if (wasSignedIn) clearLocalState();
+    if (wasSignedIn) {
+      clearLocalState();
+      setSignedOutToLogin(true);
+    }
     setSession(null);
     setStatus('signed-out');
   }, []);
@@ -40,6 +44,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const begin = useCallback(
     (s: Session) => {
       sessionRef.current = s;
+      setSignedOutToLogin(false);
       setSession(s);
       try {
         localStorage.setItem(LAST_USER_KEY, JSON.stringify(s));
@@ -128,7 +133,10 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     reset(true);
   }, [reset]);
 
-  const value = useMemo(() => ({ status, session, signOut, refresh, announcement }), [status, session, signOut, refresh, announcement]);
+  const value = useMemo(
+    () => ({ status, session, signOut, signedOutToLogin, refresh, announcement }),
+    [status, session, signOut, signedOutToLogin, refresh, announcement],
+  );
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 };
 

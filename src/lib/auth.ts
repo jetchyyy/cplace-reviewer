@@ -22,6 +22,8 @@ export interface AuthValue {
   status: AuthStatus;
   session: Session | null;
   signOut: () => Promise<void>;
+  /** True after signing out from an active session so RequireSession goes straight to /login. */
+  signedOutToLogin: boolean;
   /** Live announcement for the in-app banner, if any. */
   announcement: Announcement | null;
   /** Re-checks the session with the server (after login, sign-up or an email link). */

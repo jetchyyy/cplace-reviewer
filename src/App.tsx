@@ -4,6 +4,7 @@ import { BrowserRouter as Router, Routes, Route, Navigate, useParams } from 'rea
 import { saveRefCode } from './lib/referral';
 import ReferralRewardToast from './components/layout/ReferralRewardToast';
 import ReferralSpotlight from './components/referral/ReferralSpotlight';
+import InstallAppPrompt from './components/layout/InstallAppPrompt';
 import Sidebar from './components/layout/Sidebar';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
@@ -47,6 +48,7 @@ const Crossword = lazy(() => import('./pages/play/Crossword'));
 const SnakesLadders = lazy(() => import('./pages/play/SnakesLadders'));
 
 import { useSession } from './lib/auth';
+import { isStandaloneMode } from './lib/pwaInstall';
 import { AuthProvider } from './components/auth/AuthProvider';
 import { FullScreenLoader, InlineLoader } from './components/common/Loader';
 
@@ -75,8 +77,11 @@ export const App: React.FC = () => (
 
 /** Signed-out visitors see the landing page first; signed-in ones wait until their progress is on the device. */
 const RequireSession: React.FC<{ children: React.ReactNode; staff?: boolean }> = ({ children, staff }) => {
-  const { status, session } = useSession();
-  if (status === 'signed-out') return <Navigate to={staff ? '/login' : '/welcome'} replace />;
+  const { status, session, signedOutToLogin } = useSession();
+  if (status === 'signed-out') {
+    const to = staff || signedOutToLogin || isStandaloneMode() ? '/login' : '/welcome';
+    return <Navigate to={to} replace />;
+  }
   if (status !== 'ready' || !session) return <Splash />;
   // New Google accounts (and anyone who skipped it) answer the onboarding questions first.
   if (session.needsOnboarding) return <Navigate to="/onboarding" replace />;
@@ -183,6 +188,7 @@ const AppShell: React.FC = () => {
             <Footer />
           </main>
           <BottomNav onMore={toggleMobileMenu} moreOpen={isMobileMenuOpen} />
+          <InstallAppPrompt />
           <ReferralRewardToast />
           <ReferralSpotlight />
         </div>

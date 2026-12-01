@@ -1,17 +1,21 @@
 import React, { useState } from 'react';
-import { Settings as SettingsIcon, Sun, Moon, Trash2, ShieldAlert, CheckCircle2, Download, Lock, UserX } from 'lucide-react';
+import { Settings as SettingsIcon, Sun, Moon, Trash2, ShieldAlert, CheckCircle2, Download, Lock, UserX, Smartphone } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { api } from '../lib/api';
 import { DPO_EMAIL, friendlyAuthError, useSession } from '../lib/auth';
 import { pushState } from '../lib/sync';
 import { PageWrapper } from '../components/layout/PageWrapper';
+import { IosInstallModal } from '../components/layout/InstallAppPrompt';
 import { Card } from '../components/common/Card';
 import { Button } from '../components/common/Button';
 import { useTheme } from '../hooks/useTheme';
 import { useLocalStorage } from '../hooks/useLocalStorage';
+import { useInstallPrompt } from '../hooks/useInstallPrompt';
 
 export const Settings: React.FC = () => {
   const { theme, toggleTheme } = useTheme();
+  const { isInstalled, platform, isSafariOnIos, canNativeInstall, promptNativeInstall } = useInstallPrompt();
+  const [iosGuideOpen, setIosGuideOpen] = useState(false);
   
   // Local Settings
   const [dailyGoal, setDailyGoal] = useLocalStorage<number>('cpa-settings-daily-goal', 60); // minutes
@@ -97,6 +101,44 @@ export const Settings: React.FC = () => {
             </Button>
           </div>
         </Card>
+
+        {/* Install App (PWA) */}
+        {!isInstalled && (canNativeInstall || platform === 'ios' || platform === 'android') && (
+          <Card className="p-6">
+            <h3 className="font-display font-bold text-base text-slate-800 dark:text-slate-100 mb-4 flex items-center gap-2">
+              <Smartphone className="w-5 h-5 text-blue-600" />
+              Install App
+            </h3>
+            <div className="flex flex-col sm:flex-row justify-between sm:items-center gap-3">
+              <div>
+                <p className="text-xs font-bold text-slate-700 dark:text-slate-200">Use CEEPA like a native app</p>
+                <p className="text-[10px] text-slate-400 mt-0.5">
+                  {platform === 'ios'
+                    ? 'Add CEEPA to your iPhone or iPad home screen for full-screen, offline-ready review.'
+                    : canNativeInstall
+                      ? 'Install CEEPA on your device for faster, full-screen access.'
+                      : 'Open your browser menu (⋮) and tap “Install app” or “Add to Home screen”.'}
+                </p>
+              </div>
+              {canNativeInstall ? (
+                <Button variant="accent" size="sm" onClick={() => void promptNativeInstall()} className="gap-1.5 shrink-0">
+                  <Download className="w-3.5 h-3.5" />
+                  Install App
+                </Button>
+              ) : platform === 'ios' ? (
+                <Button variant="accent" size="sm" onClick={() => setIosGuideOpen(true)} className="gap-1.5 shrink-0">
+                  <Smartphone className="w-3.5 h-3.5" />
+                  How to Install
+                </Button>
+              ) : null}
+            </div>
+            <IosInstallModal
+              open={iosGuideOpen}
+              isSafariOnIos={isSafariOnIos}
+              onClose={() => setIosGuideOpen(false)}
+            />
+          </Card>
+        )}
 
         {/* Study Preferences */}
         <Card className="p-6 space-y-5">
