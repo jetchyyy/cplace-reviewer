@@ -4,7 +4,7 @@ import { BookOpenCheck, Gift, UserCheck } from 'lucide-react';
 import { LegalPage, type LegalSection } from '../../components/legal/LegalPage';
 import { DPO_EMAIL } from '../../lib/auth';
 
-const TERMS_UPDATED = 'November 30, 2026';
+const TERMS_UPDATED = 'December 1, 2026';
 const mail = <a href={`mailto:${DPO_EMAIL}`}>{DPO_EMAIL}</a>;
 
 const sections: LegalSection[] = [
@@ -37,13 +37,106 @@ const sections: LegalSection[] = [
     ),
   },
   {
-    id: 'free',
-    title: 'Free service and future paid features',
+    id: 'plans',
+    title: 'Free and Pro plans',
+    body: (
+      <>
+        <p>
+          CEEPA has a <strong>Free plan</strong> that stays free, and a paid <strong>Pro plan</strong> that removes the Free plan&rsquo;s
+          limits. The current plans, prices, limits and what Pro includes are shown on the Plans page in the app before you pay.
+        </p>
+        <ul>
+          <li>
+            Pro is a <strong>fixed period of access</strong> (for example 30 days or 180 days) that starts when we confirm your payment.
+            Buying again, or earning Pro days, adds days on top of the time you have left.
+          </li>
+          <li>
+            Pro <strong>does not renew automatically</strong>, and we never charge you on our own. When your Pro time ends, your account
+            returns to the Free plan and keeps all your progress.
+          </li>
+          <li>
+            Pro is for your own account only. It cannot be transferred, sold or exchanged for cash.
+          </li>
+          <li>
+            We may change prices, limits or what each plan includes. Changes do not shorten Pro time you have already paid for.
+          </li>
+        </ul>
+      </>
+    ),
+  },
+  {
+    id: 'payments',
+    title: 'Payments and refunds',
+    body: (
+      <>
+        <p>
+          For now, you pay by sending the exact amount to one of the accounts shown at checkout (such as GCash, Maya or a bank account),
+          then submitting your reference number in the app. Your payment is made directly with that wallet or bank, under its own terms.
+          We do not receive or store your wallet PIN, card or bank login.
+        </p>
+        <ul>
+          <li>
+            We check each payment by hand and usually confirm it within 24 hours. Pro starts only after we confirm the amount and
+            reference number.
+          </li>
+          <li>
+            Send only to the accounts shown at checkout. We are not responsible for money sent to the wrong account or number.
+          </li>
+          <li>
+            If we cannot match your payment, or we reject it by mistake, contact us at {mail} with your receipt and we will fix it or
+            refund the amount we received.
+          </li>
+          <li>
+            If you paid twice or paid more than the price, we refund the extra amount to the account it came from.
+          </li>
+          <li>
+            Once Pro is active, payments are not refundable for change of mind. This does not limit your rights under the Consumer Act
+            of the Philippines, for example if CEEPA does not work as described.
+          </li>
+          <li>Submitting a fake or someone else&rsquo;s reference number may lead to account suspension.</li>
+        </ul>
+      </>
+    ),
+  },
+  {
+    id: 'referrals',
+    title: 'Referral program and promo codes',
+    body: (
+      <>
+        <p>
+          You can invite friends with your referral link or code. When a friend creates a new account with it, confirms their email and
+          answers the required number of questions, both of you earn free Pro days, as shown on the Refer &amp; earn page.
+        </p>
+        <ul>
+          <li>Rewards are Pro days only. They have no cash value and cannot be transferred.</li>
+          <li>
+            Each new account can use one referral code, within its first week. You cannot refer yourself or create extra accounts to
+            earn rewards. Monthly limits and bonus milestones are shown in the app.
+          </li>
+          <li>
+            Your friend will see your first name as the person who invited them, and you will see their first name and whether they
+            have qualified.
+          </li>
+          <li>
+            We may remove rewards earned through fake, duplicate or automated accounts, and may change or end the program at any time.
+            Pro days already earned fairly are kept.
+          </li>
+          <li>
+            <strong>Promo codes</strong> give the discount shown at checkout, only on the plans and dates stated, up to their usage
+            limits. They have no cash value, cannot be combined, and may be withdrawn if misused.
+          </li>
+        </ul>
+      </>
+    ),
+  },
+  {
+    id: 'schools',
+    title: 'Schools and organizations',
     body: (
       <p>
-        CEEPA is currently free to use. We may introduce paid features in the future. If we do, we will announce them first, show the
-        price and what it includes before you pay, and never charge you without your clear agreement. These terms will be updated
-        before any paid feature starts.
+        Schools, student councils, review centers and other organizations can ask us about Pro for their members. Any such arrangement,
+        including its price, number of seats and duration, is agreed separately in writing. These terms still apply to each student
+        who uses CEEPA.
       </p>
     ),
   },
@@ -146,7 +239,7 @@ const Terms: React.FC = () => (
     intro="Please read these terms before using CEEPA, the Philippine CPALE reviewer by OdysseyPH IT Solutions."
     updated={TERMS_UPDATED}
     cards={[
-      { icon: Gift, title: 'Free to use', text: "No payment needed. We'll tell you before any paid feature starts." },
+      { icon: Gift, title: 'Free plan, always', text: 'Pro is optional, never auto-renews, and you see the price before you pay.' },
       { icon: BookOpenCheck, title: 'A study aid, not a guarantee', text: 'Not affiliated with PRC or BOA. Always check official sources.' },
       { icon: UserCheck, title: "You're in control", text: 'Download your data or delete your account any time.' },
     ]}

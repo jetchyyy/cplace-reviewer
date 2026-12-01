@@ -4,7 +4,7 @@ import { Download, Lock, ShieldCheck } from 'lucide-react';
 import { LegalPage, Short, type LegalSection } from '../../components/legal/LegalPage';
 import { DPO_EMAIL } from '../../lib/auth';
 
-const PRIVACY_UPDATED = 'November 30, 2026';
+const PRIVACY_UPDATED = 'December 1, 2026';
 const mail = <a href={`mailto:${DPO_EMAIL}`}>{DPO_EMAIL}</a>;
 
 const sections: LegalSection[] = [
@@ -45,6 +45,19 @@ const sections: LegalSection[] = [
           questions.
         </li>
         <li>
+          <strong>Plan and payment details:</strong> your plan and when your Pro time ends; and, for each payment you submit, the plan,
+          amount, any promo code and discount, the payment method you chose, the reference number, the name on the paying account and
+          any note you add. You pay directly through your wallet or bank; we never receive your wallet PIN, card number or bank login.
+        </li>
+        <li>
+          <strong>Referrals:</strong> your referral code, who invited you (if anyone), the friends who joined with your code, whether
+          each referral qualified, and the Pro days earned.
+        </li>
+        <li>
+          <strong>School and organization inquiries:</strong> the organization&rsquo;s name and type, the contact person&rsquo;s name,
+          role, email and phone number, the estimated number of students, and the message sent.
+        </li>
+        <li>
           <strong>Technical data:</strong> IP address, browser and device type, and security logs used to keep accounts safe and stop
           abuse; plus the cookies and on-device storage described in section 9.
         </li>
@@ -64,6 +77,18 @@ const sections: LegalSection[] = [
             To improve the question bank, using reports you send and totals such as which questions are most often missed (legitimate
             interest in giving accurate review material).
           </li>
+          <li>
+            To sell and provide Pro: check payments, apply promo codes and give you the Pro time you paid for (to provide the service
+            you asked for).
+          </li>
+          <li>
+            To run the referral program: link your account to the friend who invited you, check that referrals qualify, give rewards
+            and stop abuse (to provide the service you asked for, and legitimate interest in preventing fraud).
+          </li>
+          <li>
+            To keep payment records for tax and accounting, including after you delete your account (legal obligation).
+          </li>
+          <li>To reply to school and organization inquiries about partnerships (legitimate interest, or steps you asked for before a contract).</li>
           <li>To reply to your feedback and to show it on our website as a testimonial, only if you allow it (consent).</li>
           <li>To post service announcements inside the app, such as new content or exam reminders (legitimate interest).</li>
           <li>To meet legal obligations and respond to lawful requests from authorities (legal obligation).</li>
@@ -88,6 +113,14 @@ const sections: LegalSection[] = [
           sign-in), Cloudflare (hosting, security and bot protection) and our email delivery provider (account emails such as password
           resets). If you choose Google sign-in, Google processes that sign-in under its own privacy policy. These providers&rsquo;
           servers may be outside the Philippines; we use providers that apply industry-standard safeguards.
+        </li>
+        <li>
+          <strong>Your referral friends:</strong> a friend you invite sees your first name as the person who invited them; you see the
+          first names of friends who joined with your code and whether they qualified. Nothing else about either account is shared.
+        </li>
+        <li>
+          <strong>Your wallet or bank:</strong> when you pay, you deal directly with GCash, Maya or your bank under their own privacy
+          policies. We see only what you submit to us and what appears in our receiving account.
         </li>
         <li>
           <strong>The public</strong>, only for testimonials you agreed to share, shown with the name you chose.
@@ -121,6 +154,21 @@ const sections: LegalSection[] = [
               <td>Until you delete your account. A testimonial is taken down as soon as you withdraw permission.</td>
             </tr>
             <tr>
+              <td>Payment records (plan, amount, promo, reference number, payer name, review result)</td>
+              <td>
+                As long as Philippine tax and accounting rules require us to keep sales records. If you delete your account, these
+                records are kept but no longer linked to it.
+              </td>
+            </tr>
+            <tr>
+              <td>Referral records</td>
+              <td>Until you or the other person deletes their account.</td>
+            </tr>
+            <tr>
+              <td>School and organization inquiries</td>
+              <td>Up to 2 years after our last contact, or longer if a partnership agreement is signed.</td>
+            </tr>
+            <tr>
               <td>Question reports</td>
               <td>While the question is reviewed, then up to 12 months. Reports are unlinked from you if you delete your account.</td>
             </tr>
@@ -141,7 +189,10 @@ const sections: LegalSection[] = [
         <p>
           Totals with no personal information (for example, how many questions were answered in a month) may be kept after deletion.
         </p>
-        <Short>Delete your account and your data leaves our live system right away. Backups are gone within 30 days.</Short>
+        <Short>
+          Delete your account and your data leaves our live system right away, except payment records the law requires us to keep.
+          Backups are gone within 30 days.
+        </Short>
       </>
     ),
   },
