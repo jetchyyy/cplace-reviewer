@@ -15,6 +15,7 @@ import {
   HelpCircle
 } from 'lucide-react';
 import { PageWrapper } from '../components/layout/PageWrapper';
+import { ReferralPromoCard } from '../components/referral/ReferralPromoCard';
 import { Card } from '../components/common/Card';
 import { Ody } from '../components/common/Ody';
 import { MeanderField } from '../components/common/Greek';
@@ -149,6 +150,8 @@ export const Home: React.FC = () => {
           bgColorClass="bg-red-50 dark:bg-red-950/20"
         />
       </div>
+
+      <ReferralPromoCard />
 
       {/* Split Dashboard Sections */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">

@@ -1,5 +1,6 @@
 import React from 'react';
-import { Sun, Moon, Flame, LogOut } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { Sun, Moon, Flame, LogOut, Gift } from 'lucide-react';
 import { BrandMark } from '../common/BrandMark';
 import { APP_NAME } from '../../lib/brand';
 import { useSession, initialsOf } from '../../lib/auth';
@@ -36,6 +37,18 @@ export const Navbar: React.FC<NavbarProps> = ({ streak = 0 }) => {
             <Flame className="w-4 h-4 fill-current text-amber-500" />
             <span>{streak}<span className="hidden sm:inline"> {streak === 1 ? 'Day' : 'Days'}</span></span>
           </div>
+        )}
+
+        {/* Refer & earn shortcut for Free users */}
+        {session && !isPro && (
+          <Link
+            to="/refer"
+            className="flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full whitespace-nowrap bg-blue-50 dark:bg-blue-950/30 text-blue-700 dark:text-blue-300 font-bold text-xs hover:bg-blue-100 dark:hover:bg-blue-950/50 transition-colors"
+            aria-label="Get Pro free by inviting friends"
+          >
+            <Gift className="w-4 h-4" />
+            <span className="hidden sm:inline">Get Pro free</span>
+          </Link>
         )}
 
         {/* Theme Toggle */}
