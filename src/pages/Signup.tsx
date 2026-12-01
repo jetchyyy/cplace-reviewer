@@ -1,5 +1,5 @@
-import React, { useMemo, useState } from 'react';
-import { Link, Navigate, useNavigate } from 'react-router-dom';
+import React, { useEffect, useMemo, useState } from 'react';
+import { Link, Navigate, useNavigate, useSearchParams } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import {
   ArrowLeft,
@@ -12,6 +12,7 @@ import {
   Eye,
   EyeOff,
   Flame,
+  Gift,
   GraduationCap,
   HelpCircle,
   Leaf,
@@ -34,6 +35,7 @@ import { TermsConsent } from '../components/auth/TermsConsent';
 import { nextSittings, type Profile, type ReviewerStatus } from '../lib/profile';
 import { SITE_SUBJECTS } from '../data/siteStats';
 import { cn } from '../lib/utils';
+import { REF_CODE_RE, clearRefCode, normalizeRefCode, readRefCode, saveRefCode } from '../lib/referral';
 import type { SubjectCode } from '../types';
 
 const EXPO = [0.16, 1, 0.3, 1] as const;
@@ -94,6 +96,28 @@ export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'sig
   const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
+  // Invite code from the link (?ref= or /r/CODE, which saves it), editable on the account step.
+  const [params] = useSearchParams();
+  const [refCode, setRefCode] = useState(() => {
+    const fromUrl = params.get('ref');
+    if (fromUrl && REF_CODE_RE.test(fromUrl)) saveRefCode(fromUrl);
+    return readRefCode() ?? '';
+  });
+  const [showRefField, setShowRefField] = useState(false);
+  const [inviter, setInviter] = useState<string | null>(null);
+  const [lookup, setLookup] = useState<'checking' | 'missing' | null>(null);
+  useEffect(() => {
+    setInviter(null);
+    if (!REF_CODE_RE.test(refCode)) return setLookup(null);
+    setLookup('checking');
+    const t = window.setTimeout(() => {
+      api<{ name: string | null }>(`/api/referrals/inviter?code=${encodeURIComponent(refCode)}`)
+        .then((r) => { setInviter(r.name); setLookup(r.name ? null : 'missing'); })
+        .catch(() => setLookup(null));
+    }, 400);
+    return () => window.clearTimeout(t);
+  }, [refCode]);
+
   // Students get the year question; everyone else gets the exam date question.
   const steps: StepId[] = useMemo(
     () => ['status', answers.status === 'student' ? 'year' : 'exam', 'subjects', 'goal', completing ? 'agree' : 'account', 'done'],
@@ -150,12 +174,15 @@ export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'sig
     if (!EMAIL_RE.test(addr)) return setError('Enter a valid email address.');
     if (password.length < 8) return setError('Use at least 8 characters for your password.');
     if (!agreed) return setError('Please tick the box to agree to the Terms and Privacy Policy.');
+    const code = refCode.trim();
+    if (code && !REF_CODE_RE.test(code)) return setError('That referral code doesn’t look right. Check it or leave it blank.');
 
     setBusy(true);
     try {
       const { session } = await api<{ session: boolean }>('/api/auth/signup', {
-        body: { email: addr, password, profile: toApiProfile(buildProfile(), name.trim()), acceptTerms: true },
+        body: { email: addr, password, profile: toApiProfile(buildProfile(), name.trim()), acceptTerms: true, referralCode: code ? normalizeRefCode(code) : undefined },
       });
+      clearRefCode(); // the server linked it at sign-up
       setCreated(true);
       setNeedsConfirm(!session);
       if (session) await refresh();
@@ -169,6 +196,7 @@ export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'sig
 
   /** Google sign-in leaves the page, so keep the answers until it comes back. */
   const keepAnswersForGoogle = () => {
+    if (REF_CODE_RE.test(refCode.trim())) saveRefCode(refCode); // claimed after Google brings them back
     try {
       localStorage.setItem(PENDING_PROFILE_KEY, JSON.stringify({ ...buildProfile(), savedAt: Date.now() }));
     } catch {
@@ -301,6 +329,37 @@ export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'sig
 
             {step === 'account' && (
               <Question title="Last step: save your progress">
+                {inviter ? (
+                  <div className="flex items-center gap-3 rounded-2xl border border-blue-200 dark:border-blue-900/50 bg-blue-50 dark:bg-blue-950/30 px-4 py-3 mb-5">
+                    <Gift className="w-5 h-5 shrink-0 text-blue-600 dark:text-blue-400" />
+                    <p className="text-sm text-slate-700 dark:text-slate-200">
+                      <span className="font-semibold">{inviter}</span> invited you. Answer your first 20 questions and you both get{' '}
+                      <span className="font-semibold">7 days of CEEPA Pro</span>, free.
+                    </p>
+                  </div>
+                ) : showRefField || refCode ? (
+                  <label className="block mb-5">
+                    <span className="block text-sm font-medium text-slate-700 dark:text-slate-200 mb-1.5">Referral code (optional)</span>
+                    <input
+                      className={cn(inputClass, 'uppercase tracking-wider')}
+                      value={refCode}
+                      onChange={(e) => { setRefCode(e.target.value.replace(/[^A-Za-z0-9]/g, '').slice(0, 12)); setError(null); }}
+                      autoCapitalize="characters"
+                      autoComplete="off"
+                      placeholder="e.g. JETCH7K2"
+                    />
+                    {lookup === 'checking' && <span className="block text-xs text-slate-400 mt-1">Checking code…</span>}
+                    {lookup === 'missing' && <span className="block text-xs text-red-600 dark:text-red-400 mt-1">We couldn&rsquo;t find that code. Check it or leave it blank.</span>}
+                  </label>
+                ) : (
+                  <button
+                    type="button"
+                    onClick={() => setShowRefField(true)}
+                    className="mb-5 inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 dark:text-blue-400 hover:underline"
+                  >
+                    <Gift className="w-4 h-4" /> Have a referral code?
+                  </button>
+                )}
                 <TermsConsent checked={agreed} onChange={(v) => { setAgreed(v); setError(null); }} />
                 <GoogleSignIn beforeRedirect={keepAnswersForGoogle} disabled={!agreed} />
                 <form onSubmit={createAccount} noValidate className="space-y-4">

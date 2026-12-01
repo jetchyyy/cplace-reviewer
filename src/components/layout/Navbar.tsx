@@ -4,6 +4,7 @@ import { BrandMark } from '../common/BrandMark';
 import { APP_NAME } from '../../lib/brand';
 import { useSession, initialsOf } from '../../lib/auth';
 import { useTheme } from '../../hooks/useTheme';
+import { proDaysLeft } from '../../lib/referral';
 
 interface NavbarProps {
 
@@ -13,6 +14,7 @@ interface NavbarProps {
 export const Navbar: React.FC<NavbarProps> = ({ streak = 0 }) => {
   const { theme, toggleTheme } = useTheme();
   const { session, signOut } = useSession();
+  const isPro = proDaysLeft(session?.proUntil) > 0;
 
   return (
     <header className="sticky top-0 z-40 flex shrink-0 items-center justify-between w-full h-[calc(3.5rem+env(safe-area-inset-top))] md:h-[calc(4rem+env(safe-area-inset-top))] pt-[env(safe-area-inset-top)] pl-[max(1rem,env(safe-area-inset-left))] pr-[max(1rem,env(safe-area-inset-right))] md:px-6 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-100 dark:border-slate-800 transition-colors duration-200">
@@ -58,7 +60,11 @@ export const Navbar: React.FC<NavbarProps> = ({ streak = 0 }) => {
             <p className="text-xs font-bold text-slate-700 dark:text-slate-200 leading-tight">
               {session?.name || 'Candidate CPA'}
             </p>
-            <p className="text-[10px] text-slate-500 dark:text-slate-400 font-medium">Batch 2026</p>
+            {isPro ? (
+              <p className="text-[10px] font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400">Pro</p>
+            ) : (
+              <p className="text-[10px] text-slate-500 dark:text-slate-400 font-medium">Batch 2026</p>
+            )}
           </div>
           <button
             onClick={signOut}

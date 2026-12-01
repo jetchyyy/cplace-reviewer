@@ -12,6 +12,7 @@ import {
   toApiProfile,
 } from '../../lib/sync';
 import type { Announcement, MeResponse } from '../../shared/sync-keys';
+import { clearRefCode, readRefCode } from '../../lib/referral';
 
 /**
  * Asks the Worker who is signed in (the session is an HttpOnly cookie), puts the
@@ -89,6 +90,13 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       profile = { ...p, firstName: profile?.firstName ?? '' };
     }
     applyProfile(profile);
+    // Came in through an invite link (e.g. via Google sign-in): link this new account to the inviter.
+    // The server ignores it for older accounts or ones already linked, so it is safe to send once and forget.
+    const refCode = readRefCode();
+    if (refCode) {
+      clearRefCode();
+      await api('/api/referrals/claim', { body: { code: refCode } }).catch(() => undefined);
+    }
     await pushState().catch((e) => console.warn('First sync failed; will retry.', e)); // uploads pre-login progress
 
     setAnnouncement(me.announcement ?? null);
@@ -98,6 +106,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       email: me.user.email,
       role: me.user.role ?? 'user',
       needsOnboarding: !profile?.status,
+      proUntil: me.user.proUntil ?? null,
     });
   }, [begin, reset]);
 

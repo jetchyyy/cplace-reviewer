@@ -27,6 +27,7 @@ const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/
 const QUESTION_ID_RE = /^[a-z]{2,4}-[0-9a-z-]{1,40}$/;
 const OTP_TYPES: EmailOtpType[] = ['signup', 'email', 'recovery', 'invite', 'magiclink', 'email_change'];
 const REPORT_REASONS = ['wrong-answer', 'unclear', 'outdated', 'typo', 'other'];
+const REFERRAL_CODE_RE = /^[A-Za-z0-9]{4,12}$/;
 
 class HttpError extends Error {
   status: number;
@@ -100,7 +101,10 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
   const path = url.pathname;
   const method = request.method;
 
-  if (method === 'POST' && (path.startsWith('/api/auth/') || path === '/api/reports' || path === '/api/feedback')) {
+  if (
+    (method === 'POST' && (path.startsWith('/api/auth/') || path === '/api/reports' || path === '/api/feedback' || path === '/api/referrals/claim')) ||
+    path === '/api/referrals/inviter'
+  ) {
     await rateLimit(request, env, path);
   }
 
@@ -117,7 +121,7 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
     }
 
     case 'POST /api/auth/signup': {
-      const b = await body<{ email: string; password: string; profile: Partial<ApiProfile>; acceptTerms: boolean }>(request);
+      const b = await body<{ email: string; password: string; profile: Partial<ApiProfile>; acceptTerms: boolean; referralCode?: string }>(request);
       if (!EMAIL_RE.test(b.email ?? '')) throw new HttpError(400, 'Enter a valid email address.');
       if (typeof b.password !== 'string' || b.password.length < 8) throw new HttpError(400, 'Use at least 8 characters for your password.');
       if (b.acceptTerms !== true) throw new HttpError(400, 'Please agree to the Terms and Privacy Policy.');
@@ -136,6 +140,8 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
             focus_subjects: p.focusSubjects,
             daily_questions: p.dailyQuestions,
             terms_accepted: true,
+            // The database trigger links the new account to the inviter.
+            referral_code: typeof b.referralCode === 'string' && REFERRAL_CODE_RE.test(b.referralCode.trim()) ? b.referralCode.trim().toUpperCase() : undefined,
           },
         },
       });
@@ -229,7 +235,33 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
         if (error) throw new HttpError(400, 'Could not save progress.');
       }
       await sb.rpc('touch_last_active');
+      // A referred friend qualifies once they've answered enough questions; this pays both sides.
+      const { data: reward } = await sb.rpc('qualify_my_referral');
+      return json({ ok: true, referralReward: reward ?? null });
+    }
+
+    case 'GET /api/referrals': {
+      await requireUser(sb);
+      const { data, error } = await sb.rpc('my_referrals');
+      if (error) throw new HttpError(503, 'Referrals are not set up yet.');
+      return json(data);
+    }
+
+    case 'POST /api/referrals/claim': {
+      await requireUser(sb);
+      const { code } = await body<{ code: string }>(request);
+      if (typeof code !== 'string' || !REFERRAL_CODE_RE.test(code.trim())) throw new HttpError(400, 'That code doesn’t look right.');
+      const { data, error } = await sb.rpc('claim_referral', { p_code: code.trim() });
+      if (error) throw new HttpError(400, 'Could not use that code.');
+      if (!data) throw new HttpError(400, 'That code can’t be used on this account.');
       return json({ ok: true });
+    }
+
+    case 'GET /api/referrals/inviter': {
+      const code = url.searchParams.get('code')?.trim() ?? '';
+      if (!REFERRAL_CODE_RE.test(code)) return json({ name: null });
+      const { data } = await sb.rpc('referral_inviter', { p_code: code });
+      return json({ name: typeof data === 'string' ? data : null }, 200, 'private, max-age=300');
     }
 
     case 'POST /api/reports': {
@@ -322,7 +354,7 @@ async function me(sb: SupabaseClient): Promise<Response> {
   const name = (r?.first_name || meta.first_name || meta.full_name || meta.name || user.email?.split('@')[0] || '') as string;
   const a = annRes.data;
   return json({
-    user: { id: user.id, email: user.email ?? '', name: name.split(' ')[0], role: ((r?.role as Role) ?? 'user') },
+    user: { id: user.id, email: user.email ?? '', name: name.split(' ')[0], role: ((r?.role as Role) ?? 'user'), proUntil: r?.pro_until ?? null },
     profile: r
       ? {
           firstName: r.first_name,
@@ -547,12 +579,13 @@ async function adminRoute(request: Request, url: URL, env: Env, sb: SupabaseClie
 
 /** Everything stored about one user, for "download my data" and admin access requests. */
 async function exportUser(svc: SupabaseClient, id: string) {
-  const [{ data: auth }, profile, state, feedback, reports] = await Promise.all([
+  const [{ data: auth }, profile, state, feedback, reports, referrals] = await Promise.all([
     svc.auth.admin.getUserById(id),
     svc.from('profiles').select('*').eq('id', id).maybeSingle(),
     svc.from('user_state').select('key, data, updated_at').eq('user_id', id),
     svc.from('feedback').select('rating, message, allow_testimonial, display_name, display_role, status, created_at').eq('user_id', id),
     svc.from('question_reports').select('question_id, reason, note, status, created_at').eq('user_id', id),
+    svc.from('referrals').select('status, referrer_days, referee_days, created_at, qualified_at').or(`referrer_id.eq.${id},referee_id.eq.${id}`),
   ]);
   const u = auth.user;
   return {
@@ -563,6 +596,7 @@ async function exportUser(svc: SupabaseClient, id: string) {
     progress: Object.fromEntries((state.data ?? []).map((r) => [r.key, r.data])),
     feedback: feedback.data ?? [],
     questionReports: reports.data ?? [],
+    referrals: referrals.data ?? [],
   };
 }
 

@@ -15,6 +15,9 @@ export const PENDING_PROFILE_KEY = 'cpa-pending-profile';
 /** Who was last signed in on this device, so the app can open offline. */
 export const LAST_USER_KEY = 'cpa-last-user';
 
+/** Fired on window when this account's referral reward is granted. detail: { rewardDays } */
+export const REFERRAL_REWARD_EVENT = 'ceepa:referral-reward';
+
 /** What was last sent (or received) per key, as the raw localStorage string. */
 const lastSynced = new Map<string, string | null>();
 
@@ -73,7 +76,11 @@ export async function pushState(): Promise<void> {
   if (!upserts.length && !deletes.length) return;
 
   const sent = new Map(SYNCED_KEYS.map((k) => [k, read(k)]));
-  await api('/api/state', { body: { upserts, deletes } });
+  const res = await api<{ referralReward?: { rewardDays: number } | null }>('/api/state', { body: { upserts, deletes } });
+  // A referred friend just qualified (enough questions answered): celebrate the free Pro days.
+  if (res.referralReward?.rewardDays) {
+    window.dispatchEvent(new CustomEvent(REFERRAL_REWARD_EVENT, { detail: res.referralReward }));
+  }
   for (const u of upserts) lastSynced.set(u.key, sent.get(u.key as (typeof SYNCED_KEYS)[number]) ?? null);
   for (const k of deletes) lastSynced.set(k, null);
 }

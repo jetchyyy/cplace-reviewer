@@ -7,6 +7,11 @@ in order (or `supabase db push` with the CLI):
 2. `20261130000001_grants.sql`: table permissions for signed-in users
 3. `20261130000002_admin.sql`: admin roles, suspension, question reports,
    feedback, announcements, audit log and the admin reporting functions
+4. `20261201000000_referrals.sql`: referral codes, the `referrals` table, Pro end
+   date (`profiles.pro_until`) and the reward rules. Tune rewards any time with
+   `update public.referral_settings set referee_days = 7, referrer_days = 7, ...;`
+   To void a fraudulent referral: `update public.referrals set status = 'rejected' where id = ...;`
+   (this stops it counting toward milestones; take back Pro days by editing `pro_until`).
 
 Then make yourself the first admin (use your CEEPA account's email):
 

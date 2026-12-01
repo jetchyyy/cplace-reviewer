@@ -8,6 +8,8 @@ export interface Session {
   role: Role;
   /** Signed in but hasn't answered the onboarding questions yet (e.g. a new Google account). */
   needsOnboarding: boolean;
+  /** When free (referral) or paid Pro time ends, ISO; null if never had Pro. */
+  proUntil?: string | null;
 }
 
 /**

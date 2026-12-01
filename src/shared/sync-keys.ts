@@ -47,10 +47,33 @@ export interface Announcement {
 
 /** GET /api/me */
 export interface MeResponse {
-  user: { id: string; email: string; name: string; role: Role } | null;
+  /** proUntil: end of free or paid Pro time (ISO), null if never had Pro. */
+  user: { id: string; email: string; name: string; role: Role; proUntil?: string | null } | null;
   profile?: ApiProfile | null;
   state?: { key: string; data: unknown }[];
   announcement?: Announcement | null;
   /** The account was suspended by an admin (the session has been ended). */
   suspended?: boolean;
 }
+
+/** GET /api/referrals */
+export interface ReferralsResponse {
+  code: string;
+  proUntil: string | null;
+  invitedBy: string | null;
+  /** New account (first 7 days) that hasn't used a code yet. */
+  canClaim: boolean;
+  myReferral: { status: ReferralStatus; days: number } | null;
+  settings: {
+    refereeDays: number;
+    referrerDays: number;
+    minQuestions: number;
+    monthlyCap: number;
+    milestones: { at: number; days: number }[];
+  };
+  qualified: number;
+  daysEarned: number;
+  friends: { name: string; status: ReferralStatus; days: number; joinedAt: string }[];
+}
+
+export type ReferralStatus = 'pending' | 'qualified' | 'capped' | 'rejected';

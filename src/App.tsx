@@ -1,6 +1,8 @@
 import React, { Suspense, lazy, useState, useEffect } from 'react';
 import { liveStreak } from './lib/activity';
-import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate, useParams } from 'react-router-dom';
+import { saveRefCode } from './lib/referral';
+import ReferralRewardToast from './components/layout/ReferralRewardToast';
 import Sidebar from './components/layout/Sidebar';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
@@ -32,6 +34,7 @@ const Onboarding = lazy(() => import('./pages/Onboarding'));
 const PrivacyPolicy = lazy(() => import('./pages/legal/PrivacyPolicy'));
 const Terms = lazy(() => import('./pages/legal/Terms'));
 const Feedback = lazy(() => import('./pages/Feedback'));
+const Refer = lazy(() => import('./pages/Refer'));
 const AdminApp = lazy(() => import('./pages/admin/AdminApp'));
 const Play = lazy(() => import('./pages/Play'));
 const QuickRun = lazy(() => import('./pages/play/QuickRun'));
@@ -59,6 +62,7 @@ export const App: React.FC = () => (
         <Route path="/onboarding" element={<Onboarding />} />
         <Route path="/privacy" element={<PrivacyPolicy />} />
         <Route path="/terms" element={<Terms />} />
+        <Route path="/r/:code" element={<InviteLink />} />
         <Route path="/admin/*" element={<RequireSession staff><AdminApp /></RequireSession>} />
         <Route path="/*" element={<RequireSession><AppShell /></RequireSession>} />
       </Routes>
@@ -76,6 +80,13 @@ const RequireSession: React.FC<{ children: React.ReactNode; staff?: boolean }> =
   if (session.needsOnboarding) return <Navigate to="/onboarding" replace />;
   if (staff && session.role !== 'admin' && session.role !== 'viewer') return <Navigate to="/" replace />;
   return <>{children}</>;
+};
+
+/** Invite link /r/CODE: remember the code, then sign up (signed-in visitors just land on Home). */
+const InviteLink: React.FC = () => {
+  const { code = '' } = useParams();
+  saveRefCode(code);
+  return <Navigate to={`/signup?ref=${encodeURIComponent(code)}`} replace />;
 };
 
 const PageSpinner: React.FC = () => <InlineLoader label="Opening" />;
@@ -162,12 +173,14 @@ const AppShell: React.FC = () => {
               <Route path="/about-cpa" element={<AboutCPA />} />
               <Route path="/settings" element={<Settings />} />
               <Route path="/feedback" element={<Feedback />} />
+              <Route path="/refer" element={<Refer />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
             </Suspense>
             <Footer />
           </main>
           <BottomNav onMore={toggleMobileMenu} moreOpen={isMobileMenuOpen} />
+          <ReferralRewardToast />
         </div>
 
       </div>
