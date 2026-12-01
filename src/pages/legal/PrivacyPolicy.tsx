@@ -258,7 +258,8 @@ const sections: LegalSection[] = [
         </li>
         <li>
           <strong>On-device storage:</strong> your progress and preferences (such as dark mode) are also saved on your device, so the app
-          is fast and works offline. They are removed from the device when you log out.
+          is fast and works offline. They are removed from the device when you log out. If you open an invite link, the referral code
+          is kept on your device for up to 30 days so it can be applied when you sign up.
         </li>
         <li>We do not use advertising or cross-site tracking cookies.</li>
       </ul>
