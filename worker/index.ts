@@ -11,6 +11,7 @@ import { createClient, type EmailOtpType, type SupabaseClient, type User } from 
 import { isSyncedKey, STATUSES, SUBJECTS, type ApiProfile, type MeResponse, type Role } from '../src/shared/sync-keys';
 import {
   ORG_TYPES,
+  PROMO_CODE_RE,
   QR_MAX_CHARS,
   type AdminPayment,
   type Payment,
@@ -18,6 +19,7 @@ import {
   type PartnerInquiry,
   type PartnerInquiryBody,
   type Plan,
+  type PromoCode,
   type SubmitPaymentBody,
 } from '../src/shared/billing';
 
@@ -113,7 +115,7 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
   const method = request.method;
 
   if (
-    (method === 'POST' && (path.startsWith('/api/auth/') || path === '/api/reports' || path === '/api/feedback' || path === '/api/referrals/claim' || path === '/api/payments' || path === '/api/partners')) ||
+    (method === 'POST' && (path.startsWith('/api/auth/') || path === '/api/reports' || path === '/api/feedback' || path === '/api/referrals/claim' || path === '/api/payments' || path === '/api/partners' || path === '/api/promo/quote')) ||
     path === '/api/referrals/inviter'
   ) {
     await rateLimit(request, env, path);
@@ -280,7 +282,7 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
       const [plans, methods, payments, profile] = await Promise.all([
         sb.from('plans').select('*').order('sort'),
         sb.from('payment_methods').select('*').order('sort'),
-        sb.from('payments').select('*, plans(name), payment_methods(label)').eq('user_id', user.id).order('created_at', { ascending: false }).limit(10),
+        sb.from('payments').select('*, plans(name), payment_methods(label), promo_codes(code)').eq('user_id', user.id).order('created_at', { ascending: false }).limit(10),
         sb.from('profiles').select('pro_until').eq('id', user.id).maybeSingle(),
       ]);
       if (plans.error) throw new HttpError(503, 'Plans are not set up yet.');
@@ -292,29 +294,34 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
       });
     }
 
+    case 'POST /api/promo/quote': {
+      await requireUser(sb);
+      const b = await body<{ planId: string; code?: string }>(request);
+      const code = typeof b.code === 'string' ? b.code.trim().toUpperCase() : '';
+      if (code && !PROMO_CODE_RE.test(code)) return json({ ok: false, error: 'That promo code isn’t valid.' });
+      const { data, error } = await sb.rpc('quote_plan', { p_plan: String(b.planId ?? ''), p_code: code || null });
+      if (error) throw new HttpError(503, 'Promo codes are not set up yet.');
+      const quote = { ...((data ?? {}) as Record<string, unknown>) };
+      delete quote.promoId; // internal id, not needed by the app
+      return json(quote);
+    }
+
     case 'POST /api/payments': {
-      const user = await requireUser(sb);
+      await requireUser(sb);
       const b = await body<SubmitPaymentBody>(request);
-      const ref = typeof b.referenceNo === 'string' ? b.referenceNo.trim() : '';
-      const payer = typeof b.payerName === 'string' ? b.payerName.trim() : '';
-      if (ref.length < 4 || ref.length > 60) throw new HttpError(400, 'Enter the reference number from your receipt.');
-      if (!payer || payer.length > 80) throw new HttpError(400, 'Enter the name on the account you paid from.');
-      const { data: plan } = await sb.from('plans').select('id, kind, price_php').eq('id', String(b.planId ?? '')).maybeSingle();
-      if (!plan || plan.kind !== 'paid' || !plan.price_php) throw new HttpError(400, 'Pick a plan.');
-      const { data: method } = await sb.from('payment_methods').select('id').eq('id', Number(b.methodId)).maybeSingle();
-      if (!method) throw new HttpError(400, 'Pick how you paid.');
-      const { error } = await sb.from('payments').insert({
-        user_id: user.id,
-        plan_id: plan.id,
-        method_id: method.id,
-        amount_php: plan.price_php, // the price is the plan's, never the browser's
-        reference_no: ref,
-        payer_name: payer,
-        note: typeof b.note === 'string' ? b.note.trim().slice(0, 300) || null : null,
+      const code = typeof b.promoCode === 'string' ? b.promoCode.trim().toUpperCase() : '';
+      if (code && !PROMO_CODE_RE.test(code)) throw new HttpError(400, 'That promo code isn’t valid.');
+      // The database prices the plan (with the code) and checks everything; the browser never sends an amount.
+      const { data, error } = await sb.rpc('submit_payment', {
+        p_plan: String(b.planId ?? ''),
+        p_method: Number.isInteger(Number(b.methodId)) ? Number(b.methodId) : null,
+        p_reference: typeof b.referenceNo === 'string' ? b.referenceNo : '',
+        p_payer: typeof b.payerName === 'string' ? b.payerName : '',
+        p_note: typeof b.note === 'string' ? b.note : null,
+        p_code: code || null,
       });
-      if (error?.code === '23505') throw new HttpError(400, 'You already have a payment waiting for review. We’ll check it soon.');
-      if (error) throw new HttpError(400, 'Could not submit your payment.');
-      return json({ ok: true });
+      if (error) throw new HttpError(400, error.code === 'P0001' ? error.message : 'Could not submit your payment.');
+      return json({ ok: true, ...(data as object) });
     }
 
     case 'POST /api/partners': {
@@ -636,7 +643,7 @@ async function adminRoute(request: Request, url: URL, env: Env, sb: SupabaseClie
       const status = ['pending', 'approved', 'rejected'].includes(q.get('status') ?? '') ? q.get('status')! : 'pending';
       const { data, error } = await s.svc
         .from('payments')
-        .select('*, plans(name), payment_methods(label)')
+        .select('*, plans(name), payment_methods(label), promo_codes(code)')
         .eq('status', status)
         .order('created_at', { ascending: status === 'pending' })
         .limit(200);
@@ -711,6 +718,68 @@ async function adminRoute(request: Request, url: URL, env: Env, sb: SupabaseClie
         : await s.svc.from('payment_methods').delete().eq('id', Number(id));
       if (error) throw new HttpError(400, error.message);
       await audit(s, count ? 'payment_method.hide' : 'payment_method.delete', id);
+      return json({ ok: true, hidden: Boolean(count) });
+    }
+  }
+
+  if (section === 'promos') {
+    if (!id && method === 'GET') {
+      const [codes, used] = await Promise.all([
+        s.svc.from('promo_codes').select('*').order('created_at', { ascending: false }).limit(500),
+        s.svc.from('payments').select('promo_code_id, status, discount_php').not('promo_code_id', 'is', null).in('status', ['pending', 'approved']),
+      ]);
+      if (codes.error) throw new Error(codes.error.message);
+      const stats = new Map<number, { uses: number; approved: number; given: number }>();
+      for (const p of used.data ?? []) {
+        const st = stats.get(p.promo_code_id) ?? { uses: 0, approved: 0, given: 0 };
+        st.uses += 1;
+        if (p.status === 'approved') {
+          st.approved += 1;
+          st.given += p.discount_php ?? 0;
+        }
+        stats.set(p.promo_code_id, st);
+      }
+      const items: PromoCode[] = (codes.data ?? []).map((r) => ({
+        id: r.id,
+        code: r.code,
+        kind: r.kind,
+        value: r.value,
+        planIds: r.plan_ids,
+        maxUses: r.max_uses,
+        perUserLimit: r.per_user_limit,
+        startsAt: r.starts_at,
+        endsAt: r.ends_at,
+        active: r.active,
+        note: r.note,
+        createdAt: r.created_at,
+        uses: stats.get(r.id)?.uses ?? 0,
+        approvedUses: stats.get(r.id)?.approved ?? 0,
+        discountGivenPhp: stats.get(r.id)?.given ?? 0,
+      }));
+      return json({ items });
+    }
+    if (!id && method === 'POST') {
+      const row = cleanPromo(await body<Row>(request), false);
+      const { data, error } = await s.svc.from('promo_codes').insert({ ...row, created_by: s.user.id }).select('id').single();
+      if (error) throw new HttpError(400, error.code === '23505' ? 'A promo code with that name already exists.' : error.message);
+      await audit(s, 'promo.create', String(data.id), row);
+      return json({ ok: true, id: data.id });
+    }
+    if (id && method === 'PATCH') {
+      const row = cleanPromo(await body<Row>(request), true);
+      const { error } = await s.svc.from('promo_codes').update(row).eq('id', Number(id));
+      if (error) throw new HttpError(400, error.message);
+      await audit(s, 'promo.update', id, row);
+      return json({ ok: true });
+    }
+    if (id && method === 'DELETE') {
+      // Used codes are switched off instead, so payment history keeps showing them.
+      const { count } = await s.svc.from('payments').select('id', { count: 'exact', head: true }).eq('promo_code_id', Number(id));
+      const { error } = count
+        ? await s.svc.from('promo_codes').update({ active: false }).eq('id', Number(id))
+        : await s.svc.from('promo_codes').delete().eq('id', Number(id));
+      if (error) throw new HttpError(400, error.message);
+      await audit(s, count ? 'promo.deactivate' : 'promo.delete', id);
       return json({ ok: true, hidden: Boolean(count) });
     }
   }
@@ -793,6 +862,9 @@ function toPayment(r: Row): Payment {
     planName: r.plans?.name ?? r.plan_id,
     methodLabel: r.payment_methods?.label ?? null,
     amountPhp: r.amount_php,
+    originalAmountPhp: r.original_amount_php ?? null,
+    discountPhp: r.discount_php ?? 0,
+    promoCode: r.promo_codes?.code ?? null,
     referenceNo: r.reference_no,
     payerName: r.payer_name,
     note: r.note,
@@ -861,6 +933,43 @@ function cleanMethod(b: Row, partial: boolean) {
   return row;
 }
 
+function cleanPromo(b: Row, partial: boolean) {
+  const row: Row = {};
+  const need = (k: string) => !partial || k in b;
+  if (!partial) {
+    const code = str(b.code, 30).toUpperCase();
+    if (!PROMO_CODE_RE.test(code)) throw new HttpError(400, 'Use 3 to 30 letters, numbers or dashes for the code, e.g. LAUNCH50.');
+    row.code = code;
+  }
+  if (need('kind')) {
+    if (b.kind !== 'percent' && b.kind !== 'fixed') throw new HttpError(400, 'Pick percentage or fixed amount.');
+    row.kind = b.kind;
+  }
+  if (need('value')) {
+    const kind = row.kind ?? b.kind;
+    const v = optInt(b.value, 1, kind === 'percent' ? 100 : 1000000);
+    if (v === null) throw new HttpError(400, kind === 'percent' ? 'Enter a percentage from 1 to 100.' : 'Enter the pesos off.');
+    row.value = v;
+  }
+  if (need('planIds')) {
+    if (b.planIds === null || b.planIds === undefined) row.plan_ids = null;
+    else if (!Array.isArray(b.planIds)) throw new HttpError(400, 'Plans must be a list.');
+    else {
+      const ids = b.planIds.map((x: unknown) => str(x, 40)).filter((x: string) => /^[a-z0-9-]{2,40}$/.test(x));
+      row.plan_ids = ids.length ? ids : null;
+    }
+  }
+  if (need('maxUses')) row.max_uses = optInt(b.maxUses, 1, 1000000);
+  if (need('perUserLimit')) row.per_user_limit = optInt(b.perUserLimit, 1, 1000) ?? 1;
+  const date = (v: unknown) => (typeof v === 'string' && v && !Number.isNaN(Date.parse(v)) ? new Date(v).toISOString() : null);
+  if (need('startsAt')) row.starts_at = date(b.startsAt);
+  if (need('endsAt')) row.ends_at = date(b.endsAt);
+  if (row.starts_at && row.ends_at && row.ends_at <= row.starts_at) throw new HttpError(400, 'The end date must be after the start date.');
+  if ('active' in b || !partial) row.active = b.active !== false;
+  if (need('note')) row.note = optStr(b.note, 200);
+  return row;
+}
+
 function cleanPlanPatch(b: Row) {
   const row: Row = {};
   if ('name' in b) {
@@ -895,7 +1004,7 @@ async function exportUser(svc: SupabaseClient, id: string) {
     svc.from('feedback').select('rating, message, allow_testimonial, display_name, display_role, status, created_at').eq('user_id', id),
     svc.from('question_reports').select('question_id, reason, note, status, created_at').eq('user_id', id),
     svc.from('referrals').select('status, referrer_days, referee_days, created_at, qualified_at').or(`referrer_id.eq.${id},referee_id.eq.${id}`),
-    svc.from('payments').select('plan_id, amount_php, reference_no, payer_name, status, days_granted, created_at, reviewed_at').eq('user_id', id),
+    svc.from('payments').select('plan_id, amount_php, original_amount_php, discount_php, reference_no, payer_name, status, days_granted, created_at, reviewed_at').eq('user_id', id),
   ]);
   const u = auth.user;
   return {

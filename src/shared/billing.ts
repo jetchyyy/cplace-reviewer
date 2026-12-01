@@ -38,7 +38,12 @@ export interface Payment {
   planId: string;
   planName: string;
   methodLabel: string | null;
+  /** What the user pays (after any promo discount). */
   amountPhp: number;
+  /** Plan price before the discount (null on payments made before promo codes). */
+  originalAmountPhp: number | null;
+  discountPhp: number;
+  promoCode: string | null;
   referenceNo: string;
   payerName: string;
   note: string | null;
@@ -73,6 +78,7 @@ export interface SubmitPaymentBody {
   referenceNo: string;
   payerName: string;
   note?: string;
+  promoCode?: string;
 }
 
 export const ORG_TYPES = ['school', 'council', 'review-center', 'jpia', 'other'] as const;
@@ -123,3 +129,47 @@ export type PlanInput = Partial<Omit<Plan, 'id' | 'kind'>>;
 
 /** Largest QR data URL the database accepts (characters). */
 export const QR_MAX_CHARS = 700_000;
+
+export type PromoKind = 'percent' | 'fixed';
+
+/** POST /api/promo/quote body { planId, code? } → PromoQuote */
+export interface PromoQuote {
+  ok: boolean;
+  error?: string;
+  planId?: string;
+  originalPhp?: number;
+  discountPhp?: number;
+  finalPhp?: number;
+  code?: string;
+  kind?: PromoKind;
+  value?: number;
+}
+
+export interface PromoCode {
+  id: number;
+  code: string;
+  kind: PromoKind;
+  /** percent: 1-100. fixed: pesos off. */
+  value: number;
+  /** null = every paid plan. */
+  planIds: string[] | null;
+  /** null = unlimited. */
+  maxUses: number | null;
+  perUserLimit: number;
+  startsAt: string | null;
+  endsAt: string | null;
+  active: boolean;
+  note: string | null;
+  createdAt: string;
+  /** Pending + approved payments using it. */
+  uses: number;
+  /** Approved payments using it. */
+  approvedUses: number;
+  /** Total pesos discounted on approved payments. */
+  discountGivenPhp: number;
+}
+
+/** POST /api/admin/promos and PATCH /api/admin/promos/:id (PATCH may send a subset; code can't change). */
+export type PromoCodeInput = Pick<PromoCode, 'code' | 'kind' | 'value' | 'planIds' | 'maxUses' | 'perUserLimit' | 'startsAt' | 'endsAt' | 'active' | 'note'>;
+
+export const PROMO_CODE_RE = /^[A-Z0-9-]{3,30}$/;
