@@ -10,6 +10,7 @@ import {
   School,
   ScrollText,
   ShieldCheck,
+  TicketPercent,
   Users,
   Wallet,
 } from 'lucide-react';
@@ -24,6 +25,7 @@ import UsersPage from './UsersPage';
 import UserDetail from './UserDetail';
 import Payments from './Payments';
 import Billing from './Billing';
+import Promos from './Promos';
 import Partners from './Partners';
 import Content from './Content';
 import FeedbackAdmin from './FeedbackAdmin';
@@ -35,6 +37,7 @@ const NAV = [
   { to: '/admin/users', label: 'Users', icon: Users, end: false },
   { to: '/admin/payments', label: 'Payments', icon: Wallet, end: false },
   { to: '/admin/billing', label: 'Plans & payment setup', icon: CreditCard, end: false },
+  { to: '/admin/promos', label: 'Promo codes', icon: TicketPercent, end: false },
   { to: '/admin/partners', label: 'Partners', icon: School, end: false },
   { to: '/admin/content', label: 'Content', icon: FileWarning, end: false },
   { to: '/admin/feedback', label: 'Feedback', icon: MessageSquareHeart, end: false },
@@ -103,6 +106,7 @@ const AdminApp: React.FC = () => {
             <Route path="users/:id" element={<UserDetail />} />
             <Route path="payments" element={<Payments />} />
             <Route path="billing" element={<Billing />} />
+            <Route path="promos" element={<Promos />} />
             <Route path="partners" element={<Partners />} />
             <Route path="content" element={<Content />} />
             <Route path="feedback" element={<FeedbackAdmin />} />

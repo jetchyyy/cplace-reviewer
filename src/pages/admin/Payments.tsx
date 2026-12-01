@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Check, Copy, RefreshCw, X } from 'lucide-react';
+import { Check, Copy, RefreshCw, TicketPercent, X } from 'lucide-react';
 import { api } from '../../lib/api';
 import { formatPhp } from '../../lib/plan';
 import { proDaysLeft } from '../../lib/referral';
@@ -16,6 +16,14 @@ interface ReviewResponse {
 }
 
 const displayName = (p: AdminPayment) => p.userName || p.userEmail || 'this user';
+
+const promoMath = (p: AdminPayment) => {
+  const original = p.originalAmountPhp ?? p.amountPhp + p.discountPhp;
+  return `${formatPhp(original)} − ${formatPhp(p.discountPhp)} promo = ${formatPhp(p.amountPhp)}`;
+};
+
+const methodText = (p: AdminPayment) =>
+  p.methodLabel || (p.amountPhp === 0 ? 'No payment needed' : 'Removed method');
 
 const ProBadge: React.FC<{ proUntil: string | null }> = ({ proUntil }) => {
   const days = proDaysLeft(proUntil);
@@ -70,6 +78,7 @@ const PaymentCard: React.FC<{
         </div>
         <div className="flex flex-wrap items-center gap-1.5 shrink-0">
           <ProBadge proUntil={p.proUntil} />
+          {p.amountPhp === 0 && <Badge tone="green">Free with promo</Badge>}
           {p.status === 'pending' && <Badge tone="orange">Waiting</Badge>}
           {p.status === 'approved' && (
             <Badge tone="green">Approved{p.daysGranted ? ` · +${p.daysGranted}d` : ''}</Badge>
@@ -94,6 +103,26 @@ const PaymentCard: React.FC<{
         </Btn>
       </div>
 
+      {(p.promoCode || p.amountPhp === 0) && (
+        <div className="rounded-xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-900/50 px-3.5 py-2.5 mb-4 text-sm space-y-1">
+          {p.promoCode && (
+            <div className="flex flex-wrap items-center gap-2 text-slate-800 dark:text-slate-100">
+              <TicketPercent className="w-4 h-4 text-blue-600 dark:text-blue-400 shrink-0" aria-hidden />
+              <span className="font-mono font-bold tracking-wide">{p.promoCode}</span>
+              <span className="text-slate-400" aria-hidden>
+                ·
+              </span>
+              <span className="tabular-nums text-slate-700 dark:text-slate-200">{promoMath(p)}</span>
+            </div>
+          )}
+          {p.amountPhp === 0 && (
+            <p className="text-xs text-slate-600 dark:text-slate-300">
+              No money to check — this plan is 100% covered by the promo code. Only verify the code before approving.
+            </p>
+          )}
+        </div>
+      )}
+
       <dl className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-x-4 gap-y-2.5 text-sm">
         <div>
           <dt className="text-xs text-slate-500 dark:text-slate-400">Plan</dt>
@@ -105,7 +134,7 @@ const PaymentCard: React.FC<{
         </div>
         <div>
           <dt className="text-xs text-slate-500 dark:text-slate-400">Method</dt>
-          <dd className="text-slate-700 dark:text-slate-200">{p.methodLabel || 'Removed method'}</dd>
+          <dd className="text-slate-700 dark:text-slate-200">{methodText(p)}</dd>
         </div>
         <div>
           <dt className="text-xs text-slate-500 dark:text-slate-400">Payer name</dt>
@@ -296,11 +325,29 @@ const Payments: React.FC = () => {
             <p className="text-sm text-slate-700 dark:text-slate-200">
               Adds the <strong>{approving.planName}</strong> days of Pro to <strong>{displayName(approving)}</strong>.
             </p>
+            {approving.amountPhp === 0 && (
+              <div className="rounded-xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-900/50 px-3.5 py-2.5 flex flex-wrap items-center gap-2 text-xs text-slate-700 dark:text-slate-200">
+                <Badge tone="green">Free with promo</Badge>
+                <span>No money to check — only confirm the promo code.</span>
+              </div>
+            )}
             <dl className="rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-3.5 grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-sm">
               <dt className="text-slate-500">Amount</dt>
               <dd className="font-semibold tabular-nums text-slate-900 dark:text-slate-50">{formatPhp(approving.amountPhp)}</dd>
+              {approving.promoCode && (
+                <>
+                  <dt className="text-slate-500">Promo</dt>
+                  <dd className="text-slate-800 dark:text-slate-100">
+                    <span className="font-mono font-semibold">{approving.promoCode}</span>
+                    <span className="text-slate-400 mx-1.5" aria-hidden>
+                      ·
+                    </span>
+                    <span className="tabular-nums">{promoMath(approving)}</span>
+                  </dd>
+                </>
+              )}
               <dt className="text-slate-500">Method</dt>
-              <dd className="text-slate-800 dark:text-slate-100">{approving.methodLabel || 'Removed method'}</dd>
+              <dd className="text-slate-800 dark:text-slate-100">{methodText(approving)}</dd>
               <dt className="text-slate-500">Reference</dt>
               <dd className="font-mono font-bold text-slate-900 dark:text-slate-50 break-all">{approving.referenceNo}</dd>
               <dt className="text-slate-500">Payer</dt>
