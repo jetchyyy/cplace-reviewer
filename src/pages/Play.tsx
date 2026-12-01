@@ -7,6 +7,7 @@ import { RankCard } from '../components/play/RankCard';
 import { MissionList } from '../components/play/MissionList';
 import { BadgeShelf } from '../components/play/BadgeShelf';
 import { PlayFilters } from '../components/play/PlayFilters';
+import { FreeQuestionsHint } from '../components/plan/FreeQuestionsHint';
 import { useGameProgress } from '../hooks/useGameProgress';
 import { usePlayFilters } from '../hooks/usePlayFilters';
 import { RANKS, rankForXp } from '../game/xp';
@@ -88,7 +89,10 @@ export const Play: React.FC = () => {
 
       <section aria-labelledby="games-title" className="mb-8">
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-4">
-          <h2 id="games-title" className="font-display font-bold text-lg text-slate-900 dark:text-slate-50">Choose a game</h2>
+          <div className="flex flex-wrap items-center gap-3">
+            <h2 id="games-title" className="font-display font-bold text-lg text-slate-900 dark:text-slate-50">Choose a game</h2>
+            <FreeQuestionsHint />
+          </div>
           <PlayFilters subject={subject} type={type} topic={topic} onChange={setFilters} />
         </div>
         <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4">

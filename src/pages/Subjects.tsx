@@ -15,6 +15,7 @@ import { PageWrapper } from '../components/layout/PageWrapper';
 import { Breadcrumb } from '../components/common/Breadcrumb';
 import { Card } from '../components/common/Card';
 import { Button } from '../components/common/Button';
+import { FreeQuestionsHint } from '../components/plan/FreeQuestionsHint';
 import subjectsData from '../data/subjects.json';
 import farData from '../data/quizzes/far.json';
 import afarData from '../data/quizzes/afar.json';
@@ -102,9 +103,12 @@ export const Subjects: React.FC = () => {
         <Breadcrumb items={[{ label: 'Subjects' }]} />
 
         <div className="text-left mb-8">
-          <h2 className="font-display font-extrabold text-2xl md:text-3xl text-slate-900 dark:text-white leading-tight">
-            CPALE Subjects
-          </h2>
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <h2 className="font-display font-extrabold text-2xl md:text-3xl text-slate-900 dark:text-white leading-tight">
+              CPALE Subjects
+            </h2>
+            <FreeQuestionsHint />
+          </div>
           <p className="text-xs md:text-sm text-slate-500 dark:text-slate-400 mt-1.5 leading-relaxed max-w-xl">
             Select an accountancy subject to review its detailed syllabus coverage, estimate study schedules, practice MCQ sets, and flip index flashcards.
           </p>
@@ -290,9 +294,12 @@ export const Subjects: React.FC = () => {
           
           {/* Quick study widgets */}
           <Card className="p-6 space-y-6">
-            <h4 className="font-display font-bold text-sm text-slate-800 dark:text-slate-100 uppercase tracking-wider pb-3 border-b border-slate-100 dark:border-slate-800">
-              Study Actions
-            </h4>
+            <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-100 dark:border-slate-800">
+              <h4 className="font-display font-bold text-sm text-slate-800 dark:text-slate-100 uppercase tracking-wider">
+                Study Actions
+              </h4>
+              <FreeQuestionsHint />
+            </div>
 
             {/* Question type: theory vs problem solving */}
             <div className="space-y-2">

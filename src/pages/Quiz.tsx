@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { useSearchParams, useNavigate } from 'react-router-dom';
 import { HelpCircle, AlertCircle, ArrowLeft, ChevronRight, Bookmark } from 'lucide-react';
 import { PageWrapper } from '../components/layout/PageWrapper';
@@ -8,7 +8,9 @@ import { Timer } from '../components/quiz/Timer';
 import { ProgressBar } from '../components/quiz/ProgressBar';
 import { QuestionCard } from '../components/quiz/QuestionCard';
 import { ScoreModal } from '../components/quiz/ScoreModal';
+import { UpgradePrompt } from '../components/plan/UpgradePrompt';
 import { useQuiz } from '../hooks/useQuiz';
+import { useFreeLimits } from '../lib/plan';
 import { shuffleArray } from '../lib/utils';
 import { QUESTION_TYPE_LABELS, filterByQuestionType, parseQuestionType } from '../lib/questionCategory';
 import { parseTopic } from '../lib/topics';
@@ -34,6 +36,11 @@ const questionsMap: Record<string, Question[]> = {
 export const Quiz: React.FC = () => {
   const [searchParams] = useSearchParams();
   const navigate = useNavigate();
+  const { isPro, remainingQuestions, dailyLimit } = useFreeLimits();
+  const [allowed] = useState(() => isPro || remainingQuestions > 0);
+  const initialRemainingRef = useRef(remainingQuestions);
+  const [hitLimit, setHitLimit] = useState(false);
+  const blocked = !isPro && (!allowed || hitLimit);
   const [subjectId, setSubjectId] = useState('');
   const [quizQuestions, setQuizQuestions] = useState<Question[]>([]);
   const [isReady, setIsReady] = useState(false);
@@ -79,10 +86,28 @@ export const Quiz: React.FC = () => {
     toggleBookmark,
     isBookmarked,
     finishQuiz,
+    recordPartialProgress,
     isFinished,
+    setIsPaused,
     timeSpent,
     score
   } = useQuiz(subjectId, quizQuestions, false);
+
+  useEffect(() => {
+    setIsPaused(blocked);
+  }, [blocked, setIsPaused]);
+
+  if (blocked) {
+    return (
+      <PageWrapper>
+        <UpgradePrompt
+          variant="modal"
+          title="Daily question limit reached"
+          message={`You've answered all ${dailyLimit} free questions for today — resets at midnight, or unlock unlimited practice with Pro.`}
+        />
+      </PageWrapper>
+    );
+  }
 
   if (!isReady || quizQuestions.length === 0) {
     return (
@@ -99,14 +124,19 @@ export const Quiz: React.FC = () => {
   const hasSelected = selectedAnswers[currentIdx] !== undefined;
 
   const handleNext = () => {
-    if (currentIdx < totalQuestions - 1) {
-      setCurrentIdx(currentIdx + 1);
-    } else {
+    const answeredSoFar = Object.keys(selectedAnswers).length;
+    if (currentIdx === totalQuestions - 1) {
       finishQuiz();
+    } else if (!isPro && answeredSoFar >= initialRemainingRef.current) {
+      recordPartialProgress();
+      setHitLimit(true);
+    } else {
+      setCurrentIdx(currentIdx + 1);
     }
   };
 
   const handleBackToSubject = () => {
+    if (!isFinished) recordPartialProgress();
     navigate(`/subjects?code=${subjectId}`);
   };
 

@@ -8,11 +8,14 @@ import { GameHeader } from '../../components/play/GameHeader';
 import { NotEnoughItems } from '../../components/play/NotEnoughItems';
 import { GameQuestion } from '../../components/play/GameQuestion';
 import { GameReview } from '../../components/play/GameReview';
+import { UpgradePrompt } from '../../components/plan/UpgradePrompt';
+import { FreeQuestionsHint } from '../../components/plan/FreeQuestionsHint';
 import type { ReviewItem } from '../../game/review';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { getPool, subjectOf } from '../../data/questionBank';
 import { logMistake, recordStudyActivity } from '../../lib/activity';
+import { readDailyActivity, remainingFreeQuestions, useFreeLimits } from '../../lib/plan';
 import { shuffleArray } from '../../lib/utils';
 import { BADGES } from '../../game/badges';
 import type { Mission } from '../../game/missions';
@@ -24,9 +27,11 @@ export const QuickRun: React.FC = () => {
   const navigate = useNavigate();
   const { subject, type, topic, query } = usePlayFilters();
   const { record } = useGameProgress();
+  const { isPro, remainingQuestions, dailyLimit } = useFreeLimits();
   const pool = useMemo(() => getPool(subject, type, topic), [subject, type, topic]);
 
   const [phase, setPhase] = useState<Phase>('setup');
+  const [hitLimit, setHitLimit] = useState(false);
   const [questions, setQuestions] = useState<Question[]>([]);
   const [idx, setIdx] = useState(0);
   const [answered, setAnswered] = useState(false);
@@ -38,8 +43,19 @@ export const QuickRun: React.FC = () => {
   const [badges, setBadges] = useState<string[]>([]);
   const [review, setReview] = useState<ReviewItem[]>([]);
   const startedAt = useRef(0);
+  const initialRemainingRef = useRef(remainingQuestions);
+  const loggedRef = useRef(false);
 
-  const exit = () => navigate(`/play${query}`);
+  const logRunActivity = (count: number, correct: number) => {
+    if (loggedRef.current || count <= 0) return;
+    loggedRef.current = true;
+    recordStudyActivity({ questionsAnswered: count, correct, seconds: (Date.now() - startedAt.current) / 1000 });
+  };
+
+  const exit = () => {
+    if (phase === 'play') logRunActivity(review.length, correctCount);
+    navigate(`/play${query}`);
+  };
   const absorb = (r: { xpGained: number; completedMissions: Mission[]; newBadges: string[] }) => {
     setXp((v) => v + r.xpGained);
     if (r.completedMissions.length) setMissions((m) => [...m, ...r.completedMissions]);
@@ -47,6 +63,14 @@ export const QuickRun: React.FC = () => {
   };
 
   const start = (length: number) => {
+    const freshRemaining = remainingFreeQuestions(readDailyActivity());
+    if (!isPro && freshRemaining <= 0) {
+      setHitLimit(true);
+      return;
+    }
+    initialRemainingRef.current = freshRemaining;
+    loggedRef.current = false;
+    setHitLimit(false);
     setQuestions(shuffleArray(pool).slice(0, Math.min(length, pool.length)));
     setIdx(0);
     setAnswered(false);
@@ -75,14 +99,31 @@ export const QuickRun: React.FC = () => {
 
   const next = () => {
     if (idx < questions.length - 1) {
+      if (!isPro && idx + 1 >= initialRemainingRef.current) {
+        logRunActivity(idx + 1, correctCount);
+        setHitLimit(true);
+        return;
+      }
       setIdx(idx + 1);
       setAnswered(false);
       return;
     }
     absorb(record({ type: 'run_complete', correct: correctCount, total: questions.length }));
-    recordStudyActivity({ questionsAnswered: questions.length, correct: correctCount, seconds: (Date.now() - startedAt.current) / 1000 });
+    logRunActivity(questions.length, correctCount);
     setPhase('done');
   };
+
+  if (!isPro && (hitLimit || (phase === 'setup' && remainingQuestions <= 0))) {
+    return (
+      <PageWrapper>
+        <UpgradePrompt
+          variant="modal"
+          title="Daily question limit reached"
+          message={`You've answered all ${dailyLimit} free questions for today — resets at midnight, or unlock unlimited practice with Pro.`}
+        />
+      </PageWrapper>
+    );
+  }
 
   if (pool.length === 0) {
     return (
@@ -109,6 +150,7 @@ export const QuickRun: React.FC = () => {
               </Button>
             ))}
           </div>
+          <FreeQuestionsHint className="mt-4" />
         </Card>
       </PageWrapper>
     );

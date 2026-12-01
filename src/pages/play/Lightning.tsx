@@ -8,11 +8,14 @@ import { GameHeader } from '../../components/play/GameHeader';
 import { NotEnoughItems } from '../../components/play/NotEnoughItems';
 import { byTopic } from '../../lib/topics';
 import { GameReview } from '../../components/play/GameReview';
+import { UpgradePrompt } from '../../components/plan/UpgradePrompt';
+import { FreeQuestionsHint } from '../../components/plan/FreeQuestionsHint';
 import type { ReviewItem } from '../../game/review';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { shuffleWith } from '../../game/random';
 import { recordStudyActivity } from '../../lib/activity';
+import { readDailyActivity, remainingFreeQuestions, useFreeLimits } from '../../lib/plan';
 import lightningRaw from '../../data/lightning';
 import type { LightningItem } from '../../types';
 
@@ -26,9 +29,11 @@ export const Lightning: React.FC = () => {
   const navigate = useNavigate();
   const { subject, topic, query } = usePlayFilters();
   const { progress, record } = useGameProgress();
+  const { isPro, remainingQuestions, dailyLimit } = useFreeLimits();
   const pool = useMemo(() => byTopic(ITEMS.filter((i) => subject === 'ALL' || i.subjectCode === subject), topic), [subject, topic]);
 
   const [phase, setPhase] = useState<Phase>('ready');
+  const [hitLimit, setHitLimit] = useState(false);
   const [deck, setDeck] = useState<LightningItem[]>([]);
   const [pos, setPos] = useState(0);
   const [score, setScore] = useState(0);
@@ -39,8 +44,23 @@ export const Lightning: React.FC = () => {
   const [review, setReview] = useState<ReviewItem[]>([]);
   const lastTick = useRef(0);
   const finishedRef = useRef(false);
+  const remainingRef = useRef(ROUND_MS);
+  const initialRemainingRef = useRef(remainingQuestions);
+  const feedbackTimerRef = useRef<number | null>(null);
 
-  const exit = () => navigate(`/play${query}`);
+  remainingRef.current = remaining;
+
+  useEffect(() => () => {
+    if (feedbackTimerRef.current !== null) window.clearTimeout(feedbackTimerRef.current);
+  }, []);
+
+  const exit = () => {
+    if (phase === 'play' && !finishedRef.current && answered > 0) {
+      finishedRef.current = true;
+      recordStudyActivity({ questionsAnswered: answered, correct: score, seconds: (ROUND_MS - remainingRef.current) / 1000 });
+    }
+    navigate(`/play${query}`);
+  };
   const best = progress.best[`lightning:${subject}`];
 
   const finish = useCallback(
@@ -50,14 +70,14 @@ export const Lightning: React.FC = () => {
       setPhase('done');
       const r = record({ type: 'lightning_complete', subject, score: finalScore });
       setXp(r.xpGained);
-      recordStudyActivity({ questionsAnswered: finalAnswered, correct: finalScore, seconds: (ROUND_MS - remaining) / 1000 });
+      recordStudyActivity({ questionsAnswered: finalAnswered, correct: finalScore, seconds: (ROUND_MS - remainingRef.current) / 1000 });
     },
-    [record, subject, remaining],
+    [record, subject],
   );
 
   // countdown that pauses while the tab is hidden
   useEffect(() => {
-    if (phase !== 'play') return;
+    if (phase !== 'play' || hitLimit) return;
     lastTick.current = Date.now();
     const t = setInterval(() => {
       const now = Date.now();
@@ -66,13 +86,20 @@ export const Lightning: React.FC = () => {
       setRemaining((r) => Math.max(0, r - delta));
     }, 100);
     return () => clearInterval(t);
-  }, [phase]);
+  }, [phase, hitLimit]);
 
   useEffect(() => {
-    if (phase === 'play' && remaining === 0) finish(score, answered);
-  }, [remaining, phase, finish, score, answered]);
+    if (phase === 'play' && !hitLimit && remaining === 0) finish(score, answered);
+  }, [remaining, phase, hitLimit, finish, score, answered]);
 
   const start = () => {
+    const freshRemaining = remainingFreeQuestions(readDailyActivity());
+    if (!isPro && freshRemaining <= 0) {
+      setHitLimit(true);
+      return;
+    }
+    initialRemainingRef.current = freshRemaining;
+    setHitLimit(false);
     setDeck(shuffleWith(Math.random, pool));
     setPos(0);
     setScore(0);
@@ -86,7 +113,7 @@ export const Lightning: React.FC = () => {
   };
 
   const answer = (saidTrue: boolean) => {
-    if (phase !== 'play' || feedback) return;
+    if (phase !== 'play' || feedback || hitLimit) return;
     const item = deck[pos];
     const correct = saidTrue === item.isTrue;
     const nextScore = score + (correct ? 1 : 0);
@@ -95,16 +122,22 @@ export const Lightning: React.FC = () => {
     setAnswered(nextAnswered);
     setFeedback({ correct, item });
     setReview((r) => [...r, { id: item.id, prompt: item.statement, correct, yourAnswer: saidTrue ? 'True' : 'False', correctAnswer: item.isTrue ? 'True' : 'False', explanation: item.correction, tag: item.subjectCode }]);
-    setTimeout(() => {
+    feedbackTimerRef.current = window.setTimeout(() => {
+      feedbackTimerRef.current = null;
       setFeedback(null);
+      if (finishedRef.current) return;
       if (pos + 1 >= deck.length) finish(nextScore, nextAnswered);
-      else setPos((p) => p + 1);
+      else if (!isPro && nextAnswered >= initialRemainingRef.current) {
+        finishedRef.current = true;
+        recordStudyActivity({ questionsAnswered: nextAnswered, correct: nextScore, seconds: (ROUND_MS - remainingRef.current) / 1000 });
+        setHitLimit(true);
+      } else setPos((p) => p + 1);
     }, correct ? 450 : FEEDBACK_MS);
   };
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (phase !== 'play') return;
+      if (phase !== 'play' || hitLimit) return;
       const k = e.key.toLowerCase();
       if (k === 't' || e.key === 'ArrowRight') answer(true);
       else if (k === 'f' || e.key === 'ArrowLeft') answer(false);
@@ -112,6 +145,18 @@ export const Lightning: React.FC = () => {
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   });
+
+  if (!isPro && (hitLimit || (phase === 'ready' && remainingQuestions <= 0))) {
+    return (
+      <PageWrapper>
+        <UpgradePrompt
+          variant="modal"
+          title="Daily question limit reached"
+          message={`You've answered all ${dailyLimit} free questions for today — resets at midnight, or unlock unlimited practice with Pro.`}
+        />
+      </PageWrapper>
+    );
+  }
 
   const secs = Math.ceil(remaining / 1000);
   const timer = (
@@ -142,7 +187,10 @@ export const Lightning: React.FC = () => {
           </p>
           {best !== undefined && <p className="text-sm text-slate-500 dark:text-slate-400">Your best: {best}</p>}
           <p className="text-xs text-slate-500 dark:text-slate-400">Keys: T or → for True, F or ← for False.</p>
-          <Button variant="accent" onClick={start} disabled={pool.length === 0}>Start</Button>
+          <div>
+            <Button variant="accent" onClick={start} disabled={pool.length === 0}>Start</Button>
+          </div>
+          <FreeQuestionsHint />
         </Card>
       </PageWrapper>
     );

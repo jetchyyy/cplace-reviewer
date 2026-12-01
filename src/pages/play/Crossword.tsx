@@ -8,12 +8,14 @@ import { GameHeader } from '../../components/play/GameHeader';
 import { NotEnoughItems } from '../../components/play/NotEnoughItems';
 import { byTopic } from '../../lib/topics';
 import { GameReview } from '../../components/play/GameReview';
+import { UpgradePrompt } from '../../components/plan/UpgradePrompt';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { generateCrossword, type PlacedWord } from '../../game/crossword';
 import { dateKey } from '../../game/random';
 import { crosswordReward } from '../../game/xp';
 import { recordStudyActivity } from '../../lib/activity';
+import { readDailyActivity, remainingFreeQuestions, useFreeLimits } from '../../lib/plan';
 import glossaryRaw from '../../data/glossary';
 import type { GlossaryEntry } from '../../types';
 
@@ -41,6 +43,10 @@ export const Crossword: React.FC = () => {
   const navigate = useNavigate();
   const { subject, topic, query } = usePlayFilters();
   const { record } = useGameProgress();
+  const { isPro, remainingQuestions, dailyLimit } = useFreeLimits();
+  const [allowed] = useState(() => isPro || remainingQuestions > 0);
+  const [hitLimit, setHitLimit] = useState(false);
+  const blocked = !isPro && (!allowed || hitLimit);
   const [seed, setSeed] = useState(() => `daily:${subject}:${topic ?? 'all'}:${dateKey()}`);
   useEffect(() => setSeed(`daily:${subject}:${topic ?? 'all'}:${dateKey()}`), [subject, topic]);
 
@@ -187,6 +193,26 @@ export const Crossword: React.FC = () => {
 
   const exit = () => navigate(`/play${query}`);
 
+  const startNewPuzzle = () => {
+    if (!isPro && remainingFreeQuestions(readDailyActivity()) <= 0) {
+      setHitLimit(true);
+      return;
+    }
+    setSeed(`random:${subject}:${Date.now()}`);
+  };
+
+  if (blocked) {
+    return (
+      <PageWrapper>
+        <UpgradePrompt
+          variant="modal"
+          title="Daily question limit reached"
+          message={`You've answered all ${dailyLimit} free questions for today — resets at midnight, or unlock unlimited practice with Pro.`}
+        />
+      </PageWrapper>
+    );
+  }
+
   if (puzzle.words.length < 2) {
     return (
       <PageWrapper>
@@ -227,7 +253,7 @@ export const Crossword: React.FC = () => {
           right={
             <>
               <Button size="sm" variant="secondary" onClick={hint} disabled={done}><Lightbulb className="w-4 h-4 mr-1" aria-hidden />Hint</Button>
-              <Button size="sm" variant="ghost" onClick={() => setSeed(`random:${subject}:${Date.now()}`)} aria-label="New puzzle"><RefreshCw className="w-4 h-4" /></Button>
+              <Button size="sm" variant="ghost" onClick={startNewPuzzle} aria-label="New puzzle"><RefreshCw className="w-4 h-4" /></Button>
             </>
           }
         />
@@ -251,7 +277,7 @@ export const Crossword: React.FC = () => {
                 }))}
               />
             </div>
-            <Button className="mt-3" variant="accent" onClick={() => setSeed(`random:${subject}:${Date.now()}`)}>New puzzle</Button>
+            <Button className="mt-3" variant="accent" onClick={startNewPuzzle}>New puzzle</Button>
           </Card>
         )}
 

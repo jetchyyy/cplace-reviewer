@@ -9,12 +9,15 @@ import { GameHeader } from '../../components/play/GameHeader';
 import { NotEnoughItems } from '../../components/play/NotEnoughItems';
 import { GameQuestion } from '../../components/play/GameQuestion';
 import { GameReview } from '../../components/play/GameReview';
+import { UpgradePrompt } from '../../components/plan/UpgradePrompt';
+import { FreeQuestionsHint } from '../../components/plan/FreeQuestionsHint';
 import type { ReviewItem } from '../../game/review';
 import { SnlBoard } from '../../components/play/SnlBoard';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { getPool, subjectOf } from '../../data/questionBank';
 import { logMistake, recordStudyActivity } from '../../lib/activity';
+import { readDailyActivity, remainingFreeQuestions, useFreeLimits } from '../../lib/plan';
 import {
   BOARDS,
   boardById,
@@ -33,6 +36,7 @@ export const SnakesLadders: React.FC = () => {
   const navigate = useNavigate();
   const { subject, type, topic, query } = usePlayFilters();
   const { record } = useGameProgress();
+  const { isPro, remainingQuestions, dailyLimit } = useFreeLimits();
   const pool = useMemo(() => getPool(subject, type, topic), [subject, type, topic]);
   const questionById = useMemo(() => new Map(pool.map((q) => [q.id, q])), [pool]);
 
@@ -41,6 +45,7 @@ export const SnakesLadders: React.FC = () => {
     return s && s.winner === null ? s : null;
   });
   const [state, setState] = useState<SnlState | null>(null);
+  const [hitLimit, setHitLimit] = useState(false);
 
   // Setup state
   const [mode, setMode] = useState<'ody' | 'room'>('ody');
@@ -56,9 +61,27 @@ export const SnakesLadders: React.FC = () => {
   const [review, setReview] = useState<ReviewItem[]>([]);
   const startedAt = useRef(Date.now());
   const p1Stats = useRef({ answered: 0, correct: 0 });
+  const loggedP1Ref = useRef({ answered: 0, correct: 0 });
+  const initialRemainingRef = useRef(remainingQuestions);
   const winRecorded = useRef(false);
 
-  const exit = () => navigate(`/play${query}`);
+  const flushP1Activity = () => {
+    const deltaAnswered = p1Stats.current.answered - loggedP1Ref.current.answered;
+    const deltaCorrect = p1Stats.current.correct - loggedP1Ref.current.correct;
+    if (deltaAnswered <= 0) return;
+    loggedP1Ref.current = { ...p1Stats.current };
+    recordStudyActivity({
+      questionsAnswered: deltaAnswered,
+      correct: deltaCorrect,
+      seconds: (Date.now() - startedAt.current) / 1000,
+    });
+    startedAt.current = Date.now();
+  };
+
+  const exit = () => {
+    flushP1Activity();
+    navigate(`/play${query}`);
+  };
 
   const commitState = (next: SnlState) => {
     setState(next);
@@ -72,6 +95,13 @@ export const SnakesLadders: React.FC = () => {
   };
 
   const startNew = () => {
+    const freshRemaining = remainingFreeQuestions(readDailyActivity());
+    if (!isPro && freshRemaining <= 0) {
+      setHitLimit(true);
+      return;
+    }
+    initialRemainingRef.current = freshRemaining;
+    setHitLimit(false);
     const activeNames = mode === 'ody' ? [names[0]?.trim() || 'You'] : names.slice(0, playerCount).map((n, i) => n.trim() || `Player ${i + 1}`);
     const s = createGame({
       mode,
@@ -86,6 +116,7 @@ export const SnakesLadders: React.FC = () => {
     setXpEarned(0);
     startedAt.current = Date.now();
     p1Stats.current = { answered: 0, correct: 0 };
+    loggedP1Ref.current = { answered: 0, correct: 0 };
     setReview([]);
     winRecorded.current = false;
     commitState(s);
@@ -93,11 +124,19 @@ export const SnakesLadders: React.FC = () => {
 
   const resumeSaved = () => {
     if (!saved) return;
+    const freshRemaining = remainingFreeQuestions(readDailyActivity());
+    if (!isPro && freshRemaining <= 0) {
+      setHitLimit(true);
+      return;
+    }
+    initialRemainingRef.current = freshRemaining;
+    setHitLimit(false);
     setPendingAnswered(null);
     setOdyStatus(null);
     setXpEarned(0);
     startedAt.current = Date.now();
     p1Stats.current = { answered: 0, correct: 0 };
+    loggedP1Ref.current = { answered: 0, correct: 0 };
     setReview([]);
     winRecorded.current = false;
     setState(saved);
@@ -111,17 +150,11 @@ export const SnakesLadders: React.FC = () => {
       const r = record({ type: 'snl_win' });
       setXpEarned((x) => x + r.xpGained);
     }
-    if (p1Stats.current.answered > 0) {
-      recordStudyActivity({
-        questionsAnswered: p1Stats.current.answered,
-        correct: p1Stats.current.correct,
-        seconds: (Date.now() - startedAt.current) / 1000,
-      });
-    }
+    flushP1Activity();
   }, [state, record]);
 
   const handleRoll = () => {
-    if (!state || state.pending || state.winner !== null) return;
+    if (!state || state.pending || state.winner !== null || hitLimit) return;
     if (state.players[state.turn]?.isOdy) return;
     const roll = Math.floor(Math.random() * 6) + 1;
     const next = rollDie(state, roll, Math.random);
@@ -131,7 +164,7 @@ export const SnakesLadders: React.FC = () => {
 
   // Automated Ody turn
   useEffect(() => {
-    if (!state || state.winner !== null) return;
+    if (!state || state.winner !== null || hitLimit) return;
     const current = state.players[state.turn];
     if (!current?.isOdy) return;
 
@@ -162,7 +195,7 @@ export const SnakesLadders: React.FC = () => {
       commitState(next);
     }, 850);
     return () => window.clearTimeout(t);
-  }, [state]);
+  }, [state, hitLimit]);
 
   const handleAnswered = (correct: boolean, chosenIdx: number) => {
     if (!state?.pending) return;
@@ -207,7 +240,23 @@ export const SnakesLadders: React.FC = () => {
     const next = resolvePending(state, pendingAnswered);
     setPendingAnswered(null);
     commitState(next);
+    if (next.winner === null && !isPro && p1Stats.current.answered >= initialRemainingRef.current) {
+      flushP1Activity();
+      setHitLimit(true);
+    }
   };
+
+  if (!isPro && (hitLimit || (!state && remainingQuestions <= 0))) {
+    return (
+      <PageWrapper>
+        <UpgradePrompt
+          variant="modal"
+          title="Daily question limit reached"
+          message={`You've answered all ${dailyLimit} free questions for today — resets at midnight, or unlock unlimited practice with Pro.`}
+        />
+      </PageWrapper>
+    );
+  }
 
   if (pool.length === 0) {
     return (
@@ -315,6 +364,9 @@ export const SnakesLadders: React.FC = () => {
             </div>
 
             <Button variant="accent" fullWidth size="lg" onClick={startNew}>Start game</Button>
+            <div className="text-center">
+              <FreeQuestionsHint />
+            </div>
           </Card>
         </div>
       </PageWrapper>

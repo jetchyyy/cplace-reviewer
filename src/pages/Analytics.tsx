@@ -8,10 +8,12 @@ import { ChartCard } from '../components/charts/ChartCard';
 import { SubjectRadarChart } from '../components/charts/SubjectRadarChart';
 import { PerformanceBarChart } from '../components/charts/PerformanceBarChart';
 import { StudyStreakLineChart } from '../components/charts/StudyStreakLineChart';
+import { UpgradePrompt } from '../components/plan/UpgradePrompt';
 import { loadProgress } from '../game/progress';
 import { dateKey } from '../game/random';
 import { liveStreak } from '../lib/activity';
 import { useSession } from '../lib/auth';
+import { useIsPro } from '../lib/plan';
 import { playQuery } from '../lib/topics';
 import { SUBJECT_CODES, type DailyActivity, type QuizSession, type UserStats } from '../types';
 
@@ -42,6 +44,7 @@ const studyTime = (minutes: number) => {
  */
 export const Analytics: React.FC = () => {
   const { session } = useSession();
+  const isPro = useIsPro();
 
   const data = useMemo(() => {
     const stats = readJson<Partial<UserStats> | null>('cpa-user-stats', null);
@@ -90,6 +93,99 @@ export const Analytics: React.FC = () => {
   const hasData = data.answered > 0 || data.minutes > 0;
   const practiceLink = (code: string) => `/play${playQuery({ subject: code as (typeof SUBJECT_CODES)[number], type: 'all', topic: null })}`;
 
+  const detailedBreakdown = (
+    <>
+      {/* Strongest / weakest */}
+      {(data.weakest || data.strongest) && (
+        <div className="grid md:grid-cols-2 gap-4 md:gap-6 mb-6">
+          {data.weakest && (
+            <Card className="p-5 flex items-center gap-4">
+              <span className="w-11 h-11 shrink-0 rounded-xl bg-blue-50 dark:bg-blue-950/40 flex items-center justify-center">
+                <TrendingDown className="w-5 h-5 text-blue-600 dark:text-blue-400" />
+              </span>
+              <div className="flex-1 min-w-0">
+                <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">Needs the most work</p>
+                <p className="font-display font-bold text-lg text-slate-900 dark:text-slate-50">
+                  {data.weakest.code} · {data.weakest.accuracy}%
+                </p>
+              </div>
+              <Link to={practiceLink(data.weakest.code)} className="shrink-0 inline-flex items-center h-10 px-4 rounded-xl bg-blue-500 hover:bg-blue-400 text-slate-900 text-sm font-semibold">
+                Practice <ArrowRight className="w-4 h-4 ml-1.5" />
+              </Link>
+            </Card>
+          )}
+          {data.strongest && (
+            <Card className="p-5 flex items-center gap-4">
+              <span className="w-11 h-11 shrink-0 rounded-xl bg-green-50 dark:bg-green-950/30 flex items-center justify-center">
+                <Target className="w-5 h-5 text-green-600 dark:text-green-400" />
+              </span>
+              <div>
+                <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">Your strongest subject</p>
+                <p className="font-display font-bold text-lg text-slate-900 dark:text-slate-50">
+                  {data.strongest.code} · {data.strongest.accuracy}%
+                </p>
+              </div>
+            </Card>
+          )}
+        </div>
+      )}
+
+      {/* Charts */}
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+        <ChartCard title="Accuracy by subject" subtitle="Pass mark is 75%. Subjects you haven't tried show 0.">
+          <SubjectRadarChart data={data.subjects.map((s) => ({ subject: s.code, score: s.accuracy ?? 0 }))} />
+        </ChartCard>
+        <ChartCard title="Correct vs incorrect" subtitle="Questions answered per subject">
+          <PerformanceBarChart data={data.subjects.map((s) => ({ subject: s.code, correct: s.correct, incorrect: s.answered - s.correct }))} />
+        </ChartCard>
+        <div className="md:col-span-2 lg:col-span-1">
+          <ChartCard title="Last 7 days" subtitle="Minutes spent studying per day">
+            <StudyStreakLineChart data={data.week.map((d) => ({ day: d.day, minutes: d.minutes }))} />
+          </ChartCard>
+        </div>
+      </div>
+
+      {/* Per-subject table: the exact numbers behind the charts */}
+      <Card className="p-5 overflow-hidden">
+        <h3 className="font-display font-bold text-base text-slate-800 dark:text-slate-100 mb-4">By subject</h3>
+        <div className="overflow-x-auto">
+          <table className="w-full text-sm">
+            <thead>
+              <tr className="text-left text-xs text-slate-500 dark:text-slate-400 border-b border-slate-100 dark:border-slate-800">
+                <th className="font-medium py-2 pr-4">Subject</th>
+                <th className="font-medium py-2 pr-4 text-right">Answered</th>
+                <th className="font-medium py-2 pr-4 text-right">Correct</th>
+                <th className="font-medium py-2 pr-4 text-right">Accuracy</th>
+                <th className="font-medium py-2" />
+              </tr>
+            </thead>
+            <tbody>
+              {data.subjects.map((s) => (
+                <tr key={s.code} className="border-b last:border-0 border-slate-100 dark:border-slate-800">
+                  <td className="py-2.5 pr-4 font-semibold text-slate-900 dark:text-slate-50">{s.code}</td>
+                  <td className="py-2.5 pr-4 text-right tabular-nums">{s.answered.toLocaleString('en-PH')}</td>
+                  <td className="py-2.5 pr-4 text-right tabular-nums">{s.correct.toLocaleString('en-PH')}</td>
+                  <td
+                    className={`py-2.5 pr-4 text-right tabular-nums font-semibold ${
+                      s.accuracy === null ? 'text-slate-400' : s.accuracy >= PASS ? 'text-green-600 dark:text-green-400' : 'text-red-600 dark:text-red-400'
+                    }`}
+                  >
+                    {s.accuracy === null ? '–' : `${s.accuracy}%`}
+                  </td>
+                  <td className="py-2.5 text-right">
+                    <Link to={practiceLink(s.code)} className="text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline whitespace-nowrap">
+                      Practice
+                    </Link>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </Card>
+    </>
+  );
+
   return (
     <PageWrapper>
       <div className="text-left mb-8">
@@ -136,94 +232,24 @@ export const Analytics: React.FC = () => {
             ))}
           </div>
 
-          {/* Strongest / weakest */}
-          {(data.weakest || data.strongest) && (
-            <div className="grid md:grid-cols-2 gap-4 md:gap-6 mb-6">
-              {data.weakest && (
-                <Card className="p-5 flex items-center gap-4">
-                  <span className="w-11 h-11 shrink-0 rounded-xl bg-blue-50 dark:bg-blue-950/40 flex items-center justify-center">
-                    <TrendingDown className="w-5 h-5 text-blue-600 dark:text-blue-400" />
-                  </span>
-                  <div className="flex-1 min-w-0">
-                    <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">Needs the most work</p>
-                    <p className="font-display font-bold text-lg text-slate-900 dark:text-slate-50">
-                      {data.weakest.code} · {data.weakest.accuracy}%
-                    </p>
-                  </div>
-                  <Link to={practiceLink(data.weakest.code)} className="shrink-0 inline-flex items-center h-10 px-4 rounded-xl bg-blue-500 hover:bg-blue-400 text-slate-900 text-sm font-semibold">
-                    Practice <ArrowRight className="w-4 h-4 ml-1.5" />
-                  </Link>
-                </Card>
-              )}
-              {data.strongest && (
-                <Card className="p-5 flex items-center gap-4">
-                  <span className="w-11 h-11 shrink-0 rounded-xl bg-green-50 dark:bg-green-950/30 flex items-center justify-center">
-                    <Target className="w-5 h-5 text-green-600 dark:text-green-400" />
-                  </span>
-                  <div>
-                    <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">Your strongest subject</p>
-                    <p className="font-display font-bold text-lg text-slate-900 dark:text-slate-50">
-                      {data.strongest.code} · {data.strongest.accuracy}%
-                    </p>
-                  </div>
-                </Card>
-              )}
+          {/* Detailed subject & weak-area breakdown (Pro) */}
+          {isPro ? (
+            <div className="mb-8">{detailedBreakdown}</div>
+          ) : (
+            <div className="relative mb-8 min-h-[320px]">
+              <div aria-hidden="true" inert className="select-none pointer-events-none blur-[6px] opacity-60">
+                {detailedBreakdown}
+              </div>
+              <div className="absolute inset-0 flex items-center justify-center p-4 rounded-2xl bg-gradient-to-b from-slate-50/40 via-slate-50/75 to-slate-50/90 dark:from-slate-950/40 dark:via-slate-950/75 dark:to-slate-950/90">
+                <UpgradePrompt
+                  variant="inline"
+                  className="max-w-lg w-full shadow-lg"
+                  title="Unlock subject & weak-area analytics"
+                  message="See your strongest and weakest subjects, accuracy radar, and per-subject breakdown with Pro."
+                />
+              </div>
             </div>
           )}
-
-          {/* Charts */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
-            <ChartCard title="Accuracy by subject" subtitle="Pass mark is 75%. Subjects you haven't tried show 0.">
-              <SubjectRadarChart data={data.subjects.map((s) => ({ subject: s.code, score: s.accuracy ?? 0 }))} />
-            </ChartCard>
-            <ChartCard title="Correct vs incorrect" subtitle="Questions answered per subject">
-              <PerformanceBarChart data={data.subjects.map((s) => ({ subject: s.code, correct: s.correct, incorrect: s.answered - s.correct }))} />
-            </ChartCard>
-            <div className="md:col-span-2 lg:col-span-1">
-              <ChartCard title="Last 7 days" subtitle="Minutes spent studying per day">
-                <StudyStreakLineChart data={data.week.map((d) => ({ day: d.day, minutes: d.minutes }))} />
-              </ChartCard>
-            </div>
-          </div>
-
-          {/* Per-subject table: the exact numbers behind the charts */}
-          <Card className="p-5 mb-8 overflow-hidden">
-            <h3 className="font-display font-bold text-base text-slate-800 dark:text-slate-100 mb-4">By subject</h3>
-            <div className="overflow-x-auto">
-              <table className="w-full text-sm">
-                <thead>
-                  <tr className="text-left text-xs text-slate-500 dark:text-slate-400 border-b border-slate-100 dark:border-slate-800">
-                    <th className="font-medium py-2 pr-4">Subject</th>
-                    <th className="font-medium py-2 pr-4 text-right">Answered</th>
-                    <th className="font-medium py-2 pr-4 text-right">Correct</th>
-                    <th className="font-medium py-2 pr-4 text-right">Accuracy</th>
-                    <th className="font-medium py-2" />
-                  </tr>
-                </thead>
-                <tbody>
-                  {data.subjects.map((s) => (
-                    <tr key={s.code} className="border-b last:border-0 border-slate-100 dark:border-slate-800">
-                      <td className="py-2.5 pr-4 font-semibold text-slate-900 dark:text-slate-50">{s.code}</td>
-                      <td className="py-2.5 pr-4 text-right tabular-nums">{s.answered.toLocaleString('en-PH')}</td>
-                      <td className="py-2.5 pr-4 text-right tabular-nums">{s.correct.toLocaleString('en-PH')}</td>
-                      <td
-                        className={`py-2.5 pr-4 text-right tabular-nums font-semibold ${
-                          s.accuracy === null ? 'text-slate-400' : s.accuracy >= PASS ? 'text-green-600 dark:text-green-400' : 'text-red-600 dark:text-red-400'
-                        }`}
-                      >
-                        {s.accuracy === null ? '–' : `${s.accuracy}%`}
-                      </td>
-                      <td className="py-2.5 text-right">
-                        <Link to={practiceLink(s.code)} className="text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline whitespace-nowrap">
-                          Practice
-                        </Link>
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </Card>
 
           {/* Quiz and mock exam history */}
           {data.history.length > 0 && (

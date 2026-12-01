@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { useSearchParams, useNavigate } from 'react-router-dom';
 import { ArrowLeft, ChevronRight, HelpCircle, RefreshCw } from 'lucide-react';
 import { PageWrapper } from '../components/layout/PageWrapper';
@@ -6,6 +6,7 @@ import { Button } from '../components/common/Button';
 import { Card } from '../components/common/Card';
 import { ProgressBar } from '../components/quiz/ProgressBar';
 import { QuestionCard } from '../components/quiz/QuestionCard';
+import { UpgradePrompt } from '../components/plan/UpgradePrompt';
 import { useQuiz } from '../hooks/useQuiz';
 import { shuffleArray } from '../lib/utils';
 import { QUESTION_TYPE_LABELS, filterByQuestionType, parseQuestionType } from '../lib/questionCategory';
@@ -14,6 +15,8 @@ import type { SubjectCode } from '../types';
 import { Question } from '../types';
 import { recordEvents } from '../game/store';
 import { subjectOf } from '../data/questionBank';
+import { recordStudyActivity } from '../lib/activity';
+import { readDailyActivity, remainingFreeQuestions, useFreeLimits } from '../lib/plan';
 
 import farData from '../data/quizzes/far.json';
 import afarData from '../data/quizzes/afar.json';
@@ -34,6 +37,13 @@ const questionsMap: Record<string, Question[]> = {
 export const Practice: React.FC = () => {
   const [searchParams] = useSearchParams();
   const navigate = useNavigate();
+  const { isPro, remainingQuestions, dailyLimit } = useFreeLimits();
+  const [allowed] = useState(() => isPro || remainingQuestions > 0);
+  const [hitLimit, setHitLimit] = useState(false);
+  const blocked = !isPro && (!allowed || hitLimit);
+  const lastTickRef = useRef(Date.now());
+  const unloggedSecRef = useRef(0);
+  const answeredAnyRef = useRef(false);
   const [subjectId, setSubjectId] = useState('');
   const [practiceQuestions, setPracticeQuestions] = useState<Question[]>([]);
   const [isReady, setIsReady] = useState(false);
@@ -77,9 +87,35 @@ export const Practice: React.FC = () => {
     toggleBookmark,
     isBookmarked,
     isFinished,
+    setIsPaused,
     timeSpent,
     score
   } = useQuiz(subjectId, practiceQuestions, false);
+
+  const flushPracticeTime = () => {
+    if (!answeredAnyRef.current || unloggedSecRef.current <= 0) return;
+    const secs = unloggedSecRef.current;
+    unloggedSecRef.current = 0;
+    recordStudyActivity({ questionsAnswered: 0, correct: 0, seconds: secs });
+  };
+
+  useEffect(() => {
+    setIsPaused(blocked);
+  }, [blocked, setIsPaused]);
+
+  useEffect(() => () => flushPracticeTime(), []);
+
+  if (blocked) {
+    return (
+      <PageWrapper>
+        <UpgradePrompt
+          variant="modal"
+          title="Daily question limit reached"
+          message={`You've answered all ${dailyLimit} free questions for today — resets at midnight, or unlock unlimited practice with Pro.`}
+        />
+      </PageWrapper>
+    );
+  }
 
   if (!isReady || practiceQuestions.length === 0) {
     return (
@@ -100,23 +136,38 @@ export const Practice: React.FC = () => {
     if (checked[currentIdx]) return;
     verifyAnswer(currentIdx);
     setChecked(prev => ({ ...prev, [currentIdx]: true }));
-    // Practice has no end, so XP is awarded on every checked answer
+    // Practice has no end, so XP and daily activity are recorded on every checked answer
     const correct = selectedAnswers[currentIdx] === currentQuestion.answer;
     const nextCombo = correct ? combo + 1 : 0;
     setCombo(nextCombo);
     recordEvents([{ type: 'answer', subject: subjectOf(currentQuestion.id), category: currentQuestion.category ?? 'theory', correct, combo: nextCombo, source: 'practice' }]);
+
+    const now = Date.now();
+    unloggedSecRef.current += (now - lastTickRef.current) / 1000;
+    lastTickRef.current = now;
+    const wholeMinSec = Math.floor(unloggedSecRef.current / 60) * 60;
+    unloggedSecRef.current -= wholeMinSec;
+    answeredAnyRef.current = true;
+    recordStudyActivity({ questionsAnswered: 1, correct: correct ? 1 : 0, seconds: wholeMinSec });
   };
 
   const handleNext = () => {
+    if (!isPro && remainingFreeQuestions(readDailyActivity()) <= 0) {
+      flushPracticeTime();
+      setHitLimit(true);
+      return;
+    }
     if (currentIdx < totalQuestions - 1) {
       setCurrentIdx(currentIdx + 1);
     } else {
+      flushPracticeTime();
       // Loop or navigate back
       navigate(`/subjects?code=${subjectId}`);
     }
   };
 
   const handleBackToSubject = () => {
+    flushPracticeTime();
     navigate(`/subjects?code=${subjectId}`);
   };
 

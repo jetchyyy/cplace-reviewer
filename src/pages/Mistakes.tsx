@@ -6,7 +6,9 @@ import { Ody } from '../components/common/Ody';
 import { Card } from '../components/common/Card';
 import { Button } from '../components/common/Button';
 import { AnswerOption } from '../components/quiz/AnswerOption';
+import { UpgradePrompt } from '../components/plan/UpgradePrompt';
 import { useLocalStorage } from '../hooks/useLocalStorage';
+import { partitionMistakes, useFreeLimits } from '../lib/plan';
 import { Mistake, Question } from '../types';
 
 import farData from '../data/quizzes/far.json';
@@ -27,6 +29,7 @@ const allQuestionsPool = [
 
 export const Mistakes: React.FC = () => {
   const navigate = useNavigate();
+  const { isPro } = useFreeLimits();
   const [mistakes, setMistakes] = useLocalStorage<Mistake[]>('cpa-mistakes', []);
   const [activeSubject, setActiveSubject] = useState('ALL');
   const [selectedAnswers, setSelectedAnswers] = useState<Record<string, number>>({});
@@ -34,10 +37,16 @@ export const Mistakes: React.FC = () => {
 
   const subjects = ['ALL', 'FAR', 'AFAR', 'AUD', 'TAX', 'RFBT', 'MAS'];
 
+  const { visible: allowedMistakes, hidden: hiddenMistakes } = partitionMistakes(mistakes, isPro);
+
   const getFilteredMistakes = () => {
-    if (activeSubject === 'ALL') return mistakes;
-    return mistakes.filter(m => m.subjectCode === activeSubject);
+    if (activeSubject === 'ALL') return allowedMistakes;
+    return allowedMistakes.filter(m => m.subjectCode === activeSubject);
   };
+
+  const filteredHiddenCount = activeSubject === 'ALL'
+    ? hiddenMistakes.length
+    : hiddenMistakes.filter(m => m.subjectCode === activeSubject).length;
 
   const getQuestionDetail = (qId: string) => {
     return allQuestionsPool.find(q => q.id === qId);
@@ -120,7 +129,7 @@ export const Mistakes: React.FC = () => {
         ))}
       </div>
 
-      {filteredMistakes.length === 0 ? (
+      {filteredMistakes.length === 0 && filteredHiddenCount === 0 ? (
         <Card className="p-8 text-center max-w-md mx-auto">
           <Ody expression="celebrate" size={120} className="mx-auto mb-4" />
           <p className="text-sm font-bold text-slate-700 dark:text-slate-200">Zero mistakes logged!</p>
@@ -229,6 +238,18 @@ export const Mistakes: React.FC = () => {
               </Card>
             );
           })}
+
+          {!isPro && filteredHiddenCount > 0 && (
+            <UpgradePrompt
+              variant="inline"
+              title="Older mistakes are saved"
+              message={
+                activeSubject === 'ALL'
+                  ? `${filteredHiddenCount} older ${filteredHiddenCount === 1 ? 'mistake is' : 'mistakes are'} saved. Unlock ${filteredHiddenCount === 1 ? 'it' : 'them'} with Pro.`
+                  : `${filteredHiddenCount} older ${activeSubject} ${filteredHiddenCount === 1 ? 'mistake is' : 'mistakes are'} saved. Unlock ${filteredHiddenCount === 1 ? 'it' : 'them'} with Pro.`
+              }
+            />
+          )}
         </div>
       )}
     </PageWrapper>

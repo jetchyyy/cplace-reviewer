@@ -1,9 +1,10 @@
 import { dateKey } from '../game/random';
 import type { Mistake } from '../types';
 
-const ACTIVITY_KEY = 'cpa-daily-activity';
+export const ACTIVITY_KEY = 'cpa-daily-activity';
 const STATS_KEY = 'cpa-user-stats';
 const MISTAKES_KEY = 'cpa-mistakes';
+const SYNC_EVENT = 'local-storage-sync';
 
 interface UserStats {
   streak: number;
@@ -56,6 +57,9 @@ export function recordStudyActivity(
     list.push({ date: today, minutes, questionsSolved: a.questionsAnswered });
   }
   writeJson(storage, ACTIVITY_KEY, list);
+  if (typeof window !== 'undefined' && storage === defaultStorage()) {
+    window.dispatchEvent(new CustomEvent(SYNC_EVENT, { detail: { key: ACTIVITY_KEY, value: list } }));
+  }
 
   const stats = readJson<UserStats | null>(storage, STATS_KEY, null) ?? {
     streak: 1,

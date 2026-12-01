@@ -8,12 +8,14 @@ import { Card } from '../../components/common/Card';
 import { GameHeader } from '../../components/play/GameHeader';
 import { byTopic } from '../../lib/topics';
 import { GameReview } from '../../components/play/GameReview';
+import { UpgradePrompt } from '../../components/plan/UpgradePrompt';
 import type { ReviewItem } from '../../game/review';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { dueCardIds, loadSrs, reviewCard, saveSrs, type SrsState } from '../../game/srs';
 import { dateKey } from '../../game/random';
 import { recordStudyActivity } from '../../lib/activity';
+import { useFreeLimits } from '../../lib/plan';
 import type { Mission } from '../../game/missions';
 import glossaryRaw from '../../data/glossary';
 import flashcardsRaw from '../../data/flashcards';
@@ -39,6 +41,11 @@ export const SwipeCards: React.FC = () => {
   const navigate = useNavigate();
   const { subject, topic, query } = usePlayFilters();
   const { record } = useGameProgress();
+  const { isPro, remainingQuestions, dailyLimit } = useFreeLimits();
+  const [allowed] = useState(() => isPro || remainingQuestions > 0);
+  const [hitLimit, setHitLimit] = useState(false);
+  const blocked = !isPro && (!allowed || hitLimit);
+  const initialRemainingRef = useRef(remainingQuestions);
   const reduceMotion = useReducedMotion();
   const today = dateKey();
 
@@ -71,21 +78,30 @@ export const SwipeCards: React.FC = () => {
   }, [finished]);
 
   const review = (gotIt: boolean) => {
-    if (!card) return;
+    if (!card || blocked) return;
     const next = reviewCard(srs, card.id, gotIt, today);
     setSrs(next);
     saveSrs(storage(), next);
     const r = record({ type: 'swipe_review', gotIt });
     if (r.completedMissions.length) setMissions((m) => [...m, ...r.completedMissions]);
-    if (gotIt) setGotCount((n) => n + 1);
+    const nextPos = pos + 1;
+    const nextGot = gotCount + (gotIt ? 1 : 0);
+    if (gotIt) setGotCount(nextGot);
     setSessionLog((l) => [...l, { id: card.id, prompt: card.prompt, correct: gotIt, yourAnswer: gotIt ? 'Got it' : 'Not yet', correctAnswer: card.answer, explanation: card.detail, tag: card.subject }]);
     setRevealed(false);
-    setPos((p) => p + 1);
+    setPos(nextPos);
+    if (nextPos < deck.length && !isPro && nextPos >= initialRemainingRef.current) {
+      if (!logged.current) {
+        logged.current = true;
+        recordStudyActivity({ questionsAnswered: nextPos, correct: nextGot, seconds: (Date.now() - startedAt.current) / 1000 });
+      }
+      setHitLimit(true);
+    }
   };
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (finished || !card) return;
+      if (blocked || finished || !card) return;
       if (e.key === ' ' || e.key === 'Enter') {
         e.preventDefault();
         setRevealed(true);
@@ -97,10 +113,22 @@ export const SwipeCards: React.FC = () => {
   });
 
   const onDragEnd = (_: unknown, info: PanInfo) => {
-    if (!revealed) return;
+    if (!revealed || blocked) return;
     if (info.offset.x > 100) review(true);
     else if (info.offset.x < -100) review(false);
   };
+
+  if (blocked) {
+    return (
+      <PageWrapper>
+        <UpgradePrompt
+          variant="modal"
+          title="Daily question limit reached"
+          message={`You've answered all ${dailyLimit} free questions for today — resets at midnight, or unlock unlimited practice with Pro.`}
+        />
+      </PageWrapper>
+    );
+  }
 
   if (deck.length === 0 || finished) {
     const upcoming = cards.map((c) => srs[c.id]?.due).filter((d): d is string => !!d && d > today).sort()[0];

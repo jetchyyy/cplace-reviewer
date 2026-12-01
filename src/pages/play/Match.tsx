@@ -9,11 +9,13 @@ import { GameHeader } from '../../components/play/GameHeader';
 import { NotEnoughItems } from '../../components/play/NotEnoughItems';
 import { byTopic } from '../../lib/topics';
 import { GameReview } from '../../components/play/GameReview';
+import { UpgradePrompt } from '../../components/plan/UpgradePrompt';
 import type { ReviewItem } from '../../game/review';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { seededRandom, shuffleWith } from '../../game/random';
 import { recordStudyActivity } from '../../lib/activity';
+import { readDailyActivity, remainingFreeQuestions, useFreeLimits } from '../../lib/plan';
 import glossaryRaw from '../../data/glossary';
 import type { GlossaryEntry } from '../../types';
 
@@ -25,6 +27,10 @@ export const Match: React.FC = () => {
   const navigate = useNavigate();
   const { subject, topic, query } = usePlayFilters();
   const { progress, record } = useGameProgress();
+  const { isPro, remainingQuestions, dailyLimit } = useFreeLimits();
+  const [allowed] = useState(() => isPro || remainingQuestions > 0);
+  const [hitLimit, setHitLimit] = useState(false);
+  const blocked = !isPro && (!allowed || hitLimit);
   const reduceMotion = useReducedMotion();
 
   const [round, setRound] = useState(0);
@@ -59,10 +65,10 @@ export const Match: React.FC = () => {
   }, [entries]);
 
   useEffect(() => {
-    if (done) return;
+    if (done || blocked) return;
     const t = setInterval(() => setSeconds(Math.floor((Date.now() - startedAt.current) / 1000)), 500);
     return () => clearInterval(t);
-  }, [done]);
+  }, [done, blocked]);
 
   useEffect(() => {
     if (!term || !meaning) return;
@@ -94,6 +100,26 @@ export const Match: React.FC = () => {
 
   const exit = () => navigate(`/play${query}`);
   const best = progress.best[`match:${subject}`];
+
+  const startNewRound = () => {
+    if (!isPro && remainingFreeQuestions(readDailyActivity()) <= 0) {
+      setHitLimit(true);
+      return;
+    }
+    setRound((r) => r + 1);
+  };
+
+  if (blocked) {
+    return (
+      <PageWrapper>
+        <UpgradePrompt
+          variant="modal"
+          title="Daily question limit reached"
+          message={`You've answered all ${dailyLimit} free questions for today — resets at midnight, or unlock unlimited practice with Pro.`}
+        />
+      </PageWrapper>
+    );
+  }
 
   if (entries.length < 2) {
     return (
@@ -153,7 +179,7 @@ export const Match: React.FC = () => {
               }))}
             />
             <div className="flex justify-center gap-3 pt-2">
-              <Button variant="accent" onClick={() => setRound((r) => r + 1)}>New round</Button>
+              <Button variant="accent" onClick={startNewRound}>New round</Button>
               <Button variant="secondary" onClick={exit}>Back to Play</Button>
             </div>
           </Card>

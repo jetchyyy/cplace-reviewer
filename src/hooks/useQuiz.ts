@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useRef } from 'react';
 import { Question, QuizSession, Bookmark } from '../types';
 import { useLocalStorage } from './useLocalStorage';
 import { logMistake, recordStudyActivity } from '../lib/activity';
@@ -18,6 +18,7 @@ export function useQuiz(subjectId: string, questions: Question[], isMock = false
   const [timeLeft, setTimeLeft] = useState(isMock ? totalTimeLimit : 0);
   const [isPaused, setIsPaused] = useState(false);
   const [isFinished, setIsFinished] = useState(false);
+  const recordedRef = useRef(false);
 
   // Sync Timer countdown
   useEffect(() => {
@@ -104,6 +105,32 @@ export function useQuiz(subjectId: string, questions: Question[], isMock = false
     return score;
   }, [questions, selectedAnswers]);
 
+  const recordPartialProgress = () => {
+    if (recordedRef.current) return;
+    const answeredCount = Object.keys(selectedAnswers).length;
+    if (answeredCount === 0) return;
+    recordedRef.current = true;
+    setIsPaused(true);
+
+    const finalScore = calculateScore();
+    recordStudyActivity({
+      questionsAnswered: answeredCount,
+      correct: finalScore,
+      seconds: timeSpent,
+    });
+
+    let combo = 0;
+    const events: GameEvent[] = [];
+    questions.forEach((q, idx) => {
+      const chosen = selectedAnswers[idx];
+      if (chosen === undefined) return;
+      const correct = chosen === q.answer;
+      combo = correct ? combo + 1 : 0;
+      events.push({ type: 'answer', subject: subjectOf(q.id), category: q.category ?? 'theory', correct, combo, source: isMock ? 'mock' : 'quiz' });
+    });
+    recordEvents(events);
+  };
+
   const finishQuiz = () => {
     setIsFinished(true);
     const finalScore = calculateScore();
@@ -134,24 +161,27 @@ export function useQuiz(subjectId: string, questions: Question[], isMock = false
 
     setHistory((prev) => [session, ...prev]);
 
-    // Update streak, daily activity and totals (shared with the games)
-    recordStudyActivity({
-      questionsAnswered: Object.keys(selectedAnswers).length,
-      correct: finalScore,
-      seconds: timeSpent,
-    });
+    if (!recordedRef.current) {
+      recordedRef.current = true;
+      // Update streak, daily activity and totals (shared with the games)
+      recordStudyActivity({
+        questionsAnswered: Object.keys(selectedAnswers).length,
+        correct: finalScore,
+        seconds: timeSpent,
+      });
 
-    // XP for each answered question, with combos for consecutive correct answers
-    let combo = 0;
-    const events: GameEvent[] = [];
-    questions.forEach((q, idx) => {
-      const chosen = selectedAnswers[idx];
-      if (chosen === undefined) return;
-      const correct = chosen === q.answer;
-      combo = correct ? combo + 1 : 0;
-      events.push({ type: 'answer', subject: subjectOf(q.id), category: q.category ?? 'theory', correct, combo, source: isMock ? 'mock' : 'quiz' });
-    });
-    recordEvents(events);
+      // XP for each answered question, with combos for consecutive correct answers
+      let combo = 0;
+      const events: GameEvent[] = [];
+      questions.forEach((q, idx) => {
+        const chosen = selectedAnswers[idx];
+        if (chosen === undefined) return;
+        const correct = chosen === q.answer;
+        combo = correct ? combo + 1 : 0;
+        events.push({ type: 'answer', subject: subjectOf(q.id), category: q.category ?? 'theory', correct, combo, source: isMock ? 'mock' : 'quiz' });
+      });
+      recordEvents(events);
+    }
   };
 
   return {
@@ -164,6 +194,7 @@ export function useQuiz(subjectId: string, questions: Question[], isMock = false
     toggleBookmark,
     isBookmarked,
     finishQuiz,
+    recordPartialProgress,
     isFinished,
     isPaused,
     setIsPaused,

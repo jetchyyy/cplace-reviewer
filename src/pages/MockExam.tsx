@@ -6,7 +6,9 @@ import { Button } from '../components/common/Button';
 import { Card } from '../components/common/Card';
 import { Timer } from '../components/quiz/Timer';
 import { ScoreModal } from '../components/quiz/ScoreModal';
+import { UpgradePrompt } from '../components/plan/UpgradePrompt';
 import { useQuiz } from '../hooks/useQuiz';
+import { useFreeLimits } from '../lib/plan';
 import { shuffleArray } from '../lib/utils';
 import { Question } from '../types';
 
@@ -18,6 +20,26 @@ import rfbtData from '../data/quizzes/rfbt.json';
 import masData from '../data/quizzes/mas.json';
 
 export const MockExam: React.FC = () => {
+  const { isPro, canTakeMock, mockLimit } = useFreeLimits();
+  // Latch eligibility on mount so finishing the 1 free mock exam still shows the score report.
+  const [allowed] = useState(() => isPro || canTakeMock);
+
+  if (!isPro && !allowed) {
+    return (
+      <PageWrapper>
+        <UpgradePrompt
+          variant="modal"
+          title="Free mock exam used"
+          message={`Free accounts include ${mockLimit} full mock board exam — unlock unlimited mock exams with Pro.`}
+        />
+      </PageWrapper>
+    );
+  }
+
+  return <MockExamSession />;
+};
+
+const MockExamSession: React.FC = () => {
   const navigate = useNavigate();
   const [examQuestions, setExamQuestions] = useState<Question[]>([]);
   const [isReady, setIsReady] = useState(false);
