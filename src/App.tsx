@@ -35,6 +35,7 @@ const PrivacyPolicy = lazy(() => import('./pages/legal/PrivacyPolicy'));
 const Terms = lazy(() => import('./pages/legal/Terms'));
 const Feedback = lazy(() => import('./pages/Feedback'));
 const Refer = lazy(() => import('./pages/Refer'));
+const Plans = lazy(() => import('./pages/Plans'));
 const AdminApp = lazy(() => import('./pages/admin/AdminApp'));
 const Play = lazy(() => import('./pages/Play'));
 const QuickRun = lazy(() => import('./pages/play/QuickRun'));
@@ -174,6 +175,7 @@ const AppShell: React.FC = () => {
               <Route path="/settings" element={<Settings />} />
               <Route path="/feedback" element={<Feedback />} />
               <Route path="/refer" element={<Refer />} />
+              <Route path="/plans" element={<Plans />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
             </Suspense>
