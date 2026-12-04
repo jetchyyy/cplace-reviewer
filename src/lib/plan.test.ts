@@ -10,6 +10,7 @@ import {
   remainingFreeQuestions,
 } from './plan';
 import { ACTIVITY_KEY } from './activity';
+import { extendProUntil } from '../shared/billing';
 
 const store = new Map<string, string>();
 vi.stubGlobal('localStorage', {
@@ -139,5 +140,20 @@ describe('readDailyActivity', () => {
     expect(readDailyActivity()).toEqual([{ date: '2026-12-01', minutes: 5, questionsSolved: 10 }]);
     localStorage.setItem(ACTIVITY_KEY, 'not-json');
     expect(readDailyActivity()).toEqual([]);
+  });
+});
+
+describe('extendProUntil', () => {
+  const now = Date.UTC(2026, 11, 4, 12, 0, 0);
+
+  it('starts from now when user has no prior Pro or expired Pro', () => {
+    expect(extendProUntil(null, 30, now)).toBe(new Date(now + 30 * 86_400_000).toISOString());
+    const past = new Date(now - 5 * 86_400_000).toISOString();
+    expect(extendProUntil(past, 30, now)).toBe(new Date(now + 30 * 86_400_000).toISOString());
+  });
+
+  it('extends from existing future proUntil without losing remaining days', () => {
+    const future = new Date(now + 10 * 86_400_000).toISOString();
+    expect(extendProUntil(future, 30, now)).toBe(new Date(now + 40 * 86_400_000).toISOString());
   });
 });

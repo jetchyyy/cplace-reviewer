@@ -20,6 +20,8 @@ const ACTION_LABEL: Record<string, string> = {
   'user.unsuspend': 'Unsuspended a user',
   'user.delete': 'Deleted a user',
   'user.role': 'Changed a role',
+  'user.pro_grant': 'Granted Pro plan',
+  'user.pro_revoke': 'Revoked Pro plan',
   'user.export': "Exported a user's data",
   'user.password_reset': 'Sent a password reset',
   'account.self_delete': 'Deleted their own account',
@@ -123,6 +125,7 @@ const Team: React.FC = () => {
                   <p className="text-slate-900 dark:text-slate-50">
                     <strong>{a.actor_email ?? 'Someone'}</strong> · {ACTION_LABEL[a.action] ?? a.action}
                     {a.action === 'user.role' && typeof a.details.role === 'string' ? ` to ${a.details.role}` : ''}
+                    {a.action === 'user.pro_grant' && typeof a.details.days === 'number' ? ` (+${a.details.days} days)` : ''}
                   </p>
                   <p className="text-xs text-slate-500">
                     {dateTime(a.created_at)}

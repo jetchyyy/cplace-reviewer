@@ -173,3 +173,23 @@ export interface PromoCode {
 export type PromoCodeInput = Pick<PromoCode, 'code' | 'kind' | 'value' | 'planIds' | 'maxUses' | 'perUserLimit' | 'startsAt' | 'endsAt' | 'active' | 'note'>;
 
 export const PROMO_CODE_RE = /^[A-Z0-9-]{3,30}$/;
+
+/** Maximum number of Pro days an admin can grant in one action. */
+export const PRO_MAX_DAYS = 3650;
+
+/** POST /api/admin/users/:id/pro */
+export interface AdminProBody {
+  days?: number;
+  revoke?: boolean;
+  note?: string;
+}
+
+/**
+ * Computes a new ISO `pro_until` timestamp by adding `days` to the later of
+ * `currentProUntil` or `nowMs` (matching `admin_review_payment` in SQL).
+ */
+export function extendProUntil(currentProUntil: string | null | undefined, days: number, nowMs = Date.now()): string {
+  const prevMs = currentProUntil ? Date.parse(currentProUntil) : 0;
+  const baseMs = Number.isFinite(prevMs) && prevMs > nowMs ? prevMs : nowMs;
+  return new Date(baseMs + days * 86_400_000).toISOString();
+}

@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ChevronLeft, ChevronRight, Search } from 'lucide-react';
+import { proDaysLeft } from '../../lib/referral';
 import { useAdminData } from './useAdmin';
 import { Badge, Btn, ErrorNote, Loading, PageTitle, STATUS_LABEL, ago, date, examLabel, fmt, pct } from './ui';
 
@@ -15,6 +16,7 @@ export interface UserRow {
   daily_questions: number | null;
   role: 'user' | 'viewer' | 'admin';
   suspended: boolean;
+  pro_until?: string | null;
   created_at: string;
   last_active_at: string | null;
   streak: number;
@@ -121,6 +123,7 @@ const UsersPage: React.FC = () => {
                         <span className="block text-xs text-slate-500">{u.email}</span>
                       </Link>
                       <span className="flex gap-1 mt-1">
+                        {proDaysLeft(u.pro_until) > 0 && <Badge tone="orange">Pro</Badge>}
                         {u.provider === 'google' && <Badge>Google</Badge>}
                         {u.role !== 'user' && <Badge tone="navy">{u.role}</Badge>}
                         {u.suspended && <Badge tone="red">Suspended</Badge>}
@@ -155,6 +158,7 @@ const UsersPage: React.FC = () => {
                       <p className="text-xs text-slate-500 truncate">{u.email}</p>
                     </div>
                     <div className="flex gap-1 shrink-0">
+                      {proDaysLeft(u.pro_until) > 0 && <Badge tone="orange">Pro</Badge>}
                       {u.role !== 'user' && <Badge tone="navy">{u.role}</Badge>}
                       {u.suspended && <Badge tone="red">Suspended</Badge>}
                     </div>

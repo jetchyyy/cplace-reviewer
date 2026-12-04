@@ -1,11 +1,14 @@
 import React, { useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { ArrowLeft, Ban, Download, KeyRound, Trash2, Undo2 } from 'lucide-react';
+import { ArrowLeft, Ban, Crown, Download, KeyRound, Trash2, Undo2 } from 'lucide-react';
 import { api } from '../../lib/api';
 import { useSession } from '../../lib/auth';
+import { proDaysLeft } from '../../lib/referral';
+import { extendProUntil, PRO_MAX_DAYS } from '../../shared/billing';
 import { rankForXp } from '../../game/xp';
 import { BADGES } from '../../game/badges';
 import { useAdminAction, useAdminData } from './useAdmin';
+import { Dialog } from './Dialog';
 import { Badge, Bars, Btn, ErrorNote, Loading, PageTitle, Panel, Stat, STATUS_LABEL, ago, date, dateTime, examLabel, fmt, pct, useCanEdit } from './ui';
 
 interface Detail {
@@ -19,6 +22,7 @@ interface Detail {
     daily_questions: number;
     role: 'user' | 'viewer' | 'admin';
     suspended: boolean;
+    pro_until: string | null;
     last_active_at: string | null;
     terms_accepted_at: string | null;
   } | null;
@@ -39,6 +43,9 @@ const UserDetail: React.FC = () => {
   const action = useAdminAction();
   const [notice, setNotice] = useState<string | null>(null);
   const [confirmDelete, setConfirmDelete] = useState('');
+  const [proDays, setProDays] = useState('30');
+  const [proNote, setProNote] = useState('');
+  const [revokeOpen, setRevokeOpen] = useState(false);
 
   if (loading && !data) return <Loading />;
   if (error) return <ErrorNote error={error} />;
@@ -46,6 +53,10 @@ const UserDetail: React.FC = () => {
 
   const p = data.profile;
   const self = id === session?.userId;
+  const daysLeft = proDaysLeft(p?.pro_until);
+  const parsedDays = Number(proDays.trim());
+  const validDays = Number.isInteger(parsedDays) && parsedDays >= 1 && parsedDays <= PRO_MAX_DAYS;
+  const previewUntil = validDays ? extendProUntil(p?.pro_until, parsedDays) : null;
   const answered = data.stats?.totalQuestionsAttempted ?? 0;
   const correct = data.stats?.totalCorrectQuestions ?? 0;
   const xp = data.game?.xp ?? 0;
@@ -60,6 +71,29 @@ const UserDetail: React.FC = () => {
     reload();
   };
 
+  const grantPro = (days: number) => {
+    const note = proNote.trim();
+    action.run(
+      () => api<{ proUntil: string }>(`/api/admin/users/${id}/pro`, { body: { days, ...(note ? { note } : {}) } }),
+      () => {
+        setProNote('');
+        setNotice(`Granted +${days} ${days === 1 ? 'day' : 'days'} of Pro to ${p?.first_name || data.user.email}.`);
+        reload();
+      },
+    );
+  };
+
+  const revokePro = () => {
+    action.run(
+      () => api(`/api/admin/users/${id}/pro`, { body: { revoke: true } }),
+      () => {
+        setRevokeOpen(false);
+        setNotice(`Removed Pro plan from ${p?.first_name || data.user.email}.`);
+        reload();
+      },
+    );
+  };
+
   return (
     <>
       <Link to="/admin/users" className="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-500 hover:text-slate-900 dark:hover:text-white mb-4">
@@ -70,6 +104,13 @@ const UserDetail: React.FC = () => {
         sub={data.user.email}
         actions={
           <div className="flex flex-wrap gap-1.5">
+            {daysLeft > 0 ? (
+              <Badge tone="orange">
+                Pro · {daysLeft} {daysLeft === 1 ? 'day' : 'days'} left
+              </Badge>
+            ) : (
+              <Badge>Free</Badge>
+            )}
             <Badge>{data.user.provider === 'google' ? 'Google sign-in' : 'Email sign-in'}</Badge>
             {p && p.role !== 'user' && <Badge tone="navy">{p.role}</Badge>}
             {p?.suspended && <Badge tone="red">Suspended</Badge>}
@@ -128,6 +169,96 @@ const UserDetail: React.FC = () => {
           <p className="text-sm text-slate-500 mt-4">Badges: {badges.length ? badges.join(', ') : 'none yet'}</p>
         </Panel>
       </div>
+
+      <Panel
+        title="Pro plan"
+        className="mb-6"
+        right={
+          daysLeft > 0 ? (
+            <Badge tone="orange">
+              Pro · {daysLeft} {daysLeft === 1 ? 'day' : 'days'} left
+            </Badge>
+          ) : (
+            <Badge>Free</Badge>
+          )
+        }
+      >
+        <p className="text-sm text-slate-600 dark:text-slate-300">
+          {daysLeft > 0 ? (
+            <>
+              Pro is active until <strong>{date(p?.pro_until)}</strong> ({daysLeft} {daysLeft === 1 ? 'day' : 'days'} remaining).
+            </>
+          ) : p?.pro_until ? (
+            <>
+              Currently on Free plan (previous Pro expired on <strong>{date(p.pro_until)}</strong>).
+            </>
+          ) : (
+            'Currently on Free plan.'
+          )}
+        </p>
+
+        {canEdit && (
+          <div className="mt-4 space-y-3">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-xs font-medium text-slate-500 dark:text-slate-400 mr-1">Quick grant:</span>
+              {[
+                { label: '+30 days (Monthly)', days: 30 },
+                { label: '+180 days (Season Pass)', days: 180 },
+                { label: '+365 days (1 Year)', days: 365 },
+              ].map((preset) => (
+                <Btn key={preset.days} disabled={action.busy} onClick={() => grantPro(preset.days)}>
+                  <Crown className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" /> {preset.label}
+                </Btn>
+              ))}
+            </div>
+
+            <form
+              onSubmit={(e) => {
+                e.preventDefault();
+                if (validDays) grantPro(parsedDays);
+              }}
+              className="flex flex-wrap items-center gap-2"
+            >
+              <input
+                type="number"
+                min={1}
+                max={PRO_MAX_DAYS}
+                step={1}
+                value={proDays}
+                onChange={(e) => setProDays(e.target.value)}
+                aria-label="Days of Pro to grant"
+                placeholder="Days"
+                className="w-28 h-9 px-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-base sm:text-sm tabular-nums"
+              />
+              <input
+                type="text"
+                maxLength={300}
+                value={proNote}
+                onChange={(e) => setProNote(e.target.value)}
+                aria-label="Optional note for audit log"
+                placeholder="Optional note (e.g. Comp, Beta tester, Support)"
+                className="flex-1 min-w-[200px] h-9 px-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-base sm:text-sm"
+              />
+              <Btn type="submit" tone="primary" disabled={action.busy || !validDays}>
+                <Crown className="w-4 h-4" /> {daysLeft > 0 ? 'Extend Pro' : 'Give Pro'}
+              </Btn>
+              {daysLeft > 0 && (
+                <Btn tone="danger" disabled={action.busy} onClick={() => setRevokeOpen(true)}>
+                  Revoke Pro
+                </Btn>
+              )}
+            </form>
+
+            {previewUntil && (
+              <p className="text-xs text-slate-500 dark:text-slate-400">
+                {daysLeft > 0
+                  ? `Adds ${parsedDays} ${parsedDays === 1 ? 'day' : 'days'} to their current expiry → new expiry ${date(previewUntil)}.`
+                  : `Starts today → Pro active until ${date(previewUntil)}.`}
+              </p>
+            )}
+          </div>
+        )}
+      </Panel>
 
       <Panel title="Actions">
         <div className="flex flex-wrap gap-2">
@@ -202,6 +333,21 @@ const UserDetail: React.FC = () => {
           </div>
         )}
       </Panel>
+
+      <Dialog open={revokeOpen} title="Revoke Pro plan?" onClose={() => setRevokeOpen(false)} busy={action.busy}>
+        <p className="text-sm text-slate-600 dark:text-slate-300">
+          This will immediately return <strong>{p?.first_name || data.user.email}</strong> to the Free plan (currently active until{' '}
+          <strong>{date(p?.pro_until)}</strong>).
+        </p>
+        <div className="flex justify-end gap-2 mt-5">
+          <Btn disabled={action.busy} onClick={() => setRevokeOpen(false)}>
+            Cancel
+          </Btn>
+          <Btn tone="danger" disabled={action.busy} onClick={revokePro}>
+            Revoke Pro
+          </Btn>
+        </div>
+      </Dialog>
     </>
   );
 };

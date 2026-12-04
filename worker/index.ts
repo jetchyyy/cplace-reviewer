@@ -10,10 +10,13 @@ import { createServerClient, parseCookieHeader, serializeCookieHeader } from '@s
 import { createClient, type EmailOtpType, type SupabaseClient, type User } from '@supabase/supabase-js';
 import { isSyncedKey, STATUSES, SUBJECTS, type ApiProfile, type MeResponse, type Role } from '../src/shared/sync-keys';
 import {
+  extendProUntil,
   ORG_TYPES,
+  PRO_MAX_DAYS,
   PROMO_CODE_RE,
   QR_MAX_CHARS,
   type AdminPayment,
+  type AdminProBody,
   type Payment,
   type PaymentMethod,
   type PartnerInquiry,
@@ -536,6 +539,37 @@ async function adminRoute(request: Request, url: URL, env: Env, sb: SupabaseClie
       if (error) throw new HttpError(400, error.message);
       await audit(s, 'user.role', id, { role });
       return json({ ok: true });
+    }
+    if (action === 'pro' && method === 'POST') {
+      const b = await body<AdminProBody>(request);
+      const { data: profile, error: fetchErr } = await s.svc.from('profiles').select('id, pro_until').eq('id', id).maybeSingle();
+      if (fetchErr) throw new HttpError(400, fetchErr.message);
+      if (!profile) throw new HttpError(404, 'User not found.');
+      const note = typeof b.note === 'string' ? b.note.trim().slice(0, 300) || null : null;
+
+      if (b.revoke === true) {
+        const { error } = await s.svc.from('profiles').update({ pro_until: null }).eq('id', id);
+        if (error) throw new HttpError(400, error.message);
+        await audit(s, 'user.pro_revoke', id, {
+          previousProUntil: profile.pro_until,
+          ...(note ? { note } : {}),
+        });
+        return json({ ok: true, proUntil: null });
+      }
+
+      const days = typeof b.days === 'number' ? b.days : Number(b.days);
+      if (!Number.isInteger(days) || days < 1 || days > PRO_MAX_DAYS) {
+        throw new HttpError(400, `Enter between 1 and ${PRO_MAX_DAYS} days.`);
+      }
+      const proUntil = extendProUntil(profile.pro_until, days);
+      const { error } = await s.svc.from('profiles').update({ pro_until: proUntil }).eq('id', id);
+      if (error) throw new HttpError(400, error.message);
+      await audit(s, 'user.pro_grant', id, {
+        days,
+        proUntil,
+        ...(note ? { note } : {}),
+      });
+      return json({ ok: true, daysGranted: days, proUntil });
     }
     if (!action && method === 'DELETE') {
       if (id === s.user.id) throw new HttpError(400, "You can't delete your own account here.");
