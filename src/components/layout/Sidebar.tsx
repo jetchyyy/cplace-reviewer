@@ -16,7 +16,8 @@ import {
   MessageSquareHeart,
   ShieldCheck,
   Gift,
-  Crown
+  Crown,
+  Trophy
 } from 'lucide-react';
 import { useSession } from '../../lib/auth';
 import { APP_NAME, APP_TAGLINE } from '../../lib/brand';
@@ -36,6 +37,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ className, onClose, streak = 0
   const navItems = [
     { to: '/', label: 'Home', icon: Home },
     { to: '/play', label: 'Play', icon: Gamepad2 },
+    { to: '/leaderboard', label: 'Leaderboard', icon: Trophy },
     { to: '/subjects', label: 'Subjects', icon: BookOpen },
     { to: '/flashcards', label: 'Flashcards', icon: Award },
     { to: '/mistakes', label: 'Mistakes', icon: AlertCircle },

@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Dices, Layers, PenLine, Puzzle, Timer, X, Zap } from 'lucide-react';
+import { Dices, Layers, PenLine, Puzzle, Timer, Trophy, X, Zap } from 'lucide-react';
 import { PageWrapper } from '../components/layout/PageWrapper';
 import { Ody } from '../components/common/Ody';
 import { RankCard } from '../components/play/RankCard';
@@ -59,9 +59,18 @@ export const Play: React.FC = () => {
 
   return (
     <PageWrapper>
-      <div className="mb-6">
-        <h1 className="font-display font-bold text-2xl md:text-3xl text-slate-900 dark:text-slate-50">Play &amp; Review</h1>
-        <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">Earn XP, clear missions and climb from Reviewee to Board-Ready CPA.</p>
+      <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h1 className="font-display font-bold text-2xl md:text-3xl text-slate-900 dark:text-slate-50">Play &amp; Review</h1>
+          <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">Earn XP, clear missions and climb from Reviewee to Board-Ready CPA.</p>
+        </div>
+        <Link
+          to="/leaderboard"
+          className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 hover:border-amber-400 transition-colors"
+        >
+          <Trophy className="w-4 h-4 text-amber-500" />
+          <span>Leaderboard</span>
+        </Link>
       </div>
 
       {promoted && (

@@ -15,6 +15,7 @@ import { shuffleArray } from '../lib/utils';
 import { QUESTION_TYPE_LABELS, filterByQuestionType, parseQuestionType } from '../lib/questionCategory';
 import { parseTopic } from '../lib/topics';
 import { useTrack } from '../lib/tracks';
+import { getDailyChallengeQuestions, saveDailyChallengeResult } from '../lib/dailyChallenge';
 import type { SubjectCode } from '../types';
 import { Question } from '../types';
 import { QUESTIONS_BY_SUBJECT } from '../data/questionBank';
@@ -35,11 +36,20 @@ export const Quiz: React.FC = () => {
   const [subjectId, setSubjectId] = useState('');
   const [quizQuestions, setQuizQuestions] = useState<Question[]>([]);
   const [isReady, setIsReady] = useState(false);
+  const isDaily = searchParams.get('daily') === '1';
+  const track = useTrack();
   const questionType = parseQuestionType(searchParams.get('type'));
-  const defaultSubject = useTrack().subjects[0].toLowerCase();
+  const defaultSubject = track.subjects[0].toLowerCase();
   const topic = parseTopic((searchParams.get('subject') || defaultSubject).toUpperCase() as SubjectCode, searchParams.get('topic'));
 
   useEffect(() => {
+    if (isDaily) {
+      setSubjectId('daily');
+      setQuizQuestions(getDailyChallengeQuestions(track.id, track.subjects));
+      setIsReady(true);
+      return;
+    }
+
     const sub = searchParams.get('subject') || defaultSubject;
     setSubjectId(sub);
 
@@ -67,7 +77,7 @@ export const Quiz: React.FC = () => {
 
     setQuizQuestions(selected);
     setIsReady(true);
-  }, [searchParams, questionType, topic]);
+  }, [searchParams, questionType, topic, isDaily, track.id, track.subjects, defaultSubject]);
 
   // Hook to handle states
   const {
@@ -88,6 +98,12 @@ export const Quiz: React.FC = () => {
   useEffect(() => {
     setIsPaused(blocked);
   }, [blocked, setIsPaused]);
+
+  useEffect(() => {
+    if (isDaily && isFinished && quizQuestions.length > 0) {
+      saveDailyChallengeResult(track.id, score, quizQuestions.length);
+    }
+  }, [isDaily, isFinished, score, quizQuestions.length, track.id]);
 
   if (blocked) {
     return (
@@ -129,7 +145,7 @@ export const Quiz: React.FC = () => {
 
   const handleBackToSubject = () => {
     if (!isFinished) recordPartialProgress();
-    navigate(`/subjects?code=${subjectId}`);
+    navigate(isDaily ? '/' : `/subjects?code=${subjectId}`);
   };
 
   return (
@@ -145,6 +161,11 @@ export const Quiz: React.FC = () => {
         </button>
 
         <div className="flex items-center gap-3">
+          {isDaily && (
+            <span className="text-[10px] font-semibold uppercase tracking-wider text-orange-600 dark:text-orange-400 bg-orange-50 dark:bg-orange-950/30 px-2.5 py-1 rounded-lg">
+              Daily Challenge &middot; {track.short}
+            </span>
+          )}
           {topic && (
             <span className="max-w-[45vw] truncate text-[10px] font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 px-2.5 py-1 rounded-lg" title={topic}>
               {topic}

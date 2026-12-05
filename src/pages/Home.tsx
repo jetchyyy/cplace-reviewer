@@ -25,6 +25,7 @@ import { StatisticsCard } from '../components/cards/StatisticsCard';
 import { SubjectCard } from '../components/cards/SubjectCard';
 import subjectsData from '../data/subjects.json';
 import { subjectsOf, useTrack } from '../lib/tracks';
+import { DAILY_CHALLENGE_COUNT, readDailyChallengeResult } from '../lib/dailyChallenge';
 import { Subject, UserStats, QuizSession, Mistake } from '../types';
 
 export const Home: React.FC = () => {
@@ -33,6 +34,7 @@ export const Home: React.FC = () => {
   const track = useTrack();
   const trackSubjects = subjectsOf(track);
   const dailyGoal = profile?.dailyQuestions ?? DEFAULT_DAILY_QUESTIONS;
+  const dailyResult = readDailyChallengeResult(track.id);
   const [stats, setStats] = useState<UserStats>({
     streak: 0,
     lastActiveDate: null,
@@ -92,36 +94,42 @@ export const Home: React.FC = () => {
 
   return (
     <PageWrapper>
-      {/* Hero Welcome Banner */}
+      {/* Daily Challenge Banner */}
       <div className="relative overflow-hidden bg-navy rounded-3xl p-6 md:p-10 text-warm-white mb-8 ring-1 ring-slate-800 flex items-center gap-8">
         <MeanderField className="text-white/[0.045]" />
         <div className="relative z-10 max-w-2xl text-left">
-          <Ody expression="happy" size={88} panel className="flex w-fit md:hidden mb-4" />
+          <Ody expression={dailyResult ? 'celebrate' : 'happy'} size={88} panel className="flex w-fit md:hidden mb-4" />
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 text-orange-300 text-[11px] font-bold uppercase tracking-wider mb-3">
+            <Flame className="w-3.5 h-3.5" />
+            <span>Daily Challenge &middot; {track.short}</span>
+          </div>
           <h2 className="font-display font-bold text-3xl md:text-4xl tracking-tight leading-tight mb-2">
-            Your Gateway to Becoming a Certified Public Accountant
+            {dailyResult
+              ? `Daily Challenge Complete · ${dailyResult.score}/${dailyResult.total}`
+              : `Today's ${track.short} Daily Challenge`}
           </h2>
           <p className="text-xs md:text-sm text-mist font-medium leading-relaxed mb-6">
-            Practice board-exam style questions, memorize codal provisions, identify weak areas, and master computations in a distraction-free, professional environment.
+            {dailyResult
+              ? `You finished today's ${DAILY_CHALLENGE_COUNT}-question ${track.short} set. Retake it to sharpen your score or jump into Play & Review.`
+              : `${DAILY_CHALLENGE_COUNT} fresh ${track.short} questions picked for today — keep your streak alive, spot weak areas, and earn bonus XP.`}
           </p>
           <div className="flex flex-wrap gap-3">
-            <Button variant="accent" onClick={() => navigate('/play')}>
-              Play & Review
+            <Button variant="accent" onClick={() => navigate('/quiz?daily=1')}>
+              {dailyResult ? 'Retake Daily Challenge' : 'Start Daily Challenge'}
               <ArrowRight className="w-4 h-4 ml-2" />
             </Button>
-            {track.id === 'cpa' && (
-              <Button
-                variant="ghost"
-                onClick={() => navigate('/about-cpa')}
-                className="text-warm-white hover:bg-white/10 dark:text-warm-white"
-              >
-                Learn about CPALE
-              </Button>
-            )}
+            <Button
+              variant="ghost"
+              onClick={() => navigate('/play')}
+              className="text-warm-white hover:bg-white/10 dark:text-warm-white"
+            >
+              Play &amp; Review
+            </Button>
           </div>
         </div>
         
-        {/* Ody welcomes the user (Happy, on a warm-white panel because the hero is navy) */}
-        <Ody expression="happy" size={150} panel className="relative hidden md:inline-flex shrink-0 ml-auto" />
+        {/* Ody welcomes the user (on a warm-white panel because the hero is navy) */}
+        <Ody expression={dailyResult ? 'celebrate' : 'happy'} size={150} panel className="relative hidden md:inline-flex shrink-0 ml-auto" />
       </div>
 
       {/* Main Stats Grid */}

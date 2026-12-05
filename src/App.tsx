@@ -40,6 +40,7 @@ const Refer = lazy(() => import('./pages/Refer'));
 const Plans = lazy(() => import('./pages/Plans'));
 const AdminApp = lazy(() => import('./pages/admin/AdminApp'));
 const Play = lazy(() => import('./pages/Play'));
+const Leaderboard = lazy(() => import('./pages/Leaderboard'));
 const QuickRun = lazy(() => import('./pages/play/QuickRun'));
 const SwipeCards = lazy(() => import('./pages/play/SwipeCards'));
 const Match = lazy(() => import('./pages/play/Match'));
@@ -163,6 +164,7 @@ const AppShell: React.FC = () => {
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/play" element={<Play />} />
+              <Route path="/leaderboard" element={<Leaderboard />} />
               <Route path="/play/run" element={<QuickRun />} />
               <Route path="/play/swipe" element={<SwipeCards />} />
               <Route path="/play/match" element={<Match />} />

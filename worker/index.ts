@@ -377,6 +377,25 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
       return json({ ok: true });
     }
 
+    case 'GET /api/leaderboard': {
+      const user = await requireUser(sb);
+      const boardParam = url.searchParams.get('board') ?? 'overall';
+      const validBoards = ['overall', 'lightning', 'match', 'run', 'crossword', 'snl'];
+      const board = validBoards.includes(boardParam) ? boardParam : 'overall';
+      const trackParam = url.searchParams.get('track') ?? 'all';
+      const track = (TRACKS as readonly string[]).includes(trackParam) ? trackParam : null;
+      if (!env.SUPABASE_SECRET_KEY) return json({ board, track: track ?? 'all', entries: [], me: null });
+      const { data, error } = await serviceClient(env).rpc('get_leaderboard', {
+        p_board: board,
+        p_track: track,
+        p_user_id: user.id,
+        p_limit: 25,
+      });
+      if (error) throw new HttpError(400, 'Could not load leaderboard.');
+      const res = (data ?? {}) as { entries?: unknown[]; me?: unknown };
+      return json({ board, track: track ?? 'all', entries: res.entries ?? [], me: res.me ?? null });
+    }
+
     case 'GET /api/testimonials': {
       if (!env.SUPABASE_SECRET_KEY) return json({ items: [] }, 200, 'public, max-age=300');
       const { data } = await serviceClient(env)
