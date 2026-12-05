@@ -1,7 +1,7 @@
 import { api } from './api';
 import { shuffleArray } from './utils';
 import { getPool } from '../data/questionBank';
-import { SUBJECT_CODES, type SubjectCode } from '../types';
+import { SUBJECT_CODES, type Question, type SubjectCode } from '../types';
 import type { CreateRoomBody, CreateRoomResponse, PublicRoomsResponse, RoomKind, RoomSettings } from '../shared/multiplayer';
 
 export function createRoom(body: CreateRoomBody): Promise<CreateRoomResponse> {
@@ -26,7 +26,11 @@ export function parseRoomCode(input: string): string | null {
  * Quiz rooms: `count` random questions. Snakes & Ladders: a draw pile of up to SNL_MAX_POOL.
  */
 export function pickRoomQuestions(settings: RoomSettings, count: number): { id: string; answer: number }[] {
+  return shuffleArray(roomPool(settings)).slice(0, count).map((q) => ({ id: q.id, answer: q.answer }));
+}
+
+/** Every question the room's subject / type / topic allows. */
+export function roomPool(settings: RoomSettings): Question[] {
   const subjects = settings.subjects.filter((c): c is SubjectCode => (SUBJECT_CODES as string[]).includes(c));
-  const pool = subjects.flatMap((s) => getPool(s, settings.type, settings.topic));
-  return shuffleArray(pool).slice(0, count).map((q) => ({ id: q.id, answer: q.answer }));
+  return subjects.flatMap((s) => getPool(s, settings.type, settings.topic));
 }
