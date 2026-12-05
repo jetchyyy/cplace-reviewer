@@ -126,7 +126,7 @@ function isState(v: unknown): v is SnlState {
   );
 }
 
-export function loadSnl(storage: Pick<Storage, 'getItem'>): SnlState | null {
+export function loadSnl(storage: { getItem(key: string): string | null }): SnlState | null {
   try {
     const raw = storage.getItem(SNL_SAVE_KEY);
     const v = raw ? JSON.parse(raw) : null;
@@ -136,7 +136,7 @@ export function loadSnl(storage: Pick<Storage, 'getItem'>): SnlState | null {
   }
 }
 
-export function saveSnl(storage: Pick<Storage, 'setItem'>, s: SnlState): void {
+export function saveSnl(storage: { setItem(key: string, value: string): void }, s: SnlState): void {
   try {
     storage.setItem(SNL_SAVE_KEY, JSON.stringify(s));
   } catch {
@@ -144,7 +144,7 @@ export function saveSnl(storage: Pick<Storage, 'setItem'>, s: SnlState): void {
   }
 }
 
-export function clearSnl(storage: Pick<Storage, 'removeItem'>): void {
+export function clearSnl(storage: { removeItem(key: string): void }): void {
   try {
     storage.removeItem(SNL_SAVE_KEY);
   } catch {

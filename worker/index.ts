@@ -25,8 +25,13 @@ import {
   type PromoCode,
   type SubmitPaymentBody,
 } from '../src/shared/billing';
+import { GameRoom, RoomDirectory, type RoomsEnv } from './rooms';
+import { cleanSettings } from '../src/shared/mpRoom';
+import { ROOM_CODE_ALPHABET, ROOM_CODE_RE, type CreateRoomBody, type RoomKind } from '../src/shared/multiplayer';
 
-interface Env {
+export { GameRoom, RoomDirectory };
+
+interface Env extends RoomsEnv {
   ASSETS: Fetcher;
   SUPABASE_URL: string;
   /** Publishable (or legacy anon) key: user requests, row-level security applies. */
@@ -60,6 +65,8 @@ export default {
 
     const cookies: string[] = [];
     try {
+      const ws = url.pathname.match(/^\/api\/mp\/rooms\/([^/]+)\/ws$/);
+      if (ws) return await roomSocket(request, url, env, ws[1], cookies);
       guard(request, url);
       const sb = supabaseFor(request, env, url, cookies);
       const res = url.pathname.startsWith('/api/admin/') ? await adminRoute(request, url, env, sb) : await route(request, url, env, sb);
@@ -118,7 +125,7 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
   const method = request.method;
 
   if (
-    (method === 'POST' && (path.startsWith('/api/auth/') || path === '/api/reports' || path === '/api/feedback' || path === '/api/referrals/claim' || path === '/api/payments' || path === '/api/partners' || path === '/api/promo/quote')) ||
+    (method === 'POST' && (path.startsWith('/api/auth/') || path === '/api/reports' || path === '/api/feedback' || path === '/api/referrals/claim' || path === '/api/payments' || path === '/api/partners' || path === '/api/promo/quote' || path === '/api/mp/rooms')) ||
     path === '/api/referrals/inviter'
   ) {
     await rateLimit(request, env, path);
@@ -375,6 +382,28 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
       });
       if (error) throw new HttpError(400, 'Could not send your feedback.');
       return json({ ok: true });
+    }
+
+    case 'GET /api/mp/rooms': {
+      await requireUser(sb);
+      const kind = url.searchParams.get('kind');
+      const dir = env.ROOM_DIRECTORY.get(env.ROOM_DIRECTORY.idFromName('global'));
+      return json({ rooms: await dir.list(ROOM_KINDS.includes(kind as RoomKind) ? (kind as RoomKind) : undefined) });
+    }
+
+    case 'POST /api/mp/rooms': {
+      const player = await mpPlayer(sb);
+      const b = await body<Partial<CreateRoomBody>>(request);
+      if (!ROOM_KINDS.includes(b.kind as RoomKind)) throw new HttpError(400, 'Pick a game.');
+      const kind = b.kind as RoomKind;
+      const visibility = b.visibility === 'public' ? 'public' : 'private';
+      const settings = cleanSettings(kind, b.settings);
+      for (let i = 0; i < 5; i++) {
+        const code = newRoomCode();
+        const ok = await env.ROOMS.get(env.ROOMS.idFromName(code)).init({ code, kind, visibility, hostId: player.id, hostName: player.name, settings });
+        if (ok) return json({ code });
+      }
+      throw new HttpError(503, 'Could not create a room. Try again.');
     }
 
     case 'GET /api/leaderboard': {
@@ -1114,6 +1143,46 @@ async function googleEnabled(env: Env): Promise<boolean> {
     return false;
   }
   return providerCache.google;
+}
+
+// ---------------------------------------------------------------------------
+// Live rooms (/api/mp/*). The game itself runs in worker/rooms.ts.
+// ---------------------------------------------------------------------------
+
+const ROOM_KINDS: RoomKind[] = ['duel', 'battle', 'snl'];
+
+function newRoomCode(): string {
+  const bytes = crypto.getRandomValues(new Uint8Array(6));
+  return Array.from(bytes, (b) => ROOM_CODE_ALPHABET[b % ROOM_CODE_ALPHABET.length]).join('');
+}
+
+/** The signed-in player's id and first name, as shown to the other players. */
+async function mpPlayer(sb: SupabaseClient): Promise<{ id: string; name: string }> {
+  const user = await requireUser(sb);
+  const { data } = await sb.from('profiles').select('first_name, suspended').eq('id', user.id).maybeSingle();
+  if (data?.suspended) throw new HttpError(403, 'This account is suspended.');
+  const meta = user.user_metadata ?? {};
+  const full = String(data?.first_name || meta.first_name || meta.full_name || meta.name || user.email?.split('@')[0] || 'Player');
+  return { id: user.id, name: full.trim().split(/\s+/)[0].slice(0, 20) || 'Player' };
+}
+
+/** GET /api/mp/rooms/:code/ws: checks the login, then hands the WebSocket to the room. */
+async function roomSocket(request: Request, url: URL, env: Env, code: string, cookies: string[]): Promise<Response> {
+  if (request.headers.get('Upgrade')?.toLowerCase() !== 'websocket') throw new HttpError(426, 'Expected a WebSocket.');
+  // Browsers always send Origin on WebSockets; blocks other sites from opening one with our cookies.
+  if (request.headers.get('Origin') !== url.origin) throw new HttpError(403, 'Forbidden');
+  if (!ROOM_CODE_RE.test(code)) throw new HttpError(404, 'Room not found.');
+  const sb = supabaseFor(request, env, url, cookies);
+  const player = await mpPlayer(sb);
+  const headers = new Headers(request.headers);
+  headers.set('X-Mp-User', player.id);
+  headers.set('X-Mp-Name', player.name);
+  const res = await env.ROOMS.get(env.ROOMS.idFromName(code)).fetch(new Request(request, { headers }));
+  if (!cookies.length || !res.webSocket) return res;
+  // A refreshed session cookie still has to reach the browser.
+  const out = new Headers(res.headers);
+  for (const c of cookies) out.append('Set-Cookie', c);
+  return new Response(null, { status: res.status, webSocket: res.webSocket, headers: out });
 }
 
 async function requireUser(sb: SupabaseClient) {
