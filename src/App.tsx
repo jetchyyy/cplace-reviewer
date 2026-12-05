@@ -1,6 +1,6 @@
 import React, { Suspense, lazy, useState, useEffect } from 'react';
 import { liveStreak } from './lib/activity';
-import { BrowserRouter as Router, Routes, Route, Navigate, useParams } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate, useLocation, useParams } from 'react-router-dom';
 import { saveRefCode } from './lib/referral';
 import ReferralRewardToast from './components/layout/ReferralRewardToast';
 import ReferralSpotlight from './components/referral/ReferralSpotlight';
@@ -47,6 +47,8 @@ const Match = lazy(() => import('./pages/play/Match'));
 const Lightning = lazy(() => import('./pages/play/Lightning'));
 const Crossword = lazy(() => import('./pages/play/Crossword'));
 const SnakesLadders = lazy(() => import('./pages/play/SnakesLadders'));
+const LiveHub = lazy(() => import('./pages/play/live/LiveHub'));
+const LiveRoom = lazy(() => import('./pages/play/live/LiveRoom'));
 
 import { useSession } from './lib/auth';
 import { isStandaloneMode } from './lib/pwaInstall';
@@ -76,16 +78,40 @@ export const App: React.FC = () => (
   </AuthProvider>
 );
 
+const RETURN_KEY = 'ceepa-return-to';
+function rememberReturnPath(path: string) {
+  try {
+    sessionStorage.setItem(RETURN_KEY, path);
+  } catch {
+    // ignore
+  }
+}
+/** The remembered invite path, cleared once we're on it (idempotent, so safe during render). */
+function returnPath(current: string): string | null {
+  try {
+    const v = sessionStorage.getItem(RETURN_KEY);
+    if (v === current) sessionStorage.removeItem(RETURN_KEY);
+    return v && v !== current ? v : null;
+  } catch {
+    return null;
+  }
+}
+
 /** Signed-out visitors see the landing page first; signed-in ones wait until their progress is on the device. */
 const RequireSession: React.FC<{ children: React.ReactNode; staff?: boolean }> = ({ children, staff }) => {
   const { status, session, signedOutToLogin } = useSession();
+  const { pathname } = useLocation();
   if (status === 'signed-out') {
+    // A friend's room invite: come back to it after logging in or signing up.
+    if (pathname.startsWith('/play/live/')) rememberReturnPath(pathname);
     const to = staff || signedOutToLogin || isStandaloneMode() ? '/login' : '/welcome';
     return <Navigate to={to} replace />;
   }
   if (status !== 'ready' || !session) return <Splash />;
   // New Google accounts (and anyone who skipped it) answer the onboarding questions first.
   if (session.needsOnboarding) return <Navigate to="/onboarding" replace />;
+  const back = returnPath(pathname);
+  if (back) return <Navigate to={back} replace />;
   if (staff && session.role !== 'admin' && session.role !== 'viewer') return <Navigate to="/" replace />;
   return <>{children}</>;
 };
@@ -171,6 +197,8 @@ const AppShell: React.FC = () => {
               <Route path="/play/lightning" element={<Lightning />} />
               <Route path="/play/crossword" element={<Crossword />} />
               <Route path="/play/snakes-ladders" element={<SnakesLadders />} />
+              <Route path="/play/live" element={<LiveHub />} />
+              <Route path="/play/live/:code" element={<LiveRoom />} />
               <Route path="/subjects" element={<Subjects />} />
               <Route path="/quiz" element={<Quiz />} />
               <Route path="/practice" element={<Practice />} />

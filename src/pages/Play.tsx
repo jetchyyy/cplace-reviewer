@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Dices, Layers, PenLine, Puzzle, Timer, Trophy, X, Zap } from 'lucide-react';
+import { ChevronRight, Dices, Layers, PenLine, Puzzle, Radio, Timer, Trophy, X, Zap } from 'lucide-react';
 import { PageWrapper } from '../components/layout/PageWrapper';
 import { Ody } from '../components/common/Ody';
 import { RankCard } from '../components/play/RankCard';
@@ -95,6 +95,21 @@ export const Play: React.FC = () => {
         </div>
         <MissionList missions={progress.missions} />
       </div>
+
+      <Link
+        to={`/play/live${query}`}
+        className="mb-8 flex items-center gap-4 rounded-2xl border border-blue-500/40 bg-gradient-to-r from-blue-50 to-white dark:from-blue-950/40 dark:to-slate-900 p-4 md:p-5 hover:border-blue-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 transition-colors"
+      >
+        <span className="relative inline-flex p-3 rounded-xl bg-blue-500 text-slate-900">
+          <Radio className="w-5 h-5" aria-hidden />
+          <span className="absolute -top-1 -right-1 w-3 h-3 rounded-full bg-red-500 ring-2 ring-white dark:ring-slate-900 motion-safe:animate-pulse" aria-hidden />
+        </span>
+        <span className="flex-1 min-w-0">
+          <span className="block font-display font-bold text-base md:text-lg text-slate-900 dark:text-slate-50">Play Live with friends</span>
+          <span className="block text-xs md:text-sm text-slate-600 dark:text-slate-300">1v1 battles, quiz battles for your study group and online Snakes &amp; Ladders. Public or private rooms.</span>
+        </span>
+        <ChevronRight className="w-5 h-5 text-slate-400 shrink-0" aria-hidden />
+      </Link>
 
       <section aria-labelledby="games-title" className="mb-8">
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-4">
