@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useMemo, useRef, useState } from 'react';
 import { Check, Copy, Crown, Globe2, Lock, Share2, UserX, WifiOff } from 'lucide-react';
 import { Button } from '../../common/Button';
 import { Card } from '../../common/Card';
@@ -21,16 +21,23 @@ export const RoomLobby: React.FC<RoomLobbyProps> = ({ conn, view, you }) => {
   const canShare = typeof navigator.share === 'function';
   const { settings } = view;
 
-  const share = async () => {
-    const text = `Join my ${ROOM_KIND_LABELS[view.kind]} on CEEPA. Code ${view.code}`;
+  const linkRef = useRef<HTMLInputElement>(null);
+
+  const copyLink = async () => {
     try {
-      if (canShare) {
-        await navigator.share({ title: ROOM_KIND_LABELS[view.kind], text, url: link });
-        return;
-      }
       await navigator.clipboard.writeText(link);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      // Older browsers / some in-app browsers: copy from the selected field instead.
+      linkRef.current?.select();
+      if (!document.execCommand?.('copy')) return;
+    }
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2000);
+  };
+
+  const share = async () => {
+    try {
+      await navigator.share({ title: ROOM_KIND_LABELS[view.kind], text: `Join my ${ROOM_KIND_LABELS[view.kind]} on CEEPA. Code ${view.code}`, url: link });
     } catch {
       // share sheet dismissed
     }
@@ -59,11 +66,30 @@ export const RoomLobby: React.FC<RoomLobbyProps> = ({ conn, view, you }) => {
           {settings.label}
           {view.kind !== 'snl' && ` · ${settings.count} questions · ${settings.seconds}s each`}
         </p>
-        <div className="mt-4 flex justify-center gap-2">
-          <Button variant="secondary" size="sm" onClick={share}>
-            {copied ? <Check className="w-4 h-4 mr-1.5" aria-hidden /> : canShare ? <Share2 className="w-4 h-4 mr-1.5" aria-hidden /> : <Copy className="w-4 h-4 mr-1.5" aria-hidden />}
-            {copied ? 'Link copied' : 'Invite friends'}
-          </Button>
+        <div className="mt-4 text-left">
+          <label htmlFor="room-link" className="block text-xs font-semibold text-slate-500 dark:text-slate-400 mb-1.5">
+            Send this link to your friends
+          </label>
+          <div className="flex gap-2">
+            <input
+              id="room-link"
+              ref={linkRef}
+              readOnly
+              value={link}
+              onFocus={(e) => e.currentTarget.select()}
+              className="flex-1 min-w-0 h-11 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200 truncate focus:outline-none focus:ring-2 focus:ring-blue-500"
+            />
+            <Button variant={copied ? 'success' : 'accent'} onClick={copyLink} aria-live="polite" className="shrink-0">
+              {copied ? <Check className="w-4 h-4 mr-1.5" aria-hidden /> : <Copy className="w-4 h-4 mr-1.5" aria-hidden />}
+              {copied ? 'Copied!' : 'Copy link'}
+            </Button>
+          </div>
+          {canShare && (
+            <Button variant="secondary" size="sm" fullWidth onClick={share} className="mt-2">
+              <Share2 className="w-4 h-4 mr-1.5" aria-hidden />
+              Share via Messenger, SMS…
+            </Button>
+          )}
         </div>
       </Card>
 
