@@ -27,3 +27,6 @@ dist-ssr
 .wrangler
 .dev.vars*
 !.dev.vars.example
+
+# Claude Code / agent worktrees and local settings
+.claude/
