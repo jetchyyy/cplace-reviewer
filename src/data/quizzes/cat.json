@@ -1,1 +1,1442 @@
-[]
+[
+  {
+    "id": "cat-001",
+    "question": "Which of the following accounts normally carries a CREDIT balance?",
+    "options": [
+      "Prepaid rent",
+      "Unearned service revenue",
+      "Owner's drawing",
+      "Sales returns and allowances"
+    ],
+    "answer": 1,
+    "explanation": "Unearned service revenue is a liability: cash was received before the service was performed, so the business owes the customer the service. Liabilities increase with credits and normally carry credit balances.\n\nPrepaid rent is an asset (debit balance). Owner's drawing reduces equity, so it carries a debit balance. Sales returns and allowances is a contra-revenue account that offsets Sales, so it also carries a debit balance.",
+    "difficulty": "easy",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)",
+    "reference": "Double-entry recording; normal balances of accounts",
+    "category": "theory"
+  },
+  {
+    "id": "cat-002",
+    "question": "On September 1, 2026, Lakbay Tours paid P36,000 for a 12-month fire insurance policy and debited Prepaid Insurance. What adjusting entry is needed on December 31, 2026?",
+    "options": [
+      "Debit Insurance Expense P24,000; credit Prepaid Insurance P24,000",
+      "Debit Prepaid Insurance P12,000; credit Insurance Expense P12,000",
+      "Debit Insurance Expense P12,000; credit Prepaid Insurance P12,000",
+      "Debit Insurance Expense P9,000; credit Prepaid Insurance P9,000"
+    ],
+    "answer": 2,
+    "explanation": "Monthly cost = P36,000 / 12 = P3,000.\nMonths expired from September 1 to December 31 = 4 (September, October, November, December).\nInsurance expense for 2026 = 4 x P3,000 = P12,000.\n\nBecause the payment was recorded in an asset account, the adjustment moves the expired portion to expense: debit Insurance Expense, credit Prepaid Insurance, P12,000. The unexpired P24,000 stays as Prepaid Insurance.\n\nP24,000 is the unexpired portion, not the expense; P9,000 counts only 3 months; the reversed entry is the adjustment you would make only if the payment had been debited to expense.",
+    "difficulty": "easy",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)",
+    "reference": "Accrual basis and matching; adjusting entries (PFRS for SMEs Sec. 2)",
+    "category": "problem"
+  },
+  {
+    "id": "cat-003",
+    "question": "Which of the following accounts would appear in a post-closing trial balance?",
+    "options": [
+      "Accumulated depreciation",
+      "Depreciation expense",
+      "Owner's drawing",
+      "Income summary"
+    ],
+    "answer": 0,
+    "explanation": "A post-closing trial balance lists only real (permanent) accounts: assets, liabilities and equity, because all nominal accounts have been closed to capital.\n\nAccumulated depreciation is a contra-asset (a real account), so it carries over to the next period. Depreciation expense is a nominal account closed to Income Summary; Owner's drawing is closed directly to Capital; Income Summary is a temporary clearing account that has a zero balance after closing.",
+    "difficulty": "easy",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)",
+    "reference": "Accounting cycle – closing entries and post-closing trial balance",
+    "category": "theory"
+  },
+  {
+    "id": "cat-004",
+    "question": "Kalye Bakery's December 31, 2026 bank statement shows a balance of P185,400, while its cash ledger shows P183,570. Reconciling items:\n- Deposits in transit, P32,600\n- Outstanding checks, P41,200\n- Bank service charge not yet recorded, P500\n- NSF check from a customer returned by the bank, P6,000\n- A check for P4,850 issued to a supplier was recorded in the cash disbursements journal as P4,580\n\nWhat is the correct (adjusted) cash balance on December 31, 2026?",
+    "options": [
+      "P183,570",
+      "P176,800",
+      "P177,340",
+      "P194,000"
+    ],
+    "answer": 1,
+    "explanation": "Bank side:\nBalance per bank P185,400\nAdd: deposits in transit 32,600\nLess: outstanding checks (41,200)\nAdjusted bank balance P176,800\n\nBook side (proof):\nBalance per books P183,570\nLess: service charge (500)\nLess: NSF check (6,000)\nLess: understatement of check (P4,850 - P4,580) (270)\nAdjusted book balance P176,800\n\nBoth sides agree at P176,800. P177,340 wrongly adds the P270 recording error instead of deducting it (the payment was understated, so cash is overstated). P194,000 reverses the bank-side adjustments.",
+    "difficulty": "medium",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)",
+    "reference": "Bank reconciliation; internal control over cash",
+    "category": "problem"
+  },
+  {
+    "id": "cat-005",
+    "question": "Aling Rosa keeps no double-entry records for her sari-sari store. Her statement of assets and liabilities shows:\n- January 1, 2026: total assets P600,000; total liabilities P180,000\n- December 31, 2026: total assets P850,000; total liabilities P230,000\nDuring 2026 she withdrew P90,000 for personal use and invested an additional P50,000. What was her net income for 2026?",
+    "options": [
+      "P200,000",
+      "P240,000",
+      "P160,000",
+      "P340,000"
+    ],
+    "answer": 1,
+    "explanation": "Single-entry (capital comparison / net worth) method:\n\nCapital, Dec 31 (P850,000 - P230,000) P620,000\nLess: capital, Jan 1 (P600,000 - P180,000) (420,000)\nIncrease in capital P200,000\nAdd: withdrawals 90,000\nLess: additional investment (50,000)\nNet income P240,000\n\nWithdrawals reduced capital without being an expense, so they are added back; the additional investment raised capital without being income, so it is deducted. P200,000 ignores both; P160,000 reverses the signs; P340,000 adds both.",
+    "difficulty": "medium",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)",
+    "reference": "Single-entry systems – capital comparison (net worth) method",
+    "category": "problem"
+  },
+  {
+    "id": "cat-006",
+    "question": "Dalisay Trading reports on the cash basis. For 2026: collections from customers on account P1,250,000; cash sales P300,000; accounts receivable January 1, P180,000; accounts receivable December 31, P225,000; accounts written off during the year, P15,000. What are total sales on the accrual basis?",
+    "options": [
+      "P1,610,000",
+      "P1,595,000",
+      "P1,310,000",
+      "P1,520,000"
+    ],
+    "answer": 0,
+    "explanation": "Reconstruct the accounts receivable T-account to find credit sales:\n\nCollections P1,250,000\nAdd: AR, December 31 225,000\nAdd: accounts written off 15,000\nLess: AR, January 1 (180,000)\nCredit sales P1,310,000\nAdd: cash sales 300,000\nTotal sales P1,610,000\n\nWrite-offs reduce receivables without any collection, so they must be added back to arrive at credit sales. P1,595,000 forgets the write-offs; P1,310,000 omits cash sales; P1,520,000 swaps the beginning and ending receivable balances.",
+    "difficulty": "medium",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)",
+    "reference": "Cash-to-accrual conversion; reconstructing incomplete records",
+    "category": "problem"
+  },
+  {
+    "id": "cat-007",
+    "question": "A small consultancy kept cash-basis records. For 2026 it paid salaries of P480,000 and rent of P150,000. Accrued salaries payable were P25,000 on January 1 and P40,000 on December 31. Prepaid rent was P30,000 on January 1 and P20,000 on December 31. What is the total accrual-basis salaries and rent expense for 2026?",
+    "options": [
+      "P605,000",
+      "P635,000",
+      "P630,000",
+      "P655,000"
+    ],
+    "answer": 3,
+    "explanation": "Salaries expense:\nCash paid P480,000\nLess: accrued salaries, Jan 1 (paid this year, expense of last year) (25,000)\nAdd: accrued salaries, Dec 31 (expense this year, unpaid) 40,000\nSalaries expense P495,000\n\nRent expense:\nCash paid P150,000\nAdd: prepaid rent, Jan 1 (used up this year) 30,000\nLess: prepaid rent, Dec 31 (paid but not yet used) (20,000)\nRent expense P160,000\n\nTotal = P495,000 + P160,000 = P655,000.\n\nP630,000 is the cash paid; P635,000 handles salaries correctly but reverses the prepaid rent adjustment (P140,000); P605,000 reverses both adjustments.",
+    "difficulty": "hard",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)",
+    "reference": "Cash-to-accrual conversion of expenses",
+    "category": "problem"
+  },
+  {
+    "id": "cat-008",
+    "question": "Which of the following errors is COUNTERBALANCING, that is, it corrects itself after two accounting periods if left undetected?",
+    "options": [
+      "Failure to record depreciation on equipment",
+      "Charging the cost of a delivery truck to repairs expense",
+      "Failure to record amortization of a patent",
+      "Overstatement of ending merchandise inventory"
+    ],
+    "answer": 3,
+    "explanation": "A counterbalancing error reverses its effect on net income in the following period. An overstated ending inventory overstates this year's income; because it becomes next year's beginning inventory, it overstates next year's cost of goods sold and understates next year's income by the same amount. After two years, retained earnings is correct.\n\nOmitted depreciation, omitted amortization and expensing a capital asset are non-counterbalancing: the misstatement of the asset and of retained earnings persists until the asset is fully depreciated or disposed of, and a correcting entry is needed.",
+    "difficulty": "medium",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)",
+    "reference": "Correction of errors – counterbalancing vs non-counterbalancing (PFRS for SMEs Sec. 10; PAS 8)",
+    "category": "theory"
+  },
+  {
+    "id": "cat-009",
+    "question": "Bituin Merchandising reported 2026 net income of P500,000. A review shows that the December 31, 2025 inventory was OVERSTATED by P40,000 and the December 31, 2026 inventory was UNDERSTATED by P25,000. What is the corrected 2026 net income?",
+    "options": [
+      "P565,000",
+      "P485,000",
+      "P515,000",
+      "P435,000"
+    ],
+    "answer": 0,
+    "explanation": "Effect of each error on 2026 net income:\n\n1. Dec 31, 2025 inventory overstated by P40,000 means the 2026 beginning inventory is overstated, so 2026 cost of goods sold is overstated and 2026 net income is UNDERSTATED by P40,000. Add P40,000.\n2. Dec 31, 2026 inventory understated by P25,000 means 2026 cost of goods sold is overstated, so 2026 net income is UNDERSTATED by P25,000. Add P25,000.\n\nCorrected net income = P500,000 + P40,000 + P25,000 = P565,000.\n\nP485,000 treats the 2025 error as reducing 2026 income; P515,000 treats the 2026 error as having overstated income; P435,000 reverses both.",
+    "difficulty": "hard",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)",
+    "reference": "Correction of errors – inventory errors (PFRS for SMEs Sec. 10; PAS 8)",
+    "category": "problem"
+  },
+  {
+    "id": "cat-010",
+    "question": "Sinag Hardware's current assets are: cash P80,000; accounts receivable (net) P150,000; merchandise inventory P220,000; prepaid expenses P30,000. Current liabilities total P240,000. What is its quick (acid-test) ratio?",
+    "options": [
+      "2.00",
+      "1.88",
+      "0.96",
+      "1.08"
+    ],
+    "answer": 2,
+    "explanation": "Quick assets = cash + marketable securities + current receivables = P80,000 + P150,000 = P230,000.\nQuick ratio = P230,000 / P240,000 = 0.96.\n\nInventory and prepaid expenses are excluded because they are not readily convertible to cash. 2.00 is the current ratio (P480,000 / P240,000); 1.88 excludes only prepaid expenses; 1.08 excludes only inventory.",
+    "difficulty": "easy",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)",
+    "reference": "Financial statement analysis – liquidity ratios",
+    "category": "problem"
+  },
+  {
+    "id": "cat-011",
+    "question": "A fire destroyed Tala Store's entire inventory on November 30, 2026. Records show: inventory January 1, P200,000; net purchases January 1 to November 30, P900,000; net sales for the same period, P1,200,000. The store's gross profit rate is consistently 30% of net sales. What is the estimated cost of the inventory destroyed?",
+    "options": [
+      "P260,000",
+      "P176,923",
+      "P740,000",
+      "P360,000"
+    ],
+    "answer": 0,
+    "explanation": "Gross profit method:\n\nGoods available for sale (P200,000 + P900,000) P1,100,000\nLess: estimated cost of goods sold (P1,200,000 x 70%) (840,000)\nEstimated inventory destroyed P260,000\n\nBecause gross profit is 30% of SALES, cost of goods sold is 70% of sales. P176,923 wrongly treats 30% as a markup on cost (COGS = P1,200,000 / 1.30); P360,000 is the gross profit itself; P740,000 subtracts the gross profit instead of cost of goods sold.",
+    "difficulty": "medium",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)",
+    "reference": "Incomplete records – gross profit method of estimating inventory",
+    "category": "problem"
+  },
+  {
+    "id": "cat-012",
+    "question": "In a manual system using special journals, a sale of merchandise ON ACCOUNT is recorded in the:",
+    "options": [
+      "Sales journal",
+      "Cash receipts journal",
+      "Purchases journal",
+      "General journal"
+    ],
+    "answer": 0,
+    "explanation": "Special journals group transactions of the same type. The sales journal records only sales of merchandise on credit. A cash sale goes to the cash receipts journal, credit purchases of merchandise go to the purchases journal, and the general journal takes entries that fit no special journal, such as adjusting, closing and correcting entries or sales returns.",
+    "difficulty": "easy",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)",
+    "reference": "Special journals – sales, cash receipts, purchases and general journals",
+    "category": "theory"
+  },
+  {
+    "id": "cat-013",
+    "question": "Under a voucher system, when an approved voucher for the purchase of office supplies on account is entered in the voucher register, the account credited is:",
+    "options": [
+      "Cash in Bank",
+      "Vouchers Payable",
+      "Accounts Receivable",
+      "Office Supplies"
+    ],
+    "answer": 1,
+    "explanation": "In a voucher system every liability is recorded through a voucher, and the voucher register replaces the purchases journal. Each entry debits the asset or expense being acquired (here, Office Supplies) and credits Vouchers Payable, which takes the place of Accounts Payable.\n\nCash in Bank is credited only later, when the voucher is paid and the check is entered in the check register (debit Vouchers Payable, credit Cash in Bank).",
+    "difficulty": "medium",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)",
+    "reference": "Voucher system – voucher register and check register",
+    "category": "theory"
+  },
+  {
+    "id": "cat-014",
+    "question": "PFRS for SMEs is intended for entities that:",
+    "options": [
+      "Have debt or equity instruments traded in a public market",
+      "Hold assets in a fiduciary capacity for a broad group of outsiders, such as banks and insurance companies",
+      "Prepare financial statements only to compute income tax due",
+      "Do not have public accountability and publish general purpose financial statements for external users"
+    ],
+    "answer": 3,
+    "explanation": "PFRS for SMEs (Section 1) applies to entities that (a) have no public accountability and (b) publish general purpose financial statements for external users such as owners not involved in management, creditors and credit rating agencies.\n\nAn entity has public accountability if its securities are traded (or being issued for trading) in a public market, or if it holds assets in a fiduciary capacity for a broad group of outsiders as one of its main businesses (banks, insurance companies, securities brokers). Such entities use full PFRS. Statements prepared only for tax purposes are not general purpose financial statements.\n\nNote: a revised (third) edition of PFRS for SMEs takes effect on January 1, 2027.",
+    "difficulty": "medium",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)",
+    "reference": "PFRS for SMEs Sec. 1 – Small and Medium-sized Entities",
+    "category": "theory"
+  },
+  {
+    "id": "cat-015",
+    "question": "Diwa Repair Shop's capital account had a January 1, 2026 balance of P500,000. For 2026, revenues totaled P900,000, expenses P650,000, and the owner's drawings P120,000. After closing entries, what is the December 31, 2026 balance of the capital account?",
+    "options": [
+      "P750,000",
+      "P870,000",
+      "P630,000",
+      "P250,000"
+    ],
+    "answer": 2,
+    "explanation": "Closing process:\n1. Close revenues (P900,000) and expenses (P650,000) to Income Summary: net income = P250,000.\n2. Close Income Summary to Capital: +P250,000.\n3. Close Drawing to Capital: -P120,000.\n\nEnding capital = P500,000 + P250,000 - P120,000 = P630,000.\n\nP750,000 forgets to close the drawing account; P870,000 adds drawings instead of deducting them; P250,000 is only the net income.",
+    "difficulty": "easy",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)",
+    "reference": "Accounting cycle – closing entries; statement of owner's equity",
+    "category": "problem"
+  },
+  {
+    "id": "cat-016",
+    "question": "Data from Masagana Enterprises' 2026 records: net sales P2,000,000; cost of goods sold P1,200,000; selling expenses P250,000; administrative expenses P180,000; interest income P10,000; interest expense P40,000. In a multi-step income statement, what is income from operations?",
+    "options": [
+      "P340,000",
+      "P370,000",
+      "P800,000",
+      "P330,000"
+    ],
+    "answer": 1,
+    "explanation": "Multi-step income statement:\n\nNet sales P2,000,000\nLess: cost of goods sold (1,200,000)\nGross profit P800,000\nLess: operating expenses\n  Selling (250,000)\n  Administrative (180,000)\nIncome from operations P370,000\n\nInterest income and interest expense are non-operating (other income and expense) items reported after operating income. P340,000 already nets them in (P370,000 + P10,000 - P40,000); P800,000 is gross profit; P330,000 deducts only interest expense.",
+    "difficulty": "medium",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)",
+    "reference": "Multi-step income statement – merchandising business",
+    "category": "problem"
+  },
+  {
+    "id": "cat-017",
+    "question": "From 2025 to 2026, a trading company's current ratio rose from 1.5 to 2.2, while its quick ratio fell from 1.0 to 0.8. Which of the following best explains this change?",
+    "options": [
+      "Collections of accounts receivable improved significantly",
+      "Accounts receivable grew rapidly because of more credit sales",
+      "Merchandise inventory increased significantly relative to current liabilities",
+      "The company paid a large portion of its short-term debt in cash"
+    ],
+    "answer": 2,
+    "explanation": "The current ratio includes inventory and prepaid expenses; the quick ratio does not. If the current ratio rises while the quick ratio falls, current assets OUTSIDE the quick assets must have grown. The most likely cause is a build-up of inventory (for example, financed by short-term payables or by spending cash).\n\nFaster collections only convert receivables into cash, both quick assets, so the quick ratio would not fall. Growth in receivables would raise the quick ratio. Paying short-term debt with cash when the quick ratio is 1.0 leaves the quick ratio unchanged, not lower.",
+    "difficulty": "hard",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)",
+    "reference": "Financial statement analysis – interpreting liquidity ratios",
+    "category": "theory"
+  },
+  {
+    "id": "cat-018",
+    "question": "Luntian Supply's net credit sales for 2026 were P3,650,000. Accounts receivable were P420,000 on January 1 and P580,000 on December 31. Using a 365-day year and average receivables, what is the average collection period?",
+    "options": [
+      "58 days",
+      "42 days",
+      "7.3 days",
+      "50 days"
+    ],
+    "answer": 3,
+    "explanation": "Average accounts receivable = (P420,000 + P580,000) / 2 = P500,000.\nReceivable turnover = P3,650,000 / P500,000 = 7.3 times.\nAverage collection period = 365 / 7.3 = 50 days.\n\n58 days uses only the ending balance (P3,650,000 / P580,000 = 6.29 times; 365 / 6.29 = 58 days); 42 days uses only the beginning balance; 7.3 is the turnover, not the number of days.",
+    "difficulty": "hard",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)",
+    "reference": "Financial statement analysis – receivable turnover and collection period",
+    "category": "problem"
+  },
+  {
+    "id": "cat-019",
+    "question": "Conversion cost consists of:",
+    "options": [
+      "Direct materials and direct labor",
+      "Direct labor and factory overhead",
+      "Direct materials and factory overhead",
+      "Direct materials, direct labor and selling expenses"
+    ],
+    "answer": 1,
+    "explanation": "Conversion cost is the cost of converting raw materials into finished products: direct labor plus factory overhead.\n\nDirect materials plus direct labor is PRIME cost. Selling expenses are period costs and are never part of product cost.",
+    "difficulty": "easy",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing",
+    "reference": "Cost accounting – cost classifications (prime and conversion cost)",
+    "category": "theory"
+  },
+  {
+    "id": "cat-020",
+    "question": "Bukid Foods' 2026 manufacturing data: direct materials used P400,000; direct labor P300,000; factory overhead P250,000; work in process January 1, P80,000; work in process December 31, P100,000. What is the cost of goods manufactured?",
+    "options": [
+      "P950,000",
+      "P930,000",
+      "P970,000",
+      "P1,130,000"
+    ],
+    "answer": 1,
+    "explanation": "Total manufacturing costs (P400,000 + P300,000 + P250,000) P950,000\nAdd: work in process, beginning 80,000\nTotal cost of goods placed in process P1,030,000\nLess: work in process, ending (100,000)\nCost of goods manufactured P930,000\n\nP950,000 is total manufacturing cost (it ignores work-in-process inventories); P970,000 reverses the beginning and ending balances; P1,130,000 adds both balances.",
+    "difficulty": "easy",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing",
+    "reference": "Cost of goods manufactured statement",
+    "category": "problem"
+  },
+  {
+    "id": "cat-021",
+    "question": "A company uses 12,000 units of a raw material each year. Each order costs P400 to place, and carrying one unit in inventory for a year costs P15. What is the economic order quantity (EOQ)?",
+    "options": [
+      "800 units",
+      "566 units",
+      "1,131 units",
+      "400 units"
+    ],
+    "answer": 0,
+    "explanation": "EOQ = square root of (2 x annual demand x cost per order / carrying cost per unit)\n= square root of (2 x 12,000 x P400 / P15)\n= square root of (9,600,000 / 15)\n= square root of 640,000\n= 800 units.\n\n566 units omits the 2 in the formula (square root of 320,000); 1,131 units doubles it twice (square root of 1,280,000); 400 units is the average inventory under the EOQ (800 / 2), not the order size.",
+    "difficulty": "medium",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing",
+    "reference": "Inventory control – economic order quantity",
+    "category": "problem"
+  },
+  {
+    "id": "cat-022",
+    "question": "Daily usage of a raw material is 50 units, the supplier's lead time is 8 working days, and management keeps a safety stock of 150 units. At what inventory level should a new order be placed?",
+    "options": [
+      "550 units",
+      "400 units",
+      "250 units",
+      "150 units"
+    ],
+    "answer": 0,
+    "explanation": "Reorder point = (daily usage x lead time) + safety stock\n= (50 x 8) + 150\n= 400 + 150 = 550 units.\n\n400 units ignores the safety stock; 250 units deducts the safety stock instead of adding it; 150 units is the safety stock alone.",
+    "difficulty": "easy",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing",
+    "reference": "Inventory control – reorder point and safety stock",
+    "category": "problem"
+  },
+  {
+    "id": "cat-023",
+    "question": "Ani Corp. uses a periodic inventory system. Its 2026 records for one material show: beginning inventory 1,000 units at P50; purchases of 3,000 units at P54 and later 2,000 units at P57. During the year 4,500 units were issued. What is the cost of ending inventory under FIFO?",
+    "options": [
+      "P81,500",
+      "P85,500",
+      "P75,000",
+      "P81,000"
+    ],
+    "answer": 1,
+    "explanation": "Units available = 1,000 + 3,000 + 2,000 = 6,000; ending inventory = 6,000 - 4,500 = 1,500 units.\n\nUnder FIFO the oldest costs are issued first, so ending inventory is made up of the MOST RECENT purchases: 1,500 units x P57 = P85,500.\n\nP81,500 is the weighted average result (total cost P326,000 / 6,000 units = P54.33 x 1,500); P75,000 prices the units at the oldest cost (P50); P81,000 uses the P54 purchase price.",
+    "difficulty": "medium",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing",
+    "reference": "PAS 2 / PFRS for SMEs Sec. 13 – cost formulas (FIFO)",
+    "category": "problem"
+  },
+  {
+    "id": "cat-024",
+    "question": "Which inventory cost formula is NOT allowed under PAS 2 and PFRS for SMEs?",
+    "options": [
+      "First-in, first-out (FIFO)",
+      "Weighted average cost",
+      "Specific identification for items not ordinarily interchangeable",
+      "Last-in, first-out (LIFO)"
+    ],
+    "answer": 3,
+    "explanation": "PAS 2 (and Section 13 of PFRS for SMEs) permits FIFO and weighted average cost for interchangeable items, and requires specific identification for items that are not ordinarily interchangeable or are produced for specific projects. LIFO is prohibited because it does not faithfully represent inventory flows and can leave very old costs in the balance sheet.",
+    "difficulty": "easy",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing",
+    "reference": "PAS 2 paras. 23–25; PFRS for SMEs Sec. 13",
+    "category": "theory"
+  },
+  {
+    "id": "cat-025",
+    "question": "A factory worker earns P80 per hour for a 40-hour regular week, with a 25% overtime premium. In one week he worked 48 hours on various jobs. The overtime was caused by the general volume of orders, not by any specific job. How much is charged to Work in Process and to Factory Overhead Control?",
+    "options": [
+      "Work in Process P4,000; Factory Overhead P0",
+      "Work in Process P3,200; Factory Overhead P800",
+      "Work in Process P3,840; Factory Overhead P160",
+      "Work in Process P4,000; Factory Overhead P160"
+    ],
+    "answer": 2,
+    "explanation": "Gross pay:\nRegular 40 hours x P80 = P3,200\nOvertime 8 hours x P80 x 125% = P800\nTotal P4,000\n\nAll 48 hours at the regular rate are direct labor: 48 x P80 = P3,840 to Work in Process.\nOvertime premium: 8 x P80 x 25% = P160 to Factory Overhead Control.\n\nWhen overtime results from the general volume of work, the premium is spread over all jobs through overhead. Charging it to a job (P4,000 to WIP) is correct only when a specific rush job caused the overtime. P3,200 / P800 wrongly treats all overtime hours, not just the premium, as overhead; P4,000 / P160 double-counts the premium.",
+    "difficulty": "medium",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing",
+    "reference": "Labor cost accounting – overtime premium",
+    "category": "problem"
+  },
+  {
+    "id": "cat-026",
+    "question": "Kahoy Furniture applies factory overhead on direct labor hours. For 2026 it budgeted overhead of P1,200,000 and 80,000 direct labor hours. Actual results: 76,000 direct labor hours and actual overhead of P1,170,000. What is the under- or over-applied overhead?",
+    "options": [
+      "P30,000 overapplied",
+      "P60,000 underapplied",
+      "P30,000 underapplied",
+      "P60,000 overapplied"
+    ],
+    "answer": 2,
+    "explanation": "Predetermined overhead rate = P1,200,000 / 80,000 hours = P15 per direct labor hour.\nApplied overhead = 76,000 actual hours x P15 = P1,140,000.\nActual overhead = P1,170,000.\nActual exceeds applied by P30,000, so overhead is UNDERAPPLIED.\n\nThe P60,000 figures compare budgeted overhead with applied overhead, which is not the measure of under- or over-application.",
+    "difficulty": "medium",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing",
+    "reference": "Factory overhead – predetermined rates; under- or over-applied overhead",
+    "category": "problem"
+  },
+  {
+    "id": "cat-027",
+    "question": "A factory has two service departments, Maintenance (cost P100,000) and Power (cost P80,000), and two producing departments, A and B. Services are used as follows:\n- Maintenance: Power 20%, A 50%, B 30%\n- Power: Maintenance 20%, A 40%, B 40%\nUsing the step (sequential) method and allocating Maintenance first, what total service department cost is allocated to Department A?",
+    "options": [
+      "P102,500",
+      "P90,000",
+      "P82,000",
+      "P100,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Allocate Maintenance (P100,000) to all departments it serves:\nPower 20% = P20,000; A 50% = P50,000; B 30% = P30,000.\n\nStep 2: Power now holds P80,000 + P20,000 = P100,000. Under the step method, no cost goes back to Maintenance, so Power is allocated between A and B on their relative usage (40:40, or 50% each):\nA = P50,000; B = P50,000.\n\nTotal allocated to A = P50,000 + P50,000 = P100,000.\n\nP102,500 is the direct method (Maintenance 50/80 x P100,000 = P62,500; Power 40/80 x P80,000 = P40,000). P90,000 forgets the P20,000 received from Maintenance. P82,000 applies Power's 40% to its original P80,000 without re-basing.",
+    "difficulty": "hard",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing",
+    "reference": "Factory overhead – service department cost allocation (step method)",
+    "category": "problem"
+  },
+  {
+    "id": "cat-028",
+    "question": "Job No. 101 used direct materials of P25,000 and direct labor of P18,000 for 1,200 direct labor hours. Factory overhead is applied at P20 per direct labor hour. What is the total cost of Job No. 101?",
+    "options": [
+      "P43,000",
+      "P67,000",
+      "P61,000",
+      "P79,000"
+    ],
+    "answer": 1,
+    "explanation": "Applied overhead = 1,200 hours x P20 = P24,000.\nTotal job cost = P25,000 + P18,000 + P24,000 = P67,000.\n\nP43,000 omits overhead (it is prime cost only); P61,000 applies overhead equal to direct labor cost; P79,000 applies overhead at P20 on 1,800 hours.",
+    "difficulty": "easy",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing",
+    "reference": "Job-order costing – job cost sheet",
+    "category": "problem"
+  },
+  {
+    "id": "cat-029",
+    "question": "In a job-order costing system, the entry to apply factory overhead to production using a predetermined rate is:",
+    "options": [
+      "Debit Work in Process; credit Factory Overhead Applied",
+      "Debit Factory Overhead Control; credit Work in Process",
+      "Debit Finished Goods; credit Factory Overhead Applied",
+      "Debit Cost of Goods Sold; credit Factory Overhead Control"
+    ],
+    "answer": 0,
+    "explanation": "Applied overhead is added to the jobs in process, so Work in Process is debited. The credit goes to Factory Overhead Applied (or to Factory Overhead Control under a single-account approach).\n\nActual overhead is recorded separately by debiting Factory Overhead Control. Finished Goods is debited only when jobs are completed; Cost of Goods Sold is debited when goods are sold or when closing a small under- or over-applied balance.",
+    "difficulty": "medium",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing",
+    "reference": "Job-order costing – journal entries",
+    "category": "theory"
+  },
+  {
+    "id": "cat-030",
+    "question": "A department adds all materials at the start of the process. Production data for June:\n- Beginning work in process: 2,000 units, 60% complete as to conversion\n- Units started: 18,000\n- Ending work in process: 4,000 units, 25% complete as to conversion\nUnder the WEIGHTED AVERAGE method, what are the equivalent units for materials and for conversion?",
+    "options": [
+      "Materials 18,000; conversion 15,800",
+      "Materials 20,000; conversion 18,200",
+      "Materials 20,000; conversion 17,000",
+      "Materials 16,000; conversion 17,000"
+    ],
+    "answer": 2,
+    "explanation": "Units completed and transferred = 2,000 + 18,000 - 4,000 = 16,000.\n\nWeighted average equivalent units = units completed + equivalent units in ending WIP:\nMaterials (added at start, so ending WIP is 100% complete): 16,000 + 4,000 = 20,000\nConversion: 16,000 + (4,000 x 25%) = 16,000 + 1,000 = 17,000\n\nUnder weighted average, the work done on beginning WIP last period is not separated out. 18,000 / 15,800 are the FIFO equivalent units. 18,200 wrongly adds the 60% prior-period work on beginning WIP. 16,000 for materials ignores the ending WIP.",
+    "difficulty": "hard",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing",
+    "reference": "Process costing – equivalent units (weighted average)",
+    "category": "problem"
+  },
+  {
+    "id": "cat-031",
+    "question": "Using FIFO, a department with materials added at the start reports for June:\n- Beginning WIP: 2,000 units, 60% complete as to conversion, cost P60,000\n- Started: 18,000 units; ending WIP: 4,000 units, 25% complete\n- Current costs: materials P360,000; conversion P237,000\nWhat is the cost of the units completed and transferred out?",
+    "options": [
+      "P560,000",
+      "P550,000",
+      "P562,000",
+      "P657,000"
+    ],
+    "answer": 2,
+    "explanation": "FIFO equivalent units (current work only):\nMaterials = units started = 18,000\nConversion = (2,000 x 40%) + 14,000 started and completed + (4,000 x 25%) = 800 + 14,000 + 1,000 = 15,800\n\nCost per equivalent unit:\nMaterials = P360,000 / 18,000 = P20\nConversion = P237,000 / 15,800 = P15\n\nCost transferred out:\nBeginning WIP cost P60,000\nCost to complete beginning WIP (800 x P15) 12,000\nStarted and completed (14,000 x P35) 490,000\nTotal P562,000\n\nCheck: ending WIP = (4,000 x P20) + (1,000 x P15) = P95,000; P562,000 + P95,000 = P657,000 = total costs to account for.\n\nP560,000 simply multiplies 16,000 by P35; P550,000 forgets the cost to complete beginning WIP; P657,000 fails to deduct ending WIP.",
+    "difficulty": "hard",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing",
+    "reference": "Cost accounting – process costing (FIFO); cost of production report",
+    "category": "problem"
+  },
+  {
+    "id": "cat-032",
+    "question": "In process costing, the cost of ABNORMAL spoilage (lost units) is:",
+    "options": [
+      "Charged to a loss account and treated as a period cost",
+      "Added to the cost of good units transferred out",
+      "Spread over the good units transferred out and those in ending work in process",
+      "Deducted from the cost of direct materials used"
+    ],
+    "answer": 0,
+    "explanation": "Normal spoilage is unavoidable under efficient operating conditions, so its cost is absorbed by the good units (product cost). Abnormal spoilage is not expected under efficient conditions and is controllable, so its cost is removed from inventory and recognized as a loss in the period.\n\nThis matches PAS 2 para. 16, which excludes abnormal amounts of wasted materials, labor or other production costs from the cost of inventory.",
+    "difficulty": "medium",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing",
+    "reference": "Process costing – lost units; PAS 2 para. 16",
+    "category": "theory"
+  },
+  {
+    "id": "cat-033",
+    "question": "Joint costs of P600,000 are incurred to produce 10,000 units of Product X and 20,000 units of Product Y. At the split-off point, X can be sold for P50 per unit and Y for P35 per unit. Using the relative sales value at split-off method, how much joint cost is allocated to Product X?",
+    "options": [
+      "P200,000",
+      "P300,000",
+      "P350,000",
+      "P250,000"
+    ],
+    "answer": 3,
+    "explanation": "Sales value at split-off:\nX: 10,000 x P50 = P500,000\nY: 20,000 x P35 = P700,000\nTotal P1,200,000\n\nJoint cost to X = P600,000 x (P500,000 / P1,200,000) = P250,000.\n\nP200,000 uses the physical units method (10,000 / 30,000); P300,000 splits the cost equally; P350,000 is the share allocated to Y.",
+    "difficulty": "medium",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing",
+    "reference": "Joint product costing – relative sales value at split-off",
+    "category": "problem"
+  },
+  {
+    "id": "cat-034",
+    "question": "Joint costs of P420,000 produce 8,000 units of Product A and 12,000 units of Product B, neither of which can be sold at split-off. After further processing:\n- A: final price P60 per unit; further processing cost P80,000\n- B: final price P45 per unit; further processing cost P100,000\nUsing the net realizable value method, what is the total unit cost of Product A?",
+    "options": [
+      "P25.00",
+      "P31.00",
+      "P35.00",
+      "P34.71"
+    ],
+    "answer": 2,
+    "explanation": "Hypothetical NRV at split-off:\nA: (8,000 x P60) - P80,000 = P400,000\nB: (12,000 x P45) - P100,000 = P440,000\nTotal P840,000\n\nJoint cost to A = P420,000 x (400,000 / 840,000) = P200,000.\nTotal cost of A = P200,000 + P80,000 further processing = P280,000.\nUnit cost = P280,000 / 8,000 = P35.00.\n\nP25.00 leaves out further processing costs; P31.00 uses the physical units method (P168,000 + P80,000); P34.71 allocates on final sales value without deducting further processing costs.",
+    "difficulty": "hard",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing",
+    "reference": "Joint product costing – net realizable value method",
+    "category": "problem"
+  },
+  {
+    "id": "cat-035",
+    "question": "A joint process costing P500,000 yields two main products and a by-product. The by-product (2,000 kg) sells for P15 per kg, and selling and disposal costs are P2 per kg. Under the method that treats the by-product's net realizable value as a reduction of joint cost, how much joint cost is allocated to the main products?",
+    "options": [
+      "P470,000",
+      "P474,000",
+      "P500,000",
+      "P526,000"
+    ],
+    "answer": 1,
+    "explanation": "NRV of by-product = 2,000 kg x (P15 - P2) = P26,000.\nJoint cost to main products = P500,000 - P26,000 = P474,000.\n\nP470,000 deducts gross sales (P30,000) without subtracting disposal costs; P500,000 ignores the by-product; P526,000 adds the NRV instead of deducting it.",
+    "difficulty": "medium",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing",
+    "reference": "By-product costing – NRV as a reduction of joint cost",
+    "category": "problem"
+  },
+  {
+    "id": "cat-036",
+    "question": "At year-end, a company has underapplied factory overhead of P40,000, which is material. Before adjustment, the balances are: Work in Process P100,000; Finished Goods P150,000; Cost of Goods Sold P250,000. If the underapplied overhead is prorated based on these balances, what is the adjusted Cost of Goods Sold?",
+    "options": [
+      "P290,000",
+      "P230,000",
+      "P250,000",
+      "P270,000"
+    ],
+    "answer": 3,
+    "explanation": "Total balances = P100,000 + P150,000 + P250,000 = P500,000.\nShare of COGS = P40,000 x (250,000 / 500,000) = P20,000.\n\nUnderapplied overhead means too little cost was charged to production, so the prorated amounts are ADDED:\nAdjusted COGS = P250,000 + P20,000 = P270,000.\n\nP290,000 closes the entire P40,000 to COGS (acceptable only when the amount is immaterial); P230,000 subtracts the share as if overhead were overapplied; P250,000 makes no adjustment.",
+    "difficulty": "hard",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing",
+    "reference": "Factory overhead – disposition of under- or over-applied overhead",
+    "category": "problem"
+  },
+  {
+    "id": "cat-037",
+    "question": "Hiraya Fans sells an electric fan for P250. Variable cost is P150 per unit and total fixed costs are P600,000 a year. What is the break-even point in units?",
+    "options": [
+      "2,400 units",
+      "4,000 units",
+      "1,500 units",
+      "6,000 units"
+    ],
+    "answer": 3,
+    "explanation": "Contribution margin per unit = P250 - P150 = P100.\nBreak-even units = fixed costs / CM per unit = P600,000 / P100 = 6,000 units.\n\n2,400 units divides by the selling price; 4,000 units divides by the variable cost; 1,500 units divides by the sum of price and variable cost.",
+    "difficulty": "easy",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis",
+    "reference": "CVP analysis – break-even point in units",
+    "category": "problem"
+  },
+  {
+    "id": "cat-038",
+    "question": "A company's fixed costs are P900,000 and its contribution margin ratio is 30%. What are the break-even sales in pesos?",
+    "options": [
+      "P270,000",
+      "P1,285,714",
+      "P3,000,000",
+      "P1,170,000"
+    ],
+    "answer": 2,
+    "explanation": "Break-even sales = fixed costs / CM ratio = P900,000 / 0.30 = P3,000,000.\n\nP270,000 multiplies by the CM ratio instead of dividing; P1,285,714 divides by the variable cost ratio (70%); P1,170,000 simply adds 30% to fixed costs.",
+    "difficulty": "easy",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis",
+    "reference": "CVP analysis – break-even sales in pesos",
+    "category": "problem"
+  },
+  {
+    "id": "cat-039",
+    "question": "A product sells for P500 with a variable cost of P300. Fixed costs are P1,000,000. Management wants an AFTER-TAX profit of P450,000, and the income tax rate is 25%. How many units must be sold?",
+    "options": [
+      "7,250 units",
+      "8,000 units",
+      "7,813 units",
+      "5,000 units"
+    ],
+    "answer": 1,
+    "explanation": "Required pre-tax profit = P450,000 / (1 - 0.25) = P600,000.\nCM per unit = P500 - P300 = P200.\nRequired units = (P1,000,000 + P600,000) / P200 = 8,000 units.\n\n7,250 units treats the after-tax profit as pre-tax; 7,813 units grosses up the profit by multiplying by 1.25 (P562,500), which is not the same as dividing by 0.75; 5,000 units is the break-even point.",
+    "difficulty": "medium",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis",
+    "reference": "CVP analysis – target profit after tax",
+    "category": "problem"
+  },
+  {
+    "id": "cat-040",
+    "question": "Sales are P2,000,000, break-even sales are P1,500,000 and the contribution margin ratio is 40%. What is the degree of operating leverage?",
+    "options": [
+      "4.0",
+      "0.25",
+      "2.5",
+      "1.33"
+    ],
+    "answer": 0,
+    "explanation": "Margin of safety = P2,000,000 - P1,500,000 = P500,000; margin of safety ratio = 25%.\nContribution margin = P2,000,000 x 40% = P800,000.\nOperating income = margin of safety x CM ratio = P500,000 x 40% = P200,000.\nDOL = contribution margin / operating income = P800,000 / P200,000 = 4.0.\n\nShortcut: DOL = 1 / margin of safety ratio = 1 / 0.25 = 4.0.\n\n0.25 is the margin of safety ratio itself; 2.5 is sales divided by contribution margin; 1.33 is actual sales divided by break-even sales.",
+    "difficulty": "medium",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis",
+    "reference": "CVP analysis – margin of safety and degree of operating leverage",
+    "category": "problem"
+  },
+  {
+    "id": "cat-041",
+    "question": "A company sells Products P and Q in a constant mix of 3 units of P for every 1 unit of Q. Contribution margins are P40 per unit for P and P80 per unit for Q. Fixed costs are P960,000. How many units of Product P must be sold to break even?",
+    "options": [
+      "12,000 units",
+      "14,400 units",
+      "16,000 units",
+      "4,800 units"
+    ],
+    "answer": 1,
+    "explanation": "Treat 3P + 1Q as one package:\nCM per package = (3 x P40) + (1 x P80) = P200.\nBreak-even packages = P960,000 / P200 = 4,800.\nUnits of P = 4,800 x 3 = 14,400; units of Q = 4,800.\n\n16,000 and 12,000 come from using a simple (unweighted) average CM of P60, giving 16,000 total units and 3/4 of that for P. 4,800 is the number of packages, or the units of Q.",
+    "difficulty": "hard",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis",
+    "reference": "CVP analysis – multi-product break-even (sales mix)",
+    "category": "problem"
+  },
+  {
+    "id": "cat-042",
+    "question": "A flexible budget is most useful for performance evaluation because it:",
+    "options": [
+      "Is fixed at the beginning of the year and never revised",
+      "Contains only fixed costs, which managers can control",
+      "Is based on the highest activity level the company can reach",
+      "Shows the costs that should have been incurred at the actual level of activity"
+    ],
+    "answer": 3,
+    "explanation": "A flexible budget restates budgeted costs for the activity level actually achieved, using the cost formulas (fixed cost + variable rate x activity). Comparing actual costs with this budget isolates spending and efficiency differences from differences caused merely by volume.\n\nA static budget is the one prepared for a single planned activity level and not adjusted, which makes comparisons misleading when volume changes.",
+    "difficulty": "easy",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis",
+    "reference": "Budgeting – flexible vs static budgets",
+    "category": "theory"
+  },
+  {
+    "id": "cat-043",
+    "question": "Which budgeting approach requires managers to justify every activity and its cost from a base of zero each budget period, rather than adjusting the prior year's amounts?",
+    "options": [
+      "Zero-based budgeting",
+      "Incremental budgeting",
+      "Continuous (rolling) budgeting",
+      "Participative budgeting"
+    ],
+    "answer": 0,
+    "explanation": "Zero-based budgeting starts each period from zero: each program or activity must be justified as if it were new, so wasteful legacy spending is easier to identify.\n\nIncremental budgeting adjusts last period's figures up or down. A continuous (rolling) budget always covers a set period ahead by adding a new month or quarter as one ends. Participative budgeting is about who prepares the budget (lower-level managers take part), not about the starting base.",
+    "difficulty": "medium",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis",
+    "reference": "Budgeting – zero-based budgeting",
+    "category": "theory"
+  },
+  {
+    "id": "cat-044",
+    "question": "Budgeted unit sales are 20,000 for Quarter 1 and 24,000 for Quarter 2. Management wants ending finished goods equal to 25% of the next quarter's sales. Finished goods at the start of Quarter 1 are 5,000 units. How many units should be produced in Quarter 1?",
+    "options": [
+      "19,000 units",
+      "21,000 units",
+      "26,000 units",
+      "25,000 units"
+    ],
+    "answer": 1,
+    "explanation": "Desired ending inventory = 25% x 24,000 = 6,000 units.\n\nProduction = budgeted sales + desired ending inventory - beginning inventory\n= 20,000 + 6,000 - 5,000 = 21,000 units.\n\n19,000 reverses the inventory adjustments; 26,000 ignores beginning inventory; 25,000 uses Quarter 2 sales instead of Quarter 1.",
+    "difficulty": "medium",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis",
+    "reference": "Master budget – production budget",
+    "category": "problem"
+  },
+  {
+    "id": "cat-045",
+    "question": "Planned production is 21,000 units in Quarter 1 and 24,000 units in Quarter 2. Each unit needs 3 kg of material costing P12 per kg. Management wants ending materials equal to 10% of the next quarter's production needs. Materials on hand at the start of Quarter 1 are 6,300 kg. What is the budgeted cost of materials purchases for Quarter 1?",
+    "options": [
+      "P766,800",
+      "P756,000",
+      "P842,400",
+      "P745,200"
+    ],
+    "answer": 0,
+    "explanation": "Materials needed for Q1 production = 21,000 x 3 kg = 63,000 kg.\nDesired ending materials = 10% x (24,000 x 3 kg) = 10% x 72,000 = 7,200 kg.\n\nPurchases (kg) = 63,000 + 7,200 - 6,300 = 63,900 kg.\nPurchases (P) = 63,900 x P12 = P766,800.\n\nP756,000 ignores both inventory levels; P842,400 ignores beginning materials (70,200 kg); P745,200 reverses the inventory adjustments (62,100 kg).",
+    "difficulty": "hard",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis",
+    "reference": "Master budget – direct materials purchases budget",
+    "category": "problem"
+  },
+  {
+    "id": "cat-046",
+    "question": "Sales of a trading company are: October P400,000; November P500,000; December P600,000. Thirty percent of sales are for cash. Credit sales are collected 60% in the month after sale and 38% in the second month after sale; 2% are never collected. What are the budgeted cash collections for December?",
+    "options": [
+      "P502,000",
+      "P316,400",
+      "P496,400",
+      "P600,000"
+    ],
+    "answer": 2,
+    "explanation": "Cash sales in December: P600,000 x 30% = P180,000\nNovember credit sales (P500,000 x 70% = P350,000) x 60% = P210,000\nOctober credit sales (P400,000 x 70% = P280,000) x 38% = P106,400\nTotal December collections = P496,400\n\nP502,000 collects 40% of October credit sales, ignoring the 2% bad debts; P316,400 leaves out cash sales; P600,000 is December sales, not collections.",
+    "difficulty": "medium",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis",
+    "reference": "Master budget – cash collections (cash budget)",
+    "category": "problem"
+  },
+  {
+    "id": "cat-047",
+    "question": "Standard cost of a material is P50 per kg. During May the company purchased 5,200 kg for P48 per kg and used 4,900 kg. The standard quantity allowed for actual output is 5,000 kg. If the materials price variance is recognized when materials are PURCHASED, what is the price variance?",
+    "options": [
+      "P10,400 unfavorable",
+      "P9,800 favorable",
+      "P10,000 favorable",
+      "P10,400 favorable"
+    ],
+    "answer": 3,
+    "explanation": "Materials price variance (at purchase) = actual quantity purchased x (actual price - standard price)\n= 5,200 x (P48 - P50) = P10,400 favorable.\n\nIt is favorable because the actual price is lower than standard. P9,800 uses the quantity USED (4,900 kg), which applies only when the price variance is isolated at the time of use; P10,000 uses the standard quantity allowed.",
+    "difficulty": "easy",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis",
+    "reference": "Standard costing – materials price variance",
+    "category": "problem"
+  },
+  {
+    "id": "cat-048",
+    "question": "Using the same data (standard price P50 per kg; 5,200 kg purchased at P48; 4,900 kg used; standard quantity allowed for actual output 5,000 kg), what is the materials quantity (usage) variance?",
+    "options": [
+      "P5,000 unfavorable",
+      "P4,800 favorable",
+      "P10,000 unfavorable",
+      "P5,000 favorable"
+    ],
+    "answer": 3,
+    "explanation": "Materials quantity variance = standard price x (actual quantity used - standard quantity allowed)\n= P50 x (4,900 - 5,000) = P5,000 favorable.\n\nFewer kilograms were used than the standard allows, so the variance is favorable. P4,800 values the difference at the actual price (P48), but quantity variances are always valued at standard price; P10,000 unfavorable uses quantity purchased (5,200 kg) instead of quantity used.",
+    "difficulty": "medium",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis",
+    "reference": "Standard costing – materials quantity variance",
+    "category": "problem"
+  },
+  {
+    "id": "cat-049",
+    "question": "Standard labor cost is P100 per hour, and 2,000 standard hours were allowed for the actual output. Workers actually worked 2,100 hours at a total cost of P201,600. What are the labor rate and labor efficiency variances?",
+    "options": [
+      "Rate P8,000 favorable; efficiency P10,000 unfavorable",
+      "Rate P8,400 unfavorable; efficiency P10,000 favorable",
+      "Rate P8,400 favorable; efficiency P10,000 unfavorable",
+      "Rate P8,400 favorable; efficiency P9,600 unfavorable"
+    ],
+    "answer": 2,
+    "explanation": "Actual rate = P201,600 / 2,100 = P96 per hour.\n\nLabor rate variance = actual hours x (actual rate - standard rate) = 2,100 x (P96 - P100) = P8,400 favorable.\nLabor efficiency variance = standard rate x (actual hours - standard hours) = P100 x (2,100 - 2,000) = P10,000 unfavorable.\n\nNet variance = P2,000 unfavorable (P201,600 actual vs P200,000 standard).\n\nP8,000 computes the rate variance on standard hours; P9,600 values the efficiency variance at the actual rate.",
+    "difficulty": "medium",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis",
+    "reference": "Standard costing – labor rate and efficiency variances",
+    "category": "problem"
+  },
+  {
+    "id": "cat-050",
+    "question": "Factory overhead is applied at P30 per direct labor hour (variable P12; fixed P18), based on normal capacity of 10,000 hours, so budgeted fixed overhead is P180,000. Each unit needs 2 standard hours. During the period 4,800 units were made and actual overhead was P300,000. Using the TWO-WAY analysis, what are the controllable and volume variances?",
+    "options": [
+      "Controllable P7,200 unfavorable; volume P4,800 unfavorable",
+      "Controllable P12,000 unfavorable; volume P0",
+      "Controllable P4,800 favorable; volume P7,200 unfavorable",
+      "Controllable P4,800 unfavorable; volume P7,200 unfavorable"
+    ],
+    "answer": 3,
+    "explanation": "Standard hours allowed = 4,800 x 2 = 9,600.\n\nActual overhead P300,000\nBudget allowed at standard hours = P180,000 + (9,600 x P12) = P295,200\nApplied overhead = 9,600 x P30 = P288,000\n\nControllable (budget) variance = P300,000 - P295,200 = P4,800 unfavorable.\nVolume variance = P295,200 - P288,000 = P7,200 unfavorable.\n(Check: volume variance = (10,000 - 9,600) x P18 = P7,200.)\nTotal = P12,000 unfavorable underapplied.\n\nP7,200 / P4,800 swaps the two variances; P12,000 / P0 reports only the total as if it were all controllable; P4,800 favorable gets the direction wrong, because actual spending (P300,000) exceeded the flexible budget (P295,200). The volume variance is unfavorable because standard hours (9,600) fell short of normal capacity (10,000).",
+    "difficulty": "hard",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis",
+    "reference": "Standard costing – two-way factory overhead variance analysis",
+    "category": "problem"
+  },
+  {
+    "id": "cat-051",
+    "question": "In its first year, a company produced 10,000 units and sold 8,000 units. Fixed manufacturing overhead was P400,000, and income under variable costing was P300,000. There was no beginning inventory. What is income under absorption costing?",
+    "options": [
+      "P380,000",
+      "P220,000",
+      "P400,000",
+      "P300,000"
+    ],
+    "answer": 0,
+    "explanation": "Fixed overhead per unit under absorption costing = P400,000 / 10,000 units produced = P40.\nUnits added to inventory = 10,000 - 8,000 = 2,000.\nFixed overhead deferred in ending inventory = 2,000 x P40 = P80,000.\n\nAbsorption income = variable costing income + fixed overhead deferred in inventory = P300,000 + P80,000 = P380,000.\n\nWhen production exceeds sales, absorption income is higher because part of fixed overhead is carried in inventory instead of being expensed. P220,000 subtracts the difference; P400,000 computes fixed overhead per unit on units sold (P50); P300,000 assumes no difference.",
+    "difficulty": "hard",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis",
+    "reference": "Variable vs absorption costing – income reconciliation",
+    "category": "problem"
+  },
+  {
+    "id": "cat-052",
+    "question": "When the number of units produced is GREATER than the number of units sold, income under absorption costing compared with variable costing is:",
+    "options": [
+      "Lower",
+      "Higher",
+      "The same",
+      "Impossible to compare without knowing the selling price"
+    ],
+    "answer": 1,
+    "explanation": "Under absorption costing, fixed manufacturing overhead is a product cost, so part of it stays in ending inventory when production exceeds sales. Under variable costing, all fixed overhead is expensed in the period. Less fixed cost is expensed under absorption costing, so its income is higher.\n\nWhen sales exceed production, the reverse holds; when they are equal (and unit costs are stable), incomes are the same.",
+    "difficulty": "easy",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis",
+    "reference": "Variable vs absorption costing",
+    "category": "theory"
+  },
+  {
+    "id": "cat-053",
+    "question": "Pinoy Bags has capacity for 50,000 units and currently sells 40,000 units at P120. Variable cost is P70 per unit, of which P10 is variable selling cost. Fixed costs are P1,000,000. A buyer offers to buy 5,000 units at P80 each; no variable selling cost will be incurred on this order, and regular sales are unaffected. What is the effect on operating income if the order is accepted?",
+    "options": [
+      "Increase of P50,000",
+      "Decrease of P75,000",
+      "Increase of P100,000",
+      "Increase of P400,000"
+    ],
+    "answer": 2,
+    "explanation": "Because there is idle capacity, fixed costs do not change and are irrelevant.\n\nRelevant variable cost per unit = P70 - P10 (no selling cost) = P60.\nIncremental profit = 5,000 x (P80 - P60) = P100,000 increase.\n\nP50,000 keeps the P10 variable selling cost that will not be incurred; a decrease of P75,000 wrongly charges the order with the P25 per unit of fixed cost (P1,000,000 / 40,000) on top of the full P70 variable cost (P80 - P95 = -P15 x 5,000); P400,000 is the incremental revenue, not profit.",
+    "difficulty": "medium",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis",
+    "reference": "Relevant costing – special order decision",
+    "category": "problem"
+  },
+  {
+    "id": "cat-054",
+    "question": "A company makes 10,000 units of a part each year at these unit costs: direct materials P30; direct labor P20; variable overhead P10; fixed overhead P25. Forty percent of the fixed overhead would be avoided if the part were bought. An outside supplier offers the part at P72. What should the company do, and by how much does that choice improve income?",
+    "options": [
+      "Buy the part; income is P130,000 higher than if it makes",
+      "Make the part; income is P120,000 higher than if it buys",
+      "Make the part; income is P20,000 higher than if it buys",
+      "Buy the part; income is P20,000 higher than if it makes"
+    ],
+    "answer": 2,
+    "explanation": "Relevant cost to make (per unit):\nDirect materials P30\nDirect labor 20\nVariable overhead 10\nAvoidable fixed overhead (40% x P25) 10\nTotal P70\n\nPurchase price P72.\nMaking saves P72 - P70 = P2 per unit, or P2 x 10,000 = P20,000 a year.\n\nBuying 'saves P130,000' compares P72 with the full P85 cost, wrongly treating unavoidable fixed overhead as relevant. Making 'saves P120,000' ignores the avoidable fixed overhead (P72 vs P60). Buying 'saves P20,000' gets the amount right but the direction wrong: the purchase price is HIGHER than the relevant cost to make.",
+    "difficulty": "hard",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis",
+    "reference": "Relevant costing – make or buy decision",
+    "category": "problem"
+  },
+  {
+    "id": "cat-055",
+    "question": "Which of the following deductions from an employee's pay REDUCES his or her taxable compensation income?",
+    "options": [
+      "Repayment of a salary loan",
+      "Withholding tax on compensation",
+      "Repayment of a cash advance",
+      "The employee's mandatory share of SSS, PhilHealth and Pag-IBIG contributions"
+    ],
+    "answer": 3,
+    "explanation": "Under the NIRC and RR 2-98 as amended, the employee's share of mandatory SSS (GSIS), PhilHealth and Pag-IBIG contributions is excluded from gross compensation, so it reduces taxable compensation.\n\nLoan and cash-advance repayments are only payments of the employee's debts out of net pay; they do not reduce taxable income. The withholding tax is the tax itself, computed on taxable compensation, so it cannot be deducted to arrive at that base.",
+    "difficulty": "easy",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)",
+    "reference": "NIRC Sec. 32(B)(7)(f) as amended by TRAIN; RR 2-98 as amended by RR 11-2018",
+    "category": "theory"
+  },
+  {
+    "id": "cat-056",
+    "question": "An employee in a private company earns a daily rate of P800 for 8 hours. On an ordinary working day, he renders 3 hours of overtime. How much is his overtime pay for that day?",
+    "options": [
+      "P375",
+      "P300",
+      "P390",
+      "P450"
+    ],
+    "answer": 0,
+    "explanation": "Hourly rate = P800 / 8 = P100.\nOvertime on an ordinary working day is paid at the hourly rate plus at least 25%:\nOvertime pay = 3 hours x P100 x 125% = P375.\n\nP300 omits the premium; P390 uses the 30% premium that applies to overtime on rest days and holidays; P450 uses 150%, which is not a Labor Code rate.",
+    "difficulty": "easy",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)",
+    "reference": "Labor Code Art. 87 – overtime work",
+    "category": "problem"
+  },
+  {
+    "id": "cat-057",
+    "question": "An employee with a daily rate of P800 (8 hours) works 10 hours on his scheduled rest day, which is not a holiday. Using the Labor Code minimum premiums, what is his total pay for that day?",
+    "options": [
+      "P1,290",
+      "P1,300",
+      "P1,378",
+      "P1,365"
+    ],
+    "answer": 2,
+    "explanation": "Hourly rate = P800 / 8 = P100.\n\nFirst 8 hours on a rest day: 130% of the daily rate = P800 x 130% = P1,040.\nOvertime on a rest day: hourly rate on that day plus 30% = P100 x 130% x 130% = P169 per hour.\nOvertime pay = 2 x P169 = P338.\n\nTotal = P1,040 + P338 = P1,378.\n\nP1,290 pays the 2 overtime hours at the ordinary-day rate (P125); P1,300 pays them at P130 (forgetting to compound the premiums); P1,365 applies only a 25% overtime premium on the rest-day rate (P162.50).",
+    "difficulty": "hard",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)",
+    "reference": "Labor Code Arts. 87 and 93; DOLE Handbook on Workers' Statutory Monetary Benefits",
+    "category": "problem"
+  },
+  {
+    "id": "cat-058",
+    "question": "An employee whose daily rate is P800 works 8 hours on a REGULAR holiday that is not his rest day. How much is he entitled to for that day?",
+    "options": [
+      "P1,040",
+      "P800",
+      "P1,600",
+      "P2,080"
+    ],
+    "answer": 2,
+    "explanation": "Work on a regular holiday is paid at 200% of the regular daily wage for the first 8 hours:\nP800 x 200% = P1,600.\n\nP1,040 (130%) is the rate for work on a special non-working day or a rest day; P800 is what he would receive if he did not work on the regular holiday; P2,080 (260%) is the rate for working a regular holiday that also falls on his rest day.",
+    "difficulty": "easy",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)",
+    "reference": "Labor Code Art. 94 – holiday pay",
+    "category": "problem"
+  },
+  {
+    "id": "cat-059",
+    "question": "An employee with an hourly rate of P100 works an 8-hour regular shift from 10:00 p.m. to 6:00 a.m. on an ordinary working day. Using the Labor Code minimum, what is his total pay for the shift?",
+    "options": [
+      "P800",
+      "P880",
+      "P1,000",
+      "P960"
+    ],
+    "answer": 1,
+    "explanation": "Night shift differential is at least 10% of the regular hourly wage for each hour worked between 10:00 p.m. and 6:00 a.m.\n\nBasic pay = 8 x P100 = P800\nNight differential = 8 x P100 x 10% = P80\nTotal = P880\n\nP800 omits the differential; P1,000 treats the night hours as overtime at 125%; P960 uses a 20% differential.",
+    "difficulty": "easy",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)",
+    "reference": "Labor Code Art. 86 – night shift differential",
+    "category": "problem"
+  },
+  {
+    "id": "cat-060",
+    "question": "A rank-and-file employee's monthly basic salary is P24,000 and she worked all of 2026. Her basic salary was reduced by P6,000 for unpaid absences, and she also received overtime pay of P18,000 during the year. What is her minimum 13th-month pay under PD 851?",
+    "options": [
+      "P24,000",
+      "P23,500",
+      "P25,000",
+      "P25,500"
+    ],
+    "answer": 1,
+    "explanation": "13th-month pay = total basic salary actually earned during the calendar year / 12.\n\nBasic salary earned = (P24,000 x 12) - P6,000 unpaid absences = P282,000.\n13th-month pay = P282,000 / 12 = P23,500.\n\nOvertime pay, night differential and holiday premiums are not part of basic salary unless included by contract or company practice. P24,000 ignores the unpaid absences; P25,000 adds overtime to the reduced basic pay; P25,500 adds overtime to the full basic pay.",
+    "difficulty": "medium",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)",
+    "reference": "PD 851; Revised Guidelines on the Implementation of the 13th-Month Pay Law",
+    "category": "problem"
+  },
+  {
+    "id": "cat-061",
+    "question": "In 2026 an employee received a 13th-month pay of P40,000 and a performance bonus of P70,000. How much of these benefits is included in taxable compensation income?",
+    "options": [
+      "P20,000",
+      "P0",
+      "P70,000",
+      "P110,000"
+    ],
+    "answer": 0,
+    "explanation": "13th-month pay and other benefits are excluded from gross income up to a combined P90,000 a year (NIRC Sec. 32(B)(7)(e) as amended by TRAIN).\n\nTotal = P40,000 + P70,000 = P110,000.\nTaxable portion = P110,000 - P90,000 = P20,000.\n\nThe ceiling applies to the TOTAL of the 13th-month pay and other benefits, not to each separately, so neither P0 nor P70,000 is right; P110,000 ignores the exclusion.",
+    "difficulty": "medium",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)",
+    "reference": "NIRC Sec. 32(B)(7)(e) as amended by TRAIN (RA 10963); RR 11-2018",
+    "category": "problem"
+  },
+  {
+    "id": "cat-062",
+    "question": "During 2026 an employee received: rice subsidy of P3,000 a month; uniform allowance of P10,000 for the year; 13th-month pay of P30,000; and a Christmas bonus of P45,000. Using the de minimis ceilings under RR 29-2025 (rice P2,500 a month; uniform P8,000 a year), how much of these items is included in taxable compensation?",
+    "options": [
+      "P0",
+      "P8,000",
+      "P6,000",
+      "P83,000"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Excess de minimis benefits\nRice: (P3,000 - P2,500) x 12 = P6,000\nUniform: P10,000 - P8,000 = P2,000\nTotal excess = P8,000\n\nStep 2: The excess of de minimis benefits over their ceilings is treated as part of '13th-month pay and other benefits', which are exempt up to P90,000:\nP30,000 + P45,000 + P8,000 = P83,000, which is below P90,000.\n\nTaxable amount = P0.\n\nP8,000 and P6,000 tax the excess de minimis directly instead of first pooling it under the P90,000 ceiling; P83,000 treats the whole pool as taxable.",
+    "difficulty": "hard",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)",
+    "reference": "RR 2-98 Sec. 2.78.1(A)(3) as amended; RR 11-2018; RR 29-2025",
+    "category": "problem"
+  },
+  {
+    "id": "cat-063",
+    "question": "A purely compensation-income earner has 2026 taxable compensation of P720,000 (after excluding mandatory contributions and non-taxable benefits). Using the graduated table effective January 1, 2023 under TRAIN, what is his annual income tax due?",
+    "options": [
+      "P64,000",
+      "P144,000",
+      "P102,500",
+      "P86,500"
+    ],
+    "answer": 3,
+    "explanation": "TRAIN table from 2023 (annual):\nOver P400,000 but not over P800,000: P22,500 + 20% of the excess over P400,000.\n\nTax = P22,500 + 20% x (P720,000 - P400,000)\n= P22,500 + P64,000 = P86,500.\n\nP64,000 forgets the P22,500 base tax; P144,000 applies 20% to the whole amount; P102,500 uses 25% on the excess (25% applies only above P800,000, and P102,500 is the base tax at that level).",
+    "difficulty": "hard",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)",
+    "reference": "NIRC Sec. 24(A)(2)(a) as amended by TRAIN (RA 10963), 2023 onwards",
+    "category": "problem"
+  },
+  {
+    "id": "cat-064",
+    "question": "An employee's monthly salary is P30,000. For 2026, assume these rates: SSS 15% of the monthly salary credit (employee 5%, employer 10%), with the P30,000 salary falling in the P30,000 MSC bracket; PhilHealth 5% of basic monthly salary, shared equally; Pag-IBIG 2% each from employee and employer on a maximum fund salary of P10,000. How much is deducted from the employee's pay for these three contributions?",
+    "options": [
+      "P3,950",
+      "P2,850",
+      "P3,200",
+      "P2,450"
+    ],
+    "answer": 3,
+    "explanation": "Employee shares:\nSSS: P30,000 x 5% = P1,500\nPhilHealth: P30,000 x 5% = P1,500, shared equally, so P750\nPag-IBIG: P10,000 (cap) x 2% = P200\nTotal = P2,450\n\nP3,950 is the employer's share (P3,000 + P750 + P200, ignoring the employees' compensation premium); P2,850 computes Pag-IBIG on the full P30,000 (P600) instead of the P10,000 cap; P3,200 deducts the full PhilHealth premium from the employee.",
+    "difficulty": "medium",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)",
+    "reference": "RA 11199 and SSS Circular 2024-006; RA 11223 (UHC Act); HDMF Circular No. 460",
+    "category": "problem"
+  },
+  {
+    "id": "cat-065",
+    "question": "Using the same assumptions (monthly salary P30,000; SSS 15% of MSC split 5% employee and 10% employer; PhilHealth 5% shared equally; Pag-IBIG 2% each on a maximum fund salary of P10,000) and IGNORING the employees' compensation (EC) premium, what is the employer's monthly expense for the three contributions?",
+    "options": [
+      "P2,450",
+      "P3,950",
+      "P4,350",
+      "P4,700"
+    ],
+    "answer": 1,
+    "explanation": "Employer shares:\nSSS: P30,000 x 10% = P3,000\nPhilHealth: (P30,000 x 5%) / 2 = P750\nPag-IBIG: P10,000 x 2% = P200\nTotal = P3,950\n\nThis is recorded as an expense (payroll taxes or employee benefits expense), separate from salaries expense.\n\nP2,450 is the employee's share; P4,350 computes Pag-IBIG on the full salary (P600); P4,700 charges the whole PhilHealth premium (P1,500) to the employer.",
+    "difficulty": "medium",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)",
+    "reference": "RA 11199 and SSS Circular 2024-006; RA 11223 (UHC Act); HDMF Circular No. 460",
+    "category": "problem"
+  },
+  {
+    "id": "cat-066",
+    "question": "A manager's monthly basic salary is P120,000. PhilHealth's premium rate applicable from 2025 is 5%, computed on basic monthly salary between the P10,000 floor and the P100,000 ceiling and shared equally. How much is the manager's monthly PhilHealth share?",
+    "options": [
+      "P3,000",
+      "P5,000",
+      "P2,500",
+      "P6,000"
+    ],
+    "answer": 2,
+    "explanation": "Because the salary exceeds the P100,000 ceiling, the premium is computed on P100,000:\nTotal premium = P100,000 x 5% = P5,000\nEmployee share (50%) = P2,500; employer share = P2,500.\n\nP3,000 ignores the ceiling (P120,000 x 5% / 2); P5,000 charges the whole capped premium to the employee; P6,000 is the uncapped total premium.",
+    "difficulty": "medium",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)",
+    "reference": "RA 11223 (Universal Health Care Act) Sec. 10; PhilHealth Advisory No. 2025-0002",
+    "category": "problem"
+  },
+  {
+    "id": "cat-067",
+    "question": "For the semi-monthly payroll, gross salaries total P500,000. Deductions are: withholding tax P60,000; SSS employee share P20,000; PhilHealth employee share P12,500; Pag-IBIG employee share P4,000. In the entry to record the payroll, how much is credited to Salaries Payable (net pay)?",
+    "options": [
+      "P403,500",
+      "P440,000",
+      "P463,500",
+      "P500,000"
+    ],
+    "answer": 0,
+    "explanation": "Gross salaries P500,000\nLess: withholding tax payable (60,000)\nLess: SSS premiums payable (20,000)\nLess: PhilHealth premiums payable (12,500)\nLess: Pag-IBIG contributions payable (4,000)\nNet pay (Salaries Payable) P403,500\n\nEntry: debit Salaries Expense P500,000; credit Withholding Tax Payable P60,000, SSS Payable P20,000, PhilHealth Payable P12,500, Pag-IBIG Payable P4,000 and Salaries Payable P403,500.\n\nP440,000 deducts only the withholding tax; P463,500 deducts only the contributions; P500,000 is gross pay.",
+    "difficulty": "easy",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)",
+    "reference": "Payroll accounting – recording the payroll",
+    "category": "problem"
+  },
+  {
+    "id": "cat-068",
+    "question": "How does an employer record its OWN share of SSS, PhilHealth and Pag-IBIG contributions for a payroll period?",
+    "options": [
+      "Debit an expense account (payroll taxes or employee benefits expense); credit the related premiums payable accounts",
+      "Debit Salaries Payable; credit the related premiums payable accounts",
+      "Deduct it from the employees' gross pay together with their own shares",
+      "Debit the premiums payable accounts; credit Salaries Expense"
+    ],
+    "answer": 0,
+    "explanation": "The employer's share is an additional cost of employing people, separate from the gross salaries. It is recognized as an expense (commonly 'Payroll Taxes Expense' or 'SSS, PhilHealth and HDMF Contributions – Employer Share') with a credit to the liabilities that will be remitted to each agency.\n\nThe employer share is never deducted from the employee's pay; doing so is prohibited. Debiting Salaries Payable would understate the expense and wrongly reduce net pay owed.",
+    "difficulty": "medium",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)",
+    "reference": "Payroll accounting – employer payroll costs (PFRS for SMEs Sec. 28 / PAS 19 short-term benefits)",
+    "category": "theory"
+  },
+  {
+    "id": "cat-069",
+    "question": "Which BIR form does an employer give each employee, showing the compensation paid and the taxes withheld during the year?",
+    "options": [
+      "BIR Form 1601-C",
+      "BIR Form 1604-C",
+      "BIR Form 2316",
+      "BIR Form 2307"
+    ],
+    "answer": 2,
+    "explanation": "BIR Form 2316 (Certificate of Compensation Payment/Tax Withheld) is issued by the employer to each employee. It also supports substituted filing for qualified employees.\n\nForm 1601-C is the employer's MONTHLY remittance return for compensation withholding; Form 1604-C is the employer's ANNUAL information return listing employees (alphalist); Form 2307 is the certificate of creditable tax withheld at source used for expanded withholding on suppliers, not for employees.",
+    "difficulty": "easy",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)",
+    "reference": "RR 2-98 as amended; RR 11-2018 – BIR Forms 2316, 1601-C, 1604-C",
+    "category": "theory"
+  },
+  {
+    "id": "cat-070",
+    "question": "Which statement about a minimum wage earner (MWE) in the private sector is CORRECT under current rules?",
+    "options": [
+      "An MWE's statutory minimum wage is subject to a 15% final tax",
+      "An MWE's overtime and holiday pay are taxable even though the basic minimum wage is exempt",
+      "An MWE who receives any 13th-month pay or bonus loses the exemption on all compensation for the year",
+      "The statutory minimum wage, holiday pay, overtime pay, night shift differential and hazard pay of an MWE are exempt from income tax"
+    ],
+    "answer": 3,
+    "explanation": "Under NIRC Sec. 24(A)(2) as amended by TRAIN and RR 11-2018, the statutory minimum wage of an MWE and the holiday pay, overtime pay, night shift differential and hazard pay received by that MWE are exempt.\n\nUnder RR 11-2018, an MWE who receives other benefits does not lose the exemption; only other taxable income (for example, 13th-month pay and other benefits above P90,000) is taxed.",
+    "difficulty": "medium",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)",
+    "reference": "NIRC Sec. 24(A)(2) as amended by TRAIN; RR 11-2018",
+    "category": "theory"
+  },
+  {
+    "id": "cat-071",
+    "question": "Which control BEST prevents fictitious ('ghost') employees from being paid?",
+    "options": [
+      "The payroll clerk who prepares the payroll also distributes the pay envelopes",
+      "The human resources department, independent of payroll preparation, authorizes every addition to the payroll master file",
+      "The accountant re-checks the footings of the payroll register",
+      "Each employee's overtime is approved by a co-worker in the same section"
+    ],
+    "answer": 1,
+    "explanation": "Ghost employees are added to the payroll master file. The key control is segregation of duties: HR authorizes hiring and adds employees to the master file, payroll only computes pay, and someone independent of both distributes pay or reviews the bank payroll credits.\n\nHaving the preparer also distribute pay concentrates incompatible duties. Footing checks detect arithmetic errors, not fictitious names. Approval by a co-worker is not independent authorization.",
+    "difficulty": "medium",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)",
+    "reference": "Internal control over payroll – segregation of duties",
+    "category": "theory"
+  },
+  {
+    "id": "cat-072",
+    "question": "An employee's total taxable compensation for 2026 is P480,000. The employer withheld P28,000 from January to November. Using the TRAIN graduated table effective 2023, how much should be withheld in December as the year-end adjustment?",
+    "options": [
+      "P38,500",
+      "P6,500",
+      "P16,000",
+      "P10,500"
+    ],
+    "answer": 3,
+    "explanation": "Annual tax due (over P400,000 but not over P800,000):\nP22,500 + 20% x (P480,000 - P400,000) = P22,500 + P16,000 = P38,500.\n\nYear-end adjustment = annual tax due - tax already withheld = P38,500 - P28,000 = P10,500 to be withheld in December.\n\nP38,500 is the full-year tax; P6,500 uses 15% on the excess over P250,000 (P34,500 - P28,000), which is the bracket below; P16,000 is only the 20% portion without the base tax and without crediting prior withholding.",
+    "difficulty": "hard",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)",
+    "reference": "NIRC Sec. 24(A)(2)(a) as amended by TRAIN; RR 2-98 Sec. 2.79(B)(5) – year-end adjustment",
+    "category": "problem"
+  },
+  {
+    "id": "cat-073",
+    "question": "Under the Ease of Paying Taxes (EOPT) Act, which document serves as the primary evidence of a sale of goods OR services by a VAT-registered taxpayer?",
+    "options": [
+      "The invoice",
+      "The official receipt",
+      "The delivery receipt",
+      "The acknowledgment receipt"
+    ],
+    "answer": 0,
+    "explanation": "RA 11976 (EOPT) amended NIRC Secs. 113 and 237 so that the INVOICE is the primary document for both sales of goods and sales of services. The official receipt is no longer a primary document for VAT; it may still be issued as a supplementary document. Delivery and acknowledgment receipts are supplementary documents only.",
+    "difficulty": "easy",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)",
+    "reference": "NIRC Secs. 113 and 237 as amended by RA 11976 (EOPT); RR 7-2024",
+    "category": "theory"
+  },
+  {
+    "id": "cat-074",
+    "question": "A VAT-registered retailer's sales for the quarter are P2,000,000, VAT not included. Its purchases from VAT-registered suppliers are P1,200,000, VAT not included. All purchases relate to taxable sales. How much VAT is payable for the quarter?",
+    "options": [
+      "P240,000",
+      "P85,714",
+      "P96,000",
+      "P144,000"
+    ],
+    "answer": 2,
+    "explanation": "Output VAT = P2,000,000 x 12% = P240,000\nLess: input VAT = P1,200,000 x 12% = (P144,000)\nVAT payable = P96,000\n\nP240,000 ignores input VAT; P144,000 is the input VAT; P85,714 wrongly treats the P800,000 difference as VAT-inclusive (P800,000 x 12/112).",
+    "difficulty": "easy",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)",
+    "reference": "NIRC Secs. 106 and 110 as amended",
+    "category": "problem"
+  },
+  {
+    "id": "cat-075",
+    "question": "For the third quarter of 2026, a VAT-registered manufacturer had domestic VATable sales of P1,680,000 (VAT included) and export sales of P500,000 that qualify for zero rating. Input VAT on purchases, all attributable to these sales, is P110,000. How much VAT is payable?",
+    "options": [
+      "P70,000",
+      "P91,600",
+      "P130,000",
+      "P180,000"
+    ],
+    "answer": 0,
+    "explanation": "Output VAT on domestic sales = P1,680,000 x 12/112 = P180,000\nOutput VAT on export sales (0%) = P0\nTotal output VAT = P180,000\nLess: input VAT (creditable, since zero-rated sales still allow input VAT credit) = (P110,000)\nVAT payable = P70,000\n\nP91,600 applies 12% to the VAT-inclusive amount (P201,600 - P110,000); P130,000 also charges 12% on the export sales; P180,000 ignores input VAT.",
+    "difficulty": "medium",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)",
+    "reference": "NIRC Secs. 106(A)(2), 110 and 112 as amended by RA 11976",
+    "category": "problem"
+  },
+  {
+    "id": "cat-076",
+    "question": "A non-VAT-registered trader paying percentage tax finds that her gross sales for the past 12 months have reached P3,200,000. What is her obligation?",
+    "options": [
+      "She may keep paying the 3% percentage tax until her gross sales exceed P10,000,000",
+      "She must register as a VAT taxpayer because her gross sales exceeded P3,000,000",
+      "She must register for VAT because her gross sales exceeded P1,919,500",
+      "She may keep paying the 3% percentage tax as long as she files her returns on time"
+    ],
+    "answer": 1,
+    "explanation": "A person whose gross sales for any 12-month period exceed the VAT threshold of P3,000,000 (NIRC Sec. 109(1)(CC) and Sec. 236(G), as amended by TRAIN and EOPT) must register as a VAT taxpayer within the period set by the BIR regulations and becomes liable for VAT prospectively once the threshold is crossed; she can no longer stay on the 3% percentage tax.\n\nP1,919,500 was the pre-TRAIN threshold; P10,000,000 is the threshold used only for certain franchise grantees (radio/TV under Sec. 119).",
+    "difficulty": "medium",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)",
+    "reference": "NIRC Secs. 109(1)(CC) and 236(G) as amended by TRAIN and EOPT",
+    "category": "theory"
+  },
+  {
+    "id": "cat-077",
+    "question": "A non-VAT registered sole proprietor (who did not choose the 8% option) has gross sales of P600,000 for the second quarter of 2026. How much percentage tax is due under Sec. 116 of the NIRC?",
+    "options": [
+      "P6,000",
+      "P72,000",
+      "P18,000",
+      "P48,000"
+    ],
+    "answer": 2,
+    "explanation": "Since July 1, 2023, the percentage tax under Sec. 116 is 3% of gross sales:\nP600,000 x 3% = P18,000, reported on BIR Form 2551Q.\n\nP6,000 uses the temporary 1% rate that applied only from July 1, 2020 to June 30, 2023 under CREATE; P72,000 applies the 12% VAT rate; P48,000 applies the 8% income tax rate, which is a different tax and would replace the percentage tax only if elected.",
+    "difficulty": "medium",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)",
+    "reference": "NIRC Sec. 116 as amended by RA 10963 (TRAIN), RA 11534 (CREATE) and RA 11976 (EOPT)",
+    "category": "problem"
+  },
+  {
+    "id": "cat-078",
+    "question": "Mang Ben is a purely self-employed resident citizen with no compensation income. His gross sales for 2026 are P1,800,000, and he validly elected the 8% income tax option in his first quarterly return. What is his income tax due for 2026?",
+    "options": [
+      "P144,000",
+      "P124,000",
+      "P172,500",
+      "P54,000"
+    ],
+    "answer": 1,
+    "explanation": "For a purely self-employed individual whose gross sales do not exceed P3,000,000, the 8% tax is applied on gross sales (plus other non-operating income) in excess of P250,000:\n(P1,800,000 - P250,000) x 8% = P124,000.\n\nThis is in lieu of both the graduated income tax and the 3% percentage tax.\n\nP144,000 omits the P250,000 deduction (that treatment applies to mixed-income earners); P172,500 is the graduated tax using the 40% OSD (taxable income P1,080,000); P54,000 is the 3% percentage tax.",
+    "difficulty": "medium",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)",
+    "reference": "NIRC Sec. 24(A)(2)(b) as amended by TRAIN and EOPT; RR 8-2018",
+    "category": "problem"
+  },
+  {
+    "id": "cat-079",
+    "question": "Atty. Cruz, a self-employed professional, did not elect the 8% option. Her 2026 gross sales from her practice are P2,500,000, and she chose the optional standard deduction (OSD). She has no other income. What is her income tax due?",
+    "options": [
+      "P375,000",
+      "P277,500",
+      "P180,000",
+      "P552,500"
+    ],
+    "answer": 1,
+    "explanation": "OSD for individuals = 40% of gross sales = P1,000,000.\nTaxable income = P2,500,000 - P1,000,000 = P1,500,000.\n\nTRAIN 2023 table, over P800,000 but not over P2,000,000: P102,500 + 25% of the excess over P800,000.\nTax = P102,500 + 25% x (P1,500,000 - P800,000) = P102,500 + P175,000 = P277,500.\n\n(Because she did not elect 8%, she separately owes either 3% percentage tax or VAT on her sales.)\n\nP375,000 applies 25% to the whole taxable income; P180,000 is the 8% tax on (P2,500,000 - P250,000), which she did not elect; P552,500 ignores the OSD.",
+    "difficulty": "hard",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)",
+    "reference": "NIRC Secs. 24(A)(2)(a) and 34(L) as amended by TRAIN and EOPT",
+    "category": "problem"
+  },
+  {
+    "id": "cat-080",
+    "question": "A domestic corporation in its 5th year of operations reports for 2026: gross income P10,000,000; taxable income P300,000. Its total assets excluding land are P150,000,000. What is its income tax due?",
+    "options": [
+      "P200,000",
+      "P75,000",
+      "P60,000",
+      "P275,000"
+    ],
+    "answer": 0,
+    "explanation": "Regular corporate income tax: the corporation does not qualify for the 20% MSME rate because its total assets (excluding land) exceed P100,000,000. RCIT = P300,000 x 25% = P75,000.\n\nMCIT (applies from the 4th taxable year after operations begin) = P10,000,000 x 2% = P200,000.\n\nThe corporation pays whichever is HIGHER: P200,000. The excess of MCIT over RCIT (P125,000) may be carried forward and credited against RCIT for the next three years.\n\nP60,000 wrongly applies the 20% MSME rate; P275,000 adds the two taxes.",
+    "difficulty": "medium",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)",
+    "reference": "NIRC Sec. 27(A) and (E) as amended by RA 11534 (CREATE)",
+    "category": "problem"
+  },
+  {
+    "id": "cat-081",
+    "question": "A domestic corporation that began operations in 2024 has 2026 taxable income of P4,000,000 and gross income of P45,000,000. Its total assets, excluding the land on which its office stands, are P80,000,000. What is its 2026 income tax due?",
+    "options": [
+      "P800,000",
+      "P1,000,000",
+      "P900,000",
+      "P1,700,000"
+    ],
+    "answer": 0,
+    "explanation": "1. Rate: taxable income does not exceed P5,000,000 AND total assets excluding land do not exceed P100,000,000, so the 20% MSME rate applies: P4,000,000 x 20% = P800,000.\n2. MCIT: it applies only beginning the 4th taxable year immediately following the year operations began. Operations began in 2024, so MCIT first applies in 2028; it does not apply to 2026.\n\nTax due = P800,000.\n\nP1,000,000 uses the 25% general rate; P900,000 wrongly applies the 2% MCIT (P45,000,000 x 2%) because it is higher; P1,700,000 adds RCIT and MCIT.",
+    "difficulty": "hard",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)",
+    "reference": "NIRC Sec. 27(A) and (E) as amended by RA 11534 (CREATE)",
+    "category": "problem"
+  },
+  {
+    "id": "cat-082",
+    "question": "Which of the following is STILL part of Philippine income tax law for 2026?",
+    "options": [
+      "The 10% improperly accumulated earnings tax on domestic corporations",
+      "The optional 15% gross income tax for domestic corporations",
+      "The P50,000 basic personal exemption for individual taxpayers",
+      "Minimum corporate income tax of 2% of gross income, beginning the 4th taxable year of operations"
+    ],
+    "answer": 3,
+    "explanation": "MCIT under Sec. 27(E) remains in force. CREATE (RA 11534) temporarily cut it to 1% from July 1, 2020 to June 30, 2023; it went back to 2% on July 1, 2023.\n\nThe 10% improperly accumulated earnings tax (former Sec. 29) and the optional 15% corporate gross income tax were repealed by CREATE in 2021. Personal and additional exemptions for individuals were removed by TRAIN starting 2018 and replaced by the P250,000 zero bracket of the graduated table.",
+    "difficulty": "medium",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)",
+    "reference": "RA 11534 (CREATE); RA 10963 (TRAIN); NIRC Sec. 27(E)",
+    "category": "theory"
+  },
+  {
+    "id": "cat-083",
+    "question": "Creditable (expanded) withholding taxes that customers withheld from a supplier's income payments, supported by BIR Form 2307, are:",
+    "options": [
+      "A final settlement of the supplier's income tax on those payments",
+      "Added to the supplier's output VAT",
+      "Credited by the supplier against its income tax due for the quarter or year",
+      "Deducted by the supplier as a business expense"
+    ],
+    "answer": 2,
+    "explanation": "Creditable withholding tax is an advance payment of the payee's income tax. The supplier reports the full income and credits the withheld amount (supported by Form 2307) against its income tax due in the quarterly and annual returns.\n\nFinal withholding taxes, by contrast, fully settle the tax on that income (for example, final tax on bank interest). CWT is not VAT and is not an expense of the supplier.",
+    "difficulty": "easy",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)",
+    "reference": "NIRC Secs. 57(B) and 58 (income of recipient); RR 2-98 as amended",
+    "category": "theory"
+  },
+  {
+    "id": "cat-084",
+    "question": "A taxpayer classified as MICRO under the EOPT Act (annual gross sales below P3,000,000) files and pays its return late. There is no fraud or willful neglect. Which civil penalty rates apply?",
+    "options": [
+      "25% surcharge and 12% annual interest",
+      "50% surcharge and 12% annual interest",
+      "10% surcharge and 6% annual interest",
+      "10% surcharge and 12% annual interest"
+    ],
+    "answer": 2,
+    "explanation": "EOPT (RA 11976) created taxpayer tiers. For micro and small taxpayers, the surcharge for late filing or payment is reduced from 25% to 10%, and the interest rate is cut by 50%, from 12% to 6% a year. The 50% surcharge still applies to willful neglect or fraud. Medium and large taxpayers continue to pay 25% and 12%.",
+    "difficulty": "medium",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)",
+    "reference": "NIRC Secs. 248 and 249 as amended by RA 11976 (EOPT); RR 6-2024; RR 8-2024",
+    "category": "theory"
+  },
+  {
+    "id": "cat-085",
+    "question": "A medium taxpayer's basic income tax of P200,000 was due on April 15, 2026, but it was paid exactly six months late (treat this as one-half year). There was no fraud. Ignoring compromise penalties, what is the total amount payable?",
+    "options": [
+      "P226,000",
+      "P262,000",
+      "P265,000",
+      "P274,000"
+    ],
+    "answer": 1,
+    "explanation": "Basic tax P200,000\nSurcharge (25% for medium taxpayers) 50,000\nDelinquency interest (12% a year x P200,000 x 1/2) 12,000\nTotal P262,000\n\nInterest is computed on the unpaid basic tax only, not on the surcharge.\n\nP226,000 applies the micro/small rates (10% and 6%), which do not apply to a medium taxpayer; P265,000 computes interest on the tax plus surcharge (P250,000 x 6%); P274,000 charges a full year of interest.",
+    "difficulty": "hard",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)",
+    "reference": "NIRC Secs. 248(A) and 249 as amended by TRAIN and RA 11976 (EOPT)",
+    "category": "problem"
+  },
+  {
+    "id": "cat-086",
+    "question": "A VAT-registered consulting firm issued an invoice for P500,000 (VAT not included) for services completed in August 2026. The client paid in November 2026. Under the EOPT Act, in which quarter is the output VAT reported, and how much?",
+    "options": [
+      "P60,000 in the fourth quarter of 2026",
+      "P53,571 in the third quarter of 2026",
+      "P30,000 in each of the third and fourth quarters",
+      "P60,000 in the third quarter of 2026"
+    ],
+    "answer": 3,
+    "explanation": "EOPT (RA 11976) changed the VAT base for services from gross RECEIPTS to gross SALES, so VAT on services is now recognized when the sale is made and invoiced, as it is for goods, not when cash is collected.\n\nOutput VAT = P500,000 x 12% = P60,000, reported in the third quarter (July to September) return.\n\nReporting in the fourth quarter follows the old gross receipts rule. P53,571 wrongly treats the VAT-exclusive amount as VAT-inclusive (P500,000 x 12/112).",
+    "difficulty": "medium",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)",
+    "reference": "NIRC Sec. 108 as amended by RA 11976 (EOPT); RR 3-2024",
+    "category": "problem"
+  },
+  {
+    "id": "cat-087",
+    "question": "Which BIR form does a VAT-registered taxpayer use to file its VAT return, and how often?",
+    "options": [
+      "BIR Form 2550M, filed monthly",
+      "BIR Form 2551Q, filed quarterly",
+      "BIR Form 1702Q, filed quarterly",
+      "BIR Form 2550Q, filed quarterly"
+    ],
+    "answer": 3,
+    "explanation": "Since January 1, 2023 (TRAIN), VAT returns are filed QUARTERLY on BIR Form 2550Q, within 25 days after the close of the taxable quarter. The monthly VAT declaration (Form 2550M) is no longer required.\n\nForm 2551Q is the quarterly percentage tax return; Form 1702Q is the corporate quarterly income tax return.",
+    "difficulty": "easy",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)",
+    "reference": "NIRC Sec. 114(A) as amended by TRAIN; RR 3-2024",
+    "category": "theory"
+  },
+  {
+    "id": "cat-088",
+    "question": "What is the main difference between a ZERO-RATED sale and a VAT-EXEMPT sale for a VAT-registered seller?",
+    "options": [
+      "The seller can claim the input VAT on purchases attributable to zero-rated sales, but not on purchases attributable to exempt sales",
+      "The seller can claim the input VAT on purchases attributable to exempt sales, but not on purchases attributable to zero-rated sales",
+      "Neither type of sale allows the seller to claim input VAT",
+      "Zero-rated sales are subject to 12% output VAT, while exempt sales are not"
+    ],
+    "answer": 0,
+    "explanation": "Both zero-rated and exempt sales carry no output VAT for the buyer. The difference is on the seller's side: a zero-rated sale is a VATable transaction taxed at 0%, so the seller may credit or claim a refund of the related input VAT (Sec. 112). An exempt sale is outside the VAT system, so the related input VAT cannot be credited and becomes part of cost.",
+    "difficulty": "medium",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)",
+    "reference": "NIRC Secs. 106(A)(2), 109, 110 and 112 as amended",
+    "category": "theory"
+  },
+  {
+    "id": "cat-089",
+    "question": "What happened to the P500 annual registration fee (ARF) that businesses used to pay to the BIR every January?",
+    "options": [
+      "It is still paid every year on or before January 31",
+      "It was increased to P1,000 under the EOPT Act",
+      "It is now required only from VAT-registered taxpayers",
+      "It was abolished by the EOPT Act, so it no longer has to be paid"
+    ],
+    "answer": 3,
+    "explanation": "RA 11976 (EOPT), effective January 22, 2024, removed the P500 annual registration fee under Sec. 236(B) of the NIRC. Taxpayers still have to register with the BIR, update their registration and keep books of accounts, but no annual fee is paid.",
+    "difficulty": "easy",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)",
+    "reference": "NIRC Sec. 236(B) as amended by RA 11976 (EOPT); BIR Advisory dated 8 January 2024; RR 7-2024 as amended by RR 11-2024",
+    "category": "theory"
+  },
+  {
+    "id": "cat-090",
+    "question": "A purely self-employed, non-VAT registered individual with annual gross sales below P3,000,000 validly elects the 8% income tax option. Which statement is CORRECT?",
+    "options": [
+      "The 8% tax replaces only the graduated income tax; the 3% percentage tax is still due each quarter",
+      "The 8% tax replaces both the graduated income tax and the 3% percentage tax under Sec. 116",
+      "The 8% option is also available to VAT-registered individuals whose gross sales exceed P3,000,000",
+      "The 8% option is also available to domestic corporations with gross sales not exceeding P3,000,000"
+    ],
+    "answer": 1,
+    "explanation": "Under Sec. 24(A)(2)(b) as amended by TRAIN, the 8% tax on gross sales (and other non-operating income) in excess of P250,000 is IN LIEU of the graduated income tax AND the percentage tax under Sec. 116.\n\nThe option is open only to individuals (self-employed or mixed-income) whose gross sales and other non-operating income do not exceed the P3,000,000 VAT threshold. It is not available to VAT-registered taxpayers above the threshold, and never to corporations or partnerships.",
+    "difficulty": "hard",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)",
+    "reference": "NIRC Sec. 24(A)(2)(b) as amended by TRAIN and EOPT; RR 8-2018",
+    "category": "theory"
+  }
+]

@@ -1,1 +1,317 @@
-[]
+[
+  {
+    "id": "gl-cat-001",
+    "subjectCode": "CAT",
+    "answer": "LEDGER",
+    "clue": "Book of accounts where journal entries are posted by account",
+    "meaning": "The book holding all accounts and their running balances; the second book of entry",
+    "reference": "Accounting cycle",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "gl-cat-002",
+    "subjectCode": "CAT",
+    "answer": "POSTING",
+    "clue": "Transferring journal amounts to the accounts",
+    "meaning": "Copying debits and credits from the journal to each account in the ledger",
+    "reference": "Accounting cycle",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "gl-cat-003",
+    "subjectCode": "CAT",
+    "answer": "ACCRUAL",
+    "clue": "Basis that records revenue when earned, not when collected",
+    "meaning": "Recognizing revenue when earned and expenses when incurred, regardless of cash",
+    "reference": "Conceptual Framework; PFRS for SMEs Sec. 2",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "gl-cat-004",
+    "subjectCode": "CAT",
+    "answer": "VOUCHER",
+    "clue": "Approved document needed before any check is issued",
+    "meaning": "A form authorizing payment, supported by the invoice and receiving report",
+    "reference": "Special journals and voucher system",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "gl-cat-005",
+    "subjectCode": "CAT",
+    "answer": "WORKSHEET",
+    "clue": "Columnar working paper from trial balance to statements",
+    "meaning": "A multi-column tool used to organize adjustments before preparing the statements",
+    "reference": "Accounting cycle",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "gl-cat-006",
+    "subjectCode": "CAT",
+    "answer": "DRAWINGS",
+    "clue": "Owner's withdrawals; closed directly to capital",
+    "meaning": "Assets taken out of the business by the owner for personal use",
+    "reference": "Closing entries",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "gl-cat-007",
+    "subjectCode": "CAT",
+    "answer": "LIQUIDITY",
+    "clue": "Ability to pay debts due within a year; the current ratio measures it",
+    "meaning": "Capacity to meet short-term obligations as they fall due",
+    "reference": "Financial statement analysis",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "gl-cat-008",
+    "subjectCode": "CAT",
+    "answer": "PRIME",
+    "clue": "Direct materials plus direct labor",
+    "meaning": "Cost made up of direct materials and direct labor",
+    "reference": "Cost concepts",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "gl-cat-009",
+    "subjectCode": "CAT",
+    "answer": "OVERHEAD",
+    "clue": "Indirect manufacturing costs, applied using a predetermined rate",
+    "meaning": "All factory costs other than direct materials and direct labor",
+    "reference": "Cost accounting: factory overhead",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "gl-cat-010",
+    "subjectCode": "CAT",
+    "answer": "EOQ",
+    "clue": "Order size where ordering and carrying costs are equal (abbr.)",
+    "meaning": "Economic order quantity: the order size that minimizes total inventory cost",
+    "reference": "Inventory management",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "gl-cat-011",
+    "subjectCode": "CAT",
+    "answer": "SCRAP",
+    "clue": "Leftover material with small sales value, often credited to overhead",
+    "meaning": "Residue of production that can be sold for a minor amount",
+    "reference": "Job-order costing",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "gl-cat-012",
+    "subjectCode": "CAT",
+    "answer": "SPLITOFF",
+    "clue": "Point where joint products become separately identifiable",
+    "meaning": "The stage of production after which joint products can be told apart",
+    "reference": "Joint and by-product costing",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "gl-cat-013",
+    "subjectCode": "CAT",
+    "answer": "BYPRODUCT",
+    "clue": "Joint output with minor sales value compared with main products",
+    "meaning": "A secondary product of a joint process, often valued at net realizable value",
+    "reference": "Joint and by-product costing",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "gl-cat-014",
+    "subjectCode": "CAT",
+    "answer": "SPOILAGE",
+    "clue": "Units that fail inspection and are sold as seconds or discarded",
+    "meaning": "Defective units that cannot be economically reworked",
+    "reference": "Job-order and process costing",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "gl-cat-015",
+    "subjectCode": "CAT",
+    "answer": "BREAKEVEN",
+    "clue": "Sales level where total revenue equals total cost",
+    "meaning": "The point of zero profit: fixed costs divided by unit contribution margin",
+    "reference": "Cost-volume-profit analysis",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "gl-cat-016",
+    "subjectCode": "CAT",
+    "answer": "VARIANCE",
+    "clue": "Difference between actual and standard cost",
+    "meaning": "Gap between actual and standard results; favorable or unfavorable",
+    "reference": "Standard costing",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "gl-cat-017",
+    "subjectCode": "CAT",
+    "answer": "STANDARD",
+    "clue": "Predetermined cost per unit used as a benchmark",
+    "meaning": "A carefully set expected cost or quantity per unit of output",
+    "reference": "Standard costing",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "gl-cat-018",
+    "subjectCode": "CAT",
+    "answer": "LEVERAGE",
+    "clue": "Contribution margin divided by operating income measures this",
+    "meaning": "The degree to which fixed costs magnify changes in operating income",
+    "reference": "Cost-volume-profit analysis",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "gl-cat-019",
+    "subjectCode": "CAT",
+    "answer": "FLEXIBLE",
+    "clue": "Budget restated for the actual level of activity",
+    "meaning": "Describes a budget that adjusts costs to actual output",
+    "reference": "Budgeting",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "gl-cat-020",
+    "subjectCode": "CAT",
+    "answer": "MASTER",
+    "clue": "Comprehensive budget that starts with the sales forecast",
+    "meaning": "Describes the full set of operating and financial budgets for a period",
+    "reference": "Budgeting",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "gl-cat-021",
+    "subjectCode": "CAT",
+    "answer": "SUNK",
+    "clue": "Past cost that cannot be changed and is irrelevant to decisions",
+    "meaning": "Describes a cost already incurred and unrecoverable",
+    "reference": "Relevant costing",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "gl-cat-022",
+    "subjectCode": "CAT",
+    "answer": "PAYROLL",
+    "clue": "Register listing employees' gross pay, deductions and net pay",
+    "meaning": "The list of employees and the amounts paid to them for a period",
+    "reference": "Payroll accounting",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "gl-cat-023",
+    "subjectCode": "CAT",
+    "answer": "OVERTIME",
+    "clue": "Work beyond eight hours, paid at least 25% more on ordinary days",
+    "meaning": "Hours worked beyond the normal eight-hour workday",
+    "reference": "Labor Code, Book III",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "gl-cat-024",
+    "subjectCode": "CAT",
+    "answer": "DEMINIMIS",
+    "clue": "Small-value benefits exempt within RR 29-2025 ceilings",
+    "meaning": "Benefits of small value given to promote employee welfare, tax-exempt up to limits",
+    "reference": "RR 2-98 as amended by RR 29-2025",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "gl-cat-025",
+    "subjectCode": "CAT",
+    "answer": "WITHHOLD",
+    "clue": "What an employer does to tax from each paycheck",
+    "meaning": "To deduct tax from income at source and remit it to the BIR",
+    "reference": "NIRC Sec. 79",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "gl-cat-026",
+    "subjectCode": "CAT",
+    "answer": "GHOST",
+    "clue": "Fictitious employee added to the payroll to steal wages",
+    "meaning": "Describes a fake employee on the payroll; prevented by segregation of duties",
+    "reference": "Internal control over payroll",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "gl-cat-027",
+    "subjectCode": "CAT",
+    "answer": "PAYSLIP",
+    "clue": "Document showing an employee's earnings and deductions",
+    "meaning": "Statement given to each employee detailing gross pay, deductions and net pay",
+    "reference": "Payroll accounting",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "gl-cat-028",
+    "subjectCode": "CAT",
+    "answer": "PREMIUM",
+    "clue": "PhilHealth contribution, 5% of basic salary shared equally",
+    "meaning": "Contribution paid to PhilHealth, or the extra pay for overtime or holiday work",
+    "reference": "RA 11223; PhilHealth Circular 2020-0005; PhilHealth Advisory 2025-0002",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "gl-cat-029",
+    "subjectCode": "CAT",
+    "answer": "INVOICE",
+    "clue": "Primary sales document for goods and services under EOPT",
+    "meaning": "The main written evidence of a sale; receipts are now only supplementary",
+    "reference": "RA 11976; RR 7-2024",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "gl-cat-030",
+    "subjectCode": "CAT",
+    "answer": "OUTPUT",
+    "clue": "12% tax a VAT seller charges on its sales",
+    "meaning": "Describes VAT on sales, from which creditable input tax is deducted",
+    "reference": "NIRC Secs. 106-108, 110",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "gl-cat-031",
+    "subjectCode": "CAT",
+    "answer": "INPUT",
+    "clue": "VAT paid on purchases, creditable against tax on sales",
+    "meaning": "Describes VAT a business paid to its suppliers",
+    "reference": "NIRC Sec. 110",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "gl-cat-032",
+    "subjectCode": "CAT",
+    "answer": "EXEMPT",
+    "clue": "Describes sales with no VAT and no input VAT credit",
+    "meaning": "Outside VAT coverage; related purchase VAT becomes part of cost",
+    "reference": "NIRC Sec. 109",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "gl-cat-033",
+    "subjectCode": "CAT",
+    "answer": "SURCHARGE",
+    "clue": "Civil penalty of 25% (10% for micro or small taxpayers)",
+    "meaning": "Addition to the basic tax for late filing or payment",
+    "reference": "NIRC Sec. 248; RR 6-2024",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "gl-cat-034",
+    "subjectCode": "CAT",
+    "answer": "MCIT",
+    "clue": "2% tax on gross income from a corporation's 4th taxable year (abbr.)",
+    "meaning": "Minimum corporate income tax, paid when it exceeds the regular corporate tax",
+    "reference": "NIRC Sec. 27(E)",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "gl-cat-035",
+    "subjectCode": "CAT",
+    "answer": "CREDITABLE",
+    "clue": "Kind of withholding tax that is an advance payment of income tax",
+    "meaning": "Describes withholding later deducted from the payee's tax due",
+    "reference": "RR 2-98; NIRC Sec. 57(B)",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  }
+]

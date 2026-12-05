@@ -1,1 +1,1442 @@
-[]
+[
+  {
+    "id": "ctb-001",
+    "question": "Which BIR form is used by a self-employed individual, professional, or mixed-income earner to apply for primary registration and obtain a Certificate of Registration?",
+    "options": [
+      "BIR Form 1901",
+      "BIR Form 1903",
+      "BIR Form 1905",
+      "BIR Form 2303"
+    ],
+    "answer": 0,
+    "explanation": "BIR Form 1901 is the Application for Registration for self-employed individuals (sole proprietors, professionals), estates, and trusts.\n\nBIR Form 1903 is for corporations and partnerships, BIR Form 1905 is for registration updates, and BIR Form 2303 is the Certificate of Registration issued by the BIR after registration.",
+    "difficulty": "easy",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)",
+    "reference": "NIRC Sec. 236; RR 7-2024",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-002",
+    "question": "Which BIR form must a newly incorporated domestic corporation or partnership file to register for a Taxpayer Identification Number (TIN) and tax types?",
+    "options": [
+      "BIR Form 1901",
+      "BIR Form 1903",
+      "BIR Form 1902",
+      "BIR Form 1906"
+    ],
+    "answer": 1,
+    "explanation": "BIR Form 1903 is the Application for Registration for corporations, partnerships, and other non-individual taxpayers.\n\nBIR Form 1901 is for self-employed individuals, BIR Form 1902 is for purely compensation earners, and BIR Form 1906 is the Application for Authority to Print (ATP) receipts and invoices.",
+    "difficulty": "easy",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)",
+    "reference": "NIRC Sec. 236; RR 7-2024",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-003",
+    "question": "Under the Ease of Paying Taxes (EOPT) Act (RA 11976), what change was made to the P500 Annual Registration Fee (ARF) previously paid via BIR Form 0605 every January?",
+    "options": [
+      "It was increased to P1,000 for VAT taxpayers",
+      "It was reduced to P250 for micro taxpayers",
+      "It was completely abolished for all business taxpayers",
+      "It was merged into the Q1 percentage tax return"
+    ],
+    "answer": 2,
+    "explanation": "RA 11976 (EOPT Act) and RR 7-2024 abolished the P500 Annual Registration Fee (ARF) effective January 22, 2024.\n\nBusiness taxpayers are no longer required to file BIR Form 0605 or pay P500 annually upon registration or every January 31.",
+    "difficulty": "easy",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)",
+    "reference": "RA 11976 (EOPT Act); RR 7-2024",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-004",
+    "question": "A sole proprietorship recorded annual gross sales of P18,500,000 in 2026. Under RR 8-2024, how is this taxpayer classified?",
+    "options": [
+      "Micro taxpayer",
+      "Medium taxpayer",
+      "Large taxpayer",
+      "Small taxpayer"
+    ],
+    "answer": 3,
+    "explanation": "Under RR 8-2024, taxpayer tiers are based on annual gross sales:\n- Micro: less than P3,000,000\n- Small: P3,000,000 to less than P20,000,000\n- Medium: P20,000,000 to less than P1,000,000,000\n- Large: P1,000,000,000 and above\n\nSince P18,500,000 falls within P3,000,000 to less than P20,000,000, the business is a Small taxpayer.",
+    "difficulty": "medium",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)",
+    "reference": "NIRC Sec. 21(b) as amended by RA 11976; RR 8-2024",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-005",
+    "question": "Under RR 8-2024, what is the annual gross sales range for a Medium taxpayer?",
+    "options": [
+      "P20,000,000 to less than P1,000,000,000",
+      "P3,000,000 to less than P20,000,000",
+      "P10,000,000 to less than P500,000,000",
+      "P1,000,000,000 and above"
+    ],
+    "answer": 0,
+    "explanation": "RR 8-2024 defines a Medium taxpayer as one whose annual gross sales are P20,000,000 to less than P1,000,000,000.\n\nBelow P3M is Micro, P3M to less than P20M is Small, and P1B and above is Large.",
+    "difficulty": "medium",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)",
+    "reference": "NIRC Sec. 21(b) as amended by RA 11976; RR 8-2024",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-006",
+    "question": "A newly registered VAT-registered partnership is registering its manual books of accounts. In addition to the General Journal, General Ledger, Cash Receipts Book, and Cash Disbursements Book, which two subsidiary journals must it register?",
+    "options": [
+      "Petty Cash Book and Payroll Register",
+      "Sales Journal and Purchase Journal",
+      "Accounts Receivable Ledger and Inventory Ledger",
+      "Check Disbursements Journal and General Voucher Register"
+    ],
+    "answer": 1,
+    "explanation": "All business taxpayers using manual books generally register four basic books: General Journal, General Ledger, Cash Receipts Book, and Cash Disbursements Book.\n\nVAT-registered taxpayers are additionally required to maintain a Sales Journal and a Purchase Journal to track output VAT and input VAT.",
+    "difficulty": "medium",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)",
+    "reference": "NIRC Sec. 232; BIR Books of Accounts Guidelines",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-007",
+    "question": "Under RMC 3-2023 and RMC 4-2026, through which BIR portal must bound loose-leaf and computerized books of accounts be registered?",
+    "options": [
+      "eFPS (Electronic Filing and Payment System)",
+      "eBIRForms Offline Package",
+      "ORUS (Online Registration and Update System)",
+      "EIS (Electronic Invoicing System)"
+    ],
+    "answer": 2,
+    "explanation": "RMC 3-2023 and RMC 4-2026 mandate that books of accounts—including bound loose-leaf and computerized books—be registered online through the BIR Online Registration and Update System (ORUS), which generates a QR stamp.\n\neFPS and eBIRForms are for tax return filing, and EIS is for electronic invoice transmission.",
+    "difficulty": "easy",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)",
+    "reference": "RMC 3-2023; RMC 4-2026",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-008",
+    "question": "Under RMC 4-2026, to what dates were the 2026 deadlines extended for registering CY 2025 bound loose-leaf books and computerized books of accounts via ORUS?",
+    "options": [
+      "January 15, 2026 for loose-leaf and January 30, 2026 for computerized books",
+      "February 15, 2026 for loose-leaf and March 1, 2026 for computerized books",
+      "January 31, 2026 for both loose-leaf and computerized books",
+      "January 31, 2026 for loose-leaf and February 17, 2026 for computerized books"
+    ],
+    "answer": 3,
+    "explanation": "RMC 4-2026 (issued January 15, 2026) granted a one-time extension of the CY 2025 books of accounts registration deadlines from January 15 to January 31, 2026 for bound loose-leaf books, and from January 30 to February 17, 2026 for computerized books.",
+    "difficulty": "medium",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)",
+    "reference": "RMC 4-2026",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-009",
+    "question": "Absent a specific BIR extension, what is the traditional annual deadline for registering bound loose-leaf books of accounts after the close of a calendar year?",
+    "options": [
+      "Within 15 days after the end of the taxable year (January 15)",
+      "Within 30 days after the end of the taxable year (January 30)",
+      "On or before April 15 together with the annual income tax return",
+      "Before the books are first used at the start of the year"
+    ],
+    "answer": 0,
+    "explanation": "Bound loose-leaf books of accounts are traditionally required to be registered within 15 days after the end of the taxable year (January 15 for calendar-year taxpayers).\n\nComputerized books are traditionally registered within 30 days (January 30), while manual books are registered before use.",
+    "difficulty": "medium",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)",
+    "reference": "NIRC Sec. 232; RMC 4-2026",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-010",
+    "question": "When must manual (bound) books of accounts be registered with the BIR?",
+    "options": [
+      "Within 30 days after the close of each taxable year",
+      "Before their initial use, and they are used until full without annual renewal",
+      "Every January 31 regardless of whether pages remain unused",
+      "Only when the business exceeds P3,000,000 in gross sales"
+    ],
+    "answer": 1,
+    "explanation": "Manual books of accounts must be registered with the BIR (via ORUS) before they are used. Once registered, they are used continuously until all pages are full, and a new set is registered only when the current books are nearly consumed.",
+    "difficulty": "easy",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)",
+    "reference": "NIRC Sec. 232; RMC 3-2023",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-011",
+    "question": "A corporation using a Computerized Accounting System (CAS) filed its CY 2025 Annual Income Tax Return on April 10, 2026, ahead of the statutory April 15, 2026 deadline. Under NIRC Sec. 235 as amended by EOPT, until when must it preserve its 2025 books of accounts and records?",
+    "options": [
+      "April 10, 2031",
+      "April 15, 2036",
+      "April 15, 2031",
+      "April 10, 2029"
+    ],
+    "answer": 2,
+    "explanation": "Under NIRC Sec. 235 as amended by RA 11976 (EOPT), the retention period for books of accounts and accounting records was shortened from 10 years to 5 years, counted from the day following the deadline for filing the return or from the date of actual filing, whichever is later.\n\nSince the statutory deadline (April 15, 2026) is later than the actual filing date (April 10, 2026), the 5-year period runs until April 15, 2031.",
+    "difficulty": "hard",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)",
+    "reference": "NIRC Sec. 235 as amended by RA 11976; RR 7-2024",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-012",
+    "question": "Which BIR form is filed to update a taxpayer's registration information, such as adding a new tax type, changing a business address, or closing a branch?",
+    "options": [
+      "BIR Form 1901",
+      "BIR Form 1903",
+      "BIR Form 1906",
+      "BIR Form 1905"
+    ],
+    "answer": 3,
+    "explanation": "BIR Form 1905 (Application for Registration Information Update/Correction/Cancellation) is used to update registration details, transfer RDOs, add or cancel tax types, or close a business/branch.\n\nForms 1901 and 1903 are for initial registration, and Form 1906 is for Authority to Print.",
+    "difficulty": "medium",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)",
+    "reference": "NIRC Sec. 236; RR 7-2024",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-013",
+    "question": "Elena registers a new sole proprietorship in March 2026. Which official BIR document must she display in her place of business showing her TIN, registered tax types, and filing frequencies?",
+    "options": [
+      "Certificate of Registration (BIR Form 2303)",
+      "Authority to Print (BIR Form 1921)",
+      "BIR Form 0605 Payment Confirmation",
+      "Certificate of Creditable Tax Withheld (BIR Form 2307)"
+    ],
+    "answer": 0,
+    "explanation": "BIR Form 2303 (Certificate of Registration or COR) is the official document issued by the BIR upon primary registration. It lists the taxpayer's TIN, registered business name, RDO, tax types, and required returns, and must be conspicuously displayed at the place of business.",
+    "difficulty": "easy",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)",
+    "reference": "NIRC Sec. 236; RR 7-2024",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-014",
+    "question": "After registering bound loose-leaf books of accounts through ORUS, where should the taxpayer affix the ORUS-generated QR code stamp?",
+    "options": [
+      "On the back cover of the last bound volume",
+      "On the first page of the bound loose-leaf book",
+      "Only inside the electronic accounting software folder",
+      "On the front door of the business establishment"
+    ],
+    "answer": 1,
+    "explanation": "Under RMC 3-2023 and RMC 4-2026, the printed QR code stamp generated by ORUS must be pasted or affixed on the first page of the bound loose-leaf books of accounts.\n\nFor computerized books, the QR code stamp is printed and kept with the saved electronic files/printed transmittal.",
+    "difficulty": "medium",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)",
+    "reference": "RMC 3-2023; RMC 4-2026",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-015",
+    "question": "A VAT-registered retail company operates a head office in Makati and two branches in Cebu and Davao. How are the TINs of the two branches structured on their Certificates of Registration?",
+    "options": [
+      "Each branch receives a completely different 9-digit TIN from its local RDO",
+      "Only the head office has a TIN; branches operate without a COR",
+      "All branches share the head office's 9-digit TIN, distinguished by unique branch codes (e.g., 00001, 00002)",
+      "Branches use the head office TIN with the suffix 'VAT' instead of numeric branch codes"
+    ],
+    "answer": 2,
+    "explanation": "A taxpayer is assigned only one 9-digit TIN for its entire existence. The head office carries branch code 00000 (or 000), while each registered branch receives a sequential 5-digit branch code (e.g., 00001, 00002) and its own COR.",
+    "difficulty": "hard",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)",
+    "reference": "NIRC Sec. 236(J); BIR Registration Guidelines",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-016",
+    "question": "Which individual is NOT required to register and maintain BIR books of accounts?",
+    "options": [
+      "A non-VAT freelancer who elected the 8% income tax option",
+      "A sari-sari store owner classified as a Micro taxpayer",
+      "A mixed-income earner operating a small café alongside employment",
+      "A purely compensation income earner employed by a single private company"
+    ],
+    "answer": 3,
+    "explanation": "Only persons engaged in trade, business, or the practice of a profession are required to keep and register books of accounts.\n\nEven 8%-option and Micro business taxpayers must keep simplified books of accounts, whereas a purely compensation earner is not engaged in business and does not register books.",
+    "difficulty": "hard",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)",
+    "reference": "NIRC Sec. 232",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-017",
+    "question": "An enterprise reported annual gross sales of P950,000,000 in 2026. Under RR 8-2024, how is it classified?",
+    "options": [
+      "Medium taxpayer",
+      "Large taxpayer",
+      "Small taxpayer",
+      "Micro taxpayer"
+    ],
+    "answer": 0,
+    "explanation": "Under RR 8-2024, Medium taxpayers have annual gross sales of P20,000,000 to less than P1,000,000,000.\n\nSince P950,000,000 is below P1,000,000,000, the enterprise is classified as a Medium taxpayer rather than a Large taxpayer.",
+    "difficulty": "medium",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)",
+    "reference": "NIRC Sec. 21(b) as amended by RA 11976; RR 8-2024",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-018",
+    "question": "Under the EOPT Act and RR 7-2024, how is a business taxpayer's request to transfer its registration to a new Revenue District Office (RDO) handled?",
+    "options": [
+      "It requires paying a P500 transfer registration fee at the old RDO first",
+      "It is processed by filing BIR Form 1905 (or via ORUS) with no P500 annual registration fee required",
+      "It is prohibited unless the business first closes and applies for a new 9-digit TIN",
+      "It can only be done once every five years"
+    ],
+    "answer": 1,
+    "explanation": "Under RR 7-2024, taxpayers transfer their registration by filing BIR Form 1905 (or through ORUS). The P500 Annual Registration Fee was abolished by EOPT, and the taxpayer retains its original 9-digit TIN.",
+    "difficulty": "hard",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)",
+    "reference": "RA 11976; RR 7-2024",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-019",
+    "question": "Under the EOPT Act (RA 11976) and RR 7-2024, what is the single primary commercial document required to substantiate both sales of goods and sales of services?",
+    "options": [
+      "Official Receipt",
+      "Collection Receipt",
+      "Invoice",
+      "Delivery Receipt"
+    ],
+    "answer": 2,
+    "explanation": "RA 11976 (EOPT Act) and RR 7-2024 standardized invoicing by making the Invoice (Sales Invoice / Service Invoice) the single primary document for both sales of goods and sales of services.\n\nOfficial Receipts, Collection Receipts, and Delivery Receipts are supplementary documents.",
+    "difficulty": "easy",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)",
+    "reference": "NIRC Sec. 113 & 237 as amended by RA 11976; RR 7-2024",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-020",
+    "question": "Under RR 7-2024, what is the current status of an Official Receipt (OR) issued by a business?",
+    "options": [
+      "It remains the primary document for all service businesses",
+      "It is valid as primary proof to claim input VAT indefinitely",
+      "It is completely illegal to print or issue",
+      "It is a supplementary document only and cannot by itself support an input VAT claim"
+    ],
+    "answer": 3,
+    "explanation": "Under RR 7-2024, the Official Receipt was reclassified as a supplementary document (such as proof of cash collection). Only a valid VAT Invoice serves as primary substantiation for input VAT claims (the transitional period for converted ORs ended December 31, 2024 under RR 11-2024).",
+    "difficulty": "easy",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)",
+    "reference": "RR 7-2024; RR 11-2024",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-021",
+    "question": "A non-VAT convenience store makes 15 separate cash sales of P300 each during a single day, and none of the buyers request an invoice. What is the store required to do under RR 7-2024?",
+    "options": [
+      "Issue one aggregate invoice at the end of the day for the total P4,500 sales",
+      "Issue 15 separate invoices even if the buyers do not request them",
+      "Skip issuing any invoice since each sale is below P500",
+      "Issue Official Receipts instead of invoices"
+    ],
+    "answer": 0,
+    "explanation": "Under NIRC Sec. 237 as amended by EOPT and RR 7-2024, non-VAT sellers are not required to issue an invoice for individual sales below P500 unless the buyer requests one. However, if the aggregate sales below P500 reach P500 or more at the end of the day, the seller must issue one aggregate invoice for the total (P4,500).",
+    "difficulty": "easy",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)",
+    "reference": "NIRC Sec. 237 as amended by RA 11976; RR 7-2024",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-022",
+    "question": "A VAT-registered coffee shop sells a beverage for P180 (VAT-inclusive) to a walk-in customer who does not ask for an invoice. Must the coffee shop issue a VAT invoice?",
+    "options": [
+      "No, because the sale is below the P500 threshold",
+      "Yes, VAT-registered sellers must issue a VAT invoice for every sale regardless of amount",
+      "No, unless the customer is also VAT-registered",
+      "Yes, but only if the customer pays by credit card or e-wallet"
+    ],
+    "answer": 1,
+    "explanation": "The P500 invoicing threshold applies only to non-VAT sellers. VAT-registered sellers are required under NIRC Sec. 113 and RR 7-2024 to issue a VAT invoice for every sale of goods or services, regardless of the amount.",
+    "difficulty": "medium",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)",
+    "reference": "NIRC Sec. 113 & 237; RR 7-2024",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-023",
+    "question": "Before having manual paper invoices printed by a BIR-accredited printer, what authorization must a business secure from the BIR?",
+    "options": [
+      "Permit to Issue (PTI)",
+      "Certificate of Registration of Books",
+      "Authority to Print (ATP)",
+      "Tax Verification Notice"
+    ],
+    "answer": 2,
+    "explanation": "An Authority to Print (ATP) must be secured from the BIR (via BIR Form 1906 or ORUS) before printing manual invoices or supplementary receipts.\n\nA Permit to Issue (PTI) applies to electronic invoicing systems.",
+    "difficulty": "medium",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)",
+    "reference": "NIRC Sec. 238; RR 7-2024",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-024",
+    "question": "Under RR 11-2025 as amended by RR 26-2025 and RMC 98-2026, which group of taxpayers is EXEMPT from the mandatory December 31, 2026 electronic invoicing (e-invoicing) requirement?",
+    "options": [
+      "E-commerce taxpayers classified as Small, Medium, or Large",
+      "Large Taxpayers Service (LTS) taxpayers",
+      "Taxpayers using a Computerized Accounting System (CAS/CBA)",
+      "Micro taxpayers (annual gross sales below P3,000,000)"
+    ],
+    "answer": 3,
+    "explanation": "Under RR 11-2025, RR 26-2025, and RMC 98-2026, mandatory e-invoicing by December 31, 2026 covers e-commerce taxpayers (Small, Medium, Large), LTS taxpayers, EOPT Large taxpayers, and CAS/CBA or invoicing-software users. Micro taxpayers are exempt.",
+    "difficulty": "medium",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)",
+    "reference": "RR 11-2025; RR 26-2025; RMC 98-2026",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-025",
+    "question": "Under RMC 98-2026, after a covered taxpayer obtains a Permit to Issue (PTI) for e-invoicing, within what period must it obtain Electronic Invoicing System (EIS) certification?",
+    "options": [
+      "Within 6 months from issuance of the PTI",
+      "Within 30 days from issuance of the PTI",
+      "Within 12 months from issuance of the PTI",
+      "Within 15 days after the end of the taxable year"
+    ],
+    "answer": 0,
+    "explanation": "RMC 98-2026 requires covered taxpayers to secure a Permit to Issue (PTI) before issuing electronic invoices, and to complete EIS certification within 6 months from the issuance of the PTI.",
+    "difficulty": "hard",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)",
+    "reference": "RMC 98-2026",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-026",
+    "question": "Under RR 6-2026 (effective October 16, 2026) and RMC 112-2026, how must Creditable Withholding Tax (CWT) be reflected on an invoice when a sale is subject to withholding?",
+    "options": [
+      "Omitted from the invoice and shown only on BIR Form 2307",
+      "Shown as a separate line item (e.g., 'Less: Withholding Tax / CWT') on the invoice",
+      "Deducted directly from the VATable sales base before computing 12% VAT",
+      "Included inside the Output VAT line"
+    ],
+    "answer": 1,
+    "explanation": "RR 6-2026 and RMC 112-2026 require sellers to show Creditable Withholding Tax as a separate line item on the invoice (e.g., 'Less: Withholding Tax / Creditable Withholding Tax / CWT') when the transaction is subject to CWT.\n\nCWT does not reduce the VATable sales base; 12% VAT is still computed on the gross selling price.",
+    "difficulty": "medium",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)",
+    "reference": "RR 6-2026; RMC 112-2026",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-027",
+    "question": "Under RMC 112-2026, what are the system reconfiguration deadlines for adding the separate CWT line on invoices?",
+    "options": [
+      "October 16, 2026 for all computerized and manual systems",
+      "January 31, 2027 for CAS/e-invoicing and June 30, 2027 for CRM/POS",
+      "December 31, 2026 for CAS/CBA and e-invoicing systems, and March 31, 2027 for other CRM/POS systems",
+      "December 31, 2027 for all taxpayers regardless of system"
+    ],
+    "answer": 2,
+    "explanation": "RMC 112-2026 extended the system reconfiguration deadlines for RR 6-2026 to December 31, 2026 for CAS/CBA and e-invoicing systems, and March 31, 2027 for other CRM/POS and invoicing systems.",
+    "difficulty": "hard",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)",
+    "reference": "RR 6-2026; RMC 112-2026",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-028",
+    "question": "A VAT-registered supplier sells goods to a corporate Top Withholding Agent for P112,000 (VAT-inclusive), subject to 1% EWT on goods. What are the VATable sales, Output VAT, and CWT amounts?",
+    "options": [
+      "Sales P112,000; Output VAT P13,440; CWT P1,120",
+      "Sales P100,000; Output VAT P12,000; CWT P1,120",
+      "Sales P98,560; Output VAT P11,827; CWT P1,000",
+      "Sales P100,000; Output VAT P12,000; CWT P1,000"
+    ],
+    "answer": 3,
+    "explanation": "First extract VAT-exclusive sales: P112,000 / 1.12 = P100,000.\nOutput VAT = 12% x P100,000 = P12,000.\nCWT is computed on the VAT-exclusive amount: 1% x P100,000 = P1,000.\nNet cash collectible = P112,000 - P1,000 = P111,000.",
+    "difficulty": "medium",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)",
+    "reference": "NIRC Sec. 106; RR 2-98; RR 6-2026",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-029",
+    "question": "Using a VAT-inclusive sale of goods of P112,000 (P100,000 sales, P12,000 Output VAT) subject to 1% CWT (P1,000) collected immediately in cash, what is the correct journal entry in the seller's books?",
+    "options": [
+      "Debit Cash P111,000, Debit Creditable Withholding Tax P1,000; Credit Sales P100,000, Credit Output VAT P12,000",
+      "Debit Cash P112,000; Credit Sales P100,000, Credit Output VAT P12,000",
+      "Debit Cash P111,000, Debit Withholding Tax Expense P1,000; Credit Sales P112,000",
+      "Debit Cash P111,000, Debit Input VAT P1,000; Credit Sales P100,000, Credit Output VAT P12,000"
+    ],
+    "answer": 0,
+    "explanation": "The seller collects P111,000 cash (P112,000 - P1,000 CWT) and records the P1,000 withheld by the buyer as an asset (Creditable Withholding Tax / Prepaid Income Tax), while recognizing P100,000 Sales and P12,000 Output VAT.",
+    "difficulty": "hard",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)",
+    "reference": "PAS 12; RR 2-98; RR 6-2026",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-030",
+    "question": "A VAT-registered buyer purchases office supplies on account for P22,400 (VAT-inclusive) from a VAT-registered supplier, supported by a valid VAT invoice. What is the correct journal entry in the buyer's books?",
+    "options": [
+      "Debit Office Supplies P22,400; Credit Accounts Payable P22,400",
+      "Debit Office Supplies P20,000, Debit Input VAT P2,400; Credit Accounts Payable P22,400",
+      "Debit Office Supplies P20,000, Debit Output VAT P2,400; Credit Accounts Payable P22,400",
+      "Debit Office Supplies P19,712, Debit Input VAT P2,688; Credit Accounts Payable P22,400"
+    ],
+    "answer": 1,
+    "explanation": "VAT-exclusive cost = P22,400 / 1.12 = P20,000. Input VAT = 12% x P20,000 = P2,400.\nThe buyer debits Office Supplies for P20,000, debits Input VAT (asset) for P2,400, and credits Accounts Payable for P22,400.",
+    "difficulty": "medium",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)",
+    "reference": "NIRC Sec. 110 & 113; RR 7-2024",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-031",
+    "question": "A non-VAT freelance bookkeeper bills a client P45,000 for monthly bookkeeping services. How much VAT should be shown on the non-VAT invoice?",
+    "options": [
+      "P4,821.43 (12% extracted from P45,000)",
+      "P5,400.00 (12% added on top of P45,000)",
+      "P0 (non-VAT taxpayers cannot charge or show VAT on invoices)",
+      "P1,350.00 (3% percentage tax labeled as VAT)"
+    ],
+    "answer": 2,
+    "explanation": "Non-VAT taxpayers are prohibited from charging 12% VAT or showing VAT separately on their invoices. The invoice simply reflects P45,000 and must bear the phrase 'THIS DOCUMENT IS NOT VALID FOR CLAIM OF INPUT TAX'.",
+    "difficulty": "easy",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)",
+    "reference": "NIRC Sec. 113 & 237; RR 7-2024",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-032",
+    "question": "Under RR 7-2024, when a VAT-registered seller makes a sale of P1,000 or more to a VAT-registered buyer, which buyer details must be indicated on the VAT invoice?",
+    "options": [
+      "Buyer's email address and contact number only",
+      "Buyer's first name only",
+      "Buyer's DTI or SEC registration number only",
+      "Buyer's registered name, address, and TIN"
+    ],
+    "answer": 3,
+    "explanation": "Under NIRC Sec. 113(B)(3) as amended by EOPT and RR 7-2024, for sales of P1,000 or more to a VAT-registered buyer, the VAT invoice must indicate the buyer's registered name, business address, and TIN.",
+    "difficulty": "medium",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)",
+    "reference": "NIRC Sec. 113(B)(3); RR 7-2024",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-033",
+    "question": "Under RR 6-2026 and RMC 112-2026, may a taxpayer continue using existing pre-printed manual invoices after October 16, 2026 when a sale is subject to CWT?",
+    "options": [
+      "Yes, until consumed, by stamping or writing 'Less: Withholding Tax / Creditable Withholding Tax / CWT' on the invoice",
+      "No, all unused manual invoices became invalid on October 16, 2026",
+      "Yes, without any notation or stamping required",
+      "No, unless the taxpayer applies for a new Authority to Print immediately"
+    ],
+    "answer": 0,
+    "explanation": "RR 6-2026 and RMC 112-2026 allow taxpayers to continue using existing inventories of pre-printed manual invoices until fully consumed, provided they stamp or indicate the separate CWT line ('Less: Withholding Tax / Creditable Withholding Tax / CWT').",
+    "difficulty": "hard",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)",
+    "reference": "RR 6-2026; RMC 112-2026",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-034",
+    "question": "During a month, a VAT-registered trading firm recorded P150,000 in VAT-taxable sales (exclusive of VAT), P40,000 in VAT-exempt sales, and P60,000 in zero-rated sales. How much Output VAT should it record in its Sales Journal?",
+    "options": [
+      "P30,000",
+      "P18,000",
+      "P25,200",
+      "P22,800"
+    ],
+    "answer": 1,
+    "explanation": "Only the P150,000 VAT-taxable sales are subject to 12% Output VAT (12% x P150,000 = P18,000).\n\nVAT-exempt sales (P40,000) and zero-rated sales (P60,000) carry 0% Output VAT, though they are still recorded in separate columns of the Sales Journal.",
+    "difficulty": "medium",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)",
+    "reference": "NIRC Sec. 106 & 108",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-035",
+    "question": "Which attachment to the quarterly VAT return summarizes a VAT-registered taxpayer's detailed sales and purchases for the quarter?",
+    "options": [
+      "Quarterly Alphalist of Payees (QAP)",
+      "Inventory List",
+      "Summary List of Sales and Purchases (SLSP)",
+      "Alphabetical List of Employees"
+    ],
+    "answer": 2,
+    "explanation": "The Summary List of Sales and Purchases (SLSP) is the quarterly VAT attachment submitted by VAT-registered taxpayers detailing their sales and purchases.\n\nQAP is for 1601-EQ, and the Alphabetical List of Employees is for 1604-C.",
+    "difficulty": "easy",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)",
+    "reference": "RR 1-2012; BIR SLSP Rules",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-036",
+    "question": "A VAT-registered business buys P56,000 worth of supplies from a non-VAT supplier who issued a non-VAT invoice for P56,000. How much Input VAT can the VAT-registered buyer claim?",
+    "options": [
+      "P6,000",
+      "P6,720",
+      "P1,680",
+      "P0"
+    ],
+    "answer": 3,
+    "explanation": "No Input VAT can be claimed on purchases from a non-VAT supplier because no VAT was charged and the supplier's non-VAT invoice is not valid for claiming input tax.",
+    "difficulty": "hard",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)",
+    "reference": "NIRC Sec. 110 & 113; RR 7-2024",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-037",
+    "question": "Which BIR form is currently filed by VAT-registered taxpayers to declare and pay Value-Added Tax, and what is its filing frequency?",
+    "options": [
+      "BIR Form 2550Q, filed quarterly (BIR Form 2550M having been abolished)",
+      "BIR Form 2550M monthly and BIR Form 2550Q quarterly",
+      "BIR Form 2551Q, filed quarterly",
+      "BIR Form 2550A, filed annually"
+    ],
+    "answer": 0,
+    "explanation": "Effective January 1, 2023 under TRAIN (RA 10963), the monthly VAT declaration (2550M) was abolished, leaving BIR Form 2550Q (Quarterly Value-Added Tax Return) as the sole VAT return.",
+    "difficulty": "easy",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)",
+    "reference": "NIRC Sec. 114(A) as amended by RA 10963 (TRAIN)",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-038",
+    "question": "When is the statutory deadline for filing both BIR Form 2550Q (Quarterly VAT) and BIR Form 2551Q (Quarterly Percentage Tax)?",
+    "options": [
+      "Within 20 days after the close of each taxable quarter",
+      "Within 25 days after the close of each taxable quarter",
+      "On the last day of the month following the close of each taxable quarter",
+      "Within 60 days after the close of each taxable quarter"
+    ],
+    "answer": 1,
+    "explanation": "Both BIR Form 2550Q and BIR Form 2551Q are due on or before the 25th day following the close of each taxable quarter (e.g., April 25, July 25, October 25, and January 25 for calendar-year taxpayers).",
+    "difficulty": "easy",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)",
+    "reference": "NIRC Sec. 114(A) & 128(A)(1)",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-039",
+    "question": "For Q1 2026, a VAT-registered trading company had Output VAT of P360,000, current-quarter Input VAT from purchases of P245,000, and excess Input VAT carried over from Q4 2025 of P35,000. How much VAT is payable in its Q1 2026 BIR Form 2550Q?",
+    "options": [
+      "P115,000",
+      "P325,000",
+      "P80,000",
+      "P150,000"
+    ],
+    "answer": 2,
+    "explanation": "VAT Payable = Output VAT - Current Input VAT - Excess Input VAT Carried Over\nVAT Payable = P360,000 - P245,000 - P35,000 = P80,000.",
+    "difficulty": "medium",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)",
+    "reference": "NIRC Sec. 110(B)",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-040",
+    "question": "At the end of Q2 2026, a VAT-registered firm has Output VAT of P180,000 and Input VAT of P215,000. How should the bookkeeper close Output VAT and Input VAT at quarter-end?",
+    "options": [
+      "Debit Input VAT P180,000; Credit Output VAT P180,000, and record VAT Payable of P35,000",
+      "Debit VAT Expense P35,000, Debit Output VAT P180,000; Credit Input VAT P215,000",
+      "Debit VAT Payable P35,000; Credit Output VAT P35,000",
+      "Debit Output VAT P180,000; Credit Input VAT P180,000, leaving P35,000 Excess Input VAT to carry forward to Q3"
+    ],
+    "answer": 3,
+    "explanation": "When Input VAT (P215,000) exceeds Output VAT (P180,000), there is no VAT payable. Output VAT is debited for P180,000 and Input VAT is credited for P180,000, leaving a P35,000 debit balance in Input VAT (or Excess Input VAT) to be carried over to Q3.",
+    "difficulty": "medium",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)",
+    "reference": "NIRC Sec. 110(B)",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-041",
+    "question": "Under the EOPT Act (RA 11976) and RR 3-2024, what is the tax base for computing Output VAT on the sale of services?",
+    "options": [
+      "Gross sales (accrual basis)",
+      "Gross receipts (cash collection basis)",
+      "Net taxable income",
+      "Total cash deposited in the bank"
+    ],
+    "answer": 0,
+    "explanation": "RA 11976 (EOPT Act) and RR 3-2024 harmonized the VAT base for goods and services so that Output VAT on services is now recognized on gross sales (when billed/earned), rather than gross receipts (cash collection).",
+    "difficulty": "medium",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)",
+    "reference": "NIRC Sec. 108 as amended by RA 11976; RR 3-2024",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-042",
+    "question": "Under the EOPT Act (RA 11976), what VAT relief is available to a VAT-registered seller when a credit sale becomes an uncollected receivable after the agreed credit period?",
+    "options": [
+      "The seller is permanently exempt from paying VAT on all future credit sales",
+      "The seller may claim an output VAT tax credit in the next quarter, subject to an add-back if later collected",
+      "The seller may convert the uncollected VAT into a 25% surcharge deduction",
+      "No relief is available; VAT paid on credit sales can never be credited back"
+    ],
+    "answer": 1,
+    "explanation": "Under NIRC Sec. 110(D) as added by RA 11976, a seller of goods or services may deduct the output VAT pertaining to uncollected receivables from its output VAT in the next quarter after the agreed payment period lapses, provided the seller has not been paid and the buyer reduces its corresponding input VAT. If later collected, it is added back.",
+    "difficulty": "hard",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)",
+    "reference": "NIRC Sec. 110(D) as amended by RA 11976; RR 3-2024",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-043",
+    "question": "A non-VAT sole proprietor (who did NOT elect the 8% income tax option) recorded gross sales of P420,000 in Q1 2026. How much percentage tax is due on BIR Form 2551Q?",
+    "options": [
+      "P4,200",
+      "P8,400",
+      "P12,600",
+      "P50,400"
+    ],
+    "answer": 2,
+    "explanation": "Under NIRC Sec. 116, the percentage tax rate is 3% of gross sales (effective July 1, 2023 onward).\nPercentage Tax = 3% x P420,000 = P12,600.",
+    "difficulty": "easy",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)",
+    "reference": "NIRC Sec. 116",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-044",
+    "question": "What is the current Section 116 percentage tax rate for non-VAT taxpayers who are not availing of the 8% income tax option?",
+    "options": [
+      "1%",
+      "2%",
+      "5%",
+      "3%"
+    ],
+    "answer": 3,
+    "explanation": "The temporary 1% CREATE percentage tax rate expired on June 30, 2023. Beginning July 1, 2023, the Section 116 percentage tax rate reverted to 3% of gross sales.",
+    "difficulty": "easy",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)",
+    "reference": "NIRC Sec. 116 as amended by RA 11534 (CREATE)",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-045",
+    "question": "A self-employed graphic designer with annual gross sales of P1,800,000 validly elected the 8% income tax rate on her Q1 1701Q. Must she file BIR Form 2551Q for quarterly percentage tax?",
+    "options": [
+      "No, because the 8% income tax option is in lieu of both graduated income tax and the 3% percentage tax",
+      "Yes, she must file 2551Q with zero tax due every quarter",
+      "Yes, she must pay 3% percentage tax in addition to the 8% income tax",
+      "Only for Q4 at the end of the year"
+    ],
+    "answer": 0,
+    "explanation": "An individual taxpayer who validly elects the 8% income tax option pays 8% in lieu of the graduated income tax and the 3% percentage tax under Sec. 116. Accordingly, the taxpayer is not required to file BIR Form 2551Q.",
+    "difficulty": "medium",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)",
+    "reference": "NIRC Sec. 24(A)(2)(b); RR 8-2018",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-046",
+    "question": "What is the mandatory VAT registration threshold for annual gross sales?",
+    "options": [
+      "Exceeding P1,919,500",
+      "Exceeding P3,000,000",
+      "Exceeding P5,000,000",
+      "Exceeding P20,000,000"
+    ],
+    "answer": 1,
+    "explanation": "Under NIRC Sec. 236(G) as amended by TRAIN and EOPT, any person whose annual gross sales exceed P3,000,000 (or who has reasonable grounds to believe they will exceed P3,000,000) is required to register as a VAT taxpayer.",
+    "difficulty": "medium",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)",
+    "reference": "NIRC Sec. 236(G) as amended by RA 10963 & RA 11976",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-047",
+    "question": "If a non-VAT taxpayer whose gross sales do not exceed P3,000,000 voluntarily opts to register for VAT, for how long is that optional VAT registration irrevocable?",
+    "options": [
+      "1 year",
+      "2 years",
+      "3 years",
+      "5 years"
+    ],
+    "answer": 2,
+    "explanation": "Under NIRC Sec. 236(H), any taxpayer who elects optional VAT registration is locked into the VAT system and cannot cancel the registration for the next 3 years.",
+    "difficulty": "hard",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)",
+    "reference": "NIRC Sec. 236(H)",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-048",
+    "question": "A VAT-registered firm reported Q3 2026 Output VAT of P240,000, Input VAT of P150,000, and Creditable VAT Withheld by government customers (supported by BIR Form 2307) of P25,000. How much net VAT is payable on BIR Form 2550Q?",
+    "options": [
+      "P90,000",
+      "P115,000",
+      "P215,000",
+      "P65,000"
+    ],
+    "answer": 3,
+    "explanation": "Net VAT Payable = Output VAT (P240,000) - Input VAT (P150,000) - Creditable VAT Withheld (P25,000) = P65,000.\nThe P25,000 creditable VAT withheld must also be supported by a SAWT attachment.",
+    "difficulty": "medium",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)",
+    "reference": "NIRC Sec. 110 & 114(C)",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-049",
+    "question": "Which attachment must accompany BIR Form 2550Q or 2551Q when a taxpayer claims creditable VAT or percentage tax withheld by customers?",
+    "options": [
+      "Summary Alphalist of Withholding Agents of Income Payments Subjected to Withholding Tax (SAWT)",
+      "Quarterly Alphalist of Payees (QAP)",
+      "BIR Form 1604-E",
+      "Authority to Print (ATP)"
+    ],
+    "answer": 0,
+    "explanation": "The Summary Alphalist of Withholding Agents of Income Payments Subjected to Withholding Tax (SAWT) is the mandatory attachment whenever a taxpayer claims creditable taxes withheld (supported by BIR Form 2307) on 2550Q, 2551Q, or income tax returns.",
+    "difficulty": "medium",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)",
+    "reference": "RR 2-2006; BIR SAWT Rules",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-050",
+    "question": "A VAT-registered consulting firm billed a client P224,000 (VAT-inclusive) on March 28, 2026, and collected cash on April 12, 2026. Under EOPT (RR 3-2024), in which quarter's BIR Form 2550Q must the P24,000 Output VAT be reported?",
+    "options": [
+      "Q2 2026, because cash was collected in April",
+      "Q1 2026, because VAT on services is now based on gross sales (accrual/billing) rather than cash collection",
+      "Split equally between Q1 2026 and Q2 2026",
+      "Q4 2026, at year-end reconciliation"
+    ],
+    "answer": 1,
+    "explanation": "Under EOPT (RR 3-2024), Output VAT on services is recognized on gross sales (accrual basis) rather than cash receipts. Since the service was billed in March 2026, the P24,000 Output VAT belongs to Q1 2026.",
+    "difficulty": "hard",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)",
+    "reference": "NIRC Sec. 108 as amended by RA 11976; RR 3-2024",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-051",
+    "question": "Under RA 12023 (VAT on Digital Services, effective June 2, 2025), how are digital services consumed in the Philippines and supplied by non-resident digital service providers taxed?",
+    "options": [
+      "Exempt from VAT as cross-border services",
+      "Subject to 3% percentage tax only",
+      "Subject to 12% VAT",
+      "Subject to 25% final withholding tax only"
+    ],
+    "answer": 2,
+    "explanation": "RA 12023 (VAT on Digital Services, effective June 2, 2025) clarifies that digital services consumed in the Philippines—whether provided by resident or non-resident digital service providers—are subject to 12% VAT.",
+    "difficulty": "hard",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)",
+    "reference": "RA 12023; NIRC Sec. 108-A",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-052",
+    "question": "A non-VAT grocery store records P300,000 in gross sales for Q2 2026 and accrues 3% percentage tax. What is the correct adjusting journal entry to record the percentage tax?",
+    "options": [
+      "Debit Sales P9,000; Credit Cash P9,000",
+      "Debit Output VAT P9,000; Credit Percentage Tax Payable P9,000",
+      "Debit Percentage Tax Payable P9,000; Credit Percentage Tax Expense P9,000",
+      "Debit Percentage Tax Expense P9,000; Credit Percentage Tax Payable P9,000"
+    ],
+    "answer": 3,
+    "explanation": "Percentage tax (3% x P300,000 = P9,000) is an operating tax expense for a non-VAT business. The accrual entry debits Percentage Tax Expense P9,000 and credits Percentage Tax Payable P9,000.",
+    "difficulty": "easy",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)",
+    "reference": "NIRC Sec. 116",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-053",
+    "question": "How does a zero-rated VAT sale differ from a VAT-exempt sale in the books of a VAT-registered seller?",
+    "options": [
+      "Zero-rated sales allow the seller to credit or claim input VAT on related purchases, whereas VAT-exempt sales do not",
+      "VAT-exempt sales allow input VAT claims, whereas zero-rated sales do not",
+      "Zero-rated sales require charging 3% percentage tax instead of VAT",
+      "There is no accounting difference; both are treated identically"
+    ],
+    "answer": 0,
+    "explanation": "Both zero-rated and VAT-exempt sales have 0% Output VAT, but Input VAT attributable to zero-rated sales is creditable or refundable, whereas Input VAT attributable to VAT-exempt sales cannot be claimed as a tax credit (it forms part of cost or expense).",
+    "difficulty": "medium",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)",
+    "reference": "NIRC Sec. 106(A)(2), 109, & 110",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-054",
+    "question": "A VAT-registered business had P1,000,000 in VAT-taxable sales and P1,000,000 in VAT-exempt sales during Q1 2026, and incurred P120,000 in common Input VAT that cannot be directly attributed to either activity. How much of this common Input VAT is creditable?",
+    "options": [
+      "P120,000",
+      "P60,000",
+      "P0",
+      "P30,000"
+    ],
+    "answer": 1,
+    "explanation": "Common Input VAT must be allocated pro-rata based on sales. Since VATable sales (P1,000,000) represent 50% of total sales (P2,000,000), only 50% x P120,000 = P60,000 is creditable Input VAT. The other P60,000 is allocated to VAT-exempt sales and expensed.",
+    "difficulty": "hard",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)",
+    "reference": "NIRC Sec. 110(A); RR 16-2005",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-055",
+    "question": "Which annual income tax return form is filed by an individual purely engaged in business or profession who uses the 8% income tax option or Optional Standard Deduction (OSD)?",
+    "options": [
+      "BIR Form 1700",
+      "BIR Form 1701",
+      "BIR Form 1701A",
+      "BIR Form 1702-RT"
+    ],
+    "answer": 2,
+    "explanation": "BIR Form 1701A is the simplified Annual Income Tax Return for individuals earning income purely from business or profession who use either the 8% flat rate or the 40% Optional Standard Deduction (OSD).\n\nBIR Form 1701 is for mixed-income earners or those using itemized deductions, BIR Form 1700 is for purely compensation earners, and 1702-RT is for corporations.",
+    "difficulty": "easy",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)",
+    "reference": "NIRC Sec. 51; RR 8-2018",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-056",
+    "question": "What are the statutory deadlines for filing the three quarterly individual income tax returns (BIR Form 1701Q)?",
+    "options": [
+      "April 25, July 25, and October 25",
+      "March 31, June 30, and September 30",
+      "May 30, August 30, and November 30",
+      "May 15, August 15, and November 15"
+    ],
+    "answer": 3,
+    "explanation": "Individual quarterly income tax returns (BIR Form 1701Q) are due on May 15 (Q1), August 15 (Q2), and November 15 (Q3).\n\nThere is no Q4 1701Q; the 4th quarter is consolidated into the Annual ITR (1701 or 1701A) due April 15 of the following year.",
+    "difficulty": "easy",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)",
+    "reference": "NIRC Sec. 74(A) as amended by RA 10963",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-057",
+    "question": "Carlo, a purely self-employed CPA (non-VAT), earned P1,650,000 in gross receipts in 2026 and validly elected the 8% income tax option. How much is his annual income tax due?",
+    "options": [
+      "P112,000",
+      "P132,000",
+      "P104,000",
+      "P96,000"
+    ],
+    "answer": 0,
+    "explanation": "A purely self-employed individual under the 8% option is taxed at 8% on gross sales/receipts and other non-operating income in excess of P250,000:\nTax = 8% x (P1,650,000 - P250,000) = 8% x P1,400,000 = P112,000.",
+    "difficulty": "medium",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)",
+    "reference": "NIRC Sec. 24(A)(2)(b) as amended by RA 10963",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-058",
+    "question": "Nina is a mixed-income earner in 2026: she earned P500,000 in taxable compensation and P900,000 in gross sales from her online shop, electing the 8% option for her business income. How much is the 8% income tax on her business income alone?",
+    "options": [
+      "P52,000",
+      "P72,000",
+      "P60,000",
+      "P40,000"
+    ],
+    "answer": 1,
+    "explanation": "For mixed-income earners, the P250,000 exempt bracket is already built into the graduated tax table for compensation income. Therefore, the 8% rate applies to the entire P900,000 gross business sales without deducting P250,000:\n8% x P900,000 = P72,000.",
+    "difficulty": "hard",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)",
+    "reference": "NIRC Sec. 24(A)(2)(b); RR 8-2018",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-059",
+    "question": "What is the Optional Standard Deduction (OSD) rate allowed under the NIRC for both individuals (based on gross sales/receipts) and domestic corporations (based on gross income)?",
+    "options": [
+      "20%",
+      "30%",
+      "40%",
+      "50%"
+    ],
+    "answer": 2,
+    "explanation": "Under NIRC Sec. 34(L), the Optional Standard Deduction (OSD) is 40% of gross sales or gross receipts for individuals, and 40% of gross income for corporations.",
+    "difficulty": "medium",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)",
+    "reference": "NIRC Sec. 34(L)",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-060",
+    "question": "A domestic corporation has net taxable income of P3,500,000 and total assets (excluding land) of P45,000,000 in 2026. What Regular Corporate Income Tax (RCIT) rate applies?",
+    "options": [
+      "25%",
+      "30%",
+      "15%",
+      "20%"
+    ],
+    "answer": 3,
+    "explanation": "Under the CREATE Act (RA 11534), a domestic corporation qualifies for the reduced 20% RCIT rate if its net taxable income does not exceed P5,000,000 AND its total assets (excluding land on which the business entity's office, plant, and equipment are situated) do not exceed P100,000,000.",
+    "difficulty": "medium",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)",
+    "reference": "NIRC Sec. 27(A) as amended by RA 11534 (CREATE)",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-061",
+    "question": "What is the current Minimum Corporate Income Tax (MCIT) rate for domestic and resident foreign corporations?",
+    "options": [
+      "2% of gross income",
+      "1% of gross income",
+      "3% of gross sales",
+      "5% of net taxable income"
+    ],
+    "answer": 0,
+    "explanation": "The temporary 1% MCIT rate under CREATE expired on June 30, 2023. Beginning July 1, 2023, the MCIT rate reverted to 2% of gross income.",
+    "difficulty": "medium",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)",
+    "reference": "NIRC Sec. 27(E) as amended by RA 11534 (CREATE)",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-062",
+    "question": "Which BIR form is filed monthly by employers to remit income tax withheld from employees' compensation?",
+    "options": [
+      "BIR Form 0619-E",
+      "BIR Form 1601-C",
+      "BIR Form 1601-EQ",
+      "BIR Form 1604-C"
+    ],
+    "answer": 1,
+    "explanation": "BIR Form 1601-C is the Monthly Remittance Return of Income Taxes Withheld on Compensation.\n\n0619-E and 1601-EQ are for Expanded Withholding Tax (EWT), and 1604-C is the annual information return for compensation.",
+    "difficulty": "easy",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)",
+    "reference": "NIRC Sec. 79 & 81; RR 2-98 as amended",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-063",
+    "question": "By what statutory date must an employer issue BIR Form 2316 (Certificate of Compensation Payment/Tax Withheld) to its employees for the preceding calendar year?",
+    "options": [
+      "On or before January 15",
+      "On or before February 28",
+      "On or before January 31",
+      "On or before April 15"
+    ],
+    "answer": 2,
+    "explanation": "Employers must furnish BIR Form 2316 to employees on or before January 31 of the following year (or on the last payday for employees who separate during the year).\n\nThe duplicate BIR copy of Form 2316 is submitted to the BIR on or before February 28.",
+    "difficulty": "easy",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)",
+    "reference": "NIRC Sec. 83; RR 2-98 as amended",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-064",
+    "question": "Which BIR forms are used for monthly remittance (months 1 and 2 of each quarter) and quarterly return of Expanded Withholding Tax (EWT)?",
+    "options": [
+      "1601-C monthly and 1604-C quarterly",
+      "0619-F monthly and 1601-FQ quarterly",
+      "2550M monthly and 2550Q quarterly",
+      "0619-E for months 1 and 2, and 1601-EQ (with QAP) for the quarter"
+    ],
+    "answer": 3,
+    "explanation": "Expanded Withholding Tax (EWT) is remitted via BIR Form 0619-E for the first two months of each quarter (due on the 10th of the following month), and reconciled quarterly via BIR Form 1601-EQ (due on the last day of the month following the quarter's close) together with the Quarterly Alphalist of Payees (QAP).",
+    "difficulty": "medium",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)",
+    "reference": "RR 11-2018",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-065",
+    "question": "Within what period must a withholding agent issue BIR Form 2307 (Certificate of Creditable Tax Withheld at Source) to a supplier or payee?",
+    "options": [
+      "Within 20 days from the close of the taxable quarter (or upon demand when payment is made)",
+      "Within 10 days after the end of each month",
+      "On or before April 15 of the following year",
+      "Within 60 days after the close of the taxable quarter"
+    ],
+    "answer": 0,
+    "explanation": "Under RR 2-98 as amended by RR 11-2018, BIR Form 2307 must be issued to the payee within 20 days from the close of the taxable quarter, or upon request simultaneously with the income payment.",
+    "difficulty": "medium",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)",
+    "reference": "RR 2-98 Sec. 2.58(B) as amended by RR 11-2018",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-066",
+    "question": "A Top Withholding Agent (TWA) purchases P100,000 (VAT-exclusive) worth of merchandise from a local supplier and pays P50,000 (VAT-exclusive) for janitorial services. Using the TWA EWT rates (1% goods, 2% services), how much total EWT must it withhold?",
+    "options": [
+      "P1,500",
+      "P2,000",
+      "P3,000",
+      "P2,500"
+    ],
+    "answer": 1,
+    "explanation": "EWT on goods = 1% x P100,000 = P1,000.\nEWT on services = 2% x P50,000 = P1,000.\nTotal EWT to withhold and remit = P1,000 + P1,000 = P2,000.",
+    "difficulty": "medium",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)",
+    "reference": "RR 2-98 as amended; RR 24-2025",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-067",
+    "question": "A corporate lessee pays monthly office rent of P40,000 (VAT-exclusive) to a lessor. How much EWT (5%) must the lessee withhold, and how much cash is paid to the lessor?",
+    "options": [
+      "EWT P4,000; Cash paid P36,000",
+      "EWT P800; Cash paid P39,200",
+      "EWT P2,000; Cash paid P38,000",
+      "EWT P2,240; Cash paid P37,760"
+    ],
+    "answer": 2,
+    "explanation": "Rental payments are subject to 5% EWT on the VAT-exclusive amount:\nEWT = 5% x P40,000 = P2,000.\nNet cash paid to the lessor = P40,000 - P2,000 = P38,000.",
+    "difficulty": "medium",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)",
+    "reference": "RR 2-98 Sec. 2.57.2(B)",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-068",
+    "question": "Under the EOPT Act (RA 11976), which repealed Section 34(K) of the NIRC, what happens if a business fails to withhold EWT on an otherwise valid and substantiated business expense?",
+    "options": [
+      "The expense is automatically disallowed as an income tax deduction",
+      "The business is exempt from paying the unwithheld tax as well",
+      "The business loses its VAT registration immediately",
+      "The expense remains deductible for income tax purposes, though the withholding agent remains liable for the unwithheld tax and penalties"
+    ],
+    "answer": 3,
+    "explanation": "RA 11976 (EOPT Act) repealed Section 34(K) of the NIRC. Failure to withhold no longer results in disallowance of the expense deduction for income tax, but the withholding agent is still liable to pay the tax that should have been withheld plus applicable penalties.",
+    "difficulty": "hard",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)",
+    "reference": "RA 11976 repealing NIRC Sec. 34(K)",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-069",
+    "question": "When a customer deducts EWT upon paying an invoice and issues BIR Form 2307, how should the payee's bookkeeper record the withheld amount?",
+    "options": [
+      "As an asset (Creditable Withholding Tax Receivable / Prepaid Income Tax)",
+      "As an operating expense (Withholding Tax Expense)",
+      "As a reduction of Sales Revenue",
+      "As a current liability (Withholding Tax Payable)"
+    ],
+    "answer": 0,
+    "explanation": "From the payee's perspective, EWT withheld by a customer (supported by BIR Form 2307) is an advance payment of income tax and is recorded as an asset (Creditable Withholding Tax Receivable), which will be credited against income tax due on 1701Q/1701 or 1702Q/1702.",
+    "difficulty": "medium",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)",
+    "reference": "NIRC Sec. 58(D); PAS 12",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-070",
+    "question": "An employee received a basic salary of P360,000, a 13th-month pay of P30,000, and a Christmas bonus of P75,000 in 2026. Under TRAIN, how much of the 13th-month pay and other benefits is taxable?",
+    "options": [
+      "P0",
+      "P15,000",
+      "P105,000",
+      "P23,000"
+    ],
+    "answer": 1,
+    "explanation": "Total 13th-month pay and other benefits = P30,000 + P75,000 = P105,000.\nUnder NIRC Sec. 32(B)(7)(e) as amended by TRAIN, up to P90,000 is exempt.\nTaxable excess = P105,000 - P90,000 = P15,000.",
+    "difficulty": "hard",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)",
+    "reference": "NIRC Sec. 32(B)(7)(e) as amended by RA 10963 (TRAIN)",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-071",
+    "question": "What are the statutory annual deadlines for filing BIR Form 1604-C (Compensation) and BIR Form 1604-E (Expanded Withholding Tax)?",
+    "options": [
+      "April 15 for both 1604-C and 1604-E",
+      "January 15 for 1604-C, and February 28 for 1604-E",
+      "January 31 for 1604-C, and March 1 for 1604-E",
+      "March 1 for 1604-C, and January 31 for 1604-E"
+    ],
+    "answer": 2,
+    "explanation": "BIR Form 1604-C (Annual Information Return of Income Taxes Withheld on Compensation) is due on or before January 31, while BIR Form 1604-E (for Expanded Withholding Taxes) is due on or before March 1.",
+    "difficulty": "medium",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)",
+    "reference": "RR 2-98 Sec. 2.83.2; RR 11-2018",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-072",
+    "question": "When is an employee qualified for substituted filing (exempt from personally filing BIR Form 1700), assuming the employer withheld the correct tax?",
+    "options": [
+      "When the employee has two concurrent employers during the year",
+      "When the employee earns both compensation and freelance consulting income",
+      "When the employee's annual salary is below P250,000 only",
+      "When the employee receives purely compensation income from only one employer in the Philippines during the calendar year"
+    ],
+    "answer": 3,
+    "explanation": "Substituted filing applies to resident citizens or resident aliens receiving purely compensation income from a single employer in the Philippines for the calendar year, where the correct tax was withheld (evidenced by BIR Form 2316). Employees with two or more employers or mixed income must file their own annual ITR.",
+    "difficulty": "hard",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)",
+    "reference": "NIRC Sec. 51-A; RR 2-98 as amended",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-073",
+    "question": "Under the EOPT Act (RA 11976) and RR 4-2024, where may a taxpayer file tax returns and pay taxes?",
+    "options": [
+      "At any Authorized Agent Bank (AAB), Revenue Collection Officer (RCO), or authorized e-payment channel regardless of RDO ('file and pay anywhere')",
+      "Strictly at an AAB located within the taxpayer's registered RDO only",
+      "Only in person at the BIR National Office in Quezon City",
+      "Only through the taxpayer's RDO, subject to a 25% wrong-venue surcharge otherwise"
+    ],
+    "answer": 0,
+    "explanation": "RR 4-2024 implemented the EOPT 'file and pay anywhere' rule, allowing taxpayers to file returns and pay taxes through any AAB, RCO, or authorized e-payment channel (such as Landbank Link.Biz, GCash, Maya, etc.) regardless of RDO, and removed the 25% wrong-venue surcharge.",
+    "difficulty": "easy",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)",
+    "reference": "RA 11976; RR 4-2024",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-074",
+    "question": "What is the general BIR tax calendar rule when a statutory filing or payment deadline falls on a Saturday, Sunday, or legal holiday?",
+    "options": [
+      "The return must be filed on the preceding Friday",
+      "The deadline moves to the next working day",
+      "A 10% late filing surcharge automatically applies",
+      "The deadline is extended by 15 calendar days"
+    ],
+    "answer": 1,
+    "explanation": "When any BIR filing or payment deadline falls on a Saturday, Sunday, or a declared legal holiday, the due date automatically moves to the next succeeding business/working day without penalty.",
+    "difficulty": "easy",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)",
+    "reference": "Administrative Code / BIR Tax Calendar Rule",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-075",
+    "question": "Which BIR payment form is used to remit compromise penalties, abatement fees, or miscellaneous tax payments not attached to a regular tax return?",
+    "options": [
+      "BIR Form 0619-E",
+      "BIR Form 1601-C",
+      "BIR Form 0605",
+      "BIR Form 2307"
+    ],
+    "answer": 2,
+    "explanation": "BIR Form 0605 (Payment Form) is used for paying taxes and fees that do not have a dedicated return—such as deficiency assessments, compromise penalties, and the RR 4-2026 micro-taxpayer abatement fee.",
+    "difficulty": "medium",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)",
+    "reference": "BIR Form 0605 Guidelines; RR 4-2026",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-076",
+    "question": "What is the statutory annual deadline for individual income tax returns (BIR Form 1701/1701A), and what one-time relief did RMC 30-2026 grant for CY 2025 returns?",
+    "options": [
+      "March 31 statutory deadline; extended to April 30, 2026",
+      "May 15 statutory deadline; no extension granted",
+      "April 15 statutory deadline; extended to June 15, 2026",
+      "April 15 statutory deadline; CY 2025 returns were extended once to May 15, 2026"
+    ],
+    "answer": 3,
+    "explanation": "The statutory deadline under NIRC Sec. 51 for individual annual income tax returns is April 15. However, RMC 30-2026 granted a one-time extension for CY 2025 annual ITRs until May 15, 2026.",
+    "difficulty": "medium",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)",
+    "reference": "NIRC Sec. 51(C); RMC 30-2026",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-077",
+    "question": "A Small taxpayer (annual gross sales of P8,000,000) filed and paid its Q1 2026 percentage tax of P30,000 two months late (assume 60 days out of 365 days). Under RR 6-2024 (10% surcharge, 6% interest), what are the surcharge and interest?",
+    "options": [
+      "Surcharge P3,000; Interest approx. P296 (6% x P30,000 x 60/365)",
+      "Surcharge P7,500; Interest approx. P592 (12% x P30,000 x 60/365)",
+      "Surcharge P3,000; Interest P1,800 (6% flat)",
+      "Surcharge P15,000; Interest approx. P296"
+    ],
+    "answer": 0,
+    "explanation": "Under RR 6-2024, Micro and Small taxpayers enjoy reduced civil penalties: 10% surcharge (instead of 25%) and 6% annual interest (instead of 12%).\nSurcharge = 10% x P30,000 = P3,000.\nInterest = P30,000 x 6% x (60/365) = P295.89 (approx. P296).",
+    "difficulty": "medium",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)",
+    "reference": "NIRC Sec. 248 & 249 as amended by RA 11976; RR 6-2024",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-078",
+    "question": "A Medium taxpayer (annual gross sales of P50,000,000) filed its Q2 2026 VAT return with P100,000 tax due 3 months late (non-willful; assume 3/12 of a year). Under regular NIRC civil penalty rates (25% surcharge, 12% interest), what are the surcharge and approximate interest?",
+    "options": [
+      "Surcharge P10,000; Interest P1,500",
+      "Surcharge P25,000; Interest P3,000",
+      "Surcharge P50,000; Interest P3,000",
+      "Surcharge P25,000; Interest P12,000"
+    ],
+    "answer": 1,
+    "explanation": "Medium and Large taxpayers are subject to the regular 25% surcharge and 12% annual interest:\nSurcharge = 25% x P100,000 = P25,000.\nApproximate 3-month interest = P100,000 x 12% x (3/12) = P3,000.",
+    "difficulty": "medium",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)",
+    "reference": "NIRC Sec. 248(A) & 249",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-079",
+    "question": "What civil surcharge rate applies when a regular (Medium or Large) taxpayer willfully neglects to file a return or files a false or fraudulent return?",
+    "options": [
+      "10%",
+      "25%",
+      "50%",
+      "100%"
+    ],
+    "answer": 2,
+    "explanation": "Under NIRC Sec. 248(B), a 50% surcharge is imposed in case of willful neglect to file the return within the prescribed period, or in case a false or fraudulent return is willfully made.",
+    "difficulty": "hard",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)",
+    "reference": "NIRC Sec. 248(B)",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-080",
+    "question": "Under RR 4-2026, what one-time abatement relief is available to Micro taxpayers until December 31, 2026?",
+    "options": [
+      "Full exemption from income tax for 2026 regardless of income",
+      "Automatic waiver of all VAT liabilities up to P500,000 with no fee",
+      "Reduction of the corporate tax rate from 20% to 10%",
+      "Abatement of open tax cases as of Dec 31, 2025 with total basic tax and penalties of P80,000 or less per taxable year, upon paying a P5,000 fee via Form 0605"
+    ],
+    "answer": 3,
+    "explanation": "RR 4-2026 (June 22, 2026) grants a one-time abatement for Micro taxpayers on open tax cases as of December 31, 2025 where total basic tax and penalties do not exceed P80,000 per taxable year, upon filing and paying a P5,000 fee via BIR Form 0605 on or before December 31, 2026.",
+    "difficulty": "hard",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)",
+    "reference": "RR 4-2026",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-081",
+    "question": "What official BIR document authorizes a Revenue Officer to examine a taxpayer's books of accounts and accounting records for a specific taxable period?",
+    "options": [
+      "Letter of Authority (LOA) or electronic Letter of Authority (eLA)",
+      "Preliminary Assessment Notice (PAN)",
+      "Final Assessment Notice (FAN)",
+      "Subpoena Duces Tecum"
+    ],
+    "answer": 0,
+    "explanation": "A Letter of Authority (LOA / eLA) is the statutory authority empowering a Revenue Officer to audit and examine a taxpayer's books and records. Without a valid LOA (or Tax Verification Notice where applicable), an assessment is void.",
+    "difficulty": "easy",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)",
+    "reference": "NIRC Sec. 6(A) & 13",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-082",
+    "question": "In the BIR tax audit process, which notice is issued before the Preliminary Assessment Notice (PAN) to give the taxpayer an opportunity to present explanations and supporting documents on initial audit findings?",
+    "options": [
+      "Formal Letter of Demand (FLD)",
+      "Notice of Discrepancy (NOD)",
+      "Final Decision on Disputed Assessment (FDDA)",
+      "Warrant of Distraint and Levy"
+    ],
+    "answer": 1,
+    "explanation": "Under RR 22-2020 (amending RR 12-99), the Revenue Officer issues a Notice of Discrepancy (NOD) to afford the taxpayer a discussion of initial findings before a Preliminary Assessment Notice (PAN) is issued.",
+    "difficulty": "medium",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)",
+    "reference": "RR 12-99 as amended by RR 22-2020",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-083",
+    "question": "Within how many days from receipt must a taxpayer submit a written reply to a Preliminary Assessment Notice (PAN)?",
+    "options": [
+      "10 days",
+      "30 days",
+      "15 days",
+      "60 days"
+    ],
+    "answer": 2,
+    "explanation": "Under NIRC Sec. 228 and RR 12-99, a taxpayer has 15 days from receipt of the PAN to file a written reply. If the taxpayer fails to reply within 15 days, the BIR issues the Formal Letter of Demand / Final Assessment Notice (FLD/FAN).",
+    "difficulty": "medium",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)",
+    "reference": "NIRC Sec. 228; RR 12-99",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-084",
+    "question": "Within how many days from receipt must a taxpayer file a formal administrative protest against a Formal Letter of Demand / Final Assessment Notice (FLD/FAN)?",
+    "options": [
+      "15 days",
+      "20 days",
+      "60 days",
+      "30 days"
+    ],
+    "answer": 3,
+    "explanation": "Under NIRC Sec. 228, a taxpayer must file a formal administrative protest (request for reconsideration or reinvestigation) within 30 days from receipt of the FLD/FAN.",
+    "difficulty": "medium",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)",
+    "reference": "NIRC Sec. 228; RR 12-99 as amended",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-085",
+    "question": "A corporation timely filed its CY 2025 Annual Income Tax Return on April 15, 2026 (assume no fraud or substantial omission). Under the regular 3-year prescriptive period (NIRC Sec. 203), until when may the BIR validly assess deficiency income taxes for 2025?",
+    "options": [
+      "April 15, 2029",
+      "April 15, 2028",
+      "April 15, 2031",
+      "April 15, 2036"
+    ],
+    "answer": 0,
+    "explanation": "Under NIRC Sec. 203, internal revenue taxes must be assessed within 3 years after the last day prescribed by law for the filing of the return, or from the day the return was filed if filed late.\nThree years from April 15, 2026 is April 15, 2029.",
+    "difficulty": "hard",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)",
+    "reference": "NIRC Sec. 203",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-086",
+    "question": "Under NIRC Sec. 222, when does the BIR's prescriptive period to assess deficiency taxes extend from 3 years to 10 years after discovery?",
+    "options": [
+      "When the taxpayer files an amended return with a minor clerical error",
+      "In the case of a false or fraudulent return with intent to evade tax, or failure to file a return",
+      "Whenever a taxpayer is classified as a Large Taxpayer",
+      "When the taxpayer files its return through eBIRForms instead of eFPS"
+    ],
+    "answer": 1,
+    "explanation": "Under NIRC Sec. 222(A), the 10-year extraordinary prescriptive period (counted from discovery) applies only when a taxpayer files a false or fraudulent return with intent to evade tax, or fails to file a required return.",
+    "difficulty": "hard",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)",
+    "reference": "NIRC Sec. 222(A)",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-087",
+    "question": "Which electronic filing system is mandated for Large Taxpayers and eFPS-enrolled corporations, featuring staggered monthly withholding deadlines from the 11th to the 15th day of the following month?",
+    "options": [
+      "Offline eBIRForms Package",
+      "ORUS",
+      "eFPS (Electronic Filing and Payment System)",
+      "EIS"
+    ],
+    "answer": 2,
+    "explanation": "eFPS (Electronic Filing and Payment System) is the BIR's web-based filing and payment platform for Large Taxpayers and mandated groups, featuring staggered deadlines (11th to 15th depending on industry group) for monthly withholding returns.",
+    "difficulty": "easy",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)",
+    "reference": "RR 9-2001 as amended",
+    "category": "theory"
+  },
+  {
+    "id": "ctb-088",
+    "question": "A bookkeeper files a 'no-payment' (zero tax due) BIR Form 2551Q through the Offline eBIRForms Package on April 24, 2026. What document must the bookkeeper retain as proof of valid filing?",
+    "options": [
+      "A handwritten logbook entry signed by the business owner",
+      "A bank deposit slip for P0.00",
+      "A printed blank copy of BIR Form 0605",
+      "The Tax Return Receipt Confirmation email sent by the BIR"
+    ],
+    "answer": 3,
+    "explanation": "When filing via eBIRForms, the BIR sends an automated Tax Return Receipt Confirmation (TRRC) email acknowledging receipt of the electronic return. This confirmation email must be printed or archived with the return as proof of timely filing.",
+    "difficulty": "easy",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)",
+    "reference": "RR 6-2014; BIR eBIRForms Guidelines",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-089",
+    "question": "On March 1, 2026, a taxpayer received a Formal Letter of Demand (FLD/FAN) and timely filed a protest by way of a request for reinvestigation on March 20, 2026. Within how many days from filing the protest must the taxpayer submit all relevant supporting documents?",
+    "options": [
+      "60 days from the filing of the protest (March 20, 2026)",
+      "30 days from receipt of the FLD/FAN (March 1, 2026)",
+      "15 days from filing the protest",
+      "180 days from receipt of the FLD/FAN"
+    ],
+    "answer": 0,
+    "explanation": "Under NIRC Sec. 228 and RR 12-99, for a request for reinvestigation, the taxpayer must submit all relevant supporting documents within 60 days from the date of filing of the protest (here, 60 days from March 20, 2026).",
+    "difficulty": "medium",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)",
+    "reference": "NIRC Sec. 228; RR 12-99",
+    "category": "problem"
+  },
+  {
+    "id": "ctb-090",
+    "question": "When a BIR Revenue Officer presents a valid Letter of Authority (LOA) for an audit, which set of documents is a tax bookkeeper primarily responsible for preparing and reconciling?",
+    "options": [
+      "Only the company's marketing brochures and employee resumes",
+      "Registered books of accounts, VAT/non-VAT invoices, BIR Form 2307 certificates, filed tax returns, and proof of payment",
+      "Only the Articles of Incorporation without any financial records",
+      "Personal bank statements of all rank-and-file employees"
+    ],
+    "answer": 1,
+    "explanation": "During a BIR tax audit under a valid LOA, the tax bookkeeper compiles and reconciles the registered books of accounts, primary invoices, creditable withholding tax certificates (2307), filed tax returns (1701/1702, 2550Q/2551Q, 1601-C/1601-EQ), and payment confirmations.",
+    "difficulty": "medium",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)",
+    "reference": "NIRC Sec. 6(A) & 232",
+    "category": "theory"
+  }
+]

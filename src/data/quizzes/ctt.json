@@ -1,1 +1,1442 @@
-[]
+[
+  {
+    "id": "ctt-001",
+    "question": "Which class of individual taxpayer is subject to Philippine income tax on income derived from sources both within and outside the Philippines?",
+    "options": [
+      "Resident citizen",
+      "Nonresident citizen",
+      "Resident alien",
+      "Nonresident alien engaged in trade or business"
+    ],
+    "answer": 0,
+    "explanation": "Only a resident citizen is taxed on worldwide income (income from within and without the Philippines).\n\nA nonresident citizen, a resident alien and a nonresident alien (engaged or not engaged in trade or business) are taxed only on income from sources within the Philippines.",
+    "difficulty": "easy",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)",
+    "reference": "NIRC Sec. 23(A)",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-002",
+    "question": "Mara, a resident citizen and purely compensation earner, had taxable compensation income of P600,000 for 2026. How much is her income tax due?",
+    "options": [
+      "P52,500",
+      "P62,500",
+      "P70,000",
+      "P120,000"
+    ],
+    "answer": 1,
+    "explanation": "Taxable compensation is taxed at the TRAIN graduated rates effective 2023 onward. P600,000 falls in the P400,000 to P800,000 bracket: P22,500 + 20% of the excess over P400,000.\n\nTax = P22,500 + 20% x (P600,000 - P400,000)\nTax = P22,500 + P40,000 = P62,500\n\nP70,000 applies 20% to the whole excess over P250,000; P52,500 applies 15% to the excess over P250,000; P120,000 applies 20% to the entire income.",
+    "difficulty": "easy",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)",
+    "reference": "NIRC Sec. 24(A)(2)(a) as amended by RA 10963 (TRAIN)",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-003",
+    "question": "Jomar, a rank-and-file employee, received the following in 2026: basic salary P480,000; 13th month pay P40,000; mid-year and Christmas bonuses P60,000; rice subsidy of P2,000 per month. His employee share of SSS, PhilHealth and Pag-IBIG contributions totaled P30,000. How much is his income tax due for 2026?",
+    "options": [
+      "P32,500",
+      "P40,500",
+      "P34,500",
+      "P54,500"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Rice subsidy of P2,000 a month is within the P2,500 monthly de minimis ceiling under RR 29-2025, so it is fully excluded.\n\nStep 2: 13th month pay and other benefits are excluded only up to P90,000.\nP40,000 + P60,000 = P100,000; taxable excess = P10,000\n\nStep 3: Taxable compensation\nBasic salary P480,000\nAdd: excess benefits P10,000\nLess: mandatory contributions (P30,000)\nTaxable compensation P460,000\n\nStep 4: Tax = P22,500 + 20% x (P460,000 - P400,000) = P34,500\n\nP32,500 excludes all the bonuses; P40,500 forgets to deduct the mandatory contributions; P54,500 taxes the full P100,000 of benefits.",
+    "difficulty": "hard",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)",
+    "reference": "NIRC Sec. 32(B)(7)(e) and (f) and Sec. 24(A)(2)(a); RR 2-98 as amended by RR 29-2025",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-004",
+    "question": "Which of the following employees qualifies for substituted filing, so that the BIR Form 2316 issued by the employer takes the place of an annual income tax return?",
+    "options": [
+      "An employee who worked for two employers at the same time during the year",
+      "An employee who also earned P200,000 from a small online business elected under the 8% rate",
+      "An employee who changed employers in June and whose second employer did not annualize the first employer's compensation",
+      "An employee who earned purely compensation income from only one employer for the whole year, with the tax correctly withheld"
+    ],
+    "answer": 3,
+    "explanation": "Substituted filing applies only when the employee (1) received purely compensation income, (2) from only one employer in the Philippines for the calendar year, and (3) the tax due equals the tax withheld. The Form 2316 signed by both employer and employee then serves as the annual return.\n\nConcurrent employers, successive employers in the same year, or any business income (even under the 8% option) take the employee out of substituted filing. Such employees file Form 1700 (purely compensation) or Form 1701 (mixed income).",
+    "difficulty": "medium",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)",
+    "reference": "NIRC Sec. 51-A; RR 2-98 Sec. 2.83.4 as amended by RR 11-2018",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-005",
+    "question": "Which of the following self-employed individuals may NOT elect the 8% income tax rate for taxable year 2026?",
+    "options": [
+      "A non-VAT freelance writer with gross receipts of P1,200,000",
+      "A mixed income earner whose business gross sales are P2,000,000",
+      "A VAT-registered retailer whose gross sales for the year are expected to reach P3,500,000",
+      "A non-VAT professional consultant with gross receipts of P2,800,000"
+    ],
+    "answer": 2,
+    "explanation": "The 8% option is available only to self-employed individuals and professionals whose gross sales or receipts plus other non-operating income do not exceed the P3,000,000 VAT threshold, and who are not VAT-registered.\n\nThe retailer exceeds P3,000,000 and is VAT-registered, so he is taxed at the graduated rates. Mixed income earners may elect 8% on their business income (but without the P250,000 deduction).",
+    "difficulty": "easy",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)",
+    "reference": "NIRC Sec. 24(A)(2)(b) and (c) as amended by RA 10963; RR 8-2018",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-006",
+    "question": "Leah, a resident citizen purely engaged in a home bakery (non-VAT), validly elected the 8% rate for 2026. Her gross sales were P1,800,000 and she earned P50,000 of non-operating income not subject to final tax. How much is her income tax for 2026?",
+    "options": [
+      "P128,000",
+      "P124,000",
+      "P144,000",
+      "P148,000"
+    ],
+    "answer": 0,
+    "explanation": "Under the 8% option, the base is gross sales plus non-operating income, less P250,000 for a purely self-employed individual.\n\nGross sales P1,800,000\nAdd: non-operating income P50,000\nTotal P1,850,000\nLess: P250,000\nTax base P1,600,000\nIncome tax = P1,600,000 x 8% = P128,000\n\nP124,000 omits the non-operating income; P148,000 forgets the P250,000 deduction; P144,000 does both.",
+    "difficulty": "medium",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)",
+    "reference": "NIRC Sec. 24(A)(2)(b) as amended by RA 10963; RR 8-2018",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-007",
+    "question": "Rico, a non-VAT sole proprietor with no other income, had gross sales of P2,400,000 in 2026. He is choosing between (1) the 8% rate and (2) the graduated rates with the 40% optional standard deduction (OSD). Considering both income tax and percentage tax, how much does he save by choosing the 8% rate?",
+    "options": [
+      "P90,500",
+      "P72,000",
+      "P334,500",
+      "P162,500"
+    ],
+    "answer": 3,
+    "explanation": "Option 1, 8% rate (in lieu of both graduated income tax and percentage tax):\n(P2,400,000 - P250,000) x 8% = P172,000\n\nOption 2, graduated rates with OSD plus 3% percentage tax:\nTaxable income = P2,400,000 x 60% = P1,440,000\nIncome tax = P102,500 + 25% x (P1,440,000 - P800,000) = P262,500\nPercentage tax = P2,400,000 x 3% = P72,000\nTotal = P334,500\n\nSavings = P334,500 - P172,000 = P162,500\n\nP90,500 compares income taxes only and forgets that the 8% rate also replaces the 3% percentage tax. P334,500 is the total under option 2, not the savings.",
+    "difficulty": "hard",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)",
+    "reference": "NIRC Secs. 24(A)(2)(a)-(b), 34(L) and 116 as amended by RA 10963 and RA 11976; RR 8-2018",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-008",
+    "question": "Gina, a resident citizen, is an office employee with taxable compensation of P720,000. She also runs a small online shop with gross sales of P900,000 and validly elected the 8% rate for that business. What is her total income tax for 2026?",
+    "options": [
+      "P138,500",
+      "P158,500",
+      "P109,600",
+      "P86,500"
+    ],
+    "answer": 1,
+    "explanation": "A mixed income earner computes the two taxes separately.\n\n1. Compensation (always at graduated rates):\nP22,500 + 20% x (P720,000 - P400,000) = P86,500\n\n2. Business income at 8%, with NO P250,000 deduction (the zero bracket was already used against compensation):\nP900,000 x 8% = P72,000\n\nTotal income tax = P86,500 + P72,000 = P158,500\n\nP138,500 wrongly deducts P250,000 from sales; P109,600 applies 8% to both incomes; P86,500 ignores the business.",
+    "difficulty": "hard",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)",
+    "reference": "NIRC Sec. 24(A)(2)(c) as amended by RA 10963; RR 8-2018",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-009",
+    "question": "Ben, a resident citizen, had taxable compensation of P400,000 in 2026. He also earned gross sales of P1,000,000 from a non-VAT business. He did not elect the 8% rate and chose the OSD for his business. How much is his income tax due for 2026 (excluding percentage tax)?",
+    "options": [
+      "P85,000",
+      "P152,500",
+      "P102,500",
+      "P252,500"
+    ],
+    "answer": 1,
+    "explanation": "When the 8% rate is not elected, a mixed income earner adds compensation and business taxable income and applies the graduated table once.\n\nBusiness taxable income = P1,000,000 - (40% x P1,000,000) = P600,000\nTotal taxable income = P400,000 + P600,000 = P1,000,000\nTax = P102,500 + 25% x (P1,000,000 - P800,000) = P152,500\n\nP85,000 applies the table separately to each income (using the zero bracket twice); P102,500 assumes the 8% rate; P252,500 ignores the OSD. The 3% percentage tax on the P1,000,000 is still due separately.",
+    "difficulty": "medium",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)",
+    "reference": "NIRC Secs. 24(A)(2)(a) and 34(L) as amended by RA 10963; RR 8-2018",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-010",
+    "question": "Ana, a non-VAT online seller, elected the 8% rate in her first-quarter return for 2026. In September 2026 her cumulative gross sales went past P3,000,000. What is the income tax consequence for 2026?",
+    "options": [
+      "She stays under the 8% rate until December 31, 2026, since the election is irrevocable",
+      "The 8% rate applies to the first P3,000,000 of sales and the graduated rates apply only to the excess",
+      "She pays 8% on her sales up to September and 12% VAT in place of income tax on later sales",
+      "Her income tax for the whole year is computed at the graduated rates, and the 8% taxes she already paid are credited against it"
+    ],
+    "answer": 3,
+    "explanation": "Under RR 8-2018, a taxpayer who elected 8% but whose gross sales and other non-operating income exceed P3,000,000 during the year is automatically disqualified for that year. Income tax for the entire year is recomputed at the graduated rates, and the 8% income tax payments are allowed as tax credits.\n\nShe must also update her registration to VAT once she crosses the threshold. The irrevocability rule only prevents a taxpayer who stays within P3,000,000 from switching options mid-year.",
+    "difficulty": "medium",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)",
+    "reference": "NIRC Sec. 24(A)(2)(b) as amended by RA 10963; RR 8-2018 Sec. 2",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-011",
+    "question": "During 2026 Celso, a resident citizen, received: interest on a peso savings deposit with a Philippine bank, P20,000; cash dividends from a domestic corporation, P50,000; and PCSO lotto winnings, P8,000. How much final tax was withheld on these items?",
+    "options": [
+      "P9,000",
+      "P10,600",
+      "P14,000",
+      "P8,000"
+    ],
+    "answer": 0,
+    "explanation": "Bank deposit interest: 20% final tax (uniform rate under CMEPA, RA 12214)\nP20,000 x 20% = P4,000\n\nDividends from a domestic corporation to a resident citizen: 10% final tax\nP50,000 x 10% = P5,000\n\nPCSO and lotto winnings of P10,000 or less are exempt.\n\nTotal final taxes = P4,000 + P5,000 = P9,000\n\nP10,600 taxes the P8,000 lotto winnings at 20%; P14,000 taxes the dividends at 20%; P8,000 uses the old 15% rate on interest.",
+    "difficulty": "medium",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)",
+    "reference": "NIRC Sec. 24(B)(1) and (2) as amended by RA 10963 and RA 12214 (CMEPA)",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-012",
+    "question": "Dolor, a resident citizen, sold a residential lot she held as a capital asset. Selling price: P3,000,000. BIR zonal value: P3,500,000. Assessor's fair market value: P2,800,000. How much capital gains tax is due on BIR Form 1706?",
+    "options": [
+      "P180,000",
+      "P168,000",
+      "P210,000",
+      "P42,000"
+    ],
+    "answer": 2,
+    "explanation": "The sale of real property in the Philippines held as a capital asset is subject to a 6% final capital gains tax on the gross selling price or the fair market value, whichever is higher. Where the LGU has not yet adopted a single Schedule of Market Values under RPVARA (RA 12001), fair market value is the higher of the zonal value and the assessor's value.\n\nHighest value = zonal value of P3,500,000\nCGT = P3,500,000 x 6% = P210,000\n\nThe tax is on the gross value, not on the gain. P180,000 uses the selling price and P168,000 uses the assessor's value.",
+    "difficulty": "easy",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)",
+    "reference": "NIRC Sec. 24(D)(1) and Sec. 6(E); RA 12001 (RPVARA)",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-013",
+    "question": "Ramon, a resident citizen, sold shares of a domestic corporation not listed on any stock exchange for P900,000, which is not lower than their fair market value. His cost was P600,000. How much tax is due?",
+    "options": [
+      "P54,000",
+      "P25,000",
+      "P900",
+      "P45,000"
+    ],
+    "answer": 3,
+    "explanation": "Net capital gains on shares not traded through a stock exchange are subject to a 15% final tax (TRAIN, kept by CMEPA).\n\nSelling price P900,000\nLess: cost (P600,000)\nNet capital gain P300,000\nCGT = P300,000 x 15% = P45,000\n\nP54,000 wrongly uses 6% of the selling price (the real property rule); P25,000 uses the old 5%/10% rates; P900 is the 0.1% stock transaction tax that applies only to listed shares sold through an exchange. The return is BIR Form 1707.",
+    "difficulty": "medium",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)",
+    "reference": "NIRC Sec. 24(C) as amended by RA 10963 and RA 12214 (CMEPA)",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-014",
+    "question": "An employer gives each employee a rice subsidy of P3,000 a month throughout 2026. How much of each employee's 2026 rice subsidy exceeds the de minimis ceiling and must be counted toward the P90,000 '13th month pay and other benefits' limit?",
+    "options": [
+      "P12,000",
+      "P36,000",
+      "P6,000",
+      "P0"
+    ],
+    "answer": 2,
+    "explanation": "Under RR 29-2025 (effective January 6, 2026), the de minimis ceiling for rice subsidy is P2,500 a month.\n\nExcess per month = P3,000 - P2,500 = P500\nAnnual excess = P500 x 12 = P6,000\n\nThe excess is not automatically taxable; it is added to 'other benefits', which are exempt up to P90,000 together with the 13th month pay. P12,000 uses the old P2,000 ceiling.",
+    "difficulty": "easy",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)",
+    "reference": "RR 2-98 Sec. 2.78.1(A)(3) as amended by RR 29-2025",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-015",
+    "question": "For 2026, an employee received: 13th month pay P70,000; Christmas bonus P25,000; excess of de minimis benefits over their ceilings P6,000; and a productivity incentive of P10,000 under a CBA (within the de minimis ceiling). How much of these items is taxable compensation?",
+    "options": [
+      "P21,000",
+      "P11,000",
+      "P5,000",
+      "P0"
+    ],
+    "answer": 1,
+    "explanation": "The productivity incentive of P10,000 is within the P12,000 de minimis ceiling for CBA and productivity incentives under RR 29-2025, so it is excluded outright and not counted toward the P90,000 limit.\n\nOther benefits subject to the P90,000 limit:\n13th month pay P70,000\nChristmas bonus P25,000\nExcess de minimis P6,000\nTotal P101,000\nLess: exempt ceiling (P90,000)\nTaxable P11,000\n\nP21,000 wrongly includes the productivity incentive; P5,000 forgets the excess de minimis.",
+    "difficulty": "medium",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)",
+    "reference": "NIRC Sec. 32(B)(7)(e) as amended by RA 10963; RR 29-2025",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-016",
+    "question": "Mr. Lee, a nonresident alien, stayed in the Philippines for 60 days in 2026 and received P400,000 of Philippine-source fees. How much income tax is due on this amount?",
+    "options": [
+      "P100,000",
+      "P22,500",
+      "P80,000",
+      "P0"
+    ],
+    "answer": 0,
+    "explanation": "A nonresident alien who stays in the Philippines for an aggregate of 180 days or less in a calendar year is a nonresident alien NOT engaged in trade or business. He is taxed at 25% of gross income from Philippine sources, with no deductions, usually through final withholding.\n\nTax = P400,000 x 25% = P100,000\n\nP22,500 applies the graduated table, which is for nonresident aliens engaged in trade or business (stays of more than 180 days).",
+    "difficulty": "medium",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)",
+    "reference": "NIRC Sec. 25(A)(1) and (B)",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-017",
+    "question": "A company pays the monthly car amortization of P130,000 in total for 2026 on a car registered in the name of its finance manager (a managerial employee) and used mainly for personal purposes. How much fringe benefit tax must the company remit?",
+    "options": [
+      "P45,500",
+      "P70,000",
+      "P26,000",
+      "P130,000"
+    ],
+    "answer": 1,
+    "explanation": "Fringe benefits given to managerial and supervisory employees are subject to a 35% final fringe benefit tax (FBT) on the GROSSED-UP monetary value, paid by the employer. Where the employer pays the amortization of a car owned by the employee, the full amount paid is the monetary value.\n\nGrossed-up value = P130,000 / 65% = P200,000\nFBT = P200,000 x 35% = P70,000\n\nP45,500 applies 35% without grossing up. If the employee were rank-and-file, the amount would instead be added to taxable compensation.",
+    "difficulty": "hard",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)",
+    "reference": "NIRC Sec. 33 as amended by RA 10963; RR 3-98",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-018",
+    "question": "Under the Ease of Paying Taxes Act, what is the base of the 40% optional standard deduction (OSD) for a self-employed INDIVIDUAL who sells goods?",
+    "options": [
+      "Gross income, meaning gross sales less cost of sales",
+      "Net income after itemized deductions",
+      "Gross sales, with cost of sales not separately deductible",
+      "Gross receipts actually collected during the year"
+    ],
+    "answer": 2,
+    "explanation": "For individuals, the OSD is 40% of gross sales. Cost of sales is not separately deducted because it is deemed covered by the OSD.\n\nFor corporations, the OSD is 40% of gross income (gross sales less cost of sales).\n\nThe EOPT Act (RA 11976) replaced 'gross receipts' with 'gross sales' as the base for service providers, so collections are no longer the measure.",
+    "difficulty": "medium",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)",
+    "reference": "NIRC Sec. 34(L) as amended by RA 10963 and RA 11976; RR 16-2008; RR 3-2024",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-019",
+    "question": "A domestic corporation with total assets of P150,000,000 (excluding land) reported taxable income of P4,000,000 for 2026. Its MCIT is lower than its RCIT. How much is its income tax due?",
+    "options": [
+      "P800,000",
+      "P1,200,000",
+      "P80,000",
+      "P1,000,000"
+    ],
+    "answer": 3,
+    "explanation": "Domestic corporations are subject to a 25% regular corporate income tax (RCIT). The 20% rate applies only when taxable income is P5,000,000 or less AND total assets (excluding the land where the office or plant stands) are P100,000,000 or less. Here assets exceed P100,000,000, so 25% applies.\n\nRCIT = P4,000,000 x 25% = P1,000,000\n\nP800,000 uses the 20% rate; P1,200,000 uses the pre-CREATE 30% rate.",
+    "difficulty": "easy",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)",
+    "reference": "NIRC Sec. 27(A) as amended by RA 11534 (CREATE)",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-020",
+    "question": "A domestic corporation reported taxable income of P4,500,000 for 2026. Its total assets are P110,000,000, of which P50,000,000 is the land on which its plant stands. Its MCIT is lower than its RCIT. How much is its income tax due?",
+    "options": [
+      "P900,000",
+      "P1,125,000",
+      "P1,350,000",
+      "P90,000"
+    ],
+    "answer": 0,
+    "explanation": "The 20% rate applies to domestic corporations with net taxable income of P5,000,000 or less AND total assets of P100,000,000 or less, EXCLUDING the land on which the office, plant or equipment is situated.\n\nTotal assets excluding land = P110,000,000 - P50,000,000 = P60,000,000 (within the limit)\nTaxable income P4,500,000 (within the limit)\n\nIncome tax = P4,500,000 x 20% = P900,000\n\nP1,125,000 wrongly includes the land in the asset test and applies 25%.",
+    "difficulty": "medium",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)",
+    "reference": "NIRC Sec. 27(A) as amended by RA 11534 (CREATE); RR 5-2021",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-021",
+    "question": "A domestic corporation started operations in 2023. In which taxable year does it first become subject to the minimum corporate income tax (MCIT)?",
+    "options": [
+      "2023",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "answer": 3,
+    "explanation": "MCIT applies beginning on the 4th taxable year immediately following the year in which the corporation began business operations.\n\nYear of commencement: 2023\nFirst year following: 2024\nSecond: 2025\nThird: 2026\nFourth year following: 2027\n\nFrom 2027 the corporation pays the higher of RCIT or MCIT (2% of gross income).",
+    "difficulty": "easy",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)",
+    "reference": "NIRC Sec. 27(E)(1) as amended by RA 11534",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-022",
+    "question": "A domestic corporation in its 6th year of operations (total assets P180,000,000) had for 2026: gross sales P30,000,000; cost of sales P21,000,000; operating expenses P8,600,000. What is its income tax due for 2026, and what happens to the difference between MCIT and RCIT?",
+    "options": [
+      "P180,000 is due; the P80,000 excess of MCIT over RCIT may be credited against RCIT in the next three taxable years",
+      "P100,000 is due; MCIT does not apply because the corporation has taxable income",
+      "P180,000 is due; the P80,000 excess of MCIT over RCIT may be credited against RCIT in the next five taxable years",
+      "P600,000 is due, being 2% of gross sales; no carry-forward is allowed"
+    ],
+    "answer": 0,
+    "explanation": "Gross income = P30,000,000 - P21,000,000 = P9,000,000\nTaxable income = P9,000,000 - P8,600,000 = P400,000\n\nRCIT = P400,000 x 25% = P100,000\nMCIT = P9,000,000 x 2% = P180,000\n\nThe corporation pays the higher amount, P180,000. The excess of MCIT over RCIT (P80,000) is carried forward and credited against RCIT in the three immediately succeeding taxable years.\n\nMCIT is based on gross income, not gross sales. The 2% rate applies again from July 1, 2023, after the temporary 1% rate under CREATE expired.",
+    "difficulty": "hard",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)",
+    "reference": "NIRC Sec. 27(E) as amended by RA 11534",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-023",
+    "question": "A domestic corporation (total assets P200,000,000) incurred a net operating loss of P800,000 in 2024. Its taxable income before NOLCO was P500,000 in 2025 and P1,200,000 in 2026. MCIT is lower than RCIT in both years. How much is its 2026 income tax due?",
+    "options": [
+      "P300,000",
+      "P225,000",
+      "P100,000",
+      "P180,000"
+    ],
+    "answer": 1,
+    "explanation": "NOLCO is deducted in the next three consecutive taxable years, applied first-in, first-out.\n\n2025: P500,000 of the 2024 loss is used, leaving P300,000.\n2026: taxable income = P1,200,000 - P300,000 = P900,000\nRCIT = P900,000 x 25% = P225,000\n\nP300,000 ignores the NOLCO; P100,000 deducts the full P800,000 again in 2026; P180,000 applies the 20% rate, which is not allowed because assets exceed P100,000,000.",
+    "difficulty": "medium",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)",
+    "reference": "NIRC Sec. 34(D)(3) and Sec. 27(A) as amended by RA 11534",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-024",
+    "question": "A domestic corporation (total assets P40,000,000) elected the OSD for 2026. Gross sales were P10,000,000 and cost of sales P6,000,000. How much is its income tax due, assuming MCIT does not apply?",
+    "options": [
+      "P600,000",
+      "P1,200,000",
+      "P480,000",
+      "P800,000"
+    ],
+    "answer": 2,
+    "explanation": "For corporations, the OSD is 40% of GROSS INCOME (gross sales less cost of sales), not of gross sales.\n\nGross income = P10,000,000 - P6,000,000 = P4,000,000\nOSD = P4,000,000 x 40% = P1,600,000\nTaxable income = P2,400,000\n\nThe corporation qualifies for the 20% rate (taxable income of P5,000,000 or less; assets of P100,000,000 or less).\nIncome tax = P2,400,000 x 20% = P480,000\n\nP600,000 applies 25%; P1,200,000 applies the individuals' gross sales rule (P10,000,000 x 60% x 20%); P800,000 ignores the OSD.",
+    "difficulty": "hard",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)",
+    "reference": "NIRC Sec. 34(L) and Sec. 27(A) as amended by RA 11534",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-025",
+    "question": "For taxable year 2026, what income tax rate applies to a proprietary educational institution whose gross income from unrelated trade or business does not exceed 50% of its total gross income?",
+    "options": [
+      "1%",
+      "20%",
+      "10%",
+      "25%"
+    ],
+    "answer": 2,
+    "explanation": "Proprietary educational institutions and non-profit hospitals are taxed at 10% of taxable income, provided gross income from unrelated trade, business or activity does not exceed 50% of total gross income. Otherwise the regular 25% or 20% rate applies.\n\nThe 1% rate under CREATE applied only from July 1, 2020 to June 30, 2023. From July 1, 2023 the rate is back to 10%.",
+    "difficulty": "easy",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)",
+    "reference": "NIRC Sec. 27(B) as amended by RA 11534; RR 5-2021",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-026",
+    "question": "Three CPAs formed a general professional partnership (GPP) offering audit services. How is the GPP's 2026 net income taxed?",
+    "options": [
+      "The GPP pays 25% corporate income tax, and the partners pay 10% final tax on their after-tax shares",
+      "Each partner may elect the 8% rate on his share of the GPP's gross receipts",
+      "The GPP pays 20% corporate income tax, and the partners' shares are then exempt",
+      "The GPP pays no income tax as an entity; each partner reports his distributive share in his own return at graduated rates"
+    ],
+    "answer": 3,
+    "explanation": "A GPP is not a taxable entity. It computes its net income (using itemized deductions or OSD), and each partner includes his distributive share, whether or not actually distributed, in his gross income taxed at the graduated rates.\n\nThe 8% option is not available to partners of a GPP for their distributive share (RR 8-2018). Corporate tax and the 10% final tax on a partner's share apply to business (taxable) partnerships, not to GPPs.",
+    "difficulty": "medium",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)",
+    "reference": "NIRC Sec. 26 and Sec. 24(B)(2); RR 8-2018",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-027",
+    "question": "A general co-partnership trading in hardware (not a GPP; total assets P30,000,000) had taxable income of P2,000,000 for 2026. Partner Elmer, a resident citizen, owns 40%. The entire after-tax income was distributed. How much final tax applies to Elmer's share?",
+    "options": [
+      "P64,000",
+      "P80,000",
+      "P60,000",
+      "P0"
+    ],
+    "answer": 0,
+    "explanation": "A business partnership is taxed as a corporation. It qualifies for the 20% rate (taxable income of P5,000,000 or less; assets of P100,000,000 or less).\n\nIncome tax = P2,000,000 x 20% = P400,000\nAfter-tax income = P1,600,000\nElmer's 40% share = P640,000\nFinal tax on share = P640,000 x 10% = P64,000\n\nP80,000 takes 10% of the pre-tax share; P60,000 uses the 25% rate; P0 wrongly treats the firm as a GPP.",
+    "difficulty": "hard",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)",
+    "reference": "NIRC Sec. 27(A) as amended by RA 11534 and Sec. 24(B)(2)",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-028",
+    "question": "ABC Corp., a domestic corporation, received cash dividends of P500,000 from XYZ Corp., another domestic corporation. How much income tax is due on the dividends?",
+    "options": [
+      "P50,000",
+      "P0",
+      "P100,000",
+      "P125,000"
+    ],
+    "answer": 1,
+    "explanation": "Dividends received by a domestic corporation from another domestic corporation (intercorporate dividends) are not subject to income tax.\n\nThe 10% final tax applies to dividends received by individuals (citizens and resident aliens). P125,000 wrongly applies the 25% RCIT.",
+    "difficulty": "easy",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)",
+    "reference": "NIRC Sec. 27(D)(4) as amended by RA 11534",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-029",
+    "question": "A domestic corporation earned in 2026: interest on peso bank deposits P200,000 and royalties from a Philippine licensee P100,000. How much final tax was withheld on these items?",
+    "options": [
+      "P60,000",
+      "P75,000",
+      "P50,000",
+      "P40,000"
+    ],
+    "answer": 0,
+    "explanation": "A domestic corporation's interest on peso bank deposits and royalties from Philippine sources are each subject to a 20% final tax.\n\nInterest: P200,000 x 20% = P40,000\nRoyalties: P100,000 x 20% = P20,000\nTotal = P60,000\n\nThese are excluded from the corporation's taxable income. P75,000 applies the 25% RCIT; P50,000 uses a 10% rate on royalties (that rate is for individuals' royalties on books, literary works and musical compositions).",
+    "difficulty": "medium",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)",
+    "reference": "NIRC Sec. 27(D)(1) as amended by RA 11534 and RA 12214 (CMEPA)",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-030",
+    "question": "A domestic corporation (not a real estate dealer) sold a vacant lot it held as a capital asset, not used in its business. Selling price P8,000,000; zonal value P9,000,000; cost P5,000,000. How much tax is due on the sale?",
+    "options": [
+      "P480,000",
+      "P750,000",
+      "P1,000,000",
+      "P540,000"
+    ],
+    "answer": 3,
+    "explanation": "A domestic corporation's sale of land and buildings held as capital assets (not used in business) is subject to a 6% final capital gains tax on the gross selling price or fair market value, whichever is higher.\n\nCGT = P9,000,000 x 6% = P540,000\n\nP480,000 uses the selling price; P750,000 applies 25% to the P3,000,000 gain; P1,000,000 applies 25% to the gain measured from zonal value.",
+    "difficulty": "medium",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)",
+    "reference": "NIRC Sec. 27(D)(5)",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-031",
+    "question": "A calendar-year domestic corporation (25% rate) reported cumulative taxable income of P1,800,000 as of June 30, 2026 in its second-quarter return. It paid P200,000 with its first-quarter return. Creditable taxes withheld by its customers per Forms 2307 for January to June totaled P30,000. How much is payable with the second-quarter return, BIR Form 1702Q?",
+    "options": [
+      "P250,000",
+      "P420,000",
+      "P220,000",
+      "P450,000"
+    ],
+    "answer": 2,
+    "explanation": "Quarterly corporate income tax is computed on a cumulative basis.\n\nCumulative tax = P1,800,000 x 25% = P450,000\nLess: tax paid in the first quarter (P200,000)\nLess: creditable taxes withheld, Q1 and Q2 (P30,000)\nTax payable for Q2 = P220,000\n\nForm 1702Q is due within 60 days after the close of the quarter (August 29 for the second quarter of a calendar year). P250,000 ignores the 2307 credits; P420,000 ignores the first-quarter payment.",
+    "difficulty": "hard",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)",
+    "reference": "NIRC Secs. 75 and 77 as amended by RA 11976; RR 2-98 Sec. 2.58",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-032",
+    "question": "In 2026 a corporation paid rent to its lessor but failed to withhold the required expanded withholding tax. Under the Ease of Paying Taxes Act, what is the effect?",
+    "options": [
+      "The rent is not deductible until the withholding tax is paid",
+      "The rent is still deductible if otherwise substantiated, but the corporation is liable for the tax it failed to withhold plus penalties",
+      "The rent is not deductible, and the lessor is relieved of paying income tax on it",
+      "The rent is deductible only if the lessor files an affidavit of non-withholding"
+    ],
+    "answer": 1,
+    "explanation": "The EOPT Act (RA 11976) repealed NIRC Sec. 34(K), which made the deductibility of an expense depend on proof that the required tax was withheld and remitted.\n\nAn expense is now deductible if it meets the general requirements (ordinary, necessary, paid or incurred, substantiated). The withholding agent stays liable under Secs. 251 and 58(C) for the tax not withheld, plus surcharge, interest and penalties.",
+    "difficulty": "hard",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)",
+    "reference": "RA 11976 (EOPT) repealing NIRC Sec. 34(K); RR 4-2024",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-033",
+    "question": "A domestic corporation incurred interest expense of P500,000 in 2026. During the same year it earned P300,000 of bank interest income subject to final tax. How much of the interest expense is deductible?",
+    "options": [
+      "P440,000",
+      "P401,000",
+      "P200,000",
+      "P500,000"
+    ],
+    "answer": 0,
+    "explanation": "The allowable deduction for interest expense is reduced by 20% of the interest income subjected to final tax (the 'interest arbitrage' limit as amended by CREATE).\n\nReduction = P300,000 x 20% = P60,000\nDeductible interest = P500,000 - P60,000 = P440,000\n\nP401,000 uses the old 33% reduction under TRAIN (before CREATE). P200,000 simply nets income against expense.",
+    "difficulty": "hard",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)",
+    "reference": "NIRC Sec. 34(B)(1) as amended by RA 11534",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-034",
+    "question": "What is the income tax on a nonresident foreign corporation that receives rent from Philippine sources?",
+    "options": [
+      "25% on net income after deducting ordinary expenses",
+      "25% final tax on the gross amount received",
+      "30% on the gross amount received",
+      "2% minimum corporate income tax on gross income"
+    ],
+    "answer": 1,
+    "explanation": "A nonresident foreign corporation is taxed at 25% on its gross income from all sources within the Philippines (such as interest, dividends, rents, royalties and salaries), with no deductions. The tax is usually collected through final withholding by the Philippine payor.\n\nTaxation on net income applies to resident foreign corporations. The 30% rate was reduced to 25% by CREATE.",
+    "difficulty": "easy",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)",
+    "reference": "NIRC Sec. 28(B)(1) as amended by RA 11534",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-035",
+    "question": "A domestic corporation registered with the BOI earns income from its registered activity (under income tax holiday) and from an unregistered activity (taxed at 25%). Which annual income tax return should it file?",
+    "options": [
+      "BIR Form 1702-RT",
+      "BIR Form 1702-EX",
+      "BIR Form 1702-MX",
+      "BIR Form 1702Q"
+    ],
+    "answer": 2,
+    "explanation": "Form 1702-MX is the annual return for corporations with MIXED income: income subject to different rates or regimes, such as ITH-registered income plus regular income.\n\nForm 1702-RT is for corporations subject only to the regular rate; Form 1702-EX is for corporations whose income is entirely exempt; Form 1702Q is the quarterly return. The annual return is due on the 15th day of the 4th month after the end of the taxable year.",
+    "difficulty": "medium",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)",
+    "reference": "NIRC Secs. 52 and 77; BIR Form 1702-MX guidelines",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-036",
+    "question": "A registered export enterprise under the 5% special corporate income tax (SCIT) regime had gross sales of P50,000,000 and direct costs of P30,000,000 for 2026. How much is its SCIT?",
+    "options": [
+      "P2,500,000",
+      "P4,000,000",
+      "P1,400,000",
+      "P1,000,000"
+    ],
+    "answer": 3,
+    "explanation": "Under CREATE and CREATE MORE, an RBE under the 5% SCIT pays 5% of gross income earned, in lieu of all national and local taxes. Gross income earned is gross sales less sales returns and discounts and the cost of sales or direct costs.\n\nGross income earned = P50,000,000 - P30,000,000 = P20,000,000\nSCIT = P20,000,000 x 5% = P1,000,000\n\nP2,500,000 applies 5% to gross sales; P4,000,000 applies the 20% EDR rate; P1,400,000 adds a 2% RBE local tax, which applies only to RBEs under ITH or EDR, not to SCIT.",
+    "difficulty": "hard",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)",
+    "reference": "NIRC Title XIII (Secs. 293-294) as amended by RA 12066 (CREATE MORE); RR 7-2025",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-037",
+    "question": "Mang Tonio died on March 10, 2026. By when must his estate tax return (BIR Form 1801) be filed, absent any extension?",
+    "options": [
+      "Within six months from his death",
+      "Within 30 days from his death",
+      "Within one year from his death, or by March 10, 2027",
+      "By April 15, 2027, with the annual income tax returns"
+    ],
+    "answer": 2,
+    "explanation": "Under TRAIN, the estate tax return is filed within one year from the decedent's death. The Commissioner may extend the filing for up to 30 days in meritorious cases.\n\nThe old six-month period was repealed by TRAIN. A CPA's certification is required when the gross estate exceeds P5,000,000. The estate tax amnesty ended June 14, 2025 and does not apply.",
+    "difficulty": "easy",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)",
+    "reference": "NIRC Sec. 90(B) as amended by RA 10963",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-038",
+    "question": "Lolo Pedro, a resident citizen and widower, died in 2026 leaving a family home worth P8,000,000 and other properties worth P6,000,000. Unpaid claims against the estate were P500,000. How much is the estate tax due?",
+    "options": [
+      "P30,000",
+      "P60,000",
+      "P510,000",
+      "P840,000"
+    ],
+    "answer": 0,
+    "explanation": "Gross estate = P8,000,000 + P6,000,000 = P14,000,000\nLess: claims against the estate (P500,000)\nLess: standard deduction (P5,000,000)\nLess: family home (P8,000,000, within the P10,000,000 cap)\nNet taxable estate = P500,000\n\nEstate tax = P500,000 x 6% = P30,000\n\nP60,000 forgets the claims; P510,000 forgets the family home deduction; P840,000 applies 6% to the gross estate.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)",
+    "reference": "NIRC Secs. 84, 85 and 86 as amended by RA 10963",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-039",
+    "question": "Marlon, a married resident citizen under absolute community of property, died in 2026. Community properties: P20,000,000, including the family home worth P12,000,000. Exclusive properties: P3,000,000. Community obligations: P2,000,000. How much is the estate tax due?",
+    "options": [
+      "P600,000",
+      "P360,000",
+      "P0",
+      "P60,000"
+    ],
+    "answer": 3,
+    "explanation": "Gross estate = P20,000,000 + P3,000,000 = P23,000,000\nLess: community obligations (P2,000,000)\nLess: standard deduction (P5,000,000)\nLess: family home, decedent's half of P12,000,000 (P6,000,000)\nNet estate = P10,000,000\nLess: share of surviving spouse = (P20,000,000 - P2,000,000) / 2 = (P9,000,000)\nNet taxable estate = P1,000,000\n\nEstate tax = P1,000,000 x 6% = P60,000\n\nP600,000 omits the spouse's share; P360,000 omits the standard deduction; P0 deducts the full family home (up to P10,000,000), but only the decedent's half of a community family home can be deducted.",
+    "difficulty": "hard",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)",
+    "reference": "NIRC Secs. 85 and 86(A) as amended by RA 10963",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-040",
+    "question": "A decedent who died in 2026 had inherited a parcel of land 18 months before death. The land was worth P3,000,000 at the prior transfer and P4,000,000 at the decedent's death. Estate tax was paid on the prior transfer, and the land carries no mortgage. Assuming no other deductions affect the computation, how much is the vanishing deduction?",
+    "options": [
+      "P3,200,000",
+      "P2,400,000",
+      "P1,800,000",
+      "P3,000,000"
+    ],
+    "answer": 1,
+    "explanation": "The vanishing deduction starts from the LOWER of the value at prior transfer and the value at the decedent's death.\n\nInitial basis = P3,000,000\nThe land was received more than 1 year but not more than 2 years before death, so the rate is 80%.\nVanishing deduction = P3,000,000 x 80% = P2,400,000\n\n(When the estate has other ordinary deductions, a proportionate share is first deducted from the initial basis; the question excludes this.)\n\nP3,200,000 uses the higher value; P1,800,000 uses the 60% rate (more than 2 to 3 years).",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)",
+    "reference": "NIRC Sec. 86(A)(2)",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-041",
+    "question": "In January 2026, Aling Rosa donated P300,000 cash to her son. It was her only gift for the year. How much donor's tax is due on BIR Form 1800?",
+    "options": [
+      "P18,000",
+      "P3,000",
+      "P15,000",
+      "P0"
+    ],
+    "answer": 1,
+    "explanation": "Donor's tax is 6% of total gifts in excess of P250,000 in a calendar year, whether the donee is a relative or a stranger.\n\nDonor's tax = (P300,000 - P250,000) x 6% = P3,000\n\nThe return is filed within 30 days after the gift. P18,000 forgets the P250,000 exemption; P15,000 uses the 5% rate.",
+    "difficulty": "easy",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)",
+    "reference": "NIRC Sec. 99(A) as amended by RA 10963",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-042",
+    "question": "Mr. Santos made two gifts in 2026: P400,000 to his nephew in February and P500,000 to his daughter in August. How much donor's tax is payable on the August gift?",
+    "options": [
+      "P15,000",
+      "P39,000",
+      "P54,000",
+      "P30,000"
+    ],
+    "answer": 3,
+    "explanation": "Donor's tax is computed on a cumulative basis for the calendar year. Tax paid on earlier gifts is credited.\n\nFebruary: (P400,000 - P250,000) x 6% = P9,000\n\nAugust:\nCumulative gifts = P900,000\nTax on cumulative gifts = (P900,000 - P250,000) x 6% = P39,000\nLess: tax paid in February (P9,000)\nDonor's tax payable = P30,000\n\nP15,000 wrongly applies the P250,000 exemption again; P39,000 forgets the credit for the earlier payment.",
+    "difficulty": "hard",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)",
+    "reference": "NIRC Secs. 99 and 103 as amended by RA 10963",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-043",
+    "question": "Lito sold his personal car (not used in business), with a fair market value of P1,500,000, to a friend for P900,000. He made no other gifts during the year. How much donor's tax is due?",
+    "options": [
+      "P21,000",
+      "P36,000",
+      "P0",
+      "P54,000"
+    ],
+    "answer": 0,
+    "explanation": "When property other than real property subject to capital gains tax is transferred for less than adequate and full consideration, the excess of FMV over the consideration is a deemed gift.\n\nDeemed gift = P1,500,000 - P900,000 = P600,000\nDonor's tax = (P600,000 - P250,000) x 6% = P21,000\n\nP36,000 forgets the P250,000 exemption. The deemed gift rule does not apply to sales in the ordinary course of business that are bona fide, at arm's length and free of donative intent.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)",
+    "reference": "NIRC Sec. 100 as amended by RA 10963; RR 12-2018",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-044",
+    "question": "Which of the following transfers is NOT subject to donor's tax?",
+    "options": [
+      "Sale of unlisted shares for less than their fair market value, outside the ordinary course of business",
+      "Condonation of a P500,000 debt by a father in favor of his son",
+      "Sale of a residential lot held as a capital asset for a price lower than its zonal value",
+      "Gratuitous transfer of a car to a stranger"
+    ],
+    "answer": 2,
+    "explanation": "Sec. 100 excludes real property subject to capital gains tax under Sec. 24(D) from the deemed gift rule. Because the 6% CGT is already computed on the higher of the selling price or fair market value, the 'discount' is not treated as a gift.\n\nThe sale of unlisted shares below FMV, the condonation of debt and the gratuitous transfer of a car are all gifts (actual or deemed) subject to 6% donor's tax.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)",
+    "reference": "NIRC Sec. 100 and Sec. 24(D) as amended by RA 10963",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-045",
+    "question": "A lot was sold for P2,500,000. Its zonal value is P3,000,000. How much documentary stamp tax is due on the deed of sale?",
+    "options": [
+      "P37,500",
+      "P30,000",
+      "P90,000",
+      "P45,000"
+    ],
+    "answer": 3,
+    "explanation": "DST on conveyances of real property is P15 for every P1,000 (or fraction) of the consideration or the fair market value, whichever is higher.\n\nTax base = P3,000,000 (higher)\nDST = (P3,000,000 / P1,000) x P15 = P45,000\n\nThe DST is reported on BIR Form 2000-OT. P37,500 uses the selling price; P30,000 uses a P10 rate.",
+    "difficulty": "easy",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)",
+    "reference": "NIRC Sec. 196 as amended by RA 10963",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-046",
+    "question": "In 2026 a corporation issued 100,000 new shares with a par value of P100 each for a total subscription price of P15,000,000. How much DST is due on the original issue?",
+    "options": [
+      "P100,000",
+      "P112,500",
+      "P75,000",
+      "P200,000"
+    ],
+    "answer": 2,
+    "explanation": "Under CMEPA (RA 12214, effective July 1, 2025), the DST on the original issue of shares is 0.75% of par value (or of the actual consideration for no-par shares).\n\nTotal par value = 100,000 x P100 = P10,000,000\nDST = P10,000,000 x 0.75% = P75,000\n\nP100,000 uses the old 1% rate; P112,500 wrongly uses the subscription price for par-value shares.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)",
+    "reference": "NIRC Sec. 174 as amended by RA 12214 (CMEPA); RR 19-2025",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-047",
+    "question": "A corporation borrowed P2,000,000 from a bank under a one-year loan agreement in 2026. How much DST is due on the loan?",
+    "options": [
+      "P20,000",
+      "P15,000",
+      "P30,000",
+      "P7,500"
+    ],
+    "answer": 1,
+    "explanation": "DST on debt instruments is P1.50 for every P200 (0.75%) of the issue price. The rate is prorated only for instruments with a term of less than one year.\n\nDST = (P2,000,000 / P200) x P1.50 = P15,000\n\nP20,000 uses 1%; P30,000 uses 1.5%; P7,500 wrongly prorates a one-year loan.",
+    "difficulty": "easy",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)",
+    "reference": "NIRC Sec. 179 as amended by RA 10963 and RA 12214 (CMEPA)",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-048",
+    "question": "A commercial building in a city has a fair market value of P10,000,000, and the applicable assessment level is 40%. The city levies the maximum basic real property tax plus the special education fund (SEF) tax. How much is the annual real property tax?",
+    "options": [
+      "P120,000",
+      "P80,000",
+      "P300,000",
+      "P40,000"
+    ],
+    "answer": 0,
+    "explanation": "Assessed value = P10,000,000 x 40% = P4,000,000\n\nBasic RPT (city maximum) = P4,000,000 x 2% = P80,000\nSEF = P4,000,000 x 1% = P40,000\nTotal RPT = P120,000\n\nP80,000 omits the SEF; P300,000 applies 3% to the market value instead of the assessed value.",
+    "difficulty": "easy",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)",
+    "reference": "RA 7160 (LGC) Secs. 218, 233 and 235",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-049",
+    "question": "A residential lot in a municipality of a province has a market value of P2,000,000 and an assessment level of 20%. The province levies the maximum basic RPT plus the SEF. The owner paid the full year's tax in December of the preceding year, and the province grants a 20% advance payment discount. How much did the owner pay?",
+    "options": [
+      "P8,000",
+      "P6,400",
+      "P12,000",
+      "P9,600"
+    ],
+    "answer": 1,
+    "explanation": "Assessed value = P2,000,000 x 20% = P400,000\n\nBasic RPT (province maximum) = P400,000 x 1% = P4,000\nSEF = P400,000 x 1% = P4,000\nTotal = P8,000\nLess: 20% advance payment discount (P1,600)\nAmount paid = P6,400\n\nP12,000 uses the 2% city rate; P8,000 ignores the discount.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)",
+    "reference": "RA 7160 (LGC) Secs. 233, 235 and 251",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-050",
+    "question": "What is the maximum basic real property tax rate that a municipality within Metro Manila may levy, excluding the SEF?",
+    "options": [
+      "1% of assessed value",
+      "3% of assessed value",
+      "2% of assessed value",
+      "2% of market value"
+    ],
+    "answer": 2,
+    "explanation": "Under the LGC, a province may levy up to 1% of assessed value, while a city or a municipality within Metro Manila may levy up to 2%. The additional 1% SEF tax is separate.\n\nRPT is always computed on assessed value (market value x assessment level), never directly on market value.",
+    "difficulty": "easy",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)",
+    "reference": "RA 7160 (LGC) Sec. 233",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-051",
+    "question": "Mario, a self-employed individual, had gross receipts from business of P1,200,000 in the preceding year. He has no salary or real property income. How much community tax must he pay?",
+    "options": [
+      "P1,200",
+      "P5,005",
+      "P2,405",
+      "P1,205"
+    ],
+    "answer": 3,
+    "explanation": "An individual's community tax = P5 basic + P1 for every P1,000 of gross receipts from business, salaries or real property income. The additional tax is capped at P5,000.\n\nBasic = P5\nAdditional = (P1,200,000 / P1,000) x P1 = P1,200\nTotal = P1,205\n\nP5,005 applies the cap that has not been reached; P2,405 uses the P2 rate.",
+    "difficulty": "easy",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)",
+    "reference": "RA 7160 (LGC) Sec. 157",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-052",
+    "question": "A corporation owns real property with an assessed value of P5,000,000 and had gross receipts of P10,000,000 in the preceding year. How much community tax is due?",
+    "options": [
+      "P6,500",
+      "P6,000",
+      "P10,500",
+      "P4,500"
+    ],
+    "answer": 0,
+    "explanation": "A corporation's community tax = P500 basic + P2 for every P5,000 of the assessed value of its real property + P2 for every P5,000 of gross receipts. The additional tax is capped at P10,000.\n\nBasic = P500\nReal property: (P5,000,000 / P5,000) x P2 = P2,000\nGross receipts: (P10,000,000 / P5,000) x P2 = P4,000\nAdditional = P6,000 (below the cap)\nTotal = P6,500\n\nP6,000 omits the basic tax; P10,500 wrongly applies the maximum.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)",
+    "reference": "RA 7160 (LGC) Sec. 158",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-053",
+    "question": "A manufacturer has its principal office in Makati City and its factory in Calamba City. All P100,000,000 of its 2026 sales were recorded in the Makati principal office, and it has no branch or sales outlet elsewhere. How much of the sales is allocated to Calamba City for local business tax?",
+    "options": [
+      "P30,000,000",
+      "P100,000,000",
+      "P50,000,000",
+      "P70,000,000"
+    ],
+    "answer": 3,
+    "explanation": "Under the LGC situs rule, sales recorded in the principal office are allocated:\n- 30% to the city or municipality where the principal office is located, and\n- 70% to the city or municipality where the factory, project office, plant or plantation is located.\n\nCalamba City = P100,000,000 x 70% = P70,000,000\nMakati City = P100,000,000 x 30% = P30,000,000",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)",
+    "reference": "RA 7160 (LGC) Sec. 150(b)",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-054",
+    "question": "A taxpayer received a notice of assessment for deficiency local business tax from the city treasurer. Within what period must the taxpayer file a written protest with the treasurer?",
+    "options": [
+      "60 days from receipt of the notice of assessment",
+      "30 days from receipt of the notice of assessment",
+      "15 days from receipt of the notice of assessment",
+      "90 days from receipt of the notice of assessment"
+    ],
+    "answer": 0,
+    "explanation": "Under LGC Sec. 195, the taxpayer may file a written protest with the local treasurer within 60 days from receipt of the notice of assessment; otherwise the assessment becomes final.\n\nThe treasurer decides within 60 days from filing. If the protest is denied, or the 60 days lapse without action, the taxpayer may appeal to a court of competent jurisdiction within 30 days.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)",
+    "reference": "RA 7160 (LGC) Sec. 195",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-055",
+    "question": "A non-VAT-registered trader's gross sales for the past 12 months reached P3,200,000. What is the consequence?",
+    "options": [
+      "He may stay non-VAT and pay 3% percentage tax on the excess over P3,000,000",
+      "He must register as a VAT taxpayer, since his gross sales exceeded the P3,000,000 threshold",
+      "He may elect the 8% income tax rate in lieu of VAT",
+      "He must register as a VAT taxpayer only when gross sales exceed P3,600,000"
+    ],
+    "answer": 1,
+    "explanation": "A person whose gross sales in any 12-month period exceed P3,000,000 must register for VAT. Once he is liable to VAT, the 3% percentage tax and the 8% income tax option are no longer available.\n\nThe P3,600,000 figure is the VAT exemption threshold for the sale of residential houses and lots, not the registration threshold.",
+    "difficulty": "easy",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes",
+    "reference": "NIRC Secs. 109(1)(CC) and 236(G) as amended by RA 10963 and RA 11976",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-056",
+    "question": "A VAT-registered seller sold goods for P560,000, inclusive of VAT. How much is the output VAT?",
+    "options": [
+      "P67,200",
+      "P56,000",
+      "P60,000",
+      "P50,000"
+    ],
+    "answer": 2,
+    "explanation": "When the price is VAT-inclusive, the output VAT is 12/112 of the price.\n\nOutput VAT = P560,000 x 12/112 = P60,000\n(Selling price net of VAT = P500,000)\n\nP67,200 wrongly applies 12% to the VAT-inclusive price.",
+    "difficulty": "easy",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes",
+    "reference": "NIRC Sec. 106(A) as amended by RA 10963",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-057",
+    "question": "A VAT-registered trader had the following for the fourth quarter of 2026 (amounts exclusive of VAT unless stated): sales P2,000,000; purchases of goods from VAT-registered suppliers P1,120,000 (VAT-inclusive); purchases from non-VAT suppliers P200,000; importation with a landed cost of P300,000, on which VAT of P36,000 was paid to the Bureau of Customs. How much is the VAT payable?",
+    "options": [
+      "P120,000",
+      "P60,000",
+      "P84,000",
+      "P69,600"
+    ],
+    "answer": 2,
+    "explanation": "Output VAT = P2,000,000 x 12% = P240,000\n\nInput VAT:\nVAT-registered suppliers: P1,120,000 x 12/112 = P120,000\nImportation (VAT paid to BOC) = P36,000\nNon-VAT suppliers: none\nTotal input VAT = P156,000\n\nVAT payable = P240,000 - P156,000 = P84,000\n\nP120,000 ignores the import VAT; P60,000 wrongly claims input VAT on purchases from non-VAT suppliers; P69,600 applies 12% to the VAT-inclusive purchase price.",
+    "difficulty": "hard",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes",
+    "reference": "NIRC Secs. 106, 107 and 110 as amended by RA 10963",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-058",
+    "question": "A VAT-registered manufacturer had the following sales for a quarter: domestic VATable sales P1,000,000; export sales (zero-rated) P2,000,000; VAT-exempt sales P1,000,000. Input VAT of P240,000 cannot be traced directly to any type of sale. What is the VAT position for the quarter?",
+    "options": [
+      "Excess input VAT of P120,000, with no VAT payable",
+      "VAT payable of P60,000",
+      "VAT payable of P180,000",
+      "Excess input VAT of P60,000, with no VAT payable"
+    ],
+    "answer": 3,
+    "explanation": "Input VAT that cannot be directly traced is allocated in proportion to sales. Only the part attributable to EXEMPT sales is not creditable; the part attributable to zero-rated sales is creditable (and refundable).\n\nInput VAT on exempt sales = P240,000 x (P1,000,000 / P4,000,000) = P60,000 (not creditable)\nCreditable input VAT = P180,000\n\nOutput VAT = P1,000,000 x 12% = P120,000 (zero-rated and exempt sales carry no output VAT)\nExcess input VAT = P180,000 - P120,000 = P60,000\n\nP120,000 excess ignores the allocation; P60,000 payable also disallows the input VAT on zero-rated sales; P180,000 payable taxes export sales at 12%.",
+    "difficulty": "hard",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes",
+    "reference": "NIRC Secs. 106(A)(2), 109 and 110(A)(3) as amended by RA 10963",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-059",
+    "question": "Which of the following sales by a VAT-registered person is subject to 0% VAT?",
+    "options": [
+      "Export sale of goods paid for in acceptable foreign currency",
+      "Sale of rice to a local grocery",
+      "Sale of a house and lot for P2,000,000",
+      "Sale of consulting services to a domestic corporation"
+    ],
+    "answer": 0,
+    "explanation": "The export sale of goods, paid for in acceptable foreign currency and accounted for under BSP rules, is zero-rated: no output VAT is due, but the input VAT on it is creditable or refundable.\n\nThe sale of rice (an agricultural food product in its original state) and the sale of a house and lot priced within the P3,600,000 threshold are VAT-EXEMPT, so no input VAT can be claimed on them. Consulting services to a domestic corporation are subject to 12% VAT.",
+    "difficulty": "easy",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes",
+    "reference": "NIRC Secs. 106(A)(2)(a) and 109(1) as amended by RA 10963 and RA 11534",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-060",
+    "question": "A VAT-registered real estate dealer sold two residential house-and-lot units in 2026: one for P3,500,000 and another for P4,200,000 (both amounts exclusive of VAT). How much output VAT is due on these sales?",
+    "options": [
+      "P924,000",
+      "P504,000",
+      "P72,000",
+      "P0"
+    ],
+    "answer": 1,
+    "explanation": "The sale of a house and lot or other residential dwelling is VAT-exempt only if the price does not exceed P3,600,000 (the CPI-adjusted threshold under RR 1-2024). If the price exceeds the threshold, the ENTIRE price is subject to VAT, not just the excess.\n\nUnit 1 (P3,500,000): exempt\nUnit 2 (P4,200,000): P4,200,000 x 12% = P504,000\n\nP924,000 taxes both units; P72,000 taxes only the P600,000 excess over the threshold.",
+    "difficulty": "medium",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes",
+    "reference": "NIRC Sec. 109(1)(P) as amended by RA 10963 (TRAIN); RR 1-2024",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-061",
+    "question": "A VAT-registered consultant billed and earned P1,000,000 (VAT exclusive) for services rendered in the third quarter of 2026. Only P600,000 was collected in that quarter; the balance was collected in the fourth quarter. How much output VAT must be reported for the third quarter?",
+    "options": [
+      "P120,000",
+      "P72,000",
+      "P107,143",
+      "P48,000"
+    ],
+    "answer": 0,
+    "explanation": "Under the EOPT Act, VAT on services is based on GROSS SALES (amounts billed or earned), no longer on gross receipts (collections). The full P1,000,000 is reported in the quarter the sale was made.\n\nOutput VAT = P1,000,000 x 12% = P120,000\n\nP72,000 uses the repealed gross receipts basis (P600,000 x 12%). P107,143 wrongly treats P1,000,000 as VAT-inclusive.",
+    "difficulty": "hard",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes",
+    "reference": "NIRC Sec. 108(A) as amended by RA 11976 (EOPT); RR 3-2024",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-062",
+    "question": "Under the EOPT Act, a VAT-registered seller may deduct from its output VAT the output VAT on an uncollected receivable. Which condition must be met?",
+    "options": [
+      "The receivable has been outstanding for at least three years and written off as a bad debt",
+      "The buyer is a government agency",
+      "The seller has filed a claim for a VAT refund with the BIR",
+      "The agreed payment period has lapsed, the sale is still unpaid, and the output VAT on it was previously reported and paid"
+    ],
+    "answer": 3,
+    "explanation": "EOPT added Sec. 110(D): a seller of goods or services may deduct the output VAT on uncollected receivables from its output VAT, provided the sale was on credit, the agreed payment period has lapsed, the seller has not been paid, and the output VAT was previously reported and paid. The buyer must correspondingly reduce its input VAT.\n\nIf the receivable is later collected, the seller adds the VAT back to its output VAT in the period of recovery.",
+    "difficulty": "medium",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes",
+    "reference": "NIRC Sec. 110(D) as amended by RA 11976 (EOPT); RR 3-2024",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-063",
+    "question": "A trader became VAT-registered in 2026. Its beginning inventory of goods cost P1,000,000, and the actual VAT paid on those goods to VAT-registered suppliers was P50,000. How much transitional input VAT may it claim?",
+    "options": [
+      "P20,000",
+      "P120,000",
+      "P50,000",
+      "P70,000"
+    ],
+    "answer": 2,
+    "explanation": "Transitional input tax on beginning inventory is 2% of the value of the inventory or the actual VAT paid on it, whichever is HIGHER.\n\n2% x P1,000,000 = P20,000\nActual VAT paid = P50,000\nTransitional input VAT = P50,000\n\nP120,000 wrongly applies 12% to the inventory; P70,000 adds the two amounts instead of taking the higher.",
+    "difficulty": "medium",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes",
+    "reference": "NIRC Sec. 111(A) as amended by RA 10963; RR 16-2005 as amended",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-064",
+    "question": "In March 2026, a VAT-registered manufacturer bought a machine for P5,000,000 plus VAT of P600,000. How much of this input VAT can be credited in the first quarter of 2026?",
+    "options": [
+      "P10,000",
+      "P600,000",
+      "P30,000",
+      "P120,000"
+    ],
+    "answer": 1,
+    "explanation": "The amortization of input VAT on capital goods costing more than P1,000,000 (over 60 months or the useful life) applied only to purchases up to December 31, 2021. From January 1, 2022, input VAT on capital goods is claimed in full in the period of purchase.\n\nCreditable input VAT for Q1 2026 = P600,000\n\nP10,000 is the old monthly amortization (P600,000 / 60) for one month.",
+    "difficulty": "medium",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes",
+    "reference": "NIRC Sec. 110(A)(2) as amended by RA 10963 (TRAIN)",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-065",
+    "question": "A VAT-registered restaurant's menu price for a meal is P1,120, inclusive of VAT. How much should a senior citizen pay for the meal, for her own exclusive use?",
+    "options": [
+      "P800",
+      "P896",
+      "P1,000",
+      "P784"
+    ],
+    "answer": 0,
+    "explanation": "Sales to senior citizens of covered goods and services for their exclusive use are VAT-exempt, and the 20% discount is computed on the VAT-exempt price.\n\nVAT-exempt price = P1,120 / 1.12 = P1,000\nLess: 20% discount (P200)\nAmount payable = P800\n\nP896 applies the 20% to the VAT-inclusive price and keeps the VAT; P1,000 removes the VAT but forgets the discount.",
+    "difficulty": "medium",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes",
+    "reference": "RA 9994 Sec. 4(a); RR 7-2010",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-066",
+    "question": "A non-VAT-registered student in Manila subscribes to a video streaming service from a nonresident digital service provider (NRDSP). Who is responsible for remitting the 12% VAT on the subscription?",
+    "options": [
+      "The student, through the reverse-charge mechanism",
+      "The NRDSP, which must register with the BIR and remit the VAT",
+      "No one, because the service is performed outside the Philippines",
+      "The student's bank, through final withholding on the card payment"
+    ],
+    "answer": 1,
+    "explanation": "Under RA 12023 (VAT on digital services), digital services consumed in the Philippines are subject to 12% VAT. For sales to non-VAT-registered consumers (B2C), the NRDSP itself must register with the BIR and remit the VAT. Collection began on June 2, 2025.\n\nThe reverse-charge mechanism applies only when the buyer is VAT-registered (B2B).",
+    "difficulty": "medium",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes",
+    "reference": "NIRC Secs. 105, 108 and 114 as amended by RA 12023; RR 3-2025",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-067",
+    "question": "A VAT-registered Philippine company paid P500,000 (VAT not included) to a nonresident digital service provider for a cloud software subscription used in its business in 2026. How should the VAT on this transaction be handled?",
+    "options": [
+      "The NRDSP remits VAT of P60,000; the company has no VAT obligation and no input VAT",
+      "The company withholds a 3% percentage tax of P15,000",
+      "The company withholds and remits VAT of P60,000 under the reverse-charge mechanism, and may claim it as input VAT",
+      "No VAT is due, since the provider performs the service outside the Philippines"
+    ],
+    "answer": 2,
+    "explanation": "Under RA 12023, when a digital service is sold to a VAT-registered buyer (B2B), VAT is remitted by the buyer through the reverse-charge mechanism.\n\nVAT = P500,000 x 12% = P60,000\n\nThe VAT remitted can be claimed by the company as input VAT, subject to the usual substantiation rules. The 'performed abroad' argument no longer applies, because digital services consumed in the Philippines are deemed performed here.",
+    "difficulty": "hard",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes",
+    "reference": "NIRC Secs. 105, 108 and 114 as amended by RA 12023; RR 3-2025 and RR 14-2025",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-068",
+    "question": "Aling Nena runs a non-VAT sari-sari store. She did not elect the 8% income tax rate. Her gross sales for the quarter were P400,000. How much percentage tax is due on BIR Form 2551Q?",
+    "options": [
+      "P4,000",
+      "P48,000",
+      "P32,000",
+      "P12,000"
+    ],
+    "answer": 3,
+    "explanation": "A non-VAT person not opting for the 8% rate pays a 3% percentage tax on gross sales under Sec. 116.\n\nPercentage tax = P400,000 x 3% = P12,000\n\nThe temporary 1% rate under CREATE applied only from July 1, 2020 to June 30, 2023 (P4,000). P48,000 applies 12% VAT; P32,000 applies the 8% income tax rate.",
+    "difficulty": "easy",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes",
+    "reference": "NIRC Sec. 116 as amended by RA 11534 and RA 11976",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-069",
+    "question": "A non-VAT professional validly elected the 8% income tax rate for 2026 and stays below P3,000,000 in gross sales. Which statement is correct?",
+    "options": [
+      "He pays both the 8% income tax and the 3% percentage tax",
+      "He pays the 3% percentage tax only on gross sales above P250,000",
+      "He is not liable to the 3% percentage tax for 2026, because the 8% tax is in lieu of it",
+      "He must register as a VAT taxpayer to keep the 8% rate"
+    ],
+    "answer": 2,
+    "explanation": "The 8% income tax on gross sales (and non-operating income) in excess of P250,000 is in lieu of both the graduated income tax AND the percentage tax under Sec. 116.\n\nThe 8% option is available only to non-VAT taxpayers.",
+    "difficulty": "easy",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes",
+    "reference": "NIRC Sec. 24(A)(2)(b) as amended by RA 10963; RR 8-2018",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-070",
+    "question": "In 2026 Arnold sold shares listed on the Philippine Stock Exchange through his broker for P2,000,000. He had bought them for P1,500,000. How much stock transaction tax is due?",
+    "options": [
+      "P2,000",
+      "P12,000",
+      "P75,000",
+      "P500"
+    ],
+    "answer": 0,
+    "explanation": "Under CMEPA (RA 12214, effective July 1, 2025), the sale of shares listed and traded through a local stock exchange is subject to a stock transaction tax of 0.1% of the gross selling price, regardless of gain or loss. The broker collects it.\n\nSTT = P2,000,000 x 0.1% = P2,000\n\nP12,000 uses the old 0.6% rate; P75,000 applies the 15% CGT on unlisted shares to the gain; P500 applies 0.1% to the gain.",
+    "difficulty": "medium",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes",
+    "reference": "NIRC Sec. 127(A) as amended by RA 12214 (CMEPA); RR 20-2025",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-071",
+    "question": "A bus company carries passengers by land. For the quarter, its gross sales from passenger fares were P1,500,000. How much percentage tax is due on these sales?",
+    "options": [
+      "P180,000",
+      "P30,000",
+      "P60,000",
+      "P45,000"
+    ],
+    "answer": 3,
+    "explanation": "Domestic carriers transporting passengers by land (other than owners of bancas and animal-drawn two-wheeled vehicles) pay a 3% common carrier's tax on gross sales, regardless of VAT registration status.\n\nPercentage tax = P1,500,000 x 3% = P45,000\n\nP180,000 wrongly applies 12% VAT. (Transport of GOODS or cargo by land is subject to VAT, not this tax.)",
+    "difficulty": "medium",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes",
+    "reference": "NIRC Sec. 117 as amended by RA 11976",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-072",
+    "question": "Under the EOPT Act and RR 7-2024, which document must a VAT-registered seller of SERVICES issue as its primary evidence of the sale?",
+    "options": [
+      "A VAT official receipt",
+      "A VAT invoice",
+      "An acknowledgment receipt",
+      "A delivery receipt"
+    ],
+    "answer": 1,
+    "explanation": "The EOPT Act replaced official receipts with invoices as the primary document for both sales of goods and sales of services. VAT-registered sellers issue a VAT invoice for every sale regardless of amount.\n\nOfficial receipts, acknowledgment receipts and delivery receipts are now only supplementary documents and cannot support an input VAT claim.",
+    "difficulty": "medium",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes",
+    "reference": "NIRC Secs. 113 and 237 as amended by RA 11976 (EOPT); RR 7-2024",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-073",
+    "question": "Joy, a VAT-registered sole proprietor, paid February 2026 rent of P50,000 (exclusive of VAT, which is shown separately on the invoice) to a corporate lessor for her store. She files manually (non-eFPS). How much expanded withholding tax must she withhold, and how is it remitted?",
+    "options": [
+      "P2,500 under ATC WI100, remitted through BIR Form 1601-EQ on or before April 30, 2026",
+      "P2,500 under ATC WC100, remitted through BIR Form 0619-E on or before March 10, 2026",
+      "P5,000 under ATC WC100, remitted through BIR Form 0619-E on or before March 10, 2026",
+      "P2,800 under ATC WC100, remitted through BIR Form 0619-E on or before March 10, 2026"
+    ],
+    "answer": 1,
+    "explanation": "Rent of real property used in business is subject to 5% EWT. An individual engaged in business is a withholding agent for payments made in the course of that business. When VAT is shown separately on the invoice, the EWT base excludes the VAT.\n\nEWT = P50,000 x 5% = P2,500\nATC: WC100 (rentals paid to a corporation); WI100 is for individual lessors.\n\nFor the first two months of a quarter, EWT is remitted monthly on Form 0619-E by the 10th day of the following month (manual filers), so February's tax is due March 10, 2026. Joy then gives the lessor a Form 2307 for the quarter.\n\nP2,800 wrongly applies 5% to the VAT-inclusive P56,000.",
+    "difficulty": "hard",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)",
+    "reference": "RR 2-98 Sec. 2.57.2(C) as amended by RR 11-2018; RR 2-98 Sec. 2.58(A)",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-074",
+    "question": "A corporation paid a P40,000 professional fee to an individual lawyer (non-VAT) who submitted a sworn declaration that her gross receipts for the year will not exceed P3,000,000. How much EWT must be withheld, and under which ATC?",
+    "options": [
+      "P4,000 under ATC WI011",
+      "P2,000 under ATC WC010",
+      "P6,000 under ATC WC011",
+      "P2,000 under ATC WI010"
+    ],
+    "answer": 3,
+    "explanation": "Professional fees paid to individuals are subject to EWT at:\n- 5% (ATC WI010) if gross income for the year does not exceed P3,000,000, supported by a sworn declaration; or\n- 10% (ATC WI011) if it exceeds P3,000,000 or the payee is VAT-registered.\n\nEWT = P40,000 x 5% = P2,000 under WI010\n\nThe WC codes are for corporate payees.",
+    "difficulty": "easy",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)",
+    "reference": "RR 2-98 Sec. 2.57.2(A)(2) as amended by RR 11-2018; RMO 38-2018",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-075",
+    "question": "A company paid a P200,000 consultancy fee (VAT-exclusive; the P24,000 VAT is shown separately) to a VAT-registered consulting firm organized as a corporation, whose gross income for the year exceeds P720,000. How much EWT must the company withhold?",
+    "options": [
+      "P30,000 under ATC WC011",
+      "P20,000 under ATC WC010",
+      "P33,600 under ATC WC011",
+      "P10,000 under ATC WI010"
+    ],
+    "answer": 0,
+    "explanation": "Professional and consultancy fees paid to juridical persons are subject to EWT at:\n- 10% (WC010) if the payee's gross income for the year does not exceed P720,000; or\n- 15% (WC011) if it exceeds P720,000.\n\nThe base excludes the VAT shown separately on the invoice.\nEWT = P200,000 x 15% = P30,000\n\nP33,600 wrongly applies 15% to the VAT-inclusive P224,000; P20,000 uses the 10% rate for smaller payees.",
+    "difficulty": "medium",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)",
+    "reference": "RR 2-98 Sec. 2.57.2(A)(2) as amended by RR 11-2018; RMO 38-2018",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-076",
+    "question": "A withholding agent's EWT for the second quarter of 2026 was: April P10,000; May P12,000; June P8,000. It remitted the April and May amounts on time through Form 0619-E. How much is payable with the quarterly Form 1601-EQ, and by when?",
+    "options": [
+      "P30,000, on or before July 31, 2026",
+      "P8,000, on or before July 10, 2026",
+      "P8,000, on or before July 31, 2026",
+      "P30,000, on or before July 25, 2026"
+    ],
+    "answer": 2,
+    "explanation": "Form 1601-EQ reports all EWT for the quarter, with the Quarterly Alphalist of Payees (QAP), and credits the monthly remittances made through Form 0619-E.\n\nTotal EWT for Q2 = P10,000 + P12,000 + P8,000 = P30,000\nLess: remittances via 0619-E (April and May) (P22,000)\nAmount payable = P8,000\n\nForm 1601-EQ is due on the last day of the month following the close of the quarter: July 31, 2026. No separate 0619-E is filed for June, the third month of the quarter.",
+    "difficulty": "medium",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)",
+    "reference": "RR 2-98 Sec. 2.58(A)(2) as amended; RR 11-2018",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-077",
+    "question": "A payor withheld EWT on payments to a supplier in July, August and September 2026. Unless the supplier asks for it earlier, by when must the payor give the supplier Form 2307 for these payments?",
+    "options": [
+      "October 10, 2026",
+      "October 31, 2026",
+      "January 31, 2027",
+      "October 20, 2026"
+    ],
+    "answer": 3,
+    "explanation": "The Certificate of Creditable Tax Withheld at Source (BIR Form 2307) must be furnished to the payee no later than the 20th day following the close of the taxable quarter, or upon the payee's request.\n\nThird quarter ends September 30, so the certificate is due by October 20, 2026.\n\nJanuary 31 is the deadline for Form 2316 to employees, not Form 2307.",
+    "difficulty": "easy",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)",
+    "reference": "RR 2-98 Sec. 2.58(A)(3) as amended",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-078",
+    "question": "A corporation that is not a top withholding agent paid a corporate building-maintenance contractor the following VAT-exclusive amounts: July P100,000; August P150,000; September P50,000. What should the Form 2307 for the third quarter show?",
+    "options": [
+      "Total income payments of P336,000 and tax withheld of P6,720 under ATC WC120",
+      "Total income payments of P300,000 and tax withheld of P30,000 under ATC WC011",
+      "Total income payments of P300,000 and tax withheld of P6,000 under ATC WC120",
+      "Total income payments of P300,000 and tax withheld of P3,000 under ATC WC120"
+    ],
+    "answer": 2,
+    "explanation": "Payments to contractors (including maintenance and janitorial services) are subject to 2% EWT. For a corporate payee, the ATC is WC120. The base excludes VAT shown separately on the invoice.\n\nTotal income payments = P100,000 + P150,000 + P50,000 = P300,000\nTax withheld = P300,000 x 2% = P6,000\n\nForm 2307 shows the payments by month within the quarter, with the totals. P6,720 uses VAT-inclusive amounts; P3,000 uses a 1% rate.",
+    "difficulty": "medium",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)",
+    "reference": "RR 2-98 Sec. 2.57.2(E) as amended by RR 11-2018; RMO 38-2018",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-079",
+    "question": "An employer files Form 1601-C manually (non-eFPS). By when must it file and pay the withholding tax on compensation for December 2026?",
+    "options": [
+      "January 10, 2027",
+      "January 15, 2027",
+      "January 25, 2027",
+      "January 31, 2027"
+    ],
+    "answer": 1,
+    "explanation": "Form 1601-C (Monthly Remittance Return of Income Taxes Withheld on Compensation) is generally due on the 10th day of the following month. For the December return, the deadline is January 15 of the following year.\n\nDecember 2026 return: January 15, 2027\n\nJanuary 31, 2027 is the deadline for giving employees Form 2316 and for filing the annual information return, Form 1604-C.",
+    "difficulty": "easy",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)",
+    "reference": "RR 2-98 Sec. 2.58(A)(2)(a) as amended; RR 11-2018",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-080",
+    "question": "Lara earns a monthly salary of P50,000 and received a 13th month pay of P50,000 in 2026. Her mandatory SSS, PhilHealth and Pag-IBIG contributions for the year totaled P36,000. Her employer withheld P55,000 from January to November. How much tax should the employer withhold from her December pay after year-end annualization?",
+    "options": [
+      "P300",
+      "P7,500",
+      "P10,300",
+      "P55,300"
+    ],
+    "answer": 0,
+    "explanation": "Annual gross salary = P50,000 x 12 = P600,000\n13th month pay of P50,000 is within the P90,000 exclusion.\nTaxable compensation = P600,000 - P36,000 = P564,000\n\nAnnual tax = P22,500 + 20% x (P564,000 - P400,000) = P55,300\nLess: tax withheld January to November (P55,000)\nDecember withholding = P300\n\nP7,500 forgets the mandatory contributions (tax of P62,500); P10,300 also taxes the 13th month pay; P55,300 is the annual tax, not the December withholding. These amounts go into Form 2316.",
+    "difficulty": "hard",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)",
+    "reference": "NIRC Sec. 79 as amended by RA 10963; RR 2-98 Sec. 2.79(B)(5) as amended by RR 11-2018",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-081",
+    "question": "Paolo's 2026 Form 2316 shows: basic salary P360,000; 13th month pay P30,000; rice subsidy P24,000 (P2,000 a month); and employee share of SSS, PhilHealth and Pag-IBIG contributions P24,000. What amount of tax due should Form 2316 show?",
+    "options": [
+      "P16,500",
+      "P12,900",
+      "P17,400",
+      "P50,400"
+    ],
+    "answer": 1,
+    "explanation": "Non-taxable items:\n13th month pay P30,000 (within the P90,000 limit)\nRice subsidy P24,000 (within the P2,500 a month de minimis ceiling)\nMandatory contributions P24,000\n\nTaxable compensation = P360,000 - P24,000 = P336,000\nTax due = 15% x (P336,000 - P250,000) = P12,900\n\nP16,500 forgets to deduct the contributions; P50,400 applies 15% to the whole P336,000.",
+    "difficulty": "medium",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)",
+    "reference": "NIRC Sec. 32(B)(7) and Sec. 24(A)(2)(a) as amended by RA 10963; RR 29-2025",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-082",
+    "question": "Bea is a freelance graphic designer with no employer. She validly elected the 8% rate for 2026. Which annual income tax return does she file?",
+    "options": [
+      "BIR Form 1701",
+      "BIR Form 1700",
+      "BIR Form 1701A",
+      "BIR Form 1702-RT"
+    ],
+    "answer": 2,
+    "explanation": "Form 1701A is the annual return for individuals earning purely from business or profession who use either the 8% rate or the graduated rates with OSD.\n\nForm 1701 is for mixed income earners and for self-employed individuals using itemized deductions; Form 1700 is for purely compensation earners not qualified for substituted filing; Form 1702-RT is for corporations. The annual return is due April 15, 2027.",
+    "difficulty": "easy",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)",
+    "reference": "NIRC Sec. 51; RR 8-2018; BIR Form 1701A guidelines",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-083",
+    "question": "Carlo is a full-time employee who also earns income from a small business taxed at 8%. Which annual income tax return should he file for 2026?",
+    "options": [
+      "BIR Form 1701A",
+      "BIR Form 1700",
+      "Form 2316 under substituted filing",
+      "BIR Form 1701"
+    ],
+    "answer": 3,
+    "explanation": "A mixed income earner (compensation plus business or professional income) files Form 1701, whether the business income is taxed at 8% or at the graduated rates.\n\nHe is not eligible for substituted filing because he has non-compensation income. Form 1701A is only for those earning purely from business or profession.",
+    "difficulty": "easy",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)",
+    "reference": "NIRC Sec. 51-A; RR 8-2018; BIR Form 1701 guidelines",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-084",
+    "question": "Ellen, a purely self-employed bookkeeper, elected the 8% rate for 2026. Her gross receipts were P600,000 in Q1 and P700,000 in Q2. Clients withheld a total of P10,000 per Forms 2307 for Q1 and Q2 combined, and she paid in full with her Q1 return without claiming any credits. How much is payable with her Q2 Form 1701Q?",
+    "options": [
+      "P46,000",
+      "P56,000",
+      "P26,000",
+      "P74,000"
+    ],
+    "answer": 0,
+    "explanation": "Quarterly income tax under the 8% option is computed cumulatively, and the P250,000 deduction is used only once.\n\nCumulative gross receipts = P600,000 + P700,000 = P1,300,000\nLess: P250,000\nTax base = P1,050,000\nCumulative tax = P1,050,000 x 8% = P84,000\n\nLess: Q1 payment = (P600,000 - P250,000) x 8% = (P28,000)\nLess: creditable taxes withheld for Q1 and Q2 (P10,000)\nPayable for Q2 = P46,000\n\nP56,000 ignores the 2307 credits; P26,000 deducts P250,000 again in Q2; P74,000 forgets the Q1 payment.",
+    "difficulty": "hard",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)",
+    "reference": "NIRC Secs. 24(A)(2)(b) and 74 as amended by RA 10963; RR 8-2018",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-085",
+    "question": "A self-employed individual files on a calendar-year basis. By when must the first-quarter 2026 Form 1701Q be filed?",
+    "options": [
+      "April 15, 2026",
+      "April 25, 2026",
+      "May 30, 2026",
+      "May 15, 2026"
+    ],
+    "answer": 3,
+    "explanation": "Individuals file Form 1701Q for the first three quarters only:\n- Q1: May 15\n- Q2: August 15\n- Q3: November 15\n(The 4th quarter is covered by the annual return due April 15.)\n\nIf a deadline falls on a weekend or holiday, it moves to the next working day. May 15, 2026 is a Friday.\n\nApril 15 is the annual return deadline, and the 25th day after the quarter is the deadline for Forms 2550Q and 2551Q, not 1701Q.",
+    "difficulty": "easy",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)",
+    "reference": "NIRC Sec. 74(A); RR 8-2018; BIR Form 1701Q guidelines",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-086",
+    "question": "A VAT-registered retailer had output VAT of P150,000 and creditable input VAT of P90,000 for the fourth quarter of 2026 (October to December). How much VAT is payable on Form 2550Q, and by when?",
+    "options": [
+      "P60,000, on or before January 25, 2027",
+      "P60,000, on or before January 20, 2027",
+      "P150,000, on or before January 25, 2027",
+      "P60,000, on or before January 31, 2027"
+    ],
+    "answer": 0,
+    "explanation": "VAT payable = output VAT - input VAT\nP150,000 - P90,000 = P60,000\n\nSince 2023, VAT is filed only quarterly on Form 2550Q (the monthly Form 2550M is no longer required). Form 2550Q is due within 25 days after the close of the taxable quarter. For the quarter ending December 31, 2026, the deadline is January 25, 2027 (a Monday).",
+    "difficulty": "medium",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)",
+    "reference": "NIRC Sec. 114(A) as amended by RA 10963 and RA 11976; RR 3-2024",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-087",
+    "question": "A non-VAT sole proprietor who did not elect the 8% rate had gross sales of P500,000 for the fourth quarter of 2026. How much is payable on Form 2551Q, and by when?",
+    "options": [
+      "P5,000, on or before January 25, 2027",
+      "P15,000, on or before January 25, 2027",
+      "P15,000, on or before January 20, 2027",
+      "P40,000, on or before April 15, 2027"
+    ],
+    "answer": 1,
+    "explanation": "Percentage tax under Sec. 116 = P500,000 x 3% = P15,000\n\nForm 2551Q is due within 25 days after the end of each taxable quarter. For the quarter ending December 31, 2026, the deadline is January 25, 2027.\n\nP5,000 uses the temporary 1% CREATE rate that expired June 30, 2023; P40,000 applies 8%, which he did not elect.",
+    "difficulty": "medium",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)",
+    "reference": "NIRC Secs. 116 and 128(A) as amended by RA 11534 and RA 11976",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-088",
+    "question": "A micro taxpayer (under EOPT) paid its P20,000 basic tax deficiency exactly three months after the deadline. There was no fraud. Ignoring any compromise penalty, how much must it pay in total?",
+    "options": [
+      "P25,600",
+      "P22,600",
+      "P22,300",
+      "P25,300"
+    ],
+    "answer": 2,
+    "explanation": "Under the EOPT Act, micro and small taxpayers enjoy reduced civil penalties:\n- surcharge of 10% (instead of 25%), and\n- interest at 6% a year, which is 50% of the regular 12% rate.\n\nBasic tax P20,000\nSurcharge: P20,000 x 10% = P2,000\nInterest: P20,000 x 6% x 3/12 = P300\nTotal = P22,300\n\nP25,600 uses the regular 25% surcharge and 12% interest; P22,600 uses 10% surcharge but 12% interest; P25,300 uses 25% surcharge with 6% interest.",
+    "difficulty": "hard",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)",
+    "reference": "NIRC Secs. 248 and 249 as amended by RA 11976 (EOPT); RR 6-2024",
+    "category": "problem"
+  },
+  {
+    "id": "ctt-089",
+    "question": "Under the EOPT Act's 'file and pay anywhere' rule, where may a taxpayer registered in RDO 81 (Cebu City North) file and pay its tax returns?",
+    "options": [
+      "Only with authorized agent banks within the jurisdiction of RDO 81",
+      "Only through eFPS, since manual filing was abolished",
+      "Electronically, or manually with any authorized agent bank, revenue district office or authorized tax software provider, regardless of the RDO where it is registered",
+      "Only at RDO 81, unless the taxpayer gets prior BIR approval to file elsewhere"
+    ],
+    "answer": 2,
+    "explanation": "The EOPT Act amended the NIRC so that returns may be filed and taxes paid electronically or manually, at the taxpayer's choice, with any authorized agent bank, revenue district office (through revenue collection officers) or authorized tax software provider, regardless of the taxpayer's registration.\n\nThis removed the old rule requiring filing and payment within the taxpayer's own RDO.",
+    "difficulty": "medium",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)",
+    "reference": "NIRC Secs. 51, 56 and 77 as amended by RA 11976 (EOPT); RR 4-2024",
+    "category": "theory"
+  },
+  {
+    "id": "ctt-090",
+    "question": "A corporation designated as a top withholding agent bought office supplies of P500,000 and computer repair services of P200,000 (both VAT-exclusive, VAT shown separately) from regular local suppliers in the same month. How much EWT must it withhold in total?",
+    "options": [
+      "P7,000",
+      "P14,000",
+      "P10,080",
+      "P9,000"
+    ],
+    "answer": 3,
+    "explanation": "Top withholding agents withhold EWT on purchases from regular suppliers:\n- 1% on purchases of goods, and\n- 2% on purchases of services.\n\nGoods: P500,000 x 1% = P5,000\nServices: P200,000 x 2% = P4,000\nTotal EWT = P9,000\n\nThe base excludes the VAT. P7,000 applies 1% to both; P14,000 applies 2% to both; P10,080 uses VAT-inclusive amounts. The EWT is remitted through Form 0619-E or 1601-EQ, and Forms 2307 are issued to the suppliers.",
+    "difficulty": "hard",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)",
+    "reference": "RR 2-98 Sec. 2.57.2(I) as amended by RR 31-2019 and RR 24-2025",
+    "category": "problem"
+  }
+]

@@ -1,1 +1,317 @@
-[]
+[
+  {
+    "id": "lt-cat-001",
+    "subjectCode": "CAT",
+    "statement": "Deposits in transit are added to the balance per bank statement in a bank reconciliation.",
+    "isTrue": true,
+    "correction": "Right: the bank has not yet recorded them, so they are added to the bank balance.",
+    "reference": "Bank reconciliation",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "lt-cat-002",
+    "subjectCode": "CAT",
+    "statement": "Outstanding checks are deducted from the balance per books in a bank reconciliation.",
+    "isTrue": false,
+    "correction": "Outstanding checks are deducted from the balance per bank; the books already recorded them.",
+    "reference": "Bank reconciliation",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "lt-cat-003",
+    "subjectCode": "CAT",
+    "statement": "An uncorrected understatement of ending inventory reverses itself by the end of the following year.",
+    "isTrue": true,
+    "correction": "It is a counterbalancing error: it understates this year's income and overstates next year's equally.",
+    "reference": "Correction of errors",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "lt-cat-004",
+    "subjectCode": "CAT",
+    "statement": "Under the accrual basis, cash received in advance for services is recorded as revenue when received.",
+    "isTrue": false,
+    "correction": "It is unearned revenue (a liability) until the service is performed.",
+    "reference": "Accrual basis; adjusting entries",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "lt-cat-005",
+    "subjectCode": "CAT",
+    "statement": "When no accounts were written off, accrual credit sales equal collections from customers plus ending receivables minus beginning receivables.",
+    "isTrue": true,
+    "correction": "Correct; if accounts were written off during the period, add them as well.",
+    "reference": "Cash-to-accrual conversion",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "lt-cat-006",
+    "subjectCode": "CAT",
+    "statement": "The current ratio is computed as quick assets divided by current liabilities.",
+    "isTrue": false,
+    "correction": "That is the quick (acid-test) ratio; the current ratio uses total current assets.",
+    "reference": "Financial statement analysis",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "lt-cat-007",
+    "subjectCode": "CAT",
+    "statement": "Asset and liability accounts are closed to Income Summary at the end of the period.",
+    "isTrue": false,
+    "correction": "Only nominal accounts (revenues, expenses) are closed; real accounts carry forward.",
+    "reference": "Closing entries",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "lt-cat-008",
+    "subjectCode": "CAT",
+    "statement": "Direct labor is part of both prime cost and conversion cost.",
+    "isTrue": true,
+    "correction": "Prime = DM + DL; conversion = DL + overhead.",
+    "reference": "Cost concepts",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "lt-cat-009",
+    "subjectCode": "CAT",
+    "statement": "Under FIFO process costing, equivalent units include the work done on beginning WIP in the prior period.",
+    "isTrue": false,
+    "correction": "That describes weighted average; FIFO counts only the work needed this period to finish beginning WIP.",
+    "reference": "Process costing",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "lt-cat-010",
+    "subjectCode": "CAT",
+    "statement": "Normal spoilage caused by a specific job's exacting specifications is charged to factory overhead.",
+    "isTrue": false,
+    "correction": "It is charged to that job; only normal spoilage common to all jobs goes to overhead.",
+    "reference": "Job-order costing",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "lt-cat-011",
+    "subjectCode": "CAT",
+    "statement": "Overhead is overapplied when applied overhead exceeds actual overhead.",
+    "isTrue": true,
+    "correction": "Overapplied overhead is usually closed to cost of goods sold or prorated if material.",
+    "reference": "Factory overhead",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "lt-cat-012",
+    "subjectCode": "CAT",
+    "statement": "PAS 2 and PFRS for SMEs allow LIFO as an inventory cost formula.",
+    "isTrue": false,
+    "correction": "LIFO is prohibited; use FIFO, weighted average or specific identification.",
+    "reference": "PAS 2; PFRS for SMEs Sec. 13",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "lt-cat-013",
+    "subjectCode": "CAT",
+    "statement": "Under the step method, a service department receives no further allocations once its costs are allocated.",
+    "isTrue": true,
+    "correction": "That is the defining feature of the step (sequential) method.",
+    "reference": "Service department allocation",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "lt-cat-014",
+    "subjectCode": "CAT",
+    "statement": "EOQ rises when the annual carrying cost per unit rises.",
+    "isTrue": false,
+    "correction": "Carrying cost is in the denominator, so EOQ falls; EOQ rises with ordering cost or demand.",
+    "reference": "Inventory management",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "lt-cat-015",
+    "subjectCode": "CAT",
+    "statement": "A materials price variance is favorable when the actual price is below the standard price.",
+    "isTrue": true,
+    "correction": "Paying less than standard gives a favorable price variance.",
+    "reference": "Standard costing",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "lt-cat-016",
+    "subjectCode": "CAT",
+    "statement": "The labor efficiency variance is (actual rate - standard rate) x actual hours.",
+    "isTrue": false,
+    "correction": "That is the rate variance; efficiency = (AH - SH) x standard rate.",
+    "reference": "Standard costing",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "lt-cat-017",
+    "subjectCode": "CAT",
+    "statement": "When production exceeds sales, absorption costing income is higher than variable costing income.",
+    "isTrue": true,
+    "correction": "Part of fixed overhead is deferred in ending inventory under absorption costing.",
+    "reference": "Variable vs absorption costing",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "lt-cat-018",
+    "subjectCode": "CAT",
+    "statement": "Break-even point in units equals fixed costs divided by the contribution margin ratio.",
+    "isTrue": false,
+    "correction": "Dividing by the CM ratio gives break-even pesos; units use CM per unit.",
+    "reference": "Cost-volume-profit analysis",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "lt-cat-019",
+    "subjectCode": "CAT",
+    "statement": "Degree of operating leverage equals the reciprocal of the margin of safety ratio.",
+    "isTrue": true,
+    "correction": "DOL = CM / operating income = 1 / MOS ratio.",
+    "reference": "Cost-volume-profit analysis",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "lt-cat-020",
+    "subjectCode": "CAT",
+    "statement": "Sunk costs are relevant in a make-or-buy decision.",
+    "isTrue": false,
+    "correction": "Sunk costs are past and unavoidable, so they are irrelevant.",
+    "reference": "Relevant costing",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "lt-cat-021",
+    "subjectCode": "CAT",
+    "statement": "A static budget adjusts costs to the actual level of activity achieved.",
+    "isTrue": false,
+    "correction": "That is a flexible budget; a static budget is fixed at one planned level.",
+    "reference": "Budgeting",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "lt-cat-022",
+    "subjectCode": "CAT",
+    "statement": "The employee's shares of SSS, PhilHealth and Pag-IBIG contributions are excluded from taxable compensation.",
+    "isTrue": true,
+    "correction": "Mandatory contributions and union dues are deducted before computing withholding tax.",
+    "reference": "NIRC Sec. 32(B)(7)(f); RR 2-98",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "lt-cat-023",
+    "subjectCode": "CAT",
+    "statement": "13th-month pay and other benefits are tax-exempt up to P82,000 a year.",
+    "isTrue": false,
+    "correction": "P82,000 was the pre-TRAIN cap; TRAIN raised it to P90,000.",
+    "reference": "NIRC Sec. 32(B)(7)(e) as amended by RA 10963",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "lt-cat-024",
+    "subjectCode": "CAT",
+    "statement": "An employee may deduct a P50,000 basic personal exemption from compensation income.",
+    "isTrue": false,
+    "correction": "Personal and additional exemptions were repealed by TRAIN from 2018; the first P250,000 is taxed at 0% instead.",
+    "reference": "RA 10963 (TRAIN)",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "lt-cat-025",
+    "subjectCode": "CAT",
+    "statement": "From 2025, the SSS contribution is 15% of the monthly salary credit, with 10% paid by the employer and 5% by the employee.",
+    "isTrue": true,
+    "correction": "This is the final step of the RA 11199 rate schedule.",
+    "reference": "RA 11199; SSS 2025 contribution schedule",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "lt-cat-026",
+    "subjectCode": "CAT",
+    "statement": "The PhilHealth premium of an employed member is paid entirely by the employee.",
+    "isTrue": false,
+    "correction": "The 5% premium is shared equally by the employer and employee.",
+    "reference": "RA 11223; PhilHealth Circular 2020-0005",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "lt-cat-027",
+    "subjectCode": "CAT",
+    "statement": "A minimum wage earner's holiday pay, overtime pay, night differential and hazard pay are exempt from income tax.",
+    "isTrue": true,
+    "correction": "These are exempt along with the statutory minimum wage.",
+    "reference": "NIRC Sec. 24(A)(2) as amended by RA 10963",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "lt-cat-028",
+    "subjectCode": "CAT",
+    "statement": "13th-month pay must be paid not later than December 24 of each year.",
+    "isTrue": true,
+    "correction": "PD 851 and its rules set December 24 as the deadline; it may be paid in installments.",
+    "reference": "PD 851",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "lt-cat-029",
+    "subjectCode": "CAT",
+    "statement": "Under the EOPT Act, the official receipt is the primary document for sales of services.",
+    "isTrue": false,
+    "correction": "The invoice is now the primary document for both goods and services; ORs are only supplementary.",
+    "reference": "RA 11976; RR 7-2024",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "lt-cat-030",
+    "subjectCode": "CAT",
+    "statement": "Under the EOPT Act, VAT on services is based on gross sales rather than gross receipts.",
+    "isTrue": true,
+    "correction": "EOPT moved services to a gross sales (invoice) basis.",
+    "reference": "RA 11976; RR 3-2024",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "lt-cat-031",
+    "subjectCode": "CAT",
+    "statement": "A domestic corporation may elect a 15% gross income tax instead of the regular corporate income tax.",
+    "isTrue": false,
+    "correction": "The optional GIT was repealed by CREATE in 2021.",
+    "reference": "RA 11534 (CREATE)",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "lt-cat-032",
+    "subjectCode": "CAT",
+    "statement": "VAT-registered businesses must file a monthly VAT return on BIR Form 2550M.",
+    "isTrue": false,
+    "correction": "From 2023, VAT is filed quarterly on BIR Form 2550Q only.",
+    "reference": "NIRC Sec. 114 as amended by RA 10963",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "lt-cat-033",
+    "subjectCode": "CAT",
+    "statement": "The percentage tax under Sec. 116 is 3% of gross sales.",
+    "isTrue": true,
+    "correction": "The temporary 1% rate under CREATE ended June 30, 2023.",
+    "reference": "NIRC Sec. 116",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "lt-cat-034",
+    "subjectCode": "CAT",
+    "statement": "Micro and small taxpayers pay a 10% surcharge and 6% annual interest on late payments.",
+    "isTrue": true,
+    "correction": "EOPT halved interest and reduced the surcharge for them; fraud still carries 50%.",
+    "reference": "RA 11976; RR 6-2024",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "lt-cat-035",
+    "subjectCode": "CAT",
+    "statement": "Corporations still pay a 10% improperly accumulated earnings tax on excess retained earnings.",
+    "isTrue": false,
+    "correction": "IAET (Sec. 29) was repealed by CREATE in 2021.",
+    "reference": "RA 11534 (CREATE)",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  }
+]

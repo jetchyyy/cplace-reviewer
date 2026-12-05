@@ -1,1 +1,492 @@
-[]
+[
+  {
+    "id": "fc-cat-001",
+    "subjectCode": "CAT",
+    "question": "List the steps of the accounting cycle in order.",
+    "answer": "(1) Analyze transactions, (2) journalize, (3) post to the ledger, (4) prepare the unadjusted trial balance, (5) journalize and post adjusting entries, (6) prepare the adjusted trial balance (or worksheet), (7) prepare the financial statements, (8) journalize and post closing entries, (9) prepare the post-closing trial balance. Reversing entries are optional at the start of the next period.",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "fc-cat-002",
+    "subjectCode": "CAT",
+    "question": "What is the normal balance of each account type?",
+    "answer": "Debit: assets, expenses and owner's drawings. Credit: liabilities, owner's capital and revenues. Contra accounts (e.g., accumulated depreciation, allowance for doubtful accounts) carry the opposite balance of the account they reduce.",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "fc-cat-003",
+    "subjectCode": "CAT",
+    "question": "How does the accrual basis differ from the cash basis?",
+    "answer": "Accrual basis: revenue is recognized when earned and expenses when incurred (matched with the revenue they help produce), regardless of cash flow. Cash basis: revenue and expenses are recorded only when cash is received or paid. PFRS and PFRS for SMEs require the accrual basis (except for the cash flow statement).",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "fc-cat-004",
+    "subjectCode": "CAT",
+    "question": "What are the main types of adjusting entries?",
+    "answer": "Accrued revenue (earned, not yet collected), accrued expense (incurred, not yet paid), prepaid expense used up, unearned revenue now earned, plus estimates such as depreciation and doubtful accounts. Adjusting entries never involve cash and always touch one income statement and one balance sheet account.",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "fc-cat-005",
+    "subjectCode": "CAT",
+    "question": "What do closing entries do, and which accounts are closed?",
+    "answer": "They reset temporary (nominal) accounts to zero: revenues and expenses are closed to Income Summary, Income Summary is closed to Capital, and Drawings is closed directly to Capital. Real (permanent) accounts, i.e., assets, liabilities and capital, are not closed and carry forward.",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "fc-cat-006",
+    "subjectCode": "CAT",
+    "question": "In a bank reconciliation, which items adjust the bank balance and which adjust the book balance?",
+    "answer": "Bank side: add deposits in transit, deduct outstanding checks, correct bank errors. Book side: add bank collections (e.g., notes collected) and interest, deduct bank service charges and NSF checks, correct book errors. Only book-side items need journal entries.",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "fc-cat-007",
+    "subjectCode": "CAT",
+    "question": "Name the four common special journals and what each records.",
+    "answer": "Sales journal: sales of merchandise on account. Purchases journal: purchases of merchandise on account. Cash receipts journal: all cash inflows. Cash payments (disbursements) journal: all cash outflows. Transactions that fit none of these go to the general journal.",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "fc-cat-008",
+    "subjectCode": "CAT",
+    "question": "How does a voucher system control cash payments?",
+    "answer": "Every payment needs an approved voucher supported by the purchase order, receiving report and supplier invoice. Approved vouchers are entered in the voucher register (which replaces the purchases journal) and credited to Vouchers Payable; checks issued are recorded in the check register.",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "fc-cat-009",
+    "subjectCode": "CAT",
+    "question": "How is net income computed under single-entry (incomplete) records using the capital comparison approach?",
+    "answer": "Net income = Ending capital - Beginning capital + Owner's withdrawals - Additional investments. Each capital figure is total assets minus total liabilities, reconstructed from available records. A negative result is a net loss.",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "fc-cat-010",
+    "subjectCode": "CAT",
+    "question": "How do you convert cash collections to accrual-basis sales?",
+    "answer": "Sales = Collections from customers + Ending accounts receivable - Beginning accounts receivable + Accounts written off during the period (and add cash sales if collections exclude them). Use notes receivable the same way if sales were made on notes.",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "fc-cat-011",
+    "subjectCode": "CAT",
+    "question": "How do you convert cash paid for an expense to the accrual-basis expense?",
+    "answer": "Expense = Cash paid + Ending accrued (unpaid) expense - Beginning accrued expense + Beginning prepaid expense - Ending prepaid expense. Purchases follow the same logic: payments to suppliers + Ending accounts payable - Beginning accounts payable.",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "fc-cat-012",
+    "subjectCode": "CAT",
+    "question": "What is the difference between counterbalancing and non-counterbalancing errors?",
+    "answer": "Counterbalancing errors correct themselves after two periods if left alone (e.g., misstated ending inventory, unrecorded accrued or prepaid items), so the second year's ending balances are right. Non-counterbalancing errors persist until corrected (e.g., capitalizing an expense or omitting depreciation). Prior-period errors found later are corrected through retained earnings or capital.",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "fc-cat-013",
+    "subjectCode": "CAT",
+    "question": "Give the formulas for the current ratio, quick ratio and inventory turnover.",
+    "answer": "Current ratio = Current assets / Current liabilities. Quick (acid-test) ratio = (Cash + Short-term investments + Net receivables) / Current liabilities. Inventory turnover = Cost of goods sold / Average inventory; days in inventory = 365 / Inventory turnover.",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "fc-cat-014",
+    "subjectCode": "CAT",
+    "question": "Which framework does a small Philippine business use, and what changes in 2027?",
+    "answer": "Entities report under full PFRS, PFRS for SMEs or PFRS for Small Entities depending on size and public accountability, per SEC rules. PFRS for SMEs (2015 edition) applies in 2026, with simplifications such as expensing all borrowing and development costs and amortizing goodwill. The PFRS for SMEs 3rd Edition and PFRS 18 (replacing PAS 1 under full PFRS) take effect January 1, 2027.",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "fc-cat-015",
+    "subjectCode": "CAT",
+    "question": "Define prime cost and conversion cost.",
+    "answer": "Prime cost = Direct materials + Direct labor. Conversion cost = Direct labor + Factory overhead. Direct labor is the only element included in both.",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "fc-cat-016",
+    "subjectCode": "CAT",
+    "question": "How do product costs differ from period costs?",
+    "answer": "Product (inventoriable) costs are direct materials, direct labor and factory overhead; they attach to inventory and are expensed as cost of goods sold when the goods are sold. Period costs (selling and administrative expenses) are expensed in the period incurred.",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "fc-cat-017",
+    "subjectCode": "CAT",
+    "question": "State the cost of goods manufactured and cost of goods sold formulas.",
+    "answer": "COGM = Direct materials used + Direct labor + Factory overhead + Beginning WIP - Ending WIP. COGS = Beginning finished goods + COGM - Ending finished goods. Materials used = Beginning materials + Net purchases - Ending materials.",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "fc-cat-018",
+    "subjectCode": "CAT",
+    "question": "How does the high-low method separate a mixed cost?",
+    "answer": "Variable rate = (Cost at highest activity - Cost at lowest activity) / (Highest activity - Lowest activity). Fixed cost = Total cost at either point - (Variable rate x Activity at that point). The points are chosen by activity level, not by cost.",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "fc-cat-019",
+    "subjectCode": "CAT",
+    "question": "Give the EOQ formula and what it minimizes.",
+    "answer": "EOQ = square root of (2 x Annual demand x Ordering cost per order / Annual carrying cost per unit). At EOQ, annual ordering cost equals annual carrying cost and total inventory cost is minimized.",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "fc-cat-020",
+    "subjectCode": "CAT",
+    "question": "How is the reorder point computed?",
+    "answer": "Reorder point = (Average daily usage x Lead time in days) + Safety stock. Safety stock is often (Maximum daily usage - Average daily usage) x Lead time.",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "fc-cat-021",
+    "subjectCode": "CAT",
+    "question": "How is spoilage treated in job-order costing?",
+    "answer": "Normal spoilage due to a specific job's requirements is charged to that job. Normal spoilage common to all jobs is charged to factory overhead (built into the predetermined rate). Abnormal spoilage is a period loss. Recoverable value of spoiled units goes to Spoiled Goods Inventory.",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "fc-cat-022",
+    "subjectCode": "CAT",
+    "question": "How is scrap accounted for?",
+    "answer": "Scrap is residual material with small sales value. Its proceeds may be credited to the specific job (if traceable), to factory overhead (if common to all jobs), or reported as other income; it may be recorded when produced or when sold.",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "fc-cat-023",
+    "subjectCode": "CAT",
+    "question": "How are overtime premium and idle time treated in cost accounting?",
+    "answer": "Overtime premium and idle time are normally charged to factory overhead and spread over all jobs. If overtime is caused by a specific customer's rush order, the premium is charged to that job. Basic pay for hours worked on jobs is direct labor.",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "fc-cat-024",
+    "subjectCode": "CAT",
+    "question": "How is a predetermined overhead rate computed and applied?",
+    "answer": "POHR = Budgeted factory overhead / Budgeted activity base (e.g., direct labor hours, machine hours, direct labor cost). Applied overhead = POHR x Actual activity. Entry: Debit Work in Process, credit Factory Overhead Applied.",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "fc-cat-025",
+    "subjectCode": "CAT",
+    "question": "How is under- or over-applied overhead disposed of at year end?",
+    "answer": "Underapplied: actual overhead exceeds applied. Overapplied: applied exceeds actual. If immaterial, close it to cost of goods sold. If material, prorate it among WIP, finished goods and cost of goods sold.",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "fc-cat-026",
+    "subjectCode": "CAT",
+    "question": "Compare the direct, step and reciprocal methods of service department allocation.",
+    "answer": "Direct: service costs go only to producing departments, ignoring service-to-service work. Step (sequential): service departments are allocated in order, and a department's costs, once allocated, receive no further allocations. Reciprocal: fully recognizes mutual services using simultaneous equations.",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "fc-cat-027",
+    "subjectCode": "CAT",
+    "question": "How do weighted-average and FIFO equivalent units differ in process costing?",
+    "answer": "Weighted average: EUP = Units completed and transferred + (Ending WIP x % complete); beginning WIP costs are merged with current costs. FIFO: EUP = Beginning WIP x (1 - % previously done) + Units started and completed + (Ending WIP x % complete); only current-period work and costs are used.",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "fc-cat-028",
+    "subjectCode": "CAT",
+    "question": "How are joint costs allocated, and how are by-products handled?",
+    "answer": "Joint costs incurred up to the split-off point are allocated by physical units, relative sales value at split-off, net realizable value (final sales value less further processing costs) or the constant gross margin method. By-products have minor value; their NRV is either deducted from joint cost when produced or reported as other income when sold.",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "fc-cat-029",
+    "subjectCode": "CAT",
+    "question": "What are the components of a master budget?",
+    "answer": "Operating budgets: sales, production, direct materials (usage and purchases), direct labor, factory overhead, ending inventory, cost of goods sold, and selling and administrative expenses, leading to the budgeted income statement. Financial budgets: capital expenditures, cash budget and budgeted balance sheet. The sales budget comes first.",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "fc-cat-030",
+    "subjectCode": "CAT",
+    "question": "Give the production budget and materials purchases budget formulas.",
+    "answer": "Units to produce = Budgeted sales + Desired ending finished goods - Beginning finished goods. Materials to purchase = Materials needed for production + Desired ending materials - Beginning materials (then multiply by cost per unit).",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "fc-cat-031",
+    "subjectCode": "CAT",
+    "question": "How does a flexible budget differ from a static budget?",
+    "answer": "A static budget is prepared for one planned activity level. A flexible budget restates costs for the actual activity level (variable costs per unit x actual output + fixed costs), so performance compares actual results with what costs should have been at that output.",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "fc-cat-032",
+    "subjectCode": "CAT",
+    "question": "What is zero-based budgeting?",
+    "answer": "A method in which every activity is justified from zero each period, instead of adjusting last year's budget (incremental budgeting). It forces managers to rank activities and can eliminate wasteful spending, but takes more time and effort.",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "fc-cat-033",
+    "subjectCode": "CAT",
+    "question": "State the materials price and quantity variance formulas.",
+    "answer": "Price variance = (Actual price - Standard price) x Actual quantity (purchased or used). Quantity (usage) variance = (Actual quantity used - Standard quantity allowed for actual output) x Standard price. A positive result is unfavorable.",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "fc-cat-034",
+    "subjectCode": "CAT",
+    "question": "State the labor rate and efficiency variance formulas.",
+    "answer": "Rate variance = (Actual rate - Standard rate) x Actual hours. Efficiency variance = (Actual hours - Standard hours allowed for actual output) x Standard rate. Total labor variance = Actual labor cost - Standard labor cost allowed.",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "fc-cat-035",
+    "subjectCode": "CAT",
+    "question": "What are the two-way overhead variances?",
+    "answer": "Controllable (budget) variance = Actual overhead - Budgeted overhead at standard hours allowed. Volume variance = Budgeted overhead at standard hours allowed - Applied overhead (Standard hours x Standard overhead rate). The volume variance arises only from fixed overhead.",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "fc-cat-036",
+    "subjectCode": "CAT",
+    "question": "What are the three-way overhead variances?",
+    "answer": "Spending = Actual overhead - Budgeted overhead at actual hours. Efficiency = (Actual hours - Standard hours) x Variable overhead rate. Volume = Budgeted overhead at standard hours - Applied overhead. Spending + efficiency together equal the two-way controllable variance.",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "fc-cat-037",
+    "subjectCode": "CAT",
+    "question": "How are break-even units and break-even sales in pesos computed?",
+    "answer": "BEP units = Total fixed costs / Contribution margin per unit. BEP pesos = Total fixed costs / Contribution margin ratio. CM per unit = Selling price - Variable cost per unit; CM ratio = CM / Sales.",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "fc-cat-038",
+    "subjectCode": "CAT",
+    "question": "How do you find the sales needed to earn a target profit, before and after tax?",
+    "answer": "Units = (Fixed costs + Target pre-tax profit) / CM per unit. For an after-tax target, first convert it: Pre-tax profit = After-tax profit / (1 - tax rate). For peso sales, divide by the CM ratio instead.",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "fc-cat-039",
+    "subjectCode": "CAT",
+    "question": "Define margin of safety and degree of operating leverage, and how they relate.",
+    "answer": "Margin of safety = Actual (or budgeted) sales - Break-even sales; MOS ratio = MOS / Sales. Degree of operating leverage = Contribution margin / Operating income. DOL = 1 / MOS ratio, and % change in operating income = DOL x % change in sales.",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "fc-cat-040",
+    "subjectCode": "CAT",
+    "question": "How are sales-mix break-even problems solved?",
+    "answer": "Compute a weighted-average contribution margin per unit (or composite unit) using the sales mix, then BEP = Fixed costs / Weighted CM. For peso sales, use the weighted-average CM ratio. A shift toward low-margin products raises the break-even point.",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "fc-cat-041",
+    "subjectCode": "CAT",
+    "question": "How does variable costing income differ from absorption costing income?",
+    "answer": "Absorption costing treats fixed factory overhead as a product cost; variable costing expenses it in full. Difference in income = Change in inventory units x Fixed overhead per unit. Production > sales: absorption income is higher; production < sales: variable income is higher. Only absorption costing is allowed for external reporting.",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "fc-cat-042",
+    "subjectCode": "CAT",
+    "question": "Which costs are relevant in make-or-buy and special-order decisions?",
+    "answer": "Relevant costs are future costs that differ between alternatives: avoidable variable costs, avoidable fixed costs and opportunity costs (e.g., forgone rental of freed capacity). Sunk costs and unavoidable fixed costs are irrelevant. Accept a special order if its price exceeds incremental cost, given idle capacity.",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "fc-cat-043",
+    "subjectCode": "CAT",
+    "question": "What premium rates apply to overtime, rest-day and holiday work under the Labor Code?",
+    "answer": "Overtime on an ordinary day: at least +25% of the hourly rate. Work on a rest day or special non-working day: +30% of the daily rate (130%). Work on a regular holiday: 200% of the daily rate; unworked regular holiday: 100%. Overtime on a rest day or holiday: +30% of the hourly rate for that day.",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "fc-cat-044",
+    "subjectCode": "CAT",
+    "question": "What is night shift differential?",
+    "answer": "An additional pay of not less than 10% of the employee's regular hourly wage for each hour worked between 10:00 PM and 6:00 AM. It is computed on the rate applicable for that day (e.g., including holiday or overtime premiums).",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "fc-cat-045",
+    "subjectCode": "CAT",
+    "question": "How is 13th-month pay computed and when is it due?",
+    "answer": "13th-month pay = Total basic salary earned during the calendar year / 12. It is mandatory for rank-and-file employees who worked at least one month, and must be paid not later than December 24 (PD 851). Overtime, holiday pay and allowances are excluded from basic salary unless treated as part of it by practice or agreement.",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "fc-cat-046",
+    "subjectCode": "CAT",
+    "question": "How are 13th-month pay and other benefits taxed?",
+    "answer": "13th-month pay and other benefits (e.g., Christmas bonus, productivity incentives, de minimis excess) are exempt up to a combined P90,000 per year under TRAIN. Only the amount above P90,000 is taxable compensation.",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "fc-cat-047",
+    "subjectCode": "CAT",
+    "question": "Give examples of de minimis ceilings under RR 29-2025 (effective January 6, 2026).",
+    "answer": "Rice subsidy: P2,500 per month. Uniform and clothing allowance: P8,000 per year. Laundry allowance: P400 per month. Medical assistance: P12,000 per year. Monetized unused vacation leave (private): up to 12 days a year. Amounts above the ceilings count toward the P90,000 13th-month and other-benefits cap.",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "fc-cat-048",
+    "subjectCode": "CAT",
+    "question": "What is the TRAIN graduated income tax table for 2023 onwards?",
+    "answer": "Taxable income: up to P250,000: 0%. Over P250,000 to P400,000: 15% of excess over P250,000. Over P400,000 to P800,000: P22,500 + 20% of excess over P400,000. Over P800,000 to P2M: P102,500 + 25% of excess over P800,000. Over P2M to P8M: P402,500 + 30% of excess over P2M. Over P8M: P2,202,500 + 35% of excess over P8M.",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "fc-cat-049",
+    "subjectCode": "CAT",
+    "question": "What compensation income of a minimum wage earner is tax-exempt?",
+    "answer": "The statutory minimum wage plus holiday pay, overtime pay, night shift differential and hazard pay are exempt. Other compensation (e.g., 13th-month pay and benefits above P90,000, commissions or taxable allowances) remains taxable at graduated rates.",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "fc-cat-050",
+    "subjectCode": "CAT",
+    "question": "What deductions reduce taxable compensation before applying the withholding table?",
+    "answer": "The employee's mandatory shares of SSS, PhilHealth and Pag-IBIG contributions, and union dues. Non-taxable items such as de minimis benefits within ceilings and 13th-month pay and other benefits up to P90,000 are also excluded. Personal and additional exemptions no longer exist after TRAIN.",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "fc-cat-051",
+    "subjectCode": "CAT",
+    "question": "What are the SSS contribution rate and salary credit range from 2025?",
+    "answer": "15% of the monthly salary credit (MSC): 10% employer and 5% employee, the final step of the RA 11199 schedule. MSC ranges from P5,000 to P35,000. The employer deducts the employee share and remits both shares, plus the employer-only EC contribution.",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "fc-cat-052",
+    "subjectCode": "CAT",
+    "question": "How is the PhilHealth premium computed for employees?",
+    "answer": "5% of monthly basic salary, shared equally by employer and employee (2.5% each). Income floor P10,000 and ceiling P100,000, so the total monthly premium ranges from P500 to P5,000. Salaries below the floor or above the ceiling are computed at the floor or ceiling.",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "fc-cat-053",
+    "subjectCode": "CAT",
+    "question": "How are Pag-IBIG (HDMF) contributions computed for employees?",
+    "answer": "Employee 2% and employer 2% of monthly compensation, capped at a maximum fund salary of P10,000 (HDMF Circular 460, effective February 2024), so each pays at most P200 a month. Employees earning P1,500 or less contribute 1% while the employer still pays 2%.",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "fc-cat-054",
+    "subjectCode": "CAT",
+    "question": "What BIR forms does an employer use for compensation withholding?",
+    "answer": "BIR Form 1601-C: monthly remittance return of income taxes withheld on compensation. BIR Form 1604-C: annual information return, due January 31 of the following year. BIR Form 2316: certificate of compensation and tax withheld given to each employee by January 31; it supports substituted filing for qualified employees with one employer.",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "fc-cat-055",
+    "subjectCode": "CAT",
+    "question": "What are the journal entries to record and pay a payroll?",
+    "answer": "Record payroll: Dr Salaries Expense; Cr Withholding Tax Payable, SSS Payable, PhilHealth Payable, Pag-IBIG Payable (employee shares) and Salaries Payable (net pay). Employer share: Dr Payroll Tax (or Employee Benefits) Expense; Cr SSS, PhilHealth and Pag-IBIG Payable. Payment: Dr Salaries Payable; Cr Cash. Remittance: Dr the payables; Cr Cash.",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "fc-cat-056",
+    "subjectCode": "CAT",
+    "question": "What internal controls guard against payroll fraud?",
+    "answer": "Segregate hiring/HR, timekeeping, payroll preparation and pay distribution; require written authorization for new hires, rate changes and terminations; use biometric or supervised timekeeping; pay through bank payroll accounts; reconcile the payroll register with timecards and HR records; and investigate unclaimed pay to detect ghost employees.",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "fc-cat-057",
+    "subjectCode": "CAT",
+    "question": "What is the primary sales document under the EOPT Act, and when must one be issued?",
+    "answer": "The invoice is the primary document for both sales of goods and services (RA 11976; RR 7-2024); official receipts are now only supplementary. VAT-registered sellers must issue an invoice regardless of amount; non-VAT sellers must issue one for sales of P500 or more (or when the buyer asks).",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "fc-cat-058",
+    "subjectCode": "CAT",
+    "question": "How does EOPT classify taxpayers by size?",
+    "answer": "By annual gross sales (RR 8-2024): Micro below P3M; Small P3M to below P20M; Medium P20M to below P1B; Large P1B and above. Micro and small taxpayers get reduced surcharges, interest and compromise penalties and simplified returns.",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "fc-cat-059",
+    "subjectCode": "CAT",
+    "question": "What income tax options does a self-employed individual or professional have?",
+    "answer": "(1) Graduated rates (0-35%) on taxable income, using itemized deductions or the 40% OSD; or (2) the 8% tax on gross sales and other non-operating income over P250,000, in lieu of graduated income tax and the 3% percentage tax, if gross sales do not exceed P3M and the taxpayer is not VAT-registered. The 8% option is elected in the first quarterly return.",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "fc-cat-060",
+    "subjectCode": "CAT",
+    "question": "How does the optional standard deduction (OSD) work?",
+    "answer": "OSD is 40% in lieu of itemized deductions. Individuals compute it on gross sales; corporations on gross income (gross sales less cost of sales). An individual using OSD need not keep receipts for expenses but must still keep records of sales. The election is made in the first quarterly return and is irrevocable for the year.",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "fc-cat-061",
+    "subjectCode": "CAT",
+    "question": "What are the corporate income tax rates in 2026?",
+    "answer": "RCIT: 25% for domestic corporations, or 20% if net taxable income is P5M or less and total assets (excluding land) are P100M or less. MCIT: 2% of gross income starting the 4th taxable year after commencing operations; the corporation pays whichever is higher, and excess MCIT is creditable against RCIT for 3 years.",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "fc-cat-062",
+    "subjectCode": "CAT",
+    "question": "Which items in older tax syllabi are no longer current law?",
+    "answer": "Personal and additional exemptions were repealed by TRAIN (2018) and replaced by the P250,000 zero bracket. The 10% improperly accumulated earnings tax (IAET) and the optional corporate gross income tax were repealed by CREATE (2021). Official receipts are no longer primary documents under EOPT (2024). The monthly VAT return (2550M) is no longer required from 2023.",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "fc-cat-063",
+    "subjectCode": "CAT",
+    "question": "What are the filing deadlines for business income tax returns?",
+    "answer": "Individuals: BIR Form 1701Q by May 15, August 15 and November 15; annual 1701 (or 1701A) by April 15. Corporations: 1702Q within 60 days after the end of each of the first three quarters; annual 1702-RT on or before the 15th day of the 4th month after the close of the taxable year.",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "fc-cat-064",
+    "subjectCode": "CAT",
+    "question": "How does final withholding tax differ from creditable withholding tax?",
+    "answer": "Final withholding: the tax withheld is the full tax on that income; the payee no longer reports it (e.g., 20% on bank interest). Creditable (expanded) withholding: the tax withheld is an advance payment credited against the payee's income tax due (e.g., on professional fees, rentals, supplier payments), as shown in BIR Form 2307.",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "fc-cat-065",
+    "subjectCode": "CAT",
+    "question": "How did the EOPT Act affect expanded withholding and expense deductions?",
+    "answer": "EOPT repealed NIRC Sec. 34(K), so an otherwise deductible expense is no longer disallowed merely because the payor failed to withhold. The payor, as withholding agent, is still liable for the tax not withheld plus penalties. Under RR 6-2026, applicable creditable withholding tax is shown as a separate line on the invoice.",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "fc-cat-066",
+    "subjectCode": "CAT",
+    "question": "What are the VAT rate, registration threshold and filing frequency?",
+    "answer": "12% VAT on sales of goods, services and importations. Registration is mandatory if annual gross sales exceed P3,000,000. Returns are filed quarterly on BIR Form 2550Q within 25 days after the end of each taxable quarter. Under EOPT, VAT on services is based on gross sales, not gross receipts.",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "fc-cat-067",
+    "subjectCode": "CAT",
+    "question": "How is VAT payable computed, and how do you extract VAT from a VAT-inclusive price?",
+    "answer": "VAT payable = Output VAT (12% of VAT-exclusive sales) - Allowable input VAT (VAT paid on purchases, supported by VAT invoices). Excess input VAT is carried over. VAT in an inclusive amount = Amount x 12/112; the VAT-exclusive amount = Amount / 1.12.",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "fc-cat-068",
+    "subjectCode": "CAT",
+    "question": "How do zero-rated sales differ from VAT-exempt sales?",
+    "answer": "Zero-rated sales (e.g., qualified export sales) are taxable at 0%: no output VAT, but the seller may claim input VAT as credit or refund. Exempt sales are outside VAT: no output VAT and the related input VAT cannot be claimed, so it becomes part of cost or expense.",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "fc-cat-069",
+    "subjectCode": "CAT",
+    "question": "What is the percentage tax under NIRC Sec. 116?",
+    "answer": "3% of gross quarterly sales of non-VAT persons whose annual gross sales do not exceed P3M and who did not elect the 8% income tax. It is filed quarterly on BIR Form 2551Q within 25 days after the end of the quarter. The temporary 1% rate under CREATE ended June 30, 2023.",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "fc-cat-070",
+    "subjectCode": "CAT",
+    "question": "What civil penalties apply to late filing or payment?",
+    "answer": "Surcharge: 25% for medium and large taxpayers, 10% for micro and small taxpayers; 50% for fraud or willful neglect for all. Interest: 12% a year (double the legal rate) for regular taxpayers, 6% for micro and small taxpayers under EOPT. Compromise penalties may also apply.",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  }
+]

@@ -1,1 +1,317 @@
-[]
+[
+  {
+    "id": "lt-ctt-001",
+    "subjectCode": "CTT",
+    "statement": "Non-operating income counts toward the P3,000,000 ceiling for the 8% income tax option.",
+    "isTrue": true,
+    "correction": "Gross sales or receipts plus other non-operating income must not exceed P3M.",
+    "reference": "RR 8-2018; NIRC Sec. 24(A)(2)(b)",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "lt-ctt-002",
+    "subjectCode": "CTT",
+    "statement": "A mixed-income earner who elects the 8% option may deduct P250,000 from business gross sales.",
+    "isTrue": false,
+    "correction": "The P250,000 deduction is for the purely self-employed only; the mixed-income earner's 8% applies to all business gross sales.",
+    "reference": "RR 8-2018",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "lt-ctt-003",
+    "subjectCode": "CTT",
+    "statement": "13th-month pay and other benefits are excluded from gross income up to P82,000.",
+    "isTrue": false,
+    "correction": "The cap is P90,000 since TRAIN (2018); P82,000 was the pre-TRAIN ceiling.",
+    "reference": "NIRC Sec. 32(B)(7)(e) as amended by RA 10963",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "lt-ctt-004",
+    "subjectCode": "CTT",
+    "statement": "Under RR 29-2025, the de minimis rice subsidy ceiling is P2,500 per month.",
+    "isTrue": true,
+    "correction": "Effective January 6, 2026; the excess goes to the P90,000 other-benefits cap.",
+    "reference": "RR 29-2025",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "lt-ctt-005",
+    "subjectCode": "CTT",
+    "statement": "Interest on an individual's peso bank deposit is subject to a 20% final tax.",
+    "isTrue": true,
+    "correction": "CMEPA also applies 20% to resident FCDU deposit interest.",
+    "reference": "NIRC Sec. 24(B)(1) as amended by RA 12214",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "lt-ctt-006",
+    "subjectCode": "CTT",
+    "statement": "A 5-year time deposit opened in 2026 by an individual earns tax-exempt interest.",
+    "isTrue": false,
+    "correction": "CMEPA removed the exemption for long-term deposits placed from July 1, 2025; the interest is subject to 20% final tax.",
+    "reference": "RA 12214",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "lt-ctt-007",
+    "subjectCode": "CTT",
+    "statement": "Overtime and holiday pay of a minimum wage earner are subject to income tax.",
+    "isTrue": false,
+    "correction": "They are exempt, together with the statutory minimum wage, night-shift differential and hazard pay.",
+    "reference": "NIRC Sec. 24(A)(2) as amended by RA 10963",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "lt-ctt-008",
+    "subjectCode": "CTT",
+    "statement": "A domestic corporation with P4M taxable income and P120M total assets (excluding land) pays 20% RCIT.",
+    "isTrue": false,
+    "correction": "Both tests must be met; assets above P100M mean the 25% rate applies.",
+    "reference": "NIRC Sec. 27(A) as amended by RA 11534",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "lt-ctt-009",
+    "subjectCode": "CTT",
+    "statement": "The MCIT rate in 2026 is 1% of gross income.",
+    "isTrue": false,
+    "correction": "The 1% rate applied only from July 1, 2020 to June 30, 2023; MCIT is back to 2%.",
+    "reference": "NIRC Sec. 27(E) as amended by RA 11534",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "lt-ctt-010",
+    "subjectCode": "CTT",
+    "statement": "Excess MCIT over RCIT can be credited against RCIT in the next 3 taxable years.",
+    "isTrue": true,
+    "correction": "Unused excess MCIT expires after the 3-year carry-forward.",
+    "reference": "NIRC Sec. 27(E)(2)",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "lt-ctt-011",
+    "subjectCode": "CTT",
+    "statement": "A general professional partnership itself is not subject to income tax.",
+    "isTrue": true,
+    "correction": "Its partners pay tax on their distributive shares, whether distributed or not.",
+    "reference": "NIRC Sec. 26",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "lt-ctt-012",
+    "subjectCode": "CTT",
+    "statement": "Dividends a domestic corporation receives from another domestic corporation bear a 10% final tax.",
+    "isTrue": false,
+    "correction": "Intercorporate dividends between domestic corporations are exempt.",
+    "reference": "NIRC Sec. 27(D)(4)",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "lt-ctt-013",
+    "subjectCode": "CTT",
+    "statement": "After EOPT, an expense is not disallowed solely because tax on it was not withheld.",
+    "isTrue": true,
+    "correction": "EOPT repealed Sec. 34(K); the withholding agent is still liable for the unwithheld tax.",
+    "reference": "RA 11976",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "lt-ctt-014",
+    "subjectCode": "CTT",
+    "statement": "A corporation using the OSD may still deduct NOLCO from its gross income.",
+    "isTrue": false,
+    "correction": "NOLCO cannot be claimed by a taxpayer using the OSD.",
+    "reference": "NIRC Sec. 34(D)(3), 34(L); RR 16-2008",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "lt-ctt-015",
+    "subjectCode": "CTT",
+    "statement": "The estate tax is 6% of the net estate.",
+    "isTrue": true,
+    "correction": "TRAIN replaced the old 5%-20% graduated estate tax with a flat 6%.",
+    "reference": "NIRC Sec. 84 as amended by RA 10963",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "lt-ctt-016",
+    "subjectCode": "CTT",
+    "statement": "Funeral expenses of up to P200,000 may be deducted from the gross estate.",
+    "isTrue": false,
+    "correction": "TRAIN removed funeral, judicial and medical expense deductions; the P5M standard deduction covers them.",
+    "reference": "NIRC Sec. 86 as amended by RA 10963",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "lt-ctt-017",
+    "subjectCode": "CTT",
+    "statement": "The family home deduction is capped at P10,000,000.",
+    "isTrue": true,
+    "correction": "It covers the decedent's interest in the family home, up to P10M.",
+    "reference": "NIRC Sec. 86(A)(5)",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "lt-ctt-018",
+    "subjectCode": "CTT",
+    "statement": "The donor's tax return must be filed within 30 days after the date of the gift.",
+    "isTrue": true,
+    "correction": "Filed on BIR Form 1800.",
+    "reference": "NIRC Sec. 103(B)",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "lt-ctt-019",
+    "subjectCode": "CTT",
+    "statement": "The first P250,000 of each separate donation is exempt from donor's tax.",
+    "isTrue": false,
+    "correction": "The P250,000 exemption applies to total net gifts per calendar year, not per gift.",
+    "reference": "NIRC Sec. 99(A) as amended by RA 10963",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "lt-ctt-020",
+    "subjectCode": "CTT",
+    "statement": "A city may impose basic real property tax of up to 2% of assessed value.",
+    "isTrue": true,
+    "correction": "Provinces may impose up to 1%; the 1% SEF levy is on top.",
+    "reference": "LGC Sec. 233, 235",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "lt-ctt-021",
+    "subjectCode": "CTT",
+    "statement": "Heirs may still file under the estate tax amnesty in 2026.",
+    "isTrue": false,
+    "correction": "The estate tax amnesty (RA 11956) ended June 14, 2025.",
+    "reference": "RA 11956",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "lt-ctt-022",
+    "subjectCode": "CTT",
+    "statement": "VAT-registered persons must still file the monthly BIR Form 2550M in 2026.",
+    "isTrue": false,
+    "correction": "Since January 1, 2023, VAT is filed only quarterly on 2550Q.",
+    "reference": "NIRC Sec. 114(A) as amended by RA 10963",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "lt-ctt-023",
+    "subjectCode": "CTT",
+    "statement": "The sale of a house and lot priced at P3,600,000 or less is VAT-exempt.",
+    "isTrue": true,
+    "correction": "The threshold was adjusted for inflation by RR 1-2024 effective January 1, 2024.",
+    "reference": "NIRC Sec. 109(1)(P); RR 1-2024",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "lt-ctt-024",
+    "subjectCode": "CTT",
+    "statement": "The Sec. 116 percentage tax on non-VAT persons is 1% of gross sales.",
+    "isTrue": false,
+    "correction": "The 1% CREATE rate ended June 30, 2023; it is back to 3%.",
+    "reference": "NIRC Sec. 116 as amended by RA 11534",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "lt-ctt-025",
+    "subjectCode": "CTT",
+    "statement": "A seller with zero-rated sales may claim credit or refund of the related input VAT.",
+    "isTrue": true,
+    "correction": "This is what separates zero-rated sales from exempt sales.",
+    "reference": "NIRC Sec. 112(A)",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "lt-ctt-026",
+    "subjectCode": "CTT",
+    "statement": "A foreign streaming service sold to a Philippine consumer is subject to 12% VAT.",
+    "isTrue": true,
+    "correction": "Under RA 12023, collected from June 2, 2025; the NRDSP remits it for B2C sales.",
+    "reference": "RA 12023; RR 3-2025",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "lt-ctt-027",
+    "subjectCode": "CTT",
+    "statement": "The stock transaction tax on shares sold through the PSE is 0.6% of the gross selling price.",
+    "isTrue": false,
+    "correction": "CMEPA cut it to 0.1% from July 1, 2025.",
+    "reference": "NIRC Sec. 127 as amended by RA 12214",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "lt-ctt-028",
+    "subjectCode": "CTT",
+    "statement": "Input VAT on capital goods costing over P1M bought in 2026 must be spread over 60 months.",
+    "isTrue": false,
+    "correction": "Amortization ended for purchases from January 1, 2022; input VAT is claimed in full.",
+    "reference": "NIRC Sec. 110(A) as amended by RA 10963",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "lt-ctt-029",
+    "subjectCode": "CTT",
+    "statement": "BIR Form 0619-E is filed for the third month of each quarter.",
+    "isTrue": false,
+    "correction": "0619-E covers only the first two months; the third month is reported in the quarterly 1601-EQ.",
+    "reference": "RR 2-98 as amended; RR 11-2018",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "lt-ctt-030",
+    "subjectCode": "CTT",
+    "statement": "BIR Form 1601-EQ is due on the last day of the month after the close of the quarter.",
+    "isTrue": true,
+    "correction": "It is filed with the Quarterly Alphalist of Payees (QAP).",
+    "reference": "RR 2-98 Sec. 2.58 as amended",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "lt-ctt-031",
+    "subjectCode": "CTT",
+    "statement": "Employers must give employees BIR Form 2316 on or before January 31 of the following year.",
+    "isTrue": true,
+    "correction": "If employment ends earlier, it is given on the day of the last wage payment.",
+    "reference": "RR 2-98 Sec. 2.83 as amended",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "lt-ctt-032",
+    "subjectCode": "CTT",
+    "statement": "Professional fees paid to an individual earning P3M or less who submits a sworn declaration bear 5% expanded withholding.",
+    "isTrue": true,
+    "correction": "Above P3M, or if VAT-registered, the rate is 10%.",
+    "reference": "RR 11-2018",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "lt-ctt-033",
+    "subjectCode": "CTT",
+    "statement": "BIR Form 1601-C for December compensation is due January 10.",
+    "isTrue": false,
+    "correction": "December's 1601-C is due January 15; other months are due the 10th.",
+    "reference": "RR 2-98 Sec. 2.58(A) as amended",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "lt-ctt-034",
+    "subjectCode": "CTT",
+    "statement": "A micro taxpayer who files late pays a 25% surcharge.",
+    "isTrue": false,
+    "correction": "Under EOPT, micro and small taxpayers pay a 10% surcharge and 6% interest.",
+    "reference": "NIRC Sec. 248, 249 as amended by RA 11976; RR 6-2024",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "lt-ctt-035",
+    "subjectCode": "CTT",
+    "statement": "Under EOPT, returns may be filed and taxes paid at any AAB or RDO, regardless of the taxpayer's RDO.",
+    "isTrue": true,
+    "correction": "This is the 'file and pay anywhere' rule; electronic filing also remains available.",
+    "reference": "RA 11976; RR 4-2024",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  }
+]

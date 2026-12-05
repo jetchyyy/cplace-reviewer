@@ -1,1 +1,1442 @@
-[]
+[
+  {
+    "id": "cb-001",
+    "category": "problem",
+    "question": "On June 1, 2026, Ana Reyes started Reyes Printing Services by investing P500,000 cash and equipment with a fair value of P150,000. What is the journal entry?",
+    "options": [
+      "Dr Ana Reyes, Capital 650,000; Cr Cash 500,000; Cr Equipment 150,000",
+      "Dr Cash 500,000; Dr Equipment 150,000; Cr Ana Reyes, Capital 650,000",
+      "Dr Cash 500,000; Cr Ana Reyes, Capital 500,000",
+      "Dr Cash 650,000; Cr Ana Reyes, Capital 650,000"
+    ],
+    "answer": 1,
+    "explanation": "An owner's investment increases assets and increases owner's equity.\n\nDr Cash 500,000\nDr Equipment 150,000\n    Cr Ana Reyes, Capital 650,000\n\nThe equipment is also an investment, so it is recorded at its fair value and credited to Capital. Recording only the cash leaves out P150,000 of assets and equity. Debiting Cash for P650,000 overstates cash, because the equipment is not cash. The reversed entry treats the investment as a withdrawal.",
+    "difficulty": "easy",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)",
+    "reference": "Accounting cycle – journalizing (owner's investment)"
+  },
+  {
+    "id": "cb-002",
+    "category": "problem",
+    "question": "Reyes Printing Services completed a printing job for a client and sent an invoice for P35,000, payable in 30 days. What is the journal entry?",
+    "options": [
+      "Dr Cash 35,000; Cr Service Revenue 35,000",
+      "Dr Accounts Receivable 35,000; Cr Unearned Service Revenue 35,000",
+      "Dr Accounts Receivable 35,000; Cr Service Revenue 35,000",
+      "Dr Service Revenue 35,000; Cr Accounts Receivable 35,000"
+    ],
+    "answer": 2,
+    "explanation": "Under the accrual basis, revenue is recognized when the service is performed, not when cash is collected. Because the client will pay later, the business records a receivable.\n\nDr Accounts Receivable 35,000\n    Cr Service Revenue 35,000\n\nDebiting Cash is wrong because no cash was received. Unearned Service Revenue is used when cash is received before the service is done, and here the job is already finished. The last option reverses the debit and credit.",
+    "difficulty": "easy",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)",
+    "reference": "Accounting cycle – journalizing (service revenue on account)"
+  },
+  {
+    "id": "cb-003",
+    "category": "problem",
+    "question": "On December 20, 2026, a bookkeeping firm received P20,000 from a client as advance payment for services to be performed in January 2027. The firm records advances using the liability method. What is the December 20 entry?",
+    "options": [
+      "Dr Cash 20,000; Cr Unearned Service Revenue 20,000",
+      "Dr Cash 20,000; Cr Service Revenue 20,000",
+      "Dr Accounts Receivable 20,000; Cr Unearned Service Revenue 20,000",
+      "Dr Unearned Service Revenue 20,000; Cr Cash 20,000"
+    ],
+    "answer": 0,
+    "explanation": "The firm received cash but still owes the client the service, so it has a liability.\n\nDr Cash 20,000\n    Cr Unearned Service Revenue 20,000\n\nCrediting Service Revenue is the income method, which the firm does not use, and it would recognize revenue before it is earned. Accounts Receivable is wrong because cash was collected. The last option reverses the entry.",
+    "difficulty": "easy",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)",
+    "reference": "Accounting cycle – journalizing (advance collection)"
+  },
+  {
+    "id": "cb-004",
+    "category": "problem",
+    "question": "At January 1, 2026, a sole proprietorship had total assets of P800,000 and total liabilities of P300,000. During 2026, the owner invested an additional P100,000, withdrew P60,000, and the business earned net income of P150,000. What is owner's equity at December 31, 2026?",
+    "options": [
+      "P750,000",
+      "P690,000",
+      "P540,000",
+      "P590,000"
+    ],
+    "answer": 1,
+    "explanation": "Beginning equity = Assets - Liabilities = P800,000 - P300,000 = P500,000\n\nEnding equity = P500,000 + P100,000 investment + P150,000 net income - P60,000 withdrawals = P690,000\n\nP750,000 ignores the withdrawals. P540,000 leaves out net income. P590,000 leaves out the additional investment.",
+    "difficulty": "medium",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)",
+    "reference": "Accounting equation"
+  },
+  {
+    "id": "cb-005",
+    "category": "problem",
+    "question": "A merchandiser using the periodic system and the gross method bought goods with an invoice price of P100,000, terms 2/10, n/30, FOB shipping point. It paid the trucking company P3,000 cash for freight. What is the combined entry for the purchase and the freight?",
+    "options": [
+      "Dr Purchases 103,000; Cr Accounts Payable 103,000",
+      "Dr Purchases 100,000; Dr Freight-In 3,000; Cr Accounts Payable 100,000; Cr Cash 3,000",
+      "Dr Purchases 100,000; Dr Freight-Out 3,000; Cr Accounts Payable 100,000; Cr Cash 3,000",
+      "Dr Merchandise Inventory 103,000; Cr Accounts Payable 100,000; Cr Cash 3,000"
+    ],
+    "answer": 1,
+    "explanation": "Under FOB shipping point, the buyer owns the goods once they are shipped and pays the freight. Freight on purchases is Freight-In, part of the cost of goods purchased. Under the periodic system, purchases go to the Purchases account, and the gross method records the full invoice price.\n\nDr Purchases 100,000\nDr Freight-In 3,000\n    Cr Accounts Payable 100,000\n    Cr Cash 3,000\n\nCrediting Accounts Payable for P103,000 is wrong because the freight was paid in cash to the carrier, not owed to the supplier. Freight-Out is the seller's delivery expense. Merchandise Inventory is debited under the perpetual system, not the periodic system.",
+    "difficulty": "medium",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)",
+    "reference": "Merchandising – purchases (periodic, gross method, FOB shipping point)"
+  },
+  {
+    "id": "cb-006",
+    "category": "problem",
+    "question": "A periodic-system merchandiser bought goods on account for P100,000, terms 2/10, n/30 (gross method). It returned P10,000 of the goods to the supplier, then paid the balance within the discount period. What is the entry to record the payment?",
+    "options": [
+      "Dr Accounts Payable 90,000; Cr Purchase Discounts 1,800; Cr Cash 88,200",
+      "Dr Accounts Payable 90,000; Cr Purchase Discounts 2,000; Cr Cash 88,000",
+      "Dr Accounts Payable 90,000; Cr Cash 90,000",
+      "Dr Accounts Payable 88,200; Cr Cash 88,200"
+    ],
+    "answer": 0,
+    "explanation": "The discount applies only to the amount still owed after the return.\n\nBalance owed = P100,000 - P10,000 = P90,000\nDiscount = P90,000 x 2% = P1,800\nCash paid = P90,000 - P1,800 = P88,200\n\nDr Accounts Payable 90,000\n    Cr Purchase Discounts 1,800\n    Cr Cash 88,200\n\nA P2,000 discount is computed on the original P100,000, including the returned goods. Paying P90,000 ignores the discount even though payment was within 10 days. Debiting Accounts Payable for only P88,200 leaves P1,800 still sitting in the payable.",
+    "difficulty": "medium",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)",
+    "reference": "Merchandising – purchase returns and discounts (periodic)"
+  },
+  {
+    "id": "cb-007",
+    "category": "problem",
+    "question": "A merchandiser using the perpetual inventory system sold goods costing P60,000 to a customer on account for P90,000. Which entry or entries record the sale?",
+    "options": [
+      "Dr Accounts Receivable 90,000; Cr Sales 90,000 only",
+      "Dr Accounts Receivable 90,000; Cr Merchandise Inventory 60,000; Cr Gain on Sale 30,000",
+      "Dr Accounts Receivable 90,000; Cr Sales 90,000 and Dr Merchandise Inventory 60,000; Cr Cost of Goods Sold 60,000",
+      "Dr Accounts Receivable 90,000; Cr Sales 90,000 and Dr Cost of Goods Sold 60,000; Cr Merchandise Inventory 60,000"
+    ],
+    "answer": 3,
+    "explanation": "A perpetual system updates inventory and cost of goods sold at every sale, so two entries are needed.\n\n1. Revenue at selling price:\nDr Accounts Receivable 90,000\n    Cr Sales 90,000\n\n2. Cost of the goods sold:\nDr Cost of Goods Sold 60,000\n    Cr Merchandise Inventory 60,000\n\nRecording only the sale is the periodic method, where cost of goods sold is computed at period-end. Crediting a gain treats inventory like a noncurrent asset, which is wrong for goods sold in the ordinary course of business. The last option reverses the cost entry, which would increase inventory after a sale.",
+    "difficulty": "medium",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)",
+    "reference": "Merchandising – sales (perpetual inventory system)"
+  },
+  {
+    "id": "cb-008",
+    "category": "theory",
+    "question": "Goods are sold FOB destination, and the goods are still in transit at the seller's year-end. Which statement is correct?",
+    "options": [
+      "The buyer owns the goods in transit and records the freight as Freight-In",
+      "The seller removes the goods from inventory when they leave its warehouse and the buyer pays the freight",
+      "Ownership passes when the buyer pays the invoice, regardless of the freight terms",
+      "The seller still owns the goods, includes them in its inventory, and records the freight it pays as Freight-Out (delivery expense)"
+    ],
+    "answer": 3,
+    "explanation": "Under FOB destination, title passes when the goods reach the buyer. Until then, the goods in transit belong to the seller and stay in the seller's inventory. The seller bears the freight and records it as Freight-Out or Delivery Expense, an operating (selling) expense.\n\nThe buyer owns goods in transit only under FOB shipping point. Removing goods from inventory at shipment also describes FOB shipping point. Ownership follows the shipping terms, not the payment date.",
+    "difficulty": "medium",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)",
+    "reference": "Merchandising – freight terms (FOB destination)"
+  },
+  {
+    "id": "cb-009",
+    "category": "theory",
+    "question": "Which of the following errors will NOT cause the trial balance totals to be unequal?",
+    "options": [
+      "Recording a P5,000 payment of electricity as a debit to Rent Expense instead of Utilities Expense",
+      "Posting only the debit side of a P5,000 entry",
+      "Posting a P5,400 debit to Cash as P4,500",
+      "Listing a P5,000 Accounts Payable balance in the debit column of the trial balance"
+    ],
+    "answer": 0,
+    "explanation": "A trial balance only checks that total debits equal total credits. Charging the wrong expense account still records an equal P5,000 debit and P5,000 credit, so the totals agree even though two accounts are wrong.\n\nPosting only one side leaves the totals P5,000 apart. Posting P5,400 as P4,500 is a transposition that makes debits P900 short. Listing a credit balance in the debit column moves P5,000 from one column to the other, so the totals differ by P10,000.",
+    "difficulty": "easy",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)",
+    "reference": "Trial balance – errors not detected"
+  },
+  {
+    "id": "cb-010",
+    "category": "problem",
+    "question": "Accounts Receivable had a January 1 balance of P40,000. During January, credit sales were P150,000, collections from customers were P120,000 and sales returns on account were P5,000. What is the January 31 balance of Accounts Receivable?",
+    "options": [
+      "P70,000",
+      "P75,000",
+      "P65,000",
+      "P25,000"
+    ],
+    "answer": 2,
+    "explanation": "Accounts Receivable is an asset, so it increases with debits and decreases with credits.\n\nBeginning balance P40,000\n+ Credit sales 150,000\n- Collections (120,000)\n- Sales returns (5,000)\n= Ending balance P65,000\n\nP70,000 ignores the sales returns. P75,000 adds the returns instead of deducting them. P25,000 leaves out the beginning balance.",
+    "difficulty": "easy",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)",
+    "reference": "Posting – T-account balance"
+  },
+  {
+    "id": "cb-011",
+    "category": "problem",
+    "question": "A trial balance shows total debits of P468,000 and total credits of P450,000. The only error found is that the P9,000 credit to Accounts Receivable for a customer's collection was posted as a debit to Accounts Receivable. After correction, what are the trial balance totals?",
+    "options": [
+      "P450,000",
+      "P459,000",
+      "P468,000",
+      "P441,000"
+    ],
+    "answer": 0,
+    "explanation": "The collection should have reduced Accounts Receivable by P9,000. Posting it as a debit increased the account by P9,000 instead. The Accounts Receivable balance is therefore overstated by P18,000 (P9,000 to undo the wrong debit plus P9,000 for the missing credit).\n\nCorrected debit total = P468,000 - P18,000 = P450,000\nCredit total is unchanged at P450,000\n\nP459,000 removes only the wrong debit and forgets the missing credit, so the totals would still differ by P9,000. P468,000 assumes the credits rise to match, but no credit account was affected. P441,000 deducts P27,000.",
+    "difficulty": "hard",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)",
+    "reference": "Trial balance – locating and correcting a posting error"
+  },
+  {
+    "id": "cb-012",
+    "category": "problem",
+    "question": "A trading business using the periodic system reports: beginning inventory P80,000; purchases P400,000; purchase returns and allowances P15,000; purchase discounts P7,000; freight-in P12,000; ending inventory P95,000. What is the cost of goods sold?",
+    "options": [
+      "P375,000",
+      "P363,000",
+      "P397,000",
+      "P470,000"
+    ],
+    "answer": 0,
+    "explanation": "Purchases P400,000\nLess returns and allowances (15,000)\nLess purchase discounts (7,000)\nNet purchases 378,000\nAdd freight-in 12,000\nCost of goods purchased 390,000\nAdd beginning inventory 80,000\nGoods available for sale 470,000\nLess ending inventory (95,000)\nCost of goods sold P375,000\n\nP363,000 leaves out freight-in, which is part of the cost of goods purchased. P397,000 ignores returns and discounts. P470,000 is goods available for sale, before deducting ending inventory.",
+    "difficulty": "medium",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)",
+    "reference": "Merchandising – cost of goods sold (periodic)"
+  },
+  {
+    "id": "cb-013",
+    "category": "problem",
+    "question": "On March 3, Luzon Supply sold goods with a list price of P200,000, less a 10% trade discount, terms 2/10, n/30, FOB destination. Luzon paid P4,000 freight to deliver the goods. The customer paid on March 12. How much cash did Luzon receive from the customer?",
+    "options": [
+      "P176,000",
+      "P176,400",
+      "P172,400",
+      "P180,400"
+    ],
+    "answer": 1,
+    "explanation": "The trade discount is not recorded. It only sets the invoice price.\nInvoice price = P200,000 x 90% = P180,000\n\nPayment on March 12 is within 10 days, so the 2% cash discount applies to the invoice price.\nCash discount = P180,000 x 2% = P3,600\nCash received = P180,000 - P3,600 = P176,400\n\nUnder FOB destination, the seller bears the freight. Luzon records Dr Freight-Out 4,000; Cr Cash 4,000, and does not bill the customer for it.\n\nP176,000 computes the cash discount on the list price. P172,400 also deducts the freight, which Luzon pays but the customer does not. P180,400 bills the freight to the customer, which happens only under FOB shipping point with freight prepaid.",
+    "difficulty": "hard",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)",
+    "reference": "Merchandising – trade and cash discounts, FOB destination (seller)"
+  },
+  {
+    "id": "cb-014",
+    "category": "problem",
+    "question": "Mindanao Trading bought goods for P50,000, terms 2/10, n/30, FOB shipping point. The seller prepaid the P2,000 freight and added it to the invoice, for a total of P52,000. Mindanao paid within the discount period. How much did Mindanao pay?",
+    "options": [
+      "P50,960",
+      "P49,000",
+      "P52,000",
+      "P51,000"
+    ],
+    "answer": 3,
+    "explanation": "Under FOB shipping point, the freight is the buyer's cost. The seller only advanced it, so the buyer must reimburse it in full. The cash discount applies to the merchandise only, not to the freight.\n\nMerchandise P50,000 - 2% discount P1,000 = P49,000\nAdd freight reimbursement 2,000\nAmount paid P51,000\n\nP50,960 takes the discount on the whole P52,000, including freight. P49,000 forgets to reimburse the freight. P52,000 ignores the discount even though payment was on time.",
+    "difficulty": "hard",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)",
+    "reference": "Merchandising – FOB shipping point, freight prepaid by seller (buyer)"
+  },
+  {
+    "id": "cb-015",
+    "category": "problem",
+    "question": "A VAT-registered consulting firm invoiced a client P112,000 for services, inclusive of 12% VAT, payable in 30 days. What is the entry?",
+    "options": [
+      "Dr Accounts Receivable 112,000; Cr Service Revenue 98,560; Cr Output VAT 13,440",
+      "Dr Accounts Receivable 112,000; Cr Service Revenue 112,000",
+      "Dr Accounts Receivable 112,000; Cr Service Revenue 100,000; Cr Output VAT 12,000",
+      "Dr Accounts Receivable 112,000; Cr Service Revenue 100,000; Cr Input VAT 12,000"
+    ],
+    "answer": 2,
+    "explanation": "When the price includes VAT, divide by 1.12 to get the revenue.\nRevenue = P112,000 / 1.12 = P100,000\nOutput VAT = P100,000 x 12% = P12,000\n\nDr Accounts Receivable 112,000\n    Cr Service Revenue 100,000\n    Cr Output VAT 12,000\n\nP13,440 applies 12% to the VAT-inclusive amount (P112,000 x 12%). Crediting the full P112,000 to revenue overstates income, because VAT collected is owed to the BIR. Input VAT is the VAT paid on purchases, not the VAT charged on sales.",
+    "difficulty": "medium",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)",
+    "reference": "Output VAT recording (NIRC Sec. 108)"
+  },
+  {
+    "id": "cb-016",
+    "category": "theory",
+    "question": "Which of the following accounts normally has a CREDIT balance?",
+    "options": [
+      "Sales Returns and Allowances",
+      "Purchase Discounts",
+      "Freight-In",
+      "Owner's Drawing"
+    ],
+    "answer": 1,
+    "explanation": "Purchase Discounts is a contra account to Purchases. It reduces the cost of purchases, so it carries a credit balance.\n\nSales Returns and Allowances is a contra-revenue account with a debit balance. Freight-In adds to the cost of purchases and has a debit balance. Owner's Drawing reduces capital and has a debit balance.",
+    "difficulty": "easy",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)",
+    "reference": "Normal balances of accounts"
+  },
+  {
+    "id": "cb-017",
+    "category": "problem",
+    "question": "A perpetual-system company records purchases using the NET method. It bought goods for P60,000, terms 2/10, n/30, and paid the supplier on day 25. What is the entry to record the payment?",
+    "options": [
+      "Dr Accounts Payable 60,000; Cr Cash 60,000",
+      "Dr Accounts Payable 58,800; Cr Cash 58,800",
+      "Dr Accounts Payable 58,800; Dr Purchase Discounts Lost 1,200; Cr Cash 60,000",
+      "Dr Accounts Payable 58,800; Dr Merchandise Inventory 1,200; Cr Cash 60,000"
+    ],
+    "answer": 2,
+    "explanation": "Under the net method, the purchase was recorded at the net price, assuming the discount would be taken.\nPurchase entry: Dr Merchandise Inventory 58,800; Cr Accounts Payable 58,800 (P60,000 x 98%)\n\nPayment on day 25 is after the 10-day discount period, so the full P60,000 is paid. The extra P1,200 is a financing cost, recorded as Purchase Discounts Lost.\n\nDr Accounts Payable 58,800\nDr Purchase Discounts Lost 1,200\n    Cr Cash 60,000\n\nDebiting Accounts Payable for P60,000 is the gross-method entry; the payable on the books is only P58,800. Paying P58,800 assumes the discount was taken. Adding the P1,200 to inventory treats a lost discount as product cost, which the net method avoids so that the cost of missing discounts is visible.",
+    "difficulty": "hard",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)",
+    "reference": "Merchandising – net method, discount lost (perpetual)"
+  },
+  {
+    "id": "cb-018",
+    "category": "problem",
+    "question": "The owner of a non-VAT sari-sari store that uses the perpetual system took home goods costing P8,000 (normal selling price P12,000) for family use. What is the entry?",
+    "options": [
+      "Dr Owner's Drawing 12,000; Cr Sales 12,000",
+      "Dr Salaries Expense 8,000; Cr Merchandise Inventory 8,000",
+      "Dr Owner's Capital 8,000; Cr Cash 8,000",
+      "Dr Owner's Drawing 8,000; Cr Merchandise Inventory 8,000"
+    ],
+    "answer": 3,
+    "explanation": "Goods taken by the owner are a withdrawal of business assets for personal use, not a sale and not a business expense. They are recorded at cost.\n\nDr Owner's Drawing 8,000\n    Cr Merchandise Inventory 8,000\n\nRecording a P12,000 sale treats the owner as a customer and creates revenue that was never earned from outsiders. The owner of a sole proprietorship is not an employee, so Salaries Expense is wrong. No cash left the business, so crediting Cash is wrong. (A VAT-registered seller would also have to consider deemed-sale VAT rules, which is why the store is non-VAT here.)",
+    "difficulty": "easy",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)",
+    "reference": "Owner's withdrawal of merchandise (perpetual)"
+  },
+  {
+    "id": "cb-019",
+    "category": "problem",
+    "question": "Employees earn P50,000 for a five-day week (Monday to Friday), paid every Friday. The company's fiscal year ends on Wednesday, June 30, 2027, and the next payday is Friday, July 2, 2027. What is the June 30, 2027 adjusting entry?",
+    "options": [
+      "Dr Salaries Expense 20,000; Cr Salaries Payable 20,000",
+      "Dr Salaries Expense 30,000; Cr Salaries Payable 30,000",
+      "Dr Salaries Payable 30,000; Cr Salaries Expense 30,000",
+      "Dr Salaries Expense 30,000; Cr Cash 30,000"
+    ],
+    "answer": 1,
+    "explanation": "Daily salaries = P50,000 / 5 = P10,000\nDays worked but unpaid at June 30 (Monday, Tuesday, Wednesday) = 3\nAccrued salaries = 3 x P10,000 = P30,000\n\nDr Salaries Expense 30,000\n    Cr Salaries Payable 30,000\n\nP20,000 counts only Thursday and Friday, which belong to the next fiscal year. The reversed entry decreases expense instead of recording it. Crediting Cash is wrong because nothing has been paid yet.",
+    "difficulty": "easy",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle",
+    "reference": "Accounting cycle – adjusting entries (accrued salaries)"
+  },
+  {
+    "id": "cb-020",
+    "category": "problem",
+    "question": "The Supplies account had a beginning balance of P6,000. Supplies of P14,000 were bought during the year and debited to Supplies. A year-end count shows P4,500 of supplies on hand. What is the adjusting entry?",
+    "options": [
+      "Dr Supplies Expense 4,500; Cr Supplies 4,500",
+      "Dr Supplies Expense 15,500; Cr Supplies 15,500",
+      "Dr Supplies Expense 9,500; Cr Supplies 9,500",
+      "Dr Supplies 15,500; Cr Supplies Expense 15,500"
+    ],
+    "answer": 1,
+    "explanation": "Supplies available = P6,000 + P14,000 = P20,000\nSupplies used = P20,000 - P4,500 on hand = P15,500\n\nDr Supplies Expense 15,500\n    Cr Supplies 15,500\n\nAfter the entry, Supplies shows P4,500, which agrees with the count. P4,500 is the amount on hand, not the amount used. P9,500 ignores the beginning balance. The last option reverses the debit and credit.",
+    "difficulty": "easy",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle",
+    "reference": "Accounting cycle – adjusting entries (supplies used)"
+  },
+  {
+    "id": "cb-021",
+    "category": "problem",
+    "question": "On September 1, 2026, a company paid P36,000 for a one-year insurance policy and debited Prepaid Insurance. What is the December 31, 2026 adjusting entry?",
+    "options": [
+      "Dr Insurance Expense 12,000; Cr Prepaid Insurance 12,000",
+      "Dr Insurance Expense 24,000; Cr Prepaid Insurance 24,000",
+      "Dr Prepaid Insurance 24,000; Cr Insurance Expense 24,000",
+      "Dr Insurance Expense 9,000; Cr Prepaid Insurance 9,000"
+    ],
+    "answer": 0,
+    "explanation": "Monthly cost = P36,000 / 12 = P3,000\nMonths expired, September to December = 4\nExpired insurance = 4 x P3,000 = P12,000\n\nUnder the asset method, the whole payment sits in Prepaid Insurance, so the adjustment moves the used-up portion to expense.\nDr Insurance Expense 12,000\n    Cr Prepaid Insurance 12,000\n\nP24,000 is the unexpired portion. Debiting Prepaid Insurance for P24,000 is the entry under the expense method, which this company did not use. P9,000 counts only three months.",
+    "difficulty": "easy",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle",
+    "reference": "Accounting cycle – deferrals (prepaid expense, asset method)"
+  },
+  {
+    "id": "cb-022",
+    "category": "problem",
+    "question": "On September 1, 2026, a company paid P36,000 for a one-year insurance policy and debited Insurance Expense. What is the December 31, 2026 adjusting entry?",
+    "options": [
+      "Dr Prepaid Insurance 24,000; Cr Insurance Expense 24,000",
+      "Dr Insurance Expense 12,000; Cr Prepaid Insurance 12,000",
+      "Dr Prepaid Insurance 12,000; Cr Insurance Expense 12,000",
+      "Dr Insurance Expense 24,000; Cr Prepaid Insurance 24,000"
+    ],
+    "answer": 0,
+    "explanation": "Under the expense method, the full P36,000 was charged to expense. At year-end, the unexpired portion must be moved back to an asset.\n\nMonths unexpired, January to August 2027 = 8\nUnexpired insurance = 8 x P3,000 = P24,000\n\nDr Prepaid Insurance 24,000\n    Cr Insurance Expense 24,000\n\nInsurance Expense then shows P12,000, the same as under the asset method. Debiting Insurance Expense for P12,000 is the asset-method entry. Moving only P12,000 to Prepaid Insurance uses the expired amount instead of the unexpired amount. The last option increases expense to P60,000.",
+    "difficulty": "medium",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle",
+    "reference": "Accounting cycle – deferrals (prepaid expense, expense method)"
+  },
+  {
+    "id": "cb-023",
+    "category": "problem",
+    "question": "On November 1, 2026, a training center collected P90,000 for a six-month course starting that day and credited Service Revenue. What is the December 31, 2026 adjusting entry?",
+    "options": [
+      "Dr Unearned Service Revenue 30,000; Cr Service Revenue 30,000",
+      "Dr Service Revenue 30,000; Cr Unearned Service Revenue 30,000",
+      "Dr Service Revenue 60,000; Cr Unearned Service Revenue 60,000",
+      "Dr Unearned Service Revenue 60,000; Cr Service Revenue 60,000"
+    ],
+    "answer": 2,
+    "explanation": "Monthly revenue = P90,000 / 6 = P15,000\nEarned, November and December = 2 x P15,000 = P30,000\nUnearned, January to April 2027 = 4 x P15,000 = P60,000\n\nUnder the income method, the full P90,000 was credited to revenue, so the adjustment removes the unearned part.\nDr Service Revenue 60,000\n    Cr Unearned Service Revenue 60,000\n\nDebiting Unearned Service Revenue for P30,000 is the liability-method entry. Moving only P30,000 to the liability uses the earned amount. The last option increases revenue even further.",
+    "difficulty": "medium",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle",
+    "reference": "Accounting cycle – deferrals (unearned revenue, income method)"
+  },
+  {
+    "id": "cb-024",
+    "category": "problem",
+    "question": "On April 1, 2026, a company bought equipment for P250,000. It has an estimated residual value of P25,000 and a useful life of 5 years. Using the straight-line method, what is the depreciation expense for the year ended December 31, 2026?",
+    "options": [
+      "P45,000",
+      "P37,500",
+      "P50,000",
+      "P33,750"
+    ],
+    "answer": 3,
+    "explanation": "Annual depreciation = (P250,000 - P25,000) / 5 = P45,000\nApril 1 to December 31 = 9 months\n2026 depreciation = P45,000 x 9/12 = P33,750\n\nAdjusting entry: Dr Depreciation Expense 33,750; Cr Accumulated Depreciation - Equipment 33,750\n\nP45,000 is a full year. P37,500 ignores the residual value (P250,000 / 5 x 9/12). P50,000 ignores both the residual value and the partial year.",
+    "difficulty": "easy",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle",
+    "reference": "Accounting cycle – depreciation (straight-line, partial year)"
+  },
+  {
+    "id": "cb-025",
+    "category": "problem",
+    "question": "At December 31, 2026, Accounts Receivable is P400,000 and the company estimates that 5% will be uncollectible. Before adjustment, Allowance for Bad Debts has a CREDIT balance of P6,000. What is the adjusting entry?",
+    "options": [
+      "Dr Bad Debts Expense 20,000; Cr Allowance for Bad Debts 20,000",
+      "Dr Bad Debts Expense 26,000; Cr Allowance for Bad Debts 26,000",
+      "Dr Bad Debts Expense 14,000; Cr Allowance for Bad Debts 14,000",
+      "Dr Bad Debts Expense 14,000; Cr Accounts Receivable 14,000"
+    ],
+    "answer": 2,
+    "explanation": "Required ending allowance = P400,000 x 5% = P20,000\nExisting credit balance = P6,000\nAdjustment needed = P20,000 - P6,000 = P14,000\n\nDr Bad Debts Expense 14,000\n    Cr Allowance for Bad Debts 14,000\n\nP20,000 ignores the existing balance and would leave an allowance of P26,000. P26,000 adds the existing balance instead of subtracting it. Crediting Accounts Receivable writes off specific accounts, but no customer has been identified as uncollectible yet.",
+    "difficulty": "medium",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle",
+    "reference": "Accounting cycle – bad debts (percentage of receivables, credit balance)"
+  },
+  {
+    "id": "cb-026",
+    "category": "problem",
+    "question": "An aging of Accounts Receivable of P600,000 shows that P30,000 is expected to be uncollectible. Because write-offs during the year exceeded the allowance, Allowance for Bad Debts has a DEBIT balance of P4,000 before adjustment. How much bad debts expense should be recognized?",
+    "options": [
+      "P26,000",
+      "P30,000",
+      "P34,000",
+      "P4,000"
+    ],
+    "answer": 2,
+    "explanation": "The aging gives the required ENDING balance of the allowance: P30,000 credit.\nThe account now has a P4,000 debit balance, so it must be credited for:\nP30,000 + P4,000 = P34,000\n\nDr Bad Debts Expense 34,000\n    Cr Allowance for Bad Debts 34,000\n\nAfter posting: P34,000 credit - P4,000 debit = P30,000 credit, as required.\n\nP26,000 treats the debit balance as if it were a credit balance. P30,000 ignores the existing balance and would leave an allowance of only P26,000. P4,000 only clears the debit balance.",
+    "difficulty": "hard",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle",
+    "reference": "Accounting cycle – bad debts (aging, debit balance in allowance)"
+  },
+  {
+    "id": "cb-027",
+    "category": "problem",
+    "question": "On October 1, 2026, a company accepted a P120,000, 10%, six-month note receivable from a customer. Interest is due at maturity. What is the December 31, 2026 adjusting entry?",
+    "options": [
+      "Dr Interest Receivable 6,000; Cr Interest Income 6,000",
+      "Dr Interest Receivable 12,000; Cr Interest Income 12,000",
+      "Dr Interest Income 3,000; Cr Interest Receivable 3,000",
+      "Dr Interest Receivable 3,000; Cr Interest Income 3,000"
+    ],
+    "answer": 3,
+    "explanation": "Interest earned from October 1 to December 31 (3 months):\nP120,000 x 10% x 3/12 = P3,000\n\nDr Interest Receivable 3,000\n    Cr Interest Income 3,000\n\nP6,000 is the interest for the full six-month term. P12,000 is a full year's interest. The last option reverses the debit and credit.",
+    "difficulty": "medium",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle",
+    "reference": "Accounting cycle – accrued revenue (interest)"
+  },
+  {
+    "id": "cb-028",
+    "category": "theory",
+    "question": "Which of the following accounts will appear in the post-closing trial balance?",
+    "options": [
+      "Owner's Drawing",
+      "Accumulated Depreciation",
+      "Income Summary",
+      "Depreciation Expense"
+    ],
+    "answer": 1,
+    "explanation": "The post-closing trial balance lists only real (permanent) accounts: assets, liabilities and owner's capital. Accumulated Depreciation is a contra-asset, so it is a real account and carries its balance into the next period.\n\nDrawing, Income Summary and expense accounts are nominal (temporary) accounts. Closing entries bring them to zero, so they do not appear.",
+    "difficulty": "easy",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle",
+    "reference": "Accounting cycle – post-closing trial balance"
+  },
+  {
+    "id": "cb-029",
+    "category": "theory",
+    "question": "Which step of the accounting cycle comes immediately after journalizing and posting the closing entries?",
+    "options": [
+      "Preparing the post-closing trial balance",
+      "Preparing the financial statements",
+      "Preparing the worksheet",
+      "Journalizing the adjusting entries"
+    ],
+    "answer": 0,
+    "explanation": "The usual order is: analyze and journalize transactions, post, unadjusted trial balance, adjusting entries (often through a worksheet), adjusted trial balance, financial statements, closing entries, post-closing trial balance, and optionally reversing entries at the start of the next period.\n\nThe post-closing trial balance checks that debits equal credits after the temporary accounts have been closed. Financial statements, the worksheet and adjusting entries all come before closing.",
+    "difficulty": "easy",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle",
+    "reference": "Accounting cycle – order of steps"
+  },
+  {
+    "id": "cb-030",
+    "category": "problem",
+    "question": "For 2026, a sole proprietorship had revenues of P500,000, expenses of P380,000 and drawings of P70,000. After revenues and expenses have been closed, what entry closes the Income Summary account?",
+    "options": [
+      "Dr Owner's Capital 120,000; Cr Income Summary 120,000",
+      "Dr Income Summary 50,000; Cr Owner's Capital 50,000",
+      "Dr Income Summary 120,000; Cr Owner's Capital 120,000",
+      "Dr Income Summary 120,000; Cr Owner's Drawing 120,000"
+    ],
+    "answer": 2,
+    "explanation": "After closing revenues (credit P500,000) and expenses (debit P380,000), Income Summary has a P120,000 credit balance, which is the net income.\n\nDr Income Summary 120,000\n    Cr Owner's Capital 120,000\n\nDrawing is closed separately: Dr Owner's Capital 70,000; Cr Owner's Drawing 70,000.\n\nDebiting Capital is the entry for a net loss. P50,000 nets the drawings against income, but drawings never pass through Income Summary. Drawing is closed to Capital, not to Income Summary.",
+    "difficulty": "medium",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle",
+    "reference": "Accounting cycle – closing entries (Income Summary)"
+  },
+  {
+    "id": "cb-031",
+    "category": "problem",
+    "question": "In a worksheet, before net income is entered, the Income Statement columns total P640,000 debit and P730,000 credit, and the Balance Sheet columns total P1,240,000 debit and P1,150,000 credit. What is the result, and where is it entered?",
+    "options": [
+      "Net loss of P90,000, entered in the Income Statement credit column and the Balance Sheet debit column",
+      "Net income of P90,000, entered in the Income Statement credit column and the Balance Sheet debit column",
+      "Net income of P90,000, entered in the Income Statement debit column and the Balance Sheet credit column",
+      "Net income of P180,000, entered in the Income Statement debit column and the Balance Sheet credit column"
+    ],
+    "answer": 2,
+    "explanation": "Income Statement columns: credits (revenues) P730,000 - debits (expenses) P640,000 = P90,000 net income.\n\nTo balance the columns, P90,000 goes in the Income Statement DEBIT column. The same amount goes in the Balance Sheet CREDIT column, because net income increases owner's capital.\nCheck: Balance Sheet credits P1,150,000 + P90,000 = P1,240,000 = debits.\n\nA net loss would show more debits than credits in the Income Statement columns. Entering net income on the credit side of the Income Statement would widen the gap. P180,000 adds the two P90,000 differences together.",
+    "difficulty": "medium",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle",
+    "reference": "Accounting cycle – 10-column worksheet"
+  },
+  {
+    "id": "cb-032",
+    "category": "problem",
+    "question": "A company reported net income of P200,000 for 2026. A review shows the following adjustments were omitted: accrued utilities of P8,000; depreciation of P15,000; and P12,000 of Unearned Service Revenue (liability method) that was earned during the year. What is the correct net income?",
+    "options": [
+      "P189,000",
+      "P177,000",
+      "P204,000",
+      "P211,000"
+    ],
+    "answer": 0,
+    "explanation": "Reported net income P200,000\nLess accrued utilities not recorded (8,000)\nLess depreciation not recorded (15,000)\nAdd unearned revenue now earned 12,000\nCorrect net income P189,000\n\nUnder the liability method, the cash was credited to Unearned Service Revenue. The earned portion must be moved to revenue, which increases income.\n\nP177,000 deducts all three items, treating the revenue adjustment as an expense. P204,000 leaves out depreciation. P211,000 reverses every sign.",
+    "difficulty": "hard",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle",
+    "reference": "Accounting cycle – effect of omitted adjustments"
+  },
+  {
+    "id": "cb-033",
+    "category": "problem",
+    "question": "On December 31, 2026, a company recorded accrued salaries of P30,000 and reversed the entry on January 1, 2027. On January 6, 2027, it paid salaries of P50,000, of which P30,000 relates to work done in 2026. What is the January 6 entry?",
+    "options": [
+      "Dr Salaries Payable 30,000; Dr Salaries Expense 20,000; Cr Cash 50,000",
+      "Dr Salaries Expense 20,000; Cr Cash 20,000",
+      "Dr Salaries Payable 50,000; Cr Cash 50,000",
+      "Dr Salaries Expense 50,000; Cr Cash 50,000"
+    ],
+    "answer": 3,
+    "explanation": "The January 1 reversing entry (Dr Salaries Payable 30,000; Cr Salaries Expense 30,000) left Salaries Payable at zero and Salaries Expense with a P30,000 credit balance.\n\nThe bookkeeper can now record the whole payroll the routine way:\nDr Salaries Expense 50,000\n    Cr Cash 50,000\n\nSalaries Expense for 2027 is then P50,000 - P30,000 = P20,000, which is the correct expense for the work done in 2027.\n\nSplitting the payment between Salaries Payable and Salaries Expense is the entry when there is NO reversing entry. After reversal, it would debit a payable that is already zero. Paying only P20,000 understates the cash paid. Debiting Salaries Payable for P50,000 would leave a debit balance in a liability.",
+    "difficulty": "hard",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle",
+    "reference": "Accounting cycle – reversing entries"
+  },
+  {
+    "id": "cb-034",
+    "category": "theory",
+    "question": "Which year-end adjusting entry should NOT be reversed?",
+    "options": [
+      "Accrued salaries expense",
+      "Accrued interest income on a note receivable",
+      "Unearned revenue recorded under the income method",
+      "Depreciation expense on equipment"
+    ],
+    "answer": 3,
+    "explanation": "Reversing entries are optional and are used only for adjustments that will be followed by a related cash entry: accruals (accrued expenses and revenues) and deferrals first recorded in a nominal account (the expense or income method).\n\nDepreciation is never followed by a cash payment, so reversing it would undo a valid allocation and misstate Accumulated Depreciation. Accrued salaries, accrued interest income and income-method unearned revenue can all be reversed.",
+    "difficulty": "easy",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle",
+    "reference": "Accounting cycle – reversing entries"
+  },
+  {
+    "id": "cb-035",
+    "category": "problem",
+    "question": "A merchandiser using the periodic system shows these 2026 balances: Owner's Capital, January 1, P400,000; Sales P900,000; Sales Returns P20,000; Purchases P550,000; Freight-In P10,000; Purchase Discounts P8,000; Merchandise Inventory, January 1, P60,000; Merchandise Inventory, December 31, P75,000; operating expenses P210,000; Owner's Drawing P50,000. What is Owner's Capital after closing?",
+    "options": [
+      "P533,000",
+      "P483,000",
+      "P453,000",
+      "P503,000"
+    ],
+    "answer": 1,
+    "explanation": "Net sales = P900,000 - P20,000 = P880,000\nNet purchases = P550,000 + P10,000 - P8,000 = P552,000\nCost of goods sold = P60,000 + P552,000 - P75,000 = P537,000\nGross profit = P880,000 - P537,000 = P343,000\nNet income = P343,000 - P210,000 = P133,000\n\nCapital after closing = P400,000 + P133,000 - P50,000 = P483,000\n\nIn the closing entries, beginning inventory is closed to Income Summary as a debit and ending inventory is set up as a credit, which is how inventory enters cost of goods sold.\n\nP533,000 forgets to close Drawing to Capital. P453,000 swaps the beginning and ending inventories. P503,000 ignores sales returns.",
+    "difficulty": "hard",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle",
+    "reference": "Accounting cycle – closing entries and ending capital (periodic)"
+  },
+  {
+    "id": "cb-036",
+    "category": "problem",
+    "question": "The unadjusted trial balance shows Service Revenue of P300,000 and Unearned Service Revenue of P40,000 (liability method). At year-end, P25,000 of the unearned revenue has been earned, and P10,000 of services were performed but not yet billed. What is Service Revenue in the adjusted trial balance?",
+    "options": [
+      "P325,000",
+      "P310,000",
+      "P350,000",
+      "P335,000"
+    ],
+    "answer": 3,
+    "explanation": "Unadjusted Service Revenue P300,000\nAdd earned portion of unearned revenue 25,000\nAdd accrued (unbilled) revenue 10,000\nAdjusted Service Revenue P335,000\n\nEntries: Dr Unearned Service Revenue 25,000; Cr Service Revenue 25,000 and Dr Accounts Receivable 10,000; Cr Service Revenue 10,000.\n\nP325,000 misses the accrued revenue. P310,000 misses the earned unearned revenue. P350,000 moves the whole P40,000, including the P15,000 that is still unearned.",
+    "difficulty": "medium",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle",
+    "reference": "Accounting cycle – adjusted trial balance (revenue)"
+  },
+  {
+    "id": "cb-037",
+    "category": "theory",
+    "question": "Which subtotal appears in a multi-step income statement but NOT in a single-step income statement?",
+    "options": [
+      "Net income",
+      "Total revenues",
+      "Net sales",
+      "Gross profit"
+    ],
+    "answer": 3,
+    "explanation": "A multi-step income statement deducts cost of goods sold from net sales to show gross profit, then deducts operating expenses to show operating income, then adds or deducts other items.\n\nA single-step statement simply lists all revenues, then all expenses, and shows one subtraction to net income. Both formats show net income, and a single-step statement still shows net sales within total revenues.",
+    "difficulty": "easy",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)",
+    "reference": "Income statement formats – single-step vs. multi-step"
+  },
+  {
+    "id": "cb-038",
+    "category": "problem",
+    "question": "A merchandiser reports: net sales P1,200,000; cost of goods sold P720,000; selling expenses P150,000; administrative expenses P130,000; interest expense P20,000; interest income P5,000. In a multi-step income statement, what is operating income?",
+    "options": [
+      "P185,000",
+      "P480,000",
+      "P200,000",
+      "P205,000"
+    ],
+    "answer": 2,
+    "explanation": "Net sales P1,200,000\nLess cost of goods sold (720,000)\nGross profit 480,000\nLess selling expenses (150,000)\nLess administrative expenses (130,000)\nOperating income P200,000\nAdd interest income 5,000\nLess interest expense (20,000)\nNet income P185,000\n\nInterest income and interest expense are non-operating items, so they come after operating income. P185,000 is net income. P480,000 is gross profit. P205,000 wrongly treats interest income as operating.",
+    "difficulty": "medium",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)",
+    "reference": "Multi-step income statement"
+  },
+  {
+    "id": "cb-039",
+    "category": "problem",
+    "question": "Net sales are P800,000 and cost of goods sold is P560,000. What is the gross profit rate?",
+    "options": [
+      "70%",
+      "30%",
+      "42.86%",
+      "143%"
+    ],
+    "answer": 1,
+    "explanation": "Gross profit = P800,000 - P560,000 = P240,000\nGross profit rate = P240,000 / P800,000 = 30%\n\n70% is the cost of goods sold ratio. 42.86% divides gross profit by cost of goods sold, which is a markup on cost, not a gross profit rate. 143% is net sales divided by cost of goods sold.",
+    "difficulty": "easy",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)",
+    "reference": "Financial statement analysis – gross profit rate"
+  },
+  {
+    "id": "cb-040",
+    "category": "problem",
+    "question": "Owner's capital was P250,000 at January 1, 2026. During 2026, the owner invested an additional P50,000 and withdrew P40,000, and the business incurred a net loss of P30,000. What is owner's capital at December 31, 2026?",
+    "options": [
+      "P230,000",
+      "P290,000",
+      "P270,000",
+      "P180,000"
+    ],
+    "answer": 0,
+    "explanation": "Capital, January 1 P250,000\nAdd additional investment 50,000\nLess net loss (30,000)\nLess withdrawals (40,000)\nCapital, December 31 P230,000\n\nP290,000 adds the net loss as if it were net income. P270,000 ignores the withdrawals. P180,000 leaves out the additional investment.",
+    "difficulty": "easy",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)",
+    "reference": "Statement of changes in owner's equity"
+  },
+  {
+    "id": "cb-041",
+    "category": "theory",
+    "question": "Which item is classified as a CURRENT liability in the December 31, 2026 balance sheet?",
+    "options": [
+      "A note payable due on March 31, 2029",
+      "The P100,000 portion of a five-year bank loan that is due on June 30, 2027",
+      "Accumulated depreciation on delivery equipment",
+      "Customer advances for services to be delivered in 2028 and 2029"
+    ],
+    "answer": 1,
+    "explanation": "A liability is current if it is due within twelve months after the reporting date. The loan installment due June 30, 2027 meets this test, so it is reclassified as current even though the loan itself is long-term.\n\nA note due in 2029 is noncurrent. Accumulated depreciation is a contra-asset, not a liability. Customer advances that will be settled through services in 2028 and 2029 are noncurrent unearned revenue.",
+    "difficulty": "medium",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)",
+    "reference": "Classified balance sheet – current liabilities"
+  },
+  {
+    "id": "cb-042",
+    "category": "problem",
+    "question": "At year-end a business has: cash P60,000; accounts receivable (net) P140,000; merchandise inventory P180,000; prepaid expenses P20,000; equipment (net) P500,000; accounts payable P150,000; accrued expenses P30,000; unearned revenue to be earned within 6 months P20,000; note payable due in 2029 P200,000. What is the current ratio?",
+    "options": [
+      "1.00 to 1",
+      "2.22 to 1",
+      "1.90 to 1",
+      "2.00 to 1"
+    ],
+    "answer": 3,
+    "explanation": "Current assets = P60,000 + P140,000 + P180,000 + P20,000 = P400,000\nCurrent liabilities = P150,000 + P30,000 + P20,000 = P200,000\nCurrent ratio = P400,000 / P200,000 = 2.00 to 1\n\n1.00 to 1 includes the noncurrent 2029 note in current liabilities. 2.22 to 1 leaves out the unearned revenue, which is a current liability (P400,000 / P180,000). 1.90 to 1 leaves out prepaid expenses, which are current assets (P380,000 / P200,000).",
+    "difficulty": "medium",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)",
+    "reference": "Financial statement analysis – current ratio"
+  },
+  {
+    "id": "cb-043",
+    "category": "problem",
+    "question": "Using the same data (cash P60,000; accounts receivable net P140,000; merchandise inventory P180,000; prepaid expenses P20,000; current liabilities P200,000; note payable due 2029 P200,000), what is the quick ratio?",
+    "options": [
+      "1.00 to 1",
+      "2.00 to 1",
+      "1.10 to 1",
+      "0.50 to 1"
+    ],
+    "answer": 0,
+    "explanation": "Quick assets are cash, short-term investments and net receivables. Inventory and prepaid expenses are excluded because they cannot be turned into cash quickly.\n\nQuick assets = P60,000 + P140,000 = P200,000\nQuick ratio = P200,000 / P200,000 = 1.00 to 1\n\n2.00 to 1 is the current ratio. 1.10 to 1 includes prepaid expenses (P220,000 / P200,000). 0.50 to 1 includes the noncurrent note in the denominator (P200,000 / P400,000).",
+    "difficulty": "hard",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)",
+    "reference": "Financial statement analysis – quick (acid-test) ratio"
+  },
+  {
+    "id": "cb-044",
+    "category": "problem",
+    "question": "Cost of goods sold for 2026 is P720,000. Merchandise inventory was P100,000 on January 1 and P140,000 on December 31. What is the inventory turnover?",
+    "options": [
+      "5.14 times",
+      "6.00 times",
+      "7.20 times",
+      "10.00 times"
+    ],
+    "answer": 1,
+    "explanation": "Average inventory = (P100,000 + P140,000) / 2 = P120,000\nInventory turnover = P720,000 / P120,000 = 6.00 times\n\n5.14 times uses only ending inventory (P720,000 / P140,000). 7.20 times uses only beginning inventory. 10.00 times divides net sales of P1,200,000 by average inventory, but turnover is based on cost of goods sold because inventory is carried at cost.",
+    "difficulty": "medium",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)",
+    "reference": "Financial statement analysis – inventory turnover"
+  },
+  {
+    "id": "cb-045",
+    "category": "problem",
+    "question": "Net credit sales for 2026 are P900,000. Accounts receivable were P140,000 on January 1 and P160,000 on December 31. Using a 365-day year, what is the average collection period, rounded to the nearest day?",
+    "options": [
+      "61 days",
+      "65 days",
+      "57 days",
+      "6 days"
+    ],
+    "answer": 0,
+    "explanation": "Average receivables = (P140,000 + P160,000) / 2 = P150,000\nReceivable turnover = P900,000 / P150,000 = 6 times\nAverage collection period = 365 / 6 = 60.8, or about 61 days\n\n65 days uses only ending receivables (365 / 5.625). 57 days uses only beginning receivables (365 / 6.43). 6 is the turnover in times, not the number of days.",
+    "difficulty": "hard",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)",
+    "reference": "Financial statement analysis – average collection period"
+  },
+  {
+    "id": "cb-046",
+    "category": "theory",
+    "question": "Which statement about PFRS for Small Entities is correct?",
+    "options": [
+      "It requires the revaluation model for property, plant and equipment",
+      "It requires a statement of comprehensive income showing a revaluation surplus in OCI",
+      "It has no other comprehensive income, so all recognized income and expenses go to profit or loss",
+      "It applies only to entities with total assets above P350 million"
+    ],
+    "answer": 2,
+    "explanation": "PFRS for Small Entities is a simplified framework adopted by the SEC (MC 5-2018) for small entities. It has no concept of other comprehensive income. All recognized income and expenses are reported in profit or loss, and the income statement ends at net income.\n\nIt uses the cost model for property, plant and equipment, so there is no revaluation surplus. Entities with assets above P350 million are generally required to use full PFRS, not this framework.",
+    "difficulty": "easy",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)",
+    "reference": "PFRS for Small Entities (SEC MC 5-2018)"
+  },
+  {
+    "id": "cb-047",
+    "category": "theory",
+    "question": "A family-owned corporation has total assets of P2,500,000 and total liabilities of P1,000,000. It is not listed, has no public accountability and is not part of a group that uses full PFRS. Which financial reporting framework may it use?",
+    "options": [
+      "Full PFRS only, because it is a corporation",
+      "PFRS for SMEs only, because its liabilities exceed P600,000",
+      "PFRS for Small Entities only, because the income tax basis is no longer allowed",
+      "The income tax basis of accounting, although it may choose to apply PFRS for Small Entities instead"
+    ],
+    "answer": 3,
+    "explanation": "Under the SEC's tiered framework, an entity whose total assets and total liabilities are each P3 million or less is a micro entity. A micro entity may use the income tax basis of accounting, and it may elect to apply a higher framework such as PFRS for Small Entities.\n\nBeing a corporation does not by itself require full PFRS. P600,000 was the old SEC audit threshold, not a framework boundary. The income tax basis remains allowed for micro entities.",
+    "difficulty": "medium",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)",
+    "reference": "Financial reporting framework for micro entities (SEC MC 5-2018)"
+  },
+  {
+    "id": "cb-048",
+    "category": "theory",
+    "question": "Under SEC Memorandum Circular No. 4, series of 2026, a stock corporation with total assets of P2,800,000 and total liabilities of P900,000 for the year ended December 31, 2026 must file which of the following with its annual financial statements?",
+    "options": [
+      "Financial statements audited by an independent CPA, because total assets exceed P600,000",
+      "A sworn Statement of Management's Responsibility, without an independent auditor's report",
+      "Financial statements reviewed by a CPA, because total assets exceed P2,000,000",
+      "No financial statements at all, because it is below P3,000,000"
+    ],
+    "answer": 1,
+    "explanation": "SEC MC 4-2026 raised the audit threshold. Corporations with total assets or total liabilities of P3 million or less no longer need audited financial statements, starting with fiscal years ending on or after December 31, 2025. They file their financial statements with a sworn Statement of Management's Responsibility instead.\n\nP600,000 was the old threshold. A CPA review report is not the requirement here. The corporation still has to file financial statements; only the audit is waived.",
+    "difficulty": "medium",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)",
+    "reference": "SEC MC 4-2026 (audited financial statements threshold)"
+  },
+  {
+    "id": "cb-049",
+    "category": "problem",
+    "question": "A store reports: sales P600,000; interest income P10,000; cost of goods sold P350,000; operating expenses P180,000; interest expense P5,000. In a single-step income statement, what is total expenses?",
+    "options": [
+      "P535,000",
+      "P530,000",
+      "P185,000",
+      "P350,000"
+    ],
+    "answer": 0,
+    "explanation": "A single-step income statement groups ALL expenses together, including cost of goods sold and interest expense.\n\nTotal expenses = P350,000 + P180,000 + P5,000 = P535,000\nTotal revenues = P600,000 + P10,000 = P610,000\nNet income = P610,000 - P535,000 = P75,000\n\nP530,000 leaves out interest expense. P185,000 leaves out cost of goods sold. P350,000 is cost of goods sold alone.",
+    "difficulty": "medium",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)",
+    "reference": "Single-step income statement"
+  },
+  {
+    "id": "cb-050",
+    "category": "problem",
+    "question": "For 2026, a business reports net income of P180,000 and depreciation of P40,000. Accounts receivable increased by P25,000, merchandise inventory decreased by P15,000, accounts payable increased by P10,000 and accrued expenses decreased by P5,000. There was also an P8,000 gain on the sale of equipment. What is net cash provided by operating activities?",
+    "options": [
+      "P223,000",
+      "P217,000",
+      "P127,000",
+      "P207,000"
+    ],
+    "answer": 3,
+    "explanation": "Net income P180,000\nAdd depreciation (non-cash) 40,000\nLess gain on sale of equipment (8,000)\nLess increase in accounts receivable (25,000)\nAdd decrease in inventory 15,000\nAdd increase in accounts payable 10,000\nLess decrease in accrued expenses (5,000)\nNet cash from operating activities P207,000\n\nThe gain is deducted because the full sale proceeds are reported under investing activities. P223,000 adds the gain instead. P217,000 reverses the signs of all working capital changes. P127,000 deducts depreciation instead of adding it back.",
+    "difficulty": "hard",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)",
+    "reference": "Statement of cash flows – operating activities (indirect method)"
+  },
+  {
+    "id": "cb-051",
+    "category": "problem",
+    "question": "Net sales were P800,000 in 2025 and P920,000 in 2026. Using 2025 as the base year, what is the percentage change in net sales?",
+    "options": [
+      "15.0% increase",
+      "13.0% increase",
+      "115.0% increase",
+      "87.0% increase"
+    ],
+    "answer": 0,
+    "explanation": "Change = P920,000 - P800,000 = P120,000\nPercentage change = P120,000 / P800,000 (base year) = 15.0%\n\n13.0% divides by the 2026 amount instead of the base year (P120,000 / P920,000 = 13.04%). 115% is 2026 sales as a percentage of 2025 sales, not the change. 87% is 2025 as a percentage of 2026.",
+    "difficulty": "easy",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)",
+    "reference": "Financial statement analysis – horizontal analysis"
+  },
+  {
+    "id": "cb-052",
+    "category": "problem",
+    "question": "In 2026, net sales were P920,000 and cost of goods sold was P552,000. In a vertical (common-size) income statement, what percentage is shown for cost of goods sold?",
+    "options": [
+      "40%",
+      "60%",
+      "166.7%",
+      "6%"
+    ],
+    "answer": 1,
+    "explanation": "In a vertical income statement, every item is shown as a percentage of net sales.\nCost of goods sold = P552,000 / P920,000 = 60%\n\n40% is the gross profit percentage. 166.7% divides net sales by cost of goods sold, which turns the ratio upside down. 6% misplaces the decimal point.",
+    "difficulty": "easy",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)",
+    "reference": "Financial statement analysis – vertical analysis"
+  },
+  {
+    "id": "cb-053",
+    "category": "problem",
+    "question": "A business has: cash in bank P50,000; petty cash fund P5,000; accounts receivable P200,000; allowance for bad debts P12,000; merchandise inventory P150,000; prepaid rent covering the next 12 months P18,000; note receivable due in 2028 P60,000; equipment P300,000; accumulated depreciation P90,000. What are total current assets?",
+    "options": [
+      "P423,000",
+      "P471,000",
+      "P411,000",
+      "P393,000"
+    ],
+    "answer": 2,
+    "explanation": "Cash in bank P50,000\nPetty cash fund 5,000\nAccounts receivable, net (P200,000 - P12,000) 188,000\nMerchandise inventory 150,000\nPrepaid rent 18,000\nTotal current assets P411,000\n\nThe note due in 2028 is noncurrent. Equipment and accumulated depreciation are noncurrent. P423,000 uses gross receivables and ignores the allowance. P471,000 includes the noncurrent note. P393,000 leaves out the prepaid rent, which will be used within 12 months.",
+    "difficulty": "hard",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)",
+    "reference": "Classified balance sheet – current assets"
+  },
+  {
+    "id": "cb-054",
+    "category": "theory",
+    "question": "In the financial statements of a sole proprietorship, how are the owner's withdrawals reported?",
+    "options": [
+      "As an operating expense in the income statement",
+      "As a current liability in the balance sheet",
+      "As a deduction from capital in the statement of changes in owner's equity",
+      "As other expenses below operating income"
+    ],
+    "answer": 2,
+    "explanation": "Withdrawals are distributions of assets to the owner. They reduce owner's equity, but they are not incurred to earn revenue, so they are not expenses. They are deducted in the statement of changes in owner's equity, after net income is added.\n\nReporting them as an expense, operating or other, would understate net income. The business owes the owner nothing for withdrawals, so they are not a liability.",
+    "difficulty": "easy",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)",
+    "reference": "Statement of changes in owner's equity – withdrawals"
+  },
+  {
+    "id": "cb-055",
+    "category": "theory",
+    "question": "Which arrangement shows proper segregation of duties over cash receipts?",
+    "options": [
+      "The cashier receives collections, deposits them and posts them to the customers' accounts",
+      "The bookkeeper receives collections and also prepares the bank reconciliation",
+      "The cashier who handles collections also approves write-offs of uncollectible accounts",
+      "The cashier receives and deposits collections, while a different employee posts collections to the customers' accounts"
+    ],
+    "answer": 3,
+    "explanation": "Segregation of duties separates custody of assets from record-keeping and authorization, so one person cannot both take cash and hide it in the records.\n\nWhen the cashier also posts to customer accounts, the cashier could keep a collection and post a false credit or delay it (lapping). A bookkeeper who receives cash and also reconciles the bank account could hide a shortage in the reconciliation. A cashier who can approve write-offs could keep a collection and write the account off.",
+    "difficulty": "easy",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records",
+    "reference": "Internal control over cash – segregation of duties"
+  },
+  {
+    "id": "cb-056",
+    "category": "problem",
+    "question": "A P10,000 imprest petty cash fund has these paid vouchers: office supplies P3,200; transportation P2,500; postage P1,800. Cash on hand is P2,300. What is the entry to replenish the fund?",
+    "options": [
+      "Dr Office Supplies Expense 3,200; Dr Transportation Expense 2,500; Dr Postage Expense 1,800; Cr Cash in Bank 7,500",
+      "Dr Office Supplies Expense 3,200; Dr Transportation Expense 2,500; Dr Postage Expense 1,800; Cr Petty Cash Fund 7,500; Cr Cash Short and Over 200",
+      "Dr Petty Cash Fund 7,700; Cr Cash in Bank 7,700",
+      "Dr Office Supplies Expense 3,200; Dr Transportation Expense 2,500; Dr Postage Expense 1,800; Dr Cash Short and Over 200; Cr Cash in Bank 7,700"
+    ],
+    "answer": 3,
+    "explanation": "Total vouchers = P3,200 + P2,500 + P1,800 = P7,500\nCash that should be on hand = P10,000 - P7,500 = P2,500\nActual cash = P2,300, so cash is short by P200\nReplenishment = P10,000 - P2,300 = P7,700\n\nDr Office Supplies Expense 3,200\nDr Transportation Expense 2,500\nDr Postage Expense 1,800\nDr Cash Short and Over 200\n    Cr Cash in Bank 7,700\n\nUnder the imprest system the Petty Cash Fund account is not touched when the fund is replenished. Replenishing only P7,500 would leave the fund at P9,800. A shortage is a debit to Cash Short and Over, not a credit. Debiting Petty Cash Fund would increase the fund above P10,000 and leave the expenses unrecorded.",
+    "difficulty": "medium",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records",
+    "reference": "Petty cash – replenishment and cash short"
+  },
+  {
+    "id": "cb-057",
+    "category": "problem",
+    "question": "Management decided to increase the imprest petty cash fund from P10,000 to P15,000. What is the entry?",
+    "options": [
+      "Dr Petty Cash Fund 15,000; Cr Cash in Bank 15,000",
+      "Dr Miscellaneous Expense 5,000; Cr Cash in Bank 5,000",
+      "Dr Petty Cash Fund 5,000; Cr Cash in Bank 5,000",
+      "Dr Cash in Bank 5,000; Cr Petty Cash Fund 5,000"
+    ],
+    "answer": 2,
+    "explanation": "Petty Cash Fund is debited only when the fund is set up or its size changes. Here it rises by P15,000 - P10,000 = P5,000.\n\nDr Petty Cash Fund 5,000\n    Cr Cash in Bank 5,000\n\nDebiting P15,000 would double-count the P10,000 already in the account. Increasing the fund is not an expense. The last option reverses the entry, which would decrease the fund.",
+    "difficulty": "easy",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records",
+    "reference": "Petty cash – increasing the fund"
+  },
+  {
+    "id": "cb-058",
+    "category": "problem",
+    "question": "On December 31, 2026: balance per bank statement P185,000; balance per books P155,600; deposit in transit P32,000; outstanding checks P47,000; bank service charge P600; customer's check returned NSF P8,000; note receivable collected by the bank and credited to the account P23,000. What is the adjusted cash balance?",
+    "options": [
+      "P186,000",
+      "P124,000",
+      "P170,000",
+      "P264,000"
+    ],
+    "answer": 2,
+    "explanation": "Bank side:\nBalance per bank P185,000\nAdd deposit in transit 32,000\nLess outstanding checks (47,000)\nAdjusted balance P170,000\n\nBook side:\nBalance per books P155,600\nAdd note collected by bank 23,000\nLess service charge (600)\nLess NSF check (8,000)\nAdjusted balance P170,000\n\nBoth sides agree at P170,000. P186,000 adds the NSF check on the book side instead of deducting it. P124,000 deducts the note collected. P264,000 adds the outstanding checks on the bank side.",
+    "difficulty": "medium",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records",
+    "reference": "Bank reconciliation – adjusted balance method"
+  },
+  {
+    "id": "cb-059",
+    "category": "theory",
+    "question": "Which bank reconciliation item requires an adjusting entry in the depositor's books?",
+    "options": [
+      "A deposit in transit",
+      "A customer's check returned by the bank marked NSF",
+      "An outstanding check",
+      "A check of another depositor wrongly charged to the company's account by the bank"
+    ],
+    "answer": 1,
+    "explanation": "Book entries are needed only for items the bank already knows about but the company has not yet recorded, and for the company's own errors. For an NSF check, the company had recorded the deposit, but the bank deducted the check when it bounced.\nEntry: Dr Accounts Receivable; Cr Cash in Bank.\n\nDeposits in transit and outstanding checks are already in the books and will clear the bank later. A bank error is corrected by the bank, so the company only notifies the bank.",
+    "difficulty": "medium",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records",
+    "reference": "Bank reconciliation – items requiring book entries"
+  },
+  {
+    "id": "cb-060",
+    "category": "problem",
+    "question": "In preparing the bank reconciliation, the bookkeeper finds that a P4,500 check paid to the electric company was recorded in the cash disbursements journal as P5,400. What adjusting entry is needed?",
+    "options": [
+      "Dr Utilities Expense 900; Cr Cash in Bank 900",
+      "Dr Cash in Bank 900; Cr Utilities Expense 900",
+      "Dr Cash in Bank 5,400; Cr Utilities Expense 5,400",
+      "No entry; the bank will correct it"
+    ],
+    "answer": 1,
+    "explanation": "The books recorded P5,400 when only P4,500 was paid, so cash and expense were both changed by P900 too much.\n\nDr Cash in Bank 900\n    Cr Utilities Expense 900\n\nThis is the company's error, so the company corrects it; the bank paid the correct P4,500. The reversed entry would make the error worse. Reversing the full P5,400 would remove the payment completely.",
+    "difficulty": "easy",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records",
+    "reference": "Bank reconciliation – correcting a book error"
+  },
+  {
+    "id": "cb-061",
+    "category": "problem",
+    "question": "At December 31, 2026: balance per bank P210,000; deposit in transit P40,000; outstanding checks P62,000. The bank wrongly charged a P5,000 check of another company to the account. The bank statement also shows a service charge of P500 and interest earned of P1,200, neither yet recorded in the books. There are no other reconciling items. What is the unadjusted balance per books?",
+    "options": [
+      "P192,300",
+      "P187,300",
+      "P193,700",
+      "P193,000"
+    ],
+    "answer": 0,
+    "explanation": "Adjusted bank balance:\nP210,000 + P40,000 deposit in transit - P62,000 outstanding checks + P5,000 bank error = P193,000\n\nThe adjusted book balance must also be P193,000. Work backward:\nUnadjusted book balance + P1,200 interest - P500 service charge = P193,000\nUnadjusted book balance = P193,000 - P1,200 + P500 = P192,300\n\nP187,300 forgets to add back the P5,000 bank error. P193,700 reverses the treatment of interest and the service charge. P193,000 is the adjusted balance, not the unadjusted book balance.",
+    "difficulty": "hard",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records",
+    "reference": "Bank reconciliation – reconstructing the unadjusted book balance"
+  },
+  {
+    "id": "cb-062",
+    "category": "theory",
+    "question": "The trial balance does not balance, and the bookkeeper suspects a transposition. Which error would produce a difference that is evenly divisible by 9?",
+    "options": [
+      "Posting a P3,650 debit as P3,560",
+      "Posting a P3,650 debit to the credit side",
+      "Omitting the P1,250 credit side of an entry",
+      "Posting a P4,100 debit as P4,000"
+    ],
+    "answer": 0,
+    "explanation": "A transposition swaps adjacent digits. The difference it creates is always divisible by 9.\nP3,650 - P3,560 = P90, and 90 / 9 = 10.\n\nPosting a debit as a credit creates a difference of twice the amount: P7,300, which is not divisible by 9. Omitting a P1,250 credit creates a P1,250 difference, which is not divisible by 9. Posting P4,100 as P4,000 creates a P100 difference, which is not divisible by 9.",
+    "difficulty": "easy",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records",
+    "reference": "Locating errors – transposition"
+  },
+  {
+    "id": "cb-063",
+    "category": "problem",
+    "question": "A periodic-system merchandiser bought a display freezer for store use for P45,000 on account. The bookkeeper recorded it as Dr Purchases 45,000; Cr Accounts Payable 45,000. The error was found before closing. What is the correcting entry?",
+    "options": [
+      "Dr Store Equipment 45,000; Cr Accounts Payable 45,000",
+      "Dr Purchases 45,000; Cr Store Equipment 45,000",
+      "Dr Store Equipment 45,000; Cr Purchases 45,000",
+      "Dr Accounts Payable 45,000; Cr Purchases 45,000"
+    ],
+    "answer": 2,
+    "explanation": "Purchases is only for merchandise bought for resale. The freezer is equipment. The credit to Accounts Payable was right, so only the debit side needs fixing.\n\nDr Store Equipment 45,000\n    Cr Purchases 45,000\n\nDebiting equipment and crediting Accounts Payable again would double the liability. The reversed entry moves the wrong way. Debiting Accounts Payable would erase a liability that the business still owes.",
+    "difficulty": "medium",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records",
+    "reference": "Correcting entries – wrong account"
+  },
+  {
+    "id": "cb-064",
+    "category": "problem",
+    "question": "A collection of P12,000 from a customer on account was recorded as Dr Cash 12,000; Cr Service Revenue 12,000. What is the correcting entry?",
+    "options": [
+      "Dr Accounts Receivable 12,000; Cr Service Revenue 12,000",
+      "Dr Cash 12,000; Cr Accounts Receivable 12,000",
+      "Dr Service Revenue 12,000; Cr Cash 12,000",
+      "Dr Service Revenue 12,000; Cr Accounts Receivable 12,000"
+    ],
+    "answer": 3,
+    "explanation": "Correct entry: Dr Cash 12,000; Cr Accounts Receivable 12,000\nEntry made: Dr Cash 12,000; Cr Service Revenue 12,000\n\nThe debit to Cash was right. The credit went to Service Revenue instead of Accounts Receivable, so revenue is overstated and receivables are overstated.\n\nCorrecting entry: Dr Service Revenue 12,000; Cr Accounts Receivable 12,000\n\nThe reversed option increases both errors. Debiting Cash again would double the collection. Crediting Cash would wipe out a collection that really happened.",
+    "difficulty": "medium",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records",
+    "reference": "Correcting entries – collection recorded as revenue"
+  },
+  {
+    "id": "cb-065",
+    "category": "problem",
+    "question": "The December 31, 2025 merchandise inventory was overstated by P20,000, and the error was never found. Reported net income for 2026 was P300,000. What is the correct 2026 net income?",
+    "options": [
+      "P280,000",
+      "P320,000",
+      "P300,000",
+      "P340,000"
+    ],
+    "answer": 1,
+    "explanation": "The 2025 ending inventory is also the 2026 beginning inventory.\n\n2025: ending inventory overstated, so cost of goods sold was understated and 2025 net income was overstated by P20,000.\n2026: beginning inventory overstated, so cost of goods sold was overstated and 2026 net income was understated by P20,000.\n\nCorrect 2026 net income = P300,000 + P20,000 = P320,000\n\nThe error counterbalances: by December 31, 2026, owner's capital is correct, but each year's income is still wrong. P280,000 applies the 2025 effect to 2026. P300,000 assumes the error affected only 2025. P340,000 doubles the correction.",
+    "difficulty": "hard",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records",
+    "reference": "Counterbalancing errors – inventory"
+  },
+  {
+    "id": "cb-066",
+    "category": "problem",
+    "question": "A small business keeps single-entry records. On January 1, 2026, its assets were P700,000 and liabilities P300,000. On December 31, 2026, its assets were P900,000 and liabilities P350,000. During 2026, the owner invested P60,000 more and withdrew P80,000. What was 2026 net income?",
+    "options": [
+      "P150,000",
+      "P130,000",
+      "P170,000",
+      "P210,000"
+    ],
+    "answer": 2,
+    "explanation": "Capital, December 31 = P900,000 - P350,000 = P550,000\nCapital, January 1 = P700,000 - P300,000 = P400,000\nIncrease in capital = P150,000\nLess additional investment (60,000)\nAdd withdrawals 80,000\nNet income P170,000\n\nInvestments raised capital without earning income, so they are deducted. Withdrawals lowered capital, but they are not losses, so they are added back.\n\nP150,000 is the raw change in capital. P130,000 adds the investment and deducts the withdrawals, which is backward. P210,000 adds the investment.",
+    "difficulty": "medium",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records",
+    "reference": "Single-entry – net worth (capital comparison) method"
+  },
+  {
+    "id": "cb-067",
+    "category": "problem",
+    "question": "From incomplete records: accounts receivable, January 1, P80,000; accounts receivable, December 31, P95,000; collections from customers P420,000; accounts written off P5,000; sales returns on account P7,000; cash sales P60,000. What are total gross sales for the year?",
+    "options": [
+      "P507,000",
+      "P447,000",
+      "P495,000",
+      "P477,000"
+    ],
+    "answer": 0,
+    "explanation": "Use the Accounts Receivable T-account to find credit sales:\nEnding AR + collections + write-offs + sales returns - beginning AR\n= P95,000 + P420,000 + P5,000 + P7,000 - P80,000 = P447,000 credit sales\n\nTotal gross sales = P447,000 + P60,000 cash sales = P507,000\n\nP447,000 is credit sales only. P495,000 leaves out the write-offs and returns, which also reduced receivables. P477,000 reverses the beginning and ending receivable balances.",
+    "difficulty": "medium",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records",
+    "reference": "Incomplete records – reconstructing sales"
+  },
+  {
+    "id": "cb-068",
+    "category": "problem",
+    "question": "A clinic on the cash basis collected P650,000 from patients in 2026. Accounts receivable fell from P90,000 to P70,000, and unearned service revenue (advance payments) rose from P15,000 to P25,000. What is the accrual-basis service revenue for 2026?",
+    "options": [
+      "P620,000",
+      "P680,000",
+      "P640,000",
+      "P660,000"
+    ],
+    "answer": 0,
+    "explanation": "Cash collections P650,000\nLess decrease in accounts receivable (20,000)\nLess increase in unearned revenue (10,000)\nAccrual-basis revenue P620,000\n\nA fall in receivables means P20,000 of this year's collections were for last year's revenue. A rise in unearned revenue means P10,000 was collected for services not yet performed. Both are taken out.\n\nP680,000 adds both changes. P640,000 deducts the receivable change but adds the unearned change. P660,000 adds the receivable change and deducts the unearned change.",
+    "difficulty": "hard",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records",
+    "reference": "Converting cash basis to accrual basis – service revenue"
+  },
+  {
+    "id": "cb-069",
+    "category": "problem",
+    "question": "A store's cash payments to merchandise suppliers in 2026 were P380,000. Accounts payable to suppliers rose from P50,000 to P65,000. Merchandise inventory fell from P70,000 to P60,000. What is the cost of goods sold?",
+    "options": [
+      "P395,000",
+      "P385,000",
+      "P405,000",
+      "P375,000"
+    ],
+    "answer": 2,
+    "explanation": "Purchases = payments + increase in accounts payable\n= P380,000 + (P65,000 - P50,000) = P395,000\n\nCost of goods sold = beginning inventory + purchases - ending inventory\n= P70,000 + P395,000 - P60,000 = P405,000\n\nP395,000 is purchases, not cost of goods sold. P385,000 treats the inventory decrease as an increase. P375,000 deducts the increase in payables (P365,000 purchases + P10,000).",
+    "difficulty": "hard",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records",
+    "reference": "Incomplete records – reconstructing purchases and cost of goods sold"
+  },
+  {
+    "id": "cb-070",
+    "category": "theory",
+    "question": "In a single-entry bookkeeping system, how is net income usually determined?",
+    "options": [
+      "By closing revenue and expense accounts to Income Summary",
+      "By preparing a ten-column worksheet from the general ledger",
+      "By totaling the debits and credits in the trial balance",
+      "By comparing owner's capital at the beginning and end of the period, then adjusting for investments and withdrawals"
+    ],
+    "answer": 3,
+    "explanation": "A single-entry system usually records only cash and personal accounts (receivables and payables). There are no complete revenue and expense accounts, so income is found by the net worth (capital comparison) method: compute capital from a statement of assets and liabilities at each date, then adjust the change for additional investments and withdrawals.\n\nClosing entries, worksheets and trial balances all need a complete double-entry ledger.",
+    "difficulty": "easy",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records",
+    "reference": "Single-entry systems"
+  },
+  {
+    "id": "cb-071",
+    "category": "problem",
+    "question": "At the end of the day, the cash register tape shows cash sales of P25,400, but the cash count is P25,250. What is the entry?",
+    "options": [
+      "Dr Cash 25,250; Cr Sales 25,250",
+      "Dr Cash 25,250; Dr Cash Short and Over 150; Cr Sales 25,400",
+      "Dr Cash 25,400; Cr Sales 25,250; Cr Cash Short and Over 150",
+      "Dr Cash 25,250; Cr Sales 25,100; Cr Cash Short and Over 150"
+    ],
+    "answer": 1,
+    "explanation": "Sales are recorded at the register tape amount, P25,400. Cash is recorded at the amount actually counted, P25,250. The P150 shortage is debited to Cash Short and Over, which works like an expense when it has a debit balance.\n\nDr Cash 25,250\nDr Cash Short and Over 150\n    Cr Sales 25,400\n\nRecording sales at P25,250 hides the shortage. The third option records cash that does not exist and treats the shortage as an overage. The last option understates sales and credits an overage that did not happen.",
+    "difficulty": "easy",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records",
+    "reference": "Cash short and over"
+  },
+  {
+    "id": "cb-072",
+    "category": "problem",
+    "question": "The bank statement shows that the bank collected a customer's P20,000 note receivable plus P600 interest for the depositor and deducted a P150 collection fee. None of this has been recorded in the books. What is the adjusting entry?",
+    "options": [
+      "Dr Cash in Bank 20,600; Cr Notes Receivable 20,000; Cr Interest Income 600",
+      "Dr Cash in Bank 20,450; Cr Notes Receivable 20,450",
+      "Dr Cash in Bank 20,750; Cr Notes Receivable 20,000; Cr Interest Income 600; Cr Bank Service Charge 150",
+      "Dr Cash in Bank 20,450; Dr Bank Service Charge 150; Cr Notes Receivable 20,000; Cr Interest Income 600"
+    ],
+    "answer": 3,
+    "explanation": "Net amount credited by the bank = P20,000 + P600 - P150 = P20,450\n\nDr Cash in Bank 20,450\nDr Bank Service Charge 150\n    Cr Notes Receivable 20,000\n    Cr Interest Income 600\n\nRecording P20,600 ignores the fee the bank deducted. Crediting Notes Receivable for P20,450 over-credits the note by P450 and leaves the interest and fee unrecorded. The last option adds the fee to cash instead of deducting it.",
+    "difficulty": "medium",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records",
+    "reference": "Bank reconciliation – note collected by bank"
+  },
+  {
+    "id": "cb-073",
+    "category": "theory",
+    "question": "A merchandiser uses special journals. In which journal does it record a sale of merchandise on account?",
+    "options": [
+      "Sales journal",
+      "Cash receipts journal",
+      "Purchases journal",
+      "General journal"
+    ],
+    "answer": 0,
+    "explanation": "The sales journal records only sales of merchandise on account. Cash sales go to the cash receipts journal. The purchases journal records purchases of merchandise on account. The general journal is for transactions that do not fit any special journal, such as adjusting, closing and correcting entries.",
+    "difficulty": "easy",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)",
+    "reference": "Special journals – sales journal"
+  },
+  {
+    "id": "cb-074",
+    "category": "theory",
+    "question": "A merchandiser uses sales, purchases, cash receipts and cash payments journals. In which journal does it record the purchase of office equipment on account?",
+    "options": [
+      "Purchases journal",
+      "Cash payments journal",
+      "General journal",
+      "Sales journal"
+    ],
+    "answer": 2,
+    "explanation": "The purchases journal in a merchandising business normally records only purchases of MERCHANDISE on account. No cash was paid, so the cash payments journal does not apply. A purchase of equipment on account therefore goes to the general journal: Dr Office Equipment; Cr Accounts Payable.\n\nIf a business uses a multi-column purchases journal with a sundry debit column, it could record such purchases there, but the standard single-column purchases journal cannot.",
+    "difficulty": "medium",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)",
+    "reference": "Special journals – general journal"
+  },
+  {
+    "id": "cb-075",
+    "category": "theory",
+    "question": "In which special journal is a cash sale of merchandise recorded?",
+    "options": [
+      "Cash receipts journal",
+      "Sales journal",
+      "General journal",
+      "Cash payments journal"
+    ],
+    "answer": 0,
+    "explanation": "Every receipt of cash, including cash sales, collections from customers and owner investments of cash, is recorded in the cash receipts journal. The sales journal is only for sales on account. The cash payments journal records cash going out. The general journal is used only when no special journal fits.",
+    "difficulty": "easy",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)",
+    "reference": "Special journals – cash receipts journal"
+  },
+  {
+    "id": "cb-076",
+    "category": "problem",
+    "question": "The sales journal of a business for March shows 25 credit sales totaling P185,000. How is it posted?",
+    "options": [
+      "Each sale is posted daily to both Accounts Receivable and Sales in the general ledger; the total is not posted",
+      "Each sale is posted daily to the customer's account in the accounts receivable subsidiary ledger; the P185,000 total is posted at month-end as Dr Accounts Receivable and Cr Sales in the general ledger",
+      "Only the P185,000 total is posted, as Dr Sales and Cr Accounts Receivable; the subsidiary ledger is updated at year-end",
+      "The P185,000 total is posted to the customers' subsidiary accounts; the general ledger is updated only through the trial balance"
+    ],
+    "answer": 1,
+    "explanation": "Special journals save posting work. Individual amounts are posted often (usually daily) to the subsidiary ledger so customer balances stay current. The column total is posted once at month-end to the general ledger:\nDr Accounts Receivable (control) 185,000\n    Cr Sales 185,000\n\nPosting every sale to the general ledger defeats the purpose of the special journal. The third option reverses the debit and credit and leaves customer accounts out of date. A total cannot be posted to individual customers, and the general ledger must be updated by posting.",
+    "difficulty": "medium",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)",
+    "reference": "Special journals – posting the sales journal"
+  },
+  {
+    "id": "cb-077",
+    "category": "problem",
+    "question": "At month-end, the Accounts Receivable control account shows P240,000, but the customers' subsidiary ledger totals P228,000. Which single error would explain the difference?",
+    "options": [
+      "A P12,000 collection entered in the cash receipts journal was not posted to the customer's subsidiary account",
+      "A P12,000 sales return was posted to both the control account and the customer's subsidiary account",
+      "A P12,000 credit sale entered in the sales journal was not posted to the customer's subsidiary account",
+      "A P12,000 credit sale was not recorded in the sales journal at all"
+    ],
+    "answer": 2,
+    "explanation": "The control account is P12,000 higher than the subsidiary ledger. An unposted credit sale explains this: the sales journal total (which included the sale) reached the control account, but the customer's account never got the debit.\n\nAn unposted collection would make the subsidiary ledger HIGHER than the control account. A return posted to both places keeps them in agreement. A sale never recorded understates both by the same amount, so they still agree.",
+    "difficulty": "medium",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)",
+    "reference": "Subsidiary ledgers and control accounts – reconciliation"
+  },
+  {
+    "id": "cb-078",
+    "category": "problem",
+    "question": "A customer paid a P50,000 invoice within the discount period, terms 2/10, n/30. How is this recorded in the cash receipts journal?",
+    "options": [
+      "Cash Dr 50,000; Accounts Receivable Cr 50,000",
+      "Cash Dr 49,000; Sales Discounts Dr 1,000; Accounts Receivable Cr 50,000",
+      "Cash Dr 49,000; Accounts Receivable Cr 49,000",
+      "Cash Dr 49,000; Sales Discounts Dr 1,000; Sales Cr 50,000"
+    ],
+    "answer": 1,
+    "explanation": "Discount = P50,000 x 2% = P1,000\nCash received = P49,000\n\nCash Dr 49,000\nSales Discounts Dr 1,000\n    Accounts Receivable Cr 50,000\n\nThe customer's whole P50,000 balance is settled, so Accounts Receivable is credited P50,000. Recording P50,000 cash overstates cash. Crediting receivables for only P49,000 leaves P1,000 still owed. Crediting Sales records the revenue twice, since it was already recorded in the sales journal.",
+    "difficulty": "medium",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)",
+    "reference": "Special journals – cash receipts journal with sales discount"
+  },
+  {
+    "id": "cb-079",
+    "category": "problem",
+    "question": "The cash receipts journal column totals for April are: Cash Dr P312,400; Sales Discounts Dr P3,600; Accounts Receivable Cr P180,000; Sundry Accounts Cr P40,000; Sales Cr (missing). The journal cross-foots. What is the Sales Cr total?",
+    "options": [
+      "P88,800",
+      "P96,000",
+      "P136,000",
+      "P92,400"
+    ],
+    "answer": 1,
+    "explanation": "Cross-footing means the debit column totals equal the credit column totals.\n\nTotal debits = P312,400 + P3,600 = P316,000\nKnown credits = P180,000 + P40,000 = P220,000\nSales Cr = P316,000 - P220,000 = P96,000\n\nP88,800 subtracts the discount column instead of adding it. P136,000 forgets the Sundry column. P92,400 ignores the Sales Discounts column.",
+    "difficulty": "hard",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)",
+    "reference": "Special journals – cross-footing the cash receipts journal"
+  },
+  {
+    "id": "cb-080",
+    "category": "theory",
+    "question": "In a voucher system, what entry is recorded in the check register when an approved voucher is paid?",
+    "options": [
+      "Dr Vouchers Payable; Cr Cash in Bank (and Cr Purchase Discounts, if a discount is taken)",
+      "Dr Purchases or the expense account; Cr Vouchers Payable",
+      "Dr Cash in Bank; Cr Vouchers Payable",
+      "Dr Vouchers Payable; Cr Purchases"
+    ],
+    "answer": 0,
+    "explanation": "Under a voucher system, every liability is first recorded in the voucher register when the voucher is approved (Dr the asset or expense; Cr Vouchers Payable). When the check is issued, the check register records the payment: Dr Vouchers Payable; Cr Cash in Bank, plus Cr Purchase Discounts if a discount is taken.\n\nThe first option is the voucher register entry. The third reverses the payment entry. The last would cancel the purchase instead of paying it.",
+    "difficulty": "medium",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)",
+    "reference": "Voucher system – check register"
+  },
+  {
+    "id": "cb-081",
+    "category": "problem",
+    "question": "Vouchers Payable had a P38,000 balance on May 1. In May, vouchers totaling P420,000 were recorded in the voucher register and checks for vouchers totaling P365,000 were recorded in the check register. What should the unpaid vouchers file total at May 31?",
+    "options": [
+      "P93,000",
+      "P55,000",
+      "P403,000",
+      "P458,000"
+    ],
+    "answer": 0,
+    "explanation": "Vouchers Payable, May 1 P38,000\nAdd vouchers recorded in May 420,000\nLess vouchers paid in May (365,000)\nVouchers Payable, May 31 P93,000\n\nThe unpaid vouchers file is the subsidiary record for Vouchers Payable, so it should total P93,000.\n\nP55,000 leaves out the beginning balance. P403,000 adds payments to the beginning balance. P458,000 ignores the payments.",
+    "difficulty": "medium",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)",
+    "reference": "Voucher system – unpaid vouchers"
+  },
+  {
+    "id": "cb-082",
+    "category": "problem",
+    "question": "A P50,000 voucher for merchandise, terms 2/10, n/30, was recorded in the voucher register. Before payment, P5,000 of the goods were returned and the voucher was adjusted. The balance was paid within the discount period. What does the check register record?",
+    "options": [
+      "Dr Vouchers Payable 50,000; Cr Purchase Discounts 1,000; Cr Cash in Bank 49,000",
+      "Dr Vouchers Payable 45,000; Cr Purchase Discounts 1,000; Cr Cash in Bank 44,000",
+      "Dr Vouchers Payable 44,100; Cr Cash in Bank 44,100",
+      "Dr Vouchers Payable 45,000; Cr Purchase Discounts 900; Cr Cash in Bank 44,100"
+    ],
+    "answer": 3,
+    "explanation": "The return was recorded first in the general journal: Dr Vouchers Payable 5,000; Cr Purchase Returns and Allowances 5,000.\n\nAmount still owed = P50,000 - P5,000 = P45,000\nDiscount = P45,000 x 2% = P900\nCheck amount = P44,100\n\nCheck register: Dr Vouchers Payable 45,000; Cr Purchase Discounts 900; Cr Cash in Bank 44,100\n\nThe P50,000 option ignores the return. The P1,000 discount is computed on the original invoice, including returned goods. Debiting only P44,100 leaves P900 unpaid on the voucher.",
+    "difficulty": "medium",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)",
+    "reference": "Voucher system – return before payment and discount"
+  },
+  {
+    "id": "cb-083",
+    "category": "theory",
+    "question": "A small service business with few transactions wants one book of original entry with separate columns for its most common accounts. What should it use?",
+    "options": [
+      "A voucher register",
+      "A sales journal and a purchases journal",
+      "A combination journal",
+      "A subsidiary ledger"
+    ],
+    "answer": 2,
+    "explanation": "A combination journal puts the columns of several special journals (for example Cash Dr and Cr, Service Revenue Cr, frequent expenses Dr, plus Sundry columns) into a single book. It suits small service businesses that do not need separate special journals.\n\nA voucher register records only approved liabilities. Sales and purchases journals are separate books built for merchandising. A subsidiary ledger is a ledger, not a book of original entry.",
+    "difficulty": "easy",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)",
+    "reference": "Combination journal"
+  },
+  {
+    "id": "cb-084",
+    "category": "problem",
+    "question": "The single amount column of the purchases journal (Dr Purchases; Cr Accounts Payable) was underfooted by P1,000, and the wrong total was posted at month-end. Individual amounts were correctly posted to the creditors' accounts. Which statement is correct?",
+    "options": [
+      "The trial balance will not balance, because the debit column total will be P1,000 less than the credit total",
+      "The accounts payable subsidiary ledger will be P1,000 less than the control account",
+      "The trial balance will still balance, but the Accounts Payable control account will be P1,000 less than the total of the subsidiary ledger",
+      "Neither the trial balance nor the control account will be affected, because individual postings were correct"
+    ],
+    "answer": 2,
+    "explanation": "The one wrong total is posted to both Purchases (debit) and Accounts Payable (credit), so both are understated by the same P1,000 and the trial balance still balances.\n\nThe creditors' accounts were posted from the individual amounts, so they are correct. The control account is therefore P1,000 LOWER than the subsidiary ledger. Comparing the two is how this error is found.\n\nThe subsidiary ledger is not understated, because individual postings were correct. The control account is affected, because it is posted from the total.",
+    "difficulty": "hard",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)",
+    "reference": "Special journals – effect of a footing error"
+  },
+  {
+    "id": "cb-085",
+    "category": "theory",
+    "question": "Under the Ease of Paying Taxes (EOPT) Act and RR 7-2024, which document is the primary evidence for a VAT-registered seller's sale of services?",
+    "options": [
+      "Official receipt",
+      "Invoice",
+      "Delivery receipt",
+      "Acknowledgment receipt"
+    ],
+    "answer": 1,
+    "explanation": "EOPT made the invoice the single primary document for sales of both goods and services. Before EOPT, sales of services were supported by official receipts. Now the official receipt, delivery receipt and acknowledgment receipt are only supplementary documents. They cannot be used to claim input VAT.",
+    "difficulty": "easy",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)",
+    "reference": "RA 11976 (EOPT) and RR 7-2024 – invoicing"
+  },
+  {
+    "id": "cb-086",
+    "category": "theory",
+    "question": "Under RR 7-2024, which seller must issue an invoice for a P350 sale even if the buyer does not ask for one?",
+    "options": [
+      "A non-VAT seller with annual gross sales below P3,000,000",
+      "A non-VAT micro taxpayer that keeps manual books",
+      "A non-VAT seller whose customer pays in cash",
+      "A VAT-registered seller"
+    ],
+    "answer": 3,
+    "explanation": "VAT-registered sellers must issue an invoice for every sale, regardless of the amount. Non-VAT sellers must issue an invoice for each sale of P500 or more. For smaller sales they may issue one summary invoice at the end of the day, unless the buyer asks for an invoice.\n\nThe other three options are all non-VAT sellers, so the P500 threshold applies to them. Their size, type of books and the buyer's payment method do not change that.",
+    "difficulty": "medium",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)",
+    "reference": "RR 7-2024 (EOPT invoicing threshold)"
+  },
+  {
+    "id": "cb-087",
+    "category": "theory",
+    "question": "A VAT-registered sole proprietor reports annual gross sales of P4,200,000 for 2026. Under NIRC Sec. 232, what is required for its books of accounts?",
+    "options": [
+      "It may keep a simplified record instead of a journal and ledger",
+      "Its books need no audit, because CPA audit applies only to corporations",
+      "Its books need no audit, because the threshold is P10,000,000 in gross sales",
+      "Its books must be audited and examined by an independent CPA, and the audited financial statements filed with its annual income tax return"
+    ],
+    "answer": 3,
+    "explanation": "NIRC Sec. 232, as amended by TRAIN (RA 10963), requires a taxpayer whose annual gross sales, earnings, receipts or output exceed P3,000,000 to have its books audited and examined yearly by an independent CPA. Its income tax return must be accompanied by certified financial statements. The rule covers individuals in business, not only corporations.\n\nSimplified records are for very small taxpayers, far below P4.2 million. P10,000,000 is not the audit threshold.",
+    "difficulty": "medium",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)",
+    "reference": "NIRC Sec. 232 (as amended by RA 10963) – books of accounts"
+  },
+  {
+    "id": "cb-088",
+    "category": "theory",
+    "question": "A calendar-year taxpayer keeps loose-leaf books of accounts for 2026. By when must the 2026 books be bound and registered with the BIR through ORUS?",
+    "options": [
+      "January 15, 2027",
+      "January 30, 2027",
+      "December 31, 2026",
+      "April 15, 2027"
+    ],
+    "answer": 0,
+    "explanation": "Loose-leaf books are bound and registered within 15 days after the end of the taxable year. For calendar year 2026, the deadline is January 15, 2027. Registration is done online through ORUS.\n\nJanuary 30, 2027 is the deadline for computerized books, which have 30 days after year-end. December 31, 2026 is the end of the year itself. April 15, 2027 is the annual income tax return deadline.",
+    "difficulty": "medium",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)",
+    "reference": "RMC 4-2026 and BIR rules on loose-leaf books (ORUS)"
+  },
+  {
+    "id": "cb-089",
+    "category": "problem",
+    "question": "An employee's basic monthly salary is P40,000. Use these employee shares: SSS 5% of the monthly salary credit, with a maximum monthly salary credit of P35,000; PhilHealth 2.5% of basic salary; Pag-IBIG P200. Withholding tax on compensation for the month is P1,900. What is the employee's net pay?",
+    "options": [
+      "P34,900",
+      "P37,050",
+      "P34,150",
+      "P35,150"
+    ],
+    "answer": 3,
+    "explanation": "SSS = P35,000 maximum MSC x 5% = P1,750\nPhilHealth = P40,000 x 2.5% = P1,000\nPag-IBIG = P200\nWithholding tax = P1,900\nTotal deductions = P4,850\nNet pay = P40,000 - P4,850 = P35,150\n\nPayroll entry: Dr Salaries Expense 40,000; Cr SSS Premiums Payable 1,750; Cr PhilHealth Premiums Payable 1,000; Cr Pag-IBIG Contributions Payable 200; Cr Withholding Tax Payable 1,900; Cr Salaries Payable 35,150\n\nP34,900 computes SSS on the full P40,000 and ignores the MSC ceiling. P37,050 leaves out withholding tax. P34,150 deducts the full 5% PhilHealth premium, which includes the employer's share.",
+    "difficulty": "medium",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)",
+    "reference": "Payroll – employee deductions and net pay"
+  },
+  {
+    "id": "cb-090",
+    "category": "problem",
+    "question": "For the same employee (basic salary P40,000), use these employer shares: SSS 10% of the monthly salary credit (maximum MSC P35,000) plus a P30 EC premium; PhilHealth 2.5% of basic salary; Pag-IBIG P200. What is the employer's total contribution expense for the month?",
+    "options": [
+      "P4,700",
+      "P4,730",
+      "P5,230",
+      "P5,730"
+    ],
+    "answer": 1,
+    "explanation": "SSS = P35,000 x 10% = P3,500, plus EC P30 = P3,530\nPhilHealth = P40,000 x 2.5% = P1,000\nPag-IBIG = P200\nTotal = P4,730\n\nDr Employer Contributions Expense 4,730\n    Cr SSS Premiums Payable 3,530\n    Cr PhilHealth Premiums Payable 1,000\n    Cr Pag-IBIG Contributions Payable 200\n\nThe employer's share is a business expense on top of gross pay, and it is not deducted from the employee. P4,700 leaves out the EC premium, which the employer alone pays. P5,230 computes SSS on P40,000 and ignores the MSC ceiling. P5,730 charges the full 5% PhilHealth premium to the employer.",
+    "difficulty": "hard",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)",
+    "reference": "Payroll – employer's share of contributions"
+  }
+]

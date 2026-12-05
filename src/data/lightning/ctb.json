@@ -1,1 +1,317 @@
-[]
+[
+  {
+    "id": "lt-ctb-001",
+    "subjectCode": "CTB",
+    "statement": "The P500 Annual Registration Fee is no longer due every January.",
+    "isTrue": true,
+    "correction": "The EOPT Act abolished the annual registration fee from 2024.",
+    "reference": "RA 11976; RR 7-2024",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)"
+  },
+  {
+    "id": "lt-ctb-002",
+    "subjectCode": "CTB",
+    "statement": "A business with P5 million in annual gross sales is a micro taxpayer under the EOPT tiers.",
+    "isTrue": false,
+    "correction": "Micro is below P3M; P3M to below P20M is small.",
+    "reference": "RR 8-2024",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)"
+  },
+  {
+    "id": "lt-ctb-003",
+    "subjectCode": "CTB",
+    "statement": "Manual books are registered before use and used until their pages are full.",
+    "isTrue": true,
+    "correction": "No yearly re-registration; a new volume is registered when one is filled.",
+    "reference": "NIRC Sec. 232; RR 7-2024",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)"
+  },
+  {
+    "id": "lt-ctb-004",
+    "subjectCode": "CTB",
+    "statement": "Loose-leaf books are registered before use, just like manual books.",
+    "isTrue": false,
+    "correction": "Loose-leaf pages are printed, bound and registered after year end (within 15 days), under a Permit to Use.",
+    "reference": "NIRC Sec. 232; RMC 4-2026",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)"
+  },
+  {
+    "id": "lt-ctb-005",
+    "subjectCode": "CTB",
+    "statement": "Under the EOPT Act, books of accounts must be kept for 10 years.",
+    "isTrue": false,
+    "correction": "The EOPT Act cut the retention period to 5 years.",
+    "reference": "NIRC Sec. 235 as amended by RA 11976",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)"
+  },
+  {
+    "id": "lt-ctb-006",
+    "subjectCode": "CTB",
+    "statement": "Corporations and partnerships register with the BIR using Form 1903.",
+    "isTrue": true,
+    "correction": "Individuals in business use 1901; updates use 1905.",
+    "reference": "RR 7-2024; ORUS",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)"
+  },
+  {
+    "id": "lt-ctb-007",
+    "subjectCode": "CTB",
+    "statement": "Bound loose-leaf and computerized books must be registered through ORUS.",
+    "isTrue": true,
+    "correction": "Walk-in registration is allowed only when ORUS is unavailable.",
+    "reference": "RMC 3-2023; RMC 4-2026",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)"
+  },
+  {
+    "id": "lt-ctb-008",
+    "subjectCode": "CTB",
+    "statement": "Under the EOPT Act, the Official Receipt remains the primary document for sales of services.",
+    "isTrue": false,
+    "correction": "The Invoice is the primary document for goods and services; the OR is only supplementary.",
+    "reference": "RA 11976; RR 7-2024",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)"
+  },
+  {
+    "id": "lt-ctb-009",
+    "subjectCode": "CTB",
+    "statement": "A non-VAT seller may cover sales below P500 with one daily aggregate invoice, unless a buyer asks for an invoice.",
+    "isTrue": true,
+    "correction": "An invoice must still be issued on request, whatever the amount.",
+    "reference": "RR 7-2024",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)"
+  },
+  {
+    "id": "lt-ctb-010",
+    "subjectCode": "CTB",
+    "statement": "A VAT-registered seller needs to issue an invoice only for sales of P500 or more.",
+    "isTrue": false,
+    "correction": "VAT-registered sellers issue a VAT invoice for every sale regardless of amount.",
+    "reference": "RR 7-2024",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)"
+  },
+  {
+    "id": "lt-ctb-011",
+    "subjectCode": "CTB",
+    "statement": "Micro taxpayers are exempt from the mandatory e-invoicing deadline of Dec 31, 2026.",
+    "isTrue": true,
+    "correction": "Coverage starts with small taxpayers in e-commerce, LTS, Large and CAS users.",
+    "reference": "RR 11-2025 as amended by RR 26-2025; RMC 98-2026",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)"
+  },
+  {
+    "id": "lt-ctb-012",
+    "subjectCode": "CTB",
+    "statement": "Under RR 6-2026, invoices printed before the CWT rule must be destroyed and reprinted.",
+    "isTrue": false,
+    "correction": "Existing invoices may be used until consumed if stamped 'Less: Withholding Tax / CWT'.",
+    "reference": "RR 6-2026; RMC 112-2026",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)"
+  },
+  {
+    "id": "lt-ctb-013",
+    "subjectCode": "CTB",
+    "statement": "A VAT-inclusive purchase of P11,200 with a valid VAT invoice carries P1,200 of input VAT.",
+    "isTrue": true,
+    "correction": "11,200 / 1.12 = 10,000; 12% of that is 1,200.",
+    "reference": "NIRC Sec. 110",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)"
+  },
+  {
+    "id": "lt-ctb-014",
+    "subjectCode": "CTB",
+    "statement": "All CRM/POS systems must show CWT on invoices by Dec 31, 2026.",
+    "isTrue": false,
+    "correction": "Dec 31, 2026 is for CAS/CBA and e-invoicing systems; other CRM/POS have until Mar 31, 2027.",
+    "reference": "RMC 112-2026",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)"
+  },
+  {
+    "id": "lt-ctb-015",
+    "subjectCode": "CTB",
+    "statement": "VAT-registered taxpayers no longer file a monthly 2550M; they file only the quarterly 2550Q.",
+    "isTrue": true,
+    "correction": "Monthly VAT returns stopped from Jan 1, 2023.",
+    "reference": "NIRC Sec. 114 as amended by TRAIN",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)"
+  },
+  {
+    "id": "lt-ctb-016",
+    "subjectCode": "CTB",
+    "statement": "The 2550Q is due on the 20th day after the close of the quarter.",
+    "isTrue": false,
+    "correction": "It is due on the 25th day after the quarter's close.",
+    "reference": "NIRC Sec. 114(A)",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)"
+  },
+  {
+    "id": "lt-ctb-017",
+    "subjectCode": "CTB",
+    "statement": "The Sec. 116 percentage tax rate in 2026 is 1% of gross sales.",
+    "isTrue": false,
+    "correction": "The 1% rate ended June 30, 2023; it is 3%.",
+    "reference": "NIRC Sec. 116; RA 11534",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)"
+  },
+  {
+    "id": "lt-ctb-018",
+    "subjectCode": "CTB",
+    "statement": "A taxpayer on the 8% income tax option does not file 2551Q for that business.",
+    "isTrue": true,
+    "correction": "The 8% tax is in lieu of graduated income tax and percentage tax.",
+    "reference": "NIRC Sec. 24(A)(2)(b)",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)"
+  },
+  {
+    "id": "lt-ctb-019",
+    "subjectCode": "CTB",
+    "statement": "Input VAT on purchases used for VAT-exempt sales can be credited against output VAT.",
+    "isTrue": false,
+    "correction": "It is not creditable; it becomes part of cost or expense.",
+    "reference": "NIRC Sec. 110(A)",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)"
+  },
+  {
+    "id": "lt-ctb-020",
+    "subjectCode": "CTB",
+    "statement": "Under the EOPT Act, VAT on services is based on gross sales rather than gross receipts.",
+    "isTrue": true,
+    "correction": "Output VAT is recognized when the service is invoiced, even before collection.",
+    "reference": "NIRC Sec. 108 as amended by RA 11976; RR 3-2024",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)"
+  },
+  {
+    "id": "lt-ctb-021",
+    "subjectCode": "CTB",
+    "statement": "Excess input VAT for a quarter may be carried over to the next quarter.",
+    "isTrue": true,
+    "correction": "It is applied against later output VAT.",
+    "reference": "NIRC Sec. 110(B)",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)"
+  },
+  {
+    "id": "lt-ctb-022",
+    "subjectCode": "CTB",
+    "statement": "The 1601-C for December compensation is due on January 10.",
+    "isTrue": false,
+    "correction": "The December 1601-C is due on January 15.",
+    "reference": "RR 2-98 as amended",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)"
+  },
+  {
+    "id": "lt-ctb-023",
+    "subjectCode": "CTB",
+    "statement": "Employers must give employees BIR Form 2316 on or before January 31.",
+    "isTrue": true,
+    "correction": "It also supports substituted filing for qualified employees.",
+    "reference": "RR 2-98 Sec. 2.83.1 as amended",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)"
+  },
+  {
+    "id": "lt-ctb-024",
+    "subjectCode": "CTB",
+    "statement": "Form 0619-E is filed for all three months of each quarter.",
+    "isTrue": false,
+    "correction": "0619-E covers only the first two months; the quarter is closed with 1601-EQ.",
+    "reference": "RR 2-98 as amended",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)"
+  },
+  {
+    "id": "lt-ctb-025",
+    "subjectCode": "CTB",
+    "statement": "A purely self-employed 8% taxpayer deducts P250,000 from gross sales; a mixed-income earner does not.",
+    "isTrue": true,
+    "correction": "Mixed-income earners pay 8% on gross business sales with no P250,000 reduction.",
+    "reference": "NIRC Sec. 24(A)(2)",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)"
+  },
+  {
+    "id": "lt-ctb-026",
+    "subjectCode": "CTB",
+    "statement": "Since the EOPT Act, a payor who fails to withhold expanded withholding tax is no longer liable for it.",
+    "isTrue": false,
+    "correction": "Only the disallowance of the expense was removed (Sec. 34(K) repealed); the agent stays liable.",
+    "reference": "RA 11976; NIRC Sec. 251",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)"
+  },
+  {
+    "id": "lt-ctb-027",
+    "subjectCode": "CTB",
+    "statement": "For individuals, the OSD is 40% of gross sales or receipts.",
+    "isTrue": true,
+    "correction": "It replaces itemized deductions; for corporations it is 40% of gross income.",
+    "reference": "NIRC Sec. 34(L)",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)"
+  },
+  {
+    "id": "lt-ctb-028",
+    "subjectCode": "CTB",
+    "statement": "Individuals file 1701Q for all four quarters of the year.",
+    "isTrue": false,
+    "correction": "1701Q covers Q1 to Q3; the fourth quarter is part of the annual 1701/1701A.",
+    "reference": "NIRC Sec. 74",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)"
+  },
+  {
+    "id": "lt-ctb-029",
+    "subjectCode": "CTB",
+    "statement": "A micro taxpayer who pays late faces a 25% surcharge.",
+    "isTrue": false,
+    "correction": "Micro and small taxpayers pay a 10% surcharge (50% if willful or fraudulent).",
+    "reference": "NIRC Sec. 248; RR 6-2024",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)"
+  },
+  {
+    "id": "lt-ctb-030",
+    "subjectCode": "CTB",
+    "statement": "Interest on unpaid tax for medium and large taxpayers is 12% a year.",
+    "isTrue": true,
+    "correction": "It is double the legal rate; micro and small taxpayers pay 6%.",
+    "reference": "NIRC Sec. 249; RR 6-2024",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)"
+  },
+  {
+    "id": "lt-ctb-031",
+    "subjectCode": "CTB",
+    "statement": "Filing a return with an agent bank outside the taxpayer's RDO draws a 25% surcharge.",
+    "isTrue": false,
+    "correction": "Under the EOPT Act, taxpayers may file and pay anywhere; the wrong-venue surcharge was removed.",
+    "reference": "RA 11976; RR 4-2024",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)"
+  },
+  {
+    "id": "lt-ctb-032",
+    "subjectCode": "CTB",
+    "statement": "A filing deadline that falls on a Saturday moves to the next working day.",
+    "isTrue": true,
+    "correction": "The same applies to holidays.",
+    "reference": "BIR tax calendar rule",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)"
+  },
+  {
+    "id": "lt-ctb-033",
+    "subjectCode": "CTB",
+    "statement": "The annual income tax return of individuals is due May 15 every year.",
+    "isTrue": false,
+    "correction": "It is due April 15; May 15, 2026 was a one-time extension for CY2025 returns.",
+    "reference": "NIRC Sec. 51; RMC 30-2026",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)"
+  },
+  {
+    "id": "lt-ctb-034",
+    "subjectCode": "CTB",
+    "statement": "Micro taxpayers may apply for one-time abatement under RR 4-2026 by paying a P5,000 fee through Form 0605.",
+    "isTrue": true,
+    "correction": "It covers cases up to P80,000 per year and is available until Dec 31, 2026.",
+    "reference": "RR 4-2026",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)"
+  },
+  {
+    "id": "lt-ctb-035",
+    "subjectCode": "CTB",
+    "statement": "A taxpayer has 30 days from receipt of a FLD/FAN to file a protest.",
+    "isTrue": true,
+    "correction": "Documents for reinvestigation follow within 60 days of the protest.",
+    "reference": "NIRC Sec. 228",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)"
+  }
+]

@@ -1,1 +1,317 @@
-[]
+[
+  {
+    "id": "gl-ctt-001",
+    "subjectCode": "CTT",
+    "answer": "GRADUATED",
+    "clue": "Kind of rate table running from 0% to 35% for individuals",
+    "meaning": "Rate scale where higher income brackets bear higher tax rates",
+    "reference": "NIRC Sec. 24(A)(2) as amended by RA 10963",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "gl-ctt-002",
+    "subjectCode": "CTT",
+    "answer": "DEMINIMIS",
+    "clue": "Small employee benefits such as rice and laundry allowances, tax-free",
+    "meaning": "Small-value benefits given for employee welfare, exempt within RR 29-2025 ceilings",
+    "reference": "RR 29-2025",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "gl-ctt-003",
+    "subjectCode": "CTT",
+    "answer": "THIRTEENTH",
+    "clue": "Month-pay benefit excluded with others up to P90,000",
+    "meaning": "Extra one-month pay required by law; part of the P90,000 excluded benefits",
+    "reference": "NIRC Sec. 32(B)(7)(e) as amended by RA 10963",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "gl-ctt-004",
+    "subjectCode": "CTT",
+    "answer": "MIXED",
+    "clue": "Earner with both compensation and business income",
+    "meaning": "Describes an individual earning salary and business or professional income",
+    "reference": "RR 8-2018",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "gl-ctt-005",
+    "subjectCode": "CTT",
+    "answer": "ROYALTY",
+    "clue": "Payment for use of a copyright; 10% final tax if from books",
+    "meaning": "Payment for the use of intellectual property; generally 20% final tax for individuals",
+    "reference": "NIRC Sec. 24(B)(1)",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "gl-ctt-006",
+    "subjectCode": "CTT",
+    "answer": "DIVIDEND",
+    "clue": "Corporate profit distribution taxed at 10% final for resident citizens",
+    "meaning": "Distribution of corporate earnings to shareholders",
+    "reference": "NIRC Sec. 24(B)(2)",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "gl-ctt-007",
+    "subjectCode": "CTT",
+    "answer": "EXCLUSION",
+    "clue": "Item left out of gross income, like 13th-month pay within the cap",
+    "meaning": "Income not counted in gross income because the law removes it",
+    "reference": "NIRC Sec. 32(B)",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "gl-ctt-008",
+    "subjectCode": "CTT",
+    "answer": "DOMESTIC",
+    "clue": "Corporation created under Philippine law, taxed on worldwide income",
+    "meaning": "Organized in the Philippines; taxed on income from all sources",
+    "reference": "NIRC Sec. 22(C), 27(A)",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "gl-ctt-009",
+    "subjectCode": "CTT",
+    "answer": "ARBITRAGE",
+    "clue": "Rule cutting interest expense by 20% of interest income under final tax",
+    "meaning": "Gain from borrowing and investing funds; limits deductible interest",
+    "reference": "NIRC Sec. 34(B)(1) as amended by RA 11534",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "gl-ctt-010",
+    "subjectCode": "CTT",
+    "answer": "ITEMIZED",
+    "clue": "Deduction method needing receipts; the alternative to OSD",
+    "meaning": "Deductions claimed one by one and supported by documents",
+    "reference": "NIRC Sec. 34(A)-(J)",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "gl-ctt-011",
+    "subjectCode": "CTT",
+    "answer": "NOLCO",
+    "clue": "Business loss carried over to the next 3 years",
+    "meaning": "Net operating loss carry-over deductible from gross income of later years",
+    "reference": "NIRC Sec. 34(D)(3)",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "gl-ctt-012",
+    "subjectCode": "CTT",
+    "answer": "MCIT",
+    "clue": "2% of gross income, payable from the 4th year if higher than RCIT",
+    "meaning": "Minimum corporate income tax compared with the regular rate each year",
+    "reference": "NIRC Sec. 27(E)",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "gl-ctt-013",
+    "subjectCode": "CTT",
+    "answer": "FIDUCIARY",
+    "clue": "Trustee or executor who files the income tax return of an estate or trust",
+    "meaning": "Person holding property in trust who handles its tax compliance",
+    "reference": "NIRC Sec. 60-65",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "gl-ctt-014",
+    "subjectCode": "CTT",
+    "answer": "MSME",
+    "clue": "Small enterprise class that may get 20% RCIT (P5M income, P100M assets)",
+    "meaning": "Micro, small or medium enterprise; qualifies for reduced corporate rate if tests met",
+    "reference": "NIRC Sec. 27(A) as amended by RA 11534",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "gl-ctt-015",
+    "subjectCode": "CTT",
+    "answer": "VANISHING",
+    "clue": "Deduction for property taxed again within 5 years of a prior transfer",
+    "meaning": "Previously-taxed-property deduction shrinking 20% per year over 5 years",
+    "reference": "NIRC Sec. 86(A)(2)",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "gl-ctt-016",
+    "subjectCode": "CTT",
+    "answer": "DECEDENT",
+    "clue": "Person whose death triggers estate tax",
+    "meaning": "The deceased person whose property passes to heirs",
+    "reference": "NIRC Sec. 84",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "gl-ctt-017",
+    "subjectCode": "CTT",
+    "answer": "DONEE",
+    "clue": "Recipient of a gift",
+    "meaning": "Person who receives property by donation",
+    "reference": "NIRC Sec. 98",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "gl-ctt-018",
+    "subjectCode": "CTT",
+    "answer": "ZONAL",
+    "clue": "BIR-set value per area used for CGT and DST on real property",
+    "meaning": "Value per square meter fixed by the BIR for real property in a location",
+    "reference": "NIRC Sec. 6(E)",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "gl-ctt-019",
+    "subjectCode": "CTT",
+    "answer": "ASSESSED",
+    "clue": "Value times the RPT rate; FMV multiplied by assessment level",
+    "meaning": "Taxable value of real property used to compute real property tax",
+    "reference": "LGC Sec. 199(c)",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "gl-ctt-020",
+    "subjectCode": "CTT",
+    "answer": "CEDULA",
+    "clue": "Common name for the community tax certificate",
+    "meaning": "Popular term for the community tax certificate issued by LGUs",
+    "reference": "LGC Sec. 156-163",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "gl-ctt-021",
+    "subjectCode": "CTT",
+    "answer": "CONVEYANCE",
+    "clue": "Deed transferring real property; DST at P15 per P1,000",
+    "meaning": "Instrument by which title to real property is transferred",
+    "reference": "NIRC Sec. 196",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "gl-ctt-022",
+    "subjectCode": "CTT",
+    "answer": "ZERORATED",
+    "clue": "VAT-taxable at 0%, with input VAT recoverable",
+    "meaning": "Sales taxed at 0% VAT, letting the seller credit or refund input tax",
+    "reference": "NIRC Sec. 106(A)(2), 108(B)",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "gl-ctt-023",
+    "subjectCode": "CTT",
+    "answer": "EXEMPT",
+    "clue": "Not subject to VAT and gives no input VAT credit",
+    "meaning": "Outside VAT coverage; related input VAT becomes part of cost",
+    "reference": "NIRC Sec. 109",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "gl-ctt-024",
+    "subjectCode": "CTT",
+    "answer": "INPUT",
+    "clue": "VAT paid on purchases, credited against output",
+    "meaning": "VAT passed on by suppliers, creditable against VAT on sales",
+    "reference": "NIRC Sec. 110",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "gl-ctt-025",
+    "subjectCode": "CTT",
+    "answer": "THRESHOLD",
+    "clue": "P3,000,000 sales level that triggers mandatory VAT registration",
+    "meaning": "Amount above which registration or a tax regime becomes required",
+    "reference": "NIRC Sec. 109(1)(CC), 236(G)",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "gl-ctt-026",
+    "subjectCode": "CTT",
+    "answer": "INVOICE",
+    "clue": "Primary sales document under EOPT for both goods and services",
+    "meaning": "Written account of goods sold or services rendered; required for each sale",
+    "reference": "NIRC Sec. 113, 237 as amended by RA 11976; RR 7-2024",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "gl-ctt-027",
+    "subjectCode": "CTT",
+    "answer": "NRDSP",
+    "clue": "Foreign digital provider that registers and remits 12% VAT on B2C sales",
+    "meaning": "Non-resident digital service provider covered by RA 12023",
+    "reference": "RA 12023; RR 3-2025",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "gl-ctt-028",
+    "subjectCode": "CTT",
+    "answer": "FRANCHISE",
+    "clue": "Privilege for gas, water, radio or TV operators; percentage-taxed",
+    "meaning": "Government grant to operate a public utility; subject to percentage tax",
+    "reference": "NIRC Sec. 119",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "gl-ctt-029",
+    "subjectCode": "CTT",
+    "answer": "ALPHALIST",
+    "clue": "Alphabetical list of payees attached to 1604-C or 1604-E",
+    "meaning": "Alphabetical list of employees or payees with income and tax withheld",
+    "reference": "RR 2-2015; RR 2-98",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "gl-ctt-030",
+    "subjectCode": "CTT",
+    "answer": "SURCHARGE",
+    "clue": "25% civil addition (10% for micro/small) on late tax",
+    "meaning": "Civil penalty added to tax due for late filing or payment",
+    "reference": "NIRC Sec. 248 as amended by RA 11976",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "gl-ctt-031",
+    "subjectCode": "CTT",
+    "answer": "COMPROMISE",
+    "clue": "Penalty amount paid in settlement of a violation instead of prosecution",
+    "meaning": "Settlement of a tax violation by paying an agreed amount",
+    "reference": "NIRC Sec. 204; RMO 7-2015",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "gl-ctt-032",
+    "subjectCode": "CTT",
+    "answer": "CREDITABLE",
+    "clue": "Kind of withholding tax that payees credit against income tax due",
+    "meaning": "Describes tax withheld that is an advance payment of the payee's income tax",
+    "reference": "RR 2-98 Sec. 2.57(B)",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "gl-ctt-033",
+    "subjectCode": "CTT",
+    "answer": "EXPANDED",
+    "clue": "Name for creditable withholding remitted on 0619-E and 1601-EQ",
+    "meaning": "Describes the system of creditable withholding on business income payments",
+    "reference": "RR 2-98 Sec. 2.57.2",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "gl-ctt-034",
+    "subjectCode": "CTT",
+    "answer": "ANNUALIZE",
+    "clue": "Employers do this to compute year-end withholding on compensation",
+    "meaning": "To compute tax on full-year figures so withholding matches annual tax",
+    "reference": "RR 11-2018; RR 2-98 Sec. 2.79",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "gl-ctt-035",
+    "subjectCode": "CTT",
+    "answer": "QAP",
+    "clue": "Payee list attached to the quarterly 1601-EQ",
+    "meaning": "Quarterly alphalist of payees filed with quarterly withholding returns",
+    "reference": "RR 2-2015",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  }
+]

@@ -1,1 +1,317 @@
-[]
+[
+  {
+    "id": "gl-cb-001",
+    "subjectCode": "CB",
+    "answer": "JOURNAL",
+    "clue": "Book of original entry, entries kept in date order",
+    "meaning": "Chronological record where each transaction is first entered as debits and credits",
+    "reference": "Accounting cycle: journalizing",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "gl-cb-002",
+    "subjectCode": "CB",
+    "answer": "LEDGER",
+    "clue": "Book of final entry grouping balances by account",
+    "meaning": "Collection of all accounts showing each one's increases, decreases and balance",
+    "reference": "Accounting cycle: posting",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "gl-cb-003",
+    "subjectCode": "CB",
+    "answer": "POSTING",
+    "clue": "Transferring journal amounts to each account",
+    "meaning": "The step that moves journal debits and credits to the accounts they affect",
+    "reference": "Accounting cycle",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "gl-cb-004",
+    "subjectCode": "CB",
+    "answer": "DRAWING",
+    "clue": "Owner's personal withdrawals; closed to Capital",
+    "meaning": "Temporary equity account for assets the proprietor takes for personal use",
+    "reference": "Sole proprietorship equity",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "gl-cb-005",
+    "subjectCode": "CB",
+    "answer": "INVOICE",
+    "clue": "Primary document for a sale under EOPT",
+    "meaning": "Written proof of a sale of goods or services; the main basis for recording revenue",
+    "reference": "RA 11976 (EOPT); RR 7-2024",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "gl-cb-006",
+    "subjectCode": "CB",
+    "answer": "DISCOUNT",
+    "clue": "2/10, n/30 grants this for paying early",
+    "meaning": "Price reduction; the cash kind rewards prompt payment, the trade kind is never booked",
+    "reference": "Merchandising transactions",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "gl-cb-007",
+    "subjectCode": "CB",
+    "answer": "CAPITAL",
+    "clue": "Owner's equity account of a sole proprietor",
+    "meaning": "The proprietor's claim on assets: investments plus income less withdrawals",
+    "reference": "Accounting equation",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "gl-cb-008",
+    "subjectCode": "CB",
+    "answer": "ACCRUAL",
+    "clue": "Earned or incurred but not yet collected or paid",
+    "meaning": "Revenue or expense recognized before cash changes hands, e.g., unpaid salaries",
+    "reference": "Adjusting entries",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "gl-cb-009",
+    "subjectCode": "CB",
+    "answer": "DEFERRAL",
+    "clue": "Cash moves first; revenue or expense is recognized later",
+    "meaning": "Postponed recognition, such as prepaid rent or advance customer collections",
+    "reference": "Adjusting entries",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "gl-cb-010",
+    "subjectCode": "CB",
+    "answer": "PREPAID",
+    "clue": "Expense paid in advance; an asset until used up",
+    "meaning": "Describes insurance or rent paid ahead and shown as an asset until consumed",
+    "reference": "Adjusting entries: asset method",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "gl-cb-011",
+    "subjectCode": "CB",
+    "answer": "UNEARNED",
+    "clue": "Revenue collected before the service is performed",
+    "meaning": "Describes advance collections, a liability until the work is done",
+    "reference": "Adjusting entries: liability method",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "gl-cb-012",
+    "subjectCode": "CB",
+    "answer": "WORKSHEET",
+    "clue": "Ten-column working paper used before statements",
+    "meaning": "Columnar tool that organizes the trial balance, adjustments and statement figures",
+    "reference": "Accounting cycle",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "gl-cb-013",
+    "subjectCode": "CB",
+    "answer": "CLOSING",
+    "clue": "Entries that zero out revenue, expense and Drawing",
+    "meaning": "End-of-period entries transferring temporary accounts to Capital",
+    "reference": "Accounting cycle",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "gl-cb-014",
+    "subjectCode": "CB",
+    "answer": "REVERSING",
+    "clue": "Optional first-day entry that undoes an accrual",
+    "meaning": "Describes entries dated next period that flip certain adjustments",
+    "reference": "Accounting cycle (optional step)",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "gl-cb-015",
+    "subjectCode": "CB",
+    "answer": "LIQUIDITY",
+    "clue": "Ability to pay obligations as they fall due soon",
+    "meaning": "Short-term debt-paying ability, measured by the current and quick ratios",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "gl-cb-016",
+    "subjectCode": "CB",
+    "answer": "TURNOVER",
+    "clue": "How many times inventory or receivables cycle a year",
+    "meaning": "Ratio of COGS or credit sales to the average balance of the related asset",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "gl-cb-017",
+    "subjectCode": "CB",
+    "answer": "VERTICAL",
+    "clue": "Analysis showing each line as % of sales or total assets",
+    "meaning": "Common-size analysis of a single period against one base figure",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "gl-cb-018",
+    "subjectCode": "CB",
+    "answer": "HORIZONTAL",
+    "clue": "Trend analysis comparing an item across years",
+    "meaning": "Analysis of peso and percentage changes in the same item between periods",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "gl-cb-019",
+    "subjectCode": "CB",
+    "answer": "MICRO",
+    "clue": "Entity tier at ₱3M or less; may use the income tax basis",
+    "meaning": "Smallest SEC reporting tier, with assets and liabilities of ₱3 million or less",
+    "reference": "SEC MC 5-2018; SEC MC 4-2026",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "gl-cb-020",
+    "subjectCode": "CB",
+    "answer": "CLASSIFIED",
+    "clue": "Balance sheet split into current and noncurrent",
+    "meaning": "Describes a statement of financial position grouped into current and noncurrent",
+    "reference": "PFRS for Small Entities; PAS 1 concepts",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "gl-cb-021",
+    "subjectCode": "CB",
+    "answer": "QUICK",
+    "clue": "Acid-test ratio leaving out inventory and prepaids",
+    "meaning": "Ratio of cash, short-term investments and receivables to current liabilities",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "gl-cb-022",
+    "subjectCode": "CB",
+    "answer": "IMPREST",
+    "clue": "Fixed-amount petty cash fund restored when replenished",
+    "meaning": "Fund system where the fund balance stays constant and spending is replaced",
+    "reference": "Internal control over cash",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "gl-cb-023",
+    "subjectCode": "CB",
+    "answer": "TRANSIT",
+    "clue": "Deposits ___: booked but not yet credited by the bank",
+    "meaning": "In motion; used for deposits recorded by the depositor but not yet by the bank",
+    "reference": "Bank reconciliation",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "gl-cb-024",
+    "subjectCode": "CB",
+    "answer": "SLIDE",
+    "clue": "Error from shifting the decimal point, e.g., 1,250 as 125",
+    "meaning": "Misplaced-decimal mistake; its difference is evenly divisible by 9",
+    "reference": "Error correction",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "gl-cb-025",
+    "subjectCode": "CB",
+    "answer": "NSF",
+    "clue": "Bounced customer check; deduct from the book balance",
+    "meaning": "Not sufficient funds: a deposited check the drawee bank refused to pay",
+    "reference": "Bank reconciliation",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "gl-cb-026",
+    "subjectCode": "CB",
+    "answer": "LAPPING",
+    "clue": "Hiding stolen collections with later customers' payments",
+    "meaning": "Fraud where one customer's receipts cover another's earlier diverted payment",
+    "reference": "Internal control over cash",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "gl-cb-027",
+    "subjectCode": "CB",
+    "answer": "KITING",
+    "clue": "Hiding a cash shortage with transfers between banks",
+    "meaning": "Fraud exploiting float, counting the same funds in two bank accounts",
+    "reference": "Internal control over cash",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "gl-cb-028",
+    "subjectCode": "CB",
+    "answer": "RECONCILE",
+    "clue": "Bring book and bank cash balances into agreement",
+    "meaning": "To explain and adjust the differences between two records of one balance",
+    "reference": "Bank reconciliation",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "gl-cb-029",
+    "subjectCode": "CB",
+    "answer": "VOUCHER",
+    "clue": "Approved form that must back every check issued",
+    "meaning": "Document authorizing a payment, supported by invoice and receiving report",
+    "reference": "Voucher system",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "gl-cb-030",
+    "subjectCode": "CB",
+    "answer": "SUBSIDIARY",
+    "clue": "Ledger detailing each customer's or creditor's balance",
+    "meaning": "Supporting ledger whose individual balances add up to a general ledger total",
+    "reference": "Special journals",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "gl-cb-031",
+    "subjectCode": "CB",
+    "answer": "CONTROL",
+    "clue": "General ledger account summarizing a sub-ledger",
+    "meaning": "Account whose balance equals the total of its supporting customer or creditor ledger",
+    "reference": "Special journals",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "gl-cb-032",
+    "subjectCode": "CB",
+    "answer": "REGISTER",
+    "clue": "Voucher ___ or check ___ in the voucher system",
+    "meaning": "Book listing approved vouchers or checks issued, in numerical order",
+    "reference": "Voucher system",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "gl-cb-033",
+    "subjectCode": "CB",
+    "answer": "LOOSELEAF",
+    "clue": "Bound-at-year-end books needing a BIR permit",
+    "meaning": "Describes books kept on separate printed pages, bound and registered after year-end",
+    "reference": "NIRC Sec. 232; RMC 4-2026 (ORUS)",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "gl-cb-034",
+    "subjectCode": "CB",
+    "answer": "RECEIPT",
+    "clue": "Supplementary document after EOPT, no longer primary",
+    "meaning": "Acknowledgment of payment; under RR 7-2024 it supports but does not replace an invoice",
+    "reference": "RA 11976 (EOPT); RR 7-2024",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "gl-cb-035",
+    "subjectCode": "CB",
+    "answer": "PAYROLL",
+    "clue": "Register listing employees' gross pay, deductions, net",
+    "meaning": "Record of salaries earned and the amounts withheld from each employee",
+    "reference": "Payroll accounting",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  }
+]

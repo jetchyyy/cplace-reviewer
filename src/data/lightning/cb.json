@@ -1,1 +1,317 @@
-[]
+[
+  {
+    "id": "lt-cb-001",
+    "subjectCode": "CB",
+    "statement": "Under the expanded accounting equation, the Drawing account has a normal credit balance.",
+    "isTrue": false,
+    "correction": "Drawing has a normal DEBIT balance because it reduces owner's equity.",
+    "reference": "Accounting equation; normal balances",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "lt-cb-002",
+    "subjectCode": "CB",
+    "statement": "Freight-in on merchandise purchases is part of the cost of purchases, not a selling expense.",
+    "isTrue": true,
+    "correction": "Freight-in is added to net purchases; freight-out is the selling expense.",
+    "reference": "Merchandising transactions",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "lt-cb-003",
+    "subjectCode": "CB",
+    "statement": "Under FOB destination, the buyer owns the goods while they are in transit.",
+    "isTrue": false,
+    "correction": "Under FOB destination the SELLER owns goods in transit; under FOB shipping point the buyer does.",
+    "reference": "Merchandising transactions: FOB terms",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "lt-cb-004",
+    "subjectCode": "CB",
+    "statement": "Under the EOPT Act, the official receipt is the primary document for recording a sale of services.",
+    "isTrue": false,
+    "correction": "The INVOICE is the primary document for goods and services; the official receipt is only supplementary.",
+    "reference": "RA 11976 (EOPT); RR 7-2024",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "lt-cb-005",
+    "subjectCode": "CB",
+    "statement": "A trial balance still balances if a transaction is omitted entirely from the journal.",
+    "isTrue": true,
+    "correction": "Omitting both the debit and the credit keeps the totals equal, so the trial balance cannot detect it.",
+    "reference": "Trial balance limitations",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "lt-cb-006",
+    "subjectCode": "CB",
+    "statement": "Trade discounts are recorded in a separate Sales Discounts account.",
+    "isTrue": false,
+    "correction": "Trade discounts are not recorded; the sale is booked at the net invoice price. Only cash discounts are recorded.",
+    "reference": "Merchandising transactions: discounts",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "lt-cb-007",
+    "subjectCode": "CB",
+    "statement": "Under a perpetual inventory system, cost of goods sold is recorded at the time of each sale.",
+    "isTrue": true,
+    "correction": "Each sale debits Cost of Goods Sold and credits Merchandise Inventory.",
+    "reference": "Perpetual inventory system",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "lt-cb-008",
+    "subjectCode": "CB",
+    "statement": "Accrued salaries at year-end are recorded by debiting Salaries Expense and crediting Salaries Payable.",
+    "isTrue": true,
+    "correction": "The expense was incurred this period but is unpaid, so a liability is set up.",
+    "reference": "Adjusting entries: accruals",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "lt-cb-009",
+    "subjectCode": "CB",
+    "statement": "When prepayments are first recorded as expenses, the adjusting entry debits the expense for the used portion.",
+    "isTrue": false,
+    "correction": "Under the expense method, the adjustment sets up the UNUSED portion: Dr Prepaid; Cr Expense.",
+    "reference": "Adjusting entries: expense method",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "lt-cb-010",
+    "subjectCode": "CB",
+    "statement": "Unearned revenue is a liability until the related service is performed.",
+    "isTrue": true,
+    "correction": "The business owes the service; it becomes revenue as the work is done.",
+    "reference": "Adjusting entries: deferrals",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "lt-cb-011",
+    "subjectCode": "CB",
+    "statement": "Under the allowance method, writing off a specific uncollectible account reduces the net realizable value of receivables.",
+    "isTrue": false,
+    "correction": "The write-off debits Allowance and credits Accounts Receivable, so net receivables are unchanged.",
+    "reference": "Bad debts: allowance method",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "lt-cb-012",
+    "subjectCode": "CB",
+    "statement": "The post-closing trial balance contains only real (permanent) accounts.",
+    "isTrue": true,
+    "correction": "Revenues, expenses, Drawing and Income Summary are all zero after closing.",
+    "reference": "Accounting cycle: post-closing trial balance",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "lt-cb-013",
+    "subjectCode": "CB",
+    "statement": "Closing entries transfer the Drawing account balance to Income Summary.",
+    "isTrue": false,
+    "correction": "Drawing is closed DIRECTLY to Capital, since it is not an expense.",
+    "reference": "Closing entries",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "lt-cb-014",
+    "subjectCode": "CB",
+    "statement": "Reversing entries are optional and are dated the first day of the next accounting period.",
+    "isTrue": true,
+    "correction": "They simplify routine entries next period; skipping them gives the same results.",
+    "reference": "Reversing entries",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "lt-cb-015",
+    "subjectCode": "CB",
+    "statement": "A single-step income statement shows gross profit as a separate subtotal.",
+    "isTrue": false,
+    "correction": "Gross profit appears on the MULTI-STEP income statement; the single-step format has no subtotals.",
+    "reference": "Income statement formats",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "lt-cb-016",
+    "subjectCode": "CB",
+    "statement": "The quick ratio leaves inventories and prepaid expenses out of the numerator.",
+    "isTrue": true,
+    "correction": "It uses cash, short-term investments and receivables only.",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "lt-cb-017",
+    "subjectCode": "CB",
+    "statement": "In vertical analysis of the income statement, every item is expressed as a percentage of net income.",
+    "isTrue": false,
+    "correction": "The base is NET SALES; for the balance sheet it is total assets.",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "lt-cb-018",
+    "subjectCode": "CB",
+    "statement": "PFRS for Small Entities applies to entities with total assets or liabilities above ₱350 million.",
+    "isTrue": false,
+    "correction": "It covers entities above ₱3 million up to ₱100 million; larger entities use PFRS for SMEs or full PFRS.",
+    "reference": "SEC MC 5-2018",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "lt-cb-019",
+    "subjectCode": "CB",
+    "statement": "A micro entity with total assets and liabilities of ₱3 million or less may use the income tax basis of accounting.",
+    "isTrue": true,
+    "correction": "It may also choose PFRS for Small Entities instead.",
+    "reference": "SEC MC 5-2018",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "lt-cb-020",
+    "subjectCode": "CB",
+    "statement": "Owner's withdrawals are reported as an expense on the income statement.",
+    "isTrue": false,
+    "correction": "Withdrawals are deducted in the statement of changes in owner's equity, not on the income statement.",
+    "reference": "Statement of changes in owner's equity",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "lt-cb-021",
+    "subjectCode": "CB",
+    "statement": "SEC MC 4-2026 raised the threshold for mandatory audited financial statements from ₱600,000 to ₱3 million.",
+    "isTrue": true,
+    "correction": "Corporations at or below ₱3 million file with a sworn Statement of Management's Responsibility instead.",
+    "reference": "SEC MC 4-2026",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "lt-cb-022",
+    "subjectCode": "CB",
+    "statement": "A deposit in transit is added to the balance per bank statement.",
+    "isTrue": true,
+    "correction": "The bank has not yet credited it, so the bank side is increased.",
+    "reference": "Bank reconciliation",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "lt-cb-023",
+    "subjectCode": "CB",
+    "statement": "Outstanding checks are deducted from the balance per books.",
+    "isTrue": false,
+    "correction": "Outstanding checks are deducted from the balance per BANK; the books already recorded them.",
+    "reference": "Bank reconciliation",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "lt-cb-024",
+    "subjectCode": "CB",
+    "statement": "A bank service charge needs no journal entry because the bank has already recorded it.",
+    "isTrue": false,
+    "correction": "Book-side items need entries: Dr Bank Service Charge Expense; Cr Cash.",
+    "reference": "Bank reconciliation: adjusting entries",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "lt-cb-025",
+    "subjectCode": "CB",
+    "statement": "A trial balance difference evenly divisible by 9 may point to a transposition or slide error.",
+    "isTrue": true,
+    "correction": "Swapped digits or a misplaced decimal always give a difference divisible by 9.",
+    "reference": "Error correction",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "lt-cb-026",
+    "subjectCode": "CB",
+    "statement": "Petty cash expenses are journalized when the fund is replenished, not as each voucher is paid.",
+    "isTrue": true,
+    "correction": "Replenishment debits the expenses on the vouchers and credits Cash.",
+    "reference": "Petty cash (imprest) fund",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "lt-cb-027",
+    "subjectCode": "CB",
+    "statement": "Under the net worth method, net income equals ending capital minus beginning capital plus additional investments.",
+    "isTrue": false,
+    "correction": "Net income = Ending − Beginning capital + DRAWINGS − additional investments.",
+    "reference": "Incomplete records: net worth method",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "lt-cb-028",
+    "subjectCode": "CB",
+    "statement": "Overstating ending inventory overstates this year's net income and understates next year's.",
+    "isTrue": true,
+    "correction": "It is a counterbalancing error that corrects itself after two periods.",
+    "reference": "Error correction: counterbalancing errors",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "lt-cb-029",
+    "subjectCode": "CB",
+    "statement": "The total of the accounts receivable subsidiary ledger should equal the Accounts Receivable control account.",
+    "isTrue": true,
+    "correction": "Comparing them each month checks the posting accuracy.",
+    "reference": "Special journals: control accounts",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "lt-cb-030",
+    "subjectCode": "CB",
+    "statement": "In a voucher system, an approved voucher is first recorded in the check register with a credit to Cash.",
+    "isTrue": false,
+    "correction": "Approved vouchers go to the VOUCHER REGISTER (Cr Vouchers Payable); the check register records payment.",
+    "reference": "Voucher system",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "lt-cb-031",
+    "subjectCode": "CB",
+    "statement": "The sales journal total is posted at month-end as a debit to Accounts Receivable and a credit to Sales.",
+    "isTrue": true,
+    "correction": "Each line is also posted daily to the customer's subsidiary account.",
+    "reference": "Special journals: sales journal",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "lt-cb-032",
+    "subjectCode": "CB",
+    "statement": "If the purchases journal is used for credit purchases of merchandise, a cash purchase of supplies is also recorded there.",
+    "isTrue": false,
+    "correction": "Every cash payment goes to the CASH DISBURSEMENTS journal.",
+    "reference": "Special journals",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "lt-cb-033",
+    "subjectCode": "CB",
+    "statement": "Under EOPT, a non-VAT seller must issue an invoice for every sale regardless of amount.",
+    "isTrue": false,
+    "correction": "Non-VAT sellers must invoice sales of ₱500 or more; VAT-registered sellers invoice every sale.",
+    "reference": "RA 11976 (EOPT); RR 7-2024",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "lt-cb-034",
+    "subjectCode": "CB",
+    "statement": "Books of accounts must be audited by an independent CPA when annual gross sales exceed ₱3 million.",
+    "isTrue": true,
+    "correction": "This is NIRC Sec. 232 as amended by TRAIN; smaller taxpayers need not have their books audited.",
+    "reference": "NIRC Sec. 232 (RA 10963)",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "lt-cb-035",
+    "subjectCode": "CB",
+    "statement": "The employer's share of SSS, PhilHealth and Pag-IBIG contributions is an expense, not a deduction from employee pay.",
+    "isTrue": true,
+    "correction": "Dr Employee Benefits Expense; Cr the premiums payable. Only employee shares are withheld.",
+    "reference": "Payroll accounting",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  }
+]

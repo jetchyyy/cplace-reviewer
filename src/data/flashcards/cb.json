@@ -1,1 +1,492 @@
-[]
+[
+  {
+    "id": "fc-cb-001",
+    "subjectCode": "CB",
+    "question": "State the basic accounting equation and its expanded form for a sole proprietorship.",
+    "answer": "Basic: Assets = Liabilities + Owner's Equity. Expanded: Assets = Liabilities + Capital − Drawing + Revenue − Expenses. Every transaction keeps both sides equal.",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "fc-cb-002",
+    "subjectCode": "CB",
+    "question": "Which account types normally carry a debit balance, and which a credit balance?",
+    "answer": "Debit: assets, expenses and Drawing. Credit: liabilities, Capital and revenue. A contra account (e.g., Accumulated Depreciation, Sales Returns) carries the balance opposite its related account.",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "fc-cb-003",
+    "subjectCode": "CB",
+    "question": "How does the accrual basis differ from the cash basis of accounting?",
+    "answer": "Accrual basis records revenue when earned and expenses when incurred, regardless of cash flow. Cash basis records them only when cash is received or paid. PFRS-based statements use the accrual basis.",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "fc-cb-004",
+    "subjectCode": "CB",
+    "question": "What does the matching concept require?",
+    "answer": "Expenses are recognized in the same period as the revenue they helped generate. For example, the cost of goods sold is recognized in the period the related sale is recorded.",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "fc-cb-005",
+    "subjectCode": "CB",
+    "question": "Under the EOPT Act, what is the primary source document for recording a sale of goods or services?",
+    "answer": "The sales invoice. Under RA 11976 and RR 7-2024 the invoice is the sole primary document for both goods and services. An official receipt is only a supplementary document.",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "fc-cb-006",
+    "subjectCode": "CB",
+    "question": "What is posting, and what is the purpose of the posting reference (PR) column?",
+    "answer": "Posting transfers each journal debit and credit to the related ledger account. The PR column holds the account number in the journal and the journal page in the ledger, so entries can be traced both ways and none are posted twice.",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "fc-cb-007",
+    "subjectCode": "CB",
+    "question": "Name four errors that a trial balance will NOT detect.",
+    "answer": "(1) A transaction omitted entirely; (2) the same wrong amount recorded on both sides; (3) posting to the wrong account on the correct side; (4) two offsetting (compensating) errors. A balanced trial balance proves only that total debits equal total credits.",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "fc-cb-008",
+    "subjectCode": "CB",
+    "question": "How do the periodic and perpetual inventory systems differ in recording merchandise?",
+    "answer": "Periodic: purchases go to a Purchases account, and cost of goods sold is computed at period-end from a physical count. Perpetual: purchases go directly to Merchandise Inventory, and cost of goods sold is recorded at each sale.",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "fc-cb-009",
+    "subjectCode": "CB",
+    "question": "Merchandise of ₱50,000 is bought on terms 2/10, n/30 and paid within 8 days. How much is paid, and what is the discount?",
+    "answer": "A 2% discount of ₱1,000 applies because payment falls within the 10-day period, so ₱49,000 is paid. Under the periodic system: Dr Accounts Payable 50,000; Cr Purchase Discounts 1,000; Cr Cash 49,000.",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "fc-cb-010",
+    "subjectCode": "CB",
+    "question": "Who owns goods in transit, and who normally pays the freight, under FOB shipping point vs. FOB destination?",
+    "answer": "FOB shipping point: title passes to the buyer when the goods leave the seller, so the buyer owns goods in transit and bears the freight. FOB destination: title passes on delivery, so the seller owns goods in transit and bears the freight.",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "fc-cb-011",
+    "subjectCode": "CB",
+    "question": "How are freight-in and freight-out classified?",
+    "answer": "Freight-in (transportation on purchases) is added to the cost of purchases and becomes part of inventory and cost of goods sold. Freight-out (delivery of goods sold) is a selling expense.",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "fc-cb-012",
+    "subjectCode": "CB",
+    "question": "Give the formula for cost of goods sold under the periodic system.",
+    "answer": "COGS = Beginning inventory + Net purchases − Ending inventory. Net purchases = Purchases − Purchase returns and allowances − Purchase discounts + Freight-in.",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "fc-cb-013",
+    "subjectCode": "CB",
+    "question": "The owner withdraws ₱10,000 cash for personal use. What is the entry, and is it an expense?",
+    "answer": "Dr Drawing 10,000; Cr Cash 10,000. Drawing is not an expense: it reduces owner's equity directly and is closed to Capital at period-end.",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "fc-cb-014",
+    "subjectCode": "CB",
+    "question": "A VAT-registered merchandiser buys goods on account for ₱100,000 plus 12% VAT (periodic system). What is the entry?",
+    "answer": "Dr Purchases 100,000; Dr Input VAT 12,000; Cr Accounts Payable 112,000. Input VAT is an asset that is credited against Output VAT, which is a liability recorded on sales.",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "fc-cb-015",
+    "subjectCode": "CB",
+    "question": "List the steps of the accounting cycle in order.",
+    "answer": "Analyze source documents → journalize → post to the ledger → unadjusted trial balance → adjusting entries → adjusted trial balance (or worksheet) → prepare financial statements → closing entries → post-closing trial balance → optional reversing entries.",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "fc-cb-016",
+    "subjectCode": "CB",
+    "question": "Employees earn ₱2,000 per day. Three days are unpaid at December 31. What is the adjusting entry?",
+    "answer": "Dr Salaries Expense 6,000; Cr Salaries Payable 6,000. This records an accrued expense: incurred in the current period but not yet paid.",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "fc-cb-017",
+    "subjectCode": "CB",
+    "question": "What is accrued revenue, and how is it adjusted?",
+    "answer": "Accrued revenue is earned but not yet collected or billed, such as interest earned on a note. Dr Interest (or Accounts) Receivable; Cr Interest (or Service) Revenue.",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "fc-cb-018",
+    "subjectCode": "CB",
+    "question": "How do adjustments for prepaid expenses differ under the asset method and the expense method?",
+    "answer": "Asset method (initial debit to Prepaid): adjust for the USED part: Dr Expense; Cr Prepaid. Expense method (initial debit to Expense): adjust for the UNUSED part: Dr Prepaid; Cr Expense. Both end with the same balances.",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "fc-cb-019",
+    "subjectCode": "CB",
+    "question": "How do adjustments for unearned revenue differ under the liability method and the income method?",
+    "answer": "Liability method (initial credit to Unearned Revenue): adjust for the EARNED part: Dr Unearned Revenue; Cr Revenue. Income method (initial credit to Revenue): adjust for the UNEARNED part: Dr Revenue; Cr Unearned Revenue.",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "fc-cb-020",
+    "subjectCode": "CB",
+    "question": "Equipment costs ₱120,000, with a ₱12,000 residual value and a 6-year life. What is the annual straight-line depreciation and the entry?",
+    "answer": "(120,000 − 12,000) ÷ 6 = ₱18,000 per year. Dr Depreciation Expense 18,000; Cr Accumulated Depreciation 18,000.",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "fc-cb-021",
+    "subjectCode": "CB",
+    "question": "Under the allowance method, what are the entries to record estimated bad debts and to write off a specific account?",
+    "answer": "Estimate: Dr Bad Debts (Doubtful Accounts) Expense; Cr Allowance for Bad Debts. Write-off: Dr Allowance for Bad Debts; Cr Accounts Receivable. The write-off does not change net receivables or expense.",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "fc-cb-022",
+    "subjectCode": "CB",
+    "question": "The Supplies account shows ₱8,000, and a year-end count finds ₱2,500 on hand. What is the adjustment (asset method)?",
+    "answer": "Supplies used = 8,000 − 2,500 = ₱5,500. Dr Supplies Expense 5,500; Cr Supplies 5,500.",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "fc-cb-023",
+    "subjectCode": "CB",
+    "question": "Under the periodic system, how is merchandise inventory updated at period-end using Income Summary?",
+    "answer": "Remove beginning inventory: Dr Income Summary; Cr Merchandise Inventory. Set up ending inventory: Dr Merchandise Inventory; Cr Income Summary. Some textbooks place these in the adjusting columns, others in closing.",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "fc-cb-024",
+    "subjectCode": "CB",
+    "question": "What are the column pairs of a 10-column worksheet?",
+    "answer": "Unadjusted Trial Balance, Adjustments, Adjusted Trial Balance, Income Statement and Balance Sheet, each with a debit and a credit column.",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "fc-cb-025",
+    "subjectCode": "CB",
+    "question": "On a worksheet, how is net income found and entered?",
+    "answer": "Net income is the excess of the Income Statement credit column over its debit column. It is entered in the Income Statement debit column and the Balance Sheet credit column so that both pairs balance. A net loss is entered the opposite way.",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "fc-cb-026",
+    "subjectCode": "CB",
+    "question": "Describe the four closing entries for a sole proprietorship.",
+    "answer": "(1) Close revenues: Dr Revenues; Cr Income Summary. (2) Close expenses: Dr Income Summary; Cr Expenses. (3) Close Income Summary (net income): Dr Income Summary; Cr Capital. (4) Close Drawing: Dr Capital; Cr Drawing.",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "fc-cb-027",
+    "subjectCode": "CB",
+    "question": "What accounts appear on the post-closing trial balance?",
+    "answer": "Only real (permanent) accounts: assets, liabilities and the updated Capital. Revenue, expense, Drawing and Income Summary all have zero balances after closing.",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "fc-cb-028",
+    "subjectCode": "CB",
+    "question": "What are reversing entries, and when are they used?",
+    "answer": "They are optional entries dated the first day of the next period that reverse certain adjustments, typically accruals and deferrals recorded under the expense or income method. They let routine entries next period be recorded normally without splitting amounts.",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "fc-cb-029",
+    "subjectCode": "CB",
+    "question": "How does a single-step income statement differ from a multi-step income statement?",
+    "answer": "Single-step: all revenues are grouped and all expenses deducted in one step to get net income. Multi-step: shows subtotals such as net sales, gross profit and operating income, which suits merchandising businesses.",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "fc-cb-030",
+    "subjectCode": "CB",
+    "question": "Net sales are ₱500,000 and cost of goods sold is ₱320,000. What are gross profit and the gross profit rate?",
+    "answer": "Gross profit = 500,000 − 320,000 = ₱180,000. Gross profit rate = 180,000 ÷ 500,000 = 36%.",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "fc-cb-031",
+    "subjectCode": "CB",
+    "question": "How is net sales computed?",
+    "answer": "Net sales = Gross sales − Sales returns and allowances − Sales discounts. Sales returns, allowances and discounts are contra-revenue accounts with debit balances.",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "fc-cb-032",
+    "subjectCode": "CB",
+    "question": "Beginning capital ₱200,000, additional investment ₱50,000, net income ₱80,000, drawings ₱30,000. What is ending capital?",
+    "answer": "200,000 + 50,000 + 80,000 − 30,000 = ₱300,000. This is the statement of changes in owner's equity in summary form.",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "fc-cb-033",
+    "subjectCode": "CB",
+    "question": "When is an asset classified as current on a classified balance sheet?",
+    "answer": "When it is expected to be realized, sold or used within 12 months or the normal operating cycle, is held mainly for trading, or is unrestricted cash or a cash equivalent. All other assets are noncurrent.",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "fc-cb-034",
+    "subjectCode": "CB",
+    "question": "When is a liability classified as current?",
+    "answer": "When it is due to be settled within 12 months or the normal operating cycle, or is held mainly for trading, or the entity has no right to defer settlement beyond 12 months. Examples: accounts payable, accrued expenses, the current portion of long-term debt.",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "fc-cb-035",
+    "subjectCode": "CB",
+    "question": "Give the formulas for the current ratio and the quick (acid-test) ratio.",
+    "answer": "Current ratio = Current assets ÷ Current liabilities. Quick ratio = (Cash + Short-term investments + Net receivables) ÷ Current liabilities. The quick ratio leaves out inventory and prepaid expenses.",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "fc-cb-036",
+    "subjectCode": "CB",
+    "question": "Distinguish horizontal analysis from vertical analysis.",
+    "answer": "Horizontal analysis compares the same item across periods (peso and percentage change). Vertical analysis expresses each item as a percentage of a base within one period: net sales for the income statement, total assets for the balance sheet.",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "fc-cb-037",
+    "subjectCode": "CB",
+    "question": "How are inventory turnover and days in inventory computed?",
+    "answer": "Inventory turnover = Cost of goods sold ÷ Average inventory. Days in inventory = 365 ÷ Inventory turnover. A higher turnover means goods sell faster.",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "fc-cb-038",
+    "subjectCode": "CB",
+    "question": "How are receivable turnover and the average collection period computed?",
+    "answer": "Receivable turnover = Net credit sales ÷ Average accounts receivable. Average collection period = 365 ÷ Receivable turnover. Compare it with the credit terms granted.",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "fc-cb-039",
+    "subjectCode": "CB",
+    "question": "What are the three sections of a statement of cash flows? Classify a loan payment, a cash sale and a purchase of equipment.",
+    "answer": "Operating, investing and financing. A cash sale is operating, a purchase of equipment is investing, and repaying a loan's principal is financing.",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "fc-cb-040",
+    "subjectCode": "CB",
+    "question": "Which entities may use PFRS for Small Entities in the Philippines?",
+    "answer": "Under SEC MC 5-2018, it applies to entities with total assets or total liabilities above ₱3 million up to ₱100 million that are not publicly accountable. It is effective for annual periods beginning on or after 1 January 2019.",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "fc-cb-041",
+    "subjectCode": "CB",
+    "question": "What reporting options does a micro entity have?",
+    "answer": "A micro entity (total assets and liabilities of ₱3 million or less) may prepare its statements on the income tax basis, or it may choose PFRS for Small Entities.",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "fc-cb-042",
+    "subjectCode": "CB",
+    "question": "How did SEC MC 4-2026 change the audit requirement for small corporations?",
+    "answer": "It raised the threshold for mandatory audited financial statements to total assets or liabilities above ₱3 million (previously ₱600,000). Corporations at or below ₱3 million file their statements with a sworn Statement of Management's Responsibility instead of an auditor's report.",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "fc-cb-043",
+    "subjectCode": "CB",
+    "question": "What does segregation of duties mean for cash?",
+    "answer": "No single person should both handle cash and record it, or both authorize and make payments. Custody, recording and authorization are assigned to different employees, so an error or theft needs collusion to stay hidden.",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "fc-cb-044",
+    "subjectCode": "CB",
+    "question": "How is a petty cash (imprest) fund set up and replenished?",
+    "answer": "Set up: Dr Petty Cash Fund; Cr Cash. Replenish: debit the expenses shown on the paid vouchers and credit Cash. The Petty Cash Fund account is debited or credited only when the fund size changes.",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "fc-cb-045",
+    "subjectCode": "CB",
+    "question": "A ₱5,000 petty cash fund has paid vouchers of ₱4,200 and cash on hand of ₱760. What is the shortage and how is it recorded?",
+    "answer": "4,200 + 760 = 4,960, so ₱40 is short. On replenishment: Dr various expenses 4,200; Dr Cash Short and Over 40; Cr Cash 4,240. A debit balance in Cash Short and Over is an expense.",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "fc-cb-046",
+    "subjectCode": "CB",
+    "question": "In a bank reconciliation, which items adjust the bank balance and which adjust the book balance?",
+    "answer": "Bank side: deposits in transit (add), outstanding checks (deduct) and bank errors. Book side: bank collections and credit memos (add), service charges, NSF checks and debit memos (deduct), and errors in the depositor's books.",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "fc-cb-047",
+    "subjectCode": "CB",
+    "question": "Book balance ₱48,000; bank balance ₱52,300; deposit in transit ₱6,000; outstanding checks ₱9,500; service charge ₱200; NSF check ₱1,000; note collected by bank ₱2,000. What is the adjusted cash balance?",
+    "answer": "Bank: 52,300 + 6,000 − 9,500 = ₱48,800. Book: 48,000 + 2,000 − 200 − 1,000 = ₱48,800. The two sides agree at ₱48,800.",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "fc-cb-048",
+    "subjectCode": "CB",
+    "question": "Which reconciling items need journal entries, and what is the entry for an NSF check?",
+    "answer": "Only book-side items need entries, because the bank already recorded them. NSF check: Dr Accounts Receivable; Cr Cash. This reinstates the customer's balance.",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "fc-cb-049",
+    "subjectCode": "CB",
+    "question": "A ₱1,250 check paying a supplier was recorded in the books as ₱1,520. How is it reconciled and corrected?",
+    "answer": "Disbursements were overstated by ₱270, so add ₱270 to the book balance. Entry: Dr Cash 270; Cr Accounts Payable 270.",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "fc-cb-050",
+    "subjectCode": "CB",
+    "question": "What are transposition and slide errors, and how can they be spotted?",
+    "answer": "A transposition reverses digits (e.g., 540 entered as 450). A slide shifts the decimal point (e.g., 1,250 entered as 125). In both cases the difference between the trial balance totals is evenly divisible by 9.",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "fc-cb-051",
+    "subjectCode": "CB",
+    "question": "What is a counterbalancing error? Give an example.",
+    "answer": "An error that corrects itself over two periods. If ending inventory is overstated, this year's net income is overstated and next year's is understated by the same amount. Ending capital is correct at the end of the second year.",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "fc-cb-052",
+    "subjectCode": "CB",
+    "question": "Rent of ₱15,000 was wrongly debited to Utilities Expense, and the books are still open. What is the correcting entry?",
+    "answer": "Dr Rent Expense 15,000; Cr Utilities Expense 15,000. This moves the amount to the right account without reversing the whole entry.",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "fc-cb-053",
+    "subjectCode": "CB",
+    "question": "Using the net worth (capital comparison) method, how is net income computed? Ending capital ₱420,000, beginning ₱350,000, drawings ₱60,000, additional investment ₱40,000.",
+    "answer": "Net income = Ending capital − Beginning capital + Drawings − Additional investments = 420,000 − 350,000 + 60,000 − 40,000 = ₱90,000.",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "fc-cb-054",
+    "subjectCode": "CB",
+    "question": "How are credit sales reconstructed from incomplete records using the Accounts Receivable T-account?",
+    "answer": "Credit sales = Ending AR + Collections from customers + Write-offs + Sales returns on account − Beginning AR. All credits to AR plus the ending balance, minus the beginning balance, give the debits for the period.",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "fc-cb-055",
+    "subjectCode": "CB",
+    "question": "How is cash-basis revenue converted to accrual-basis revenue?",
+    "answer": "Accrual revenue = Cash collected from customers + Increase in receivables (or − decrease) + Decrease in unearned revenue (or − increase).",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "fc-cb-056",
+    "subjectCode": "CB",
+    "question": "How is a cash-basis expense converted to an accrual-basis expense?",
+    "answer": "Accrual expense = Cash paid + Increase in accrued liabilities (or − decrease) + Decrease in prepaid expenses (or − increase).",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "fc-cb-057",
+    "subjectCode": "CB",
+    "question": "Name the four common special journals and what each records.",
+    "answer": "Sales journal: sales of merchandise on account. Purchases journal: purchases of merchandise on account. Cash receipts journal: all cash received. Cash disbursements (payments) journal: all cash paid out.",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "fc-cb-058",
+    "subjectCode": "CB",
+    "question": "When special journals are used, which transactions still go to the general journal?",
+    "answer": "Transactions that fit no special journal: adjusting, closing and reversing entries, correcting entries, and sales returns or purchase returns on account (unless separate returns journals are kept), and similar non-cash items.",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "fc-cb-059",
+    "subjectCode": "CB",
+    "question": "What is the relationship between a control account and its subsidiary ledger?",
+    "answer": "The control account in the general ledger (e.g., Accounts Receivable) shows the total. The subsidiary ledger shows the balance of each customer or creditor. The subsidiary balances must add up to the control account.",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "fc-cb-060",
+    "subjectCode": "CB",
+    "question": "How is a sales journal posted?",
+    "answer": "Each amount is posted daily to the customer's account in the accounts receivable subsidiary ledger. The column total is posted at month-end as a debit to Accounts Receivable and a credit to Sales in the general ledger.",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "fc-cb-061",
+    "subjectCode": "CB",
+    "question": "What are the typical money columns of a cash receipts journal?",
+    "answer": "Debit columns: Cash and Sales Discounts. Credit columns: Accounts Receivable, Sales and Sundry (Other) Accounts. Sundry amounts are posted one by one, and the other column totals are posted at month-end.",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "fc-cb-062",
+    "subjectCode": "CB",
+    "question": "What is a combination journal, and who uses it?",
+    "answer": "A single multi-column book with special columns for frequent accounts (e.g., Cash, Service Revenue, Salaries Expense) plus Sundry columns. Small service businesses use it in place of separate special journals.",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "fc-cb-063",
+    "subjectCode": "CB",
+    "question": "What is the voucher system?",
+    "answer": "A control system for cash payments. Every obligation must be documented and approved on a voucher before a check is issued. The Vouchers Payable account replaces Accounts Payable.",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "fc-cb-064",
+    "subjectCode": "CB",
+    "question": "How do the voucher register and the check register differ?",
+    "answer": "Voucher register: records each approved voucher, with debits to the accounts charged and a credit to Vouchers Payable. Check register: records each payment, with a debit to Vouchers Payable and credits to Cash and Purchase Discounts.",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "fc-cb-065",
+    "subjectCode": "CB",
+    "question": "What is the unpaid vouchers file, and how does it serve as a subsidiary ledger?",
+    "answer": "It holds approved vouchers awaiting payment, usually filed by due date. Its total must equal the Vouchers Payable balance. Once paid, vouchers move to the paid vouchers file.",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "fc-cb-066",
+    "subjectCode": "CB",
+    "question": "What books of accounts does the BIR require, and when must they be audited by a CPA?",
+    "answer": "At minimum a journal and a ledger (or their equivalents), kept in manual, loose-leaf or computerized form. Under NIRC Sec. 232 as amended by TRAIN, they must be audited by an independent CPA when annual gross sales exceed ₱3 million. EOPT shortened the record retention period to 5 years.",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "fc-cb-067",
+    "subjectCode": "CB",
+    "question": "Under the EOPT Act and RR 7-2024, when must an invoice be issued?",
+    "answer": "VAT-registered sellers issue an invoice for every sale. Non-VAT sellers must issue one for each sale of ₱500 or more. The invoice is the primary document, and an official receipt is only supplementary.",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "fc-cb-068",
+    "subjectCode": "CB",
+    "question": "When must a business register for VAT, and what tax applies if it stays non-VAT?",
+    "answer": "VAT registration is required when annual gross sales exceed ₱3 million. A non-VAT business below the threshold pays the 3% percentage tax under NIRC Sec. 116, unless an eligible individual chooses the 8% income tax option.",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "fc-cb-069",
+    "subjectCode": "CB",
+    "question": "Give the general journal entry to record a payroll from gross to net pay.",
+    "answer": "Dr Salaries Expense (gross pay); Cr SSS, PhilHealth and Pag-IBIG Premiums Payable (employee shares); Cr Withholding Tax Payable; Cr Salaries Payable or Cash (net pay).",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "fc-cb-070",
+    "subjectCode": "CB",
+    "question": "How are the employer's contributions and 13th month pay recorded?",
+    "answer": "Employer shares: Dr Payroll (Employee Benefits) Expense; Cr SSS, PhilHealth and Pag-IBIG Payable. 13th month pay is at least 1/12 of total basic salary for the year, due on or before 24 December (PD 851), and is tax-exempt with other benefits up to ₱90,000.",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  }
+]

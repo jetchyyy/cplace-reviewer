@@ -1,1 +1,317 @@
-[]
+[
+  {
+    "id": "gl-ctb-001",
+    "subjectCode": "CTB",
+    "answer": "ORUS",
+    "clue": "BIR online portal for new registrations, updates and books of accounts (abbr.)",
+    "meaning": "Online Registration and Update System used for TIN, COR updates and books",
+    "reference": "RMC 3-2023; RMC 4-2026",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)"
+  },
+  {
+    "id": "gl-ctb-002",
+    "subjectCode": "CTB",
+    "answer": "LOOSELEAF",
+    "clue": "Books printed sheet by sheet, then bound and registered after year end",
+    "meaning": "Book type needing a Permit to Use; pages are bound within 15 days after year end",
+    "reference": "NIRC Sec. 232; RMC 4-2026",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)"
+  },
+  {
+    "id": "gl-ctb-003",
+    "subjectCode": "CTB",
+    "answer": "LEDGER",
+    "clue": "Book of final entry that summarizes postings by account",
+    "meaning": "Book grouping transactions per account; the general one is required",
+    "reference": "NIRC Sec. 232",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)"
+  },
+  {
+    "id": "gl-ctb-004",
+    "subjectCode": "CTB",
+    "answer": "JOURNAL",
+    "clue": "Book of original entry; VAT sellers also keep sales and purchase ones",
+    "meaning": "Chronological book of original entry, e.g., general, sales or purchase",
+    "reference": "NIRC Sec. 232",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)"
+  },
+  {
+    "id": "gl-ctb-005",
+    "subjectCode": "CTB",
+    "answer": "MICRO",
+    "clue": "EOPT tier for taxpayers with annual gross sales below P3 million",
+    "meaning": "Smallest EOPT taxpayer tier, below P3M gross sales; gets reduced penalties",
+    "reference": "RR 8-2024",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)"
+  },
+  {
+    "id": "gl-ctb-006",
+    "subjectCode": "CTB",
+    "answer": "RETENTION",
+    "clue": "Keeping books and records for 5 years under the EOPT Act",
+    "meaning": "Required keeping of books and records, now 5 years from the filing deadline",
+    "reference": "NIRC Sec. 235 as amended by RA 11976",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)"
+  },
+  {
+    "id": "gl-ctb-007",
+    "subjectCode": "CTB",
+    "answer": "BRANCH",
+    "clue": "Separate business location with its own COR and code after the TIN",
+    "meaning": "Separately registered place of business, identified by a code like 00001",
+    "reference": "NIRC Sec. 236",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)"
+  },
+  {
+    "id": "gl-ctb-008",
+    "subjectCode": "CTB",
+    "answer": "INVOICE",
+    "clue": "Primary sales document for both goods and services under EOPT",
+    "meaning": "Written account of goods sold or services rendered; the basis for input VAT",
+    "reference": "NIRC Sec. 113 & 237; RR 7-2024",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)"
+  },
+  {
+    "id": "gl-ctb-009",
+    "subjectCode": "CTB",
+    "answer": "RECEIPT",
+    "clue": "Official ___: demoted to a supplementary document by EOPT",
+    "meaning": "Proof of payment; now only supplementary and cannot support input VAT",
+    "reference": "RA 11976; RR 7-2024",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)"
+  },
+  {
+    "id": "gl-ctb-010",
+    "subjectCode": "CTB",
+    "answer": "AGGREGATE",
+    "clue": "Daily summary invoice for a non-VAT seller's sales below P500",
+    "meaning": "Combined; describes one invoice covering a day's small sales",
+    "reference": "RR 7-2024",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)"
+  },
+  {
+    "id": "gl-ctb-011",
+    "subjectCode": "CTB",
+    "answer": "ATP",
+    "clue": "BIR permit needed before printing manual or loose-leaf invoices (abbr.)",
+    "meaning": "Authority to Print, issued so an accredited printer can print invoices",
+    "reference": "NIRC Sec. 238",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)"
+  },
+  {
+    "id": "gl-ctb-012",
+    "subjectCode": "CTB",
+    "answer": "EIS",
+    "clue": "BIR platform that receives e-invoice data from covered sellers (abbr.)",
+    "meaning": "Electronic Invoicing System; covered sellers transmit invoice data to it",
+    "reference": "RR 11-2025 as amended; RMC 98-2026",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)"
+  },
+  {
+    "id": "gl-ctb-013",
+    "subjectCode": "CTB",
+    "answer": "SERIAL",
+    "clue": "Kind of number printed in sequence on every invoice",
+    "meaning": "Consecutive control number on each invoice, as approved by the BIR",
+    "reference": "RR 7-2024",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)"
+  },
+  {
+    "id": "gl-ctb-014",
+    "subjectCode": "CTB",
+    "answer": "SLSP",
+    "clue": "Quarterly summary list of a VAT taxpayer's sales and purchases (abbr.)",
+    "meaning": "Summary List of Sales and Purchases supporting output and input VAT",
+    "reference": "NIRC Sec. 114; BIR SLSP rules",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)"
+  },
+  {
+    "id": "gl-ctb-015",
+    "subjectCode": "CTB",
+    "answer": "OUTPUT",
+    "clue": "___ VAT: tax charged on sales, credited to a liability account",
+    "meaning": "VAT a seller charges on sales; recorded as a liability in the books",
+    "reference": "NIRC Sec. 106 & 108",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)"
+  },
+  {
+    "id": "gl-ctb-016",
+    "subjectCode": "CTB",
+    "answer": "INPUT",
+    "clue": "___ VAT: tax paid on purchases, carried as an asset until credited",
+    "meaning": "VAT passed on by suppliers; creditable against VAT on sales",
+    "reference": "NIRC Sec. 110",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)"
+  },
+  {
+    "id": "gl-ctb-017",
+    "subjectCode": "CTB",
+    "answer": "ZERORATED",
+    "clue": "Taxable at 0%, e.g., export sales; related purchases' VAT is creditable",
+    "meaning": "Sale taxed at 0%: no VAT charged, but input VAT stays creditable",
+    "reference": "NIRC Sec. 106(A)(2) & 108(B)",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)"
+  },
+  {
+    "id": "gl-ctb-018",
+    "subjectCode": "CTB",
+    "answer": "EXEMPT",
+    "clue": "Kind of sale with no VAT; related input VAT becomes part of cost",
+    "meaning": "Not subject to VAT; the seller cannot credit the related input VAT",
+    "reference": "NIRC Sec. 109",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)"
+  },
+  {
+    "id": "gl-ctb-019",
+    "subjectCode": "CTB",
+    "answer": "THRESHOLD",
+    "clue": "The P3 million gross sales line for mandatory VAT registration",
+    "meaning": "Sales limit above which VAT registration becomes mandatory",
+    "reference": "NIRC Sec. 109(1)(CC) & 236(G)",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)"
+  },
+  {
+    "id": "gl-ctb-020",
+    "subjectCode": "CTB",
+    "answer": "CARRYOVER",
+    "clue": "What happens to excess input VAT in the following quarter",
+    "meaning": "Excess input VAT moved forward to the next quarter's VAT return",
+    "reference": "NIRC Sec. 110(B)",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)"
+  },
+  {
+    "id": "gl-ctb-021",
+    "subjectCode": "CTB",
+    "answer": "PERCENTAGE",
+    "clue": "3% tax of non-VAT sellers under Sec. 116, filed on 2551Q",
+    "meaning": "Business tax of 3% on gross sales of non-VAT persons not on the 8% option",
+    "reference": "NIRC Sec. 116",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)"
+  },
+  {
+    "id": "gl-ctb-022",
+    "subjectCode": "CTB",
+    "answer": "OSD",
+    "clue": "40% deduction in lieu of itemized expenses (abbr.)",
+    "meaning": "Optional Standard Deduction: 40% of gross sales for individuals",
+    "reference": "NIRC Sec. 34(L)",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)"
+  },
+  {
+    "id": "gl-ctb-023",
+    "subjectCode": "CTB",
+    "answer": "SAWT",
+    "clue": "Summary list attached to a return to claim credits from 2307s (abbr.)",
+    "meaning": "Summary Alphalist of Withholding Taxes listing tax credits claimed",
+    "reference": "NIRC Sec. 58; BIR SAWT rules",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)"
+  },
+  {
+    "id": "gl-ctb-024",
+    "subjectCode": "CTB",
+    "answer": "QAP",
+    "clue": "Quarterly list of payees attached to 1601-EQ (abbr.)",
+    "meaning": "Quarterly Alphalist of Payees: payees and taxes withheld in the quarter",
+    "reference": "RR 2-98 as amended",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)"
+  },
+  {
+    "id": "gl-ctb-025",
+    "subjectCode": "CTB",
+    "answer": "PAYEE",
+    "clue": "Recipient of income who gets a 2307 from the payor",
+    "meaning": "Person receiving income that is subject to withholding",
+    "reference": "RR 2-98 Sec. 2.58",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)"
+  },
+  {
+    "id": "gl-ctb-026",
+    "subjectCode": "CTB",
+    "answer": "ALPHALIST",
+    "clue": "Alphabetical list of employees or payees attached to 1604-C or 1604-E",
+    "meaning": "List of employees or payees, with income paid and tax withheld",
+    "reference": "RR 2-98 Sec. 2.83",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)"
+  },
+  {
+    "id": "gl-ctb-027",
+    "subjectCode": "CTB",
+    "answer": "EXPANDED",
+    "clue": "Kind of withholding tax remitted through 0619-E and 1601-EQ",
+    "meaning": "Withholding on non-wage income payments, credited by the payee",
+    "reference": "RR 2-98 Sec. 2.57.2",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)"
+  },
+  {
+    "id": "gl-ctb-028",
+    "subjectCode": "CTB",
+    "answer": "CREDITABLE",
+    "clue": "Describes withheld tax the payee may deduct from its own tax due",
+    "meaning": "Withholding counted as an advance payment of the payee's income tax",
+    "reference": "NIRC Sec. 57(B)",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)"
+  },
+  {
+    "id": "gl-ctb-029",
+    "subjectCode": "CTB",
+    "answer": "EFPS",
+    "clue": "BIR online filing and payment system with staggered deadlines (abbr.)",
+    "meaning": "Electronic Filing and Payment System, mandatory for certain taxpayer groups",
+    "reference": "RR 9-2001 as amended",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)"
+  },
+  {
+    "id": "gl-ctb-030",
+    "subjectCode": "CTB",
+    "answer": "EBIRFORMS",
+    "clue": "Free BIR return package used by most small taxpayers",
+    "meaning": "BIR's electronic forms package for preparing and submitting returns",
+    "reference": "RR 6-2014",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)"
+  },
+  {
+    "id": "gl-ctb-031",
+    "subjectCode": "CTB",
+    "answer": "SURCHARGE",
+    "clue": "Civil penalty of 25%, or 10% for micro and small taxpayers",
+    "meaning": "Addition to tax for late filing or payment; 50% if willful or fraudulent",
+    "reference": "NIRC Sec. 248; RR 6-2024",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)"
+  },
+  {
+    "id": "gl-ctb-032",
+    "subjectCode": "CTB",
+    "answer": "INTEREST",
+    "clue": "12% yearly charge on unpaid tax; 6% for micro and small",
+    "meaning": "Charge for the time unpaid tax stays outstanding, computed per year",
+    "reference": "NIRC Sec. 249; RR 6-2024",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)"
+  },
+  {
+    "id": "gl-ctb-033",
+    "subjectCode": "CTB",
+    "answer": "LOA",
+    "clue": "Letter that authorizes a revenue officer to examine your books (abbr.)",
+    "meaning": "Letter of Authority: required for a valid BIR audit",
+    "reference": "NIRC Sec. 6(A) & 13",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)"
+  },
+  {
+    "id": "gl-ctb-034",
+    "subjectCode": "CTB",
+    "answer": "ABATEMENT",
+    "clue": "Cancellation of tax or penalties; one-time for micro taxpayers in 2026",
+    "meaning": "Reduction or cancellation of a tax liability or its penalties",
+    "reference": "NIRC Sec. 204(B); RR 4-2026",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)"
+  },
+  {
+    "id": "gl-ctb-035",
+    "subjectCode": "CTB",
+    "answer": "COMPROMISE",
+    "clue": "Penalty paid in lieu of criminal prosecution",
+    "meaning": "Agreed amount paid instead of prosecution for a tax violation",
+    "reference": "NIRC Sec. 204(A)",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)"
+  }
+]

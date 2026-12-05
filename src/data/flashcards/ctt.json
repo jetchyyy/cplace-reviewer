@@ -1,1 +1,492 @@
-[]
+[
+  {
+    "id": "fc-ctt-001",
+    "subjectCode": "CTT",
+    "question": "What is the graduated income tax table for individuals from 2023 onward (TRAIN)?",
+    "answer": "Up to P250,000: 0%. Over P250,000 to P400,000: 15% of excess over P250,000. Over P400,000 to P800,000: P22,500 + 20% of excess over P400,000. Over P800,000 to P2M: P102,500 + 25% of excess over P800,000. Over P2M to P8M: P402,500 + 30% of excess over P2M. Over P8M: P2,202,500 + 35% of excess over P8M.",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "fc-ctt-002",
+    "subjectCode": "CTT",
+    "question": "Which individual taxpayers are taxed on worldwide income, and which only on Philippine-source income?",
+    "answer": "Resident citizens: income from all sources, within and outside the Philippines. Non-resident citizens (including OFWs as to foreign earnings), resident aliens, and non-resident aliens (engaged or not engaged in trade or business): only income from sources within the Philippines.",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "fc-ctt-003",
+    "subjectCode": "CTT",
+    "question": "Who may elect the 8% income tax option?",
+    "answer": "Self-employed individuals and professionals whose gross sales or receipts PLUS other non-operating income do not exceed P3,000,000 in the year, who are not VAT-registered and not partners of a GPP (as to their share). It replaces both the graduated rates and the 3% percentage tax.",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "fc-ctt-004",
+    "subjectCode": "CTT",
+    "question": "How is the 8% tax computed for a purely self-employed individual versus a mixed-income earner?",
+    "answer": "Purely self-employed/professional: 8% x (gross sales + non-operating income - P250,000). Mixed-income earner: compensation goes through the graduated table; the business portion is taxed at 8% of gross sales + non-operating income with NO P250,000 deduction.",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "fc-ctt-005",
+    "subjectCode": "CTT",
+    "question": "How and when is the 8% option elected, and what happens if no election is made?",
+    "answer": "Elect it in the first-quarter 1701Q (or on the initial quarterly return/ITR of a new business), or by registration update. It is irrevocable for that taxable year. Without an election, the taxpayer is taxed at graduated rates (and the 3% percentage tax if non-VAT). If sales exceed P3M during the year, graduated rates apply for the whole year.",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "fc-ctt-006",
+    "subjectCode": "CTT",
+    "question": "What is the Optional Standard Deduction (OSD) for individuals?",
+    "answer": "40% of gross sales or receipts, in lieu of itemized deductions. It is elected in the first quarterly return, is irrevocable for the year, and needs no proof of expenses (only records of sales). The 40% is applied to gross sales, not to gross income, for individuals.",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "fc-ctt-007",
+    "subjectCode": "CTT",
+    "question": "What is the tax treatment of 13th-month pay and other benefits?",
+    "answer": "13th-month pay and other benefits (e.g., productivity incentives, Christmas bonus) are excluded from gross income up to a combined P90,000 per year (TRAIN). Any excess is added to taxable compensation and taxed at graduated rates.",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "fc-ctt-008",
+    "subjectCode": "CTT",
+    "question": "Give the main de minimis ceilings under RR 29-2025 (effective January 6, 2026).",
+    "answer": "Rice subsidy P2,500/month; uniform/clothing P8,000/year; actual medical assistance P12,000/year; laundry allowance P400/month; Christmas/anniversary gifts P6,000/year; achievement awards P12,000/year; CBA and productivity incentives P12,000/year combined; private-sector monetized unused vacation leave up to 12 days. Excess goes to the P90,000 'other benefits' bucket.",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "fc-ctt-009",
+    "subjectCode": "CTT",
+    "question": "What income of a minimum wage earner (MWE) is exempt from income tax?",
+    "answer": "The statutory minimum wage plus holiday pay, overtime pay, night-shift differential and hazard pay. Other income (e.g., 13th-month above P90,000, business income) is taxable, but the MWE exemption on the SMW and those pays is kept.",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "fc-ctt-010",
+    "subjectCode": "CTT",
+    "question": "When does substituted filing apply?",
+    "answer": "When an individual earns purely compensation income from one employer for the whole year, the tax due equals the tax withheld, and the employer files the 1604-C alphalist. The BIR Form 2316 signed by employer and employee takes the place of the annual ITR (no Form 1700 needed).",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "fc-ctt-011",
+    "subjectCode": "CTT",
+    "question": "What final taxes apply to passive income of resident citizens?",
+    "answer": "Interest on bank deposits (peso and, under CMEPA, FCDU): 20%. Cash/property dividends from domestic corporations: 10%. Royalties: 20% (10% on books, literary works and musical compositions). Prizes over P10,000 and PCSO/lotto winnings over P10,000: 20% (P10,000 and below: prizes go to graduated rates; PCSO/lotto exempt).",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "fc-ctt-012",
+    "subjectCode": "CTT",
+    "question": "How is the sale of real property held as a capital asset taxed for individuals?",
+    "answer": "6% capital gains tax on the higher of gross selling price or fair market value (higher of zonal value or assessor's value). File BIR Form 1706 within 30 days after the sale. A principal residence sale may be exempt if proceeds are fully reinvested in a new principal residence within 18 months (once every 10 years).",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "fc-ctt-013",
+    "subjectCode": "CTT",
+    "question": "How is the sale of shares not traded on the stock exchange taxed?",
+    "answer": "15% capital gains tax on the net capital gain (selling price less cost and selling expenses), filed per transaction on BIR Form 1707 within 30 days. Under CMEPA (from July 1, 2025) this also covers unlisted foreign shares sold by residents.",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "fc-ctt-014",
+    "subjectCode": "CTT",
+    "question": "How is the fringe benefits tax (FBT) computed and filed?",
+    "answer": "Applies to fringe benefits of managerial and supervisory employees (rank-and-file benefits are taxed as compensation instead). FBT = 35% of the grossed-up monetary value (monetary value / 65%). The employer pays it as a final tax and files BIR Form 1603Q quarterly.",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "fc-ctt-015",
+    "subjectCode": "CTT",
+    "question": "Which corporations are taxed on worldwide income and which only on Philippine income?",
+    "answer": "Domestic corporations: income from all sources. Resident foreign corporations (engaged in business in the Philippines, e.g., branches) and non-resident foreign corporations: only income from Philippine sources.",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "fc-ctt-016",
+    "subjectCode": "CTT",
+    "question": "What are the RCIT rates under CREATE and the test for the reduced rate?",
+    "answer": "25% of taxable income for domestic and resident foreign corporations. 20% for domestic corporations with net taxable income of P5,000,000 or less AND total assets (excluding the land of the office/plant) of P100,000,000 or less. Both tests must be met. NRFCs pay 25% of gross income.",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "fc-ctt-017",
+    "subjectCode": "CTT",
+    "question": "How does the MCIT work?",
+    "answer": "2% of gross income, starting the 4th taxable year after the corporation began operations. The corporation pays whichever is higher, RCIT or MCIT. Excess MCIT over RCIT is carried forward and credited against RCIT for the next 3 years. (A temporary 1% rate applied July 1, 2020 to June 30, 2023.)",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "fc-ctt-018",
+    "subjectCode": "CTT",
+    "question": "What is NOLCO and when can it be used?",
+    "answer": "Net Operating Loss Carry-Over: a net operating loss from business may be deducted from gross income of the next 3 consecutive years (5 years for 2020 and 2021 losses under Bayanihan II). It cannot be claimed by taxpayers using OSD, and a loss incurred while exempt from income tax cannot be carried over.",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "fc-ctt-019",
+    "subjectCode": "CTT",
+    "question": "What is the OSD for corporations?",
+    "answer": "40% of gross income (gross sales less cost of sales), in lieu of itemized deductions. It is elected in the first quarterly return (1702Q) and is irrevocable for that year.",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "fc-ctt-020",
+    "subjectCode": "CTT",
+    "question": "State three ceilings on itemized deductions for corporations.",
+    "answer": "Entertainment, amusement and recreation: 0.5% of net sales (sellers of goods) or 1% of net revenue (services). Charitable contributions to non-accredited donees: 5% of taxable income before the deduction (10% for individuals). Interest expense: reduced by 20% of interest income subjected to final tax (interest arbitrage).",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "fc-ctt-021",
+    "subjectCode": "CTT",
+    "question": "What did EOPT (RA 11976) change about deducting expenses when tax was not withheld?",
+    "answer": "EOPT repealed NIRC Sec. 34(K). An ordinary and necessary expense is no longer disallowed merely because withholding tax was not withheld or remitted. The withholding agent remains liable for the unwithheld tax plus penalties.",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "fc-ctt-022",
+    "subjectCode": "CTT",
+    "question": "When are proprietary educational institutions and hospitals taxed at 10%?",
+    "answer": "Proprietary (for-profit) schools and hospitals pay 10% on taxable income if their gross income from unrelated trade or business does not exceed 50% of total gross income. If it exceeds 50%, the regular 25% RCIT applies. (CREATE's temporary 1% rate ended June 30, 2023.)",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "fc-ctt-023",
+    "subjectCode": "CTT",
+    "question": "How are general professional partnerships (GPPs) taxed?",
+    "answer": "The GPP itself pays no income tax but files an information return (1702-EX) and computes net income like a corporation. Each partner reports his distributive share, whether distributed or not, as business income on his own return at graduated rates; a partner cannot use the 8% option on that share. The GPP withholds CWT on the partners' shares.",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "fc-ctt-024",
+    "subjectCode": "CTT",
+    "question": "How is a partner's share in a taxable (business) partnership taxed?",
+    "answer": "A business partnership is taxed like a corporation (25% or 20% RCIT). An individual partner's share in its after-tax net income is subject to 10% final tax (like dividends), withheld by the partnership.",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "fc-ctt-025",
+    "subjectCode": "CTT",
+    "question": "How are dividends received by corporations taxed?",
+    "answer": "Domestic corporation from another domestic corporation: exempt. Resident foreign corporation from a domestic corporation: exempt. Non-resident foreign corporation from a domestic corporation: 25%, or 15% if its home country allows a deemed-paid credit of at least 10 percentage points (tax-sparing rule).",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "fc-ctt-026",
+    "subjectCode": "CTT",
+    "question": "What final taxes apply to a domestic corporation's passive income?",
+    "answer": "Interest on peso bank deposits and yield from deposit substitutes: 20%. FCDU deposit interest: 20% under CMEPA (formerly 15%). Royalties from Philippine sources: 20%. Net capital gains on unlisted shares: 15%. Sale of land/buildings not used in business (capital assets): 6% of the higher of selling price or FMV.",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "fc-ctt-027",
+    "subjectCode": "CTT",
+    "question": "What are the corporate income tax returns and deadlines?",
+    "answer": "Quarterly BIR Form 1702Q: within 60 days after the close of each of the first three quarters. Annual 1702-RT (regular rate), 1702-EX (exempt) or 1702-MX (mixed): on or before the 15th day of the 4th month after the close of the taxable year (April 15 for calendar-year corporations).",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "fc-ctt-028",
+    "subjectCode": "CTT",
+    "question": "What incentives do CREATE and CREATE MORE give registered business enterprises (RBEs)?",
+    "answer": "Income tax holiday, then either a 5% Special Corporate Income Tax (SCIT) on gross income earned (export enterprises) in lieu of national and local taxes, or the Enhanced Deductions Regime (EDR) with a 20% corporate income tax. CREATE MORE (RA 12066) lets LGUs impose an RBE local tax (RBELT) of up to 2% of gross income on ITH/EDR enterprises.",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "fc-ctt-029",
+    "subjectCode": "CTT",
+    "question": "What is the estate tax rate, return and deadline?",
+    "answer": "6% of the net estate (TRAIN). File BIR Form 1801 and pay within 1 year from the decedent's death; the Commissioner may extend filing by up to 30 days in meritorious cases. Payment may be by installment within 2 years without civil penalty or interest.",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "fc-ctt-030",
+    "subjectCode": "CTT",
+    "question": "What property makes up the gross estate of citizens, residents and non-resident aliens?",
+    "answer": "Citizens and resident aliens: all property, real or personal, tangible or intangible, wherever situated. Non-resident aliens: only property situated in the Philippines; their intangible personal property is excluded if the reciprocity rule applies.",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "fc-ctt-031",
+    "subjectCode": "CTT",
+    "question": "What deductions from the gross estate are allowed after TRAIN?",
+    "answer": "Standard deduction P5,000,000 (P500,000 for non-resident aliens); family home up to P10,000,000; claims against the estate; claims against insolvent persons; unpaid mortgages, taxes and casualty losses; vanishing deduction; transfers for public use; benefits under RA 4917; and the surviving spouse's share in the net conjugal/community property. Funeral, judicial and medical expenses are no longer deductible.",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "fc-ctt-032",
+    "subjectCode": "CTT",
+    "question": "How is the surviving spouse's share treated in computing the net taxable estate?",
+    "answer": "Conjugal or community property is first reduced by the obligations charged to it; one-half of the resulting net conjugal/community property is the surviving spouse's share and is deducted from the gross estate, because it never belonged to the decedent.",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "fc-ctt-033",
+    "subjectCode": "CTT",
+    "question": "What are the vanishing deduction percentages?",
+    "answer": "Property received by the decedent by inheritance or gift within 5 years before death: 100% if within 1 year, 80% (1-2 years), 60% (2-3 years), 40% (3-4 years), 20% (4-5 years), applied to the lower of the value when first transferred or at the present death, after required reductions.",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "fc-ctt-034",
+    "subjectCode": "CTT",
+    "question": "When does an estate tax return need a CPA certification, and what other compliance rules apply?",
+    "answer": "When the gross estate exceeds P5,000,000, the return must be supported by a statement certified by a CPA. The BIR issues an electronic Certificate Authorizing Registration (eCAR) before title can transfer. The estate tax amnesty under RA 11956 ended June 14, 2025.",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "fc-ctt-035",
+    "subjectCode": "CTT",
+    "question": "What is the donor's tax rate, exemption and return?",
+    "answer": "6% of total net gifts in excess of P250,000 made during the calendar year (cumulative, not per gift), regardless of the donor's relationship with the donee. File BIR Form 1800 and pay within 30 days after the date of the gift.",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "fc-ctt-036",
+    "subjectCode": "CTT",
+    "question": "When is a sale treated as a gift for donor's tax purposes?",
+    "answer": "When property (other than real property that is a capital asset, which is subject to 6% CGT) is transferred for less than adequate and full consideration, the excess of FMV over the consideration is a deemed gift. Under RR 12-2018, a sale in the ordinary course of business that is bona fide, at arm's length and free of donative intent is not a gift.",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "fc-ctt-037",
+    "subjectCode": "CTT",
+    "question": "Give the key documentary stamp tax (DST) rates after CMEPA and the filing deadline.",
+    "answer": "Original issue of shares: 0.75% of par value (cut from 1% by CMEPA). Debt instruments: 0.75% of issue price (pro-rated if the term is under 1 year). Sale/conveyance of real property: P15 per P1,000 of the higher of consideration or FMV. File BIR Form 2000 by the 5th day after the close of the month (2000-OT for one-time transactions).",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "fc-ctt-038",
+    "subjectCode": "CTT",
+    "question": "How is basic real property tax (RPT) computed?",
+    "answer": "Assessed value = fair market value x assessment level (set by ordinance by property class). Basic RPT: up to 1% of assessed value in provinces, up to 2% in cities and Metro Manila municipalities. Plus the 1% Special Education Fund (SEF) levy. An additional ad valorem tax of up to 5% may be imposed on idle lands.",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "fc-ctt-039",
+    "subjectCode": "CTT",
+    "question": "When is real property tax paid and what discounts apply?",
+    "answer": "RPT accrues on January 1 and may be paid in four installments, on or before March 31, June 30, September 30 and December 31. The LGU may grant a discount of up to 20% for advance or prompt payment by ordinance. Unpaid RPT earns interest of 2% per month, capped at 36 months.",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "fc-ctt-040",
+    "subjectCode": "CTT",
+    "question": "What does the Real Property Valuation and Assessment Reform Act (RPVARA, RA 12001) change?",
+    "answer": "It requires a single Schedule of Market Values (SMV), prepared by LGU assessors and approved under BLGF/DOF standards, to be used for both local (RPT) and national (e.g., BIR zonal value) taxes. SMVs are updated every 3 years, and it granted a temporary amnesty on RPT penalties and interest.",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "fc-ctt-041",
+    "subjectCode": "CTT",
+    "question": "How is the local business tax (LBT) imposed and paid?",
+    "answer": "Municipalities tax businesses based on gross sales or receipts of the preceding year (graduated by business type under LGC Sec. 143); cities may impose up to 50% more. A new business pays based on its capital investment in its first year. LBT is paid within the first 20 days of January or in quarterly installments.",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "fc-ctt-042",
+    "subjectCode": "CTT",
+    "question": "What are the remedies and prescriptive periods for local taxes?",
+    "answer": "Local taxes must be assessed within 5 years from the date they became due (10 years in case of fraud). The taxpayer protests in writing to the local treasurer within 60 days from receipt of the assessment; the treasurer decides within 60 days; the taxpayer may appeal to court within 30 days from denial or lapse. RPT assessments are appealed to the Local Board of Assessment Appeals within 60 days.",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "fc-ctt-043",
+    "subjectCode": "CTT",
+    "question": "What are the VAT rate, registration threshold and return?",
+    "answer": "12% of gross selling price of goods, gross sales of services and importations. Registration is mandatory when gross sales exceed P3,000,000 in any 12-month period. VAT is filed quarterly on BIR Form 2550Q within 25 days after the close of the quarter; the monthly 2550M has not been required since January 1, 2023.",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "fc-ctt-044",
+    "subjectCode": "CTT",
+    "question": "What was EOPT's change to the tax base for VAT on services?",
+    "answer": "EOPT (RA 11976, RR 3-2024) replaced 'gross receipts' with 'gross sales' for sellers of services. VAT on services is now recognized when the sale is made (invoice/accrual basis), not when payment is collected, harmonizing goods and services.",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "fc-ctt-045",
+    "subjectCode": "CTT",
+    "question": "How do zero-rated sales differ from VAT-exempt sales?",
+    "answer": "Zero-rated sales are VAT-taxable at 0%: the seller charges no output VAT but may claim credit or refund of input VAT attributable to them. Exempt sales are outside the VAT system: no output VAT, and input VAT on them cannot be credited (it becomes part of cost).",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "fc-ctt-046",
+    "subjectCode": "CTT",
+    "question": "Give examples of zero-rated sales.",
+    "answer": "Export sales of goods; sales to registered export enterprises of goods and services directly attributable to their registered activity (CREATE MORE); services to non-residents paid in acceptable foreign currency; international transport of passengers and cargo; services of subcontractors to export-oriented enterprises.",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "fc-ctt-047",
+    "subjectCode": "CTT",
+    "question": "Give common VAT-exempt transactions.",
+    "answer": "Sale of agricultural and marine food in their original state; sale of a house and lot or other residential dwelling of P3,600,000 or less (RR 1-2024); lease of residential units with monthly rent of P15,000 or less; educational services of accredited schools; sales of non-VAT persons not exceeding P3M; specified medicines (diabetes, high cholesterol, hypertension, cancer, mental illness, TB, kidney disease).",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "fc-ctt-048",
+    "subjectCode": "CTT",
+    "question": "How is input VAT on capital goods treated today?",
+    "answer": "Since January 1, 2022 (TRAIN), input VAT on purchases of capital goods may be claimed in full in the month of purchase. The 60-month amortization for capital goods over P1M applies only to unamortized balances from purchases made before 2022.",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "fc-ctt-049",
+    "subjectCode": "CTT",
+    "question": "What are transitional and presumptive input taxes?",
+    "answer": "Transitional input tax: for a taxpayer becoming VAT-registered, 2% of beginning inventory or the actual VAT paid on it, whichever is higher. Presumptive input tax: 4% of purchases of primary agricultural products used by processors of sardines, mackerel, milk, refined sugar, cooking oil and packed noodles.",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "fc-ctt-050",
+    "subjectCode": "CTT",
+    "question": "What VAT relief does EOPT give for uncollected receivables?",
+    "answer": "A VAT seller may deduct from its output VAT the output VAT on receivables that remain uncollected after the agreed payment period, provided the VAT was already declared and the receivable is not yet written off; the buyer must reduce its input VAT accordingly. If later collected, the output VAT is added back.",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "fc-ctt-051",
+    "subjectCode": "CTT",
+    "question": "What are the current invoicing rules for VAT and non-VAT sellers?",
+    "answer": "Under EOPT and RR 7-2024 (effective April 27, 2024), the sales invoice is the primary document for both goods and services; the official receipt is now only a supplementary document. VAT must be shown as a separate item. Under RR 6-2026 (effective October 16, 2026), the applicable creditable withholding tax must appear on a separate line of the invoice.",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "fc-ctt-052",
+    "subjectCode": "CTT",
+    "question": "How does VAT on digital services (RA 12023) work?",
+    "answer": "Digital services consumed in the Philippines (streaming, online ads, cloud services, digital marketplaces) are subject to 12% VAT, collected from June 2, 2025. B2C: the non-resident digital service provider (NRDSP) registers and remits the VAT and cannot claim input VAT. B2B: the VAT-registered buyer withholds and remits the VAT (reverse charge).",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "fc-ctt-053",
+    "subjectCode": "CTT",
+    "question": "Who pays the 3% percentage tax under Sec. 116, and how is it filed?",
+    "answer": "Persons whose gross sales do not exceed P3,000,000, who are not VAT-registered and did not elect the 8% income tax option. Rate: 3% of gross sales (back to 3% from July 1, 2023 after CREATE's 1% period). File BIR Form 2551Q within 25 days after the close of each quarter.",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "fc-ctt-054",
+    "subjectCode": "CTT",
+    "question": "Give the main other percentage tax rates.",
+    "answer": "Domestic land carriers of passengers (Sec. 117): 3% of gross sales. Gas and water franchises: 2%; radio/TV franchises with gross sales of P10M or less: 3%. Overseas dispatch/communication (Sec. 120): 10%. Life insurance premiums (Sec. 123): 2%. International carriers: 3% of gross sales on outgoing traffic. Amusement (Sec. 125): 10% to 30% of gross receipts.",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "fc-ctt-055",
+    "subjectCode": "CTT",
+    "question": "What is the stock transaction tax (STT) under CMEPA?",
+    "answer": "Effective July 1, 2025, 0.1% (down from 0.6%) of the gross selling price of shares listed and traded through the local stock exchange (and domestic shares traded on a foreign exchange). It is a percentage tax, in lieu of CGT, and the sale is DST-exempt.",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "fc-ctt-056",
+    "subjectCode": "CTT",
+    "question": "How are senior citizen and PWD purchases treated for VAT?",
+    "answer": "Senior citizens (RA 9994) and PWDs (RA 10754) get a 20% discount and VAT exemption on qualified goods and services for their exclusive use. The establishment computes the 20% discount on the VAT-exclusive price and may deduct the discount from gross income.",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "fc-ctt-057",
+    "subjectCode": "CTT",
+    "question": "How is withholding tax on compensation remitted?",
+    "answer": "The employer withholds using the revised withholding table, files BIR Form 1601-C monthly on or before the 10th day of the following month (December's return is due January 15), and makes a year-end adjustment so total tax withheld equals the annual tax due on annualized compensation. eFPS filers follow staggered dates.",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "fc-ctt-058",
+    "subjectCode": "CTT",
+    "question": "When must BIR Form 2316 be issued?",
+    "answer": "The employer gives the employee Form 2316 (Certificate of Compensation Payment/Tax Withheld) on or before January 31 of the following year, or on the same day as the last payment of wages if employment ends during the year. For substituted filing, the signed 2316 serves as the employee's ITR.",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "fc-ctt-059",
+    "subjectCode": "CTT",
+    "question": "What are the annual information returns of withholding agents and their deadlines?",
+    "answer": "1604-C (taxes withheld on compensation, with alphalist): January 31. 1604-E (creditable/expanded taxes withheld and exempt payments, with alphalist): March 1. 1604-F (final taxes withheld): January 31.",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "fc-ctt-060",
+    "subjectCode": "CTT",
+    "question": "How do 0619-E and 1601-EQ work together?",
+    "answer": "0619-E is the monthly remittance form for expanded (creditable) withholding tax for the first two months of each quarter, due by the 10th day of the following month. 1601-EQ is the quarterly return covering the whole quarter (including the third month), with the Quarterly Alphalist of Payees (QAP), due on the last day of the month after the quarter ends.",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "fc-ctt-061",
+    "subjectCode": "CTT",
+    "question": "What are the expanded withholding rates on professional fees (RR 11-2018)?",
+    "answer": "Individual payee: 5% if gross income for the year does not exceed P3,000,000 (with a sworn declaration), 10% if it exceeds P3M or the payee is VAT-registered (ATCs WI010/WI011). Juridical payee: 10% if gross income does not exceed P720,000, 15% if it exceeds P720,000 (ATCs WC010/WC011).",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "fc-ctt-062",
+    "subjectCode": "CTT",
+    "question": "Give other common expanded withholding rates.",
+    "answer": "Rentals of real and personal property: 5%. Top withholding agents (RR 24-2025): 1% on purchases of goods and 2% on services, 0.5% on certain wholesale purchases from manufacturers/importers of motor vehicles, medicines and fuel. E-marketplaces and digital financial service providers: 0.5% of gross remittances to sellers (exempt if annual remittances are P500,000 or less with a sworn declaration).",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "fc-ctt-063",
+    "subjectCode": "CTT",
+    "question": "What is BIR Form 2307 and when is it issued?",
+    "answer": "The Certificate of Creditable Tax Withheld at Source, issued by the payor to the payee within 20 days after the close of each quarter (or on the payee's demand). The payee attaches it to its income tax return (1701Q/1701/1702Q/1702) to credit the tax withheld against its income tax due.",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "fc-ctt-064",
+    "subjectCode": "CTT",
+    "question": "Which forms cover final withholding taxes?",
+    "answer": "0619-F: monthly remittance of final taxes for the first two months of the quarter (10th day after the month). 1601-FQ: quarterly final withholding return with QAP (last day of the month after the quarter). Payees receive BIR Form 2306 (Certificate of Final Tax Withheld at Source). Annual summary: 1604-F.",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "fc-ctt-065",
+    "subjectCode": "CTT",
+    "question": "How do you choose among Forms 1700, 1701 and 1701A?",
+    "answer": "1700: purely compensation earners not qualified for substituted filing (e.g., two or more employers). 1701A: purely self-employed or professionals using the 8% option or graduated rates with OSD. 1701: mixed-income earners, and self-employed individuals using itemized deductions. All annual ITRs are due April 15.",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "fc-ctt-066",
+    "subjectCode": "CTT",
+    "question": "What are the quarterly income tax return deadlines for individuals?",
+    "answer": "BIR Form 1701Q: Q1 by May 15, Q2 by August 15, Q3 by November 15 of the same year. There is no 4th-quarter 1701Q; the fourth quarter is covered by the annual return (1701/1701A) due April 15 of the following year.",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "fc-ctt-067",
+    "subjectCode": "CTT",
+    "question": "What are the quarterly business tax return deadlines?",
+    "answer": "2550Q (VAT) and 2551Q (percentage tax): within 25 days after the close of each taxable quarter (for calendar quarters: April 25, July 25, October 25 and January 25). If the deadline falls on a weekend or holiday, it moves to the next working day.",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "fc-ctt-068",
+    "subjectCode": "CTT",
+    "question": "What filing conveniences and taxpayer tiers did EOPT introduce?",
+    "answer": "'File and pay anywhere': returns may be filed and taxes paid electronically, or manually with any authorized agent bank, RDO or authorized tax software, regardless of the taxpayer's RDO. Taxpayers are classified by gross sales (RR 8-2024): micro (below P3M), small (P3M to below P20M), medium (P20M to below P1B), large (P1B and above).",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "fc-ctt-069",
+    "subjectCode": "CTT",
+    "question": "What civil penalties apply to late filing or payment?",
+    "answer": "Surcharge of 25% of the tax due (10% for micro and small taxpayers); 50% for willful neglect or false/fraudulent returns. Interest at double the legal rate, currently 12% per year (6% for micro and small taxpayers), on unpaid amounts. Compromise penalties may also be imposed for violations.",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "fc-ctt-070",
+    "subjectCode": "CTT",
+    "question": "What is an ATC and why does it matter in Part 2 forms?",
+    "answer": "The Alphanumeric Tax Code identifies the type of income payment and its withholding rate (e.g., WI010 for individual professionals at 5%, WC100 for rentals paid to corporations). It must be entered on 0619-E, 1601-EQ, the QAP and Form 2307 so the withheld tax is credited to the correct payee and income type.",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  }
+]
