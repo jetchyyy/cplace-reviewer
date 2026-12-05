@@ -12,10 +12,11 @@ import { UpgradePrompt } from '../components/plan/UpgradePrompt';
 import { loadProgress } from '../game/progress';
 import { dateKey } from '../game/random';
 import { liveStreak } from '../lib/activity';
+import { useTrack } from '../lib/tracks';
 import { useSession } from '../lib/auth';
 import { useIsPro } from '../lib/plan';
 import { playQuery } from '../lib/topics';
-import { SUBJECT_CODES, type DailyActivity, type QuizSession, type UserStats } from '../types';
+import { type DailyActivity, type SubjectCode, type QuizSession, type UserStats } from '../types';
 
 /** The pass mark used across CEEPA (the CPALE requires 75% average). */
 const PASS = 75;
@@ -45,6 +46,7 @@ const studyTime = (minutes: number) => {
 export const Analytics: React.FC = () => {
   const { session } = useSession();
   const isPro = useIsPro();
+  const track = useTrack();
 
   const data = useMemo(() => {
     const stats = readJson<Partial<UserStats> | null>('cpa-user-stats', null);
@@ -54,7 +56,7 @@ export const Analytics: React.FC = () => {
     const progress = loadProgress(localStorage);
 
     // Per subject: every answered question in quizzes, mock exams, practice and games.
-    const subjects = SUBJECT_CODES.map((code) => {
+    const subjects = track.subjects.map((code) => {
       const s = progress.subjectStats[code] ?? { answered: 0, correct: 0 };
       return { code, answered: s.answered, correct: s.correct, accuracy: s.answered ? Math.round((s.correct / s.answered) * 100) : null };
     });
@@ -88,10 +90,10 @@ export const Analytics: React.FC = () => {
       strongest: strongest && strongest.code !== weakest?.code ? strongest : null,
       history: [...(Array.isArray(history) ? history : [])].sort((a, b) => b.timestamp - a.timestamp).slice(0, 20),
     };
-  }, []);
+  }, [track]);
 
   const hasData = data.answered > 0 || data.minutes > 0;
-  const practiceLink = (code: string) => `/play${playQuery({ subject: code as (typeof SUBJECT_CODES)[number], type: 'all', topic: null })}`;
+  const practiceLink = (code: string) => `/play${playQuery({ subject: code as SubjectCode, type: 'all', topic: null })}`;
 
   const detailedBreakdown = (
     <>

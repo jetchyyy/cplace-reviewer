@@ -8,6 +8,7 @@ import { PageWrapper } from '../components/layout/PageWrapper';
 import { IosInstallModal } from '../components/layout/InstallAppPrompt';
 import { Card } from '../components/common/Card';
 import { Button } from '../components/common/Button';
+import { TrackSetting } from '../components/settings/TrackSetting';
 import { useTheme } from '../hooks/useTheme';
 import { useLocalStorage } from '../hooks/useLocalStorage';
 import { useInstallPrompt } from '../hooks/useInstallPrompt';
@@ -84,6 +85,7 @@ export const Settings: React.FC = () => {
       </div>
 
       <div className="max-w-2xl mx-auto space-y-6 text-left">
+        <TrackSetting />
         
         {/* Appearance Settings */}
         <Card className="p-6">

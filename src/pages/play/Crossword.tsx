@@ -41,7 +41,7 @@ function saveLetters(seed: string, letters: Record<string, string>) {
 
 export const Crossword: React.FC = () => {
   const navigate = useNavigate();
-  const { subject, topic, query } = usePlayFilters();
+  const { subject, topic, query, scope, matches } = usePlayFilters();
   const { record } = useGameProgress();
   const { isPro, remainingQuestions, dailyLimit } = useFreeLimits();
   const [allowed] = useState(() => isPro || remainingQuestions > 0);
@@ -51,9 +51,9 @@ export const Crossword: React.FC = () => {
   useEffect(() => setSeed(`daily:${subject}:${topic ?? 'all'}:${dateKey()}`), [subject, topic]);
 
   const puzzle = useMemo(() => {
-    const entries = byTopic(GLOSSARY.filter((g) => subject === 'ALL' || g.subjectCode === subject), topic).map((g) => ({ id: g.id, answer: g.answer, clue: g.clue }));
+    const entries = byTopic(GLOSSARY.filter((g) => matches(g.subjectCode)), topic).map((g) => ({ id: g.id, answer: g.answer, clue: g.clue }));
     return generateCrossword(entries, seed);
-  }, [subject, topic, seed]);
+  }, [subject, topic, seed, scope]);
 
   const cellWords = useMemo(() => {
     const m = new Map<string, number[]>();

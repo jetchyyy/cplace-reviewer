@@ -8,7 +8,7 @@
  */
 import { createServerClient, parseCookieHeader, serializeCookieHeader } from '@supabase/ssr';
 import { createClient, type EmailOtpType, type SupabaseClient, type User } from '@supabase/supabase-js';
-import { isSyncedKey, STATUSES, SUBJECTS, type ApiProfile, type MeResponse, type Role } from '../src/shared/sync-keys';
+import { isSyncedKey, STATUSES, SUBJECTS, TRACKS, type ApiProfile, type MeResponse, type Role } from '../src/shared/sync-keys';
 import {
   extendProUntil,
   ORG_TYPES,
@@ -150,6 +150,7 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
           emailRedirectTo: `${url.origin}/`,
           data: {
             first_name: p.firstName,
+            track: p.track,
             status: p.status,
             year_level: p.yearLevel,
             target_exam: p.targetExam,
@@ -220,6 +221,7 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
       const b = await body<Partial<ApiProfile> & { acceptTerms?: boolean }>(request);
       const p = cleanProfile(b);
       const row: Record<string, unknown> = {
+        track: p.track,
         status: p.status,
         year_level: p.yearLevel,
         target_exam: p.targetExam,
@@ -439,6 +441,7 @@ async function me(sb: SupabaseClient): Promise<Response> {
     profile: r
       ? {
           firstName: r.first_name,
+          track: r.track ?? 'cpa',
           status: r.status,
           yearLevel: r.year_level,
           targetExam: r.target_exam,
@@ -1106,6 +1109,7 @@ function cleanProfile(p: Partial<ApiProfile>): ApiProfile {
   const daily = Number(p.dailyQuestions);
   return {
     firstName: typeof p.firstName === 'string' ? p.firstName.trim().slice(0, 60) : '',
+    track: (TRACKS as readonly string[]).includes(p.track as string) ? (p.track as ApiProfile['track']) : 'cpa',
     status: (STATUSES as readonly string[]).includes(p.status as string) ? (p.status as ApiProfile['status']) : null,
     yearLevel: Number.isInteger(year) && year >= 1 && year <= 5 ? year : null,
     targetExam: typeof p.targetExam === 'string' && /^(\d{4}-\d{2}|later|unsure)$/.test(p.targetExam) ? p.targetExam : null,

@@ -2,6 +2,10 @@ import { describe, it, expect } from 'vitest';
 import glossaryRaw from './glossary';
 import lightningRaw from './lightning';
 import { SUBJECT_CODES, type GlossaryEntry, type LightningItem } from '../types';
+import liveSubjects from './subjects.json';
+
+/** Subjects whose content has shipped (a subject goes live by being added to subjects.json). */
+const LIVE = (liveSubjects as { code: string }[]).map((s) => s.code);
 
 const glossary = glossaryRaw as GlossaryEntry[];
 const lightning = lightningRaw as LightningItem[];
@@ -12,11 +16,11 @@ describe('glossary.json', () => {
     for (const g of glossary) expect(g.id).toMatch(new RegExp(`^gl-${g.subjectCode.toLowerCase()}-\\d{3}$`));
   });
   it('has at least 25 entries per subject', () => {
-    for (const s of SUBJECT_CODES) expect(glossary.filter((g) => g.subjectCode === s).length).toBeGreaterThanOrEqual(25);
+    for (const s of LIVE) expect(glossary.filter((g) => g.subjectCode === s).length).toBeGreaterThanOrEqual(25);
   });
   it('uses single-word answers of 3-10 capital letters, unique within a subject', () => {
     for (const g of glossary) expect(g.answer, g.id).toMatch(/^[A-Z]{3,10}$/);
-    for (const s of SUBJECT_CODES) {
+    for (const s of LIVE) {
       const answers = glossary.filter((g) => g.subjectCode === s).map((g) => g.answer);
       expect(new Set(answers).size, s).toBe(answers.length);
     }
@@ -45,7 +49,7 @@ describe('lightning.json', () => {
     }
   });
   it('has at least 25 statements per subject with 35-65% true', () => {
-    for (const s of SUBJECT_CODES) {
+    for (const s of LIVE) {
       const items = lightning.filter((l) => l.subjectCode === s);
       expect(items.length, s).toBeGreaterThanOrEqual(25);
       const share = items.filter((l) => l.isTrue).length / items.length;

@@ -17,6 +17,7 @@ import { Card } from '../components/common/Card';
 import { Button } from '../components/common/Button';
 import { FreeQuestionsHint } from '../components/plan/FreeQuestionsHint';
 import subjectsData from '../data/subjects.json';
+import { subjectsOf, useTrack } from '../lib/tracks';
 import farData from '../data/quizzes/far.json';
 import afarData from '../data/quizzes/afar.json';
 import audData from '../data/quizzes/aud.json';
@@ -44,6 +45,8 @@ export const Subjects: React.FC = () => {
   const [selectedSubject, setSelectedSubject] = useState<Subject | null>(null);
   const [questionType, setQuestionType] = useLocalStorage<QuestionTypeFilter>('cpa-question-type', 'all');
   const [subjectProgress, setSubjectProgress] = useState<Record<string, { progress: number; avgScore: number }>>({});
+  const track = useTrack();
+  const trackSubjects = subjectsOf(track);
 
   useEffect(() => {
     // Read from search params
@@ -105,18 +108,20 @@ export const Subjects: React.FC = () => {
         <div className="text-left mb-8">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <h2 className="font-display font-extrabold text-2xl md:text-3xl text-slate-900 dark:text-white leading-tight">
-              CPALE Subjects
+              {track.id === 'cpa' ? 'CPALE Subjects' : `${track.name} (${track.short})`}
             </h2>
             <FreeQuestionsHint />
           </div>
           <p className="text-xs md:text-sm text-slate-500 dark:text-slate-400 mt-1.5 leading-relaxed max-w-xl">
-            Select an accountancy subject to review its detailed syllabus coverage, estimate study schedules, practice MCQ sets, and flip index flashcards.
+            {track.id === 'cpa'
+              ? 'Select an accountancy subject to review its detailed syllabus coverage, estimate study schedules, practice MCQ sets, and flip index flashcards.'
+              : `Review the ${track.short} syllabus coverage, practice MCQ sets, and flip index flashcards.`}
           </p>
         </div>
 
         {/* Subjects Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {subjectsData.map((subject) => {
+          {trackSubjects.map((subject) => {
             const prog = subjectProgress[subject.code] || { progress: 0, avgScore: 0 };
             return (
               <Card

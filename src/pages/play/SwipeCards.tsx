@@ -39,7 +39,7 @@ const storage = () => (typeof localStorage === 'undefined' ? { getItem: () => nu
 
 export const SwipeCards: React.FC = () => {
   const navigate = useNavigate();
-  const { subject, topic, query } = usePlayFilters();
+  const { subject, topic, query, scope, matches } = usePlayFilters();
   const { record } = useGameProgress();
   const { isPro, remainingQuestions, dailyLimit } = useFreeLimits();
   const [allowed] = useState(() => isPro || remainingQuestions > 0);
@@ -49,7 +49,7 @@ export const SwipeCards: React.FC = () => {
   const reduceMotion = useReducedMotion();
   const today = dateKey();
 
-  const cards = useMemo(() => byTopic(ALL_CARDS.filter((c) => subject === 'ALL' || c.subject === subject), topic), [subject, topic]);
+  const cards = useMemo(() => byTopic(ALL_CARDS.filter((c) => matches(c.subject)), topic), [subject, topic, scope]);
   const [srs, setSrs] = useState<SrsState>(() => loadSrs(storage()));
   const [deck] = useState<string[]>(() => dueCardIds(cards.map((c) => c.id), loadSrs(storage()), today).slice(0, SESSION_SIZE));
   const [pos, setPos] = useState(0);

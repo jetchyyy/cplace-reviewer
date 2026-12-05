@@ -27,10 +27,10 @@ type Phase = 'ready' | 'play' | 'done';
 
 export const Lightning: React.FC = () => {
   const navigate = useNavigate();
-  const { subject, topic, query } = usePlayFilters();
+  const { subject, topic, query, scope, matches } = usePlayFilters();
   const { progress, record } = useGameProgress();
   const { isPro, remainingQuestions, dailyLimit } = useFreeLimits();
-  const pool = useMemo(() => byTopic(ITEMS.filter((i) => subject === 'ALL' || i.subjectCode === subject), topic), [subject, topic]);
+  const pool = useMemo(() => byTopic(ITEMS.filter((i) => matches(i.subjectCode)), topic), [subject, topic, scope]);
 
   const [phase, setPhase] = useState<Phase>('ready');
   const [hitLimit, setHitLimit] = useState(false);

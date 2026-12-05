@@ -1,6 +1,7 @@
 import { currentStreak } from '../lib/activity';
 import { dateKey } from './random';
 import { weakestSubject, type GameEvent, type Mission } from './missions';
+import { trackOf } from '../lib/tracks';
 import { applyEvent, ensureToday, loadProgress, saveProgress, PROGRESS_KEY, type GameProgress } from './progress';
 
 /** Same event name as useLocalStorage, so hooks on PROGRESS_KEY update live. */
@@ -25,10 +26,20 @@ function readArray(storage: Storage, key: string): unknown[] {
   }
 }
 
+/** Subjects of the track saved in the device profile (CPA when none). */
+function trackSubjectsFromStorage(storage: Storage) {
+  try {
+    return trackOf((JSON.parse(storage.getItem('cpa-profile') ?? 'null') as { track?: string } | null)?.track).subjects;
+  } catch {
+    return trackOf(null).subjects;
+  }
+}
+
 export function weakestFromStorage(storage: Storage): ReturnType<typeof weakestSubject> {
   return weakestSubject(
     readArray(storage, 'cpa-quiz-history') as { subjectId: string; score: number; questions: unknown[] }[],
     readArray(storage, 'cpa-mistakes') as { subjectCode: string }[],
+    trackSubjectsFromStorage(storage),
   );
 }
 
@@ -37,7 +48,7 @@ export function readProgress(opts: { storage?: Storage | null; today?: string } 
   const storage = opts.storage === undefined ? defaultStorage() : opts.storage;
   const today = opts.today ?? dateKey();
   if (!storage) return ensureToday(loadProgress({ getItem: () => null }), today, null);
-  return ensureToday(loadProgress(storage), today, weakestFromStorage(storage));
+  return ensureToday(loadProgress(storage), today, weakestFromStorage(storage), trackSubjectsFromStorage(storage));
 }
 
 export function recordEvents(events: GameEvent[], opts: { storage?: Storage | null; today?: string } = {}): RecordResult {

@@ -75,9 +75,9 @@ function makeMission(date: string, t: Template, s: SubjectCode): Mission {
 }
 
 /** Three missions for a day: one subject mission (on the weakest subject if known) and two others. */
-export function generateDailyMissions(date: string, weakSubject: SubjectCode | null): Mission[] {
+export function generateDailyMissions(date: string, weakSubject: SubjectCode | null, scope: SubjectCode[] = CPA_SUBJECTS): Mission[] {
   const rng = seededRandom(`missions:${date}:${weakSubject ?? ''}`);
-  const subject = weakSubject ?? pick(rng, SUBJECT_CODES);
+  const subject = weakSubject && scope.includes(weakSubject) ? weakSubject : pick(rng, scope);
   const subjectTpl = pick(rng, TEMPLATES.filter((t) => t.perSubject));
   const others = shuffleWith(rng, TEMPLATES.filter((t) => !t.perSubject)).slice(0, 2);
   return [subjectTpl, ...others].map((t) => makeMission(date, t, subject));
@@ -94,12 +94,16 @@ export function advanceMissions(missions: Mission[], event: GameEvent): Mission[
   });
 }
 
-const isSubject = (s: string): s is SubjectCode => (SUBJECT_CODES as string[]).includes(s);
+/** The CPA board subjects: the default scope for users who haven't picked a certification. */
+const CPA_SUBJECTS = SUBJECT_CODES.slice(0, 6);
 
+/** Weakest subject among `scope` (the user's track subjects). */
 export function weakestSubject(
   history: { subjectId: string; score: number; questions: unknown[] }[],
   mistakes: { subjectCode: string }[],
+  scope: SubjectCode[] = CPA_SUBJECTS,
 ): SubjectCode | null {
+  const isSubject = (s: string): s is SubjectCode => (scope as string[]).includes(s);
   const mistakeCount = new Map<SubjectCode, number>();
   for (const m of mistakes) if (isSubject(m.subjectCode)) mistakeCount.set(m.subjectCode, (mistakeCount.get(m.subjectCode) ?? 0) + 1);
 

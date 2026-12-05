@@ -12,12 +12,8 @@ import { useFreeLimits } from '../lib/plan';
 import { shuffleArray } from '../lib/utils';
 import { Question } from '../types';
 
-import farData from '../data/quizzes/far.json';
-import afarData from '../data/quizzes/afar.json';
-import audData from '../data/quizzes/aud.json';
-import taxData from '../data/quizzes/tax.json';
-import rfbtData from '../data/quizzes/rfbt.json';
-import masData from '../data/quizzes/mas.json';
+import { getPool } from '../data/questionBank';
+import { useTrack } from '../lib/tracks';
 
 export const MockExam: React.FC = () => {
   const { isPro, canTakeMock, mockLimit } = useFreeLimits();
@@ -44,23 +40,15 @@ const MockExamSession: React.FC = () => {
   const [examQuestions, setExamQuestions] = useState<Question[]>([]);
   const [isReady, setIsReady] = useState(false);
   const [isConfirmingSubmit, setIsConfirmingSubmit] = useState(false);
-
-  // Time limit: 2 hours (7200 seconds) for the simulated exam
-  const TIME_LIMIT = 7200;
+  const track = useTrack();
+  const { mock } = track;
+  const TIME_LIMIT = mock.minutes * 60;
 
   useEffect(() => {
-    // Combine all available questions from all subjects to form the mock exam
-    const combinedPool = [
-      ...farData,
-      ...afarData,
-      ...audData,
-      ...taxData,
-      ...rfbtData,
-      ...masData
-    ] as Question[];
-
-    // Shuffle and pick all questions (60 items)
-    const shuffled = shuffleArray(combinedPool).map((q, idx) => {
+    // The mock draws from every subject of the user's track (CPA: all of it; certifications: their exam length)
+    const combinedPool = getPool('ALL', 'all', null, track.subjects);
+    const drawn = shuffleArray(combinedPool).slice(0, mock.items === 'all' ? undefined : mock.items);
+    const shuffled = drawn.map((q, idx) => {
       // Safe option shuffling keeping correct answer index aligned
       const originalOptions = [...q.options];
       const correctText = originalOptions[q.answer];
@@ -76,7 +64,7 @@ const MockExamSession: React.FC = () => {
 
     setExamQuestions(shuffled);
     setIsReady(true);
-  }, []);
+  }, [track, mock.items]);
 
   const {
     currentIdx,
@@ -156,6 +144,8 @@ const MockExamSession: React.FC = () => {
           total={totalQuestions}
           timeSpent={timeSpent}
           isMock={true}
+          passing={mock.passing}
+          examLabel={track.short}
           onRetry={() => window.location.reload()}
           onHome={() => navigate('/')}
         />
@@ -166,7 +156,7 @@ const MockExamSession: React.FC = () => {
             Submit Examination?
           </h3>
           <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed mb-6">
-            You are about to submit your simulated CPALE mock exam. You have completed {totalQuestions - unansweredCount} of {totalQuestions} questions.
+            You are about to submit your simulated {track.short} mock exam. You have completed {totalQuestions - unansweredCount} of {totalQuestions} questions.
             {unansweredCount > 0 && ` You still have ${unansweredCount} unanswered questions.`}
           </p>
           <div className="flex gap-3">

@@ -34,10 +34,10 @@ import {
 
 export const SnakesLadders: React.FC = () => {
   const navigate = useNavigate();
-  const { subject, type, topic, query } = usePlayFilters();
+  const { subject, type, topic, query, scope } = usePlayFilters();
   const { record } = useGameProgress();
   const { isPro, remainingQuestions, dailyLimit } = useFreeLimits();
-  const pool = useMemo(() => getPool(subject, type, topic), [subject, type, topic]);
+  const pool = useMemo(() => getPool(subject, type, topic, scope), [subject, type, topic, scope]);
   const questionById = useMemo(() => new Map(pool.map((q) => [q.id, q])), [pool]);
 
   const [saved, setSaved] = useState<SnlState | null>(() => {

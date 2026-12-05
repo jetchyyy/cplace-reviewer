@@ -9,23 +9,10 @@ import { AnswerOption } from '../components/quiz/AnswerOption';
 import { UpgradePrompt } from '../components/plan/UpgradePrompt';
 import { useLocalStorage } from '../hooks/useLocalStorage';
 import { partitionMistakes, useFreeLimits } from '../lib/plan';
-import { Mistake, Question } from '../types';
+import { Mistake } from '../types';
+import { findQuestion } from '../data/questionBank';
+import { useTrack } from '../lib/tracks';
 
-import farData from '../data/quizzes/far.json';
-import afarData from '../data/quizzes/afar.json';
-import audData from '../data/quizzes/aud.json';
-import taxData from '../data/quizzes/tax.json';
-import rfbtData from '../data/quizzes/rfbt.json';
-import masData from '../data/quizzes/mas.json';
-
-const allQuestionsPool = [
-  ...farData,
-  ...afarData,
-  ...audData,
-  ...taxData,
-  ...rfbtData,
-  ...masData
-] as Question[];
 
 export const Mistakes: React.FC = () => {
   const navigate = useNavigate();
@@ -35,9 +22,13 @@ export const Mistakes: React.FC = () => {
   const [selectedAnswers, setSelectedAnswers] = useState<Record<string, number>>({});
   const [checkedMistakes, setCheckedMistakes] = useState<Record<string, boolean>>({});
 
-  const subjects = ['ALL', 'FAR', 'AFAR', 'AUD', 'TAX', 'RFBT', 'MAS'];
+  const track = useTrack();
+  const subjects = ['ALL', ...track.subjects];
+  const inTrack = (m: Mistake) => (track.subjects as string[]).includes(m.subjectCode);
 
-  const { visible: allowedMistakes, hidden: hiddenMistakes } = partitionMistakes(mistakes, isPro);
+  const partitioned = partitionMistakes(mistakes, isPro);
+  const allowedMistakes = partitioned.visible.filter(inTrack);
+  const hiddenMistakes = partitioned.hidden.filter(inTrack);
 
   const getFilteredMistakes = () => {
     if (activeSubject === 'ALL') return allowedMistakes;
@@ -49,7 +40,7 @@ export const Mistakes: React.FC = () => {
     : hiddenMistakes.filter(m => m.subjectCode === activeSubject).length;
 
   const getQuestionDetail = (qId: string) => {
-    return allQuestionsPool.find(q => q.id === qId);
+    return findQuestion(qId);
   };
 
   const handleSelectOption = (mistakeId: string, optionIdx: number) => {

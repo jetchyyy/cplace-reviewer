@@ -6,12 +6,14 @@ import { GLOSSARY } from '../../data/glossary';
 import { LIGHTNING } from '../../data/lightning';
 import { FLASHCARDS } from '../../data/flashcards';
 import { QUESTIONS_BY_SUBJECT } from '../../data/questionBank';
-import { SUBJECT_CODES, type SubjectCode } from '../../types';
+import type { SubjectCode } from '../../types';
 import { parseTopic, topicsFor } from '../../lib/topics';
+import { useTrack } from '../../lib/tracks';
 
-function parseSubject(raw: string | null): SubjectCode {
+/** A subject of the user's track from the URL, else the track's first subject. */
+function parseSubject(raw: string | null, scope: SubjectCode[]): SubjectCode {
   const code = (raw ?? '').toUpperCase();
-  return (SUBJECT_CODES as string[]).includes(code) ? (code as SubjectCode) : 'FAR';
+  return (scope as string[]).includes(code) ? (code as SubjectCode) : scope[0];
 }
 
 const SECTIONS = [
@@ -32,7 +34,8 @@ type SectionId = (typeof SECTIONS)[number]['id'];
 export const TopicStudy: React.FC = () => {
   const navigate = useNavigate();
   const [params, setParams] = useSearchParams();
-  const subject = parseSubject(params.get('subject'));
+  const scope = useTrack().subjects;
+  const subject = parseSubject(params.get('subject'), scope);
   const topics = topicsFor(subject);
   const topic = parseTopic(subject, params.get('topic')) ?? topics[0];
   const [showAll, setShowAll] = useState(false);
@@ -73,8 +76,8 @@ export const TopicStudy: React.FC = () => {
   return (
     <div className="space-y-6 text-left">
       <div className="space-y-3">
-        <div role="radiogroup" aria-label="Subject" className="flex flex-wrap gap-2">
-          {SUBJECT_CODES.map((s) => (
+        <div role="radiogroup" aria-label="Subject" className={scope.length > 1 ? 'flex flex-wrap gap-2' : 'hidden'}>
+          {scope.map((s) => (
             <button
               key={s}
               role="radio"

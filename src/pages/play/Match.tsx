@@ -25,7 +25,7 @@ const fmt = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '
 
 export const Match: React.FC = () => {
   const navigate = useNavigate();
-  const { subject, topic, query } = usePlayFilters();
+  const { subject, topic, query, scope, matches } = usePlayFilters();
   const { progress, record } = useGameProgress();
   const { isPro, remainingQuestions, dailyLimit } = useFreeLimits();
   const [allowed] = useState(() => isPro || remainingQuestions > 0);
@@ -36,9 +36,9 @@ export const Match: React.FC = () => {
   const [round, setRound] = useState(0);
   const entries = useMemo(() => {
     const rng = seededRandom(`match:${subject}:${Date.now()}:${round}`);
-    const pool = byTopic(GLOSSARY.filter((g) => subject === 'ALL' || g.subjectCode === subject), topic);
+    const pool = byTopic(GLOSSARY.filter((g) => matches(g.subjectCode)), topic);
     return shuffleWith(rng, pool).slice(0, PAIRS);
-  }, [subject, topic, round]);
+  }, [subject, topic, round, scope]);
   const terms = useMemo(() => shuffleWith(Math.random, entries), [entries]);
   const meanings = useMemo(() => shuffleWith(Math.random, entries), [entries]);
 

@@ -1,5 +1,6 @@
-export type SubjectCode = 'FAR' | 'AFAR' | 'AUD' | 'TAX' | 'RFBT' | 'MAS';
-export const SUBJECT_CODES: SubjectCode[] = ['FAR', 'AFAR', 'AUD', 'TAX', 'RFBT', 'MAS'];
+/** CPA board subjects, then one subject per technician certification (see lib/tracks.ts). */
+export type SubjectCode = 'FAR' | 'AFAR' | 'AUD' | 'TAX' | 'RFBT' | 'MAS' | 'CTT' | 'CTB' | 'CB' | 'CAT';
+export const SUBJECT_CODES: SubjectCode[] = ['FAR', 'AFAR', 'AUD', 'TAX', 'RFBT', 'MAS', 'CTT', 'CTB', 'CB', 'CAT'];
 
 /** Theory = concepts and rules; problem = computations, entries and adjustments. */
 export type QuestionCategory = 'theory' | 'problem';

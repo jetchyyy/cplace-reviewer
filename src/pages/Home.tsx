@@ -24,11 +24,14 @@ import { Button } from '../components/common/Button';
 import { StatisticsCard } from '../components/cards/StatisticsCard';
 import { SubjectCard } from '../components/cards/SubjectCard';
 import subjectsData from '../data/subjects.json';
+import { subjectsOf, useTrack } from '../lib/tracks';
 import { Subject, UserStats, QuizSession, Mistake } from '../types';
 
 export const Home: React.FC = () => {
   const navigate = useNavigate();
   const { profile } = useProfile();
+  const track = useTrack();
+  const trackSubjects = subjectsOf(track);
   const dailyGoal = profile?.dailyQuestions ?? DEFAULT_DAILY_QUESTIONS;
   const [stats, setStats] = useState<UserStats>({
     streak: 0,
@@ -105,13 +108,15 @@ export const Home: React.FC = () => {
               Play & Review
               <ArrowRight className="w-4 h-4 ml-2" />
             </Button>
-            <Button
-              variant="ghost"
-              onClick={() => navigate('/about-cpa')}
-              className="text-warm-white hover:bg-white/10 dark:text-warm-white"
-            >
-              Learn about CPALE
-            </Button>
+            {track.id === 'cpa' && (
+              <Button
+                variant="ghost"
+                onClick={() => navigate('/about-cpa')}
+                className="text-warm-white hover:bg-white/10 dark:text-warm-white"
+              >
+                Learn about CPALE
+              </Button>
+            )}
           </div>
         </div>
         
@@ -209,7 +214,7 @@ export const Home: React.FC = () => {
               Syllabus Coverage Overview
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-              {subjectsData.slice(0, 4).map((subject) => {
+              {trackSubjects.slice(0, 4).map((subject) => {
                 const subHistory = history.filter(h => h.subjectId === subject.code);
                 const avg = subHistory.length > 0
                   ? subHistory.reduce((acc, h) => acc + (h.score / h.questions.length) * 100, 0) / subHistory.length
@@ -232,7 +237,7 @@ export const Home: React.FC = () => {
                 onClick={() => navigate('/subjects')}
                 className="text-blue-600 hover:text-blue-700 font-bold p-0"
               >
-                View all 6 subjects
+                {trackSubjects.length > 1 ? `View all ${trackSubjects.length} subjects` : `Open ${track.short} topics`}
                 <ArrowRight className="w-4 h-4 ml-1" />
               </Button>
             </div>

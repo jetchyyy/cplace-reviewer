@@ -9,6 +9,7 @@ import flashcardsData from '../data/flashcards';
 import { Flashcard as FlashcardType, Bookmark } from '../types';
 import { useLocalStorage } from '../hooks/useLocalStorage';
 import { shuffleArray } from '../lib/utils';
+import { useTrack } from '../lib/tracks';
 
 export const Flashcards: React.FC = () => {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -23,24 +24,26 @@ export const Flashcards: React.FC = () => {
 
   const [bookmarks, setBookmarks] = useLocalStorage<Bookmark[]>('cpa-bookmarks', []);
 
-  const subjects = ['ALL', 'FAR', 'AFAR', 'AUD', 'TAX', 'RFBT', 'MAS'];
+  const track = useTrack();
+  const subjects = ['ALL', ...track.subjects];
 
   useEffect(() => {
     // Resolve active subject filter from query parameter
     const subParam = searchParams.get('subject');
-    const activeSub = subParam ? subParam.toUpperCase() : 'ALL';
+    const requested = subParam ? subParam.toUpperCase() : 'ALL';
+    const activeSub = (track.subjects as string[]).includes(requested) ? requested : 'ALL';
     setActiveSubject(activeSub);
 
     // Filter cards
     const filtered = activeSub === 'ALL'
-      ? flashcardsData
+      ? flashcardsData.filter(c => (track.subjects as string[]).includes(c.subjectCode))
       : flashcardsData.filter(c => c.subjectCode === activeSub);
     
     setCards(filtered as FlashcardType[]);
     setCurrentIdx(0);
     setKnownCount(0);
     setReviewCount(0);
-  }, [searchParams]);
+  }, [searchParams, track]);
 
   const handleSubjectChange = (sub: string) => {
     setSearchParams({ subject: sub.toLowerCase() });

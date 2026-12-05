@@ -12,6 +12,10 @@ interface ScoreModalProps {
   onRetry: () => void;
   onHome: () => void;
   onReviewMistakes?: () => void;
+  /** Passing percentage (CPALE: 75, with a 65-74 conditional band). */
+  passing?: number;
+  /** Exam name in the mock result heading. */
+  examLabel?: string;
 }
 
 export const ScoreModal: React.FC<ScoreModalProps> = ({
@@ -22,10 +26,13 @@ export const ScoreModal: React.FC<ScoreModalProps> = ({
   onRetry,
   onHome,
   onReviewMistakes,
+  passing = 75,
+  examLabel = 'CPALE',
 }) => {
   const percent = total > 0 ? Math.round((score / total) * 100) : 0;
-  const isPassed = percent >= 75; // CPALE general passing average is 75%
-  const isConditional = percent >= 65 && percent < 75; // Conditional passes at 65% - 74%
+  const isPassed = percent >= passing;
+  // Only the CPALE has a conditional band (65-74%, passing some subjects).
+  const isConditional = examLabel === 'CPALE' && percent >= 65 && percent < passing;
 
   return (
     <Card className="max-w-md w-full mx-auto p-6 md:p-8 text-center border-t-8 border-t-blue-600 shadow-xl">
@@ -50,7 +57,7 @@ export const ScoreModal: React.FC<ScoreModalProps> = ({
         {isPassed ? 'Exam Passed!' : isConditional ? 'Conditional Grade' : 'Keep Studying!'}
       </h2>
       <p className="text-xs text-slate-400 font-semibold mb-6">
-        {isMock ? 'CPALE SIMULATED MOCK RESULT' : 'QUIZ SCORE REPORT'}
+        {isMock ? `${examLabel.toUpperCase()} SIMULATED MOCK RESULT` : 'QUIZ SCORE REPORT'}
       </p>
 
       {/* Circle Score Graphic */}
@@ -84,9 +91,9 @@ export const ScoreModal: React.FC<ScoreModalProps> = ({
       {/* Feedback Copy */}
       <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed mb-8 px-2">
         {isPassed
-          ? "Excellent work! You achieved a score exceeding the 75% Board Examination threshold. Continue maintaining this level."
+          ? `Excellent work! You reached the ${passing}% passing mark. Keep this level up.`
           : isConditional
-            ? "You scored in the conditional bracket (65%-74%). With additional focus on weak areas, you'll easily cross the 75% passing line."
+            ? `You scored in the conditional bracket (65%-${passing - 1}%). With more focus on weak areas, you'll cross the ${passing}% passing line.`
             : "Do not get discouraged. Review your incorrect answers using the mistakes review panel to master these concepts."}
       </p>
 

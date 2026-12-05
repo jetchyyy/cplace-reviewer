@@ -7,6 +7,10 @@ import aud from './quizzes/aud.json';
 import tax from './quizzes/tax.json';
 import rfbt from './quizzes/rfbt.json';
 import mas from './quizzes/mas.json';
+import ctt from './quizzes/ctt.json';
+import ctb from './quizzes/ctb.json';
+import cb from './quizzes/cb.json';
+import cat from './quizzes/cat.json';
 
 export const QUESTIONS_BY_SUBJECT: Record<SubjectCode, Question[]> = {
   FAR: far as Question[],
@@ -15,11 +19,23 @@ export const QUESTIONS_BY_SUBJECT: Record<SubjectCode, Question[]> = {
   TAX: tax as Question[],
   RFBT: rfbt as Question[],
   MAS: mas as Question[],
+  CTT: ctt as Question[],
+  CTB: ctb as Question[],
+  CB: cb as Question[],
+  CAT: cat as Question[],
 };
 
-/** Questions for a subject (or all), question type and, optionally, one syllabus topic. */
-export function getPool(subject: SubjectCode | 'ALL', type: QuestionTypeFilter, topic: string | null = null): Question[] {
-  const base = subject === 'ALL' ? SUBJECT_CODES.flatMap((s) => QUESTIONS_BY_SUBJECT[s]) : QUESTIONS_BY_SUBJECT[subject] ?? [];
+/**
+ * Questions for a subject (or all of `scope`, the user's track subjects), question type
+ * and, optionally, one syllabus topic.
+ */
+export function getPool(
+  subject: SubjectCode | 'ALL',
+  type: QuestionTypeFilter,
+  topic: string | null = null,
+  scope: SubjectCode[] = SUBJECT_CODES,
+): Question[] {
+  const base = subject === 'ALL' ? scope.flatMap((s) => QUESTIONS_BY_SUBJECT[s]) : QUESTIONS_BY_SUBJECT[subject] ?? [];
   const typed = filterByQuestionType(base, type);
   return topic ? typed.filter((q) => q.topic === topic) : typed;
 }

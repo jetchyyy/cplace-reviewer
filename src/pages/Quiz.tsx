@@ -14,24 +14,15 @@ import { useFreeLimits } from '../lib/plan';
 import { shuffleArray } from '../lib/utils';
 import { QUESTION_TYPE_LABELS, filterByQuestionType, parseQuestionType } from '../lib/questionCategory';
 import { parseTopic } from '../lib/topics';
+import { useTrack } from '../lib/tracks';
 import type { SubjectCode } from '../types';
 import { Question } from '../types';
+import { QUESTIONS_BY_SUBJECT } from '../data/questionBank';
 
-import farData from '../data/quizzes/far.json';
-import afarData from '../data/quizzes/afar.json';
-import audData from '../data/quizzes/aud.json';
-import taxData from '../data/quizzes/tax.json';
-import rfbtData from '../data/quizzes/rfbt.json';
-import masData from '../data/quizzes/mas.json';
-
-const questionsMap: Record<string, Question[]> = {
-  far: farData as Question[],
-  afar: afarData as Question[],
-  aud: audData as Question[],
-  tax: taxData as Question[],
-  rfbt: rfbtData as Question[],
-  mas: masData as Question[]
-};
+/** Question pools keyed by the lowercase subject in the URL (?subject=far). */
+const questionsMap: Record<string, Question[]> = Object.fromEntries(
+  Object.entries(QUESTIONS_BY_SUBJECT).map(([code, qs]) => [code.toLowerCase(), qs]),
+);
 
 export const Quiz: React.FC = () => {
   const [searchParams] = useSearchParams();
@@ -45,13 +36,14 @@ export const Quiz: React.FC = () => {
   const [quizQuestions, setQuizQuestions] = useState<Question[]>([]);
   const [isReady, setIsReady] = useState(false);
   const questionType = parseQuestionType(searchParams.get('type'));
-  const topic = parseTopic((searchParams.get('subject') || 'far').toUpperCase() as SubjectCode, searchParams.get('topic'));
+  const defaultSubject = useTrack().subjects[0].toLowerCase();
+  const topic = parseTopic((searchParams.get('subject') || defaultSubject).toUpperCase() as SubjectCode, searchParams.get('topic'));
 
   useEffect(() => {
-    const sub = searchParams.get('subject') || 'far';
+    const sub = searchParams.get('subject') || defaultSubject;
     setSubjectId(sub);
 
-    const subjectPool = questionsMap[sub] || (farData as Question[]);
+    const subjectPool = questionsMap[sub] || questionsMap[defaultSubject];
     const typed = filterByQuestionType(subjectPool, questionType);
     const filtered = topic ? typed.filter((q) => q.topic === topic) : typed;
     const fullPool = filtered.length > 0 ? filtered : subjectPool;

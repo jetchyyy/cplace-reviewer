@@ -4,7 +4,9 @@ import { AnimatePresence, motion } from 'framer-motion';
 import {
   ArrowLeft,
   ArrowRight,
+  BookCheck,
   Briefcase,
+  Calculator,
   CalendarCheck,
   CalendarClock,
   CalendarDays,
@@ -16,8 +18,11 @@ import {
   GraduationCap,
   HelpCircle,
   Leaf,
+  Percent,
+  Receipt,
   Rocket,
   RotateCcw,
+  Scale,
   Sparkles,
   Zap,
   type LucideIcon,
@@ -32,8 +37,8 @@ import { api } from '../lib/api';
 import { PENDING_PROFILE_KEY, toApiProfile } from '../lib/sync';
 import { GoogleSignIn } from '../components/auth/GoogleButton';
 import { TermsConsent } from '../components/auth/TermsConsent';
-import { nextSittings, type Profile, type ReviewerStatus } from '../lib/profile';
-import { SITE_SUBJECTS } from '../data/siteStats';
+import { nextMonths, nextSittings, type Profile, type ReviewerStatus } from '../lib/profile';
+import { TRACKS, subjectsOf, trackOf, type TrackId } from '../lib/tracks';
 import { cn } from '../lib/utils';
 import { REF_CODE_RE, clearRefCode, normalizeRefCode, readRefCode, saveRefCode } from '../lib/referral';
 import type { SubjectCode } from '../types';
@@ -41,6 +46,14 @@ import type { SubjectCode } from '../types';
 const EXPO = [0.16, 1, 0.3, 1] as const;
 
 type Option<T> = { value: T; label: string; hint?: string; icon?: LucideIcon };
+
+const TRACK_ICONS: Record<TrackId, LucideIcon> = { cpa: Scale, ctt: Percent, ctb: Receipt, cb: BookCheck, cat: Calculator };
+const TRACK_OPTIONS: Option<TrackId>[] = TRACKS.map((t) => ({
+  value: t.id,
+  label: t.id === 'cpa' ? 'CPA Licensure Exam (CPALE)' : `${t.name} (${t.short})`,
+  hint: t.issuer,
+  icon: TRACK_ICONS[t.id],
+}));
 
 const STATUS: Option<ReviewerStatus>[] = [
   { value: 'student', label: 'BSA student', hint: 'Still in college', icon: GraduationCap },
@@ -61,9 +74,10 @@ const GOALS: Option<number>[] = [
   { value: 50, label: 'Intense', hint: '50 questions a day', icon: Sparkles },
 ];
 
-type StepId = 'status' | 'year' | 'exam' | 'subjects' | 'goal' | 'account' | 'agree' | 'done';
+type StepId = 'track' | 'status' | 'year' | 'exam' | 'subjects' | 'goal' | 'account' | 'agree' | 'done';
 
 interface Answers {
+  track?: TrackId;
   status?: ReviewerStatus;
   yearLevel?: number;
   targetExam?: string;
@@ -118,15 +132,26 @@ export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'sig
     return () => window.clearTimeout(t);
   }, [refCode]);
 
-  // Students get the year question; everyone else gets the exam date question.
+  const track = trackOf(answers.track);
+  // The track question only appears once a certification is live. Students get the year
+  // question; everyone else gets the exam date question. One-subject tracks skip subjects.
   const steps: StepId[] = useMemo(
-    () => ['status', answers.status === 'student' ? 'year' : 'exam', 'subjects', 'goal', completing ? 'agree' : 'account', 'done'],
-    [answers.status, completing],
+    () => [
+      ...(TRACKS.length > 1 ? (['track'] as StepId[]) : []),
+      'status',
+      answers.status === 'student' ? 'year' : 'exam',
+      ...(track.subjects.length > 1 ? (['subjects'] as StepId[]) : []),
+      'goal',
+      completing ? 'agree' : 'account',
+      'done',
+    ],
+    [answers.status, completing, track],
   );
   const step = steps[stepIndex];
   const questionCount = steps.length - 1; // "done" is not a question
 
-  const sittings = useMemo(() => nextSittings(), []);
+  // CPALE: the next May/October sittings; certifications run batches through the year.
+  const sittings = useMemo(() => (track.id === 'cpa' ? nextSittings() : nextMonths()), [track]);
   const EXAMS: Option<string>[] = [
     ...sittings.map((s, i) => ({ value: s.value, label: s.label, icon: i === 0 ? CalendarCheck : CalendarDays })),
     { value: 'later', label: 'Later than that', icon: CalendarClock },
@@ -153,6 +178,12 @@ export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'sig
     window.setTimeout(() => go(1), 260);
   };
 
+  /** Changing the track clears subjects and the exam date picked for the old one. */
+  const chooseTrack = (value: TrackId) => {
+    setAnswers((a) => (a.track === value ? a : { ...a, track: value, focusSubjects: [], targetExam: undefined }));
+    window.setTimeout(() => go(1), 260);
+  };
+
   const toggleSubject = (code: SubjectCode) =>
     setAnswers((a) => ({
       ...a,
@@ -160,6 +191,7 @@ export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'sig
     }));
 
   const buildProfile = (): Profile => ({
+    track: track.id,
     status: answers.status ?? 'first-taker',
     yearLevel: answers.status === 'student' ? answers.yearLevel : undefined,
     targetExam: answers.status === 'student' ? undefined : answers.targetExam,
@@ -267,8 +299,14 @@ export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'sig
             transition={{ duration: 0.32, ease: EXPO }}
             className="flex-1 flex flex-col"
           >
+            {step === 'track' && (
+              <Question title="What are you reviewing for?" sub="You can switch anytime in Settings.">
+                <Choices options={TRACK_OPTIONS} selected={answers.track} onPick={chooseTrack} />
+              </Question>
+            )}
+
             {step === 'status' && (
-              <Question title="Where are you in your CPA journey?">
+              <Question title={track.id === 'cpa' ? 'Where are you in your CPA journey?' : `Where are you in your ${track.short} review?`}>
                 <Choices options={STATUS} selected={answers.status} onPick={(v) => choose('status', v)} />
               </Question>
             )}
@@ -280,7 +318,7 @@ export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'sig
             )}
 
             {step === 'exam' && (
-              <Question title="When will you take the CPALE?">
+              <Question title={`When will you take the ${track.id === 'cpa' ? 'CPALE' : `${track.short} exam`}?`}>
                 <Choices options={EXAMS} selected={answers.targetExam} onPick={(v) => choose('targetExam', v)} />
               </Question>
             )}
@@ -288,7 +326,7 @@ export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'sig
             {step === 'subjects' && (
               <Question title="Which subjects need the most work?" sub="Tap all that apply.">
                 <div className="grid grid-cols-2 gap-3">
-                  {SITE_SUBJECTS.map((s, i) => {
+                  {subjectsOf(track).map((s, i) => {
                     const on = answers.focusSubjects.includes(s.code as SubjectCode);
                     return (
                       <motion.button
@@ -475,13 +513,13 @@ export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'sig
         {step !== 'done' && (
           <div className="mt-auto pt-6 lg:hidden">
             <AnimatePresence mode="wait" initial={false}>
-              <OdyTip key={step + tipFor(step, answers, sittingLabel)} text={tipFor(step, answers, sittingLabel)} greet={step === 'status'} />
+              <OdyTip key={step + tipFor(step, answers, sittingLabel)} text={tipFor(step, answers, sittingLabel)} greet={step === steps[0]} />
             </AnimatePresence>
           </div>
         )}
         <div className="hidden lg:block lg:mt-auto" />
 
-        {step === 'status' && !completing && (
+        {step === steps[0] && !completing && (
           <p className="mt-6 text-center text-sm text-slate-500 dark:text-slate-400">
             Have an account?{' '}
             <Link to="/login" className="font-semibold text-blue-600 dark:text-blue-400 hover:underline">
@@ -497,12 +535,14 @@ export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'sig
 /** One short, useful line per step. The goal step does the maths for the chosen exam. */
 function tipFor(step: StepId, a: Answers, sittingLabel: (v?: string) => string | undefined): string {
   switch (step) {
+    case 'track':
+      return "Hi, I'm Ody! CPA board or a technician certification, I've got reviewers for both.";
     case 'status':
-      return "Hi, I'm Ody! A few taps and your review is set up.";
+      return a.track && a.track !== 'cpa' ? 'Nice pick. Certifications reward steady practice.' : "Hi, I'm Ody! A few taps and your review is set up.";
     case 'year':
       return 'Starting early pays off. Even 10 questions a day adds up.';
     case 'exam':
-      return 'The CPALE runs every May and October.';
+      return a.track && a.track !== 'cpa' ? 'Exam batches vary by provider. Your best guess is fine.' : 'The CPALE runs every May and October.';
     case 'subjects':
       return 'Not sure? Skip it. Your mistakes pool will show your weak spots.';
     case 'goal': {

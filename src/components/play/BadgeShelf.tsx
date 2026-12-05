@@ -3,15 +3,22 @@ import { Award } from 'lucide-react';
 import { iconByName } from '../../lib/icons';
 import { BADGES } from '../../game/badges';
 import { Card } from '../common/Card';
+import { useTrack } from '../../lib/tracks';
 
 export const BadgeShelf: React.FC<{ earned: string[] }> = ({ earned }) => {
   const owned = new Set(earned);
+  const { subjects } = useTrack();
+  // Subject badges of other tracks are hidden unless already earned.
+  const shown = BADGES.filter((b) => {
+    const code = b.id.startsWith('subject_80_') ? b.id.slice('subject_80_'.length) : null;
+    return !code || (subjects as string[]).includes(code) || owned.has(b.id);
+  });
   return (
     <Card className="p-5">
       <h3 className="font-display font-bold text-base text-slate-900 dark:text-slate-50 mb-1">Badges</h3>
-      <p className="text-xs text-slate-500 dark:text-slate-400 mb-4">{owned.size} of {BADGES.length} earned</p>
+      <p className="text-xs text-slate-500 dark:text-slate-400 mb-4">{shown.filter((b) => owned.has(b.id)).length} of {shown.length} earned</p>
       <ul className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-3">
-        {BADGES.map((b) => {
+        {shown.map((b) => {
           const Icon = iconByName(b.icon, Award);
           const has = owned.has(b.id);
           return (

@@ -120,6 +120,7 @@ export function clearLocalState(): void {
 
 export const toApiProfile = (p: Profile, firstName = ''): ApiProfile => ({
   firstName,
+  track: p.track ?? 'cpa',
   status: p.status,
   yearLevel: p.yearLevel ?? null,
   targetExam: p.targetExam ?? null,
@@ -131,6 +132,7 @@ export const toApiProfile = (p: Profile, firstName = ''): ApiProfile => ({
 export function applyProfile(p: ApiProfile | null | undefined): void {
   if (!p?.status) return;
   const profile: Profile = {
+    track: p.track ?? 'cpa',
     status: p.status,
     yearLevel: p.yearLevel ?? undefined,
     targetExam: p.targetExam ?? undefined,

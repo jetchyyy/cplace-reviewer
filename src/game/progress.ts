@@ -76,9 +76,9 @@ export function saveProgress(storage: Pick<Storage, 'setItem'>, p: GameProgress)
   }
 }
 
-export function ensureToday(p: GameProgress, today: string, weak: SubjectCode | null): GameProgress {
+export function ensureToday(p: GameProgress, today: string, weak: SubjectCode | null, scope?: SubjectCode[]): GameProgress {
   if (p.missionsDate === today && p.missions.length > 0) return p;
-  return { ...p, missionsDate: today, missions: generateDailyMissions(today, weak) };
+  return { ...p, missionsDate: today, missions: generateDailyMissions(today, weak, scope) };
 }
 
 export interface ApplyResult {
