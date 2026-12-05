@@ -32,9 +32,10 @@ const ALL_TRACKS: Record<TrackId, Track> = {
     id: 'ctt',
     name: 'Certified Tax Technician',
     short: 'CTT',
-    issuer: 'Philippine Association of Certified Tax Technicians',
+    issuer: 'Philippine Association of Certified Tax Technicians (PACTT)',
     subjects: ['CTT'],
-    mock: { items: 40, minutes: 90, passing: 70 },
+    // PACTT doesn't publish the format: a 3-hour exam, Part 1 MCQ (50 items per a 2023 candidate), 65% to pass (inferred)
+    mock: { items: 50, minutes: 90, passing: 65 },
   },
   ctb: {
     id: 'ctb',
@@ -56,9 +57,10 @@ const ALL_TRACKS: Record<TrackId, Track> = {
     id: 'cat',
     name: 'Certified Accounting Technician',
     short: 'CAT',
-    issuer: 'National Institute of Accounting Technicians',
+    issuer: 'National Institute of Accounting Technicians (NIAT)',
     subjects: ['CAT'],
-    mock: { items: 50, minutes: 120, passing: 70 },
+    // NIAT doesn't publish item counts or a passing mark; a 3-hour sitting is the only evidence
+    mock: { items: 50, minutes: 90, passing: 70 },
   },
 };
 

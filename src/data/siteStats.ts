@@ -1,17 +1,28 @@
 import subjectsData from './subjects.json';
 import { STATS } from 'virtual:site-data';
+import { TRACKS } from '../lib/tracks';
 
 /**
  * Counts for the landing and login pages. They are worked out at build time
  * (see siteData() in vite.config.ts), so these pages don't load the question bank.
  */
 const subjects = subjectsData as { code: string; name: string; description: string; coverage: string[] }[];
+const CPA_CODES = new Set<string>(TRACKS.find((t) => t.id === 'cpa')?.subjects ?? []);
 
-export const SITE_SUBJECTS = subjects;
+/** The six CPA board subjects. */
+export const SITE_SUBJECTS = subjects.filter((s) => CPA_CODES.has(s.code));
+
+/** Live technician certifications (one subject each), for the landing page. */
+export const SITE_CERTS = TRACKS.filter((t) => t.id !== 'cpa').map((t) => ({
+  code: t.short,
+  name: t.name,
+  issuer: t.issuer,
+  questions: STATS.questionsBySubject[t.subjects[0]] ?? 0,
+}));
 
 export const SITE_STATS = {
   ...STATS,
-  subjects: subjects.length,
+  subjects: SITE_SUBJECTS.length,
   topics: subjects.reduce((n, s) => n + s.coverage.length, 0),
 };
 

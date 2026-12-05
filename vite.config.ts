@@ -33,6 +33,8 @@ function seoFiles(siteUrl: string): Plugin {
 }
 
 const SUBJECT_FILES = ['far', 'afar', 'aud', 'tax', 'rfbt', 'mas']
+/** Technician certifications: counted in the totals, but not used as "board question" samples. */
+const CERT_FILES = ['ctt', 'ctb', 'cb', 'cat']
 const readJson = (path: string) => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'))
 
 /**
@@ -48,7 +50,7 @@ function siteData(): Plugin {
     load(resolved) {
       if (resolved !== '\0' + id) return
       const count = (dir: string) =>
-        Object.fromEntries(SUBJECT_FILES.map((f) => {
+        Object.fromEntries([...SUBJECT_FILES, ...CERT_FILES].map((f) => {
           const file = `./src/data/${dir}/${f}.json`
           this.addWatchFile(new URL(file, import.meta.url).pathname)
           return [f.toUpperCase(), (readJson(file) as unknown[]).length]

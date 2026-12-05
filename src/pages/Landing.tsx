@@ -5,7 +5,7 @@ import { ArrowRight, BookOpen, Trophy, Dices, Layers, ListChecks, Moon, PenLine,
 import { BrandMark } from '../components/common/BrandMark';
 import { Ody } from '../components/common/Ody';
 import { useTheme } from '../hooks/useTheme';
-import { SITE_GAMES, SITE_RESOURCES, SITE_STATS, SITE_SUBJECTS } from '../data/siteStats';
+import { SITE_CERTS, SITE_GAMES, SITE_RESOURCES, SITE_STATS, SITE_SUBJECTS } from '../data/siteStats';
 import { api } from '../lib/api';
 import { APP_NAME } from '../lib/brand';
 import { cn } from '../lib/utils';
@@ -27,7 +27,7 @@ const STATS = [
   { value: SITE_STATS.subjects, label: 'CPALE subjects' },
 ];
 
-const MAX_SUBJECT_QS = Math.max(...Object.values(SITE_STATS.questionsBySubject));
+const MAX_SUBJECT_QS = Math.max(...SITE_SUBJECTS.map((s) => SITE_STATS.questionsBySubject[s.code] ?? 0));
 /** Subject cards are dealt in from a slight tilt, like cards off a deck. */
 const DEAL_TILT = [-6, 5, -4, 6, -5, 4];
 
@@ -250,6 +250,27 @@ export const Landing: React.FC = () => {
               })}
             </div>
           </section>
+
+          {/* Technician certifications (only once one is live) */}
+          {SITE_CERTS.length > 0 && (
+            <section id="certifications" className="scroll-mt-20 max-w-6xl mx-auto px-4 md:px-6 py-12">
+              <SectionHead eyebrow="Certifications" title="Reviewing for a technician certification?" />
+              <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                {SITE_CERTS.map((c, i) => (
+                  <Reveal key={c.code} as="article" delay={stagger(i, 0.08)} from={{ y: 40, scale: 0.95 }}>
+                    <div className="h-full rounded-2xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 p-6">
+                      <div className="flex items-baseline justify-between mb-2">
+                        <span className="font-display font-extrabold text-2xl text-blue-600 dark:text-blue-400 tracking-tight">{c.code}</span>
+                        <span className="text-sm font-semibold text-slate-500 dark:text-slate-400 tabular-nums">{c.questions} Qs</span>
+                      </div>
+                      <h3 className="font-display font-semibold text-slate-900 dark:text-slate-50 leading-snug">{c.name}</h3>
+                      <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">{c.issuer}</p>
+                    </div>
+                  </Reveal>
+                ))}
+              </div>
+            </section>
+          )}
 
           {/* Rank climb (signature scroll moment) */}
           <section className="max-w-6xl mx-auto px-4 md:px-6 py-12">
