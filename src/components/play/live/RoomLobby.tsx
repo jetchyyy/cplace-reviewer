@@ -18,12 +18,13 @@ export const RoomLobby: React.FC<RoomLobbyProps> = ({ conn, view, you }) => {
   const isHost = view.hostId === you;
   const here = view.players.filter((p) => p.connected);
   const link = roomLink(view.code);
+  const canShare = typeof navigator.share === 'function';
   const { settings } = view;
 
   const share = async () => {
     const text = `Join my ${ROOM_KIND_LABELS[view.kind]} on CEEPA. Code ${view.code}`;
     try {
-      if (navigator.share) {
+      if (canShare) {
         await navigator.share({ title: ROOM_KIND_LABELS[view.kind], text, url: link });
         return;
       }
@@ -60,7 +61,7 @@ export const RoomLobby: React.FC<RoomLobbyProps> = ({ conn, view, you }) => {
         </p>
         <div className="mt-4 flex justify-center gap-2">
           <Button variant="secondary" size="sm" onClick={share}>
-            {copied ? <Check className="w-4 h-4 mr-1.5" aria-hidden /> : navigator.share ? <Share2 className="w-4 h-4 mr-1.5" aria-hidden /> : <Copy className="w-4 h-4 mr-1.5" aria-hidden />}
+            {copied ? <Check className="w-4 h-4 mr-1.5" aria-hidden /> : canShare ? <Share2 className="w-4 h-4 mr-1.5" aria-hidden /> : <Copy className="w-4 h-4 mr-1.5" aria-hidden />}
             {copied ? 'Link copied' : 'Invite friends'}
           </Button>
         </div>
