@@ -132,7 +132,7 @@ const AppShell: React.FC = () => {
   };
 
   return (
-      <div className="flex h-screen supports-[height:100dvh]:h-dvh w-full overflow-hidden bg-slate-50 dark:bg-slate-950 font-sans text-slate-800 dark:text-slate-100 transition-colors duration-200">
+      <div className="fixed inset-0 flex overflow-hidden bg-slate-50 dark:bg-slate-950 font-sans text-slate-800 dark:text-slate-100 transition-colors duration-200">
         
         {/* DESKTOP SIDEBAR */}
         <div className="hidden md:block h-full shrink-0">
