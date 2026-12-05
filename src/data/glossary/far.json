@@ -718,5 +718,689 @@
     "meaning": "Statement merging profit or loss and retained earnings when equity changes are simple",
     "reference": "PFRS for SMEs 3.18, Sec. 6",
     "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "gl-far-081",
+    "subjectCode": "FAR",
+    "answer": "PFRS",
+    "clue": "Philippine Financial Reporting Standards adopted from IASB (abbr.)",
+    "meaning": "Philippine accounting standards issued by FSRSC based on IFRS",
+    "reference": "RA 9298 IRR; FSRSC Preface",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "gl-far-082",
+    "subjectCode": "FAR",
+    "answer": "BOA",
+    "clue": "PRC regulatory body of accountancy overseeing CPA licensure (abbr.)",
+    "meaning": "Regulatory agency under PRC supervising CPAs and accountancy practice",
+    "reference": "RA 9298 Sec. 5",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "gl-far-083",
+    "subjectCode": "FAR",
+    "answer": "CPD",
+    "clue": "Mandatory ongoing training credits for CPA license renewal (abbr.)",
+    "meaning": "Continuing professional development required for CPA license renewal",
+    "reference": "RA 10912; RA 9298",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "gl-far-084",
+    "subjectCode": "FAR",
+    "answer": "SEC",
+    "clue": "Philippine agency regulating corporate financial filings (abbr.)",
+    "meaning": "Philippine corporate regulator enforcing SRC Rule 68 filing rules",
+    "reference": "RA 8799; Revised SRC Rule 68",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "gl-far-085",
+    "subjectCode": "FAR",
+    "answer": "APO",
+    "clue": "Accredited national CPA body recognized by the PRC (abbr.)",
+    "meaning": "Accredited professional organization for CPAs, currently PICPA",
+    "reference": "RA 9298 Sec. 30",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "gl-far-086",
+    "subjectCode": "FAR",
+    "answer": "IFRIC",
+    "clue": "IASB committee issuing authoritative standard interpretations (abbr.)",
+    "meaning": "IFRS Interpretations Committee developing guidance on applying IFRS",
+    "reference": "IFRS Foundation Constitution",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation"
+  },
+  {
+    "id": "gl-far-087",
+    "subjectCode": "FAR",
+    "answer": "PRUDENCE",
+    "clue": "Exercise of caution when making judgments under uncertainty",
+    "meaning": "Caution under uncertainty so assets and income are not overstated",
+    "reference": "Conceptual Framework 2.16",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "gl-far-088",
+    "subjectCode": "FAR",
+    "answer": "VERIFIABLE",
+    "clue": "Quality where independent observers reach consensus on depiction",
+    "meaning": "Enhancing quality assuring users that information faithfully represents",
+    "reference": "Conceptual Framework 2.30",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "gl-far-089",
+    "subjectCode": "FAR",
+    "answer": "TIMELINESS",
+    "clue": "Having information available to decision-makers before losing usefulness",
+    "meaning": "Enhancing quality of providing information in time to influence decisions",
+    "reference": "Conceptual Framework 2.33",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "gl-far-090",
+    "subjectCode": "FAR",
+    "answer": "REVERSING",
+    "clue": "Optional entry at period start cancelling prior-year accruals: ___ entry",
+    "meaning": "Optional entry made at the start of a period to simplify recording",
+    "reference": "Accounting Cycle; PAS 1",
+    "topic": "Conceptual Framework & Accounting Process"
+  },
+  {
+    "id": "gl-far-091",
+    "subjectCode": "FAR",
+    "answer": "FINANCING",
+    "clue": "Cash flow section for equity and borrowing changes",
+    "meaning": "Activities changing the size and composition of contributed equity and debt",
+    "reference": "PAS 7.6, 17",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "gl-far-092",
+    "subjectCode": "FAR",
+    "answer": "INVESTING",
+    "clue": "Cash flow section for buying and selling long-term assets",
+    "meaning": "Acquisition and disposal of long-term assets and non-equivalent investments",
+    "reference": "PAS 7.6, 16",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "gl-far-093",
+    "subjectCode": "FAR",
+    "answer": "CURRENT",
+    "clue": "Asset expected to be realized within twelve months or operating cycle",
+    "meaning": "Classification for assets realized or liabilities settled within one year",
+    "reference": "PAS 1.66, 69",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "gl-far-094",
+    "subjectCode": "FAR",
+    "answer": "SUBSEQUENT",
+    "clue": "Events occurring between reporting date and financial statement authorization",
+    "meaning": "Describes events after the reporting period before issue authorization",
+    "reference": "PAS 10.3",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "gl-far-095",
+    "subjectCode": "FAR",
+    "answer": "ESTIMATE",
+    "clue": "Revision of carrying amount from new information: accounting ___",
+    "meaning": "Monetary amount in financial statements subject to measurement uncertainty",
+    "reference": "PAS 8.5, 32",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "gl-far-096",
+    "subjectCode": "FAR",
+    "answer": "SUBTOTAL",
+    "clue": "Mandatory operating profit line required in income statement under PFRS 18",
+    "meaning": "Defined intermediate total like operating profit required by PFRS 18",
+    "reference": "PFRS 18.69",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)"
+  },
+  {
+    "id": "gl-far-097",
+    "subjectCode": "FAR",
+    "answer": "IMPREST",
+    "clue": "Petty cash system replenished to a fixed fund balance",
+    "meaning": "Petty cash method maintaining a constant fund balance via replenishments",
+    "reference": "PAS 7; Internal Control",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "gl-far-098",
+    "subjectCode": "FAR",
+    "answer": "OVERDRAFT",
+    "clue": "Negative bank balance treated as liability unless repayable on demand",
+    "meaning": "Excess of bank withdrawals over deposits; cash component if on demand",
+    "reference": "PAS 7.8",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "gl-far-099",
+    "subjectCode": "FAR",
+    "answer": "FVTPL",
+    "clue": "Default PFRS 9 category with fair value changes in profit or loss (abbr.)",
+    "meaning": "Fair value through profit or loss, residual PFRS 9 asset category",
+    "reference": "PFRS 9 4.1.4",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "gl-far-100",
+    "subjectCode": "FAR",
+    "answer": "ALLOWANCE",
+    "clue": "Contra-asset account for expected credit losses on receivables",
+    "meaning": "Contra-asset reducing receivables to net realizable or amortized cost",
+    "reference": "PFRS 9 5.5",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "gl-far-101",
+    "subjectCode": "FAR",
+    "answer": "PLEDGING",
+    "clue": "Using receivables as general collateral without transferring ownership",
+    "meaning": "Securing a loan with receivables as collateral while keeping collection",
+    "reference": "PFRS 9 3.2; PFRS 7.14",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "gl-far-102",
+    "subjectCode": "FAR",
+    "answer": "INFLUENCE",
+    "clue": "Power to participate in investee policy decisions, presumed at 20%",
+    "meaning": "Power to participate in financial and operating policies without control",
+    "reference": "PAS 28.3, 5",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)"
+  },
+  {
+    "id": "gl-far-103",
+    "subjectCode": "FAR",
+    "answer": "PERIODIC",
+    "clue": "Stock system determining ending balance and cost of sales via physical count",
+    "meaning": "Inventory system computing cost of goods sold at period-end via count",
+    "reference": "PAS 2",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "gl-far-104",
+    "subjectCode": "FAR",
+    "answer": "WEIGHTED",
+    "clue": "___ average: cost formula dividing total cost by total units available",
+    "meaning": "Cost formula averaging beginning and purchased goods by unit quantities",
+    "reference": "PAS 2.25, 27",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "gl-far-105",
+    "subjectCode": "FAR",
+    "answer": "FREIGHT",
+    "clue": "Shipping charge included in inventory cost when paid by buyer: ___ in",
+    "meaning": "Transportation cost incurred to bring inventories to present location",
+    "reference": "PAS 2.10-11",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "gl-far-106",
+    "subjectCode": "FAR",
+    "answer": "CONSIGNOR",
+    "clue": "Owner who retains title and includes consigned goods in ending stock",
+    "meaning": "Principal who ships goods to an agent while keeping legal ownership",
+    "reference": "PAS 2; PFRS 15 B77",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "gl-far-107",
+    "subjectCode": "FAR",
+    "answer": "WRITEDOWN",
+    "clue": "Reduction of inventory carrying amount to lower net realizable value",
+    "meaning": "Expense reducing inventory from cost to net realizable value",
+    "reference": "PAS 2.28, 34",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "gl-far-108",
+    "subjectCode": "FAR",
+    "answer": "SPECIFIC",
+    "clue": "___ identification: cost formula for non-interchangeable unique items",
+    "meaning": "Costing method assigning actual costs to distinct, segregated items",
+    "reference": "PAS 2.23",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)"
+  },
+  {
+    "id": "gl-far-109",
+    "subjectCode": "FAR",
+    "answer": "BEARER",
+    "clue": "Living plant used to produce agricultural produce, accounted under PAS 16",
+    "meaning": "Living plant held solely to bear produce over multiple periods",
+    "reference": "PAS 16.6; PAS 41.5",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "gl-far-110",
+    "subjectCode": "FAR",
+    "answer": "HARVEST",
+    "clue": "Detachment of produce from a biological asset or cessation of life",
+    "meaning": "Detachment of produce from a biological asset, measured at fair value",
+    "reference": "PAS 41.5, 13",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "gl-far-111",
+    "subjectCode": "FAR",
+    "answer": "REVALUED",
+    "clue": "PPE model carrying assets at fair value less subsequent depreciation",
+    "meaning": "Measurement model updating PPE to fair value with surplus in OCI",
+    "reference": "PAS 16.31",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "gl-far-112",
+    "subjectCode": "FAR",
+    "answer": "BORROWING",
+    "clue": "Interest and other costs capitalized on qualifying assets: ___ costs",
+    "meaning": "Interest and related costs incurred in connection with funds borrowed",
+    "reference": "PAS 23.5, 8",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "gl-far-113",
+    "subjectCode": "FAR",
+    "answer": "CAPITALIZE",
+    "clue": "Include an expenditure in an asset's carrying amount rather than expense",
+    "meaning": "To record a cost as part of an asset rather than immediate expense",
+    "reference": "PAS 16.7; PAS 23.8",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "gl-far-114",
+    "subjectCode": "FAR",
+    "answer": "PROPERTY",
+    "clue": "Land or building held to earn rentals or capital appreciation: investment ___",
+    "meaning": "Real estate held by owner or lessee to earn rentals or appreciation",
+    "reference": "PAS 40.5",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)"
+  },
+  {
+    "id": "gl-far-115",
+    "subjectCode": "FAR",
+    "answer": "TRADEMARK",
+    "clue": "Registered brand symbol or name with legal protection",
+    "meaning": "Intangible asset protecting a brand name, logo or distinctive mark",
+    "reference": "PAS 38.9",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "gl-far-116",
+    "subjectCode": "FAR",
+    "answer": "COPYRIGHT",
+    "clue": "Exclusive legal right over original literary, musical or artistic works",
+    "meaning": "Intangible right protecting original creative works for a legal term",
+    "reference": "PAS 38.9; RA 8293",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "gl-far-117",
+    "subjectCode": "FAR",
+    "answer": "FRANCHISE",
+    "clue": "Contractual right to operate a business or sell a brand's goods",
+    "meaning": "Intangible right granted to use a brand, process or territory",
+    "reference": "PAS 38.9",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "gl-far-118",
+    "subjectCode": "FAR",
+    "answer": "INDEFINITE",
+    "clue": "Useful life with no foreseeable limit; asset is tested annually, not amortized",
+    "meaning": "Useful life with no foreseeable limit on net cash inflow generation",
+    "reference": "PAS 38.88, 107",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "gl-far-119",
+    "subjectCode": "FAR",
+    "answer": "REVERSAL",
+    "clue": "Gain restoring prior impairment loss, except on goodwill",
+    "meaning": "Increase in recoverable amount restoring a previously recognized loss",
+    "reference": "PAS 36.114, 124",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "gl-far-120",
+    "subjectCode": "FAR",
+    "answer": "DEVELOP",
+    "clue": "Apply research findings to a plan before commercial use; may be capitalized",
+    "meaning": "Application of research to design new products before commercial use",
+    "reference": "PAS 38.8, 57",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)"
+  },
+  {
+    "id": "gl-far-121",
+    "subjectCode": "FAR",
+    "answer": "SERIAL",
+    "clue": "___ bonds: debt issue maturing in installments over several dates",
+    "meaning": "Bonds of a single issue that mature in periodic installments",
+    "reference": "PFRS 9; PAS 32",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "gl-far-122",
+    "subjectCode": "FAR",
+    "answer": "COUPON",
+    "clue": "Stated periodic interest rate printed on a bond certificate",
+    "meaning": "Nominal interest rate paid periodically on a bond's face value",
+    "reference": "PFRS 9",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "gl-far-123",
+    "subjectCode": "FAR",
+    "answer": "CALLABLE",
+    "clue": "Bonds that the issuer can redeem early at a specified price",
+    "meaning": "Debt securities redeemable at the issuer's option before maturity",
+    "reference": "PFRS 9; PAS 32",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "gl-far-124",
+    "subjectCode": "FAR",
+    "answer": "CONVERSION",
+    "clue": "Feature allowing bondholders to exchange debt for issuer's ordinary shares",
+    "meaning": "Exchange of a convertible debt or preference share into ordinary shares",
+    "reference": "PAS 32.28-32",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "gl-far-125",
+    "subjectCode": "FAR",
+    "answer": "MODIFIED",
+    "clue": "Debt renegotiated; 10% test decides if extinguished: ___ liability",
+    "meaning": "Describes debt with revised terms tested for substantial change",
+    "reference": "PFRS 9 3.3.2, B3.3.6",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "gl-far-126",
+    "subjectCode": "FAR",
+    "answer": "REFUNDING",
+    "clue": "Issuing new bonds to retire an existing bond issue",
+    "meaning": "Replacing an old debt issue with proceeds from a new debt issue",
+    "reference": "PFRS 9 3.3",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)"
+  },
+  {
+    "id": "gl-far-127",
+    "subjectCode": "FAR",
+    "answer": "PROBABLE",
+    "clue": "More likely than not (>50%) threshold for recognizing a provision",
+    "meaning": "Event more likely than not to occur, required for provision recognition",
+    "reference": "PAS 37.14, 23",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "gl-far-128",
+    "subjectCode": "FAR",
+    "answer": "REMOTE",
+    "clue": "Likelihood level requiring neither recognition nor disclosure",
+    "meaning": "Very low probability of outflow where contingent liability is undisclosed",
+    "reference": "PAS 37.28, 86",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "gl-far-129",
+    "subjectCode": "FAR",
+    "answer": "DISMANTLE",
+    "clue": "Remove plant or restore site at end of useful life, accrued as provision",
+    "meaning": "Decommissioning obligation capitalized into PPE and accrued at PV",
+    "reference": "PAS 16.16(c); PAS 37",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "gl-far-130",
+    "subjectCode": "FAR",
+    "answer": "REIMBURSE",
+    "clue": "Third-party recovery recognized as separate asset only if virtually certain",
+    "meaning": "Expected recovery from a third party recognized only if virtually certain",
+    "reference": "PAS 37.53",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "gl-far-131",
+    "subjectCode": "FAR",
+    "answer": "REBATE",
+    "clue": "Customer refund or price reduction accrued as a refund liability",
+    "meaning": "Retrospective price reduction or cash refund owed to customers",
+    "reference": "PFRS 15.55, B20",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "gl-far-132",
+    "subjectCode": "FAR",
+    "answer": "DEPOSIT",
+    "clue": "Returnable customer cash held for containers or utility meters",
+    "meaning": "Refundable cash received from customers held as a current liability",
+    "reference": "PAS 32; PFRS 15",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)"
+  },
+  {
+    "id": "gl-far-133",
+    "subjectCode": "FAR",
+    "answer": "SUBSCRIBED",
+    "clue": "Shares promised to be bought under a binding subscription contract",
+    "meaning": "Shares covered by a binding subscription agreement not yet fully paid",
+    "reference": "RA 11232 Sec. 59; PAS 32",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "gl-far-134",
+    "subjectCode": "FAR",
+    "answer": "DONATED",
+    "clue": "Own shares gifted back to the corporation by shareholders: ___ capital",
+    "meaning": "Describes capital or shares contributed to a corporation without pay",
+    "reference": "Philippine Corporate Practice; PAS 32",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "gl-far-135",
+    "subjectCode": "FAR",
+    "answer": "CUMULATIVE",
+    "clue": "Preference shares whose unpaid dividends accumulate as arrears",
+    "meaning": "Preference share feature carrying forward unpaid dividends to future years",
+    "reference": "PAS 33.14; RA 11232",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "gl-far-136",
+    "subjectCode": "FAR",
+    "answer": "SPLIT",
+    "clue": "Share ___: increasing share count while reducing par value proportionally",
+    "meaning": "Proportional division of existing shares reducing par with no equity change",
+    "reference": "PAS 33.26",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "gl-far-137",
+    "subjectCode": "FAR",
+    "answer": "BASIC",
+    "clue": "___ EPS: profit attributable to ordinary holders over weighted average shares",
+    "meaning": "Earnings per share using actual weighted average ordinary shares",
+    "reference": "PAS 33.10",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "gl-far-138",
+    "subjectCode": "FAR",
+    "answer": "RETAINED",
+    "clue": "___ earnings: cumulative net profits less dividends and adjustments",
+    "meaning": "Accumulated profits kept in the business rather than distributed",
+    "reference": "PAS 1.79; RA 11232 Sec. 42",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)"
+  },
+  {
+    "id": "gl-far-139",
+    "subjectCode": "FAR",
+    "answer": "FINANCE",
+    "clue": "Lessor lease transferring substantially all risks and rewards of ownership",
+    "meaning": "Lease transferring substantially all risks and rewards of ownership",
+    "reference": "PFRS 16.62",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "gl-far-140",
+    "subjectCode": "FAR",
+    "answer": "ROU",
+    "clue": "Lessee's asset representing control of leased property (abbr.)",
+    "meaning": "Right-of-use asset recognized by a lessee at lease commencement",
+    "reference": "PFRS 16.22",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "gl-far-141",
+    "subjectCode": "FAR",
+    "answer": "INCEPTION",
+    "clue": "Earlier of lease agreement date or commitment to principal terms",
+    "meaning": "Date when a contract is assessed for whether it contains a lease",
+    "reference": "PFRS 16 Appendix A",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "gl-far-142",
+    "subjectCode": "FAR",
+    "answer": "BARGAIN",
+    "clue": "Purchase option priced far below expected fair value at exercise",
+    "meaning": "Purchase option sufficiently lower than fair value to be reasonably certain",
+    "reference": "PFRS 16.27(d)",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "gl-far-143",
+    "subjectCode": "FAR",
+    "answer": "GRANTDATE",
+    "clue": "Date when entity and employee agree to a share-based payment arrangement",
+    "meaning": "Date when share-based payment terms are agreed and equity award is valued",
+    "reference": "PFRS 2 Appendix A",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "gl-far-144",
+    "subjectCode": "FAR",
+    "answer": "INTRINSIC",
+    "clue": "Difference between share fair value and option exercise price: ___ value",
+    "meaning": "Excess of a share's fair value over the exercise price of an option",
+    "reference": "PFRS 2 Appendix A",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)"
+  },
+  {
+    "id": "gl-far-145",
+    "subjectCode": "FAR",
+    "answer": "TAXBASE",
+    "clue": "Amount attributed to an asset or liability for tax purposes",
+    "meaning": "Amount attributed to an asset or liability for income tax computation",
+    "reference": "PAS 12.5",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "gl-far-146",
+    "subjectCode": "FAR",
+    "answer": "PERMANENT",
+    "clue": "Tax-accounting gap that never reverses, like non-deductible fines",
+    "meaning": "Difference between accounting and taxable profit creating no deferred tax",
+    "reference": "PAS 12",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "gl-far-147",
+    "subjectCode": "FAR",
+    "answer": "CURTAIL",
+    "clue": "Significantly reduce the number of employees in a defined benefit plan",
+    "meaning": "Event significantly reducing employees covered by a defined benefit plan",
+    "reference": "PAS 19.105",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "gl-far-148",
+    "subjectCode": "FAR",
+    "answer": "SETTLEMENT",
+    "clue": "Transaction eliminating all further legal obligation for pension benefits",
+    "meaning": "Transaction eliminating all further obligations under a benefit plan",
+    "reference": "PAS 19.109",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "gl-far-149",
+    "subjectCode": "FAR",
+    "answer": "DISCRETE",
+    "clue": "Interim view treating each quarter as a separate stand-alone period",
+    "meaning": "Approach treating each interim period as a separate reporting period",
+    "reference": "PAS 34.28",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "gl-far-150",
+    "subjectCode": "FAR",
+    "answer": "REPORTABLE",
+    "clue": "Operating segment meeting the 10% revenue, profit or asset threshold",
+    "meaning": "Operating segment required to be separately disclosed under PFRS 8",
+    "reference": "PFRS 8.11, 13",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)"
+  },
+  {
+    "id": "gl-far-151",
+    "subjectCode": "FAR",
+    "answer": "SIMPLIFIED",
+    "clue": "Reduced recognition and disclosure rules under SME and SE frameworks",
+    "meaning": "Streamlined accounting treatments tailored for non-publicly accountable entities",
+    "reference": "PFRS for SMEs; PFRS for SEs",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "gl-far-152",
+    "subjectCode": "FAR",
+    "answer": "TAXBASIS",
+    "clue": "Reporting basis permitted for micro entities under SEC Rule 68",
+    "meaning": "Income tax basis of accounting allowed for micro entities in the Philippines",
+    "reference": "Revised SRC Rule 68; SEC MC 4-2026",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "gl-far-153",
+    "subjectCode": "FAR",
+    "answer": "FIDUCIARY",
+    "clue": "Capacity of holding assets for others, like banks, requiring Full PFRS",
+    "meaning": "Holding assets in trust for a broad group of outsiders, creating accountability",
+    "reference": "PFRS for SMEs 1.3(b)",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "gl-far-154",
+    "subjectCode": "FAR",
+    "answer": "SECTION",
+    "clue": "Numbered topical division in the PFRS for SMEs standard",
+    "meaning": "Topical chapter organizing requirements within PFRS for SMEs and SEs",
+    "reference": "PFRS for SMEs",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "gl-far-155",
+    "subjectCode": "FAR",
+    "answer": "MEDIUM",
+    "clue": "SEC entity tier with assets or liabilities over P100M up to P350M",
+    "meaning": "Non-publicly accountable entity tier using PFRS for SMEs under SEC rules",
+    "reference": "Revised SRC Rule 68",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
+  },
+  {
+    "id": "gl-far-156",
+    "subjectCode": "FAR",
+    "answer": "LARGE",
+    "clue": "Entity tier with assets over P350M or liabilities over P250M",
+    "meaning": "Entity exceeding SME size thresholds and required to use Full PFRS",
+    "reference": "Revised SRC Rule 68",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)"
   }
 ]

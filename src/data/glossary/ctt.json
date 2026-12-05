@@ -313,5 +313,230 @@
     "meaning": "Quarterly alphalist of payees filed with quarterly withholding returns",
     "reference": "RR 2-2015",
     "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "gl-ctt-036",
+    "subjectCode": "CTT",
+    "answer": "FRINGE",
+    "clue": "Non-cash perk for managers taxed at 35% final rate on grossed-up value",
+    "meaning": "Goods or services furnished to supervisory or managerial employees",
+    "reference": "NIRC Sec. 33 as amended by RA 10963",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "gl-ctt-037",
+    "subjectCode": "CTT",
+    "answer": "ALIEN",
+    "clue": "Foreign national taxed on Philippine-source income if resident or not",
+    "meaning": "Non-Filipino individual classified as resident or non-resident for tax",
+    "reference": "NIRC Sec. 22(F)-(G), 25",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "gl-ctt-038",
+    "subjectCode": "CTT",
+    "answer": "PASSIVE",
+    "clue": "Income such as bank interest or prizes subject to final withholding",
+    "meaning": "Earnings from capital or investments rather than active trade or labor",
+    "reference": "NIRC Sec. 24(B)",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "gl-ctt-039",
+    "subjectCode": "CTT",
+    "answer": "MWE",
+    "clue": "Statutory base-pay earner exempt from income tax on basic and OT pay",
+    "meaning": "Minimum wage earner whose statutory pay, holiday and OT are tax-exempt",
+    "reference": "NIRC Sec. 24(A)(2) as amended by RA 9504",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "gl-ctt-040",
+    "subjectCode": "CTT",
+    "answer": "RESIDENT",
+    "clue": "Citizen living in the Philippines, taxed on income from all sources",
+    "meaning": "Individual domiciled or staying in the country for tax purposes",
+    "reference": "NIRC Sec. 23(A), 24(A)",
+    "topic": "Individual Income Taxation (Compensation, Self-Employed, 8% Option & Mixed Income)"
+  },
+  {
+    "id": "gl-ctt-041",
+    "subjectCode": "CTT",
+    "answer": "RCIT",
+    "clue": "25% (or 20% for small firms) standard corporate tax on net taxable income",
+    "meaning": "Regular corporate income tax applied to taxable net income of firms",
+    "reference": "NIRC Sec. 27(A) as amended by RA 11534",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "gl-ctt-042",
+    "subjectCode": "CTT",
+    "answer": "OSD",
+    "clue": "40% flat deduction claimed instead of keeping expense receipts",
+    "meaning": "Optional standard deduction equal to 40% of gross sales or gross income",
+    "reference": "NIRC Sec. 34(L) as amended by RA 9504",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "gl-ctt-043",
+    "subjectCode": "CTT",
+    "answer": "GPP",
+    "clue": "Entity formed to practice a common profession; exempt from corporate tax",
+    "meaning": "General professional partnership; partners are taxed on their shares",
+    "reference": "NIRC Sec. 26",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "gl-ctt-044",
+    "subjectCode": "CTT",
+    "answer": "NONSTOCK",
+    "clue": "Charitable or civic corporation with no shares of profit for members",
+    "meaning": "Organization operated exclusively for exempt purposes without dividends",
+    "reference": "NIRC Sec. 30",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "gl-ctt-045",
+    "subjectCode": "CTT",
+    "answer": "BRANCH",
+    "clue": "Local office of a foreign firm; pays 15% tax on profits remitted abroad",
+    "meaning": "Philippine extension of a foreign corporation subject to 15% remittance tax",
+    "reference": "NIRC Sec. 28(A)(5)",
+    "topic": "Corporate & Business Income Taxation (RCIT, MCIT, Partnerships & Final Taxes)"
+  },
+  {
+    "id": "gl-ctt-046",
+    "subjectCode": "CTT",
+    "answer": "DONOR",
+    "clue": "Person making a gift; pays 6% tax on net gifts above P250,000 a year",
+    "meaning": "Taxpayer who transfers property gratuitously during their lifetime",
+    "reference": "NIRC Sec. 98-99 as amended by RA 10963",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "gl-ctt-047",
+    "subjectCode": "CTT",
+    "answer": "FAMILYHOME",
+    "clue": "Dwelling house and lot deductible up to P10,000,000 from gross estate",
+    "meaning": "Residence of the decedent's family, deductible up to P10M in estate tax",
+    "reference": "NIRC Sec. 86(A)(7) as amended by RA 10963",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "gl-ctt-048",
+    "subjectCode": "CTT",
+    "answer": "CONJUGAL",
+    "clue": "Property owned jointly by spouses, half of which is deducted in estate",
+    "meaning": "Common property of husband and wife whose net share goes to the survivor",
+    "reference": "NIRC Sec. 86(C)",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "gl-ctt-049",
+    "subjectCode": "CTT",
+    "answer": "SITUS",
+    "clue": "Place where local business tax is legally paid, such as branch or factory",
+    "meaning": "Location rule determining which LGU has authority to collect local tax",
+    "reference": "LGC Sec. 150",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "gl-ctt-050",
+    "subjectCode": "CTT",
+    "answer": "STAMP",
+    "clue": "Excise levy on documents, instruments, loan agreements and deeds",
+    "meaning": "Tax imposed on written instruments evidencing transactions or rights",
+    "reference": "NIRC Sec. 173",
+    "topic": "Transfer Taxes, DST & Local Taxes (Estate, Donor's, Real Property & Business Tax)"
+  },
+  {
+    "id": "gl-ctt-051",
+    "subjectCode": "CTT",
+    "answer": "OUTPUT",
+    "clue": "12% VAT billed on a seller's taxable sales of goods or services",
+    "meaning": "VAT due on the sale or lease of taxable goods, properties, or services",
+    "reference": "NIRC Sec. 110(A)",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "gl-ctt-052",
+    "subjectCode": "CTT",
+    "answer": "IMPORT",
+    "clue": "Bringing goods into the Philippines; 12% VAT paid to Customs",
+    "meaning": "Entry of foreign goods into the country, taxed on total landed cost",
+    "reference": "NIRC Sec. 107",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "gl-ctt-053",
+    "subjectCode": "CTT",
+    "answer": "AMUSEMENT",
+    "clue": "Percentage tax at 18% or 30% on cockpits, cabarets and racetracks",
+    "meaning": "Tax on gross receipts of places of leisure like boxing, concerts or clubs",
+    "reference": "NIRC Sec. 125",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "gl-ctt-054",
+    "subjectCode": "CTT",
+    "answer": "CARRIER",
+    "clue": "Domestic land passenger operator taxed at 3% of quarterly gross sales",
+    "meaning": "Common transport operator subject to 3% percentage tax on land passengers",
+    "reference": "NIRC Sec. 117 as amended by RA 11976",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "gl-ctt-055",
+    "subjectCode": "CTT",
+    "answer": "OVERSEAS",
+    "clue": "10% tax on dispatches or messages sent abroad from the Philippines",
+    "meaning": "Communications sent outside the country, subject to 10% percentage tax",
+    "reference": "NIRC Sec. 120",
+    "topic": "Value-Added Tax (VAT), Digital Services & Percentage Taxes"
+  },
+  {
+    "id": "gl-ctt-056",
+    "subjectCode": "CTT",
+    "answer": "SUBSTITUTE",
+    "clue": "Filing exemption when one employer withholds the exact year-end tax",
+    "meaning": "Rule where Form 2316 serves as the employee's final annual return",
+    "reference": "NIRC Sec. 51-A; RR 11-2018",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "gl-ctt-057",
+    "subjectCode": "CTT",
+    "answer": "DEADLINE",
+    "clue": "April 15 for annual income returns; 25th day after quarter for VAT",
+    "meaning": "Statutory due date for filing a tax return and paying the tax due",
+    "reference": "NIRC Sec. 51(C), 114(A)",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "gl-ctt-058",
+    "subjectCode": "CTT",
+    "answer": "INTEREST",
+    "clue": "12% annual civil charge on unpaid tax from due date until full payment",
+    "meaning": "Deficiency or delinquency charge equal to double the legal rate (12%)",
+    "reference": "NIRC Sec. 249 as amended by RA 10963",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "gl-ctt-059",
+    "subjectCode": "CTT",
+    "answer": "EFPS",
+    "clue": "BIR web portal used by large taxpayers to file and pay returns online",
+    "meaning": "Electronic filing and payment system mandated for large taxpayers",
+    "reference": "RR 9-2001 as amended",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
+  },
+  {
+    "id": "gl-ctt-060",
+    "subjectCode": "CTT",
+    "answer": "SAWT",
+    "clue": "Summary schedule of Form 2307 credits attached to an income or VAT return",
+    "meaning": "Summary alphalist of withholding agents submitted to support tax credits",
+    "reference": "RR 2-2006",
+    "topic": "Tax Practice: Withholding Taxes & BIR Forms (1701/1701A/1701Q, 2550Q, 2551Q, 1601-C, 0619-E/1601-EQ, 2316, 2307)"
   }
 ]

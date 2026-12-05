@@ -313,5 +313,230 @@
     "meaning": "Agreed amount paid instead of prosecution for a tax violation",
     "reference": "NIRC Sec. 204(A)",
     "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)"
+  },
+  {
+    "id": "gl-ctb-036",
+    "subjectCode": "CTB",
+    "answer": "TIN",
+    "clue": "Unique 9-digit number assigned by the BIR to every taxpayer (abbr.)",
+    "meaning": "Taxpayer Identification Number issued by the BIR upon registration",
+    "reference": "NIRC Sec. 236(I)",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)"
+  },
+  {
+    "id": "gl-ctb-037",
+    "subjectCode": "CTB",
+    "answer": "CAS",
+    "clue": "Software-based accounting books registered with the BIR (abbr.)",
+    "meaning": "Computerized Accounting System; needs BIR registration before use",
+    "reference": "NIRC Sec. 232; RMC 5-2021",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)"
+  },
+  {
+    "id": "gl-ctb-038",
+    "subjectCode": "CTB",
+    "answer": "COR",
+    "clue": "BIR Form 2303 displayed at the place of business (abbr.)",
+    "meaning": "Certificate of Registration (BIR Form 2303) listing tax types",
+    "reference": "NIRC Sec. 236(A)",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)"
+  },
+  {
+    "id": "gl-ctb-039",
+    "subjectCode": "CTB",
+    "answer": "SMALL",
+    "clue": "EOPT tier for gross sales from P3 million to below P20 million",
+    "meaning": "Second EOPT taxpayer tier: P3M to under P20M annual gross sales",
+    "reference": "NIRC Sec. 21(B); RR 8-2024",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)"
+  },
+  {
+    "id": "gl-ctb-040",
+    "subjectCode": "CTB",
+    "answer": "MEDIUM",
+    "clue": "EOPT tier for gross sales from P20 million to below P1 billion",
+    "meaning": "Third EOPT taxpayer tier: P20M to under P1B annual gross sales",
+    "reference": "NIRC Sec. 21(B); RR 8-2024",
+    "topic": "Business Registration, Taxpayer Classification & Books of Accounts (ORUS, Manual, Loose-Leaf & CAS)"
+  },
+  {
+    "id": "gl-ctb-041",
+    "subjectCode": "CTB",
+    "answer": "ACCRUAL",
+    "clue": "Basis for recognizing VAT on sales of services under the EOPT Act",
+    "meaning": "Recognizing sales and output VAT when billed or earned, not on collection",
+    "reference": "NIRC Sec. 108 as amended by RA 11976",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)"
+  },
+  {
+    "id": "gl-ctb-042",
+    "subjectCode": "CTB",
+    "answer": "PTU",
+    "clue": "BIR authorization required before using a POS or CRM machine (abbr.)",
+    "meaning": "Permit to Use, issued by the BIR for POS, CRM, or loose-leaf books",
+    "reference": "RR 11-2004; RR 7-2024",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)"
+  },
+  {
+    "id": "gl-ctb-043",
+    "subjectCode": "CTB",
+    "answer": "POS",
+    "clue": "Retail checkout machine that prints BIR-registered invoices (abbr.)",
+    "meaning": "Point-of-Sale machine generating sales invoices at retail counters",
+    "reference": "NIRC Sec. 237; RR 7-2024",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)"
+  },
+  {
+    "id": "gl-ctb-044",
+    "subjectCode": "CTB",
+    "answer": "CREDITNOTE",
+    "clue": "Document issued to reduce a previously billed sale or output VAT",
+    "meaning": "Adjustment document reducing a buyer's balance for returns or discounts",
+    "reference": "RR 7-2024; NIRC Sec. 106(D)",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)"
+  },
+  {
+    "id": "gl-ctb-045",
+    "subjectCode": "CTB",
+    "answer": "VOID",
+    "clue": "Marked across a spoiled or cancelled invoice that must still be kept",
+    "meaning": "Cancelled invoice kept in the booklet with all copies intact for audit",
+    "reference": "RR 7-2024; NIRC Sec. 237",
+    "topic": "Invoicing & Recording Sales and Purchases under EOPT (Invoices, E-Invoicing & CWT on Invoices)"
+  },
+  {
+    "id": "gl-ctb-046",
+    "subjectCode": "CTB",
+    "answer": "PAYABLE",
+    "clue": "Net VAT due when output tax exceeds total input tax credits",
+    "meaning": "Excess of output VAT over input VAT, remitted on BIR Form 2550Q",
+    "reference": "NIRC Sec. 110(B); Sec. 114",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)"
+  },
+  {
+    "id": "gl-ctb-047",
+    "subjectCode": "CTB",
+    "answer": "ALLOCATION",
+    "clue": "Splitting common input VAT between taxable and exempt sales",
+    "meaning": "Pro-rata division of shared input VAT for mixed VAT and exempt sellers",
+    "reference": "NIRC Sec. 110(A)(3); RR 16-2005",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)"
+  },
+  {
+    "id": "gl-ctb-048",
+    "subjectCode": "CTB",
+    "answer": "QUARTERLY",
+    "clue": "Filing frequency for both 2550Q and 2551Q under TRAIN and EOPT",
+    "meaning": "Due every three months, within 25 days after the close of each quarter",
+    "reference": "NIRC Sec. 114(A) & 128(A)",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)"
+  },
+  {
+    "id": "gl-ctb-049",
+    "subjectCode": "CTB",
+    "answer": "GROSS",
+    "clue": "Total sales before VAT, used as the base for 3% Sec. 116 tax",
+    "meaning": "Total sales or receipts less returns and allowances, before deductions",
+    "reference": "NIRC Sec. 106, 108 & 116; RR 3-2024",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)"
+  },
+  {
+    "id": "gl-ctb-050",
+    "subjectCode": "CTB",
+    "answer": "REFUND",
+    "clue": "Cash recovery claim for unutilized input VAT on zero-rated sales",
+    "meaning": "Application to recover excess input VAT from zero-rated or closed sales",
+    "reference": "NIRC Sec. 112 as amended by RA 11976",
+    "topic": "Business Taxes in the Books: VAT & Percentage Tax Compliance (2550Q & 2551Q)"
+  },
+  {
+    "id": "gl-ctb-051",
+    "subjectCode": "CTB",
+    "answer": "ITEMIZED",
+    "clue": "Deduction method requiring receipts for ordinary business expenses",
+    "meaning": "Claiming actual, substantiated business expenses instead of the 40% OSD",
+    "reference": "NIRC Sec. 34(A)-(K)",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)"
+  },
+  {
+    "id": "gl-ctb-052",
+    "subjectCode": "CTB",
+    "answer": "FINAL",
+    "clue": "Withholding tax that settles the tax due in full, like on bank interest",
+    "meaning": "Tax withheld at source that fully satisfies income tax on that item",
+    "reference": "NIRC Sec. 57(A); RR 2-98",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)"
+  },
+  {
+    "id": "gl-ctb-053",
+    "subjectCode": "CTB",
+    "answer": "AGENT",
+    "clue": "Withholding ___: payor required by law to deduct and remit tax",
+    "meaning": "Person or entity mandated to deduct, hold, and remit tax to the BIR",
+    "reference": "NIRC Sec. 57 & 58; RR 2-98",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)"
+  },
+  {
+    "id": "gl-ctb-054",
+    "subjectCode": "CTB",
+    "answer": "ANNUAL",
+    "clue": "Yearly income tax return filed on Form 1701, 1701A, or 1702",
+    "meaning": "Full-year return reconciling quarterly payments, due by April 15",
+    "reference": "NIRC Sec. 51(C) & 77(B)",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)"
+  },
+  {
+    "id": "gl-ctb-055",
+    "subjectCode": "CTB",
+    "answer": "SUBSTITUTE",
+    "clue": "___ filing: when an employer's 2316 replaces a worker's 1700 return",
+    "meaning": "Filing relief where pure-compensation earners rely on BIR Form 2316",
+    "reference": "NIRC Sec. 51-A; RR 11-2018",
+    "topic": "Income Tax & Withholding Compliance for Bookkeepers (1701/1701Q, 1702, 1601-C, 0619-E/1601-EQ, 2307 & 2316)"
+  },
+  {
+    "id": "gl-ctb-056",
+    "subjectCode": "CTB",
+    "answer": "PAN",
+    "clue": "Preliminary Assessment Notice giving 15 days to reply (abbr.)",
+    "meaning": "Preliminary Assessment Notice issued before a formal assessment",
+    "reference": "NIRC Sec. 228; RR 18-2013",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)"
+  },
+  {
+    "id": "gl-ctb-057",
+    "subjectCode": "CTB",
+    "answer": "FAN",
+    "clue": "Formal assessment letter demanding tax payment within 30 days (abbr.)",
+    "meaning": "Final Assessment Notice; taxpayer has 30 days to file a protest",
+    "reference": "NIRC Sec. 228; RR 18-2013",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)"
+  },
+  {
+    "id": "gl-ctb-058",
+    "subjectCode": "CTB",
+    "answer": "PROTEST",
+    "clue": "Formal written challenge filed within 30 days of receiving a FAN",
+    "meaning": "Taxpayer's written request for reconsideration or reinvestigation",
+    "reference": "NIRC Sec. 228; RR 18-2013",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)"
+  },
+  {
+    "id": "gl-ctb-059",
+    "subjectCode": "CTB",
+    "answer": "DEADLINE",
+    "clue": "Statutory due date for filing a return and paying the tax",
+    "meaning": "Last day to file and pay on time without surcharge or interest",
+    "reference": "NIRC Sec. 51, 77 & 114",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)"
+  },
+  {
+    "id": "gl-ctb-060",
+    "subjectCode": "CTB",
+    "answer": "AMENDED",
+    "clue": "Corrected tax return filed within 3 years if no LOA is served",
+    "meaning": "Revised return modifying an earlier filing before audit notice",
+    "reference": "NIRC Sec. 6(A)",
+    "topic": "Filing, Payment, Penalties & Basics of BIR Assessment and Audit (eBIRForms, eFPS & Deadlines)"
   }
 ]

@@ -89,10 +89,10 @@ describe('topic tags', () => {
 
 describe('per-topic play', () => {
   const subjects = subjectsRaw as { code: string; coverage: string[] }[];
-  it('every syllabus topic has at least 6 glossary terms and 6 lightning statements', () => {
+  it('every syllabus topic has at least 12 glossary terms and 6 lightning statements', () => {
     for (const s of subjects) {
       for (const t of s.coverage) {
-        expect(glossary.filter((g) => g.subjectCode === s.code && g.topic === t).length, `${s.code} glossary: ${t}`).toBeGreaterThanOrEqual(6);
+        expect(glossary.filter((g) => g.subjectCode === s.code && g.topic === t).length, `${s.code} glossary: ${t}`).toBeGreaterThanOrEqual(12);
         expect(lightning.filter((l) => l.subjectCode === s.code && l.topic === t).length, `${s.code} lightning: ${t}`).toBeGreaterThanOrEqual(6);
       }
     }

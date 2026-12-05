@@ -13,7 +13,8 @@ import { UpgradePrompt } from '../../components/plan/UpgradePrompt';
 import type { ReviewItem } from '../../game/review';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
-import { seededRandom, shuffleWith } from '../../game/random';
+import { dateKey, seededRandom, shuffleWith } from '../../game/random';
+import { generateCrossword } from '../../game/crossword';
 import { recordStudyActivity } from '../../lib/activity';
 import { readDailyActivity, remainingFreeQuestions, useFreeLimits } from '../../lib/plan';
 import glossaryRaw from '../../data/glossary';
@@ -37,7 +38,19 @@ export const Match: React.FC = () => {
   const entries = useMemo(() => {
     const rng = seededRandom(`match:${subject}:${Date.now()}:${round}`);
     const pool = byTopic(GLOSSARY.filter((g) => matches(g.subjectCode)), topic);
-    return shuffleWith(rng, pool).slice(0, PAIRS);
+    if (pool.length <= PAIRS) return shuffleWith(rng, pool);
+    const cwIds = new Set(
+      generateCrossword(
+        pool.map((g) => ({ id: g.id, answer: g.answer, clue: g.clue })),
+        `daily:${subject}:${topic ?? 'all'}:${dateKey()}`,
+      ).words.map((w) => w.id),
+    );
+    const fresh = pool.filter((g) => !cwIds.has(g.id));
+    const ordered =
+      fresh.length >= PAIRS
+        ? shuffleWith(rng, fresh)
+        : [...shuffleWith(rng, fresh), ...shuffleWith(rng, pool.filter((g) => cwIds.has(g.id)))];
+    return ordered.slice(0, PAIRS);
   }, [subject, topic, round, scope]);
   const terms = useMemo(() => shuffleWith(Math.random, entries), [entries]);
   const meanings = useMemo(() => shuffleWith(Math.random, entries), [entries]);

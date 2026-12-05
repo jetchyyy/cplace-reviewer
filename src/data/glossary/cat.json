@@ -313,5 +313,230 @@
     "meaning": "Describes withholding later deducted from the payee's tax due",
     "reference": "RR 2-98; NIRC Sec. 57(B)",
     "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "gl-cat-036",
+    "subjectCode": "CAT",
+    "answer": "JOURNAL",
+    "clue": "Book of original entry where transactions are first recorded",
+    "meaning": "Chronological record of transactions showing debits and credits",
+    "reference": "Accounting cycle; RR V-1",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "gl-cat-037",
+    "subjectCode": "CAT",
+    "answer": "REVERSING",
+    "clue": "Optional entry made at the start of a period to undo accruals",
+    "meaning": "Entry dated on day one of a new period that flips prior-year accruals",
+    "reference": "Accounting cycle",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "gl-cat-038",
+    "subjectCode": "CAT",
+    "answer": "SOLVENCY",
+    "clue": "Long-term ability to pay debts and interest as they fall due",
+    "meaning": "Capacity of an entity to meet its noncurrent obligations over time",
+    "reference": "Financial statement analysis; PFRS for SMEs Sec. 4",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "gl-cat-039",
+    "subjectCode": "CAT",
+    "answer": "CLOSING",
+    "clue": "Entries that zero out nominal accounts into capital at year-end",
+    "meaning": "Year-end entries that transfer temporary balances to equity",
+    "reference": "Accounting cycle",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "gl-cat-040",
+    "subjectCode": "CAT",
+    "answer": "GOODWILL",
+    "clue": "Intangible from a business acquisition, amortized under PFRS for SMEs",
+    "meaning": "Excess purchase price over fair value of net assets; amortized by SMEs",
+    "reference": "PFRS for SMEs Sec. 19",
+    "topic": "Accounting Cycle, Incomplete Records & Financial Statement Analysis (PFRS for SMEs)"
+  },
+  {
+    "id": "gl-cat-041",
+    "subjectCode": "CAT",
+    "answer": "CONVERSION",
+    "clue": "Direct labor plus factory overhead needed to process materials",
+    "meaning": "Cost of transforming raw materials into finished goods",
+    "reference": "Cost accounting: cost concepts",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "gl-cat-042",
+    "subjectCode": "CAT",
+    "answer": "JOBORDER",
+    "clue": "Costing system for custom batches using a cost sheet per order",
+    "meaning": "Method that assigns direct and applied costs to distinct production batches",
+    "reference": "Cost accounting: job-order costing",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "gl-cat-043",
+    "subjectCode": "CAT",
+    "answer": "PROCESS",
+    "clue": "Costing system for mass-produced uniform goods across departments",
+    "meaning": "Method averaging production costs over homogeneous units per department",
+    "reference": "Cost accounting: process costing",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "gl-cat-044",
+    "subjectCode": "CAT",
+    "answer": "REWORK",
+    "clue": "Repairing defective units so they meet quality standards for sale",
+    "meaning": "Additional processing on flawed output to restore it to salable condition",
+    "reference": "Job-order and process costing",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "gl-cat-045",
+    "subjectCode": "CAT",
+    "answer": "EQUIVALENT",
+    "clue": "Whole-unit measure of partially finished output in process costing",
+    "meaning": "Number of complete units represented by work-in-process effort",
+    "reference": "Process costing; PAS 2",
+    "topic": "Cost Accounting Systems: Materials, Labor, Overhead, Job-Order, Process & Joint Costing"
+  },
+  {
+    "id": "gl-cat-046",
+    "subjectCode": "CAT",
+    "answer": "SAFETY",
+    "clue": "Margin showing how far sales can drop before reaching breakeven",
+    "meaning": "Excess of actual or budgeted sales over the zero-profit sales level",
+    "reference": "Cost-volume-profit analysis",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "gl-cat-047",
+    "subjectCode": "CAT",
+    "answer": "FAVORABLE",
+    "clue": "Variance when actual cost is below standard or revenue beats budget",
+    "meaning": "Budget or standard difference that increases operating income",
+    "reference": "Standard costing and variance analysis",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "gl-cat-048",
+    "subjectCode": "CAT",
+    "answer": "STATIC",
+    "clue": "Budget prepared for only one fixed level of planned activity",
+    "meaning": "Unadjusted budget based on a single expected volume of output",
+    "reference": "Budgeting",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "gl-cat-049",
+    "subjectCode": "CAT",
+    "answer": "MARGIN",
+    "clue": "Contribution ___: sales revenue minus all variable costs",
+    "meaning": "Amount remaining from sales after variable costs to cover fixed costs",
+    "reference": "Cost-volume-profit analysis",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "gl-cat-050",
+    "subjectCode": "CAT",
+    "answer": "KAIZEN",
+    "clue": "Budgeting approach targeting continuous, small cost reductions",
+    "meaning": "Management philosophy of ongoing incremental efficiency gains",
+    "reference": "Budgeting and cost management",
+    "topic": "Budgeting, Standard Costing, Variance & Cost-Volume-Profit Analysis"
+  },
+  {
+    "id": "gl-cat-051",
+    "subjectCode": "CAT",
+    "answer": "THIRTEENTH",
+    "clue": "___-month pay: mandatory bonus of 1/12 of annual basic salary",
+    "meaning": "Statutory year-end pay equal to at least one-twelfth of basic pay",
+    "reference": "PD 851; NIRC Sec. 32(B)(7)(e)",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "gl-cat-052",
+    "subjectCode": "CAT",
+    "answer": "MWE",
+    "clue": "Worker paid the statutory floor rate, tax-exempt on basic pay (abbr.)",
+    "meaning": "Minimum wage earner exempt from withholding on statutory pay",
+    "reference": "NIRC Sec. 24(A)(2); RA 9504",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "gl-cat-053",
+    "subjectCode": "CAT",
+    "answer": "PAGIBIG",
+    "clue": "Home Development Mutual Fund contribution shared by employer and worker",
+    "meaning": "Philippine housing fund with mandatory monthly employee-employer dues",
+    "reference": "RA 9679; HDMF Circular 460",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "gl-cat-054",
+    "subjectCode": "CAT",
+    "answer": "SSS",
+    "clue": "Mandatory social insurance agency for private-sector workers (abbr.)",
+    "meaning": "Social Security System providing retirement, sickness, and loan benefits",
+    "reference": "RA 11199",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "gl-cat-055",
+    "subjectCode": "CAT",
+    "answer": "NIGHTSHIFT",
+    "clue": "10% extra pay for work performed between 10 PM and 6 AM",
+    "meaning": "Additional 10% wage differential for hours worked from 10 PM to 6 AM",
+    "reference": "Labor Code Art. 86",
+    "topic": "Payroll Accounting & Statutory Contributions (Compensation Withholding, SSS, PhilHealth, Pag-IBIG)"
+  },
+  {
+    "id": "gl-cat-056",
+    "subjectCode": "CAT",
+    "answer": "ZERORATED",
+    "clue": "0% VAT sales where input tax on purchases remains creditable",
+    "meaning": "Export or qualified sales taxed at 0% with full input VAT recovery",
+    "reference": "NIRC Secs. 106(A)(2), 108(B)",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "gl-cat-057",
+    "subjectCode": "CAT",
+    "answer": "PERCENTAGE",
+    "clue": "3% business tax paid quarterly by non-VAT enterprises under Sec. 116",
+    "meaning": "Gross-receipts business tax on non-VAT sellers below the VAT threshold",
+    "reference": "NIRC Sec. 116; RA 11976",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "gl-cat-058",
+    "subjectCode": "CAT",
+    "answer": "OSD",
+    "clue": "40% flat deduction elected in place of itemized expenses (abbr.)",
+    "meaning": "Optional standard deduction equal to 40% of gross income or receipts",
+    "reference": "NIRC Sec. 34(L)",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "gl-cat-059",
+    "subjectCode": "CAT",
+    "answer": "RCIT",
+    "clue": "25% (or 20% MSME) regular corporate income tax rate (abbr.)",
+    "meaning": "Standard corporate tax on net taxable income under CREATE",
+    "reference": "NIRC Sec. 27(A); RA 11534",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
+  },
+  {
+    "id": "gl-cat-060",
+    "subjectCode": "CAT",
+    "answer": "NOLCO",
+    "clue": "Tax loss carried forward to offset taxable income for 3 years (abbr.)",
+    "meaning": "Net operating loss carry-over deductible in the next three years",
+    "reference": "NIRC Sec. 34(D)(3)",
+    "topic": "Business Income Tax, VAT & Percentage Tax Compliance (NIRC as amended by TRAIN, CREATE & EOPT)"
   }
 ]

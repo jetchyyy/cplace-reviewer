@@ -772,5 +772,743 @@
     "meaning": "Sustainability assurance standard (5000) for periods/dates on or after Dec 15, 2026",
     "reference": "PSSA 5000 (BOA Res. No. 44, s. 2025)",
     "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "gl-aud-087",
+    "subjectCode": "AUD",
+    "answer": "REASONABLE",
+    "clue": "High, but not absolute, level of assurance in an FS audit",
+    "meaning": "High level of assurance where engagement risk is reduced to acceptably low",
+    "reference": "PSA 200.5",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "gl-aud-088",
+    "subjectCode": "AUD",
+    "answer": "LIMITED",
+    "clue": "Lower assurance level expressed in negative form, as in a review",
+    "meaning": "Assurance level where risk is higher than in an audit, stated negatively",
+    "reference": "Philippine Framework for Assurance Engagements",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "gl-aud-089",
+    "subjectCode": "AUD",
+    "answer": "ATTEST",
+    "clue": "Engagement where practitioner measures or evaluates subject matter info",
+    "meaning": "Assurance service where a party other than the CPA measures subject matter",
+    "reference": "Philippine Framework for Assurance Engagements",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "gl-aud-090",
+    "subjectCode": "AUD",
+    "answer": "INTERNAL",
+    "clue": "Independent, objective assurance activity within an organization: ___ audit",
+    "meaning": "In-house appraisal activity evaluating governance, risk, and control",
+    "reference": "PSA 610 (Revised 2013)",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "gl-aud-091",
+    "subjectCode": "AUD",
+    "answer": "FINANCIAL",
+    "clue": "Audit examining statements against PFRS: ___ statement audit",
+    "meaning": "Examination of historical statements to opine on fair presentation",
+    "reference": "PSA 200.3",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "gl-aud-092",
+    "subjectCode": "AUD",
+    "answer": "EFFICIENCY",
+    "clue": "Operational audit focus: achieving output with minimal input",
+    "meaning": "Using minimal resources to achieve output, a key focus of operational audits",
+    "reference": "Fundamentals of Auditing",
+    "topic": "Fundamentals of Auditing and Assurance Services"
+  },
+  {
+    "id": "gl-aud-093",
+    "subjectCode": "AUD",
+    "answer": "OBJECTIVE",
+    "clue": "Not compromising judgment due to bias or conflict of interest",
+    "meaning": "Fundamental principle requiring freedom from bias or undue influence",
+    "reference": "2024 Code of Ethics 112.1",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "gl-aud-094",
+    "subjectCode": "AUD",
+    "answer": "COMPETENCE",
+    "clue": "Maintaining knowledge and skill to provide able service: professional ___",
+    "meaning": "Principle requiring continuing professional knowledge and skill",
+    "reference": "2024 Code of Ethics 113.1",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "gl-aud-095",
+    "subjectCode": "AUD",
+    "answer": "SELFREVIEW",
+    "clue": "Threat when a CPA re-evaluates their own prior judgment",
+    "meaning": "Ethical threat from evaluating results of a prior service you performed",
+    "reference": "2024 Code of Ethics 120.6 A3",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "gl-aud-096",
+    "subjectCode": "AUD",
+    "answer": "PSQM",
+    "clue": "Philippine Standard on Quality Management for firms (abbr.)",
+    "meaning": "Firm-level quality management standard replacing PSQC 1",
+    "reference": "PSQM 1",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "gl-aud-097",
+    "subjectCode": "AUD",
+    "answer": "ROTATION",
+    "clue": "Mandatory partner change after seven years on a PIE audit",
+    "meaning": "Periodic replacement of key audit partners to address familiarity threats",
+    "reference": "2024 Code of Ethics Section 540",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "gl-aud-098",
+    "subjectCode": "AUD",
+    "answer": "MONITORING",
+    "clue": "PSQM 1 component that evaluates and remediates system deficiencies",
+    "meaning": "Ongoing process to evaluate and fix deficiencies in firm quality management",
+    "reference": "PSQM 1.35",
+    "topic": "Governance, Professional Ethics, and Quality Management"
+  },
+  {
+    "id": "gl-aud-099",
+    "subjectCode": "AUD",
+    "answer": "TOLERABLE",
+    "clue": "Performance materiality applied to a sample: ___ misstatement",
+    "meaning": "Monetary amount set by the auditor for sampling risk assurance",
+    "reference": "PSA 530.5(i)",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "gl-aud-100",
+    "subjectCode": "AUD",
+    "answer": "BENCHMARK",
+    "clue": "Starting base like pre-tax income used to compute materiality",
+    "meaning": "Financial metric such as profit before tax used to set materiality",
+    "reference": "PSA 320.A4",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "gl-aud-101",
+    "subjectCode": "AUD",
+    "answer": "STRATEGY",
+    "clue": "Document setting the scope, timing, and direction of the audit: audit ___",
+    "meaning": "Overall plan setting scope, timing, and direction of an engagement",
+    "reference": "PSA 300.7",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "gl-aud-102",
+    "subjectCode": "AUD",
+    "answer": "CONTROL",
+    "clue": "Risk that internal procedures fail to prevent or detect error: ___ risk",
+    "meaning": "Risk that a misstatement is not prevented or detected by entity systems",
+    "reference": "PSA 200.13(n)",
+    "topic": "Audit Planning, Client Acceptance, Risk Assessment, and Materiality"
+  },
+  {
+    "id": "gl-aud-103",
+    "subjectCode": "AUD",
+    "answer": "DETECTIVE",
+    "clue": "Control that identifies errors after they have occurred: ___ control",
+    "meaning": "Control designed to uncover misstatements after transactions occur",
+    "reference": "PSA 315 (Revised 2019)",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "gl-aud-104",
+    "subjectCode": "AUD",
+    "answer": "CORRECTIVE",
+    "clue": "Control that fixes problems once uncovered: ___ control",
+    "meaning": "Control that remedies errors or irregularities after detection",
+    "reference": "Internal control",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "gl-aud-105",
+    "subjectCode": "AUD",
+    "answer": "NARRATIVE",
+    "clue": "Written description of an accounting and control system",
+    "meaning": "Prose summary of transaction flows and controls within a process",
+    "reference": "PSA 315 (Revised 2019)",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "gl-aud-106",
+    "subjectCode": "AUD",
+    "answer": "TONE",
+    "clue": "Leadership's ethical example: ___ at the top",
+    "meaning": "Management's attitude toward integrity and ethics across the entity",
+    "reference": "PSA 315 (Revised 2019)",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "gl-aud-107",
+    "subjectCode": "AUD",
+    "answer": "DEFICIENCY",
+    "clue": "Flaw in control design or operation failing to prevent misstatement",
+    "meaning": "Shortcoming in control design or operation communicated under PSA 265",
+    "reference": "PSA 265.6",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "gl-aud-108",
+    "subjectCode": "AUD",
+    "answer": "REPERFORM",
+    "clue": "Auditor independently executing a client's control procedure",
+    "meaning": "Independent execution by the auditor of procedures originally done by staff",
+    "reference": "PSA 500.A20",
+    "topic": "Understanding the Entity and Internal Control Evaluation"
+  },
+  {
+    "id": "gl-aud-109",
+    "subjectCode": "AUD",
+    "answer": "TESTDATA",
+    "clue": "Dummy transactions processed by client software to check controls",
+    "meaning": "Simulated transactions run through a client system to test logic",
+    "reference": "IT auditing",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "gl-aud-110",
+    "subjectCode": "AUD",
+    "answer": "AUDITLOG",
+    "clue": "Chronological computer record of system events and user actions",
+    "meaning": "System file tracking user activity, changes, and security events",
+    "reference": "IT general controls",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "gl-aud-111",
+    "subjectCode": "AUD",
+    "answer": "BACKUP",
+    "clue": "Duplicate copy of data stored off-site for disaster recovery",
+    "meaning": "Copy of files and programs retained to restore systems after failure",
+    "reference": "IT general controls",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "gl-aud-112",
+    "subjectCode": "AUD",
+    "answer": "EDITCHECK",
+    "clue": "Programmed input validation rejecting invalid data formats",
+    "meaning": "Application control verifying input validity before processing",
+    "reference": "IT application controls",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "gl-aud-113",
+    "subjectCode": "AUD",
+    "answer": "SNAPSHOT",
+    "clue": "CAAT capturing transaction images as they flow through a program",
+    "meaning": "Embedded audit technique recording data states at key processing points",
+    "reference": "IT auditing",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "gl-aud-114",
+    "subjectCode": "AUD",
+    "answer": "PASSWORD",
+    "clue": "Secret character string authenticating a system user",
+    "meaning": "Logical access control authenticating users before granting system entry",
+    "reference": "IT general controls",
+    "topic": "Auditing in a Computerized Information Systems (CIS) Environment"
+  },
+  {
+    "id": "gl-aud-115",
+    "subjectCode": "AUD",
+    "answer": "STRATIFY",
+    "clue": "Divide a population into sub-groups with similar characteristics",
+    "meaning": "Grouping a population into homogeneous sub-populations to reduce variance",
+    "reference": "PSA 530.A8",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "gl-aud-116",
+    "subjectCode": "AUD",
+    "answer": "INSPECT",
+    "clue": "Examine records, documents, or physical assets for evidence",
+    "meaning": "Examining internal or external records, or physically checking an asset",
+    "reference": "PSA 500.A14",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "gl-aud-117",
+    "subjectCode": "AUD",
+    "answer": "OBSERVE",
+    "clue": "Watch a process or procedure being performed by client staff",
+    "meaning": "Looking at a process or procedure being performed by others",
+    "reference": "PSA 500.A17",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "gl-aud-118",
+    "subjectCode": "AUD",
+    "answer": "RECOMPUTE",
+    "clue": "Check the mathematical accuracy of documents or records",
+    "meaning": "Verifying the mathematical accuracy of source documents or schedules",
+    "reference": "PSA 500.A19",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "gl-aud-119",
+    "subjectCode": "AUD",
+    "answer": "TICKMARK",
+    "clue": "Symbol on a working paper indicating the audit step performed",
+    "meaning": "Notation on an audit schedule explaining the verification procedure done",
+    "reference": "PSA 230",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "gl-aud-120",
+    "subjectCode": "AUD",
+    "answer": "ATTRIBUTE",
+    "clue": "Sampling used in tests of controls to estimate deviation rate",
+    "meaning": "Statistical sampling estimating the rate of control deviations",
+    "reference": "PSA 530",
+    "topic": "Audit Evidence, Substantive Procedures, Documentation, and Sampling"
+  },
+  {
+    "id": "gl-aud-121",
+    "subjectCode": "AUD",
+    "answer": "PETTY",
+    "clue": "Small cash fund maintained on an imprest basis: ___ cash",
+    "meaning": "Minor cash fund kept on hand for small disbursements under imprest control",
+    "reference": "Audit of cash",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "gl-aud-122",
+    "subjectCode": "AUD",
+    "answer": "OVERDRAFT",
+    "clue": "Negative bank balance generally reported as a current liability",
+    "meaning": "Bank account deficit that cannot be offset unless right of setoff exists",
+    "reference": "PAS 1 / Audit of cash",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "gl-aud-123",
+    "subjectCode": "AUD",
+    "answer": "TRANSFER",
+    "clue": "Interbank movement scheduled around year-end to detect kiting",
+    "meaning": "Movement of funds between bank accounts tested for proper cutoff",
+    "reference": "Audit of cash",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "gl-aud-124",
+    "subjectCode": "AUD",
+    "answer": "IOU",
+    "clue": "Employee promissory note found in petty cash during a count (abbr.)",
+    "meaning": "Informal debt slip in a cash box; not cash and may signal lapping",
+    "reference": "Audit of cash",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "gl-aud-125",
+    "subjectCode": "AUD",
+    "answer": "STALE",
+    "clue": "Long-outstanding check past validity period: ___ check",
+    "meaning": "Aged outstanding check no longer honored by banks, adjusted back to cash",
+    "reference": "Audit of cash",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "gl-aud-126",
+    "subjectCode": "AUD",
+    "answer": "POSTDATED",
+    "clue": "Check bearing a future date, excluded from year-end cash",
+    "meaning": "Check dated after the balance sheet date, still part of receivables",
+    "reference": "Audit of cash",
+    "topic": "Audit of Cash and Cash Equivalents"
+  },
+  {
+    "id": "gl-aud-127",
+    "subjectCode": "AUD",
+    "answer": "FACTORING",
+    "clue": "Selling receivables to a third party, checked for derecognition",
+    "meaning": "Transferring receivables for cash; audited for recourse and disclosure",
+    "reference": "PFRS 9 / Audit of receivables",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "gl-aud-128",
+    "subjectCode": "AUD",
+    "answer": "PLEDGED",
+    "clue": "Receivables assigned as loan collateral requiring note disclosure",
+    "meaning": "Receivables used as security for debt, requiring footnote disclosure",
+    "reference": "PFRS 7 / Audit of receivables",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "gl-aud-129",
+    "subjectCode": "AUD",
+    "answer": "WRITEOFF",
+    "clue": "Removing an uncollectible account against the allowance",
+    "meaning": "Derecognizing a worthless receivable, requiring proper authorization",
+    "reference": "Audit of receivables",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "gl-aud-130",
+    "subjectCode": "AUD",
+    "answer": "SHIPPING",
+    "clue": "Document like a bill of lading proving goods left the seller",
+    "meaning": "Evidence such as a bill of lading supporting revenue occurrence",
+    "reference": "Revenue cycle",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "gl-aud-131",
+    "subjectCode": "AUD",
+    "answer": "CREDITMEMO",
+    "clue": "Document authorizing a sales return or allowance reduction",
+    "meaning": "Authorized form reducing a customer balance for returns or discounts",
+    "reference": "Revenue cycle",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "gl-aud-132",
+    "subjectCode": "AUD",
+    "answer": "DISCOUNT",
+    "clue": "Price reduction for prompt payment, tested for proper cutoff: cash ___",
+    "meaning": "Reduction granted for early settlement, estimated under PFRS 15",
+    "reference": "PFRS 15 / Revenue cycle",
+    "topic": "Audit of Receivables and Revenue Cycle (Order-to-Cash)"
+  },
+  {
+    "id": "gl-aud-133",
+    "subjectCode": "AUD",
+    "answer": "PERPETUAL",
+    "clue": "System updating inventory balances continuously with each move",
+    "meaning": "Record-keeping method tracking stock quantities continuously",
+    "reference": "Audit of inventories",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "gl-aud-134",
+    "subjectCode": "AUD",
+    "answer": "PERIODIC",
+    "clue": "System determining ending stock only via a physical count",
+    "meaning": "Method computing cost of sales only after a physical stocktake",
+    "reference": "Audit of inventories",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "gl-aud-135",
+    "subjectCode": "AUD",
+    "answer": "STOCKTAKE",
+    "clue": "Physical counting of goods observed by the auditor under PSA 501",
+    "meaning": "Physical count of goods on hand observed to verify existence",
+    "reference": "PSA 501.4",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "gl-aud-136",
+    "subjectCode": "AUD",
+    "answer": "FIFO",
+    "clue": "Cost formula assuming oldest goods are sold first (abbr.)",
+    "meaning": "First-in, first-out cost flow assumption permitted under PAS 2",
+    "reference": "PAS 2.25",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "gl-aud-137",
+    "subjectCode": "AUD",
+    "answer": "RECEIVING",
+    "clue": "Report prepared upon arrival of ordered goods: ___ report",
+    "meaning": "Prenumbered form documenting quantity and condition of incoming goods",
+    "reference": "Purchases cycle",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "gl-aud-138",
+    "subjectCode": "AUD",
+    "answer": "TAG",
+    "clue": "Numbered marker placed on inventory bins during a physical count",
+    "meaning": "Prenumbered ticket attached to stock items to control count accuracy",
+    "reference": "PSA 501 / Audit of inventories",
+    "topic": "Audit of Inventories, Purchases, and Cost of Sales"
+  },
+  {
+    "id": "gl-aud-139",
+    "subjectCode": "AUD",
+    "answer": "DEPRECIATE",
+    "clue": "Allocate a tangible asset's cost systematically over useful life",
+    "meaning": "Systematic allocation of an asset's depreciable amount over useful life",
+    "reference": "PAS 16.6",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "gl-aud-140",
+    "subjectCode": "AUD",
+    "answer": "AMORTIZE",
+    "clue": "Allocate a finite-life intangible asset's cost over useful life",
+    "meaning": "Systematic allocation of a finite-life intangible's cost over its life",
+    "reference": "PAS 38.8",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "gl-aud-141",
+    "subjectCode": "AUD",
+    "answer": "REPAIR",
+    "clue": "Routine maintenance expensed immediately, tested for misclassified PPE",
+    "meaning": "Day-to-day servicing cost expensed as incurred rather than capitalized",
+    "reference": "PAS 16.12",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "gl-aud-142",
+    "subjectCode": "AUD",
+    "answer": "LEASEHOLD",
+    "clue": "Tenant improvements to rented space amortized over shorter of lease or life",
+    "meaning": "Betterments to leased property depreciated over lease term or useful life",
+    "reference": "PAS 16 / PFRS 16",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "gl-aud-143",
+    "subjectCode": "AUD",
+    "answer": "DIVIDEND",
+    "clue": "Distribution from investees vouched to published declarations",
+    "meaning": "Shareholder payout verified against board declarations and receipts",
+    "reference": "Audit of investments",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "gl-aud-144",
+    "subjectCode": "AUD",
+    "answer": "FAIRVALUE",
+    "clue": "Exit price in an orderly market transaction under PFRS 13",
+    "meaning": "Price received to sell an asset in an orderly transaction at measurement date",
+    "reference": "PFRS 13 / PSA 540",
+    "topic": "Audit of PPE, Intangibles, and Investments"
+  },
+  {
+    "id": "gl-aud-145",
+    "subjectCode": "AUD",
+    "answer": "UNRECORDED",
+    "clue": "Omitted liabilities sought by examining subsequent cash disbursements",
+    "meaning": "Omitted obligations tested via post-year-end payments and open invoices",
+    "reference": "Audit of liabilities",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "gl-aud-146",
+    "subjectCode": "AUD",
+    "answer": "TIMECARD",
+    "clue": "Record of employee hours worked approved by a supervisor",
+    "meaning": "Attendance record supporting hours worked in payroll processing",
+    "reference": "Audit of payroll",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "gl-aud-147",
+    "subjectCode": "AUD",
+    "answer": "PAYOFF",
+    "clue": "Surprise observation of wage distribution to detect fictitious workers",
+    "meaning": "Auditor observation of actual wage distribution to verify real staff",
+    "reference": "Audit of payroll",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "gl-aud-148",
+    "subjectCode": "AUD",
+    "answer": "WARRANTY",
+    "clue": "Product guarantee obligation estimated and accrued under PAS 37",
+    "meaning": "Estimated future repair or replacement obligation for sold goods",
+    "reference": "PAS 37 / Audit of liabilities",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "gl-aud-149",
+    "subjectCode": "AUD",
+    "answer": "PARVALUE",
+    "clue": "Nominal face value per share stated in the articles of incorporation",
+    "meaning": "Stated per-share legal capital amount verified against corporate charter",
+    "reference": "RA 11232 / Audit of equity",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "gl-aud-150",
+    "subjectCode": "AUD",
+    "answer": "MINUTES",
+    "clue": "Board meeting records reviewed to verify share and debt authorizations",
+    "meaning": "Official record of board and shareholder approvals checked by auditors",
+    "reference": "Audit of equity",
+    "topic": "Audit of Liabilities, Payroll, and Equity"
+  },
+  {
+    "id": "gl-aud-151",
+    "subjectCode": "AUD",
+    "answer": "DOUBT",
+    "clue": "Material uncertainty casting significant ___ on going concern",
+    "meaning": "Significant uncertainty about an entity's ability to continue operating",
+    "reference": "PSA 570 (Revised)",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "gl-aud-152",
+    "subjectCode": "AUD",
+    "answer": "COUNSEL",
+    "clue": "External legal advisor sent an inquiry letter on claims",
+    "meaning": "Outside lawyer queried by the auditor regarding litigation and claims",
+    "reference": "PSA 501.9",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "gl-aud-153",
+    "subjectCode": "AUD",
+    "answer": "WRITTENREP",
+    "clue": "Signed management statement confirming responsibilities under PSA 580",
+    "meaning": "Written statement by management confirming matters to support evidence",
+    "reference": "PSA 580.7",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "gl-aud-154",
+    "subjectCode": "AUD",
+    "answer": "DUALDATE",
+    "clue": "Adding a second report date limited to a specific subsequent event",
+    "meaning": "Reporting a later date restricted only to a newly disclosed post-audit event",
+    "reference": "PSA 560.12",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "gl-aud-155",
+    "subjectCode": "AUD",
+    "answer": "RETENTION",
+    "clue": "Period an audit firm must keep assembled working papers",
+    "meaning": "Minimum years (at least five under PSQM 1) audit files must be kept",
+    "reference": "PSA 230.A23 / PSQM 1",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "gl-aud-156",
+    "subjectCode": "AUD",
+    "answer": "DISCOVERY",
+    "clue": "Uncovering material facts after the financial statements are issued",
+    "meaning": "Post-issuance awareness of facts that would have altered the report",
+    "reference": "PSA 560.14",
+    "topic": "Completing the Audit and Post-Audit Responsibilities"
+  },
+  {
+    "id": "gl-aud-157",
+    "subjectCode": "AUD",
+    "answer": "UNMODIFIED",
+    "clue": "Clean opinion when statements are fairly presented in all material respects",
+    "meaning": "Standard clean opinion issued when financial statements follow PFRS",
+    "reference": "PSA 700 (Revised).16",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "gl-aud-158",
+    "subjectCode": "AUD",
+    "answer": "TCWG",
+    "clue": "Those charged with governance receiving audit communications (abbr.)",
+    "meaning": "Those charged with governance, such as the board or audit committee",
+    "reference": "PSA 260 (Revised)",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "gl-aud-159",
+    "subjectCode": "AUD",
+    "answer": "BASIS",
+    "clue": "Report section right after Opinion explaining its support: ___ for Opinion",
+    "meaning": "Required report section stating compliance with PSAs and ethics rules",
+    "reference": "PSA 700 (Revised).28",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "gl-aud-160",
+    "subjectCode": "AUD",
+    "answer": "PIECEMEAL",
+    "clue": "Prohibited opinion on a single element alongside an adverse opinion",
+    "meaning": "Contradictory opinion on specific items alongside an adverse or disclaimer",
+    "reference": "PSA 705 (Revised).15",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "gl-aud-161",
+    "subjectCode": "AUD",
+    "answer": "EXCEPTFOR",
+    "clue": "Phrasing used in a qualified opinion: ___ the effects of the matter",
+    "meaning": "Wording indicating that statements are fair aside from a specific issue",
+    "reference": "PSA 705 (Revised).17",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "gl-aud-162",
+    "subjectCode": "AUD",
+    "answer": "OTHERINFO",
+    "clue": "Annual report content outside the audited statements read under PSA 720",
+    "meaning": "Financial or non-financial info in an annual report outside the statements",
+    "reference": "PSA 720 (Revised)",
+    "topic": "Auditor's Reports, Modifying Opinions, and Communication"
+  },
+  {
+    "id": "gl-aud-163",
+    "subjectCode": "AUD",
+    "answer": "PROFORMA",
+    "clue": "Illustrative statements showing impact of an event under PSAE 3420",
+    "meaning": "Adjusted financial info illustrating the effect of a significant transaction",
+    "reference": "PSAE 3420",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "gl-aud-164",
+    "subjectCode": "AUD",
+    "answer": "INTERIM",
+    "clue": "Mid-year financial info reviewed by the entity's auditor under PSRE 2410",
+    "meaning": "Financial info for a period shorter than a full year reviewed under PSRE 2410",
+    "reference": "PSRE 2410",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "gl-aud-165",
+    "subjectCode": "AUD",
+    "answer": "DIRECT",
+    "clue": "Assurance engagement where CPA personally measures the subject matter",
+    "meaning": "Engagement where the practitioner measures subject matter against criteria",
+    "reference": "Philippine Framework for Assurance Engagements",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "gl-aud-166",
+    "subjectCode": "AUD",
+    "answer": "PSAE",
+    "clue": "Philippine Standards on Assurance Engagements other than audits (abbr.)",
+    "meaning": "Standards governing assurance engagements other than historical audits/reviews",
+    "reference": "AASC Preface",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "gl-aud-167",
+    "subjectCode": "AUD",
+    "answer": "PSRS",
+    "clue": "Philippine Standards on Related Services like AUP and compilation (abbr.)",
+    "meaning": "Standards for non-assurance engagements such as agreed-upon procedures",
+    "reference": "AASC Preface",
+    "topic": "Other Assurance, Attestation, and Related Services"
+  },
+  {
+    "id": "gl-aud-168",
+    "subjectCode": "AUD",
+    "answer": "PSRE",
+    "clue": "Philippine Standards on Review Engagements for historical FS (abbr.)",
+    "meaning": "Standards governing limited-assurance reviews of historical statements",
+    "reference": "AASC Preface",
+    "topic": "Other Assurance, Attestation, and Related Services"
   }
 ]

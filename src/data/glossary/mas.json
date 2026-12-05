@@ -754,5 +754,761 @@
     "meaning": "Use of government spending and taxes to influence aggregate demand and employment",
     "reference": "Macroeconomic policy",
     "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "gl-mas-085",
+    "subjectCode": "MAS",
+    "answer": "LINE",
+    "clue": "Operating position directly responsible for core production or sales",
+    "meaning": "Authority directly involved in achieving primary operational objectives",
+    "reference": "Line vs. staff functions",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "gl-mas-086",
+    "subjectCode": "MAS",
+    "answer": "CONTROL",
+    "clue": "Monitoring results against plans and taking corrective action",
+    "meaning": "Management process of tracking actual results and correcting deviations",
+    "reference": "Management functions",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "gl-mas-087",
+    "subjectCode": "MAS",
+    "answer": "IMA",
+    "clue": "Global body issuing CMA certification and ethical standards (abbr.)",
+    "meaning": "Institute of Management Accountants: body setting CMA ethics and practice",
+    "reference": "IMA Statement of Ethical Professional Practice",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "gl-mas-088",
+    "subjectCode": "MAS",
+    "answer": "OBJECTIVE",
+    "clue": "IMA credibility rule requiring fair and unbiased reporting",
+    "meaning": "Communicating financial data fairly without bias or distortion",
+    "reference": "IMA Statement of Ethical Professional Practice",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "gl-mas-089",
+    "subjectCode": "MAS",
+    "answer": "CMA",
+    "clue": "Professional credential for management accountants (abbr.)",
+    "meaning": "Certified Management Accountant: global designation in managerial finance",
+    "reference": "Management accounting profession",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "gl-mas-090",
+    "subjectCode": "MAS",
+    "answer": "FEEDBACK",
+    "clue": "Information comparing actual outcomes with plans to guide future action",
+    "meaning": "Reports on past performance used to evaluate results and adjust operations",
+    "reference": "Management functions",
+    "topic": "Management Accounting: Objectives, Role & Ethics"
+  },
+  {
+    "id": "gl-mas-091",
+    "subjectCode": "MAS",
+    "answer": "HIGHLOW",
+    "clue": "Cost-splitting method using only the highest and lowest activity points",
+    "meaning": "Two-point technique estimating cost behavior from extreme activity levels",
+    "reference": "Cost segregation",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "gl-mas-092",
+    "subjectCode": "MAS",
+    "answer": "STEP",
+    "clue": "Cost that stays constant over small ranges then jumps to a new level",
+    "meaning": "Cost remaining fixed over narrow bands before shifting abruptly upward",
+    "reference": "Cost behavior",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "gl-mas-093",
+    "subjectCode": "MAS",
+    "answer": "DIRECT",
+    "clue": "Costing method treating only variable manufacturing outlays as product cost",
+    "meaning": "Method expensing fixed factory overhead in full as a period cost",
+    "reference": "Variable vs. absorption costing",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "gl-mas-094",
+    "subjectCode": "MAS",
+    "answer": "PERIOD",
+    "clue": "Outlay expensed in the time incurred rather than inventoried",
+    "meaning": "Non-manufacturing expense charged immediately against current revenue",
+    "reference": "Product vs. period costs",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "gl-mas-095",
+    "subjectCode": "MAS",
+    "answer": "PRODUCT",
+    "clue": "Manufacturing cost attached to inventory until units are sold",
+    "meaning": "Inventoriable factory outlay carried as an asset until sale",
+    "reference": "Product vs. period costs",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "gl-mas-096",
+    "subjectCode": "MAS",
+    "answer": "SCATTER",
+    "clue": "Visual plot of cost versus activity used to fit a line by inspection",
+    "meaning": "Graph plotting historical cost and volume points to spot outliers",
+    "reference": "Cost segregation",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing"
+  },
+  {
+    "id": "gl-mas-097",
+    "subjectCode": "MAS",
+    "answer": "SALESMIX",
+    "clue": "Relative proportion of different products sold by a multi-product firm",
+    "meaning": "Proportion of each product in total units or pesos sold",
+    "reference": "Multi-product CVP analysis",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "gl-mas-098",
+    "subjectCode": "MAS",
+    "answer": "COMPOSITE",
+    "clue": "Weighted average contribution margin per unit across multiple products",
+    "meaning": "Combined package metric used to find breakeven for several products",
+    "reference": "Multi-product CVP analysis",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "gl-mas-099",
+    "subjectCode": "MAS",
+    "answer": "DOL",
+    "clue": "Percentage change in EBIT divided by percentage change in sales (abbr.)",
+    "meaning": "Degree of operating leverage: measures EBIT sensitivity to sales volume",
+    "reference": "CVP analysis",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "gl-mas-100",
+    "subjectCode": "MAS",
+    "answer": "CMRATIO",
+    "clue": "Contribution margin divided by total sales revenue (abbr.)",
+    "meaning": "Share of each peso of sales available to cover fixed costs and income",
+    "reference": "CVP analysis",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "gl-mas-101",
+    "subjectCode": "MAS",
+    "answer": "RANGE",
+    "clue": "Relevant ___: activity band where fixed costs and unit variable costs hold",
+    "meaning": "Span of volume over which cost behavior assumptions remain valid",
+    "reference": "CVP assumptions",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "gl-mas-102",
+    "subjectCode": "MAS",
+    "answer": "PRETAX",
+    "clue": "Target income before taxes: after-tax goal divided by one minus tax rate",
+    "meaning": "Operating profit needed before income tax to meet a net income goal",
+    "reference": "CVP analysis",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven"
+  },
+  {
+    "id": "gl-mas-103",
+    "subjectCode": "MAS",
+    "answer": "ZBB",
+    "clue": "Approach requiring every peso of expense to be justified anew (abbr.)",
+    "meaning": "Zero-based budgeting: starts each cycle from zero rather than prior totals",
+    "reference": "Budgeting approaches",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "gl-mas-104",
+    "subjectCode": "MAS",
+    "answer": "PROFORMA",
+    "clue": "Projected financial statements summarizing the financial budget",
+    "meaning": "Forecasted income statement, balance sheet and cash flows for a period",
+    "reference": "Master budget",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "gl-mas-105",
+    "subjectCode": "MAS",
+    "answer": "PRODUCTION",
+    "clue": "Schedule of units to manufacture based on sales and inventory targets",
+    "meaning": "Plan computing required unit output from forecast sales and ending stock",
+    "reference": "Operating budgets",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "gl-mas-106",
+    "subjectCode": "MAS",
+    "answer": "IMPOSED",
+    "clue": "Top-down budget set by senior executives without lower-level input",
+    "meaning": "Authoritative plan handed down by top leadership with little participation",
+    "reference": "Behavioral budgeting",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "gl-mas-107",
+    "subjectCode": "MAS",
+    "answer": "ACTIVITY",
+    "clue": "Cost-driver-based budget projecting overhead across process pools",
+    "meaning": "Budgeting method estimating resource needs from planned cost-driver volume",
+    "reference": "Activity-based budgeting",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "gl-mas-108",
+    "subjectCode": "MAS",
+    "answer": "INCREMENT",
+    "clue": "Budgeting that adjusts prior-year figures by a percentage or amount",
+    "meaning": "Traditional plan built by adding or trimming small amounts from last year",
+    "reference": "Budgeting approaches",
+    "topic": "Master & Flexible Budgeting"
+  },
+  {
+    "id": "gl-mas-109",
+    "subjectCode": "MAS",
+    "answer": "FAVORABLE",
+    "clue": "Variance where actual cost is below standard or actual revenue exceeds plan",
+    "meaning": "Result that increases operating income relative to the budgeted benchmark",
+    "reference": "Variance analysis",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "gl-mas-110",
+    "subjectCode": "MAS",
+    "answer": "PRICE",
+    "clue": "Materials variance comparing actual unit cost paid to standard unit cost",
+    "meaning": "Difference between actual and standard input cost per unit purchased",
+    "reference": "Materials variances",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "gl-mas-111",
+    "subjectCode": "MAS",
+    "answer": "USAGE",
+    "clue": "Materials quantity variance measuring excess or saved physical inputs",
+    "meaning": "Difference between actual input quantity used and standard quantity allowed",
+    "reference": "Materials variances",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "gl-mas-112",
+    "subjectCode": "MAS",
+    "answer": "RATE",
+    "clue": "Labor variance comparing actual hourly wage paid to standard wage",
+    "meaning": "Difference between actual and standard hourly pay for direct labor",
+    "reference": "Labor variances",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "gl-mas-113",
+    "subjectCode": "MAS",
+    "answer": "MIX",
+    "clue": "Input variance from substituting cheaper or costlier materials or labor",
+    "meaning": "Effect of using an input proportion different from the standard blend",
+    "reference": "Mix and yield variances",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "gl-mas-114",
+    "subjectCode": "MAS",
+    "answer": "IDEAL",
+    "clue": "Perfection standard allowing zero waste, downtime or spoilage",
+    "meaning": "Theoretical benchmark achievable only under flawless operating conditions",
+    "reference": "Standard costing",
+    "topic": "Standard Costing & Variance Analysis"
+  },
+  {
+    "id": "gl-mas-115",
+    "subjectCode": "MAS",
+    "answer": "TARGET",
+    "clue": "Allowable product cost equal to market price minus desired profit",
+    "meaning": "Cost ceiling derived by subtracting required profit from competitive price",
+    "reference": "Target costing",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "gl-mas-116",
+    "subjectCode": "MAS",
+    "answer": "DRIVER",
+    "clue": "Factor such as setups or machine hours that causes an activity's cost",
+    "meaning": "Allocation base linking an activity pool's cost to products or services",
+    "reference": "Activity-based costing",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "gl-mas-117",
+    "subjectCode": "MAS",
+    "answer": "KANBAN",
+    "clue": "Visual card or signal authorizing movement or production in lean systems",
+    "meaning": "Scheduling signal that triggers pull-based replenishment of parts",
+    "reference": "Just-in-time (JIT)",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "gl-mas-118",
+    "subjectCode": "MAS",
+    "answer": "VALUECHAIN",
+    "clue": "Linked business functions from R&D to customer service adding worth",
+    "meaning": "Sequence of activities from design to support that builds customer worth",
+    "reference": "Strategic cost management",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "gl-mas-119",
+    "subjectCode": "MAS",
+    "answer": "LIFECYCLE",
+    "clue": "Costing that tracks all outlays from product R&D through disposal",
+    "meaning": "Accumulating upstream, manufacturing and downstream costs over a product's span",
+    "reference": "Life-cycle costing",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "gl-mas-120",
+    "subjectCode": "MAS",
+    "answer": "QUALITY",
+    "clue": "Costs of prevention, appraisal, internal failure and external failure",
+    "meaning": "Outlays incurred to prevent defects or fix failures before and after sale",
+    "reference": "Cost of quality",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)"
+  },
+  {
+    "id": "gl-mas-121",
+    "subjectCode": "MAS",
+    "answer": "COSTCENTER",
+    "clue": "Segment whose manager is accountable only for expenses incurred",
+    "meaning": "Responsibility unit evaluated on controlling outlays without revenue duty",
+    "reference": "Responsibility accounting",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "gl-mas-122",
+    "subjectCode": "MAS",
+    "answer": "INVESTMENT",
+    "clue": "Center accountable for revenues, expenses and operating assets",
+    "meaning": "Division evaluated on both earnings and the capital base employed",
+    "reference": "Responsibility accounting",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "gl-mas-123",
+    "subjectCode": "MAS",
+    "answer": "CONGRUENCE",
+    "clue": "Goal ___: alignment of division managers' aims with firm-wide goals",
+    "meaning": "State where divisional decisions simultaneously serve overall company goals",
+    "reference": "Management control systems",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "gl-mas-124",
+    "subjectCode": "MAS",
+    "answer": "FLOOR",
+    "clue": "Minimum transfer price equal to variable cost plus lost contribution",
+    "meaning": "Lowest interdivisional price a selling unit will accept without losing money",
+    "reference": "Transfer pricing",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "gl-mas-125",
+    "subjectCode": "MAS",
+    "answer": "CEILING",
+    "clue": "Maximum transfer price a buying division will pay, usually market price",
+    "meaning": "Highest interdivisional price a purchasing unit will pay instead of outsiders",
+    "reference": "Transfer pricing",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "gl-mas-126",
+    "subjectCode": "MAS",
+    "answer": "REVENUE",
+    "clue": "Center whose manager is evaluated solely on sales generated",
+    "meaning": "Responsibility unit held accountable for top-line sales without cost control",
+    "reference": "Responsibility accounting",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard"
+  },
+  {
+    "id": "gl-mas-127",
+    "subjectCode": "MAS",
+    "answer": "MAKEORBUY",
+    "clue": "Decision comparing internal production cost with external purchase price",
+    "meaning": "Choice between producing a component in-house or buying from a supplier",
+    "reference": "Relevant costing",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "gl-mas-128",
+    "subjectCode": "MAS",
+    "answer": "SPLITOFF",
+    "clue": "Production stage where joint products become separately identifiable",
+    "meaning": "Point in a joint process where individual outputs emerge as distinct items",
+    "reference": "Sell or process further",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "gl-mas-129",
+    "subjectCode": "MAS",
+    "answer": "CRASHING",
+    "clue": "Adding resources to shorten critical-path project duration at extra cost",
+    "meaning": "Accelerating a project schedule by spending more on critical activities",
+    "reference": "PERT/CPM",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "gl-mas-130",
+    "subjectCode": "MAS",
+    "answer": "SIMPLEX",
+    "clue": "Algorithm for solving linear programming optimization problems",
+    "meaning": "Iterative mathematical procedure finding optimal solutions under constraints",
+    "reference": "Linear programming",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "gl-mas-131",
+    "subjectCode": "MAS",
+    "answer": "PENETRATE",
+    "clue": "Pricing strategy setting a low initial price to capture market share",
+    "meaning": "Introducing a product at a low price to gain rapid buyer adoption",
+    "reference": "Pricing decisions",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "gl-mas-132",
+    "subjectCode": "MAS",
+    "answer": "SKIMMING",
+    "clue": "Pricing strategy charging a high initial price to early adopters",
+    "meaning": "Setting a high launch price before gradually lowering it over time",
+    "reference": "Pricing decisions",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods"
+  },
+  {
+    "id": "gl-mas-133",
+    "subjectCode": "MAS",
+    "answer": "CURRENT",
+    "clue": "Working capital ratio: short-term assets divided by short-term debts",
+    "meaning": "Liquidity metric dividing short-term assets by short-term liabilities",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "gl-mas-134",
+    "subjectCode": "MAS",
+    "answer": "ROA",
+    "clue": "Net income divided by average total assets (abbr.)",
+    "meaning": "Return on assets: profit generated per peso of total resources",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "gl-mas-135",
+    "subjectCode": "MAS",
+    "answer": "COVERAGE",
+    "clue": "Times interest earned: EBIT divided by interest expense",
+    "meaning": "Solvency metric showing how easily operating earnings pay debt interest",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "gl-mas-136",
+    "subjectCode": "MAS",
+    "answer": "HORIZONTAL",
+    "clue": "Trend analysis comparing financial statement items across periods",
+    "meaning": "Year-over-year comparison of line items to spot growth or decline",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "gl-mas-137",
+    "subjectCode": "MAS",
+    "answer": "VERTICAL",
+    "clue": "Common-size analysis expressing items as a percentage of a base",
+    "meaning": "Scaling statement lines to sales or total assets within one period",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "gl-mas-138",
+    "subjectCode": "MAS",
+    "answer": "DSO",
+    "clue": "Average number of days required to collect credit sales (abbr.)",
+    "meaning": "Days sales outstanding: average collection period for receivables",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis"
+  },
+  {
+    "id": "gl-mas-139",
+    "subjectCode": "MAS",
+    "answer": "REORDER",
+    "clue": "Inventory level that triggers placing a new replenishment order",
+    "meaning": "Stock threshold at which a purchase order is issued to avoid stockouts",
+    "reference": "Inventory management",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "gl-mas-140",
+    "subjectCode": "MAS",
+    "answer": "AGING",
+    "clue": "Schedule classifying receivables by how long they have been unpaid",
+    "meaning": "Breakdown of customer balances by overdue intervals to monitor credit",
+    "reference": "Receivables management",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "gl-mas-141",
+    "subjectCode": "MAS",
+    "answer": "PLEDGING",
+    "clue": "Using accounts receivable as collateral for a short-term bank loan",
+    "meaning": "Assigning receivables as security for short-term borrowing",
+    "reference": "Short-term financing",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "gl-mas-142",
+    "subjectCode": "MAS",
+    "answer": "PAPER",
+    "clue": "Commercial ___: unsecured short-term promissory notes of large firms",
+    "meaning": "Unsecured short-term money market debt issued by creditworthy firms",
+    "reference": "Short-term financing",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "gl-mas-143",
+    "subjectCode": "MAS",
+    "answer": "CYCLE",
+    "clue": "Cash conversion ___: days from paying suppliers to collecting cash",
+    "meaning": "Net days cash is tied up in inventory and receivables minus payables",
+    "reference": "Working capital management",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "gl-mas-144",
+    "subjectCode": "MAS",
+    "answer": "MILLERORR",
+    "clue": "Cash model using upper and lower control limits for random cash flows",
+    "meaning": "Stochastic cash balance model setting trigger bounds and a return point",
+    "reference": "Cash management",
+    "topic": "Working Capital Management & Short-Term Financing"
+  },
+  {
+    "id": "gl-mas-145",
+    "subjectCode": "MAS",
+    "answer": "INDEX",
+    "clue": "Profitability ___: present value of inflows divided by initial outlay",
+    "meaning": "Benefit-cost ratio ranking projects by PV per peso invested",
+    "reference": "Capital budgeting",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "gl-mas-146",
+    "subjectCode": "MAS",
+    "answer": "MUTUAL",
+    "clue": "Projects where accepting one automatically eliminates the others",
+    "meaning": "Competing investments from which at most one can be selected",
+    "reference": "Capital budgeting",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "gl-mas-147",
+    "subjectCode": "MAS",
+    "answer": "RATIONING",
+    "clue": "Capital ___: limiting total investment due to a fixed budget ceiling",
+    "meaning": "Constraint where limited funds force ranking positive-NPV projects",
+    "reference": "Capital budgeting",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "gl-mas-148",
+    "subjectCode": "MAS",
+    "answer": "SALVAGE",
+    "clue": "Expected cash proceeds from disposing of an asset at project end",
+    "meaning": "Estimated terminal value recovered when an asset is retired or sold",
+    "reference": "Capital budgeting",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "gl-mas-149",
+    "subjectCode": "MAS",
+    "answer": "MIRR",
+    "clue": "Modified internal rate assuming cash flows reinvest at WACC (abbr.)",
+    "meaning": "Modified IRR: corrects multiple-rate issues by using cost of capital",
+    "reference": "Capital budgeting",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "gl-mas-150",
+    "subjectCode": "MAS",
+    "answer": "ANNUITY",
+    "clue": "Series of equal cash flows occurring at regular intervals",
+    "meaning": "Stream of identical periodic payments over a fixed number of periods",
+    "reference": "Time value of money",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions"
+  },
+  {
+    "id": "gl-mas-151",
+    "subjectCode": "MAS",
+    "answer": "DTL",
+    "clue": "Product of operating and financial leverage: % EPS over % sales (abbr.)",
+    "meaning": "Degree of total leverage: sensitivity of EPS to changes in sales",
+    "reference": "Combined leverage",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "gl-mas-152",
+    "subjectCode": "MAS",
+    "answer": "OPTIMAL",
+    "clue": "Capital structure mix of debt and equity that minimizes WACC",
+    "meaning": "Target debt-equity ratio that maximizes firm value and minimizes capital cost",
+    "reference": "Capital structure",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "gl-mas-153",
+    "subjectCode": "MAS",
+    "answer": "ALPHA",
+    "clue": "Excess return of an investment above its CAPM-predicted return",
+    "meaning": "Risk-adjusted outperformance relative to a benchmark market model",
+    "reference": "Risk and return",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "gl-mas-154",
+    "subjectCode": "MAS",
+    "answer": "SHARPE",
+    "clue": "Ratio of portfolio excess return over the risk-free rate per unit of SD",
+    "meaning": "Reward-to-variability metric dividing excess return by total volatility",
+    "reference": "Risk and return",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "gl-mas-155",
+    "subjectCode": "MAS",
+    "answer": "GORDON",
+    "clue": "Constant-growth dividend model valuing stock from D1, ke and g",
+    "meaning": "Dividend discount model assuming perpetual constant dividend growth",
+    "reference": "Cost of equity",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "gl-mas-156",
+    "subjectCode": "MAS",
+    "answer": "MODIGLIANI",
+    "clue": "___-Miller theorem: capital structure irrelevance without taxes",
+    "meaning": "Foundational capital structure theory on firm value, debt and taxes",
+    "reference": "Capital structure",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure"
+  },
+  {
+    "id": "gl-mas-157",
+    "subjectCode": "MAS",
+    "answer": "BLUECHIP",
+    "clue": "Well-established, financially sound company with reliable earnings",
+    "meaning": "Large, reputable listed firm known for stable earnings and dividends",
+    "reference": "Equity markets",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "gl-mas-158",
+    "subjectCode": "MAS",
+    "answer": "DIVIDEND",
+    "clue": "Cash or stock distribution declared by a corporation to shareholders",
+    "meaning": "Payout of corporate earnings distributed to owners of shares",
+    "reference": "Equity markets",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "gl-mas-159",
+    "subjectCode": "MAS",
+    "answer": "YTM",
+    "clue": "Total annualized return expected if a bond is held to maturity (abbr.)",
+    "meaning": "Yield to maturity: discount rate equating bond price to future cash flows",
+    "reference": "Bond markets",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "gl-mas-160",
+    "subjectCode": "MAS",
+    "answer": "DERIVATIVE",
+    "clue": "Financial contract whose value depends on an underlying asset",
+    "meaning": "Instrument like a forward, future or option priced off another asset",
+    "reference": "Financial instruments",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "gl-mas-161",
+    "subjectCode": "MAS",
+    "answer": "BROKER",
+    "clue": "Licensed intermediary executing buy and sell orders for clients",
+    "meaning": "Market agent matching investor trades on an exchange for a commission",
+    "reference": "Philippine Stock Exchange",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "gl-mas-162",
+    "subjectCode": "MAS",
+    "answer": "ARBITRAGE",
+    "clue": "Riskless profit from simultaneous price differences across markets",
+    "meaning": "Simultaneous buying and selling of an asset to lock in a price spread",
+    "reference": "Market efficiency",
+    "topic": "Financial Markets & the Philippine Stock Exchange"
+  },
+  {
+    "id": "gl-mas-163",
+    "subjectCode": "MAS",
+    "answer": "MONETARY",
+    "clue": "Central bank policy controlling money supply and interest rates",
+    "meaning": "Bangko Sentral ng Pilipinas actions managing liquidity and policy rates",
+    "reference": "Macroeconomic policy",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "gl-mas-164",
+    "subjectCode": "MAS",
+    "answer": "UTILITY",
+    "clue": "Satisfaction or benefit a consumer derives from consuming a good",
+    "meaning": "Subjective pleasure or value gained from using a product or service",
+    "reference": "Microeconomics",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "gl-mas-165",
+    "subjectCode": "MAS",
+    "answer": "CARTEL",
+    "clue": "Formal agreement among oligopolists to fix prices or limit output",
+    "meaning": "Collusive group of competing firms coordinating prices and supply",
+    "reference": "Market structures",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "gl-mas-166",
+    "subjectCode": "MAS",
+    "answer": "RECESSION",
+    "clue": "Significant, widespread decline in economic activity over two quarters",
+    "meaning": "Extended macroeconomic contraction marked by falling output and jobs",
+    "reference": "Macroeconomics",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "gl-mas-167",
+    "subjectCode": "MAS",
+    "answer": "TARIFF",
+    "clue": "Tax or duty imposed by a government on imported goods",
+    "meaning": "Customs duty levied on imports to raise revenue or protect local firms",
+    "reference": "International trade",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
+  },
+  {
+    "id": "gl-mas-168",
+    "subjectCode": "MAS",
+    "answer": "SURPLUS",
+    "clue": "Market state where quantity supplied exceeds quantity demanded",
+    "meaning": "Excess supply occurring when market price sits above equilibrium",
+    "reference": "Microeconomics",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)"
   }
 ]

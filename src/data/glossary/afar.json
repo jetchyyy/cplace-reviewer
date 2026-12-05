@@ -754,5 +754,761 @@
     "meaning": "Service arrangement where a private party builds and runs public infrastructure",
     "reference": "IFRIC 12.1-5",
     "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "gl-afar-085",
+    "subjectCode": "AFAR",
+    "answer": "CAPITALIST",
+    "clue": "Partner who contributes money or property to the common fund",
+    "meaning": "Partner contributing cash or property, unlike one contributing only industry",
+    "reference": "Civil Code Art. 1789",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "gl-afar-086",
+    "subjectCode": "AFAR",
+    "answer": "DISSOLVE",
+    "clue": "Change in partner relations caused by any member ceasing to be associated",
+    "meaning": "To alter the legal relation when any partner ceases to be associated",
+    "reference": "Civil Code Art. 1828",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "gl-afar-087",
+    "subjectCode": "AFAR",
+    "answer": "RETIRING",
+    "clue": "Withdrawing partner whose interest is settled by the firm or buyers",
+    "meaning": "Describes a partner leaving the firm whose capital interest is settled",
+    "reference": "Civil Code Art. 1841",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "gl-afar-088",
+    "subjectCode": "AFAR",
+    "answer": "SALARY",
+    "clue": "Profit-sharing allowance for a partner's time before dividing residue",
+    "meaning": "Fixed compensation allowance allocated to a partner in profit distribution",
+    "reference": "Partnership accounting",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "gl-afar-089",
+    "subjectCode": "AFAR",
+    "answer": "REVALUE",
+    "clue": "Adjust partnership assets to fair value before admitting a new member",
+    "meaning": "To restate partnership assets to fair value prior to ownership changes",
+    "reference": "Partnership accounting",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "gl-afar-090",
+    "subjectCode": "AFAR",
+    "answer": "MARSHAL",
+    "clue": "Rule ranking firm creditors over firm assets and personal creditors over own",
+    "meaning": "Legal priority rule separating firm and personal assets in liquidation",
+    "reference": "Civil Code Art. 1839",
+    "topic": "Partnership Accounting"
+  },
+  {
+    "id": "gl-afar-091",
+    "subjectCode": "AFAR",
+    "answer": "TRUSTEE",
+    "clue": "Fiduciary managing and realizing a debtor's assets during winding up",
+    "meaning": "Fiduciary appointed to administer and realize assets in a liquidation",
+    "reference": "Corporate liquidation",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "gl-afar-092",
+    "subjectCode": "AFAR",
+    "answer": "DEFICIT",
+    "clue": "Shortfall when liabilities exceed realizable value of assets",
+    "meaning": "Excess of total creditor claims over total realizable asset proceeds",
+    "reference": "Corporate liquidation",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "gl-afar-093",
+    "subjectCode": "AFAR",
+    "answer": "SECURED",
+    "clue": "Creditors holding a lien or mortgage on specific debtor property",
+    "meaning": "Describes claims backed by specific collateral or mortgage liens",
+    "reference": "RA 10142 (FRIA) Sec. 4",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "gl-afar-094",
+    "subjectCode": "AFAR",
+    "answer": "PRIORITY",
+    "clue": "Unsecured claims preferred by law, such as wages and taxes",
+    "meaning": "Legal ranking of unsecured claims like employee wages and tax dues",
+    "reference": "RA 10142 (FRIA) Sec. 133",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "gl-afar-095",
+    "subjectCode": "AFAR",
+    "answer": "UNSECURED",
+    "clue": "General creditors without collateral or statutory preference",
+    "meaning": "Describes general claims lacking collateral or legal preference",
+    "reference": "RA 10142 (FRIA)",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "gl-afar-096",
+    "subjectCode": "AFAR",
+    "answer": "REALIZABLE",
+    "clue": "Estimated net cash proceeds from selling a liquidating firm's assets",
+    "meaning": "Estimated net cash amount expected from disposing of an asset",
+    "reference": "Corporate liquidation",
+    "topic": "Corporate Liquidation"
+  },
+  {
+    "id": "gl-afar-097",
+    "subjectCode": "AFAR",
+    "answer": "VENTURER",
+    "clue": "Party to a joint arrangement that shares joint control over net assets",
+    "meaning": "Party having joint control in an arrangement structured as a separate entity",
+    "reference": "PFRS 11 Appendix A",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "gl-afar-098",
+    "subjectCode": "AFAR",
+    "answer": "CONTRACT",
+    "clue": "Binding agreement establishing joint control between parties",
+    "meaning": "Enforceable arrangement that creates joint control over relevant activities",
+    "reference": "PFRS 11.5",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "gl-afar-099",
+    "subjectCode": "AFAR",
+    "answer": "INFLUENCE",
+    "clue": "Significant ___: power to participate in financial and operating policy",
+    "meaning": "Power to participate in policy decisions without having control",
+    "reference": "PAS 28.3",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "gl-afar-100",
+    "subjectCode": "AFAR",
+    "answer": "RELEVANT",
+    "clue": "___ activities: operations that significantly affect an investee's returns",
+    "meaning": "Describes investee activities that significantly affect its returns",
+    "reference": "PFRS 11.7; PFRS 10.10",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "gl-afar-101",
+    "subjectCode": "AFAR",
+    "answer": "CONSENT",
+    "clue": "Unanimous ___ of controlling parties is required in a joint arrangement",
+    "meaning": "Mutual agreement required from all parties sharing joint control",
+    "reference": "PFRS 11.7",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "gl-afar-102",
+    "subjectCode": "AFAR",
+    "answer": "SHARE",
+    "clue": "Portion of assets, liabilities, or net profit recognized by a party",
+    "meaning": "Proportionate interest in assets, obligations, or profit under PFRS 11",
+    "reference": "PFRS 11.20",
+    "topic": "Joint Arrangements (PFRS 11)"
+  },
+  {
+    "id": "gl-afar-103",
+    "subjectCode": "AFAR",
+    "answer": "REPURCHASE",
+    "clue": "Agreement where seller has an obligation or option to buy back an asset",
+    "meaning": "Contract where the seller promises or holds an option to reacquire the asset",
+    "reference": "PFRS 15 B64",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "gl-afar-104",
+    "subjectCode": "AFAR",
+    "answer": "WARRANTY",
+    "clue": "Assurance or service promise that a sold product meets specifications",
+    "meaning": "Promise guaranteeing product quality or providing extra repair service",
+    "reference": "PFRS 15 B28-B33",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "gl-afar-105",
+    "subjectCode": "AFAR",
+    "answer": "LICENCE",
+    "clue": "Contract granting customer rights to use intellectual property",
+    "meaning": "Right granted to use intellectual property, either at a point or over time",
+    "reference": "PFRS 15 B52",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "gl-afar-106",
+    "subjectCode": "AFAR",
+    "answer": "OVERTIME",
+    "clue": "Revenue pattern when customer simultaneously receives and consumes benefit",
+    "meaning": "Recognition pattern as performance obligations are satisfied continuously",
+    "reference": "PFRS 15.35",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "gl-afar-107",
+    "subjectCode": "AFAR",
+    "answer": "INPUT",
+    "clue": "Progress method based on costs incurred relative to total expected costs",
+    "meaning": "Method measuring progress using resources consumed like labor or costs",
+    "reference": "PFRS 15 B18",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "gl-afar-108",
+    "subjectCode": "AFAR",
+    "answer": "OUTPUT",
+    "clue": "Progress method based on surveys, milestones, or units delivered",
+    "meaning": "Method measuring progress by direct value of goods transferred to date",
+    "reference": "PFRS 15 B15",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)"
+  },
+  {
+    "id": "gl-afar-109",
+    "subjectCode": "AFAR",
+    "answer": "ALLOWANCE",
+    "clue": "___ for Overvaluation: contra account holding unrealized branch markup",
+    "meaning": "Account deferring unrealized profit on inventory billed above cost to branch",
+    "reference": "Home office and branch accounting",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "gl-afar-110",
+    "subjectCode": "AFAR",
+    "answer": "FREIGHT",
+    "clue": "Shipping cost on inventory transfers, capitalized up to normal routing",
+    "meaning": "Transport charge on branch shipments included in inventory cost if normal",
+    "reference": "Home office and branch accounting",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "gl-afar-111",
+    "subjectCode": "AFAR",
+    "answer": "TRANSIT",
+    "clue": "Cash or goods in ___ cause temporary differences in reciprocal balances",
+    "meaning": "Status of remittances or inventory sent by one unit not yet booked by other",
+    "reference": "Home office and branch accounting",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "gl-afar-112",
+    "subjectCode": "AFAR",
+    "answer": "IMPREST",
+    "clue": "Working fund system typically used by a sales agency for petty outlays",
+    "meaning": "Fixed-balance working fund replenished as agency expenses are documented",
+    "reference": "Home office and branch accounting",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "gl-afar-113",
+    "subjectCode": "AFAR",
+    "answer": "REMITTANCE",
+    "clue": "Cash sent by a branch to its head office to settle reciprocal balances",
+    "meaning": "Cash transfer from a branch back to the head office",
+    "reference": "Home office and branch accounting",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "gl-afar-114",
+    "subjectCode": "AFAR",
+    "answer": "BILLED",
+    "clue": "Transfer price above cost used when invoicing inventory to a branch",
+    "meaning": "Describes the invoice price assigned to merchandise shipped to a branch",
+    "reference": "Home office and branch accounting",
+    "topic": "Home Office, Branch, and Agency Transactions"
+  },
+  {
+    "id": "gl-afar-115",
+    "subjectCode": "AFAR",
+    "answer": "BUSINESS",
+    "clue": "Integrated set of activities and assets capable of providing a return",
+    "meaning": "Integrated inputs and processes capable of producing outputs under PFRS 3",
+    "reference": "PFRS 3 Appendix A",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "gl-afar-116",
+    "subjectCode": "AFAR",
+    "answer": "STEP",
+    "clue": "___ acquisition: obtaining control by buying equity in stages",
+    "meaning": "Combination achieved in stages, remeasuring prior equity to fair value",
+    "reference": "PFRS 3.41-42",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "gl-afar-117",
+    "subjectCode": "AFAR",
+    "answer": "REVERSE",
+    "clue": "___ acquisition: legal subsidiary is the accounting acquirer",
+    "meaning": "Combination where the legal acquiree becomes the accounting acquirer",
+    "reference": "PFRS 3 B19",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "gl-afar-118",
+    "subjectCode": "AFAR",
+    "answer": "FAIRVALUE",
+    "clue": "Measurement basis for identifiable net assets acquired under PFRS 3",
+    "meaning": "Exit price basis used to measure identifiable assets and liabilities",
+    "reference": "PFRS 3.18",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "gl-afar-119",
+    "subjectCode": "AFAR",
+    "answer": "INDEMNITY",
+    "clue": "Seller's promise to reimburse the buyer for a specific liability",
+    "meaning": "Contractual asset recognized when seller covers a specific contingency",
+    "reference": "PFRS 3.27",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "gl-afar-120",
+    "subjectCode": "AFAR",
+    "answer": "REACQUIRED",
+    "clue": "___ right: intangible recognized when buyer takes back a granted licence",
+    "meaning": "Previously granted right taken back in a combination and amortized",
+    "reference": "PFRS 3.29, B35",
+    "topic": "Business Combinations (PFRS 3)"
+  },
+  {
+    "id": "gl-afar-121",
+    "subjectCode": "AFAR",
+    "answer": "DISCLOSE",
+    "clue": "Requirement to state principal place of business and method used",
+    "meaning": "To report parent identity, investee list, and measurement basis in notes",
+    "reference": "PAS 27.16-17",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "gl-afar-122",
+    "subjectCode": "AFAR",
+    "answer": "EXEMPTION",
+    "clue": "Relief allowing an intermediate parent not to present consolidated reports",
+    "meaning": "Condition under PFRS 10 allowing a parent to present only parent-only statements",
+    "reference": "PAS 27.8; PFRS 10.4(a)",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "gl-afar-123",
+    "subjectCode": "AFAR",
+    "answer": "CONSISTENT",
+    "clue": "PAS 27 requires applying the same accounting policy within each class",
+    "meaning": "Uniform measurement method applied across all investments in one category",
+    "reference": "PAS 27.10",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "gl-afar-124",
+    "subjectCode": "AFAR",
+    "answer": "CARRYING",
+    "clue": "___ amount: balance sheet value of an investment before impairment test",
+    "meaning": "Recognized balance of an investment in parent-only financial statements",
+    "reference": "PAS 27.10",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "gl-afar-125",
+    "subjectCode": "AFAR",
+    "answer": "POLICY",
+    "clue": "Accounting ___ choice among cost, PFRS 9, or equity method per class",
+    "meaning": "Chosen measurement basis (cost, PFRS 9, or equity) for an investment class",
+    "reference": "PAS 27.10",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "gl-afar-126",
+    "subjectCode": "AFAR",
+    "answer": "HOLDING",
+    "clue": "Ultimate ___ entity: top parent whose consolidated reports exempt a sub-parent",
+    "meaning": "Top-tier parent company owning controlling stakes in other entities",
+    "reference": "PAS 27.16",
+    "topic": "Separate Financial Statements (PAS 27)"
+  },
+  {
+    "id": "gl-afar-127",
+    "subjectCode": "AFAR",
+    "answer": "ELIMINATE",
+    "clue": "Remove intragroup balances, sales, and unrealized profits in full",
+    "meaning": "To cancel intercompany transactions and balances when preparing group reports",
+    "reference": "PFRS 10 B86(c)",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "gl-afar-128",
+    "subjectCode": "AFAR",
+    "answer": "UNREALIZED",
+    "clue": "Intercompany inventory profit still sitting in ending stock at year-end",
+    "meaning": "Intragroup profit not yet confirmed by sale to an external party",
+    "reference": "PFRS 10 B86(c)",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "gl-afar-129",
+    "subjectCode": "AFAR",
+    "answer": "REALIZED",
+    "clue": "Intercompany profit earned once goods are sold to outside buyers",
+    "meaning": "Intragroup profit confirmed when inventory is sold outside the group",
+    "reference": "PFRS 10 B86(c)",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "gl-afar-130",
+    "subjectCode": "AFAR",
+    "answer": "POWER",
+    "clue": "Existing rights giving current ability to direct relevant activities",
+    "meaning": "Current ability to direct investee activities, even without exercising it",
+    "reference": "PFRS 10.10",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "gl-afar-131",
+    "subjectCode": "AFAR",
+    "answer": "VOTING",
+    "clue": "___ rights: primary mechanism giving an investor power over an investee",
+    "meaning": "Shareholder ballot rights that usually determine who directs an entity",
+    "reference": "PFRS 10 B34",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "gl-afar-132",
+    "subjectCode": "AFAR",
+    "answer": "GROUP",
+    "clue": "A parent and all of its subsidiaries presented as a single entity",
+    "meaning": "Parent and its subsidiaries treated as one economic reporting entity",
+    "reference": "PFRS 10 Appendix A",
+    "topic": "Consolidated Financial Statements (PFRS 10)"
+  },
+  {
+    "id": "gl-afar-133",
+    "subjectCode": "AFAR",
+    "answer": "FUTURES",
+    "clue": "Exchange-traded standardized contract to buy or sell at a future date",
+    "meaning": "Standardized exchange contract settled daily to trade an asset later",
+    "reference": "PFRS 9 BA.1",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "gl-afar-134",
+    "subjectCode": "AFAR",
+    "answer": "NOTIONAL",
+    "clue": "Reference face amount used to compute cash flows on a derivative",
+    "meaning": "Reference principal quantity multiplied by the underlying to settle",
+    "reference": "PFRS 9 Appendix A",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "gl-afar-135",
+    "subjectCode": "AFAR",
+    "answer": "FORECAST",
+    "clue": "Anticipated future transaction that may be a hedged item in cash flow hedging",
+    "meaning": "Uncommitted but expected future transaction whose cash flow risk is hedged",
+    "reference": "PFRS 9.6.3.1",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "gl-afar-136",
+    "subjectCode": "AFAR",
+    "answer": "EMBEDDED",
+    "clue": "Derivative feature inside a hybrid contract with a non-derivative host",
+    "meaning": "Component of a hybrid contract affecting cash flows like a standalone derivative",
+    "reference": "PFRS 9.4.3.1",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "gl-afar-137",
+    "subjectCode": "AFAR",
+    "answer": "STRIKE",
+    "clue": "Preset exercise price stated in an option contract",
+    "meaning": "Fixed price at which an option holder may buy or sell the underlying",
+    "reference": "PFRS 9 BA.1",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "gl-afar-138",
+    "subjectCode": "AFAR",
+    "answer": "EFFECTIVE",
+    "clue": "Portion of hedge gain or loss deferred in OCI for a cash flow hedge",
+    "meaning": "Extent to which hedging instrument changes offset hedged item risk",
+    "reference": "PFRS 9.6.5.11",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)"
+  },
+  {
+    "id": "gl-afar-139",
+    "subjectCode": "AFAR",
+    "answer": "TRANSLATE",
+    "clue": "Convert foreign operation statements into the presentation currency",
+    "meaning": "To express functional currency results in another presentation currency",
+    "reference": "PAS 21.38",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "gl-afar-140",
+    "subjectCode": "AFAR",
+    "answer": "AVERAGE",
+    "clue": "Practical rate used to convert income and expenses when rates are stable",
+    "meaning": "Period mean exchange rate allowed for income and expense translation",
+    "reference": "PAS 21.40",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "gl-afar-141",
+    "subjectCode": "AFAR",
+    "answer": "SETTLEMENT",
+    "clue": "Payment date when a foreign currency receivable or payable is cleared",
+    "meaning": "Date when a monetary foreign currency item is paid or collected",
+    "reference": "PAS 21.29",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "gl-afar-142",
+    "subjectCode": "AFAR",
+    "answer": "EXCHANGE",
+    "clue": "___ difference: gain or loss from translating at different rates",
+    "meaning": "Difference arising from converting currency units at varying rates",
+    "reference": "PAS 21.8",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "gl-afar-143",
+    "subjectCode": "AFAR",
+    "answer": "INFLATION",
+    "clue": "Hyper-___: condition requiring PAS 29 restatement of financial reports",
+    "meaning": "Rapid general price rise triggering purchasing-power restatement under PAS 29",
+    "reference": "PAS 29.3",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "gl-afar-144",
+    "subjectCode": "AFAR",
+    "answer": "INDEX",
+    "clue": "General price ___ used to restate non-monetary items under PAS 29",
+    "meaning": "Price-level measure reflecting changes in general purchasing power",
+    "reference": "PAS 29.37",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)"
+  },
+  {
+    "id": "gl-afar-145",
+    "subjectCode": "AFAR",
+    "answer": "SUPPORTING",
+    "clue": "___ services: management, general, and fundraising costs of an NPO",
+    "meaning": "Non-program NPO expenses such as administration and fundraising",
+    "reference": "ASC 958-720",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "gl-afar-146",
+    "subjectCode": "AFAR",
+    "answer": "DONATED",
+    "clue": "___ services: specialized volunteer work recorded at fair value if needed",
+    "meaning": "Contributed goods or specialized services recognized at fair value",
+    "reference": "ASC 958-605",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "gl-afar-147",
+    "subjectCode": "AFAR",
+    "answer": "RELEASE",
+    "clue": "Reclassification of net assets once a donor restriction is satisfied",
+    "meaning": "Transfer from restricted to unrestricted net assets when terms are met",
+    "reference": "ASC 958-205",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "gl-afar-148",
+    "subjectCode": "AFAR",
+    "answer": "BEQUEST",
+    "clue": "Contribution left to a not-for-profit entity through a will",
+    "meaning": "Testamentary gift of cash or property received by an NPO",
+    "reference": "ASC 958-605",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "gl-afar-149",
+    "subjectCode": "AFAR",
+    "answer": "BOARD",
+    "clue": "___-designated endowment: internal restriction revocable by trustees",
+    "meaning": "Governing body that may earmark unrestricted funds for future use",
+    "reference": "ASC 958-205",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "gl-afar-150",
+    "subjectCode": "AFAR",
+    "answer": "GRANT",
+    "clue": "Nonreciprocal transfer of funds to support a specific NPO project",
+    "meaning": "Financial award given to an NPO for charitable or research purposes",
+    "reference": "ASC 958-605",
+    "topic": "Not-for-Profit Organizations"
+  },
+  {
+    "id": "gl-afar-151",
+    "subjectCode": "AFAR",
+    "answer": "ORS",
+    "clue": "Registry form certifying availability of allotment before incurring debt (abbr.)",
+    "meaning": "Obligation Request and Status: document charging an allotment for a claim",
+    "reference": "GAM for NGAs Vol. II",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "gl-afar-152",
+    "subjectCode": "AFAR",
+    "answer": "NTA",
+    "clue": "DBM authority allowing an agency to transfer cash to sub-offices (abbr.)",
+    "meaning": "Notice of Transfer of Allocation: DBM cash authority passed to regional units",
+    "reference": "GAM for NGAs Vol. I",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "gl-afar-153",
+    "subjectCode": "AFAR",
+    "answer": "MDS",
+    "clue": "Government bank checking account system for agency disbursements (abbr.)",
+    "meaning": "Modified Disbursement System: treasury-funded checking account for agencies",
+    "reference": "GAM for NGAs Vol. I",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "gl-afar-154",
+    "subjectCode": "AFAR",
+    "answer": "BTR",
+    "clue": "National treasury bureau receiving agency tax and fee collections (abbr.)",
+    "meaning": "Bureau of the Treasury: custodian of national government cash deposits",
+    "reference": "GAM for NGAs Vol. I",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "gl-afar-155",
+    "subjectCode": "AFAR",
+    "answer": "COA",
+    "clue": "Constitutional body prescribing the GAM for Philippine agencies (abbr.)",
+    "meaning": "Commission on Audit: body promulgating government accounting rules",
+    "reference": "1987 Constitution Art. IX-D; GAM",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "gl-afar-156",
+    "subjectCode": "AFAR",
+    "answer": "DISBURSE",
+    "clue": "Pay out government funds via MDS checks, ADA, or cash advances",
+    "meaning": "To settle valid government obligations using authorized cash allocations",
+    "reference": "GAM for NGAs Vol. I",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)"
+  },
+  {
+    "id": "gl-afar-157",
+    "subjectCode": "AFAR",
+    "answer": "BYPRODUCT",
+    "clue": "Secondary output of a joint process with minor sales value",
+    "meaning": "Incidental joint-process output with relatively low realizable value",
+    "reference": "Joint cost allocation",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "gl-afar-158",
+    "subjectCode": "AFAR",
+    "answer": "DRIVER",
+    "clue": "Activity-based costing factor causing an activity's cost to change",
+    "meaning": "Allocation base in ABC linking an activity's cost to products",
+    "reference": "Activity-based costing",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "gl-afar-159",
+    "subjectCode": "AFAR",
+    "answer": "REWORK",
+    "clue": "Repairing defective units so they can be sold as good output",
+    "meaning": "Additional processing of defective units to meet quality standards",
+    "reference": "Cost accounting",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "gl-afar-160",
+    "subjectCode": "AFAR",
+    "answer": "FIFO",
+    "clue": "Process costing flow separating beginning WIP work from current work (abbr.)",
+    "meaning": "First-In, First-Out: process costing isolating prior-period WIP costs",
+    "reference": "Process costing",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "gl-afar-161",
+    "subjectCode": "AFAR",
+    "answer": "NRV",
+    "clue": "Joint cost basis: final sales price minus separable costs (abbr.)",
+    "meaning": "Net Realizable Value: sales value at split-off or final price less further costs",
+    "reference": "Joint cost allocation",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "gl-afar-162",
+    "subjectCode": "AFAR",
+    "answer": "SCRAP",
+    "clue": "Residual material left over from manufacturing with minimal recovery value",
+    "meaning": "Leftover raw material trimmings sold for minor recovery or reused",
+    "reference": "Cost accounting",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)"
+  },
+  {
+    "id": "gl-afar-163",
+    "subjectCode": "AFAR",
+    "answer": "FULFILMENT",
+    "clue": "PFRS 17 cash flows plus time value and risk adjustment for non-financial risk",
+    "meaning": "Present value of expected cash flows plus risk adjustment under PFRS 17",
+    "reference": "PFRS 17.32",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "gl-afar-164",
+    "subjectCode": "AFAR",
+    "answer": "COVERAGE",
+    "clue": "___ units: measure used to amortize the CSM over the insurance period",
+    "meaning": "Quantity of insurance service provided in each period to release CSM",
+    "reference": "PFRS 17 B119",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "gl-afar-165",
+    "subjectCode": "AFAR",
+    "answer": "INTANGIBLE",
+    "clue": "IFRIC 12 asset recognized when operator gets a right to charge public users",
+    "meaning": "Concession asset booked when operator earns tolls or user fees",
+    "reference": "IFRIC 12.17",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "gl-afar-166",
+    "subjectCode": "AFAR",
+    "answer": "FINANCIAL",
+    "clue": "IFRIC 12 ___ asset: recognized when grantor guarantees fixed cash payments",
+    "meaning": "Asset booked when operator has an unconditional right to receive cash",
+    "reference": "IFRIC 12.16",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "gl-afar-167",
+    "subjectCode": "AFAR",
+    "answer": "INCURRED",
+    "clue": "Liability for ___ claims: obligation for insured events already happened",
+    "meaning": "PFRS 17 liability for valid claim events that have already occurred",
+    "reference": "PFRS 17.40",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
+  },
+  {
+    "id": "gl-afar-168",
+    "subjectCode": "AFAR",
+    "answer": "PORTFOLIO",
+    "clue": "Insurance contracts subject to similar risks and managed together",
+    "meaning": "Group of insurance contracts sharing similar risks and joint management",
+    "reference": "PFRS 17.14",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)"
   }
 ]

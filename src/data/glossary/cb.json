@@ -313,5 +313,230 @@
     "meaning": "Record of salaries earned and the amounts withheld from each employee",
     "reference": "Payroll accounting",
     "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "gl-cb-036",
+    "subjectCode": "CB",
+    "answer": "DEBIT",
+    "clue": "Left side of an account; increases assets and expenses",
+    "meaning": "Entry on the left column of a T-account, increasing assets or reducing liabilities",
+    "reference": "Double-entry accounting rules",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "gl-cb-037",
+    "subjectCode": "CB",
+    "answer": "CREDIT",
+    "clue": "Right side of an account; increases revenue and equity",
+    "meaning": "Entry on the right column of a T-account, increasing liabilities or revenue",
+    "reference": "Double-entry accounting rules",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "gl-cb-038",
+    "subjectCode": "CB",
+    "answer": "PERPETUAL",
+    "clue": "Inventory system updating stock and COGS on every sale",
+    "meaning": "Inventory tracking method that updates merchandise records continuously per sale",
+    "reference": "Merchandising inventory systems",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "gl-cb-039",
+    "subjectCode": "CB",
+    "answer": "PERIODIC",
+    "clue": "Inventory system needing a physical count to compute COGS",
+    "meaning": "Inventory method using Purchases and a year-end count to find cost of sales",
+    "reference": "Merchandising inventory systems",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "gl-cb-040",
+    "subjectCode": "CB",
+    "answer": "FREIGHT",
+    "clue": "Shipping charge on goods bought or sold (___-in / ___-out)",
+    "meaning": "Delivery cost on merchandise; added to inventory if inward, or an expense if outward",
+    "reference": "Merchandising transactions; PAS 2",
+    "topic": "Double-Entry Recording, Journalizing & Posting (Service & Merchandising)"
+  },
+  {
+    "id": "gl-cb-041",
+    "subjectCode": "CB",
+    "answer": "ADJUSTING",
+    "clue": "Period-end entries updating accruals, prepaids and depreciation",
+    "meaning": "Entries made before statements to align revenues and expenses to the proper period",
+    "reference": "Accounting cycle: accrual basis",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "gl-cb-042",
+    "subjectCode": "CB",
+    "answer": "NOMINAL",
+    "clue": "Temporary accounts zeroed out at year-end, like Revenue",
+    "meaning": "Revenue, expense and withdrawal accounts closed to equity after each period",
+    "reference": "Accounting cycle: closing",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "gl-cb-043",
+    "subjectCode": "CB",
+    "answer": "REAL",
+    "clue": "Permanent balance sheet accounts carried forward next year",
+    "meaning": "Asset, liability and equity accounts whose ending balances roll into the next year",
+    "reference": "Accounting cycle: post-closing",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "gl-cb-044",
+    "subjectCode": "CB",
+    "answer": "SALVAGE",
+    "clue": "Estimated scrap value of equipment at end of useful life",
+    "meaning": "Expected residual amount recovered when a depreciable asset is retired",
+    "reference": "PFRS for Small Entities Sec. 12",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "gl-cb-045",
+    "subjectCode": "CB",
+    "answer": "CONTRA",
+    "clue": "Offsetting account like Accumulated Depreciation",
+    "meaning": "Account paired with a related item to reduce its carrying amount on reports",
+    "reference": "Adjusting entries; chart of accounts",
+    "topic": "Adjusting Entries, Worksheet & Closing the Accounting Cycle"
+  },
+  {
+    "id": "gl-cb-046",
+    "subjectCode": "CB",
+    "answer": "CURRENT",
+    "clue": "Assets or debts settled within 12 months or operating cycle",
+    "meaning": "Classification for items expected to be realized or paid within one year",
+    "reference": "PFRS for Small Entities Sec. 4",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "gl-cb-047",
+    "subjectCode": "CB",
+    "answer": "SOLVENCY",
+    "clue": "Long-term ability of a firm to pay all its debts",
+    "meaning": "Capacity of a business to meet long-term obligations and stay viable",
+    "reference": "Financial statement analysis",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "gl-cb-048",
+    "subjectCode": "CB",
+    "answer": "GROSS",
+    "clue": "___ profit equals net sales minus cost of goods sold",
+    "meaning": "Margin before operating expenses, found by deducting cost of sales from net sales",
+    "reference": "PFRS for Small Entities Sec. 5",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "gl-cb-049",
+    "subjectCode": "CB",
+    "answer": "EQUITY",
+    "clue": "Residual interest in assets after deducting all liabilities",
+    "meaning": "Net assets belonging to the owner or shareholders after all debts are settled",
+    "reference": "PFRS for Small Entities Sec. 6",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "gl-cb-050",
+    "subjectCode": "CB",
+    "answer": "NOTES",
+    "clue": "Narrative disclosures accompanying the financial statements",
+    "meaning": "Explanatory schedules and accounting policies forming part of a complete report set",
+    "reference": "PFRS for Small Entities Sec. 8",
+    "topic": "Financial Statements for Service & Merchandising Businesses (PFRS for Small Entities)"
+  },
+  {
+    "id": "gl-cb-051",
+    "subjectCode": "CB",
+    "answer": "SHORTAGE",
+    "clue": "Cash count is less than the ledger or fund balance",
+    "meaning": "Deficit when actual cash on hand falls below the recorded book amount",
+    "reference": "Internal control over cash",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "gl-cb-052",
+    "subjectCode": "CB",
+    "answer": "FLOAT",
+    "clue": "Time gap between writing a check and bank clearing",
+    "meaning": "Delay in check clearing that causes temporary differences between book and bank",
+    "reference": "Bank reconciliation",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "gl-cb-053",
+    "subjectCode": "CB",
+    "answer": "OVERAGE",
+    "clue": "Cash count exceeds the recorded register or fund total",
+    "meaning": "Surplus when physical cash counted is higher than the amount shown in the books",
+    "reference": "Internal control over cash",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "gl-cb-054",
+    "subjectCode": "CB",
+    "answer": "SINGLE",
+    "clue": "___-entry bookkeeping tracking only cash and personal accounts",
+    "meaning": "Incomplete recordkeeping system lacking full debit-and-credit dual entries",
+    "reference": "Incomplete records accounting",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "gl-cb-055",
+    "subjectCode": "CB",
+    "answer": "CANCELLED",
+    "clue": "Paid checks stamped by the bank and returned to issuer",
+    "meaning": "Checks already honored and cleared by the drawee bank, no longer outstanding",
+    "reference": "Bank reconciliation",
+    "topic": "Cash Controls, Bank Reconciliation, Error Correction & Incomplete Records"
+  },
+  {
+    "id": "gl-cb-056",
+    "subjectCode": "CB",
+    "answer": "CAS",
+    "clue": "Computerized Accounting System registered with the BIR",
+    "meaning": "Software-based bookkeeping system requiring BIR registration in lieu of manual books",
+    "reference": "NIRC Sec. 232; RMC 5-2021",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "gl-cb-057",
+    "subjectCode": "CB",
+    "answer": "ORUS",
+    "clue": "BIR online portal for registering books of accounts",
+    "meaning": "Online Registration and Update System used by taxpayers for BIR book registration",
+    "reference": "RMC 3-2023; RMC 4-2026",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "gl-cb-058",
+    "subjectCode": "CB",
+    "answer": "TIN",
+    "clue": "Nine-to-twelve-digit BIR ID shown on every invoice",
+    "meaning": "Unique tax identification number issued by the BIR to every registered taxpayer",
+    "reference": "NIRC Sec. 236; RR 7-2024",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "gl-cb-059",
+    "subjectCode": "CB",
+    "answer": "WITHHELD",
+    "clue": "Tax deducted by an employer from gross employee wages",
+    "meaning": "Portion of compensation or payment held back and remitted directly to the BIR",
+    "reference": "NIRC Sec. 79; BIR Form 1601-C",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
+  },
+  {
+    "id": "gl-cb-060",
+    "subjectCode": "CB",
+    "answer": "GENERAL",
+    "clue": "All-purpose journal for entries that do not fit special books",
+    "meaning": "Catch-all book of original entry for adjustments, closing, and non-routine items",
+    "reference": "NIRC Sec. 232; Special journals",
+    "topic": "Special Journals, Voucher System & Small-Business Compliance (BIR Books, EOPT Invoicing, Payroll)"
   }
 ]
