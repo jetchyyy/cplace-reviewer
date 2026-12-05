@@ -41,17 +41,19 @@ const ALL_TRACKS: Record<TrackId, Track> = {
     id: 'ctb',
     name: 'Certified Tax Bookkeeper',
     short: 'CTB',
-    issuer: 'National Institute of Taxation',
+    issuer: 'National Institute of Taxation (NIT)',
     subjects: ['CTB'],
+    // Part 1: 50 MCQs in 2 hours (NIT); 70% combined per one training provider
     mock: { items: 50, minutes: 120, passing: 70 },
   },
   cb: {
     id: 'cb',
     name: 'Certified Bookkeeper',
     short: 'CB',
-    issuer: 'Institute of Certified Bookkeepers',
+    issuer: 'NIAT Level 1 · ICB (UK)-accredited',
     subjects: ['CB'],
-    mock: { items: 50, minutes: 120, passing: 70 },
+    // One ~3-hour paper; item count and passing mark are not published
+    mock: { items: 50, minutes: 90, passing: 70 },
   },
   cat: {
     id: 'cat',
