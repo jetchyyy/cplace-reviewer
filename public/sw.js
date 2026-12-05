@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ceepa-v7';
+const CACHE_NAME = 'ceepa-v8';
 // Only files that exist in the production build. Hashed JS/CSS in /assets is
 // cached on first use by the fetch handler below.
 const ASSETS = [

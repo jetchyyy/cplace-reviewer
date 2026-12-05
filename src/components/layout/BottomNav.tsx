@@ -16,7 +16,7 @@ const tab = 'flex-1 flex flex-col items-center justify-center gap-1 min-h-14 tex
 export const BottomNav: React.FC<{ onMore: () => void; moreOpen: boolean }> = ({ onMore, moreOpen }) => (
   <nav
     aria-label="Main"
-    className="md:hidden shrink-0 flex bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-100 dark:border-slate-800 pb-[env(safe-area-inset-bottom)] px-[env(safe-area-inset-left)]"
+    className="md:hidden sticky bottom-0 z-40 shrink-0 flex bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-100 dark:border-slate-800 pb-[env(safe-area-inset-bottom)] pl-[env(safe-area-inset-left)] pr-[env(safe-area-inset-right)]"
   >
     {TABS.map(({ to, label, icon: Icon, end }) => (
       <NavLink

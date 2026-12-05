@@ -132,7 +132,7 @@ const AppShell: React.FC = () => {
   };
 
   return (
-      <div className="fixed inset-0 flex overflow-hidden bg-slate-50 dark:bg-slate-950 font-sans text-slate-800 dark:text-slate-100 transition-colors duration-200">
+      <div className="min-h-dvh md:h-dvh flex w-full md:overflow-hidden bg-slate-50 dark:bg-slate-950 font-sans text-slate-800 dark:text-slate-100 transition-colors duration-200">
         
         {/* DESKTOP SIDEBAR */}
         <div className="hidden md:block h-full shrink-0">
@@ -154,11 +154,11 @@ const AppShell: React.FC = () => {
         )}
 
         {/* MAIN BODY WRAPPER */}
-        <div className="flex-1 flex flex-col h-full overflow-hidden">
+        <div className="flex-1 flex flex-col min-w-0 md:h-full md:overflow-hidden">
           <Navbar streak={streak} />
           <AnnouncementBanner />
           
-          <main className="flex-1 overflow-y-auto overscroll-contain flex flex-col md:pb-[env(safe-area-inset-bottom)]">
+          <main className="flex-1 flex flex-col md:overflow-y-auto md:overscroll-contain md:pb-[env(safe-area-inset-bottom)]">
             {/* Inside the shell, keep the sidebar and top bar while a page loads. */}
             <Suspense fallback={<PageSpinner />}>
             <Routes>
