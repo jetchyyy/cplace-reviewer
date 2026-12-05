@@ -27,6 +27,8 @@ const MAX_MESSAGE = 64_000;
 
 export class GameRoom extends DurableObject<RoomsEnv> {
   private room: RoomState | null | undefined;
+  /** Last listing sent to the directory, so unchanged rooms don't call it on every answer. */
+  private listing: string | undefined;
 
   constructor(ctx: DurableObjectState, env: RoomsEnv) {
     super(ctx, env);
@@ -170,19 +172,16 @@ export class GameRoom extends DurableObject<RoomsEnv> {
   }
 
   private async publish(room: RoomState) {
-    const dir = this.env.ROOM_DIRECTORY.get(this.env.ROOM_DIRECTORY.idFromName('global'));
     const listed = room.visibility === 'public' && room.phase === 'lobby' && room.players.length > 0 && room.players.length < MAX_PLAYERS[room.kind];
-    if (!listed) return dir.remove(room.code);
     const host = room.players.find((p) => p.id === room.hostId) ?? room.players[0];
-    await dir.upsert({
-      code: room.code,
-      kind: room.kind,
-      hostName: host.name,
-      label: room.settings.label,
-      players: room.players.length,
-      maxPlayers: MAX_PLAYERS[room.kind],
-      createdAt: room.createdAt,
-    });
+    const summary: PublicRoomSummary | null = listed
+      ? { code: room.code, kind: room.kind, hostName: host.name, label: room.settings.label, players: room.players.length, maxPlayers: MAX_PLAYERS[room.kind], createdAt: room.createdAt }
+      : null;
+    const key = JSON.stringify(summary);
+    if (key === this.listing || (this.listing === undefined && room.visibility === 'private')) return;
+    this.listing = key;
+    const dir = this.env.ROOM_DIRECTORY.get(this.env.ROOM_DIRECTORY.idFromName('global'));
+    await (summary ? dir.upsert(summary) : dir.remove(room.code));
   }
 
   private async wipe() {
