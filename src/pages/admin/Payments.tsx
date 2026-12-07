@@ -158,7 +158,7 @@ const PaymentCard: React.FC<{
         <div className="mt-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 p-3 space-y-2">
           <div className="flex items-center justify-between gap-2">
             <span className="text-xs font-semibold text-slate-600 dark:text-slate-300">
-              Student ID / enrollment proof
+              Student ID / enrollment proof <span className="font-normal">(deleted once you approve or reject)</span>
             </span>
             <button
               type="button"
