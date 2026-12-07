@@ -41,7 +41,7 @@ export const Resources: React.FC = () => {
     { id: 'formulas', label: 'Accounting Formulas', icon: Activity },
     { id: 'mas', label: 'MAS Formulas', icon: Calculator },
     { id: 'rfbt', label: 'RFBT Laws & Terms', icon: Gavel },
-    { id: 'tax', label: 'Tax Rates & Remedies', icon: Scale },
+    { id: 'tax', label: 'Tax Rates, Remedies & Forms', icon: Scale },
     { id: 'audit', label: 'Audit Flow & Checklists', icon: FileText },
     { id: 'mnemonics', label: 'Study Mnemonics', icon: Key },
   ];

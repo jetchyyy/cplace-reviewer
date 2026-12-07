@@ -76,6 +76,7 @@ const Forms: React.FC = () => (
     groups={BIR_FORMS.map((g) => ({ id: g.id, title: g.title, items: g.forms }))}
     text={(f) => [f.form, f.name, f.who, f.deadline, f.platform, f.where, f.note]}
     itemKey={(f) => f.form + f.name}
+    code={(f) => f.form}
     placeholder="Search a form or tax"
     note={BIR_FORMS_AS_OF}
     render={(f) => (

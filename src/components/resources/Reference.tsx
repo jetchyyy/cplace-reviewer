@@ -9,18 +9,23 @@ interface ReferenceProps<T> {
   text: (item: T) => (string | undefined)[];
   itemKey: (item: T) => string;
   render: (item: T) => React.ReactNode;
+  /** A short code like a form number: typing one shows only the items whose code starts with it. */
+  code?: (item: T) => string;
   placeholder: string;
   note?: string;
 }
 
 /** A searchable list of cards, one per topic. */
-export function Reference<T>({ groups, text, itemKey, render, placeholder, note }: ReferenceProps<T>) {
+export function Reference<T>({ groups, text, itemKey, render, code, placeholder, note }: ReferenceProps<T>) {
   const [query, setQuery] = useState('');
   const [topic, setTopic] = useState('all');
   const all = groups.filter((g) => g.items.length);
+  const q = query.trim().toLowerCase();
+  const hasCode = (i: T) => Boolean(code?.(i).toLowerCase().startsWith(q));
+  const byCode = q.length >= 3 && all.some((g) => (topic === 'all' || g.id === topic) && g.items.some(hasCode));
   const shown = all
     .filter((g) => topic === 'all' || g.id === topic)
-    .map((g) => ({ ...g, items: g.items.filter((i) => matchesQuery(query, g.title, ...text(i))) }))
+    .map((g) => ({ ...g, items: g.items.filter((i) => (byCode ? hasCode(i) : matchesQuery(query, g.title, ...text(i)))) }))
     .filter((g) => g.items.length);
 
   return (
