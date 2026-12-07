@@ -651,8 +651,8 @@ export const TAX_RATES: RateGroup[] = [
             name: 'VAT on digital services (including NRDSPs)',
             rate: '12%',
             base: 'Digital services consumed in the Philippines, including those supplied by Non-Resident Digital Service Providers (effective June 2, 2025).',
-            note: 'For B2C (non-VAT buyer), the NRDSP registers and remits VAT with no input VAT credit; for B2B (VAT-registered buyer), the Philippine buyer withholds and remits via reverse charge.',
-            law: 'NIRC Secs. 105, 108-A and 114(C), as amended by RA 12023; RR 3-2025 and RR 14-2025',
+            note: 'For B2C (non-business consumers), the NRDSP registers and remits VAT with no input VAT credit; for B2B, Philippine business buyers (VAT-registered or non-VAT) withhold and remit via reverse charge on Form 1600-VT.',
+            law: 'NIRC Secs. 105, 108-A and 114(C), as amended by RA 12023; RR 3-2025, RR 14-2025 and RMC 47-2025',
           },
           {
             name: 'Withholding VAT by government',
