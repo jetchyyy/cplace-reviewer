@@ -18,7 +18,7 @@ export const RFBT_LATIN: LatinGroup[] = [
       {
         term: 'negotiorum gestio',
         meaning: 'Management of affairs',
-        use: 'A quasi-contract where a person voluntarily manages another person\'s abandoned property or business without authority and may claim reimbursement (Civil Code Art. 2144).',
+        use: 'A quasi-contract where a person voluntarily manages another person\'s abandoned or neglected property or business without authority and may claim reimbursement (Civil Code Arts. 2144, 2150).',
       },
       {
         term: 'mora solvendi',
@@ -42,7 +42,7 @@ export const RFBT_LATIN: LatinGroup[] = [
       },
       {
         term: 'culpa aquiliana',
-        meaning: 'Fault outside contract',
+        meaning: 'Aquilian fault',
         use: 'Negligence independent of any pre-existing contract, also called a quasi-delict, where the injured party must prove fault and causation (Civil Code Art. 2176).',
       },
       {
@@ -119,7 +119,7 @@ export const RFBT_LATIN: LatinGroup[] = [
       {
         term: 'rebus sic stantibus',
         meaning: 'Things thus standing',
-        use: 'The doctrine behind Civil Code Art. 1267 allowing release when an unforeseen change in circumstances makes performance manifestly beyond the parties\' contemplation.',
+        use: 'The doctrine behind Civil Code Art. 1267 allowing release in whole or in part when a service becomes so difficult as to be manifestly beyond the parties\' contemplation.',
       },
       {
         term: 'ex contractu',
@@ -317,7 +317,7 @@ export const RFBT_LATIN: LatinGroup[] = [
       {
         term: 'quo warranto',
         meaning: 'By what authority',
-        use: 'A direct proceeding brought by the Solicitor General to challenge a de facto corporation\'s right to exist or a person\'s claim to corporate office (RA 11232 Sec. 19).',
+        use: 'A direct proceeding brought by the Solicitor General to challenge a de facto corporation\'s right to exist and exercise corporate powers (RA 11232 Sec. 19).',
       },
       {
         term: 'quorum',
@@ -333,7 +333,7 @@ export const RFBT_LATIN: LatinGroup[] = [
       {
         term: 'uberrimae fidei',
         meaning: 'Of utmost good faith',
-        use: 'The heightened duty of full disclosure in insurance contracts, making concealment of a material fact a ground for rescission (RA 10607 Sec. 26).',
+        use: 'The heightened duty of full disclosure in insurance contracts, making concealment of a material fact a ground for rescission (RA 10607 Secs. 26, 27).',
       },
       {
         term: 'per se',
@@ -434,7 +434,7 @@ export const RFBT_LATIN: LatinGroup[] = [
       {
         term: 'in dubio pro labore',
         meaning: 'When in doubt, in favor of labor',
-        use: 'The Labor Code Art. 4 rule resolving all doubts in interpreting labor laws and employment contracts in favor of the employee.',
+        use: 'The rule resolving all doubts in interpreting labor laws and employment contracts in favor of labor (Labor Code Art. 4; Civil Code Art. 1702).',
       },
     ],
   },
@@ -454,18 +454,18 @@ export const RFBT_LATIN: LatinGroup[] = [
       },
       {
         term: 'cuerpo cierto',
-        meaning: 'Specific body or lump-sum parcel (Spanish)',
+        meaning: 'Certain body (Spanish)',
         use: 'A real estate sale for a lump sum rather than by area rate, where no price adjustment applies for shortage or excess if the stated boundaries are delivered (Civil Code Art. 1542).',
       },
       {
         term: 'dolo',
         meaning: 'Fraud or deceit (Spanish; Latin dolus)',
-        use: 'Intentional evasion of a normal obligation or deceit inducing consent, liability for which cannot be waived in advance (Civil Code Arts. 1171, 1338).',
+        use: 'Intentional evasion of a normal obligation or deceit inducing consent; any waiver of an action for future fraud is void (Civil Code Arts. 1171, 1338).',
       },
       {
         term: 'dolo causante',
         meaning: 'Causal fraud (Spanish)',
-        use: 'Serious deceit without which the other party would not have consented to the contract, making the contract voidable (Civil Code Art. 1338).',
+        use: 'Serious deceit without which the other party would not have consented to the contract, making the contract voidable (Civil Code Arts. 1338, 1344).',
       },
       {
         term: 'dolo incidente',
@@ -474,13 +474,13 @@ export const RFBT_LATIN: LatinGroup[] = [
       },
       {
         term: 'expromision',
-        meaning: 'Debtor substitution initiated by a third party (Spanish)',
+        meaning: 'Third-party assumption of a debt (Spanish)',
         use: 'Novation where a third person assumes the debt with the creditor\'s consent even without the original debtor\'s knowledge or agreement (Civil Code Art. 1293).',
       },
       {
         term: 'delegacion',
-        meaning: 'Debtor substitution proposed by the debtor (Spanish)',
-        use: 'Novation where the original debtor proposes a new debtor to the creditor and all three parties agree (Civil Code Art. 1295).',
+        meaning: 'Delegation of a debt (Spanish)',
+        use: 'Novation where the original debtor proposes a new debtor to the creditor and all three parties agree (Civil Code Arts. 1293, 1295).',
       },
       {
         term: 'force majeure',
