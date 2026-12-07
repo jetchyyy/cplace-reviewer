@@ -296,7 +296,7 @@ export const AUDIT_FLOWS: Flow[] = [
                         kind: 'end',
                         title: 'Disclaimer of opinion (or withdraw)',
                         detail:
-                          'State that you do not express an opinion because you could not obtain sufficient appropriate evidence. If management imposed the scope limit, withdraw where practicable before disclaiming (PSA 705 (Revised)).',
+                          'State that you do not express an opinion because you could not obtain sufficient appropriate evidence. If management imposed the scope limit, withdraw if practicable and legally allowed. Disclaim only if you cannot withdraw (PSA 705 (Revised)).',
                       },
                     ],
                   },
@@ -362,7 +362,7 @@ export const AUDIT_FLOWS: Flow[] = [
                     nodes: [
                       {
                         kind: 'end',
-                        title: 'Unmodified opinion + MURGC section',
+                        title: 'Unmodified opinion + going concern section',
                         detail:
                           'Keep the opinion unmodified and add a separate "Material Uncertainty Related to Going Concern" section pointing to the note and stating that the opinion is not modified.',
                       },
@@ -462,7 +462,7 @@ export const AUDIT_FLOWS: Flow[] = [
                 kind: 'step',
                 title: 'Discuss the newly known fact with management',
                 detail:
-                  'You have no duty to search after the report date, but if a fact becomes known that could have changed your report, discuss it with management and TCWG to see if amendment is needed.',
+                  'You have no duty to search after the report date, but if a fact becomes known that could have changed your report, discuss it with management and those charged with governance to see if amendment is needed.',
                 basis: 'PSA 560',
               },
               {
@@ -487,7 +487,7 @@ export const AUDIT_FLOWS: Flow[] = [
                         kind: 'end',
                         title: 'Modify report or tell management not to issue',
                         detail:
-                          'If the report is not yet provided, modify the opinion. If already provided, notify management and TCWG not to issue; if issued anyway, take action to prevent reliance (PSA 560).',
+                          'If the report is not yet provided, modify the opinion. If already provided, notify management and those charged with governance not to issue; if issued anyway, take action to prevent reliance (PSA 560).',
                       },
                     ],
                   },
@@ -502,7 +502,7 @@ export const AUDIT_FLOWS: Flow[] = [
                 kind: 'step',
                 title: 'Discuss the fact and management response',
                 detail:
-                  'You have no duty to search after issue, but if a pre-existing fact becomes known that could have changed your report, discuss with management and TCWG whether amendment is needed.',
+                  'You have no duty to search after issue, but if a pre-existing fact becomes known that could have changed your report, discuss with management and those charged with governance whether amendment is needed.',
                 basis: 'PSA 560',
               },
               {
@@ -514,7 +514,7 @@ export const AUDIT_FLOWS: Flow[] = [
                     nodes: [
                       {
                         kind: 'end',
-                        title: 'Issue new report with EOM or Other Matter',
+                        title: 'Issue a new report explaining the change',
                         detail:
                           'Audit the amendment, review steps to inform prior recipients, and issue a new report with an Emphasis of Matter or Other Matter paragraph explaining the revision (PSA 560).',
                       },
@@ -527,7 +527,7 @@ export const AUDIT_FLOWS: Flow[] = [
                         kind: 'end',
                         title: 'Take action to prevent reliance on report',
                         detail:
-                          'Notify management and TCWG that you will seek to prevent future reliance on the auditor report, and take appropriate legal or regulatory steps if they still fail to act (PSA 560).',
+                          'Notify management and those charged with governance that you will seek to prevent future reliance on the auditor report, and take appropriate legal or regulatory steps if they still fail to act (PSA 560).',
                       },
                     ],
                   },
@@ -870,7 +870,7 @@ export const AUDIT_CHECKLISTS: ChecklistGroup[] = [
       },
       {
         procedure:
-          'Test debt covenant compliance at the reporting date to verify that loans with breached covenants are classified as current liabilities.',
+          'Test debt covenant compliance at the reporting date to verify that loans with breached covenants are current liabilities, unless the lender agreed to a grace period of at least 12 months by that date.',
         assertion: 'Classification',
       },
       {

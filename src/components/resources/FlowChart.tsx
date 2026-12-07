@@ -18,7 +18,7 @@ const Nodes: React.FC<{ nodes: FlowNode[] }> = ({ nodes }) => (
             </p>
             <Connector />
             {/* Side by side on wide screens, stacked on phones so text never gets squeezed. */}
-            <div className={cn('grid gap-4', n.branches.length === 2 && 'lg:grid-cols-2', n.branches.length > 2 && 'lg:grid-cols-3')}>
+            <div className={cn('grid gap-4', n.branches.length % 2 === 0 && 'lg:grid-cols-2', n.branches.length === 3 && 'lg:grid-cols-3')}>
               {n.branches.map((b) => (
                 <div key={b.label} className="min-w-0 rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-3">
                   <p className="text-center text-sm font-bold text-blue-600 dark:text-blue-400 mb-3">{b.label}</p>
