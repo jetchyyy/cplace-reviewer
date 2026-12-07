@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { Activity, Calculator, FileText, Key, ListTree, Scale } from 'lucide-react';
 import { AuditReference } from '../components/resources/AuditReference';
@@ -19,6 +19,14 @@ export const Resources: React.FC = () => {
     p.set('tab', tab);
     setParams(p, { replace: true });
   };
+
+  // On phones the tab bar scrolls sideways; keep the open tab in view.
+  const tabBar = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const bar = tabBar.current;
+    const tab = bar?.querySelector<HTMLElement>('[aria-pressed="true"]');
+    if (bar && tab) bar.scrollLeft = tab.offsetLeft - bar.offsetLeft - 16;
+  }, [activeTab]);
 
   const tabs = [
     { id: 'topics', label: 'By Topic', icon: ListTree },
@@ -42,12 +50,14 @@ export const Resources: React.FC = () => {
       </div>
 
       {/* Tabs list */}
-      <div className="flex gap-1.5 overflow-x-auto pb-3 mb-6 scrollbar-hide border-b border-slate-50 dark:border-slate-800/80">
+      <div ref={tabBar} className="flex gap-1.5 overflow-x-auto pb-3 mb-6 scrollbar-hide border-b border-slate-50 dark:border-slate-800/80">
         {tabs.map((tab) => {
           const Icon = tab.icon;
           return (
             <button
               key={tab.id}
+              type="button"
+              aria-pressed={activeTab === tab.id}
               onClick={() => setActiveTab(tab.id as Tab)}
               className={`flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold transition-all shrink-0 ${
                 activeTab === tab.id

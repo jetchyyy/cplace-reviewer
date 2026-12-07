@@ -5,7 +5,7 @@ import { cn } from '../../lib/utils';
 
 const Connector = () => <div aria-hidden className="mx-auto h-5 w-0.5 bg-slate-300 dark:bg-slate-700" />;
 
-const Nodes: React.FC<{ nodes: FlowNode[] }> = ({ nodes }) => (
+const Nodes: React.FC<{ nodes: FlowNode[]; nested?: boolean }> = ({ nodes, nested }) => (
   <ol>
     {nodes.map((n, i) => (
       <li key={i}>
@@ -17,12 +17,12 @@ const Nodes: React.FC<{ nodes: FlowNode[] }> = ({ nodes }) => (
               {n.question}
             </p>
             <Connector />
-            {/* Side by side on wide screens, stacked on phones so text never gets squeezed. */}
-            <div className={cn('grid gap-4', n.branches.length % 2 === 0 && 'lg:grid-cols-2', n.branches.length === 3 && 'lg:grid-cols-3')}>
+            {/* Side by side on wide screens; stacked on phones and inside another branch, so text never gets squeezed. */}
+            <div className={cn('grid gap-4', !nested && (n.branches.length === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-2'))}>
               {n.branches.map((b) => (
                 <div key={b.label} className="min-w-0 rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-3">
                   <p className="text-center text-sm font-bold text-blue-600 dark:text-blue-400 mb-3">{b.label}</p>
-                  <Nodes nodes={b.nodes} />
+                  <Nodes nodes={b.nodes} nested />
                 </div>
               ))}
             </div>

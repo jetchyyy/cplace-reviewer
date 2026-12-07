@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import { Card } from '../common/Card';
 import { MAS_FORMULAS } from '../../data/resources/masFormulas';
-import { TopicPicker, matchesQuery } from './TopicPicker';
+import { TopicPicker } from './TopicPicker';
+import { matchesQuery } from './matchesQuery';
 
 /** MAS formulas by topic: the formula, what it means and how it drives a decision. */
 export const MasFormulas: React.FC = () => {

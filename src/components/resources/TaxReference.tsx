@@ -4,7 +4,8 @@ import { TAX_RATES, TAX_RATES_AS_OF } from '../../data/resources/taxRates';
 import { TAX_REMEDY_DATES, TAX_REMEDY_FLOWS } from '../../data/resources/taxRemedies';
 import { FlowChart } from './FlowChart';
 import { SubTabs } from './SubTabs';
-import { TopicPicker, matchesQuery } from './TopicPicker';
+import { TopicPicker } from './TopicPicker';
+import { matchesQuery } from './matchesQuery';
 
 const Rates: React.FC = () => {
   const [query, setQuery] = useState('');

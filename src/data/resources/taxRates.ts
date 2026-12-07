@@ -1268,9 +1268,9 @@ export const TAX_RATES: RateGroup[] = [
         items: [
           {
             name: 'Senior citizen and PWD discount plus VAT exemption',
-            rate: '20% off + 0% VAT',
+            rate: '20% off, VAT-exempt',
             base: '20% discount and VAT exemption on covered goods and services (such as medicines, dining, hotels and domestic transport) for exclusive personal use.',
-            note: 'Sellers claim the 20% discount as an itemized deduction; under RR 7-2026, parties in pharmaceutical burden-sharing agreements deduct only the share they actually bear.',
+            note: 'The sale is VAT-exempt, not zero-rated, so take out the 12% VAT first, then apply the 20%. Sellers claim the discount as a deduction; under RR 7-2026, parties in pharmaceutical burden-sharing agreements deduct only the share they actually bear.',
             law: 'RA 9994 (Expanded Senior Citizens Act); RA 10754 (PWD Act); RR 7-2010, as amended by RR 7-2026',
           },
           {

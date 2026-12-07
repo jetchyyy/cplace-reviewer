@@ -7,7 +7,7 @@
     "variables": [
       "Fixed Costs: Total fixed overhead and expenses",
       "Price: Selling price per unit",
-      "Variable Cost: Product variable cost per unit"
+      "Variable Cost: All variable costs per unit (manufacturing, selling and administrative)"
     ],
     "explanation": "Calculates the exact unit sales volume needed to make zero operating income before tax.",
     "example": "If Fixed Costs = P600,000, Price = P150, and Variable Cost = P90. BEP = P600,000 / (P150 - P90) = P600,000 / P60 = 10,000 units."
