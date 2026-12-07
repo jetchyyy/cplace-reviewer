@@ -39,9 +39,8 @@ interface Env extends RoomsEnv {
   SUPABASE_KEY: string;
   /** Secret (service_role) key: admin dashboard, account deletion and testimonials only. */
   SUPABASE_SECRET_KEY?: string;
-  /** Mailjet API keys and verified sender address: school email codes for the student plan. */
-  MAILJET_API_KEY?: string;
-  MAILJET_SECRET_KEY?: string;
+  /** Resend API key and a sender on a domain verified there: school email codes for the student plan. */
+  RESEND_API_KEY?: string;
   MAIL_FROM?: string;
   /** Cloudflare rate limiting binding (see wrangler.jsonc). */
   AUTH_LIMITER?: RateLimit;
@@ -325,7 +324,7 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
       const b = await body<{ email: string }>(request);
       const email = str(b.email, 200).toLowerCase();
       if (!SCHOOL_EMAIL_RE.test(email)) throw new HttpError(400, 'Use your school email. It ends in .edu.ph or .edu.');
-      if (!env.MAILJET_API_KEY || !env.MAILJET_SECRET_KEY || !env.MAIL_FROM) throw new HttpError(503, 'School email checks are not set up yet.');
+      if (!env.RESEND_API_KEY || !env.MAIL_FROM) throw new HttpError(503, 'School email checks are not set up yet.');
       const code = String(crypto.getRandomValues(new Uint32Array(1))[0] % 1_000_000).padStart(6, '0');
       const { data, error } = await serviceClient(env).rpc('start_student_verification', { p_user: user.id, p_email: email, p_code: code });
       if (error) throw new HttpError(503, 'School email checks are not set up yet.');
@@ -1017,15 +1016,15 @@ async function confirmedSchoolEmail(env: Env, userId: string): Promise<string | 
   return expires.getTime() > Date.now() ? data.school_email : null;
 }
 
-/** Sends a plain-text email through Mailjet. */
+/** Sends a plain-text email through Resend. */
 async function sendMail(env: Env, to: string, subject: string, text: string) {
-  const res = await fetch('https://api.mailjet.com/v3.1/send', {
+  const res = await fetch('https://api.resend.com/emails', {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json', Authorization: `Basic ${btoa(`${env.MAILJET_API_KEY}:${env.MAILJET_SECRET_KEY}`)}` },
-    body: JSON.stringify({ Messages: [{ From: { Email: env.MAIL_FROM, Name: 'CEEPA' }, To: [{ Email: to }], Subject: subject, TextPart: text }] }),
+    headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${env.RESEND_API_KEY}` },
+    body: JSON.stringify({ from: `CEEPA <${env.MAIL_FROM}>`, to: [to], subject, text }),
   });
   if (!res.ok) {
-    console.error('Mailjet send failed', res.status);
+    console.error('Resend send failed', res.status, await res.text());
     throw new HttpError(502, 'We couldn’t send the code. Try again in a minute.');
   }
 }
