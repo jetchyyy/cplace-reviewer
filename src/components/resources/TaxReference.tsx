@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Card } from '../common/Card';
 import { TAX_RATES, TAX_RATES_AS_OF } from '../../data/resources/taxRates';
 import { TAX_REMEDY_DATES, TAX_REMEDY_FLOWS } from '../../data/resources/taxRemedies';
-import { FlowChart } from './FlowChart';
+import { FlowCharts } from './FlowChart';
 import { SubTabs } from './SubTabs';
 import { TopicPicker } from './TopicPicker';
 import { matchesQuery } from './matchesQuery';
@@ -51,29 +51,24 @@ const Rates: React.FC = () => {
   );
 };
 
-const Remedies: React.FC = () => (
-  <div className="space-y-6">
-    <Card className="p-5">
-      <h3 className="font-display font-bold text-lg text-slate-900 dark:text-slate-50">Dates to memorise</h3>
-      <ul className="mt-2 divide-y divide-slate-100 dark:divide-slate-800">
-        {TAX_REMEDY_DATES.map((d) => (
-          <li key={d.what} className="py-3 grid gap-x-5 gap-y-1 sm:grid-cols-[1fr_10rem]">
-            <div>
-              <p className="text-sm font-semibold text-slate-900 dark:text-slate-50">{d.what}</p>
-              <p className="text-sm text-slate-600 dark:text-slate-300 mt-0.5">{d.countedFrom}</p>
-              <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">{d.basis}</p>
-            </div>
-            <p className="order-first sm:order-none sm:text-right font-display font-bold text-base text-blue-600 dark:text-blue-400">{d.deadline}</p>
-          </li>
-        ))}
-      </ul>
-    </Card>
-    {TAX_REMEDY_FLOWS.map((f) => (
-      <Card key={f.id} className="p-4 sm:p-6"><FlowChart flow={f} /></Card>
-    ))}
-  </div>
+const Dates: React.FC = () => (
+  <Card className="p-5">
+    <h3 className="font-display font-bold text-lg text-slate-900 dark:text-slate-50">Dates to memorise</h3>
+    <ul className="mt-2 divide-y divide-slate-100 dark:divide-slate-800">
+      {TAX_REMEDY_DATES.map((d) => (
+        <li key={d.what} className="py-3 grid gap-x-5 gap-y-1 sm:grid-cols-[1fr_10rem]">
+          <div>
+            <p className="text-sm font-semibold text-slate-900 dark:text-slate-50">{d.what}</p>
+            <p className="text-sm text-slate-600 dark:text-slate-300 mt-0.5">{d.countedFrom}</p>
+            <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">{d.basis}</p>
+          </div>
+          <p className="order-first sm:order-none sm:text-right font-display font-bold text-base text-blue-600 dark:text-blue-400">{d.deadline}</p>
+        </li>
+      ))}
+    </ul>
+  </Card>
 );
 
 export const TaxReference: React.FC = () => (
-  <SubTabs tabs={[{ id: 'rates', label: 'Tax rates', content: <Rates /> }, { id: 'remedies', label: 'Tax remedies flow chart', content: <Remedies /> }]} />
+  <SubTabs tabs={[{ id: 'rates', label: 'Tax rates', content: <Rates /> }, { id: 'remedies', label: 'Remedies flow charts', content: <FlowCharts flows={TAX_REMEDY_FLOWS} /> }, { id: 'dates', label: 'Dates to memorise', content: <Dates /> }]} />
 );

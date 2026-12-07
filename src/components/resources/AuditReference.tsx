@@ -1,16 +1,8 @@
 import React from 'react';
 import { Card } from '../common/Card';
 import { AUDIT_CHECKLISTS, AUDIT_FLOWS } from '../../data/resources/audit';
-import { FlowChart } from './FlowChart';
+import { FlowCharts } from './FlowChart';
 import { SubTabs } from './SubTabs';
-
-const Flows = () => (
-  <div className="space-y-6">
-    {AUDIT_FLOWS.map((f) => (
-      <Card key={f.id} className="p-4 sm:p-6"><FlowChart flow={f} /></Card>
-    ))}
-  </div>
-);
 
 const Checklists = () => (
   <div className="space-y-5">
@@ -31,5 +23,5 @@ const Checklists = () => (
 );
 
 export const AuditReference: React.FC = () => (
-  <SubTabs tabs={[{ id: 'flow', label: 'Audit flow chart', content: <Flows /> }, { id: 'checklists', label: 'Checklists by account', content: <Checklists /> }]} />
+  <SubTabs tabs={[{ id: 'flow', label: 'Audit flow charts', content: <FlowCharts flows={AUDIT_FLOWS} /> }, { id: 'checklists', label: 'Checklists by account', content: <Checklists /> }]} />
 );
