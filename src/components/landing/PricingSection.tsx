@@ -3,7 +3,7 @@ import { motion, useReducedMotion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Check, Gift } from 'lucide-react';
 import { api } from '../../lib/api';
-import { FREE_LIMITS, formatPhp } from '../../lib/plan';
+import { FIVE_PLAN_GRID, FREE_LIMITS, formatPhp } from '../../lib/plan';
 import { cn } from '../../lib/utils';
 import type { Plan } from '../../shared/billing';
 import { MeanderField } from '../common/Greek';
@@ -31,6 +31,7 @@ function gridColsFor(count: number): string {
   if (count <= 1) return 'grid-cols-1 max-w-md';
   if (count === 2) return 'grid-cols-1 md:grid-cols-2';
   if (count === 3) return 'grid-cols-1 md:grid-cols-3';
+  if (count === 5) return FIVE_PLAN_GRID;
   return 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-4';
 }
 

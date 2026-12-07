@@ -8,10 +8,10 @@ import { InlineLoader } from '../components/common/Loader';
 import { CheckoutModal } from '../components/plans/CheckoutModal';
 import { PartnerInquirySection } from '../components/plans/PartnerInquirySection';
 import { api } from '../lib/api';
-import { FREE_LIMITS, formatPhp } from '../lib/plan';
+import { FIVE_PLAN_GRID, FREE_LIMITS, formatPhp } from '../lib/plan';
 import { proDaysLeft } from '../lib/referral';
 import { cn } from '../lib/utils';
-import type { Payment, Plan, PlansResponse } from '../shared/billing';
+import { STUDENT_PLAN_ID, type Payment, type Plan, type PlansResponse } from '../shared/billing';
 
 const dateFmt = new Intl.DateTimeFormat('en-PH', { month: 'short', day: 'numeric', year: 'numeric' });
 
@@ -127,7 +127,7 @@ const Plans: React.FC = () => {
 
         {/* Plan cards */}
         <section aria-label="Available plans">
-          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5 items-stretch">
+          <div className={cn('grid gap-5 items-stretch', activePlans.length === 5 ? FIVE_PLAN_GRID : 'grid-cols-1 md:grid-cols-2 xl:grid-cols-4')}>
             {activePlans.map((plan, index) => (
               <PlanCard
                 key={plan.id}
@@ -243,6 +243,12 @@ const Plans: React.FC = () => {
               Within 24 hours. Once we verify your reference number, we add the Pro days to your account and update the
               status on this page.
             </FaqItem>
+            {activePlans.some((p) => p.id === STUDENT_PLAN_ID) && (
+              <FaqItem question="Who can get the student plan?">
+                Anyone currently enrolled in a school. Enter your school and student number at checkout and we check them
+                with your payment. If we can&rsquo;t confirm you&rsquo;re a student, we refund what you paid.
+              </FaqItem>
+            )}
             <FaqItem question="Does it auto-renew?">
               No. You pay once for the pass you choose, and you will not be charged again automatically.
             </FaqItem>
@@ -264,6 +270,7 @@ const Plans: React.FC = () => {
       <CheckoutModal
         plan={checkoutPlan}
         methods={activeMethods}
+        lastStudent={data.payments.find((p) => p.studentNo)}
         onClose={() => setCheckoutPlan(null)}
         onSubmitted={() => load(true)}
       />

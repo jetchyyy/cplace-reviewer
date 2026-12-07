@@ -15,6 +15,7 @@ import {
   PRO_MAX_DAYS,
   PROMO_CODE_RE,
   QR_MAX_CHARS,
+  STUDENT_PLAN_ID,
   type AdminPayment,
   type AdminProBody,
   type Payment,
@@ -338,6 +339,8 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
         p_payer: typeof b.payerName === 'string' ? b.payerName : '',
         p_note: typeof b.note === 'string' ? b.note : null,
         p_code: code || null,
+        // Sent only for the student plan, so other plans work before its migration is run.
+        ...(b.planId === STUDENT_PLAN_ID && { p_school: str(b.schoolName, 121), p_student_no: str(b.studentNo, 31) }),
       });
       if (error) throw new HttpError(400, error.code === 'P0001' ? error.message : 'Could not submit your payment.');
       return json({ ok: true, ...(data as object) });
@@ -963,6 +966,8 @@ function toPayment(r: Row): Payment {
     referenceNo: r.reference_no,
     payerName: r.payer_name,
     note: r.note,
+    schoolName: r.school_name ?? null,
+    studentNo: r.student_no ?? null,
     status: r.status,
     daysGranted: r.days_granted,
     adminNote: r.admin_note,
@@ -1099,7 +1104,7 @@ async function exportUser(svc: SupabaseClient, id: string) {
     svc.from('feedback').select('rating, message, allow_testimonial, display_name, display_role, status, created_at').eq('user_id', id),
     svc.from('question_reports').select('question_id, reason, note, status, created_at').eq('user_id', id),
     svc.from('referrals').select('status, referrer_days, referee_days, created_at, qualified_at').or(`referrer_id.eq.${id},referee_id.eq.${id}`),
-    svc.from('payments').select('plan_id, amount_php, original_amount_php, discount_php, reference_no, payer_name, status, days_granted, created_at, reviewed_at').eq('user_id', id),
+    svc.from('payments').select('plan_id, amount_php, original_amount_php, discount_php, reference_no, payer_name, school_name, student_no, status, days_granted, created_at, reviewed_at').eq('user_id', id),
   ]);
   const u = auth.user;
   return {

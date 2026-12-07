@@ -4,7 +4,7 @@ import { Download, Lock, ShieldCheck } from 'lucide-react';
 import { LegalPage, Short, type LegalSection } from '../../components/legal/LegalPage';
 import { DPO_EMAIL } from '../../lib/auth';
 
-const PRIVACY_UPDATED = 'December 1, 2026';
+const PRIVACY_UPDATED = 'December 7, 2026';
 const mail = <a href={`mailto:${DPO_EMAIL}`}>{DPO_EMAIL}</a>;
 
 const sections: LegalSection[] = [
@@ -47,7 +47,7 @@ const sections: LegalSection[] = [
         <li>
           <strong>Plan and payment details:</strong> your plan and when your Pro time ends; and, for each payment you submit, the plan,
           amount, any promo code and discount, the payment method you chose, the reference number, the name on the paying account and
-          any note you add. You pay directly through your wallet or bank; we never receive your wallet PIN, card number or bank login.
+          any note you add. For the student plan, also your school and student number. You pay directly through your wallet or bank; we never receive your wallet PIN, card number or bank login.
         </li>
         <li>
           <strong>Referrals:</strong> your referral code, who invited you (if anyone), the friends who joined with your code, whether
@@ -81,6 +81,7 @@ const sections: LegalSection[] = [
             To sell and provide Pro: check payments, apply promo codes and give you the Pro time you paid for (to provide the service
             you asked for).
           </li>
+          <li>To check that you qualify for the student plan, using your school and student number (to provide the service you asked for).</li>
           <li>
             To run the referral program: link your account to the friend who invited you, check that referrals qualify, give rewards
             and stop abuse (to provide the service you asked for, and legitimate interest in preventing fraud).
@@ -159,6 +160,10 @@ const sections: LegalSection[] = [
                 As long as Philippine tax and accounting rules require us to keep sales records. If you delete your account, these
                 records are kept but no longer linked to it.
               </td>
+            </tr>
+            <tr>
+              <td>School and student number (student plan)</td>
+              <td>Until you delete your account. They are removed from the payment records we keep.</td>
             </tr>
             <tr>
               <td>Referral records</td>

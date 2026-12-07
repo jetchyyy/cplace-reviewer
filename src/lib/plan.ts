@@ -163,3 +163,7 @@ export function useFreeLimits(): FreeLimitsState {
     mistakesLimit: FREE_LIMITS.mistakes,
   };
 }
+
+/** Five plan cards fill their rows: 2+2+1 on tablets, 3+2 on desktop. */
+export const FIVE_PLAN_GRID =
+  'grid-cols-1 md:grid-cols-2 xl:grid-cols-6 md:[&>*:last-child]:col-span-2 xl:[&>*]:col-span-2 xl:[&>*:nth-child(n+4)]:col-span-3';

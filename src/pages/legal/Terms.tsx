@@ -4,7 +4,7 @@ import { BookOpenCheck, Gift, UserCheck } from 'lucide-react';
 import { LegalPage, type LegalSection } from '../../components/legal/LegalPage';
 import { DPO_EMAIL } from '../../lib/auth';
 
-const TERMS_UPDATED = 'December 1, 2026';
+const TERMS_UPDATED = 'December 7, 2026';
 const mail = <a href={`mailto:${DPO_EMAIL}`}>{DPO_EMAIL}</a>;
 
 const sections: LegalSection[] = [
@@ -56,6 +56,10 @@ const sections: LegalSection[] = [
           </li>
           <li>
             Pro is for your own account only. It cannot be transferred, sold or exchanged for cash.
+          </li>
+          <li>
+            The <strong>student plan</strong> is only for people currently enrolled in a school. We check the school and student
+            number you give us. If we cannot confirm that you are a student, we reject the payment and refund the amount we received.
           </li>
           <li>
             We may change prices, limits or what each plan includes. Changes do not shorten Pro time you have already paid for.

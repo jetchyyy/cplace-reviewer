@@ -144,6 +144,18 @@ const PaymentCard: React.FC<{
           <dt className="text-xs text-slate-500 dark:text-slate-400">Submitted</dt>
           <dd className="text-slate-700 dark:text-slate-200">{dateTime(p.createdAt)}</dd>
         </div>
+        {p.studentNo && (
+          <>
+            <div>
+              <dt className="text-xs text-slate-500 dark:text-slate-400">School</dt>
+              <dd className="font-medium text-slate-900 dark:text-slate-50 break-words">{p.schoolName}</dd>
+            </div>
+            <div>
+              <dt className="text-xs text-slate-500 dark:text-slate-400">Student number</dt>
+              <dd className="font-mono font-medium text-slate-900 dark:text-slate-50 break-all select-all">{p.studentNo}</dd>
+            </div>
+          </>
+        )}
       </dl>
 
       {p.note && (
@@ -352,6 +364,14 @@ const Payments: React.FC = () => {
               <dd className="font-mono font-bold text-slate-900 dark:text-slate-50 break-all">{approving.referenceNo}</dd>
               <dt className="text-slate-500">Payer</dt>
               <dd className="text-slate-800 dark:text-slate-100">{approving.payerName}</dd>
+              {approving.studentNo && (
+                <>
+                  <dt className="text-slate-500">School</dt>
+                  <dd className="text-slate-800 dark:text-slate-100 break-words">{approving.schoolName}</dd>
+                  <dt className="text-slate-500">Student no.</dt>
+                  <dd className="font-mono text-slate-800 dark:text-slate-100 break-all">{approving.studentNo}</dd>
+                </>
+              )}
             </dl>
             {modalError && <ErrorNote error={modalError} />}
             <div className="flex flex-wrap justify-end gap-2 pt-1">

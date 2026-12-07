@@ -21,6 +21,12 @@ in order (or `supabase db push` with the CLI):
    discounts). Payments now go through the `submit_payment` function.
 7. `20261202000001_keep_payment_records.sql`: payment records stay (unlinked)
    when an account is deleted, for tax and accounting records.
+8. `20261204000000_admin_list_users_pro.sql`, `20261205000000_tracks.sql`,
+   `20261205000001_leaderboard.sql`: Pro status in the admin user list, exam
+   tracks and the leaderboard.
+9. `20261207000000_student_plan.sql`: the student plan. Checkout asks for a school
+   and student number; check them under **Payments** before approving. If you
+   reject someone for not being a student, refund them.
 
 Then make yourself the first admin (use your CEEPA account's email):
 
