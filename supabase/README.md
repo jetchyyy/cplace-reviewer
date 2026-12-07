@@ -27,6 +27,9 @@ in order (or `supabase db push` with the CLI):
 9. `20261207000000_student_plan.sql`: the student plan. Students confirm a school
    email (.edu.ph or .edu) with a code before paying. Set the two mail secrets
    below first, or nobody can get a code.
+10. `20261207000001_student_proof.sql`: a school ID photo works instead of a school email.
+11. `20261207000002_email_limits_and_id_photos.sql`: deletes ID photos once a payment
+   is reviewed, and limits how many emails one address can get.
 
 Then make yourself the first admin (use your CEEPA account's email):
 
@@ -56,8 +59,8 @@ holds the key and keeps the login session in HttpOnly cookies.
 | `SUPABASE_URL` | `https://<project-ref>.supabase.co` | everything |
 | `SUPABASE_KEY` | publishable key (`sb_publishable_…`) or legacy anon key | sign-in and user data (row-level security applies) |
 | `SUPABASE_SECRET_KEY` | secret key (`sb_secret_…`) or legacy service_role key | admin dashboard, "Delete my account", "Download my data", testimonials |
-| `RESEND_API_KEY` | Resend → API Keys ("Sending access" is enough) | school email codes (student plan) |
-| `MAIL_FROM` | plain address on a domain verified in Resend, e.g. `noreply@odysseyph.com` | school email codes (student plan) |
+| `RESEND_API_KEY` | Resend → API Keys ("Sending access" is enough) | every email the app sends |
+| `MAIL_FROM` | plain address on a domain verified in Resend, e.g. `noreply@odysseyph.com` | every email the app sends |
 
 The secret key bypasses row-level security. It stays on the Worker, is only used
 after the Worker checks the caller is an admin (or acting on their own account),
@@ -71,29 +74,19 @@ and must never be put in the app or committed.
 
   These cover the Google sign-in return address, `/api/auth/callback`.
 
-## 4. Authentication → Emails → Templates
-Phones often open email links in Gmail's own browser, where the default links fail.
-Point the links at the app's `/auth/confirm` page instead:
+## 4. Emails
+The Worker sends every email through Resend (sign-up confirmation, login codes,
+password resets, student codes). The designs are in `src/shared/emails.ts`, so
+Supabase's own email templates and SMTP settings are not used. Set
+`RESEND_API_KEY` and `MAIL_FROM` first: without them nobody can sign up by email.
 
-**Confirm signup**
-```html
-<h2>Confirm your CEEPA account</h2>
-<p><a href="{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=email">Confirm my email</a></p>
-```
-
-**Reset password**
-```html
-<h2>Reset your CEEPA password</h2>
-<p><a href="{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=recovery">Set a new password</a></p>
-```
+Keep Authentication → Providers → Email → **Email OTP expiration** at 3600 seconds;
+the emails say 1 hour.
 
 ## 5. Authentication → Providers / Sign In
 - **Email:** on. Minimum password length **8** (matches the app).
-  "Confirm email" on is recommended; the app handles both.
+  New accounts have no password: people confirm their email, then log in with
+  an emailed code or Google. Older accounts can still use their password.
 - **Google (optional):** create an OAuth client in Google Cloud Console
   (authorized redirect URI: `https://<project-ref>.supabase.co/auth/v1/callback`),
   then paste its client ID and secret here.
-
-## 6. Email sending
-Supabase's built-in email is rate-limited and meant for testing. Before launch,
-set up custom SMTP (Authentication → Emails → SMTP), e.g. Resend or Brevo.

@@ -4,6 +4,6 @@ SUPABASE_URL=https://<project-ref>.supabase.co
 SUPABASE_KEY=<publishable key (sb_publishable_...) or legacy anon key>
 # Admin dashboard, account deletion/export and testimonials. Never commit the real value.
 SUPABASE_SECRET_KEY=<secret key (sb_secret_...) or legacy service_role key>
-# School email codes for the student plan (Resend API key, and a plain sender address on a domain verified there).
+# Every email the app sends (Resend API key, and a plain sender address on a domain verified there).
 RESEND_API_KEY=
 MAIL_FROM=

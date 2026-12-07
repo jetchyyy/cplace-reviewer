@@ -12,7 +12,7 @@ import { FIVE_PLAN_GRID, FREE_LIMITS, formatPhp } from '../lib/plan';
 import { proDaysLeft } from '../lib/referral';
 import { cn } from '../lib/utils';
 import { STUDENT_PLAN_ID, type Payment, type Plan, type PlansResponse } from '../shared/billing';
-import { STUDENT_CODE_HASH_RE } from '../shared/studentCodeEmail';
+import { STUDENT_CODE_HASH_RE } from '../shared/emails';
 
 const dateFmt = new Intl.DateTimeFormat('en-PH', { month: 'short', day: 'numeric', year: 'numeric' });
 

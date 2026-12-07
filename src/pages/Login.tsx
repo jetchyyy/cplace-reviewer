@@ -4,9 +4,10 @@ import { motion } from 'framer-motion';
 import { Eye, EyeOff } from 'lucide-react';
 import { Button } from '../components/common/Button';
 import { AuthShell } from '../components/auth/AuthShell';
+import { EmailCodeForm } from '../components/auth/EmailCodeForm';
 import { GoogleSignIn } from '../components/auth/GoogleButton';
 import { EMAIL_RE, inputClass } from '../components/auth/styles';
-import { friendlyAuthError, useSession } from '../lib/auth';
+import { authErrorText, friendlyAuthError, useSession } from '../lib/auth';
 import { api } from '../lib/api';
 import { SITE_STATS } from '../data/siteStats';
 
@@ -21,6 +22,9 @@ export const Login: React.FC = () => {
     params.get('error') === 'google' ? 'Google sign-in did not finish. Try again or use email.' : null,
   );
   const [busy, setBusy] = useState(false);
+  // New accounts have no password, so a code is the default; older accounts can still use theirs.
+  const [usePassword, setUsePassword] = useState(false);
+  const [sentTo, setSentTo] = useState<string | null>(null);
 
   if (status === 'ready' || status === 'syncing') return <Navigate to="/" replace />;
 
@@ -28,14 +32,19 @@ export const Login: React.FC = () => {
     e.preventDefault();
     const addr = email.trim();
     if (!EMAIL_RE.test(addr)) return setError('Enter a valid email address.');
-    if (!password) return setError('Enter your password.');
+    if (usePassword && !password) return setError('Enter your password.');
     setBusy(true);
     try {
+      if (!usePassword) {
+        await api('/api/auth/code', { body: { email: addr } });
+        setSentTo(addr);
+        return;
+      }
       await api('/api/auth/login', { body: { email: addr, password } });
       await refresh();
       navigate('/', { replace: true });
     } catch (err) {
-      setError(friendlyAuthError((err as Error).message));
+      setError(usePassword ? friendlyAuthError((err as Error).message) : authErrorText(err));
     } finally {
       setBusy(false);
     }
@@ -50,9 +59,26 @@ export const Login: React.FC = () => {
           transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
           className="w-full max-w-sm"
         >
+          {sentTo ? (
+            <>
+              <h1 className="font-display font-bold text-3xl text-slate-900 dark:text-slate-50 tracking-tight">Check your email</h1>
+              <p className="text-sm text-slate-500 dark:text-slate-400 mt-2 mb-8">
+                If <span className="font-semibold text-slate-700 dark:text-slate-200 break-all">{sentTo}</span> has an account, a login code is on
+                its way.
+              </p>
+              <EmailCodeForm email={sentTo} onVerified={refresh} />
+              <button
+                type="button"
+                onClick={() => setSentTo(null)}
+                className="block mt-4 mx-auto text-sm font-semibold text-slate-500 dark:text-slate-400 hover:underline"
+              >
+                Use a different email or password
+              </button>
+            </>
+          ) : (
+          <>
           <h1 className="font-display font-bold text-3xl text-slate-900 dark:text-slate-50 tracking-tight">Log in</h1>
           <p className="text-sm text-slate-500 dark:text-slate-400 mt-2 mb-8">Welcome back, future CPA.</p>
-
 
           <form onSubmit={onSubmit} noValidate className="space-y-4">
             <label className="block">
@@ -68,6 +94,7 @@ export const Login: React.FC = () => {
                 required
               />
             </label>
+            {usePassword && (
             <label className="block">
               <span className="flex items-center justify-between text-sm font-medium text-slate-700 dark:text-slate-200 mb-1.5">
                 Password
@@ -94,15 +121,25 @@ export const Login: React.FC = () => {
                 </button>
               </div>
             </label>
+            )}
 
             {error && <p role="alert" className="text-sm text-red-600 dark:text-red-400">{error}</p>}
 
             <Button type="submit" variant="accent" size="lg" fullWidth disabled={busy}>
-              {busy ? 'Logging in…' : 'Log in'}
+              {usePassword ? (busy ? 'Logging in…' : 'Log in') : busy ? 'Sending…' : 'Email me a login code'}
             </Button>
+            <button
+              type="button"
+              onClick={() => { setUsePassword((v) => !v); setError(null); }}
+              className="block mx-auto py-1 text-sm font-semibold text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              {usePassword ? 'Email me a code instead' : 'Use my password'}
+            </button>
           </form>
 
           <GoogleSignIn below />
+          </>
+          )}
 
           <p className="mt-8 text-center text-sm text-slate-500 dark:text-slate-400">
             New here?{' '}

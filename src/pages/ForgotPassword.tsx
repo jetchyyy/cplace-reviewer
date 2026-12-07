@@ -4,7 +4,7 @@ import { MailCheck } from 'lucide-react';
 import { AuthShell } from '../components/auth/AuthShell';
 import { EMAIL_RE, inputClass } from '../components/auth/styles';
 import { Button } from '../components/common/Button';
-import { friendlyAuthError } from '../lib/auth';
+import { authErrorText } from '../lib/auth';
 import { api } from '../lib/api';
 
 export const ForgotPassword: React.FC = () => {
@@ -22,7 +22,7 @@ export const ForgotPassword: React.FC = () => {
       await api('/api/auth/forgot', { body: { email: addr } });
       setSent(true); // shown whether or not the email has an account, so accounts can't be probed
     } catch (err) {
-      setError(friendlyAuthError((err as Error).message));
+      setError(authErrorText(err));
     } finally {
       setBusy(false);
     }
@@ -46,7 +46,7 @@ export const ForgotPassword: React.FC = () => {
           ) : (
             <>
               <h1 className="font-display font-bold text-3xl text-slate-900 dark:text-slate-50 tracking-tight">Reset password</h1>
-              <p className="text-sm text-slate-500 dark:text-slate-400 mt-2 mb-8">We&rsquo;ll email you a link to set a new one.</p>
+              <p className="text-sm text-slate-500 dark:text-slate-400 mt-2 mb-8">We&rsquo;ll email you a link to set a new one. No password yet? This sets your first.</p>
               <form onSubmit={onSubmit} noValidate className="space-y-4">
                 <label className="block">
                   <span className="block text-sm font-medium text-slate-700 dark:text-slate-200 mb-1.5">Email</span>

@@ -51,7 +51,7 @@ const LiveHub = lazy(() => import('./pages/play/live/LiveHub'));
 const LiveRoom = lazy(() => import('./pages/play/live/LiveRoom'));
 
 import { useSession } from './lib/auth';
-import { STUDENT_CODE_HASH_RE } from './shared/studentCodeEmail';
+import { STUDENT_CODE_HASH_RE } from './shared/emails';
 import { isStandaloneMode } from './lib/pwaInstall';
 import { AuthProvider } from './components/auth/AuthProvider';
 import { FullScreenLoader, InlineLoader } from './components/common/Loader';

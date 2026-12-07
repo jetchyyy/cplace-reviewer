@@ -27,7 +27,7 @@ import {
   type PromoCode,
   type SubmitPaymentBody,
 } from '../src/shared/billing';
-import { studentCodeEmail } from '../src/shared/studentCodeEmail';
+import { confirmEmail, loginEmail, resetPasswordEmail, studentCodeEmail, type EmailMessage } from '../src/shared/emails';
 import { GameRoom, RoomDirectory, type RoomsEnv } from './rooms';
 import { cleanSettings } from '../src/shared/mpRoom';
 import { ROOM_CODE_ALPHABET, ROOM_CODE_RE, type CreateRoomBody, type RoomKind } from '../src/shared/multiplayer';
@@ -41,7 +41,7 @@ interface Env extends RoomsEnv {
   SUPABASE_KEY: string;
   /** Secret (service_role) key: admin dashboard, account deletion and testimonials only. */
   SUPABASE_SECRET_KEY?: string;
-  /** Resend API key and a sender on a domain verified there: school email codes for the student plan. */
+  /** Resend API key and a sender on a domain verified there: every email the app sends. */
   RESEND_API_KEY?: string;
   MAIL_FROM?: string;
   /** Cloudflare rate limiting binding (see wrangler.jsonc). */
@@ -150,35 +150,30 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
     }
 
     case 'POST /api/auth/signup': {
-      const b = await body<{ email: string; password: string; profile: Partial<ApiProfile>; acceptTerms: boolean; referralCode?: string }>(request);
-      if (!EMAIL_RE.test(b.email ?? '')) throw new HttpError(400, 'Enter a valid email address.');
-      if (typeof b.password !== 'string' || b.password.length < 8) throw new HttpError(400, 'Use at least 8 characters for your password.');
+      // No password: the account opens once the email is confirmed. Later logins use an emailed code or Google.
+      const b = await body<{ email: string; profile: Partial<ApiProfile>; acceptTerms: boolean; referralCode?: string }>(request);
       if (b.acceptTerms !== true) throw new HttpError(400, 'Please agree to the Terms and Privacy Policy.');
       const p = cleanProfile(b.profile ?? {});
       // The database trigger turns this metadata into the profile row.
-      const { data, error } = await sb.auth.signUp({
-        email: b.email,
-        password: b.password,
-        options: {
-          emailRedirectTo: `${url.origin}/`,
-          data: {
-            first_name: p.firstName,
-            track: p.track,
-            status: p.status,
-            year_level: p.yearLevel,
-            target_exam: p.targetExam,
-            focus_subjects: p.focusSubjects,
-            daily_questions: p.dailyQuestions,
-            terms_accepted: true,
-            // The database trigger links the new account to the inviter.
-            referral_code: typeof b.referralCode === 'string' && REFERRAL_CODE_RE.test(b.referralCode.trim()) ? b.referralCode.trim().toUpperCase() : undefined,
-          },
-        },
+      await sendAccountEmail(env, url.origin, 'signup', b.email, {
+        first_name: p.firstName,
+        track: p.track,
+        status: p.status,
+        year_level: p.yearLevel,
+        target_exam: p.targetExam,
+        focus_subjects: p.focusSubjects,
+        daily_questions: p.dailyQuestions,
+        terms_accepted: true,
+        // The database trigger links the new account to the inviter.
+        referral_code: typeof b.referralCode === 'string' && REFERRAL_CODE_RE.test(b.referralCode.trim()) ? b.referralCode.trim().toUpperCase() : undefined,
       });
-      if (error) throw new HttpError(400, error.message);
-      // With email confirmation on, Supabase hides existing accounts by returning a user with no identities.
-      if (data.user && data.user.identities?.length === 0) throw new HttpError(400, 'User already registered');
-      return json({ session: Boolean(data.session) });
+      return json({ session: false });
+    }
+
+    case 'POST /api/auth/code': {
+      const { email } = await body<{ email: string }>(request);
+      await sendAccountEmail(env, url.origin, 'login', email);
+      return json({ ok: true }); // same answer either way, so accounts can't be probed
     }
 
     case 'POST /api/auth/logout':
@@ -187,15 +182,24 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
 
     case 'POST /api/auth/forgot': {
       const { email } = await body<{ email: string }>(request);
-      if (!EMAIL_RE.test(email ?? '')) throw new HttpError(400, 'Enter a valid email address.');
-      await sb.auth.resetPasswordForEmail(email, { redirectTo: `${url.origin}/reset-password` });
+      await sendAccountEmail(env, url.origin, 'reset', email);
       return json({ ok: true }); // same answer either way, so accounts can't be probed
     }
 
     case 'POST /api/auth/verify': {
-      const { tokenHash, type } = await body<{ tokenHash: string; type: EmailOtpType }>(request);
-      if (!tokenHash || !OTP_TYPES.includes(type)) throw new HttpError(400, 'Invalid link.');
-      const { error } = await sb.auth.verifyOtp({ token_hash: tokenHash, type });
+      const b = await body<{ tokenHash?: string; type?: EmailOtpType; email?: string; code?: string }>(request);
+      if (b.code !== undefined) {
+        const email = cleanEmail(b.email);
+        if (typeof b.code !== 'string' || !/^\d{6,10}$/.test(b.code)) throw new HttpError(400, 'Enter the code from the email.');
+        // Per address too, so a code can't be guessed from many connections.
+        const guess = await env.AUTH_LIMITER?.limit({ key: `code:${email}` });
+        if (guess && !guess.success) throw new HttpError(429, 'Too many tries. Wait a minute and try again.');
+        const { error } = await sb.auth.verifyOtp({ email, token: b.code, type: 'email' });
+        if (error) throw new HttpError(400, error.code === 'user_banned' ? 'This account is suspended.' : 'That code isn’t right or has expired. Check it or send a new one.');
+        return json({ ok: true });
+      }
+      if (!b.tokenHash || !b.type || !OTP_TYPES.includes(b.type)) throw new HttpError(400, 'Invalid link.');
+      const { error } = await sb.auth.verifyOtp({ token_hash: b.tokenHash, type: b.type });
       if (error) throw new HttpError(400, error.message);
       return json({ ok: true });
     }
@@ -609,8 +613,7 @@ async function adminRoute(request: Request, url: URL, env: Env, sb: SupabaseClie
       const { data } = await s.svc.auth.admin.getUserById(id);
       const email = data.user?.email;
       if (!email) throw new HttpError(400, 'This user has no email address.');
-      const { error } = await s.svc.auth.resetPasswordForEmail(email, { redirectTo: `${url.origin}/reset-password` });
-      if (error) throw new HttpError(400, error.message);
+      await sendAccountEmail(env, url.origin, 'reset', email);
       await audit(s, 'user.password_reset', id, { email });
       return json({ ok: true });
     }
@@ -1026,8 +1029,46 @@ async function confirmedSchoolEmail(env: Env, userId: string): Promise<string | 
   return expires.getTime() > Date.now() ? data.school_email : null;
 }
 
+function cleanEmail(v: unknown): string {
+  const email = str(v, 254).toLowerCase();
+  if (!EMAIL_RE.test(email)) throw new HttpError(400, 'Enter a valid email address.');
+  return email;
+}
+
+/**
+ * Emails a one-time code and link. Supabase makes the token (and, for sign-up, the account);
+ * we send it, so every email has our design. Unknown addresses are skipped silently, and
+ * signing up with an address that already has an account sends a login code instead.
+ */
+async function sendAccountEmail(env: Env, origin: string, kind: 'signup' | 'login' | 'reset', rawEmail: unknown, meta?: Record<string, unknown>) {
+  const email = cleanEmail(rawEmail);
+  const svc = serviceClient(env);
+  const claim = await svc.rpc('claim_email_send', { p_email: email });
+  if (claim.error) console.error('claim_email_send failed', claim.error.message); // before its migration is run: send anyway
+  else if (!claim.data) throw new HttpError(429, 'We just emailed you. Check your inbox and spam, or try again later.');
+
+  let make = kind === 'signup' ? confirmEmail : kind === 'login' ? loginEmail : resetPasswordEmail;
+  let link =
+    kind === 'signup'
+      ? // Supabase needs a password here. This one is random and never kept, so nobody can use it.
+        await svc.auth.admin.generateLink({ type: 'signup', email, password: `${crypto.randomUUID()}Aa1!`, options: { data: meta } })
+      : await svc.auth.admin.generateLink({ type: 'recovery', email });
+  if (kind === 'signup' && link.error?.code === 'email_exists') {
+    make = loginEmail;
+    link = await svc.auth.admin.generateLink({ type: 'recovery', email });
+  }
+  if (link.error) {
+    if (link.error.code === 'user_not_found') return;
+    if (link.error.code === 'email_address_invalid' || link.error.code === 'validation_failed') throw new HttpError(400, 'Enter a valid email address.');
+    throw new Error(`generateLink ${kind}: ${link.error.message}`);
+  }
+  const { email_otp: code, hashed_token: tokenHash } = link.data.properties!;
+  await sendMail(env, email, make({ code, tokenHash }, origin));
+}
+
 /** Sends an email (HTML with a plain-text version) through Resend. */
-async function sendMail(env: Env, to: string, message: { subject: string; text: string; html: string }) {
+async function sendMail(env: Env, to: string, message: EmailMessage) {
+  if (!env.RESEND_API_KEY || !env.MAIL_FROM) throw new HttpError(503, 'Email is not set up yet.');
   const res = await fetch('https://api.resend.com/emails', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${env.RESEND_API_KEY}` },
@@ -1035,7 +1076,7 @@ async function sendMail(env: Env, to: string, message: { subject: string; text: 
   });
   if (!res.ok) {
     console.error('Resend send failed', res.status, await res.text());
-    throw new HttpError(502, 'We couldn’t send the code. Try again in a minute.');
+    throw new HttpError(502, 'We couldn’t send the email. Try again in a minute.');
   }
 }
 
@@ -1167,7 +1208,7 @@ async function exportUser(svc: SupabaseClient, id: string) {
     svc.from('feedback').select('rating, message, allow_testimonial, display_name, display_role, status, created_at').eq('user_id', id),
     svc.from('question_reports').select('question_id, reason, note, status, created_at').eq('user_id', id),
     svc.from('referrals').select('status, referrer_days, referee_days, created_at, qualified_at').or(`referrer_id.eq.${id},referee_id.eq.${id}`),
-    svc.from('payments').select('plan_id, amount_php, original_amount_php, discount_php, reference_no, payer_name, status, days_granted, created_at, reviewed_at').eq('user_id', id),
+    svc.from('payments').select('plan_id, amount_php, original_amount_php, discount_php, reference_no, payer_name, student_proof, status, days_granted, created_at, reviewed_at').eq('user_id', id),
     svc.from('student_verifications').select('school_email, pending_email, verified_at').eq('user_id', id).maybeSingle(),
   ]);
   const u = auth.user;

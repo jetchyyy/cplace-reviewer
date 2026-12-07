@@ -11,8 +11,6 @@ import {
   CalendarClock,
   CalendarDays,
   Check,
-  Eye,
-  EyeOff,
   Flame,
   Gift,
   GraduationCap,
@@ -32,10 +30,11 @@ import { EMAIL_RE, inputClass } from '../components/auth/styles';
 import { Button } from '../components/common/Button';
 import { Ody } from '../components/common/Ody';
 import { Laurel } from '../components/common/Greek';
-import { friendlyAuthError, useSession } from '../lib/auth';
+import { authErrorText, friendlyAuthError, useSession } from '../lib/auth';
 import { api } from '../lib/api';
 import { PENDING_PROFILE_KEY, toApiProfile } from '../lib/sync';
 import { GoogleSignIn } from '../components/auth/GoogleButton';
+import { EmailCodeForm } from '../components/auth/EmailCodeForm';
 import { TermsConsent } from '../components/auth/TermsConsent';
 import { nextMonths, nextSittings, type Profile, type ReviewerStatus } from '../lib/profile';
 import { TRACKS, subjectsOf, trackOf, type TrackId } from '../lib/tracks';
@@ -98,7 +97,7 @@ export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'sig
   const [busy, setBusy] = useState(false);
   /** True once sign-up succeeds, so the "signed in" redirect doesn't skip the done screen. */
   const [created, setCreated] = useState(false);
-  /** Email confirmation is on in Supabase: the account exists but needs the email link. */
+  /** The account exists but its email isn't confirmed yet. */
   const [needsConfirm, setNeedsConfirm] = useState(false);
 
   const [answers, setAnswers] = useState<Answers>({ focusSubjects: [] });
@@ -106,8 +105,6 @@ export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'sig
   const [dir, setDir] = useState(1);
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
-  const [password, setPassword] = useState('');
-  const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   // Invite code from the link (?ref= or /r/CODE, which saves it), editable on the account step.
@@ -204,23 +201,21 @@ export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'sig
     const addr = email.trim();
     if (!name.trim()) return setError('What should we call you?');
     if (!EMAIL_RE.test(addr)) return setError('Enter a valid email address.');
-    if (password.length < 8) return setError('Use at least 8 characters for your password.');
     if (!agreed) return setError('Please tick the box to agree to the Terms and Privacy Policy.');
     const code = refCode.trim();
     if (code && !REF_CODE_RE.test(code)) return setError('That referral code doesn’t look right. Check it or leave it blank.');
 
     setBusy(true);
     try {
-      const { session } = await api<{ session: boolean }>('/api/auth/signup', {
-        body: { email: addr, password, profile: toApiProfile(buildProfile(), name.trim()), acceptTerms: true, referralCode: code ? normalizeRefCode(code) : undefined },
+      await api('/api/auth/signup', {
+        body: { email: addr, profile: toApiProfile(buildProfile(), name.trim()), acceptTerms: true, referralCode: code ? normalizeRefCode(code) : undefined },
       });
       clearRefCode(); // the server linked it at sign-up
       setCreated(true);
-      setNeedsConfirm(!session);
-      if (session) await refresh();
+      setNeedsConfirm(true);
       go(1);
     } catch (err) {
-      setError(friendlyAuthError((err as Error).message));
+      setError(authErrorText(err));
     } finally {
       setBusy(false);
     }
@@ -254,7 +249,7 @@ export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'sig
 
   const sittingLabel = (v?: string) => sittings.find((x) => x.value === v)?.label;
 
-  const finish = () => navigate(needsConfirm ? '/login' : '/', { replace: true });
+  const finish = () => navigate('/', { replace: true });
 
   return (
     <AuthShell panelTitle={completing ? `Welcome, ${firstName || 'future CPA'}. A few taps to set you up.` : 'Your odyssey to CPA starts with a few taps.'} backTo={null}>
@@ -424,30 +419,9 @@ export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'sig
                       placeholder="you@example.com"
                     />
                   </label>
-                  <label className="block">
-                    <span className="block text-sm font-medium text-slate-700 dark:text-slate-200 mb-1.5">Password</span>
-                    <div className="relative">
-                      <input
-                        className={`${inputClass} pr-12`}
-                        type={showPassword ? 'text' : 'password'}
-                        value={password}
-                        onChange={(e) => { setPassword(e.target.value); setError(null); }}
-                        autoComplete="new-password"
-                        placeholder="At least 8 characters"
-                      />
-                      <button
-                        type="button"
-                        onClick={() => setShowPassword((v) => !v)}
-                        className="absolute right-2 top-1/2 -translate-y-1/2 p-2 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-slate-200"
-                        aria-label={showPassword ? 'Hide password' : 'Show password'}
-                      >
-                        {showPassword ? <EyeOff className="w-5 h-5" /> : <Eye className="w-5 h-5" />}
-                      </button>
-                    </div>
-                  </label>
                   {error && <p role="alert" className="text-sm text-red-600 dark:text-red-400">{error}</p>}
                   <Button type="submit" variant="accent" size="lg" fullWidth disabled={busy}>
-                    {busy ? 'Creating account…' : 'Create account'}
+                    {busy ? 'Sending…' : 'Continue with email'}
                   </Button>
                 </form>
               </Question>
@@ -464,7 +438,35 @@ export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'sig
               </Question>
             )}
 
-            {step === 'done' && (
+            {step === 'done' && needsConfirm && (
+              <div className="flex-1 flex flex-col justify-center py-8">
+                <h1 className="font-display font-bold text-3xl text-slate-900 dark:text-slate-50 tracking-tight">Check your email, {firstName}</h1>
+                <p className="text-slate-500 dark:text-slate-400 mt-2 mb-8">
+                  We sent a code to <span className="font-semibold text-slate-700 dark:text-slate-200 break-all">{email.trim()}</span>. Enter it
+                  here, or tap the button in the email. No password needed.
+                </p>
+                <EmailCodeForm
+                  email={email.trim()}
+                  onVerified={async () => {
+                    await refresh();
+                    setNeedsConfirm(false);
+                  }}
+                />
+                <button
+                  type="button"
+                  onClick={() => {
+                    setCreated(false);
+                    setNeedsConfirm(false);
+                    go(-1);
+                  }}
+                  className="mt-4 mx-auto text-sm font-semibold text-slate-500 dark:text-slate-400 hover:underline"
+                >
+                  Wrong email? Change it
+                </button>
+              </div>
+            )}
+
+            {step === 'done' && !needsConfirm && (
               <div className="flex-1 flex flex-col items-center justify-center text-center py-8">
                 <Laurel size={200} className="text-blue-500">
                   <Ody expression="celebrate" size={110} />
@@ -475,7 +477,7 @@ export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'sig
                   transition={{ duration: 0.6, delay: 0.5, ease: EXPO }}
                   className="font-display font-bold text-3xl text-slate-900 dark:text-slate-50 tracking-tight mt-6"
                 >
-                  {needsConfirm ? <>Check your email, {firstName}</> : completing ? <>You&rsquo;re all set, {firstName}!</> : <>You&rsquo;re in, {firstName}!</>}
+                  {completing ? <>You&rsquo;re all set, {firstName}!</> : <>You&rsquo;re in, {firstName}!</>}
                 </motion.h1>
                 <motion.p
                   initial={{ opacity: 0, y: 12 }}
@@ -483,14 +485,8 @@ export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'sig
                   transition={{ duration: 0.6, delay: 0.65, ease: EXPO }}
                   className="text-slate-500 dark:text-slate-400 mt-2"
                 >
-                  {needsConfirm ? (
-                    <>Tap the link we sent to <span className="font-semibold text-slate-700 dark:text-slate-200">{email.trim()}</span> to start reviewing.</>
-                  ) : (
-                    <>
-                      Daily goal: {answers.dailyQuestions ?? 30} questions
-                      {answers.focusSubjects.length > 0 && <> · Focus: {answers.focusSubjects.join(', ')}</>}
-                    </>
-                  )}
+                  Daily goal: {answers.dailyQuestions ?? 30} questions
+                  {answers.focusSubjects.length > 0 && <> · Focus: {answers.focusSubjects.join(', ')}</>}
                 </motion.p>
                 <motion.div
                   initial={{ opacity: 0, y: 12 }}
@@ -499,7 +495,7 @@ export const Signup: React.FC<{ mode?: 'signup' | 'complete' }> = ({ mode = 'sig
                   className="w-full mt-8"
                 >
                   <Button variant="accent" size="lg" fullWidth onClick={finish}>
-                    {needsConfirm ? 'Go to log in' : 'Start reviewing'}
+                    Start reviewing
                     <ArrowRight className="w-4 h-4 ml-2" />
                   </Button>
                 </motion.div>

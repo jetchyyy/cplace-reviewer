@@ -1,4 +1,5 @@
 import { createContext, useContext } from 'react';
+import { ApiError } from './api';
 import type { Announcement, Role } from '../shared/sync-keys';
 
 export interface Session {
@@ -49,13 +50,17 @@ export function initialsOf(s: Pick<Session, 'name' | 'email'>): string {
 export function friendlyAuthError(message: string): string {
   const m = message.toLowerCase();
   if (m.includes('invalid login credentials')) return 'Wrong email or password.';
-  if (m.includes('email not confirmed')) return 'Confirm your email first. Check your inbox for the link.';
+  if (m.includes('email not confirmed')) return 'Confirm your email first: choose “Email me a code instead”.';
   if (m.includes('already registered') || m.includes('already been registered')) return 'That email already has an account. Log in instead.';
   if (m.includes('rate limit') || m.includes('too many')) return 'Too many tries. Wait a minute and try again.';
   if (m.includes('password')) return message;
   if (m.includes('fetch') || m.includes('network')) return 'No connection. Check your internet and try again.';
   return 'Something went wrong. Please try again.';
 }
+
+/** The Worker's own messages are already plain; anything else is a network problem. */
+export const authErrorText = (err: unknown) =>
+  err instanceof ApiError ? err.message : friendlyAuthError((err as Error).message);
 
 /** Set when an admin has suspended the account, so the login page can explain the sign-out. */
 export const SUSPENDED_FLAG = 'ceepa-suspended';

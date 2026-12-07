@@ -28,8 +28,8 @@ const sections: LegalSection[] = [
     body: (
       <ul>
         <li>
-          <strong>Account:</strong> your first name and email address. If you sign up with email, you also set a password. It is stored
-          only as a secure hash by our login provider, and we never see it. If you use Google sign-in, Google shares your name, email
+          <strong>Account:</strong> your first name and email address. We send a code to your email to confirm it and to log you in. If
+          you choose to set a password, it is stored only as a secure hash by our login provider, and we never see it. If you use Google sign-in, Google shares your name, email
           address and profile picture link with us; we use only your name and email.
         </li>
         <li>
@@ -113,8 +113,8 @@ const sections: LegalSection[] = [
         </li>
         <li>
           <strong>Service providers</strong> that run the platform for us, bound by data protection obligations: Supabase (database and
-          sign-in), Cloudflare (hosting, security and bot protection) and our email delivery provider (account emails such as password
-          resets and student codes). If you choose Google sign-in, Google processes that sign-in under its own privacy policy. These providers&rsquo;
+          sign-in), Cloudflare (hosting, security and bot protection) and our email delivery provider (account emails such as confirmations,
+          login codes, password resets and student codes). If you choose Google sign-in, Google processes that sign-in under its own privacy policy. These providers&rsquo;
           servers may be outside the Philippines; we use providers that apply industry-standard safeguards.
         </li>
         <li>
@@ -164,8 +164,19 @@ const sections: LegalSection[] = [
               </td>
             </tr>
             <tr>
-              <td>School email &amp; student proof (student plan)</td>
+              <td>School email (student plan)</td>
               <td>Until you delete your account or ask us to.</td>
+            </tr>
+            <tr>
+              <td>School ID or enrollment form photo (student plan)</td>
+              <td>
+                Only while your payment waits for review. It is deleted as soon as we approve or reject the payment, or when you
+                delete your account.
+              </td>
+            </tr>
+            <tr>
+              <td>Count of account emails sent to an address (to stop abuse)</td>
+              <td>About 1 day.</td>
             </tr>
             <tr>
               <td>Referral records</td>

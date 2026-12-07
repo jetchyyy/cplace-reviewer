@@ -10,7 +10,7 @@ type EmailOtpType = 'signup' | 'email' | 'recovery' | 'invite' | 'magiclink' | '
 const TYPES: EmailOtpType[] = ['signup', 'email', 'recovery', 'invite', 'magiclink', 'email_change'];
 
 /**
- * Target of the links in Supabase's emails (see supabase/README.md for the templates).
+ * Target of the links in our account emails (src/shared/emails.ts).
  * Verifying the token here works in any browser, including the one Gmail opens on a
  * phone, unlike the default link which needs the browser the user signed up in.
  */
@@ -42,7 +42,7 @@ export const AuthConfirm: React.FC = () => {
         {failed ? (
           <div className="max-w-sm">
             <h1 className="font-display font-bold text-2xl text-slate-900 dark:text-slate-50">This link didn&rsquo;t work</h1>
-            <p className="text-slate-500 dark:text-slate-400 mt-2">It may have expired or already been used. Try logging in, or ask for a new link.</p>
+            <p className="text-slate-500 dark:text-slate-400 mt-2">It may have expired or already been used. Log in to get a new one.</p>
             <div className="flex justify-center gap-4 mt-6 font-semibold">
               <Link to="/login" className="text-blue-600 dark:text-blue-400 hover:underline">Log in</Link>
               <Link to="/forgot-password" className="text-blue-600 dark:text-blue-400 hover:underline">Reset password</Link>
