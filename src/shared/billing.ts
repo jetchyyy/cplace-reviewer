@@ -175,6 +175,21 @@ export interface PromoQuote {
   value?: number;
 }
 
+export type OfferPlace = 'both' | 'landing' | 'app';
+export const OFFER_TEXT_MAX = 60;
+
+/** The live promo code shown as a banner (live_offer() in the database). */
+export interface Offer {
+  id: number;
+  code: string;
+  text: string | null;
+  kind: PromoKind;
+  value: number;
+  endsAt: string | null;
+  /** Set only when the code works on exactly one plan. */
+  plan: { id: string; name: string; originalPhp: number; finalPhp: number } | null;
+}
+
 export interface PromoCode {
   id: number;
   code: string;
@@ -190,6 +205,10 @@ export interface PromoCode {
   endsAt: string | null;
   active: boolean;
   note: string | null;
+  /** Where its offer banner shows; null = no banner. */
+  banner: OfferPlace | null;
+  /** Banner headline; null = written from the plan and price. */
+  bannerText: string | null;
   createdAt: string;
   /** Pending + approved payments using it. */
   uses: number;
@@ -200,9 +219,11 @@ export interface PromoCode {
 }
 
 /** POST /api/admin/promos and PATCH /api/admin/promos/:id (PATCH may send a subset; code can't change). */
-export type PromoCodeInput = Pick<PromoCode, 'code' | 'kind' | 'value' | 'planIds' | 'maxUses' | 'perUserLimit' | 'startsAt' | 'endsAt' | 'active' | 'note'>;
+export type PromoCodeInput = Pick<PromoCode, 'code' | 'kind' | 'value' | 'planIds' | 'maxUses' | 'perUserLimit' | 'startsAt' | 'endsAt' | 'active' | 'note'> & Partial<Pick<PromoCode, 'banner' | 'bannerText'>>;
 
 export const PROMO_CODE_RE = /^[A-Z0-9-]{3,30}$/;
+/** /plans#promo=CODE opens the plans with the code ready. Works as a link to share too. */
+export const PROMO_HASH_RE = /^#promo=([A-Z0-9-]{3,30})$/i;
 
 /** Maximum number of Pro days an admin can grant in one action. */
 export const PRO_MAX_DAYS = 3650;

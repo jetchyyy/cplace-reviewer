@@ -91,6 +91,8 @@ const BASE_PROMO: PromoCode = {
   endsAt: null,
   active: true,
   note: 'Launch promo',
+  banner: 'both',
+  bannerText: null,
   createdAt: '2026-12-01T00:00:00.000Z',
   uses: 10,
   approvedUses: 8,
@@ -295,6 +297,8 @@ describe('buildCreatePromoPayload & buildEditPromoPayload', () => {
         endsAt: null,
         active: true,
         note: 'Early birds',
+        banner: null,
+        bannerText: null,
       },
       error: null,
     });
@@ -355,6 +359,8 @@ describe('buildCreatePromoPayload & buildEditPromoPayload', () => {
       endsAt: null,
       active: true,
       note: 'Launch promo',
+      banner: 'both',
+      bannerText: null,
     });
     expect(res.payload && 'code' in res.payload).toBe(false);
   });

@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, Check, ChevronDown, Crown, Gift, HelpCircle, Receipt } from 'lucide-react';
 import { PageWrapper } from '../components/layout/PageWrapper';
@@ -8,10 +8,11 @@ import { InlineLoader } from '../components/common/Loader';
 import { CheckoutModal } from '../components/plans/CheckoutModal';
 import { PartnerInquirySection } from '../components/plans/PartnerInquirySection';
 import { api } from '../lib/api';
+import { useSession } from '../lib/auth';
 import { FIVE_PLAN_GRID, FREE_LIMITS, formatPhp } from '../lib/plan';
 import { proDaysLeft } from '../lib/referral';
 import { cn } from '../lib/utils';
-import { STUDENT_PLAN_ID, type Payment, type Plan, type PlansResponse } from '../shared/billing';
+import { PROMO_HASH_RE, STUDENT_PLAN_ID, type Payment, type Plan, type PlansResponse } from '../shared/billing';
 import { STUDENT_CODE_HASH_RE } from '../shared/emails';
 
 const dateFmt = new Intl.DateTimeFormat('en-PH', { month: 'short', day: 'numeric', year: 'numeric' });
@@ -52,6 +53,11 @@ const Plans: React.FC = () => {
   // The student email's button links here with its code; open checkout with it filled in, once.
   const [studentCode, setStudentCode] = useState(() => STUDENT_CODE_HASH_RE.exec(window.location.hash)?.[1] ?? null);
   const linkHandled = useRef(false);
+  // From an offer banner or a shared /plans#promo=CODE link; filled in at checkout.
+  const [promoCode, setPromoCode] = useState<string | null>(null);
+  const { hash } = useLocation();
+  const navigate = useNavigate();
+  const { offer } = useSession();
 
   const load = useCallback((silent = false) => {
     if (!silent) setError(null);
@@ -72,6 +78,15 @@ const Plans: React.FC = () => {
     window.history.replaceState(window.history.state, '', window.location.pathname);
     setCheckoutPlan(data.plans.find((p) => p.id === STUDENT_PLAN_ID && p.active) ?? null);
   }, [data, studentCode]);
+
+  useEffect(() => {
+    const code = PROMO_HASH_RE.exec(hash)?.[1].toUpperCase();
+    if (!data || !code) return;
+    navigate('/plans', { replace: true });
+    setPromoCode(code);
+    // A one-plan offer goes straight to that plan's checkout.
+    if (offer?.code === code && offer.plan) setCheckoutPlan(data.plans.find((p) => p.id === offer.plan?.id && p.active) ?? null);
+  }, [data, hash, offer, navigate]);
 
   if (error) {
     return (
@@ -133,6 +148,11 @@ const Plans: React.FC = () => {
                 </div>
               </div>
             </div>
+          )}
+          {promoCode && (
+            <p role="status" className="rounded-2xl bg-blue-50 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-900 px-5 py-4 text-sm text-slate-800 dark:text-slate-100">
+              Promo code <strong>{promoCode}</strong> will be filled in when you choose a plan.
+            </p>
           )}
         </header>
 
@@ -284,6 +304,7 @@ const Plans: React.FC = () => {
         methods={activeMethods}
         studentEmail={data.studentEmail}
         studentCode={studentCode}
+        promoCode={promoCode}
         onClose={() => {
           setCheckoutPlan(null);
           setStudentCode(null);

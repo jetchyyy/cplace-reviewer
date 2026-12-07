@@ -1,9 +1,11 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Check, Copy, Pencil, Plus, RefreshCw, Sparkles, Trash2 } from 'lucide-react';
+import { Check, Copy, Megaphone, Pencil, Plus, RefreshCw, Sparkles, Trash2 } from 'lucide-react';
 import { api } from '../../lib/api';
 import { formatPhp } from '../../lib/plan';
 import { cn } from '../../lib/utils';
-import type { AdminBillingResponse, Plan, PromoCode, PromoKind } from '../../shared/billing';
+import { OFFER_TEXT_MAX, type AdminBillingResponse, type Plan, type PromoCode, type PromoKind } from '../../shared/billing';
+import { OfferBanner } from '../../components/layout/OfferBanner';
+import { offerHeadline } from '../../lib/offer';
 import { Dialog } from './Dialog';
 import {
   buildCreatePromoPayload,
@@ -14,6 +16,7 @@ import {
   formatPromoWindow,
   generatePromoCode,
   getPromoStatus,
+  localInputToIso,
   matchesPromoFilter,
   previewPromoPlans,
   promoToDraft,
@@ -35,6 +38,8 @@ const STATUS_META: Record<PromoStatus, { label: string; tone: 'green' | 'orange'
   off: { label: 'Off', tone: 'default' },
 };
 
+const BANNER_PLACES = { both: 'Banner: landing page and app', landing: 'Banner: landing page', app: 'Banner: app' };
+
 const PromoCard: React.FC<{
   promo: PromoCode;
   status: PromoStatus;
@@ -42,9 +47,10 @@ const PromoCard: React.FC<{
   canEdit: boolean;
   busy: boolean;
   onToggleActive: (promo: PromoCode) => void;
+  onToggleBanner: (promo: PromoCode) => void;
   onEdit: (promo: PromoCode) => void;
   onDelete: (promo: PromoCode) => void;
-}> = ({ promo, status, plans, canEdit, busy, onToggleActive, onEdit, onDelete }) => {
+}> = ({ promo, status, plans, canEdit, busy, onToggleActive, onToggleBanner, onEdit, onDelete }) => {
   const [copied, setCopied] = useState(false);
   const timerRef = useRef<number | null>(null);
 
@@ -80,6 +86,7 @@ const PromoCard: React.FC<{
             </span>
             <Badge tone="orange">{formatPromoDiscount(promo.kind, promo.value)}</Badge>
             <Badge tone={statusInfo.tone}>{statusInfo.label}</Badge>
+            {promo.banner && <Badge tone="orange">{BANNER_PLACES[promo.banner]}</Badge>}
           </div>
         </div>
         <Btn onClick={copyCode} aria-label={`Copy promo code ${promo.code}`} className="shrink-0">
@@ -152,6 +159,9 @@ const PromoCard: React.FC<{
           <Btn disabled={busy} onClick={() => onToggleActive(promo)} aria-pressed={promo.active}>
             {promo.active ? 'Turn off' : 'Turn on'}
           </Btn>
+          <Btn disabled={busy} onClick={() => onToggleBanner(promo)}>
+            <Megaphone className="w-4 h-4" /> {promo.banner ? 'Hide banner' : 'Show banner'}
+          </Btn>
           <Btn disabled={busy} onClick={() => onEdit(promo)}>
             <Pencil className="w-4 h-4" /> Edit
           </Btn>
@@ -221,6 +231,18 @@ const Promos: React.FC = () => {
     if (selected !== null && selected.length === 0) return [];
     return previewPromoPlans(paidPlans, selected, form.kind, n);
   }, [form.value, form.kind, form.allPlans, form.planIds, paidPlans]);
+
+  // What the banner will say, from what's typed so far.
+  const onePlan = livePreviews.length === 1 ? livePreviews[0] : null;
+  const bannerDraft = {
+    id: 0,
+    code: (editing?.code ?? form.code.trim()) || 'CODE',
+    text: form.bannerText.trim() || null,
+    kind: form.kind,
+    value: Number(form.value) || 0,
+    endsAt: localInputToIso(form.endsAt),
+    plan: onePlan && { id: onePlan.planId, name: onePlan.planName, originalPhp: onePlan.originalPhp, finalPhp: onePlan.finalPhp },
+  };
 
   const openCreate = () => {
     setEditing(null);
@@ -316,6 +338,17 @@ const Promos: React.FC = () => {
     );
   };
 
+  const toggleBanner = (promo: PromoCode) => {
+    setNotice(null);
+    toggleAction.run(
+      () => api(`/api/admin/promos/${promo.id}`, { method: 'PATCH', body: { banner: promo.banner ? null : 'both' } }),
+      () => {
+        setNotice(promo.banner ? `The "${promo.code}" banner is hidden.` : `The "${promo.code}" banner shows whenever the code is active.`);
+        promos.reload();
+      },
+    );
+  };
+
   const confirmDelete = async () => {
     if (!deleting) return;
     setDeletingBusy(true);
@@ -342,7 +375,7 @@ const Promos: React.FC = () => {
     <>
       <PageTitle
         title="Promo codes"
-        sub="Create percentage or fixed-peso discount codes reviewees can enter at checkout."
+        sub="Create percentage or fixed-peso discount codes reviewees can enter at checkout, and show one as a banner."
         actions={
           <div className="flex flex-wrap items-center gap-2">
             <Btn onClick={promos.reload} disabled={promos.loading}>
@@ -397,6 +430,7 @@ const Promos: React.FC = () => {
               canEdit={canEdit}
               busy={toggleAction.busy}
               onToggleActive={toggleActive}
+              onToggleBanner={toggleBanner}
               onEdit={openEdit}
               onDelete={(p) => {
                 setDeleteError(null);
@@ -697,6 +731,38 @@ const Promos: React.FC = () => {
               />
             </button>
           </div>
+
+          {/* Offer banner */}
+          <fieldset className="rounded-xl border border-slate-200 dark:border-slate-800 p-3.5 space-y-3">
+            <legend className="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400 px-1">Offer banner</legend>
+            <label className="block text-sm">
+              <span className="text-slate-600 dark:text-slate-300">Show this code in a banner</span>
+              <select value={form.banner} onChange={(e) => setForm((f) => ({ ...f, banner: e.target.value as PromoFormDraft['banner'] }))} className={`${field} mt-1`}>
+                <option value="">No banner</option>
+                <option value="both">Landing page and app</option>
+                <option value="landing">Landing page only</option>
+                <option value="app">App only</option>
+              </select>
+            </label>
+            {form.banner && (
+              <>
+                <label className="block text-sm">
+                  <span className="text-slate-600 dark:text-slate-300">Banner text (optional)</span>
+                  <input
+                    value={form.bannerText}
+                    onChange={(e) => setForm((f) => ({ ...f, bannerText: e.target.value }))}
+                    maxLength={OFFER_TEXT_MAX}
+                    placeholder={bannerDraft.value ? offerHeadline({ ...bannerDraft, text: null }) : 'Written for you from the price'}
+                    className={`${field} mt-1`}
+                  />
+                </label>
+                <div className="rounded-xl overflow-hidden"><OfferBanner offer={bannerDraft} preview /></div>
+                <p className="text-xs text-slate-500 dark:text-slate-400">
+                  Set an end date to show a countdown. In the app it shows on Home and Plans, but not to people who already have Pro or have used the code. If several are live, the newest code shows.
+                </p>
+              </>
+            )}
+          </fieldset>
 
           {/* Internal note */}
           <label className="block text-sm">

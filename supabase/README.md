@@ -32,6 +32,7 @@ in order (or `supabase db push` with the CLI):
    is reviewed, and limits how many emails one address can get.
 12. `20261207000003_push_notifications.sql`: push notifications. Also run `npm run push:keys`
    once; it saves the `VAPID_JWK` secret on the Worker.
+13. `20261207000004_offer_banner.sql`: promo code offer banner on the landing page and in the app.
 
 Then make yourself the first admin (use your CEEPA account's email):
 

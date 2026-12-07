@@ -11,6 +11,7 @@ import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 import BottomNav from './components/layout/BottomNav';
 import AnnouncementBanner from './components/layout/AnnouncementBanner';
+import { OfferBanner } from './components/layout/OfferBanner';
 
 // Pages
 // Each page is its own file, downloaded when first opened, so the landing
@@ -52,6 +53,7 @@ const LiveHub = lazy(() => import('./pages/play/live/LiveHub'));
 const LiveRoom = lazy(() => import('./pages/play/live/LiveRoom'));
 
 import { useSession } from './lib/auth';
+import { PROMO_HASH_RE } from './shared/billing';
 import { STUDENT_CODE_HASH_RE } from './shared/emails';
 import { isStandaloneMode } from './lib/pwaInstall';
 import { AuthProvider } from './components/auth/AuthProvider';
@@ -108,6 +110,11 @@ const RequireSession: React.FC<{ children: React.ReactNode; staff?: boolean }> =
     if (pathname.startsWith('/play/live/')) rememberReturnPath(pathname);
     // The button in a student code email.
     if (pathname === '/plans' && STUDENT_CODE_HASH_RE.test(hash)) rememberReturnPath(pathname + hash);
+    // An offer banner or shared promo link: sign up first, then back to the plans with the code.
+    if (pathname === '/plans' && PROMO_HASH_RE.test(hash) && !signedOutToLogin) {
+      rememberReturnPath(pathname + hash);
+      return <Navigate to={isStandaloneMode() ? '/login' : '/signup'} replace />;
+    }
     const to = staff || signedOutToLogin || isStandaloneMode() ? '/login' : '/welcome';
     return <Navigate to={to} replace />;
   }
@@ -143,6 +150,8 @@ const Splash: React.FC = () => {
 const AppShell: React.FC = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [streak, setStreak] = useState(0);
+  const { offer } = useSession();
+  const { pathname } = useLocation();
 
   useEffect(() => {
     // Read daily streak on load
@@ -187,6 +196,8 @@ const AppShell: React.FC = () => {
         <div className="flex-1 flex flex-col min-w-0 md:h-full md:overflow-hidden">
           <Navbar streak={streak} />
           <AnnouncementBanner />
+          {/* Only here, so it never interrupts a quiz or game. */}
+          {(pathname === '/' || pathname === '/plans') && <OfferBanner offer={offer} />}
           
           <main className="flex-1 flex flex-col md:overflow-y-auto md:overscroll-contain md:pb-[env(safe-area-inset-bottom)]">
             {/* Inside the shell, keep the sidebar and top bar while a page loads. */}

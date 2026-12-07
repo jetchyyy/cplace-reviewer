@@ -14,6 +14,7 @@ import {
   isSchoolEmail,
   ORG_TYPES,
   PRO_MAX_DAYS,
+  OFFER_TEXT_MAX,
   PROMO_CODE_RE,
   QR_MAX_CHARS,
   STUDENT_PROOF_MAX_CHARS,
@@ -24,6 +25,7 @@ import {
   type PartnerInquiry,
   type PartnerInquiryBody,
   type Plan,
+  type Offer,
   type PromoCode,
   type SubmitPaymentBody,
 } from '../src/shared/billing';
@@ -310,9 +312,14 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
 
     case 'GET /api/plans/public': {
       // Plan cards for the landing page (no payment details). Empty until the secret key is set.
-      if (!env.SUPABASE_SECRET_KEY) return json({ plans: [] }, 200, 'public, max-age=300');
-      const { data } = await serviceClient(env).from('plans').select('*').eq('active', true).order('sort');
-      return json({ plans: (data ?? []).map(toPlan) }, 200, 'public, max-age=300');
+      if (!env.SUPABASE_SECRET_KEY) return json({ plans: [], offer: null }, 200, 'public, max-age=60');
+      const svc = serviceClient(env);
+      const [plans, offer] = await Promise.all([
+        svc.from('plans').select('*').eq('active', true).order('sort'),
+        svc.rpc('live_offer', { p_place: 'landing' }),
+      ]);
+      // Short cache, so an offer turned off in the dashboard goes away within a minute.
+      return json({ plans: (plans.data ?? []).map(toPlan), offer: (offer.data as Offer | null) ?? null }, 200, 'public, max-age=60');
     }
 
     case 'GET /api/plans': {
@@ -563,11 +570,12 @@ async function me(sb: SupabaseClient): Promise<Response> {
   const user = data.user;
   if (!user) return json({ user: null } satisfies MeResponse);
 
-  const [profileRes, stateRes, annRes] = await Promise.all([
+  const [profileRes, stateRes, annRes, offerRes] = await Promise.all([
     // select('*') keeps working if the admin migration hasn't been run yet (no role/suspended columns).
     sb.from('profiles').select('*').eq('id', user.id).maybeSingle(),
     sb.from('user_state').select('key, data').eq('user_id', user.id),
     sb.from('announcements').select('id, message, link_url, link_label, tone').order('starts_at', { ascending: false }).limit(1).maybeSingle(),
+    sb.rpc('live_offer', { p_place: 'app' }),
   ]);
   if (profileRes.error || stateRes.error) throw new Error('Could not load account data');
 
@@ -596,6 +604,8 @@ async function me(sb: SupabaseClient): Promise<Response> {
       : null,
     state: stateRes.data,
     announcement: a ? { id: a.id, message: a.message, linkUrl: a.link_url, linkLabel: a.link_label, tone: a.tone } : null,
+    // People who already have Pro aren't shown offers.
+    offer: r?.pro_until && Date.parse(r.pro_until) > Date.now() ? null : ((offerRes.data as Offer | null) ?? null),
   } satisfies MeResponse);
 }
 
@@ -971,6 +981,8 @@ async function adminRoute(request: Request, url: URL, env: Env, sb: SupabaseClie
         endsAt: r.ends_at,
         active: r.active,
         note: r.note,
+        banner: r.banner ?? null,
+        bannerText: r.banner_text ?? null,
         createdAt: r.created_at,
         uses: stats.get(r.id)?.uses ?? 0,
         approvedUses: stats.get(r.id)?.approved ?? 0,
@@ -1292,6 +1304,8 @@ function cleanPromo(b: Row, partial: boolean) {
   if (row.starts_at && row.ends_at && row.ends_at <= row.starts_at) throw new HttpError(400, 'The end date must be after the start date.');
   if ('active' in b || !partial) row.active = b.active !== false;
   if (need('note')) row.note = optStr(b.note, 200);
+  if ('banner' in b) row.banner = b.banner === 'both' || b.banner === 'landing' || b.banner === 'app' ? b.banner : null;
+  if ('bannerText' in b) row.banner_text = optStr(b.bannerText, OFFER_TEXT_MAX);
   return row;
 }
 

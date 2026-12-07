@@ -11,6 +11,7 @@ import {
   takePendingProfile,
   toApiProfile,
 } from '../../lib/sync';
+import type { Offer } from '../../shared/billing';
 import type { Announcement, MeResponse } from '../../shared/sync-keys';
 import { pausePush } from '../../lib/push';
 import { clearRefCode, readRefCode } from '../../lib/referral';
@@ -24,6 +25,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const [session, setSession] = useState<Session | null>(null);
   const [signedOutToLogin, setSignedOutToLogin] = useState(false);
   const [announcement, setAnnouncement] = useState<Announcement | null>(null);
+  const [offer, setOffer] = useState<Offer | null>(null);
   const stopSyncRef = useRef<(() => void) | null>(null);
   const sessionRef = useRef<Session | null>(null);
 
@@ -106,6 +108,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     await pushState().catch((e) => console.warn('First sync failed; will retry.', e)); // uploads pre-login progress
 
     setAnnouncement(me.announcement ?? null);
+    setOffer(me.offer ?? null);
     begin({
       userId: me.user.id,
       name: me.user.name,
@@ -136,8 +139,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   }, [reset]);
 
   const value = useMemo(
-    () => ({ status, session, signOut, signedOutToLogin, refresh, announcement }),
-    [status, session, signOut, signedOutToLogin, refresh, announcement],
+    () => ({ status, session, signOut, signedOutToLogin, refresh, announcement, offer }),
+    [status, session, signOut, signedOutToLogin, refresh, announcement, offer],
   );
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 };

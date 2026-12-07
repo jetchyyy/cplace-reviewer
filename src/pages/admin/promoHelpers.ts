@@ -1,5 +1,5 @@
 import { formatPhp } from '../../lib/plan';
-import { PROMO_CODE_RE, type Plan, type PromoCode, type PromoCodeInput, type PromoKind } from '../../shared/billing';
+import { PROMO_CODE_RE, type Plan, type PromoCode, type OfferPlace, type PromoCodeInput, type PromoKind } from '../../shared/billing';
 
 export type PromoStatus = 'active' | 'scheduled' | 'expired' | 'used_up' | 'off';
 export type PromoFilter = 'all' | 'active' | 'ended' | 'off';
@@ -16,6 +16,9 @@ export interface PromoFormDraft {
   endsAt: string;
   active: boolean;
   note: string;
+  /** '' = no banner. */
+  banner: OfferPlace | '';
+  bannerText: string;
 }
 
 export interface PromoDiscountPreview {
@@ -167,6 +170,8 @@ export function emptyPromoDraft(): PromoFormDraft {
     endsAt: '',
     active: true,
     note: '',
+    banner: '',
+    bannerText: '',
   };
 }
 
@@ -183,6 +188,8 @@ export function promoToDraft(promo: PromoCode): PromoFormDraft {
     endsAt: isoToLocalInput(promo.endsAt),
     active: promo.active,
     note: promo.note ?? '',
+    banner: promo.banner ?? '',
+    bannerText: promo.bannerText ?? '',
   };
 }
 
@@ -268,6 +275,8 @@ function validateEditableFields(
       endsAt,
       active: draft.active,
       note: note || null,
+      banner: draft.banner || null,
+      bannerText: draft.bannerText.trim() || null,
     },
     error: null,
   };

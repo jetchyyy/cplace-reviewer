@@ -1,8 +1,7 @@
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Check, Gift } from 'lucide-react';
-import { api } from '../../lib/api';
 import { FIVE_PLAN_GRID, FREE_LIMITS, formatPhp } from '../../lib/plan';
 import { cn } from '../../lib/utils';
 import type { Plan } from '../../shared/billing';
@@ -35,26 +34,9 @@ function gridColsFor(count: number): string {
   return 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-4';
 }
 
-/** Public pricing cards (data-driven from /api/plans/public with static fallback) and referral strip. */
-export const PricingSection: React.FC = () => {
-  const [plans, setPlans] = useState<Plan[] | null>(null);
+/** Public pricing cards (null while loading, static fallback when empty) and referral strip. */
+export const PricingSection: React.FC<{ plans: Plan[] | null }> = ({ plans }) => {
   const reduce = useReducedMotion();
-
-  useEffect(() => {
-    let cancelled = false;
-    api<{ plans?: Plan[] }>('/api/plans/public')
-      .then((r) => {
-        if (cancelled) return;
-        const active = Array.isArray(r.plans) ? r.plans.filter((p) => p.active) : [];
-        setPlans(active);
-      })
-      .catch(() => {
-        if (!cancelled) setPlans([]);
-      });
-    return () => {
-      cancelled = true;
-    };
-  }, []);
 
   const scrollToPartner = (e: React.MouseEvent<HTMLAnchorElement>) => {
     const el = document.getElementById('partner');

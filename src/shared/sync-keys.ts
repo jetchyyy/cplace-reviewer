@@ -1,3 +1,5 @@
+import type { Offer } from './billing';
+
 /**
  * localStorage keys mirrored to the account (shared by the app and the Worker,
  * which rejects anything else). The theme stays per device and is not synced.
@@ -56,6 +58,7 @@ export interface MeResponse {
   profile?: ApiProfile | null;
   state?: { key: string; data: unknown }[];
   announcement?: Announcement | null;
+  offer?: Offer | null;
   /** The account was suspended by an admin (the session has been ended). */
   suspended?: boolean;
 }

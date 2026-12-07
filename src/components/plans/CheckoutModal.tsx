@@ -18,12 +18,14 @@ interface CheckoutModalProps {
   studentEmail: string | null;
   /** Code from the student email's button. */
   studentCode: string | null;
+  /** Code from an offer banner or link, applied when checkout opens. */
+  promoCode: string | null;
   onClose: () => void;
   onSubmitted: () => void;
 }
 
 /** Manual payment checkout dialog (full-screen sheet on phone, modal on desktop). */
-export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, studentEmail, studentCode, onClose, onSubmitted }) => {
+export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, studentEmail, studentCode, promoCode, onClose, onSubmitted }) => {
   const { session } = useSession();
   const [methodId, setMethodId] = useState<number | null>(methods[0]?.id ?? null);
   const [referenceNo, setReferenceNo] = useState('');
@@ -46,6 +48,8 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, stu
   defaultPayerRef.current = session?.name ?? '';
 
   const planId = plan?.id ?? null;
+  const openPlanId = useRef(planId);
+  openPlanId.current = planId;
   const [justVerified, setJustVerified] = useState<string | null>(null);
   const [studentProof, setStudentProof] = useState<string | null>(null);
   const schoolEmail = justVerified ?? studentEmail;
@@ -63,10 +67,11 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, stu
     setCopied(false);
     setError(null);
     setDoneDays(null);
-    setPromoOpen(false);
-    setPromoInput('');
+    setPromoOpen(Boolean(promoCode));
+    setPromoInput(promoCode ?? '');
     setPromo(null);
     setPromoError(null);
+    if (promoCode) void applyPromo(promoCode);
     setStudentProof(null);
     const frame = window.requestAnimationFrame(() => dialogRef.current?.focus());
     return () => {
@@ -90,14 +95,15 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, stu
   /** A 100%-off code: nothing to pay, so no payment details are needed. */
   const free = promo !== null && total === 0;
 
-  const applyPromo = async () => {
+  const applyPromo = async (input: string) => {
     if (!plan) return;
-    const code = promoInput.trim().toUpperCase();
+    const code = input.trim().toUpperCase();
     if (!PROMO_CODE_RE.test(code)) return setPromoError('Enter the promo code exactly as given.');
     setPromoBusy(true);
     setPromoError(null);
     try {
       const q = await api<PromoQuote>('/api/promo/quote', { body: { planId: plan.id, code } });
+      if (openPlanId.current !== plan.id) return; // closed or switched plans meanwhile
       if (q.ok) setPromo(q);
       else setPromoError(q.error ?? 'That promo code isn’t valid.');
     } catch (err) {
@@ -307,7 +313,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, stu
                           onKeyDown={(e) => {
                             if (e.key === 'Enter') {
                               e.preventDefault();
-                              void applyPromo();
+                              void applyPromo(promoInput);
                             }
                           }}
                           placeholder="PROMO CODE"
@@ -315,7 +321,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, stu
                           autoComplete="off"
                           autoCapitalize="characters"
                         />
-                        <Button type="button" variant="secondary" onClick={applyPromo} disabled={promoBusy || !promoInput} className="shrink-0">
+                        <Button type="button" variant="secondary" onClick={() => applyPromo(promoInput)} disabled={promoBusy || !promoInput} className="shrink-0">
                           {promoBusy ? 'Checking…' : 'Apply'}
                         </Button>
                       </div>

@@ -9,6 +9,8 @@ import { SITE_CERTS, SITE_GAMES, SITE_RESOURCES, SITE_STATS, SITE_SUBJECTS } fro
 import { api } from '../lib/api';
 import { APP_NAME } from '../lib/brand';
 import { cn } from '../lib/utils';
+import type { Offer, Plan } from '../shared/billing';
+import { OfferBanner } from '../components/layout/OfferBanner';
 import { CountUp, Reveal, ScrollProgress, WordRise } from '../components/landing/motion';
 import { EASE, EASE_EXPO, stagger } from '../components/landing/tokens';
 import { TryQuestion } from '../components/landing/TryQuestion';
@@ -43,6 +45,18 @@ export const Landing: React.FC = () => {
       .catch(() => undefined);
   }, []);
 
+  // Plan prices and the live offer banner.
+  const [plans, setPlans] = useState<Plan[] | null>(null);
+  const [offer, setOffer] = useState<Offer | null>(null);
+  useEffect(() => {
+    api<{ plans?: Plan[]; offer?: Offer | null }>('/api/plans/public')
+      .then((r) => {
+        setPlans(Array.isArray(r.plans) ? r.plans.filter((p) => p.active) : []);
+        setOffer(r.offer ?? null);
+      })
+      .catch(() => setPlans([]));
+  }, []);
+
   // Header slides away while scrolling down and returns on the way up.
   const { scrollY } = useScroll();
   const [hideHeader, setHideHeader] = useState(false);
@@ -62,6 +76,8 @@ export const Landing: React.FC = () => {
     <MotionConfig reducedMotion="user">
       <div className="min-h-dvh w-full overflow-x-clip bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 font-sans">
         <ScrollProgress />
+
+        <OfferBanner offer={offer} />
 
         {/* Top bar */}
         <motion.header
@@ -324,7 +340,7 @@ export const Landing: React.FC = () => {
           {/* Pricing & referral strip */}
           <section id="pricing" className="scroll-mt-20 max-w-6xl mx-auto px-4 md:px-6 py-12">
             <SectionHead eyebrow="Pricing" title="Start free. Go Pro when you're ready." />
-            <PricingSection />
+            <PricingSection plans={plans} />
           </section>
 
           {/* Schools & councils */}
