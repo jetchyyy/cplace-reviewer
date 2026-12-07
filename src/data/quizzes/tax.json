@@ -2053,15 +2053,15 @@
     "question": "A VAT-registered exporter filed a timely administrative claim for refund of unutilized input VAT attributable to zero-rated sales within 2 years after the close of the taxable quarter. Under NIRC Sec. 112 as amended by the EOPT Act (RA 11976) and RR 5-2024, how does the BIR process the claim, and what is the taxpayer's judicial remedy if the BIR fails to act?",
     "options": [
       "All claims undergo mandatory full audit; the BIR has 180 days to decide, and the taxpayer may not appeal inaction to the CTA",
-      "Claims are classified as low-, medium-, or high-risk; the BIR has 90 days from complete document submission to decide, and the taxpayer may appeal to the CTA within 30 days from receipt of denial or from the expiration of the 90-day period in case of inaction",
+      "Claims are classified as low-, medium-, or high-risk; the BIR has 90 days from complete document submission to decide, and the taxpayer may appeal to the CTA within 30 days from the expiration of the 90-day period in case of inaction",
       "The BIR has 120 days to decide, and the taxpayer has 60 days from inaction to appeal to the Secretary of Finance",
       "Low-risk claims are paid without any BIR review, while medium- and high-risk claims have a 2-year BIR processing period"
     ],
     "answer": 1,
-    "explanation": "Under NIRC Sec. 112(A) and (C) as amended by the EOPT Act (RA 11976) and RR 5-2024:\n1. Risk-based processing: VAT refund claims are classified into low-, medium-, and high-risk tiers based on claim amount, filing history, and tax compliance.\n2. Decision period: The BIR has ninety (90) days from the submission of complete supporting documents to grant or deny the claim.\n3. Judicial appeal: EOPT explicitly restored the taxpayer's right to appeal to the Court of Tax Appeals (CTA) within thirty (30) days from receipt of a full/partial denial OR from the expiration of the 90-day period in case of BIR inaction.\n\n(The 180-day CIR window applies to erroneously paid taxes under Secs. 204(C) and 229, not Sec. 112 VAT refunds.)",
+    "explanation": "Under NIRC Sec. 112(A) and (C) as amended by the EOPT Act (RA 11976) and RR 5-2024:\n1. Risk-based processing: VAT refund claims are classified into low-, medium-, and high-risk tiers based on claim amount, filing history, and tax compliance.\n2. Decision period: The BIR has ninety (90) days from the submission of complete supporting documents to grant or deny the claim.\n3. Inaction: EOPT restored the taxpayer's right to appeal to the Court of Tax Appeals (CTA) within thirty (30) days from the expiration of the 90-day period.\n4. Denial: under CREATE MORE (RA 12066) and RR 8-2025, the taxpayer first asks the CIR to reconsider within fifteen (15) days from receipt. The CIR has 15 days to act, and the taxpayer then has 30 days to appeal to the CTA.\n\n(The 180-day CIR window applies to erroneously paid taxes under Secs. 204(C) and 229, not Sec. 112 VAT refunds.)",
     "difficulty": "hard",
     "topic": "Tax Remedies, Assessment & Judicial Appeals",
-    "reference": "NIRC Sec. 112(A) and (C) as amended by RA 11976 (EOPT); RR 5-2024"
+    "reference": "NIRC Sec. 112(A) and (C) as amended by RA 11976 (EOPT) and RA 12066 (CREATE MORE); RR 5-2024; RR 8-2025"
   },
   {
     "id": "tax-130",
