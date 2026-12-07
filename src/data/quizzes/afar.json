@@ -282,7 +282,7 @@
       "P40,000"
     ],
     "answer": 0,
-    "explanation": "Under a two-trigger-point backflush costing system (purchase and completion):\n\nStep 1: Raw materials purchased are debited to Raw and In Process (RIP) Inventory = P220,000.\nStep 2: Upon completion of 5,000 units, standard direct materials cost is backflushed out of RIP into Finished Goods:\n5,000 units x P40 = P200,000.\nStep 3: Ending RIP Inventory = P220,000 - P200,000 = P20,000.\n\nNote: Conversion costs are accumulated in Conversion Cost Control (P310,000) and applied upon completion (5,000 x P60 = P300,000), leaving P10,000 underapplied conversion cost; they do not pass through RIP. Ending Finished Goods is 400 units x P100 = P40,000.",
+    "explanation": "Under a three-trigger-point backflush costing system (purchase, completion, and sale):\n\nStep 1: Raw materials purchased are debited to Raw and In Process (RIP) Inventory = P220,000.\nStep 2: Upon completion of 5,000 units, standard direct materials cost is backflushed out of RIP into Finished Goods:\n5,000 units x P40 = P200,000.\nStep 3: Ending RIP Inventory = P220,000 - P200,000 = P20,000.\n\nNote: Conversion costs are accumulated in Conversion Cost Control (P310,000) and applied upon completion (5,000 x P60 = P300,000), leaving P10,000 underapplied conversion cost; they do not pass through RIP. Ending Finished Goods is 400 units x P100 = P40,000.",
     "difficulty": "medium",
     "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
     "reference": "Cost Accounting (Backflush / JIT Costing)"
