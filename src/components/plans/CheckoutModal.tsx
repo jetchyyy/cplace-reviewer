@@ -45,8 +45,10 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, stu
 
   const planId = plan?.id ?? null;
   const [justVerified, setJustVerified] = useState<string | null>(null);
+  const [studentProof, setStudentProof] = useState<string | null>(null);
   const schoolEmail = justVerified ?? studentEmail;
   const isStudentPlan = planId === STUDENT_PLAN_ID;
+  const studentVerified = Boolean(schoolEmail || studentProof);
 
   // Reset form and manage focus only when opening or switching plans (not when parent refreshes data).
   useEffect(() => {
@@ -63,6 +65,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, stu
     setPromoInput('');
     setPromo(null);
     setPromoError(null);
+    setStudentProof(null);
     const frame = window.requestAnimationFrame(() => dialogRef.current?.focus());
     return () => {
       window.cancelAnimationFrame(frame);
@@ -143,6 +146,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, stu
         payerName: free ? '' : payer,
         note: note.trim() || undefined,
         promoCode: promo?.code,
+        studentProof: isStudentPlan && !schoolEmail ? (studentProof ?? undefined) : undefined,
       };
       await api('/api/payments', { body: payload });
       setDoneDays(plan.durationDays ?? 0);
@@ -247,15 +251,30 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, stu
                     </div>
                   </div>
 
-                  {/* The school email comes before payment, so nobody pays and then finds out they don't qualify. */}
-                  {isStudentPlan && !schoolEmail ? (
-                    <StudentEmailStep onVerified={setJustVerified} />
+                  {/* The school email or ID comes before payment, so nobody pays and then finds out they don't qualify. */}
+                  {isStudentPlan && !studentVerified ? (
+                    <StudentEmailStep onVerified={setJustVerified} onProofSelected={setStudentProof} />
                   ) : (
                   <>
                   {isStudentPlan && (
-                    <p className="flex items-center gap-1.5 text-sm text-green-700 dark:text-green-400 break-all">
-                      <Check className="w-4 h-4 shrink-0" /> Student confirmed: {schoolEmail}
-                    </p>
+                    schoolEmail ? (
+                      <p className="flex items-center gap-1.5 text-sm text-green-700 dark:text-green-400 break-all">
+                        <Check className="w-4 h-4 shrink-0" /> Student confirmed: {schoolEmail}
+                      </p>
+                    ) : (
+                      <div className="flex items-center justify-between gap-2 text-sm text-green-700 dark:text-green-400">
+                        <span className="flex items-center gap-1.5">
+                          <Check className="w-4 h-4 shrink-0" /> School ID / proof attached
+                        </span>
+                        <button
+                          type="button"
+                          onClick={() => setStudentProof(null)}
+                          className="text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline shrink-0"
+                        >
+                          Change
+                        </button>
+                      </div>
+                    )
                   )}
 
                   {/* Promo code */}

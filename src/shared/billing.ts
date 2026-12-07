@@ -9,6 +9,20 @@ export const STUDENT_PLAN_ID = 'student';
  */
 export const SCHOOL_EMAIL_RE = /^[a-z0-9._%-]{1,64}@([a-z0-9-]+\.)+edu(\.ph)?$/;
 
+/** Known non-.edu school email domains (e.g. PHINMA Education schools use @phinmaed.com). */
+export const SCHOOL_EMAIL_DOMAINS = ['phinmaed.com'] as const;
+
+const GENERAL_EMAIL_RE = /^[a-z0-9._%-]{1,64}@([a-z0-9-]+\.)+[a-z]{2,}$/;
+
+/** True for .edu.ph, .edu, or allowlisted school email domains (no "+" tags). */
+export function isSchoolEmail(raw: string): boolean {
+  const email = raw.trim().toLowerCase();
+  if (SCHOOL_EMAIL_RE.test(email)) return true;
+  if (!GENERAL_EMAIL_RE.test(email)) return false;
+  const domain = email.slice(email.indexOf('@') + 1);
+  return SCHOOL_EMAIL_DOMAINS.some((d) => domain === d || domain.endsWith(`.${d}`));
+}
+
 export type PlanKind = 'free' | 'paid' | 'custom';
 
 export interface Plan {
@@ -69,6 +83,8 @@ export interface AdminPayment extends Payment {
   userEmail: string | null;
   userName: string | null;
   proUntil: string | null;
+  /** Optional data:image URL of a school ID / enrollment proof for student plan payments. */
+  studentProof?: string | null;
 }
 
 /** GET /api/plans */
@@ -90,6 +106,8 @@ export interface SubmitPaymentBody {
   payerName: string;
   note?: string;
   promoCode?: string;
+  /** Optional data:image URL of a school ID / enrollment proof when applying without a school email. */
+  studentProof?: string;
 }
 
 export const ORG_TYPES = ['school', 'council', 'review-center', 'jpia', 'other'] as const;
@@ -138,8 +156,9 @@ export type PaymentMethodInput = Omit<PaymentMethod, 'id'>;
 /** Body for PATCH /api/admin/plans/:id (any subset; id and kind can't change). */
 export type PlanInput = Partial<Omit<Plan, 'id' | 'kind'>>;
 
-/** Largest QR data URL the database accepts (characters). */
+/** Largest QR or student proof data URL the database accepts (characters). */
 export const QR_MAX_CHARS = 700_000;
+export const STUDENT_PROOF_MAX_CHARS = QR_MAX_CHARS;
 
 export type PromoKind = 'percent' | 'fixed';
 

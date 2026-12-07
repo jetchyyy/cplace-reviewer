@@ -46,6 +46,7 @@ const PaymentCard: React.FC<{
   onReject?: (p: AdminPayment) => void;
 }> = ({ p, canEdit, onApprove, onReject }) => {
   const [copied, setCopied] = useState(false);
+  const [proofExpanded, setProofExpanded] = useState(false);
   const timerRef = useRef<number | null>(null);
 
   useEffect(() => {
@@ -151,6 +152,31 @@ const PaymentCard: React.FC<{
           <span className="text-xs font-semibold text-slate-500 dark:text-slate-400 block mb-0.5">Note from payer</span>
           {p.note}
         </p>
+      )}
+
+      {p.studentProof && (
+        <div className="mt-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 p-3 space-y-2">
+          <div className="flex items-center justify-between gap-2">
+            <span className="text-xs font-semibold text-slate-600 dark:text-slate-300">
+              Student ID / enrollment proof
+            </span>
+            <button
+              type="button"
+              onClick={() => setProofExpanded((v) => !v)}
+              className="text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              {proofExpanded ? 'Shrink' : 'Expand'}
+            </button>
+          </div>
+          <img
+            src={p.studentProof}
+            alt="Student ID or enrollment proof"
+            onClick={() => setProofExpanded((v) => !v)}
+            className={`rounded-lg bg-white dark:bg-slate-900 object-contain cursor-pointer ${
+              proofExpanded ? 'w-full max-h-[32rem]' : 'max-h-48'
+            }`}
+          />
+        </div>
       )}
 
       {(p.reviewedAt || p.adminNote) && (

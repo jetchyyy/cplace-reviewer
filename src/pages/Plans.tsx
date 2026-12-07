@@ -245,8 +245,9 @@ const Plans: React.FC = () => {
             </FaqItem>
             {activePlans.some((p) => p.id === STUDENT_PLAN_ID) && (
               <FaqItem question="Who can get the student plan?">
-                Enrolled students with a school email ending in .edu.ph or .edu. We send a code there before you pay, and you
-                confirm it again once a year. Each school email works on one account.
+                Enrolled students with a school email (such as .edu.ph, .edu, or @phinmaed.com) or a photo of their school ID
+                or current enrollment form. School emails are confirmed with a code once a year, and each school email works
+                on one account.
               </FaqItem>
             )}
             <FaqItem question="Does it auto-renew?">

@@ -47,7 +47,8 @@ const sections: LegalSection[] = [
         <li>
           <strong>Plan and payment details:</strong> your plan and when your Pro time ends; and, for each payment you submit, the plan,
           amount, any promo code and discount, the payment method you chose, the reference number, the name on the paying account and
-          any note you add. For the student plan, also your school email address and when you confirmed it. You pay directly through
+          any note you add. For the student plan, also your school email address and when you confirmed it, or any school ID /
+          enrollment proof photo you upload. You pay directly through
           your wallet or bank; we never receive your wallet PIN, card number or bank login.
         </li>
         <li>
@@ -82,7 +83,7 @@ const sections: LegalSection[] = [
             To sell and provide Pro: check payments, apply promo codes and give you the Pro time you paid for (to provide the service
             you asked for).
           </li>
-          <li>To check that you qualify for the student plan, by sending a code to your school email (to provide the service you asked for).</li>
+          <li>To check that you qualify for the student plan, by sending a code to your school email or checking your school ID / enrollment proof (to provide the service you asked for).</li>
           <li>
             To run the referral program: link your account to the friend who invited you, check that referrals qualify, give rewards
             and stop abuse (to provide the service you asked for, and legitimate interest in preventing fraud).
@@ -163,7 +164,7 @@ const sections: LegalSection[] = [
               </td>
             </tr>
             <tr>
-              <td>School email (student plan)</td>
+              <td>School email &amp; student proof (student plan)</td>
               <td>Until you delete your account or ask us to.</td>
             </tr>
             <tr>

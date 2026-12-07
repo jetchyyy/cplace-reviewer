@@ -11,11 +11,12 @@ import { createClient, type EmailOtpType, type SupabaseClient, type User } from 
 import { isSyncedKey, STATUSES, SUBJECTS, TRACKS, type ApiProfile, type MeResponse, type Role } from '../src/shared/sync-keys';
 import {
   extendProUntil,
+  isSchoolEmail,
   ORG_TYPES,
   PRO_MAX_DAYS,
   PROMO_CODE_RE,
   QR_MAX_CHARS,
-  SCHOOL_EMAIL_RE,
+  STUDENT_PROOF_MAX_CHARS,
   type AdminPayment,
   type AdminProBody,
   type Payment,
@@ -323,7 +324,7 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
       const user = await requireUser(sb);
       const b = await body<{ email: string }>(request);
       const email = str(b.email, 200).toLowerCase();
-      if (!SCHOOL_EMAIL_RE.test(email)) throw new HttpError(400, 'Use your school email. It ends in .edu.ph or .edu.');
+      if (!isSchoolEmail(email)) throw new HttpError(400, 'Use your school email (such as .edu.ph, .edu, or @phinmaed.com), or upload your school ID instead.');
       if (!env.RESEND_API_KEY || !env.MAIL_FROM) throw new HttpError(503, 'School email checks are not set up yet.');
       const code = String(crypto.getRandomValues(new Uint32Array(1))[0] % 1_000_000).padStart(6, '0');
       const { data, error } = await serviceClient(env).rpc('start_student_verification', { p_user: user.id, p_email: email, p_code: code });
@@ -365,6 +366,17 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
       const b = await body<SubmitPaymentBody>(request);
       const code = typeof b.promoCode === 'string' ? b.promoCode.trim().toUpperCase() : '';
       if (code && !PROMO_CODE_RE.test(code)) throw new HttpError(400, 'That promo code isn’t valid.');
+      let proof: string | null = null;
+      if (b.studentProof !== undefined && b.studentProof !== null && b.studentProof !== '') {
+        if (
+          typeof b.studentProof !== 'string' ||
+          !/^data:image\/(png|jpeg|webp);base64,/.test(b.studentProof) ||
+          b.studentProof.length > STUDENT_PROOF_MAX_CHARS
+        ) {
+          throw new HttpError(400, 'Upload your school ID as a PNG, JPG, or WebP image under 500 KB.');
+        }
+        proof = b.studentProof;
+      }
       // The database prices the plan (with the code) and checks everything; the browser never sends an amount.
       const { data, error } = await sb.rpc('submit_payment', {
         p_plan: String(b.planId ?? ''),
@@ -373,6 +385,7 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
         p_payer: typeof b.payerName === 'string' ? b.payerName : '',
         p_note: typeof b.note === 'string' ? b.note : null,
         p_code: code || null,
+        p_student_proof: proof,
       });
       if (error) throw new HttpError(400, error.code === 'P0001' ? error.message : 'Could not submit your payment.');
       return json({ ok: true, ...(data as object) });
@@ -791,6 +804,7 @@ async function adminRoute(request: Request, url: URL, env: Env, sb: SupabaseClie
         userEmail: emails.get(r.user_id) ?? null,
         userName: byId.get(r.user_id)?.first_name || null,
         proUntil: byId.get(r.user_id)?.pro_until ?? null,
+        studentProof: r.student_proof ?? null,
       }));
       return json({ items });
     }

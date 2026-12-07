@@ -59,7 +59,8 @@ const sections: LegalSection[] = [
           </li>
           <li>
             The <strong>student plan</strong> is only for people currently enrolled in a school. You confirm a school email
-            address before paying, and again once a year. Each school email can be used on one account.
+            address before paying (and again once a year), or attach a photo of your school ID or current enrollment form.
+            Each school email can be used on one account.
           </li>
           <li>
             We may change prices, limits or what each plan includes. Changes do not shorten Pro time you have already paid for.
