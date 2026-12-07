@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Check, Copy, CreditCard, Info, Tag, X } from 'lucide-react';
 import { Button } from '../common/Button';
+import { StudentEmailStep } from './StudentEmailStep';
 import { inputClass } from '../auth/styles';
 import { api } from '../../lib/api';
 import { useSession } from '../../lib/auth';
@@ -13,21 +14,19 @@ import { PROMO_CODE_RE, STUDENT_PLAN_ID, type PaymentMethod, type Plan, type Pro
 interface CheckoutModalProps {
   plan: Plan | null;
   methods: PaymentMethod[];
-  /** Details from an earlier student payment, so renewing doesn't mean retyping them. */
-  lastStudent?: { schoolName: string | null; studentNo: string | null };
+  /** Confirmed school email, if any. */
+  studentEmail: string | null;
   onClose: () => void;
   onSubmitted: () => void;
 }
 
 /** Manual payment checkout dialog (full-screen sheet on phone, modal on desktop). */
-export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, lastStudent, onClose, onSubmitted }) => {
+export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, studentEmail, onClose, onSubmitted }) => {
   const { session } = useSession();
   const [methodId, setMethodId] = useState<number | null>(methods[0]?.id ?? null);
   const [referenceNo, setReferenceNo] = useState('');
   const [payerName, setPayerName] = useState(session?.name ?? '');
   const [note, setNote] = useState('');
-  const [schoolName, setSchoolName] = useState('');
-  const [studentNo, setStudentNo] = useState('');
   const [copied, setCopied] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -44,10 +43,9 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, las
   const defaultPayerRef = useRef(session?.name ?? '');
   defaultPayerRef.current = session?.name ?? '';
 
-  const lastStudentRef = useRef(lastStudent);
-  lastStudentRef.current = lastStudent;
-
   const planId = plan?.id ?? null;
+  const [justVerified, setJustVerified] = useState<string | null>(null);
+  const schoolEmail = justVerified ?? studentEmail;
   const isStudentPlan = planId === STUDENT_PLAN_ID;
 
   // Reset form and manage focus only when opening or switching plans (not when parent refreshes data).
@@ -58,8 +56,6 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, las
     setReferenceNo('');
     setPayerName(defaultPayerRef.current);
     setNote('');
-    setSchoolName(lastStudentRef.current?.schoolName ?? '');
-    setStudentNo(lastStudentRef.current?.studentNo ?? '');
     setCopied(false);
     setError(null);
     setDoneDays(null);
@@ -128,16 +124,6 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, las
 
     const ref = referenceNo.trim();
     const payer = payerName.trim();
-    const school = schoolName.trim();
-    const student = studentNo.trim();
-    if (isStudentPlan && school.length < 2) {
-      setError('Enter the name of your school.');
-      return;
-    }
-    if (isStudentPlan && student.length < 3) {
-      setError('Enter your student number.');
-      return;
-    }
     if (!free && (ref.length < 4 || ref.length > 60)) {
       setError('Enter the reference number from your receipt (4 to 60 characters).');
       return;
@@ -157,7 +143,6 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, las
         payerName: free ? '' : payer,
         note: note.trim() || undefined,
         promoCode: promo?.code,
-        ...(isStudentPlan && { schoolName: school, studentNo: student }),
       };
       await api('/api/payments', { body: payload });
       setDoneDays(plan.durationDays ?? 0);
@@ -262,43 +247,15 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, las
                     </div>
                   </div>
 
-                  {/* Student details come before the payment step, so nobody pays and then finds out they don't qualify. */}
+                  {/* The school email comes before payment, so nobody pays and then finds out they don't qualify. */}
+                  {isStudentPlan && !schoolEmail ? (
+                    <StudentEmailStep onVerified={setJustVerified} />
+                  ) : (
+                  <>
                   {isStudentPlan && (
-                    <fieldset className="space-y-4" disabled={busy}>
-                      <legend className="text-sm font-semibold text-slate-800 dark:text-slate-100">Student details</legend>
-                      <p className="!mt-1 text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-                        This price is for currently enrolled students. We check these details before adding your Pro days. Not
-                        enrolled? Choose another Pro plan.
-                      </p>
-                      <label className="block">
-                        <span className="block text-sm font-medium text-slate-700 dark:text-slate-200 mb-1.5">School</span>
-                        <input
-                          className={inputClass}
-                          value={schoolName}
-                          onChange={(e) => {
-                            setSchoolName(e.target.value);
-                            setError(null);
-                          }}
-                          maxLength={120}
-                          placeholder="Full name and campus"
-                          autoComplete="organization"
-                        />
-                      </label>
-                      <label className="block">
-                        <span className="block text-sm font-medium text-slate-700 dark:text-slate-200 mb-1.5">Student number</span>
-                        <input
-                          className={inputClass}
-                          value={studentNo}
-                          onChange={(e) => {
-                            setStudentNo(e.target.value);
-                            setError(null);
-                          }}
-                          maxLength={30}
-                          placeholder="As shown on your school ID"
-                          autoComplete="off"
-                        />
-                      </label>
-                    </fieldset>
+                    <p className="flex items-center gap-1.5 text-sm text-green-700 dark:text-green-400 break-all">
+                      <Check className="w-4 h-4 shrink-0" /> Student confirmed: {schoolEmail}
+                    </p>
                   )}
 
                   {/* Promo code */}
@@ -550,6 +507,8 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, las
                       {busy ? 'Submitting…' : free ? 'Claim free Pro' : 'Submit payment'}
                     </Button>
                   </form>
+                  </>
+                  )}
                 </div>
               )}
             </div>

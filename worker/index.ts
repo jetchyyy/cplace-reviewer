@@ -15,7 +15,7 @@ import {
   PRO_MAX_DAYS,
   PROMO_CODE_RE,
   QR_MAX_CHARS,
-  STUDENT_PLAN_ID,
+  SCHOOL_EMAIL_RE,
   type AdminPayment,
   type AdminProBody,
   type Payment,
@@ -39,6 +39,10 @@ interface Env extends RoomsEnv {
   SUPABASE_KEY: string;
   /** Secret (service_role) key: admin dashboard, account deletion and testimonials only. */
   SUPABASE_SECRET_KEY?: string;
+  /** Mailjet API keys and verified sender address: school email codes for the student plan. */
+  MAILJET_API_KEY?: string;
+  MAILJET_SECRET_KEY?: string;
+  MAIL_FROM?: string;
   /** Cloudflare rate limiting binding (see wrangler.jsonc). */
   AUTH_LIMITER?: RateLimit;
 }
@@ -126,7 +130,7 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
   const method = request.method;
 
   if (
-    (method === 'POST' && (path.startsWith('/api/auth/') || path === '/api/reports' || path === '/api/feedback' || path === '/api/referrals/claim' || path === '/api/payments' || path === '/api/partners' || path === '/api/promo/quote' || path === '/api/mp/rooms')) ||
+    (method === 'POST' && (path.startsWith('/api/auth/') || path.startsWith('/api/student/') || path === '/api/reports' || path === '/api/feedback' || path === '/api/referrals/claim' || path === '/api/payments' || path === '/api/partners' || path === '/api/promo/quote' || path === '/api/mp/rooms')) ||
     path === '/api/referrals/inviter'
   ) {
     await rateLimit(request, env, path);
@@ -299,11 +303,12 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
 
     case 'GET /api/plans': {
       const user = await requireUser(sb);
-      const [plans, methods, payments, profile] = await Promise.all([
+      const [plans, methods, payments, profile, studentEmail] = await Promise.all([
         sb.from('plans').select('*').order('sort'),
         sb.from('payment_methods').select('*').order('sort'),
         sb.from('payments').select('*, plans(name), payment_methods(label), promo_codes(code)').eq('user_id', user.id).order('created_at', { ascending: false }).limit(10),
         sb.from('profiles').select('pro_until').eq('id', user.id).maybeSingle(),
+        confirmedSchoolEmail(env, user.id),
       ]);
       if (plans.error) throw new HttpError(503, 'Plans are not set up yet.');
       return json({
@@ -311,7 +316,37 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
         methods: (methods.data ?? []).map(toMethod),
         payments: (payments.data ?? []).map(toPayment),
         proUntil: profile.data?.pro_until ?? null,
+        studentEmail,
       });
+    }
+
+    case 'POST /api/student/code': {
+      const user = await requireUser(sb);
+      const b = await body<{ email: string }>(request);
+      const email = str(b.email, 200).toLowerCase();
+      if (!SCHOOL_EMAIL_RE.test(email)) throw new HttpError(400, 'Use your school email. It ends in .edu.ph or .edu.');
+      if (!env.MAILJET_API_KEY || !env.MAILJET_SECRET_KEY || !env.MAIL_FROM) throw new HttpError(503, 'School email checks are not set up yet.');
+      const code = String(crypto.getRandomValues(new Uint32Array(1))[0] % 1_000_000).padStart(6, '0');
+      const { data, error } = await serviceClient(env).rpc('start_student_verification', { p_user: user.id, p_email: email, p_code: code });
+      if (error) throw new HttpError(503, 'School email checks are not set up yet.');
+      if (!data.ok) throw new HttpError(400, data.error);
+      await sendMail(
+        env,
+        email,
+        `${code} is your CEEPA student code`,
+        `Your CEEPA student code is ${code}\n\nEnter it in checkout to get the student price. It works for 15 minutes.\n\nIf you didn't ask for this, you can ignore this email.`,
+      );
+      return json({ ok: true });
+    }
+
+    case 'POST /api/student/confirm': {
+      const user = await requireUser(sb);
+      const { code } = await body<{ code: string }>(request);
+      if (typeof code !== 'string' || !/^\d{6}$/.test(code)) throw new HttpError(400, 'Enter the 6-digit code.');
+      const { data, error } = await serviceClient(env).rpc('confirm_student_verification', { p_user: user.id, p_code: code });
+      if (error) throw new HttpError(503, 'School email checks are not set up yet.');
+      if (!data.ok) throw new HttpError(400, data.error);
+      return json({ email: data.email });
     }
 
     case 'POST /api/promo/quote': {
@@ -339,8 +374,6 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
         p_payer: typeof b.payerName === 'string' ? b.payerName : '',
         p_note: typeof b.note === 'string' ? b.note : null,
         p_code: code || null,
-        // Sent only for the student plan, so other plans work before its migration is run.
-        ...(b.planId === STUDENT_PLAN_ID && { p_school: str(b.schoolName, 121), p_student_no: str(b.studentNo, 31) }),
       });
       if (error) throw new HttpError(400, error.code === 'P0001' ? error.message : 'Could not submit your payment.');
       return json({ ok: true, ...(data as object) });
@@ -966,14 +999,35 @@ function toPayment(r: Row): Payment {
     referenceNo: r.reference_no,
     payerName: r.payer_name,
     note: r.note,
-    schoolName: r.school_name ?? null,
-    studentNo: r.student_no ?? null,
     status: r.status,
     daysGranted: r.days_granted,
     adminNote: r.admin_note,
     createdAt: r.created_at,
     reviewedAt: r.reviewed_at,
   };
+}
+
+/** The user's school email if confirmed in the last year (same rule as submit_payment). */
+async function confirmedSchoolEmail(env: Env, userId: string): Promise<string | null> {
+  if (!env.SUPABASE_SECRET_KEY) return null;
+  const { data } = await serviceClient(env).from('student_verifications').select('school_email, verified_at').eq('user_id', userId).maybeSingle();
+  if (!data?.verified_at) return null;
+  const expires = new Date(data.verified_at);
+  expires.setFullYear(expires.getFullYear() + 1);
+  return expires.getTime() > Date.now() ? data.school_email : null;
+}
+
+/** Sends a plain-text email through Mailjet. */
+async function sendMail(env: Env, to: string, subject: string, text: string) {
+  const res = await fetch('https://api.mailjet.com/v3.1/send', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Authorization: `Basic ${btoa(`${env.MAILJET_API_KEY}:${env.MAILJET_SECRET_KEY}`)}` },
+    body: JSON.stringify({ Messages: [{ From: { Email: env.MAIL_FROM, Name: 'CEEPA' }, To: [{ Email: to }], Subject: subject, TextPart: text }] }),
+  });
+  if (!res.ok) {
+    console.error('Mailjet send failed', res.status);
+    throw new HttpError(502, 'We couldn’t send the code. Try again in a minute.');
+  }
 }
 
 const str = (v: unknown, max: number) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
@@ -1097,14 +1151,15 @@ function cleanPlanPatch(b: Row) {
 
 /** Everything stored about one user, for "download my data" and admin access requests. */
 async function exportUser(svc: SupabaseClient, id: string) {
-  const [{ data: auth }, profile, state, feedback, reports, referrals, payments] = await Promise.all([
+  const [{ data: auth }, profile, state, feedback, reports, referrals, payments, student] = await Promise.all([
     svc.auth.admin.getUserById(id),
     svc.from('profiles').select('*').eq('id', id).maybeSingle(),
     svc.from('user_state').select('key, data, updated_at').eq('user_id', id),
     svc.from('feedback').select('rating, message, allow_testimonial, display_name, display_role, status, created_at').eq('user_id', id),
     svc.from('question_reports').select('question_id, reason, note, status, created_at').eq('user_id', id),
     svc.from('referrals').select('status, referrer_days, referee_days, created_at, qualified_at').or(`referrer_id.eq.${id},referee_id.eq.${id}`),
-    svc.from('payments').select('plan_id, amount_php, original_amount_php, discount_php, reference_no, payer_name, school_name, student_no, status, days_granted, created_at, reviewed_at').eq('user_id', id),
+    svc.from('payments').select('plan_id, amount_php, original_amount_php, discount_php, reference_no, payer_name, status, days_granted, created_at, reviewed_at').eq('user_id', id),
+    svc.from('student_verifications').select('school_email, pending_email, verified_at').eq('user_id', id).maybeSingle(),
   ]);
   const u = auth.user;
   return {
@@ -1117,6 +1172,7 @@ async function exportUser(svc: SupabaseClient, id: string) {
     questionReports: reports.data ?? [],
     referrals: referrals.data ?? [],
     payments: payments.data ?? [],
+    studentEmail: student.data,
   };
 }
 

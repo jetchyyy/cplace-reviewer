@@ -24,9 +24,9 @@ in order (or `supabase db push` with the CLI):
 8. `20261204000000_admin_list_users_pro.sql`, `20261205000000_tracks.sql`,
    `20261205000001_leaderboard.sql`: Pro status in the admin user list, exam
    tracks and the leaderboard.
-9. `20261207000000_student_plan.sql`: the student plan. Checkout asks for a school
-   and student number; check them under **Payments** before approving. If you
-   reject someone for not being a student, refund them.
+9. `20261207000000_student_plan.sql`: the student plan. Students confirm a school
+   email (.edu.ph or .edu) with a code before paying. Set the three mail secrets
+   below first, or nobody can get a code.
 
 Then make yourself the first admin (use your CEEPA account's email):
 
@@ -56,6 +56,8 @@ holds the key and keeps the login session in HttpOnly cookies.
 | `SUPABASE_URL` | `https://<project-ref>.supabase.co` | everything |
 | `SUPABASE_KEY` | publishable key (`sb_publishable_…`) or legacy anon key | sign-in and user data (row-level security applies) |
 | `SUPABASE_SECRET_KEY` | secret key (`sb_secret_…`) or legacy service_role key | admin dashboard, "Delete my account", "Download my data", testimonials |
+| `MAILJET_API_KEY`, `MAILJET_SECRET_KEY` | Mailjet → Account settings → API keys | school email codes (student plan) |
+| `MAIL_FROM` | a sender address verified in Mailjet | school email codes (student plan) |
 
 The secret key bypasses row-level security. It stays on the Worker, is only used
 after the Worker checks the caller is an admin (or acting on their own account),

@@ -58,8 +58,8 @@ const sections: LegalSection[] = [
             Pro is for your own account only. It cannot be transferred, sold or exchanged for cash.
           </li>
           <li>
-            The <strong>student plan</strong> is only for people currently enrolled in a school. We check the school and student
-            number you give us. If we cannot confirm that you are a student, we reject the payment and refund the amount we received.
+            The <strong>student plan</strong> is only for people currently enrolled in a school. You confirm a school email
+            address before paying, and again once a year. Each school email can be used on one account.
           </li>
           <li>
             We may change prices, limits or what each plan includes. Changes do not shorten Pro time you have already paid for.

@@ -1,7 +1,13 @@
 /** Plans and manual payments, shared by the app and the Worker. */
 
-/** The paid plan that asks for a school and student number at checkout (also checked in `submit_payment`). */
+/** The paid plan that needs a confirmed school email (enforced in `submit_payment`). */
 export const STUDENT_PLAN_ID = 'student';
+
+/**
+ * Lowercase school addresses: .edu.ph (Philippine schools only) or .edu (e.g. student.ateneo.edu).
+ * No "+" tags, so one mailbox can't unlock several accounts.
+ */
+export const SCHOOL_EMAIL_RE = /^[a-z0-9._%-]{1,64}@([a-z0-9-]+\.)+edu(\.ph)?$/;
 
 export type PlanKind = 'free' | 'paid' | 'custom';
 
@@ -50,9 +56,6 @@ export interface Payment {
   referenceNo: string;
   payerName: string;
   note: string | null;
-  /** Student plan only. */
-  schoolName: string | null;
-  studentNo: string | null;
   status: PaymentStatus;
   daysGranted: number | null;
   adminNote: string | null;
@@ -75,6 +78,8 @@ export interface PlansResponse {
   /** This user's last 10 submissions, newest first. */
   payments: Payment[];
   proUntil: string | null;
+  /** School email confirmed in the last year, for the student plan. */
+  studentEmail: string | null;
 }
 
 /** POST /api/payments */
@@ -85,9 +90,6 @@ export interface SubmitPaymentBody {
   payerName: string;
   note?: string;
   promoCode?: string;
-  /** Required for the student plan. */
-  schoolName?: string;
-  studentNo?: string;
 }
 
 export const ORG_TYPES = ['school', 'council', 'review-center', 'jpia', 'other'] as const;

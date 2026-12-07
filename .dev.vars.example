@@ -4,3 +4,7 @@ SUPABASE_URL=https://<project-ref>.supabase.co
 SUPABASE_KEY=<publishable key (sb_publishable_...) or legacy anon key>
 # Admin dashboard, account deletion/export and testimonials. Never commit the real value.
 SUPABASE_SECRET_KEY=<secret key (sb_secret_...) or legacy service_role key>
+# School email codes for the student plan (Mailjet API keys and a sender address verified there).
+MAILJET_API_KEY=
+MAILJET_SECRET_KEY=
+MAIL_FROM=

@@ -245,8 +245,8 @@ const Plans: React.FC = () => {
             </FaqItem>
             {activePlans.some((p) => p.id === STUDENT_PLAN_ID) && (
               <FaqItem question="Who can get the student plan?">
-                Anyone currently enrolled in a school. Enter your school and student number at checkout and we check them
-                with your payment. If we can&rsquo;t confirm you&rsquo;re a student, we refund what you paid.
+                Enrolled students with a school email ending in .edu.ph or .edu. We send a code there before you pay, and you
+                confirm it again once a year. Each school email works on one account.
               </FaqItem>
             )}
             <FaqItem question="Does it auto-renew?">
@@ -270,7 +270,7 @@ const Plans: React.FC = () => {
       <CheckoutModal
         plan={checkoutPlan}
         methods={activeMethods}
-        lastStudent={data.payments.find((p) => p.studentNo)}
+        studentEmail={data.studentEmail}
         onClose={() => setCheckoutPlan(null)}
         onSubmitted={() => load(true)}
       />

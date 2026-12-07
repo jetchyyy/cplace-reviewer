@@ -47,7 +47,8 @@ const sections: LegalSection[] = [
         <li>
           <strong>Plan and payment details:</strong> your plan and when your Pro time ends; and, for each payment you submit, the plan,
           amount, any promo code and discount, the payment method you chose, the reference number, the name on the paying account and
-          any note you add. For the student plan, also your school and student number. You pay directly through your wallet or bank; we never receive your wallet PIN, card number or bank login.
+          any note you add. For the student plan, also your school email address and when you confirmed it. You pay directly through
+          your wallet or bank; we never receive your wallet PIN, card number or bank login.
         </li>
         <li>
           <strong>Referrals:</strong> your referral code, who invited you (if anyone), the friends who joined with your code, whether
@@ -81,7 +82,7 @@ const sections: LegalSection[] = [
             To sell and provide Pro: check payments, apply promo codes and give you the Pro time you paid for (to provide the service
             you asked for).
           </li>
-          <li>To check that you qualify for the student plan, using your school and student number (to provide the service you asked for).</li>
+          <li>To check that you qualify for the student plan, by sending a code to your school email (to provide the service you asked for).</li>
           <li>
             To run the referral program: link your account to the friend who invited you, check that referrals qualify, give rewards
             and stop abuse (to provide the service you asked for, and legitimate interest in preventing fraud).
@@ -112,7 +113,7 @@ const sections: LegalSection[] = [
         <li>
           <strong>Service providers</strong> that run the platform for us, bound by data protection obligations: Supabase (database and
           sign-in), Cloudflare (hosting, security and bot protection) and our email delivery provider (account emails such as password
-          resets). If you choose Google sign-in, Google processes that sign-in under its own privacy policy. These providers&rsquo;
+          resets and student codes). If you choose Google sign-in, Google processes that sign-in under its own privacy policy. These providers&rsquo;
           servers may be outside the Philippines; we use providers that apply industry-standard safeguards.
         </li>
         <li>
@@ -162,8 +163,8 @@ const sections: LegalSection[] = [
               </td>
             </tr>
             <tr>
-              <td>School and student number (student plan)</td>
-              <td>Until you delete your account. They are removed from the payment records we keep.</td>
+              <td>School email (student plan)</td>
+              <td>Until you delete your account or ask us to.</td>
             </tr>
             <tr>
               <td>Referral records</td>
