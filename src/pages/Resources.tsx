@@ -1,26 +1,33 @@
-import React, { useEffect, useRef } from 'react';
+import React, { Suspense, lazy, useEffect, useRef } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { Activity, Calculator, FileText, Key, ListTree, Scale } from 'lucide-react';
-import { AuditReference } from '../components/resources/AuditReference';
-import { MasFormulas } from '../components/resources/MasFormulas';
-import { TaxReference } from '../components/resources/TaxReference';
+import { Activity, BookOpenCheck, Calculator, FileText, Gavel, Key, ListTree, Scale } from 'lucide-react';
 import { TopicStudy } from '../components/resources/TopicStudy';
 import { PageWrapper } from '../components/layout/PageWrapper';
 import { Card } from '../components/common/Card';
+import { InlineLoader } from '../components/common/Loader';
+import { inputClass } from '../components/auth/styles';
 import formulasData from '../data/formulas.json';
 
+// Each tab's content downloads when first opened; together they're large for mobile data.
+const AuditReference = lazy(() => import('../components/resources/AuditReference').then((m) => ({ default: m.AuditReference })));
+const MasFormulas = lazy(() => import('../components/resources/MasFormulas').then((m) => ({ default: m.MasFormulas })));
+const RfbtReference = lazy(() => import('../components/resources/RfbtReference').then((m) => ({ default: m.RfbtReference })));
+const SolutionGuides = lazy(() => import('../components/resources/SolutionGuides').then((m) => ({ default: m.SolutionGuides })));
+const TaxReference = lazy(() => import('../components/resources/TaxReference').then((m) => ({ default: m.TaxReference })));
+const TABS = ['topics', 'solutions', 'formulas', 'mas', 'rfbt', 'tax', 'audit', 'mnemonics'] as const;
+type Tab = (typeof TABS)[number];
+
 export const Resources: React.FC = () => {
-  type Tab = 'topics' | 'formulas' | 'mas' | 'tax' | 'audit' | 'mnemonics';
   const [params, setParams] = useSearchParams();
   const rawTab = params.get('tab');
-  const activeTab: Tab = (['topics', 'formulas', 'mas', 'tax', 'audit', 'mnemonics'] as const).includes(rawTab as Tab) ? (rawTab as Tab) : 'topics';
+  const activeTab: Tab = TABS.includes(rawTab as Tab) ? (rawTab as Tab) : 'topics';
   const setActiveTab = (tab: Tab) => {
     const p = new URLSearchParams(params);
     p.set('tab', tab);
     setParams(p, { replace: true });
   };
 
-  // On phones the tab bar scrolls sideways; keep the open tab in view.
+  // Narrow windows scroll the tab bar sideways; keep the open tab in view.
   const tabBar = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const bar = tabBar.current;
@@ -30,8 +37,10 @@ export const Resources: React.FC = () => {
 
   const tabs = [
     { id: 'topics', label: 'By Topic', icon: ListTree },
+    { id: 'solutions', label: 'FAR & AFAR Solutions', icon: BookOpenCheck },
     { id: 'formulas', label: 'Accounting Formulas', icon: Activity },
     { id: 'mas', label: 'MAS Formulas', icon: Calculator },
+    { id: 'rfbt', label: 'RFBT Laws & Terms', icon: Gavel },
     { id: 'tax', label: 'Tax Rates & Remedies', icon: Scale },
     { id: 'audit', label: 'Audit Flow & Checklists', icon: FileText },
     { id: 'mnemonics', label: 'Study Mnemonics', icon: Key },
@@ -45,12 +54,20 @@ export const Resources: React.FC = () => {
           Study Resources
         </h2>
         <p className="text-xs text-slate-400 font-medium mt-0.5">
-          Study any syllabus topic by reading its key facts, terms and flashcards, or browse formulas, tax rates and remedies, the audit flow chart and mnemonics.
+          Study any syllabus topic by reading its key facts, terms and flashcards, or browse solution guides, formulas, RFBT rules, tax rates, BIR forms, audit flow charts and mnemonics.
         </p>
       </div>
 
+      {/* Phones pick from a list: eight tabs don't fit across. */}
+      <div className="md:hidden mb-6">
+        <label htmlFor="resource-tab" className="block mb-1.5 text-sm font-semibold text-slate-700 dark:text-slate-200">Choose a resource</label>
+        <select id="resource-tab" value={activeTab} onChange={(e) => setActiveTab(e.target.value as Tab)} className={inputClass}>
+          {tabs.map((t) => <option key={t.id} value={t.id}>{t.label}</option>)}
+        </select>
+      </div>
+
       {/* Tabs list */}
-      <div ref={tabBar} className="flex gap-1.5 overflow-x-auto pb-3 mb-6 scrollbar-hide border-b border-slate-50 dark:border-slate-800/80">
+      <div ref={tabBar} className="hidden md:flex gap-1.5 overflow-x-auto pb-3 mb-6 scrollbar-hide border-b border-slate-50 dark:border-slate-800/80">
         {tabs.map((tab) => {
           const Icon = tab.icon;
           return (
@@ -118,9 +135,13 @@ export const Resources: React.FC = () => {
           </div>
         )}
 
-        {activeTab === 'mas' && <MasFormulas />}
-        {activeTab === 'tax' && <TaxReference />}
-        {activeTab === 'audit' && <AuditReference />}
+        <Suspense fallback={<InlineLoader label="Opening" />}>
+          {activeTab === 'solutions' && <SolutionGuides />}
+          {activeTab === 'mas' && <MasFormulas />}
+          {activeTab === 'rfbt' && <RfbtReference />}
+          {activeTab === 'tax' && <TaxReference />}
+          {activeTab === 'audit' && <AuditReference />}
+        </Suspense>
 
         {/* Mnemonics Panel */}
         {activeTab === 'mnemonics' && (

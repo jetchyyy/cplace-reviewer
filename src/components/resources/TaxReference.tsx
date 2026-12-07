@@ -2,7 +2,9 @@ import React, { useState } from 'react';
 import { Card } from '../common/Card';
 import { TAX_RATES, TAX_RATES_AS_OF } from '../../data/resources/taxRates';
 import { TAX_REMEDY_DATES, TAX_REMEDY_FLOWS } from '../../data/resources/taxRemedies';
+import { BIR_FORMS, BIR_FORMS_AS_OF } from '../../data/resources/birForms';
 import { FlowCharts } from './FlowChart';
+import { Basis, ItemTitle, Reference } from './Reference';
 import { SubTabs } from './SubTabs';
 import { TopicPicker } from './TopicPicker';
 import { matchesQuery } from './matchesQuery';
@@ -69,6 +71,30 @@ const Dates: React.FC = () => (
   </Card>
 );
 
+const Forms: React.FC = () => (
+  <Reference
+    groups={BIR_FORMS.map((g) => ({ id: g.id, title: g.title, items: g.forms }))}
+    text={(f) => [f.form, f.name, f.who, f.deadline, f.platform, f.where, f.note]}
+    itemKey={(f) => f.form + f.name}
+    placeholder="Search a form or tax"
+    note={BIR_FORMS_AS_OF}
+    render={(f) => (
+      <>
+        <p className="font-display font-bold text-base text-blue-700 dark:text-blue-300">{f.form}</p>
+        <ItemTitle>{f.name}</ItemTitle>
+        <dl className="grid gap-x-4 gap-y-1.5 sm:grid-cols-[7rem_1fr] [&>dt]:font-semibold [&>dt]:text-slate-900 dark:[&>dt]:text-slate-50 [&>dd]:-mt-1 sm:[&>dd]:mt-0">
+          <dt>Deadline</dt><dd className="font-semibold text-blue-700 dark:text-blue-300">{f.deadline}</dd>
+          <dt>Who files</dt><dd>{f.who}</dd>
+          <dt>Platform</dt><dd>{f.platform}</dd>
+          <dt>Submit and pay</dt><dd>{f.where}</dd>
+        </dl>
+        {f.note && <p className="text-slate-700 dark:text-slate-200">{f.note}</p>}
+        <Basis>{f.basis}</Basis>
+      </>
+    )}
+  />
+);
+
 export const TaxReference: React.FC = () => (
-  <SubTabs tabs={[{ id: 'rates', label: 'Tax rates', content: <Rates /> }, { id: 'remedies', label: 'Remedies flow charts', content: <FlowCharts flows={TAX_REMEDY_FLOWS} /> }, { id: 'dates', label: 'Dates to memorise', content: <Dates /> }]} />
+  <SubTabs tabs={[{ id: 'rates', label: 'Tax rates', content: <Rates /> }, { id: 'remedies', label: 'Remedies flow charts', content: <FlowCharts flows={TAX_REMEDY_FLOWS} /> }, { id: 'dates', label: 'Dates to memorise', content: <Dates /> }, { id: 'forms', label: 'BIR forms', content: <Forms /> }]} />
 );
