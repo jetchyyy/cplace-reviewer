@@ -8,15 +8,17 @@ import { cn } from '../../lib/utils';
 import { isSchoolEmail, STUDENT_PROOF_MAX_CHARS } from '../../shared/billing';
 
 interface StudentEmailStepProps {
+  /** Code from the email's button, filled in ready to confirm. */
+  initialCode?: string | null;
   onVerified: (email: string) => void;
   onProofSelected: (dataUrl: string) => void;
 }
 
 /** Confirms student status via a 6-digit school email code or a school ID / enrollment proof photo. */
-export const StudentEmailStep: React.FC<StudentEmailStepProps> = ({ onVerified, onProofSelected }) => {
+export const StudentEmailStep: React.FC<StudentEmailStepProps> = ({ initialCode, onVerified, onProofSelected }) => {
   const [email, setEmail] = useState('');
-  const [code, setCode] = useState('');
-  const [step, setStep] = useState<'email' | 'code' | 'proof'>('email');
+  const [code, setCode] = useState(initialCode ?? '');
+  const [step, setStep] = useState<'email' | 'code' | 'proof'>(initialCode ? 'code' : 'email');
   const [proofPreview, setProofPreview] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);

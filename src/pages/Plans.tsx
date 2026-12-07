@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, Check, ChevronDown, Crown, Gift, HelpCircle, Receipt } from 'lucide-react';
@@ -12,6 +12,7 @@ import { FIVE_PLAN_GRID, FREE_LIMITS, formatPhp } from '../lib/plan';
 import { proDaysLeft } from '../lib/referral';
 import { cn } from '../lib/utils';
 import { STUDENT_PLAN_ID, type Payment, type Plan, type PlansResponse } from '../shared/billing';
+import { STUDENT_CODE_HASH_RE } from '../shared/studentCodeEmail';
 
 const dateFmt = new Intl.DateTimeFormat('en-PH', { month: 'short', day: 'numeric', year: 'numeric' });
 
@@ -48,6 +49,9 @@ const Plans: React.FC = () => {
   const [data, setData] = useState<PlansResponse | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [checkoutPlan, setCheckoutPlan] = useState<Plan | null>(null);
+  // The student email's button links here with its code; open checkout with it filled in, once.
+  const [studentCode, setStudentCode] = useState(() => STUDENT_CODE_HASH_RE.exec(window.location.hash)?.[1] ?? null);
+  const linkHandled = useRef(false);
 
   const load = useCallback((silent = false) => {
     if (!silent) setError(null);
@@ -61,6 +65,13 @@ const Plans: React.FC = () => {
   useEffect(() => {
     load(false);
   }, [load]);
+
+  useEffect(() => {
+    if (!data || !studentCode || linkHandled.current) return;
+    linkHandled.current = true;
+    window.history.replaceState(window.history.state, '', window.location.pathname);
+    setCheckoutPlan(data.plans.find((p) => p.id === STUDENT_PLAN_ID && p.active) ?? null);
+  }, [data, studentCode]);
 
   if (error) {
     return (
@@ -272,7 +283,11 @@ const Plans: React.FC = () => {
         plan={checkoutPlan}
         methods={activeMethods}
         studentEmail={data.studentEmail}
-        onClose={() => setCheckoutPlan(null)}
+        studentCode={studentCode}
+        onClose={() => {
+          setCheckoutPlan(null);
+          setStudentCode(null);
+        }}
         onSubmitted={() => load(true)}
       />
     </PageWrapper>

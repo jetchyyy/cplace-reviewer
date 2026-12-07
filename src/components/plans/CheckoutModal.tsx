@@ -16,12 +16,14 @@ interface CheckoutModalProps {
   methods: PaymentMethod[];
   /** Confirmed school email, if any. */
   studentEmail: string | null;
+  /** Code from the student email's button. */
+  studentCode: string | null;
   onClose: () => void;
   onSubmitted: () => void;
 }
 
 /** Manual payment checkout dialog (full-screen sheet on phone, modal on desktop). */
-export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, studentEmail, onClose, onSubmitted }) => {
+export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, studentEmail, studentCode, onClose, onSubmitted }) => {
   const { session } = useSession();
   const [methodId, setMethodId] = useState<number | null>(methods[0]?.id ?? null);
   const [referenceNo, setReferenceNo] = useState('');
@@ -253,7 +255,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ plan, methods, stu
 
                   {/* The school email or ID comes before payment, so nobody pays and then finds out they don't qualify. */}
                   {isStudentPlan && !studentVerified ? (
-                    <StudentEmailStep onVerified={setJustVerified} onProofSelected={setStudentProof} />
+                    <StudentEmailStep initialCode={studentCode} onVerified={setJustVerified} onProofSelected={setStudentProof} />
                   ) : (
                   <>
                   {isStudentPlan && (

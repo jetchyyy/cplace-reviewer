@@ -51,6 +51,7 @@ const LiveHub = lazy(() => import('./pages/play/live/LiveHub'));
 const LiveRoom = lazy(() => import('./pages/play/live/LiveRoom'));
 
 import { useSession } from './lib/auth';
+import { STUDENT_CODE_HASH_RE } from './shared/studentCodeEmail';
 import { isStandaloneMode } from './lib/pwaInstall';
 import { AuthProvider } from './components/auth/AuthProvider';
 import { FullScreenLoader, InlineLoader } from './components/common/Loader';
@@ -86,7 +87,7 @@ function rememberReturnPath(path: string) {
     // ignore
   }
 }
-/** The remembered invite path, cleared once we're on it (idempotent, so safe during render). */
+/** The remembered link, cleared once we're on it (idempotent, so safe during render). */
 function returnPath(current: string): string | null {
   try {
     const v = sessionStorage.getItem(RETURN_KEY);
@@ -100,17 +101,19 @@ function returnPath(current: string): string | null {
 /** Signed-out visitors see the landing page first; signed-in ones wait until their progress is on the device. */
 const RequireSession: React.FC<{ children: React.ReactNode; staff?: boolean }> = ({ children, staff }) => {
   const { status, session, signedOutToLogin } = useSession();
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
   if (status === 'signed-out') {
     // A friend's room invite: come back to it after logging in or signing up.
     if (pathname.startsWith('/play/live/')) rememberReturnPath(pathname);
+    // The button in a student code email.
+    if (pathname === '/plans' && STUDENT_CODE_HASH_RE.test(hash)) rememberReturnPath(pathname + hash);
     const to = staff || signedOutToLogin || isStandaloneMode() ? '/login' : '/welcome';
     return <Navigate to={to} replace />;
   }
   if (status !== 'ready' || !session) return <Splash />;
   // New Google accounts (and anyone who skipped it) answer the onboarding questions first.
   if (session.needsOnboarding) return <Navigate to="/onboarding" replace />;
-  const back = returnPath(pathname);
+  const back = returnPath(pathname + hash);
   if (back) return <Navigate to={back} replace />;
   if (staff && session.role !== 'admin' && session.role !== 'viewer') return <Navigate to="/" replace />;
   return <>{children}</>;

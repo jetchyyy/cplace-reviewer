@@ -27,6 +27,7 @@ import {
   type PromoCode,
   type SubmitPaymentBody,
 } from '../src/shared/billing';
+import { studentCodeEmail } from '../src/shared/studentCodeEmail';
 import { GameRoom, RoomDirectory, type RoomsEnv } from './rooms';
 import { cleanSettings } from '../src/shared/mpRoom';
 import { ROOM_CODE_ALPHABET, ROOM_CODE_RE, type CreateRoomBody, type RoomKind } from '../src/shared/multiplayer';
@@ -330,12 +331,7 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
       const { data, error } = await serviceClient(env).rpc('start_student_verification', { p_user: user.id, p_email: email, p_code: code });
       if (error) throw new HttpError(503, 'School email checks are not set up yet.');
       if (!data.ok) throw new HttpError(400, data.error);
-      await sendMail(
-        env,
-        email,
-        `${code} is your CEEPA student code`,
-        `Your CEEPA student code is ${code}\n\nEnter it in checkout to get the student price. It works for 15 minutes.\n\nIf you didn't ask for this, you can ignore this email.`,
-      );
+      await sendMail(env, email, studentCodeEmail(code, url.origin));
       return json({ ok: true });
     }
 
@@ -1030,12 +1026,12 @@ async function confirmedSchoolEmail(env: Env, userId: string): Promise<string | 
   return expires.getTime() > Date.now() ? data.school_email : null;
 }
 
-/** Sends a plain-text email through Resend. */
-async function sendMail(env: Env, to: string, subject: string, text: string) {
+/** Sends an email (HTML with a plain-text version) through Resend. */
+async function sendMail(env: Env, to: string, message: { subject: string; text: string; html: string }) {
   const res = await fetch('https://api.resend.com/emails', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${env.RESEND_API_KEY}` },
-    body: JSON.stringify({ from: `CEEPA <${env.MAIL_FROM}>`, to: [to], subject, text }),
+    body: JSON.stringify({ from: `CEEPA <${env.MAIL_FROM}>`, to: [to], ...message }),
   });
   if (!res.ok) {
     console.error('Resend send failed', res.status, await res.text());
