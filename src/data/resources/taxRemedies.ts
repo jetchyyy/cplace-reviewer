@@ -602,7 +602,7 @@ export const TAX_REMEDY_FLOWS: Flow[] = [
                 kind: 'step',
                 title: 'Actual or constructive distraint and sale',
                 detail:
-                  'Actual distraint seizes personal property or garnishes bank accounts when delinquent; constructive distraint stops disposal even before delinquency if the taxpayer hides assets or plans to leave. Not allowed if tax is P100 or less.',
+                  'Actual distraint seizes personal property or garnishes bank accounts when delinquent; constructive distraint stops disposal even before delinquency if the taxpayer hides assets or plans to leave. Not allowed if tax is ₱100 or less.',
                 deadline: 'At least 20 days notice before public auction',
                 basis: 'NIRC Secs. 205 to 209',
               },
@@ -648,7 +648,7 @@ export const TAX_REMEDY_FLOWS: Flow[] = [
                 kind: 'step',
                 title: 'File civil collection or criminal case',
                 detail:
-                  'Judicial action requires CIR approval. Cases with principal tax of P1,000,000 or more go to the Court of Tax Appeals (CTA); below P1,000,000 go to regular trial courts with appeal to the CTA.',
+                  'Judicial action requires CIR approval. Cases with principal tax of ₱1,000,000 or more go to the Court of Tax Appeals (CTA); below ₱1,000,000 go to regular trial courts with appeal to the CTA.',
                 deadline: 'Within 3-year or 5-year collection period (civil)',
                 basis: 'NIRC Secs. 205 and 220; RA 1125 Sec. 7, as amended by RA 9282',
               },
@@ -705,7 +705,7 @@ export const TAX_REMEDY_FLOWS: Flow[] = [
                 kind: 'step',
                 title: 'Appeal to competent trial court',
                 detail:
-                  'File in the Municipal Trial Court (MTC) if the claim is P2,000,000 or less, or the Regional Trial Court (RTC) if over P2,000,000. Missing 30 days makes the assessment final.',
+                  'File in the Municipal Trial Court (MTC) if the claim is ₱2,000,000 or less, or the Regional Trial Court (RTC) if over ₱2,000,000. Missing 30 days makes the assessment final.',
                 deadline: '30 days from denial receipt or 60-day lapse',
                 basis: 'LGC Sec. 195; BP 129, as amended by RA 11576',
               },
