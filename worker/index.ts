@@ -1106,8 +1106,11 @@ async function confirmedSchoolEmail(env: Env, userId: string): Promise<string | 
   return expires.getTime() > Date.now() ? data.school_email : null;
 }
 
-/** Stays under the free plan's 50 outgoing requests per run, counting the two database calls. */
-const PUSH_BATCH = 40;
+/**
+ * Each notification takes about 0.5 ms of CPU to encrypt, and the free plan stops a run at 10 ms
+ * (the batch would be lost). On the paid plan this can go up to several hundred.
+ */
+const PUSH_BATCH = 8;
 
 async function sendDuePushes(env: Env) {
   if (!env.VAPID_JWK || !env.SUPABASE_SECRET_KEY || !vapidPublicKey(env.VAPID_JWK)) return;
