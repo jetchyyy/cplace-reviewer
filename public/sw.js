@@ -76,3 +76,27 @@ self.addEventListener('fetch', (e) => {
     )
   );
 });
+
+// Push notifications (sent by the Worker; see worker/webPush.ts).
+self.addEventListener('push', (e) => {
+  let n = {};
+  try {
+    n = e.data ? e.data.json() : {};
+  } catch {
+    // unreadable message: still show something, or browsers penalise the site
+  }
+  e.waitUntil(
+    self.registration.showNotification(n.title || 'CEEPA', {
+      body: n.body || 'Open CEEPA to see what’s new.',
+      icon: '/icons/icon-192.png',
+      tag: n.tag || 'ceepa',
+      data: { url: n.url || '/' },
+    })
+  );
+});
+
+self.addEventListener('notificationclick', (e) => {
+  e.notification.close();
+  const url = new URL(e.notification.data?.url || '/', self.location.origin).href;
+  e.waitUntil(self.clients.openWindow(url));
+});

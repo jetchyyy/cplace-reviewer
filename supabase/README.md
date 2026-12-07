@@ -30,6 +30,8 @@ in order (or `supabase db push` with the CLI):
 10. `20261207000001_student_proof.sql`: a school ID photo works instead of a school email.
 11. `20261207000002_email_limits_and_id_photos.sql`: deletes ID photos once a payment
    is reviewed, and limits how many emails one address can get.
+12. `20261207000003_push_notifications.sql`: push notifications. Also run `npm run push:keys`
+   once; it saves the `VAPID_JWK` secret on the Worker.
 
 Then make yourself the first admin (use your CEEPA account's email):
 

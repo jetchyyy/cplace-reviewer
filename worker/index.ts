@@ -28,6 +28,8 @@ import {
   type SubmitPaymentBody,
 } from '../src/shared/billing';
 import { confirmEmail, loginEmail, resetPasswordEmail, studentCodeEmail, type EmailMessage } from '../src/shared/emails';
+import { DEFAULT_PUSH_PREFS, PUSH_BODY_MAX, PUSH_TITLE_MAX, isAppPath, isPushEndpoint, type AdminPushInfo, type PushInfo, type PushPayload, type PushPrefs, type PushSubscribeBody } from '../src/shared/push';
+import { encryptPush, vapidPublicKey, vapidSigner, type PushTarget } from './webPush';
 import { GameRoom, RoomDirectory, type RoomsEnv } from './rooms';
 import { cleanSettings } from '../src/shared/mpRoom';
 import { ROOM_CODE_ALPHABET, ROOM_CODE_RE, type CreateRoomBody, type RoomKind } from '../src/shared/multiplayer';
@@ -44,6 +46,8 @@ interface Env extends RoomsEnv {
   /** Resend API key and a sender on a domain verified there: every email the app sends. */
   RESEND_API_KEY?: string;
   MAIL_FROM?: string;
+  /** Key that signs push notifications (npm run push:keys). */
+  VAPID_JWK?: string;
   /** Cloudflare rate limiting binding (see wrangler.jsonc). */
   AUTH_LIMITER?: RateLimit;
 }
@@ -85,6 +89,11 @@ export default {
       for (const c of cookies) res.headers.append('Set-Cookie', c);
       return res;
     }
+  },
+
+  /** Every minute (see wrangler.jsonc): send waiting push notifications. */
+  async scheduled(_event: ScheduledController, env: Env): Promise<void> {
+    await sendDuePushes(env);
   },
 } satisfies ExportedHandler<Env>;
 
@@ -131,7 +140,7 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
   const method = request.method;
 
   if (
-    (method === 'POST' && (path.startsWith('/api/auth/') || path.startsWith('/api/student/') || path === '/api/reports' || path === '/api/feedback' || path === '/api/referrals/claim' || path === '/api/payments' || path === '/api/partners' || path === '/api/promo/quote' || path === '/api/mp/rooms')) ||
+    (method === 'POST' && (path.startsWith('/api/auth/') || path.startsWith('/api/student/') || path.startsWith('/api/push/') || path === '/api/reports' || path === '/api/feedback' || path === '/api/referrals/claim' || path === '/api/payments' || path === '/api/partners' || path === '/api/promo/quote' || path === '/api/mp/rooms')) ||
     path === '/api/referrals/inviter'
   ) {
     await rateLimit(request, env, path);
@@ -347,6 +356,46 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
       if (error) throw new HttpError(503, 'School email checks are not set up yet.');
       if (!data.ok) throw new HttpError(400, data.error);
       return json({ email: data.email });
+    }
+
+    case 'GET /api/push': {
+      const user = await requireUser(sb);
+      const info: PushInfo = { publicKey: env.SUPABASE_SECRET_KEY ? vapidPublicKey(env.VAPID_JWK) : null, prefs: DEFAULT_PUSH_PREFS };
+      if (!info.publicKey) return json(info);
+      const { data, error } = await serviceClient(env).from('push_prefs').select('reminders, account, offers').eq('user_id', user.id).maybeSingle();
+      if (error) return json({ ...info, publicKey: null }); // the migration hasn't been run
+      return json({ ...info, prefs: data ?? info.prefs });
+    }
+
+    case 'POST /api/push/subscribe': {
+      const user = await requireUser(sb);
+      const b = await body<PushSubscribeBody>(request);
+      if (!isPushEndpoint(b.endpoint) || !/^[\w-]{87}=?$/.test(b.p256dh ?? '') || !/^[\w-]{22}(==)?$/.test(b.auth ?? '')) {
+        throw new HttpError(400, 'This browser’s notifications aren’t supported.');
+      }
+      const svc = serviceClient(env);
+      const { error } = await svc.rpc('save_push_subscription', { p_user: user.id, p_endpoint: b.endpoint, p_p256dh: b.p256dh, p_auth: b.auth });
+      if (error) throw new HttpError(503, 'Notifications are not set up yet.');
+      if (typeof b.offers === 'boolean') await svc.from('push_prefs').update({ offers: b.offers }).eq('user_id', user.id);
+      return json({ ok: true });
+    }
+
+    case 'POST /api/push/unsubscribe': {
+      const user = await requireUser(sb);
+      const { endpoint } = await body<{ endpoint: string }>(request);
+      // Whoever holds the endpoint is on that device, so a subscription left by someone else goes too.
+      const { error } = await serviceClient(env).from('push_subscriptions').delete().eq('endpoint', String(endpoint ?? ''));
+      if (error) console.error('push unsubscribe', user.id, error.message);
+      return json({ ok: true });
+    }
+
+    case 'PUT /api/push/prefs': {
+      const user = await requireUser(sb);
+      const b = await body<PushPrefs>(request);
+      const row = { user_id: user.id, reminders: b.reminders === true, account: b.account === true, offers: b.offers === true };
+      const { error } = await serviceClient(env).from('push_prefs').upsert(row);
+      if (error) throw new HttpError(503, 'Could not save. Try again.');
+      return json({ ok: true });
     }
 
     case 'POST /api/promo/quote': {
@@ -769,6 +818,25 @@ async function adminRoute(request: Request, url: URL, env: Env, sb: SupabaseClie
     }
   }
 
+  if (section === 'push') {
+    if (!id && method === 'GET') {
+      const { data, error } = await s.svc.rpc('push_audience');
+      const info: AdminPushInfo = { configured: !error && Boolean(vapidPublicKey(env.VAPID_JWK)), people: data?.people ?? 0, offers: data?.offers ?? 0 };
+      return json(info);
+    }
+    if (!id && method === 'POST') {
+      const b = await body<{ title: string; body: string; url: string }>(request);
+      const title = str(b.title, PUSH_TITLE_MAX);
+      const text = str(b.body, PUSH_BODY_MAX);
+      if (!title || !text) throw new HttpError(400, 'Add a title and a message.');
+      if (!isAppPath(b.url)) throw new HttpError(400, 'The page must be in CEEPA and start with /, like /plans.');
+      const { data, error } = await s.svc.rpc('queue_offer_push', { p_title: title, p_body: text, p_url: b.url });
+      if (error) throw new HttpError(503, 'Notifications are not set up yet.');
+      await audit(s, 'push.send', null, { title, body: text, url: b.url, people: data });
+      return json({ people: data });
+    }
+  }
+
   if (section === 'audit' && method === 'GET') {
     const page = Math.max(0, Number(q.get('page') ?? 0) || 0);
     const { data, error } = await s.svc
@@ -817,6 +885,15 @@ async function adminRoute(request: Request, url: URL, env: Env, sb: SupabaseClie
       });
       if (error) throw new HttpError(400, error.code === '23505' ? 'That reference number was already approved on another payment.' : error.message);
       await audit(s, b.approve === true ? 'payment.approve' : 'payment.reject', id, data ?? {});
+      const { data: paid } = await s.svc.from('payments').select('user_id').eq('id', Number(id)).maybeSingle();
+      if (paid?.user_id) {
+        const note = b.approve === true
+          ? { p_title: 'Payment approved', p_body: `${data?.daysGranted ?? 'Your'} days of Pro added. Happy reviewing!` }
+          : { p_title: 'We couldn’t approve your payment', p_body: 'Tap to see why on the Plans page.' };
+        // The review already went through, so a failed notification is only logged.
+        const { error: pushError } = await s.svc.rpc('queue_account_push', { p_user: paid.user_id, ...note, p_url: '/plans' });
+        if (pushError) console.error('queue_account_push', pushError.message);
+      }
       return json(data);
     }
   }
@@ -1029,6 +1106,47 @@ async function confirmedSchoolEmail(env: Env, userId: string): Promise<string | 
   return expires.getTime() > Date.now() ? data.school_email : null;
 }
 
+/** Stays under the free plan's 50 outgoing requests per run, counting the two database calls. */
+const PUSH_BATCH = 40;
+
+async function sendDuePushes(env: Env) {
+  if (!env.VAPID_JWK || !env.SUPABASE_SECRET_KEY || !vapidPublicKey(env.VAPID_JWK)) return;
+  const svc = serviceClient(env);
+  const { data, error } = await svc.rpc('push_tick', { p_limit: PUSH_BATCH });
+  if (error) return console.error('push_tick', error.message);
+  const due = (data ?? []) as (PushTarget & PushPayload & { subscription_id: number; expires_at: string })[];
+  if (!due.length) return;
+
+  const sign = await vapidSigner(env.VAPID_JWK, 'https://ceepa.odysseyph.com');
+  const gone: number[] = [];
+  await Promise.all(
+    due.map(async (n) => {
+      try {
+        const payload: PushPayload = { title: n.title, body: n.body, url: n.url, tag: n.tag };
+        const res = await fetch(n.endpoint, {
+          method: 'POST',
+          redirect: 'manual',
+          headers: {
+            Authorization: await sign(n.endpoint),
+            'Content-Encoding': 'aes128gcm',
+            'Content-Type': 'application/octet-stream',
+            // How long the push service keeps trying if the phone is off.
+            TTL: String(Math.max(60, Math.round((Date.parse(n.expires_at) - Date.now()) / 1000))),
+          },
+          body: await encryptPush(n, JSON.stringify(payload)),
+        });
+        // The person removed the app or turned notifications off.
+        if (res.status === 404 || res.status === 410) gone.push(n.subscription_id);
+        else if (!res.ok) console.error('push failed', res.status, new URL(n.endpoint).hostname, (await res.text()).slice(0, 200));
+        await res.body?.cancel().catch(() => undefined);
+      } catch (e) {
+        console.error('push failed', (e as Error).message);
+      }
+    }),
+  );
+  if (gone.length) await svc.from('push_subscriptions').delete().in('id', gone);
+}
+
 function cleanEmail(v: unknown): string {
   const email = str(v, 254).toLowerCase();
   if (!EMAIL_RE.test(email)) throw new HttpError(400, 'Enter a valid email address.');
@@ -1201,7 +1319,7 @@ function cleanPlanPatch(b: Row) {
 
 /** Everything stored about one user, for "download my data" and admin access requests. */
 async function exportUser(svc: SupabaseClient, id: string) {
-  const [{ data: auth }, profile, state, feedback, reports, referrals, payments, student] = await Promise.all([
+  const [{ data: auth }, profile, state, feedback, reports, referrals, payments, student, pushPrefs, pushDevices] = await Promise.all([
     svc.auth.admin.getUserById(id),
     svc.from('profiles').select('*').eq('id', id).maybeSingle(),
     svc.from('user_state').select('key, data, updated_at').eq('user_id', id),
@@ -1210,6 +1328,8 @@ async function exportUser(svc: SupabaseClient, id: string) {
     svc.from('referrals').select('status, referrer_days, referee_days, created_at, qualified_at').or(`referrer_id.eq.${id},referee_id.eq.${id}`),
     svc.from('payments').select('plan_id, amount_php, original_amount_php, discount_php, reference_no, payer_name, student_proof, status, days_granted, created_at, reviewed_at').eq('user_id', id),
     svc.from('student_verifications').select('school_email, pending_email, verified_at').eq('user_id', id).maybeSingle(),
+    svc.from('push_prefs').select('reminders, account, offers').eq('user_id', id).maybeSingle(),
+    svc.from('push_subscriptions').select('endpoint, created_at').eq('user_id', id),
   ]);
   const u = auth.user;
   return {
@@ -1223,6 +1343,7 @@ async function exportUser(svc: SupabaseClient, id: string) {
     referrals: referrals.data ?? [],
     payments: payments.data ?? [],
     studentEmail: student.data,
+    notifications: { choices: pushPrefs.data, devices: pushDevices.data ?? [] },
   };
 }
 

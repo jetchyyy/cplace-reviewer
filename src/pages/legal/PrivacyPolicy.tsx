@@ -60,6 +60,10 @@ const sections: LegalSection[] = [
           role, email and phone number, the estimated number of students, and the message sent.
         </li>
         <li>
+          <strong>Notifications (only if you turn them on):</strong> the address your browser gives us to reach that device, and which
+          kinds of notification you chose.
+        </li>
+        <li>
           <strong>Technical data:</strong> IP address, browser and device type, and security logs used to keep accounts safe and stop
           abuse; plus the cookies and on-device storage described in section 9.
         </li>
@@ -94,10 +98,12 @@ const sections: LegalSection[] = [
           <li>To reply to school and organization inquiries about partnerships (legitimate interest, or steps you asked for before a contract).</li>
           <li>To reply to your feedback and to show it on our website as a testimonial, only if you allow it (consent).</li>
           <li>To post service announcements inside the app, such as new content or exam reminders (legitimate interest).</li>
+          <li>To send the notifications you turn on: study reminders based on your streak, payment updates and, only if you choose them, news and Pro offers (consent). You can turn each kind off in Settings.</li>
           <li>To meet legal obligations and respond to lawful requests from authorities (legal obligation).</li>
         </ul>
         <p>
-          <strong>We do not use your data for advertising and we do not sell it.</strong>
+          <strong>We do not use your data to show other companies&rsquo; ads, and we do not sell it.</strong> We only send you our own offers if you
+          choose to get them.
         </p>
       </>
     ),
@@ -124,6 +130,10 @@ const sections: LegalSection[] = [
         <li>
           <strong>Your wallet or bank:</strong> when you pay, you deal directly with GCash, Maya or your bank under their own privacy
           policies. We see only what you submit to us and what appears in our receiving account.
+        </li>
+        <li>
+          <strong>Your browser&rsquo;s notification service</strong> (Google, Apple, Mozilla or Microsoft), if you turn on notifications. It
+          delivers them to your device; the message itself is encrypted so it cannot read it.
         </li>
         <li>
           <strong>The public</strong>, only for testimonials you agreed to share, shown with the name you chose.
@@ -177,6 +187,10 @@ const sections: LegalSection[] = [
             <tr>
               <td>Count of account emails sent to an address (to stop abuse)</td>
               <td>About 1 day.</td>
+            </tr>
+            <tr>
+              <td>Notification addresses and choices</td>
+              <td>The address until you turn notifications off or log out on that device. Your choices until you delete your account.</td>
             </tr>
             <tr>
               <td>Referral records</td>

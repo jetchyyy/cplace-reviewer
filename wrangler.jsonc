@@ -32,5 +32,7 @@
     ]
   },
   "migrations": [{ "tag": "v1-multiplayer", "new_sqlite_classes": ["GameRoom", "RoomDirectory"] }],
+  // Every minute: send waiting push notifications (the 7 PM reminders start from here too).
+  "triggers": { "crons": ["* * * * *"] },
   "observability": { "enabled": true }
 }

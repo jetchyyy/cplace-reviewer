@@ -33,6 +33,7 @@ const ACTION_LABEL: Record<string, string> = {
   'feedback.reviewed': 'Marked feedback read',
   'announcement.create': 'Published an announcement',
   'announcement.update': 'Changed an announcement',
+  'push.send': 'Sent a notification',
   'announcement.delete': 'Deleted an announcement',
 };
 

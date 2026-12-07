@@ -11,6 +11,7 @@
     "test": "vitest run",
     "deploy": "npm run build && wrangler deploy",
     "cf:preview": "npm run build && vite preview",
+    "push:keys": "node scripts/push-keys.mjs",
     "cf:types": "wrangler types"
   },
   "dependencies": {

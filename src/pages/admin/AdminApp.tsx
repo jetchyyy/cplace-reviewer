@@ -2,6 +2,7 @@ import React from 'react';
 import { Link, NavLink, Route, Routes } from 'react-router-dom';
 import {
   ArrowLeft,
+  BellRing,
   CreditCard,
   FileWarning,
   LayoutDashboard,
@@ -30,6 +31,7 @@ import Partners from './Partners';
 import Content from './Content';
 import FeedbackAdmin from './FeedbackAdmin';
 import Announcements from './Announcements';
+import Notifications from './Notifications';
 import Team from './Team';
 
 const NAV = [
@@ -42,6 +44,7 @@ const NAV = [
   { to: '/admin/content', label: 'Content', icon: FileWarning, end: false },
   { to: '/admin/feedback', label: 'Feedback', icon: MessageSquareHeart, end: false },
   { to: '/admin/announcements', label: 'Announcements', icon: Megaphone, end: false },
+  { to: '/admin/notifications', label: 'Notifications', icon: BellRing, end: false },
   { to: '/admin/team', label: 'Team & audit log', icon: ScrollText, end: false },
 ];
 
@@ -111,6 +114,7 @@ const AdminApp: React.FC = () => {
             <Route path="content" element={<Content />} />
             <Route path="feedback" element={<FeedbackAdmin />} />
             <Route path="announcements" element={<Announcements />} />
+            <Route path="notifications" element={<Notifications />} />
             <Route path="team" element={<Team />} />
           </Routes>
         </div>

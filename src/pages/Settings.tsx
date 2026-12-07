@@ -8,6 +8,7 @@ import { PageWrapper } from '../components/layout/PageWrapper';
 import { IosInstallModal } from '../components/layout/InstallAppPrompt';
 import { Card } from '../components/common/Card';
 import { Button } from '../components/common/Button';
+import { NotificationSettings } from '../components/settings/NotificationSettings';
 import { TrackSetting } from '../components/settings/TrackSetting';
 import { useTheme } from '../hooks/useTheme';
 import { useLocalStorage } from '../hooks/useLocalStorage';
@@ -141,6 +142,8 @@ export const Settings: React.FC = () => {
             />
           </Card>
         )}
+
+        <NotificationSettings />
 
         {/* Study Preferences */}
         <Card className="p-6 space-y-5">

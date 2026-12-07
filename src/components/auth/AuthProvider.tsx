@@ -12,6 +12,7 @@ import {
   toApiProfile,
 } from '../../lib/sync';
 import type { Announcement, MeResponse } from '../../shared/sync-keys';
+import { pausePush } from '../../lib/push';
 import { clearRefCode, readRefCode } from '../../lib/referral';
 
 /**
@@ -129,6 +130,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
   const signOut = useCallback(async () => {
     await pushState().catch(() => undefined); // last save before the device is cleared
+    await pausePush().catch(() => undefined); // the next person on this device shouldn't get these
     await api('/api/auth/logout', { body: {} }).catch(() => undefined);
     reset(true);
   }, [reset]);

@@ -3,6 +3,7 @@ import { liveStreak } from './lib/activity';
 import { BrowserRouter as Router, Routes, Route, Navigate, useLocation, useParams } from 'react-router-dom';
 import { saveRefCode } from './lib/referral';
 import ReferralRewardToast from './components/layout/ReferralRewardToast';
+import NotificationPrompt from './components/layout/NotificationPrompt';
 import ReferralSpotlight from './components/referral/ReferralSpotlight';
 import InstallAppPrompt from './components/layout/InstallAppPrompt';
 import Sidebar from './components/layout/Sidebar';
@@ -222,6 +223,7 @@ const AppShell: React.FC = () => {
           </main>
           <BottomNav onMore={toggleMobileMenu} moreOpen={isMobileMenuOpen} />
           <InstallAppPrompt />
+          <NotificationPrompt />
           <ReferralRewardToast />
           <ReferralSpotlight />
         </div>
