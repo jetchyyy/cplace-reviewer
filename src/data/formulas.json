@@ -41,14 +41,14 @@
     "id": "form-004",
     "subjectCode": "FAR",
     "name": "Earnings Per Share (Basic EPS)",
-    "equation": "Basic EPS = (Net Income - Preferred Dividends) / Weighted Average Shares Outstanding",
+    "equation": "Basic EPS = (Profit - Preference Dividends) / Weighted Average Ordinary Shares",
     "variables": [
-      "Net Income: Net profit after tax",
-      "Preferred Dividends: Declared or cumulative preferred share distributions",
-      "Weighted Average Shares: Number of ordinary shares outstanding adjusted for stock splits/dividends"
+      "Profit: Net profit after tax attributable to the parent",
+      "Preference Dividends: For cumulative preference shares, the current period's dividend whether declared or not (ignoring prior arrears); for non-cumulative preference shares, only dividends declared for the period",
+      "Weighted Average Ordinary Shares: Number of ordinary shares outstanding adjusted for share splits, share dividends, and rights issue bonus factors"
     ],
-    "explanation": "Calculates the portion of profit allocated to each outstanding share of common stock.",
-    "example": "Net Income = P1,000,000; Preferred Dividends = P100,000; Weighted Average Shares = 450,000 shares. EPS = (P1,000,000 - P100,000) / 450,000 = P2.00 per share."
+    "explanation": "Calculates the portion of profit allocated to each outstanding ordinary share under PAS 33.",
+    "example": "Profit = P1,000,000; Preference Dividends = P100,000; Weighted Average Ordinary Shares = 450,000 shares. Basic EPS = (P1,000,000 - P100,000) / 450,000 = P2.00 per share."
   },
   {
     "id": "form-005",
