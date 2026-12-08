@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { BookMarked, Bot, Flag } from 'lucide-react';
 import { LegalPage, Short, type LegalSection } from '../../components/legal/LegalPage';
 import { SITE_STATS } from '../../data/siteStats';
@@ -89,6 +90,17 @@ const sections: LegalSection[] = [
           mistakes. You can also email <a href={`mailto:${DPO_EMAIL}`}>{DPO_EMAIL}</a>.
         </p>
       </>
+    ),
+  },
+  {
+    id: 'suggestions',
+    title: 'Send us your suggestions',
+    body: (
+      <p>
+        Have a recommendation or suggestion, like a topic to add or a better source? Feel free to send it. If you have an account, use{' '}
+        <Link to="/feedback">Send feedback</Link>, or email <a href={`mailto:${DPO_EMAIL}`}>{DPO_EMAIL}</a>. Many of our study
+        resources started as suggestions from users.
+      </p>
     ),
   },
 ];
