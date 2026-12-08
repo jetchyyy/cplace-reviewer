@@ -5,7 +5,6 @@ import { TopicStudy } from '../components/resources/TopicStudy';
 import { PageWrapper } from '../components/layout/PageWrapper';
 import { Card } from '../components/common/Card';
 import { InlineLoader } from '../components/common/Loader';
-import { inputClass } from '../components/auth/styles';
 import formulasData from '../data/formulas.json';
 
 // Each tab's content downloads when first opened; together they're large for mobile data.
@@ -27,7 +26,7 @@ export const Resources: React.FC = () => {
     setParams(p, { replace: true });
   };
 
-  // Narrow windows scroll the tab bar sideways; keep the open tab in view.
+  // Phones and narrow windows scroll the tab bar sideways; keep the open tab in view.
   const tabBar = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const bar = tabBar.current;
@@ -58,16 +57,8 @@ export const Resources: React.FC = () => {
         </p>
       </div>
 
-      {/* Phones pick from a list: eight tabs don't fit across. */}
-      <div className="md:hidden mb-6">
-        <label htmlFor="resource-tab" className="block mb-1.5 text-sm font-semibold text-slate-700 dark:text-slate-200">Choose a resource</label>
-        <select id="resource-tab" value={activeTab} onChange={(e) => setActiveTab(e.target.value as Tab)} className={inputClass}>
-          {tabs.map((t) => <option key={t.id} value={t.id}>{t.label}</option>)}
-        </select>
-      </div>
-
       {/* Tabs list */}
-      <div ref={tabBar} className="hidden md:flex gap-1.5 overflow-x-auto pb-3 mb-6 scrollbar-hide border-b border-slate-50 dark:border-slate-800/80">
+      <div ref={tabBar} className="flex gap-1.5 overflow-x-auto -mx-1 px-1 pt-1 pb-3 mb-6 scrollbar-hide border-b border-slate-50 dark:border-slate-800/80">
         {tabs.map((tab) => {
           const Icon = tab.icon;
           return (
@@ -76,7 +67,7 @@ export const Resources: React.FC = () => {
               type="button"
               aria-pressed={activeTab === tab.id}
               onClick={() => setActiveTab(tab.id as Tab)}
-              className={`flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold transition-all shrink-0 ${
+              className={`flex items-center gap-2 px-4 min-h-11 rounded-xl text-xs font-bold transition-all shrink-0 ${
                 activeTab === tab.id
                   ? 'bg-blue-600 text-white shadow-sm shadow-blue-500/10'
                   : 'bg-slate-50 hover:bg-slate-100 dark:bg-slate-900 dark:hover:bg-slate-800 text-slate-500 dark:text-slate-400 border border-slate-200/40 dark:border-slate-800'
