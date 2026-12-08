@@ -115,7 +115,8 @@ export const LegalPage: React.FC<LegalPageProps> = ({ eyebrow, title, intro, upd
       <footer className="border-t border-slate-200 dark:border-slate-800">
         <div className="max-w-6xl mx-auto px-4 md:px-6 py-8 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400 pb-[calc(env(safe-area-inset-bottom)+2rem)]">
           <p>&copy; {new Date().getFullYear()} OdysseyPH IT Solutions. All rights reserved.</p>
-          <div className="flex gap-4">
+          <div className="flex flex-wrap gap-x-4 gap-y-2">
+            <Link to="/sources" className="hover:text-blue-600">Our sources</Link>
             <Link to="/terms" className="hover:text-blue-600">Terms &amp; Conditions</Link>
             <Link to="/privacy" className="hover:text-blue-600">Data Privacy Policy</Link>
           </div>

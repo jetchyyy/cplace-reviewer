@@ -431,7 +431,8 @@ export const Landing: React.FC = () => {
         <footer className="bg-navy text-slate-300 pb-[env(safe-area-inset-bottom)]">
           <div className="max-w-6xl mx-auto px-4 md:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-300">
             <p>&copy; {new Date().getFullYear()} {APP_NAME} by ODC. All rights reserved.</p>
-            <div className="flex gap-4">
+            <div className="flex flex-wrap justify-center gap-x-4 gap-y-2">
+              <Link to="/sources" className="hover:text-white">Our sources</Link>
               <Link to="/terms" className="hover:text-white">Terms &amp; Conditions</Link>
               <Link to="/privacy" className="hover:text-white">Data Privacy Policy</Link>
             </div>

@@ -19,6 +19,17 @@ describe('questionBank', () => {
     expect(pool.length).toBeGreaterThan(0);
     expect(pool.every((q) => q.category === 'problem' && q.id.startsWith('rfbt-'))).toBe(true);
   });
+  // The public "Our sources" page promises both of these.
+  it('gives every question a valid answer key, an explanation and a reference', () => {
+    const all = getPool('ALL', 'all');
+    expect(new Set(all.map((q) => q.id)).size).toBe(all.length);
+    for (const q of all) {
+      expect(q.options[q.answer], q.id).toBeTruthy();
+      expect(new Set(q.options).size, q.id).toBe(q.options.length);
+      expect(q.explanation?.trim(), q.id).toBeTruthy();
+      expect(q.reference?.trim(), q.id).toBeTruthy();
+    }
+  });
   it('maps a question id to its subject', () => {
     expect(subjectOf('afar-012')).toBe('AFAR');
   });

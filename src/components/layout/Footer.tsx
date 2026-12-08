@@ -9,6 +9,7 @@ export const Footer: React.FC = () => {
         <p>
           &copy; {new Date().getFullYear()} {APP_NAME} by ODC. All rights reserved.
         </p>
+        <Link to="/sources" className="hover:text-blue-600">Our sources</Link>
         <Link to="/terms" className="hover:text-blue-600">Terms</Link>
         <Link to="/privacy" className="hover:text-blue-600">Privacy</Link>
       </div>

@@ -37,6 +37,7 @@ const AuthConfirm = lazy(() => import('./pages/AuthConfirm'));
 const Onboarding = lazy(() => import('./pages/Onboarding'));
 const PrivacyPolicy = lazy(() => import('./pages/legal/PrivacyPolicy'));
 const Terms = lazy(() => import('./pages/legal/Terms'));
+const Sources = lazy(() => import('./pages/legal/Sources'));
 const Feedback = lazy(() => import('./pages/Feedback'));
 const Refer = lazy(() => import('./pages/Refer'));
 const Plans = lazy(() => import('./pages/Plans'));
@@ -73,6 +74,7 @@ export const App: React.FC = () => (
         <Route path="/onboarding" element={<Onboarding />} />
         <Route path="/privacy" element={<PrivacyPolicy />} />
         <Route path="/terms" element={<Terms />} />
+        <Route path="/sources" element={<Sources />} />
         <Route path="/r/:code" element={<InviteLink />} />
         <Route path="/admin/*" element={<RequireSession staff><AdminApp /></RequireSession>} />
         <Route path="/*" element={<RequireSession><AppShell /></RequireSession>} />
