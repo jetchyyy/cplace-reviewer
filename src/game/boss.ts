@@ -54,7 +54,7 @@ export const BOSSES: Record<BossSubject, BossProfile> = {
     title: 'Final Reckoning · All Subjects',
     maxHp: BOSS_MAX_HP,
     archetype: 'crown',
-    taunt: 'Six subjects. Zero mercy. Prove you belong on the roll.',
+    taunt: 'Every subject. Zero mercy. Prove you belong on the roll.',
     enragedTaunt: 'Final stretch! The Board Exam hardens its armor.',
   },
   FAR: {
