@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Bath, Check, Drumstick, Egg, Lock, Shirt, Sparkles, ToyBrick } from 'lucide-react';
+import { Bath, Check, Clock, Drumstick, Egg, Flame, Lock, Shirt, Snowflake, Sparkles, ToyBrick } from 'lucide-react';
 import { PageWrapper } from '../../components/layout/PageWrapper';
 import { Button } from '../../components/common/Button';
 import { Card } from '../../components/common/Card';
@@ -16,7 +16,8 @@ import { getPool, subjectOf } from '../../data/questionBank';
 import { logMistake, recordStudyActivity } from '../../lib/activity';
 import { readDailyActivity, remainingFreeQuestions, useFreeLimits } from '../../lib/plan';
 import {
-  activeSeason, applyCare, availableWardrobe, canWorkOn, createPet, decay, isOwned, loadPet, moodOf, neediest, savePet, SPECIES, STAGES, stageFor, wear, WARDROBE,
+  activeSeason, applyCare, availableWardrobe, canWorkOn, createPet, decay, FREEZE_WARNING_MS, isFrozen, isOwned, loadPet, moodOf, msUntilFreeze, neediest,
+  savePet, SPECIES, STAGES, stageFor, THAW_NEEDED, wear, WARDROBE,
   type CareAction, type PetSpecies, type PetState, type PetStat, type WardrobeItem,
 } from '../../game/pet';
 import type { Question } from '../../types';
@@ -24,12 +25,19 @@ import type { Question } from '../../types';
 const STAT_LABEL: Record<PetStat, string> = { fullness: 'Fullness', joy: 'Fun', clean: 'Clean' };
 const STAT_COLOR: Record<PetStat, string> = { fullness: 'bg-amber-500', joy: 'bg-pink-500', clean: 'bg-sky-500' };
 const NEED_TEXT: Record<PetStat, string> = { fullness: 'is hungry', joy: 'is bored', clean: 'needs a bath' };
-const ACTIONS: { id: Exclude<CareAction, 'hatch' | 'dress'>; label: string; icon: typeof Drumstick }[] = [
+type StatAction = Exclude<CareAction, 'hatch' | 'dress' | 'thaw'>;
+const ACTIONS: { id: StatAction; label: string; icon: typeof Drumstick }[] = [
   { id: 'feed', label: 'Feed', icon: Drumstick },
   { id: 'play', label: 'Play', icon: ToyBrick },
   { id: 'clean', label: 'Bathe', icon: Bath },
 ];
 const stageName = (id: string) => STAGES.find((s) => s.id === id)?.name ?? id;
+
+function hoursLeft(ms: number): string {
+  const h = Math.floor(ms / 3_600_000);
+  const m = Math.floor((ms % 3_600_000) / 60_000);
+  return h > 0 ? `${h}h ${m}m` : `${m}m`;
+}
 
 function storage(): Storage | null {
   try {
@@ -45,6 +53,10 @@ function successText(pet: PetState, action: CareAction, unlocked: WardrobeItem |
     case 'feed': return `${pet.name} gobbled it up. Yum!`;
     case 'play': return `${pet.name} had a blast playing with you.`;
     case 'clean': return `${pet.name} is squeaky clean.`;
+    case 'thaw':
+      return isFrozen(pet)
+        ? `The ice is cracking: ${pet.thaw}/${THAW_NEEDED}. Keep going!`
+        : `${pet.name} is warm again! Remember to feed it every day.`;
     case 'dress':
       if (unlocked) return `Unlocked: ${unlocked.name}! ${pet.name} put it on.`;
       return item ? `${item.name}: ${pet.unlock[item.id] ?? 0}/${item.cost} answers. Keep going!` : 'Nice!';
@@ -60,10 +72,11 @@ interface Turn {
 
 export const Pet: React.FC = () => {
   const navigate = useNavigate();
-  const { subject, type, topic, query, scope } = usePlayFilters();
+  // The pet asks general questions: every subject in the track, ignoring the Play filters.
+  const { query, scope } = usePlayFilters();
   const { record } = useGameProgress();
   const { isPro, remainingQuestions, dailyLimit } = useFreeLimits();
-  const pool = useMemo(() => getPool(subject, type, topic, scope), [subject, type, topic, scope]);
+  const pool = useMemo(() => getPool('ALL', 'all', null, scope), [scope]);
 
   const [pet, setPet] = useState<PetState | null>(() => {
     const s = storage();
@@ -127,6 +140,7 @@ export const Pet: React.FC = () => {
       ? successText(r.pet, turn.action, r.unlocked, item)
       : `${pet.name} is still waiting. Read the explanation, then try another one.`;
     if (correct) setBounce((b) => b + 1);
+    if (turn.action === 'thaw' && correct && !isFrozen(r.pet)) setCelebrate(`${pet.name} thawed out!`);
     if (r.grewTo) setCelebrate(r.grewTo === 'baby' ? `${pet.name} hatched!` : `${pet.name} grew into a ${stageName(r.grewTo)}!`);
     setTurn({ ...turn, result: { correct, text } });
   };
@@ -146,6 +160,11 @@ export const Pet: React.FC = () => {
   const mood = moodOf(pet);
   const need = neediest(pet);
   const isEgg = stage === 'egg';
+  const frozen = isFrozen(pet);
+  const freezeIn = msUntilFreeze(pet);
+  const freezeSoon = freezeIn !== null && freezeIn <= FREEZE_WARNING_MS;
+  const nextAction = (last: CareAction): CareAction =>
+    isEgg ? 'hatch' : frozen ? 'thaw' : last === 'hatch' || last === 'thaw' ? 'feed' : last;
   const outOfQuestions = !isPro && (hitLimit || remainingQuestions <= 0);
 
   return (
@@ -155,12 +174,17 @@ export const Pet: React.FC = () => {
 
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-6">
           <Card className="lg:col-span-2 p-5 md:p-6 flex flex-col items-center text-center">
-            <PetAvatar species={pet.species} stage={stage} mood={mood} wearing={pet.wearing} size={200} bounceKey={bounce} />
+            <PetAvatar species={pet.species} stage={stage} mood={mood} wearing={pet.wearing} size={200} bounceKey={bounce} frozen={frozen} />
             <p className="mt-3 font-display font-bold text-xl text-slate-900 dark:text-slate-50">{pet.name}</p>
             <p className="text-sm text-slate-500 dark:text-slate-400">
               {stageLabel}
-              {!isEgg && ` · ${mood === 'happy' ? 'Happy' : mood === 'sad' ? 'Needs you' : 'Doing okay'}`}
+              {!isEgg && ` · ${frozen ? 'Frozen' : mood === 'happy' ? 'Happy' : mood === 'sad' ? 'Needs you' : 'Doing okay'}`}
             </p>
+            {freezeSoon && !turn && (
+              <p role="status" className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-sky-100 dark:bg-sky-900/40 px-3 py-1 text-sm font-semibold text-sky-800 dark:text-sky-200">
+                <Clock className="w-4 h-4" aria-hidden />Feed {pet.name} within {hoursLeft(freezeIn)} or it will freeze
+              </p>
+            )}
             {celebrate && (
               <p role="status" className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-amber-100 dark:bg-amber-900/40 px-3 py-1 text-sm font-semibold text-amber-800 dark:text-amber-200">
                 <Sparkles className="w-4 h-4" aria-hidden />{celebrate}
@@ -194,7 +218,7 @@ export const Pet: React.FC = () => {
             {turn ? (
               <div>
                 <p className="mb-3 text-sm font-semibold text-slate-600 dark:text-slate-300">
-                  Answer correctly to {turn.action === 'hatch' ? 'warm the egg' : turn.action === 'dress' ? 'earn the outfit' : `${ACTIONS.find((a) => a.id === turn.action)?.label.toLowerCase()} ${pet.name}`}.
+                  Answer correctly to {turn.action === 'hatch' ? 'warm the egg' : turn.action === 'thaw' ? `melt the ice (${pet.thaw}/${THAW_NEEDED})` : turn.action === 'dress' ? 'earn the outfit' : `${ACTIONS.find((a) => a.id === turn.action)?.label.toLowerCase()} ${pet.name}`}.
                 </p>
                 <GameQuestion question={turn.question} onAnswered={onAnswered} compact />
                 {turn.result && (
@@ -202,7 +226,7 @@ export const Pet: React.FC = () => {
                     <p className="text-sm font-semibold text-slate-800 dark:text-slate-100">{turn.result.text}</p>
                     <div className="mt-3 flex flex-wrap gap-3">
                       {!(turn.action === 'dress' && turn.itemId && isOwned(pet, turn.itemId)) && (
-                        <Button variant="accent" autoFocus onClick={() => startTurn(isEgg ? 'hatch' : turn.action === 'hatch' ? 'feed' : turn.action, turn.itemId)}>
+                        <Button variant="accent" autoFocus onClick={() => startTurn(nextAction(turn.action), turn.itemId)}>
                           Another question
                         </Button>
                       )}
@@ -216,13 +240,32 @@ export const Pet: React.FC = () => {
                 title="Daily question limit reached"
                 message={`${pet.name} needs questions to be cared for. You've used all ${dailyLimit} free questions today; they reset at midnight, or go Pro for unlimited.`}
               />
+            ) : frozen ? (
+              <Card className="p-5 md:p-6" borderType="accent">
+                <p className="flex items-center gap-2 font-display font-bold text-lg text-slate-900 dark:text-slate-50">
+                  <Snowflake className="w-5 h-5 text-sky-500" aria-hidden />{pet.name} froze!
+                </p>
+                <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
+                  {pet.name} went a whole day without food and turned into an ice block. Answer {THAW_NEEDED} questions correctly to melt the ice.
+                  It can't eat, play, grow or dress up until it's thawed.
+                </p>
+                <div className="mt-3 flex gap-1.5" aria-label={`${pet.thaw} of ${THAW_NEEDED} answers`}>
+                  {Array.from({ length: THAW_NEEDED }, (_, i) => (
+                    <span key={i} className={`h-2.5 flex-1 rounded-full ${i < pet.thaw ? 'bg-orange-500' : 'bg-sky-200 dark:bg-sky-900'}`} />
+                  ))}
+                </div>
+                <Button variant="accent" className="mt-4 w-full" onClick={() => startTurn('thaw')}>
+                  <Flame className="w-4 h-4" aria-hidden />Thaw {pet.name}
+                </Button>
+              </Card>
             ) : (
               <Card className="p-5 md:p-6">
                 <p className="font-display font-bold text-lg text-slate-900 dark:text-slate-50">
                   {isEgg ? 'Help your egg hatch' : need ? `${pet.name} ${NEED_TEXT[need]}` : `${pet.name} is doing great`}
                 </p>
                 <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
-                  Every action starts with a question. Get it right to care for {pet.name}; problems count double toward growth.
+                  Every action starts with a question from any of your subjects. Get it right to care for {pet.name}; problems count double toward growth.
+                  {!isEgg && ` Feed ${pet.name} at least once a day or it will freeze.`}
                 </p>
                 <div className="mt-4 grid grid-cols-3 gap-3">
                   {isEgg ? (
@@ -240,7 +283,7 @@ export const Pet: React.FC = () => {
               </Card>
             )}
 
-            <Wardrobe pet={pet} disabled={!!turn && !turn.result} onEarn={(id) => startTurn('dress', id)} onWear={(slot, id) => commit(wear(pet, slot, id))} />
+            <Wardrobe pet={pet} disabled={frozen || (!!turn && !turn.result)} onEarn={(id) => startTurn('dress', id)} onWear={(slot, id) => commit(wear(pet, slot, id))} />
           </div>
         </div>
       </div>
@@ -248,7 +291,7 @@ export const Pet: React.FC = () => {
   );
 };
 
-const STAT_FOR: Record<Exclude<CareAction, 'hatch' | 'dress'>, PetStat> = { feed: 'fullness', play: 'joy', clean: 'clean' };
+const STAT_FOR: Record<StatAction, PetStat> = { feed: 'fullness', play: 'joy', clean: 'clean' };
 
 const Bar: React.FC<{ value: number; color: string; label: string }> = ({ value, color, label }) => (
   <div className="h-2.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden" role="progressbar" aria-label={label} aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(value)}>
@@ -346,7 +389,7 @@ const Adopt: React.FC<{ onAdopt(name: string, species: PetSpecies): void; onExit
       <Card className="p-6 max-w-2xl mx-auto">
         <h2 className="font-display font-bold text-xl text-slate-900 dark:text-slate-50 text-center">Adopt a study buddy</h2>
         <p className="text-sm text-slate-500 dark:text-slate-400 mt-1 text-center">
-          It starts as an egg. Answer questions to hatch it, feed it, play with it and dress it up.
+          It starts as an egg. Answer questions to hatch it, feed it, play with it and dress it up. Once it hatches, feed it every day or it will freeze.
         </p>
         <div role="radiogroup" aria-label="Choose a buddy" className="mt-5 grid grid-cols-3 gap-3">
           {SPECIES.map((s) => (

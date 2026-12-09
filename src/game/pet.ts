@@ -7,7 +7,7 @@ export type PetSpecies = 'chick' | 'cat' | 'dragon';
 export type PetStage = 'egg' | 'baby' | 'kid' | 'teen' | 'adult';
 export type PetMood = 'happy' | 'okay' | 'sad';
 export type PetStat = 'fullness' | 'joy' | 'clean';
-export type CareAction = 'hatch' | 'feed' | 'play' | 'clean' | 'dress';
+export type CareAction = 'hatch' | 'feed' | 'play' | 'clean' | 'dress' | 'thaw';
 export type WearSlot = 'hat' | 'face' | 'neck';
 
 export interface PetState {
@@ -25,6 +25,12 @@ export interface PetState {
   unlock: Record<string, number>;
   wearing: Partial<Record<WearSlot, string>>;
   bornAt: number;
+  /** Last time it was fed (or hatched, or thawed). A day without food freezes it. */
+  lastFedAt: number;
+  /** When it froze; null while it's fine. Frozen pets stop changing until thawed. */
+  frozenAt: number | null;
+  /** Correct answers put toward thawing it out. */
+  thaw: number;
 }
 
 export const SPECIES: { id: PetSpecies; name: string; blurb: string }[] = [
@@ -117,11 +123,18 @@ export const WARDROBE: WardrobeItem[] = [
 /** Points lost per hour, so a pet left alone for a day gets hungry but never disappears. */
 export const DECAY_PER_HOUR: Record<PetStat, number> = { fullness: 4, joy: 3, clean: 2 };
 /** Points gained for one correct answer. */
-export const CARE_GAIN: Record<Exclude<CareAction, 'hatch' | 'dress'>, { stat: PetStat; amount: number }> = {
+export const CARE_GAIN: Record<Exclude<CareAction, 'hatch' | 'dress' | 'thaw'>, { stat: PetStat; amount: number }> = {
   feed: { stat: 'fullness', amount: 35 },
   play: { stat: 'joy', amount: 35 },
   clean: { stat: 'clean', amount: 50 },
 };
+
+/** A hatched pet that goes this long without food freezes. */
+export const FREEZE_AFTER_MS = 24 * 3_600_000;
+/** Correct answers needed to thaw a frozen pet. */
+export const THAW_NEEDED = 3;
+/** Show a warning when it will freeze within this long. */
+export const FREEZE_WARNING_MS = 6 * 3_600_000;
 
 const clamp = (n: number) => Math.max(0, Math.min(100, n));
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
@@ -140,6 +153,9 @@ export function createPet(name: string, species: PetSpecies, now = Date.now()): 
     unlock: {},
     wearing: {},
     bornAt: now,
+    lastFedAt: now,
+    frozenAt: null,
+    thaw: 0,
   };
 }
 
@@ -160,6 +176,10 @@ export function loadPet(storage: Pick<Storage, 'getItem'>): PetState | null {
   pet.joy = clamp(num(raw.joy, 80));
   pet.clean = clamp(num(raw.clean, 80));
   pet.bornAt = num(raw.bornAt, pet.updatedAt);
+  // pets saved before freezing existed get a fresh day instead of freezing on load
+  pet.lastFedAt = num(raw.lastFedAt, Date.now());
+  pet.frozenAt = typeof raw.frozenAt === 'number' && Number.isFinite(raw.frozenAt) ? raw.frozenAt : null;
+  pet.thaw = pet.frozenAt === null ? 0 : Math.min(THAW_NEEDED - 1, Math.max(0, num(raw.thaw, 0)));
   if (isObj(raw.unlock)) {
     for (const item of WARDROBE) {
       const v = raw.unlock[item.id];
@@ -192,17 +212,33 @@ export function stageFor(growth: number): { stage: PetStage; name: string; next:
   return { stage: cur.id, name: cur.name, next, progress: Math.min(1, Math.max(0, progress)) };
 }
 
-/** Applies the hunger, boredom and mess that built up since the last update. Eggs don't decay. */
+/**
+ * Applies the hunger, boredom and mess that built up since the last update. Eggs don't decay.
+ * A hatched pet left unfed for FREEZE_AFTER_MS freezes at that moment, and frozen pets don't change.
+ */
 export function decay(pet: PetState, now = Date.now()): PetState {
-  const hours = Math.max(0, now - pet.updatedAt) / 3_600_000;
-  if (stageFor(pet.growth).stage === 'egg' || hours === 0) return { ...pet, updatedAt: Math.max(pet.updatedAt, now) };
+  if (stageFor(pet.growth).stage === 'egg' || pet.frozenAt !== null || now <= pet.updatedAt) {
+    return { ...pet, updatedAt: Math.max(pet.updatedAt, now) };
+  }
+  const freezesAt = pet.lastFedAt + FREEZE_AFTER_MS;
+  const until = Math.min(now, Math.max(pet.updatedAt, freezesAt));
+  const hours = (until - pet.updatedAt) / 3_600_000;
   return {
     ...pet,
     fullness: clamp(pet.fullness - DECAY_PER_HOUR.fullness * hours),
     joy: clamp(pet.joy - DECAY_PER_HOUR.joy * hours),
     clean: clamp(pet.clean - DECAY_PER_HOUR.clean * hours),
     updatedAt: now,
+    frozenAt: now >= freezesAt ? freezesAt : null,
   };
+}
+
+export const isFrozen = (pet: PetState): boolean => pet.frozenAt !== null;
+
+/** Milliseconds until a hatched pet freezes, or null for eggs and pets already frozen. */
+export function msUntilFreeze(pet: PetState, now = Date.now()): number | null {
+  if (stageFor(pet.growth).stage === 'egg' || pet.frozenAt !== null) return null;
+  return Math.max(0, pet.lastFedAt + FREEZE_AFTER_MS - now);
 }
 
 export function moodOf(pet: PetState): PetMood {
@@ -293,8 +329,22 @@ export function applyCare(
   answer: { correct: boolean; category: QuestionCategory },
   opts: { itemId?: string; now?: number } = {},
 ): CareResult {
-  const before = decay(pet, opts.now);
+  const now = opts.now ?? Date.now();
+  const before = decay(pet, now);
   if (!answer.correct) return { pet: before, grewTo: null, unlocked: null };
+
+  // A frozen pet can only be thawed; it doesn't grow until it's warm again.
+  if (before.frozenAt !== null) {
+    if (action !== 'thaw') return { pet: before, grewTo: null, unlocked: null };
+    const thaw = before.thaw + 1;
+    if (thaw < THAW_NEEDED) return { pet: { ...before, thaw }, grewTo: null, unlocked: null };
+    return {
+      pet: { ...before, thaw: 0, frozenAt: null, lastFedAt: now, fullness: Math.max(before.fullness, 40) },
+      grewTo: null,
+      unlocked: null,
+    };
+  }
+  if (action === 'thaw') return { pet: before, grewTo: null, unlocked: null };
 
   const next: PetState = { ...before, unlock: { ...before.unlock }, wearing: { ...before.wearing } };
   next.growth = before.growth + (answer.category === 'problem' ? 2 : 1);
@@ -302,7 +352,7 @@ export function applyCare(
   let unlocked: WardrobeItem | null = null;
   if (action === 'dress') {
     const item = WARDROBE.find((w) => w.id === opts.itemId);
-    const nowDate = opts.now !== undefined ? new Date(opts.now) : new Date();
+    const nowDate = new Date(now);
     if (item && canWorkOn(before, item.id, nowDate)) {
       next.unlock[item.id] = (next.unlock[item.id] ?? 0) + 1;
       if (next.unlock[item.id] >= item.cost) {
@@ -313,11 +363,17 @@ export function applyCare(
   } else if (action !== 'hatch') {
     const { stat, amount } = CARE_GAIN[action];
     next[stat] = clamp(next[stat] + amount);
+    if (action === 'feed') next.lastFedAt = now;
   }
 
   const was = stageFor(before.growth).stage;
-  const now = stageFor(next.growth).stage;
-  return { pet: next, grewTo: now !== was ? now : null, unlocked };
+  const stage = stageFor(next.growth).stage;
+  // a freshly hatched pet starts its first day with a full tummy
+  if (was === 'egg' && stage !== 'egg') {
+    next.lastFedAt = now;
+    next.updatedAt = now;
+  }
+  return { pet: next, grewTo: stage !== was ? stage : null, unlocked };
 }
 
 /** Puts on an owned item, or takes off whatever is in the slot when `itemId` is null. */

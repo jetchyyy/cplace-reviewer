@@ -6,7 +6,9 @@ import {
   canWorkOn,
   createPet,
   decay,
+  isFrozen,
   isInSeason,
+  msUntilFreeze,
   isOwned,
   loadPet,
   moodOf,
@@ -184,5 +186,58 @@ describe('pet', () => {
     const back = loadPet(storage)!;
     expect(back.unlock).toEqual({ santa: 3, parol: 4, party: 2, heart: 3, pencil: 4, medal: 10 });
     expect(back.wearing).toEqual({ hat: 'santa', face: 'pencil', neck: 'medal' });
+  });
+  it('freezes a hatched pet after a day without food, and stats stop there', () => {
+    const pet = grown(5);
+    expect(msUntilFreeze(pet, T0 + 20 * HOUR)).toBe(4 * HOUR);
+    const at23 = decay(pet, T0 + 23 * HOUR);
+    expect(isFrozen(at23)).toBe(false);
+    const later = decay(pet, T0 + 50 * HOUR);
+    expect(later.frozenAt).toBe(T0 + 24 * HOUR);
+    expect(later.fullness).toBe(0); // 80 - 4 * 24, clamped
+    expect(later.joy).toBe(8); // 80 - 3 * 24: decay stopped at the freeze
+    expect(decay(later, T0 + 90 * HOUR).joy).toBe(8);
+    expect(msUntilFreeze(later)).toBeNull();
+  });
+
+  it('feeding resets the freeze timer; playing does not', () => {
+    const fed = applyCare(grown(5), 'feed', right, { now: T0 + 20 * HOUR }).pet;
+    expect(fed.lastFedAt).toBe(T0 + 20 * HOUR);
+    expect(isFrozen(decay(fed, T0 + 40 * HOUR))).toBe(false);
+    const played = applyCare(grown(5), 'play', right, { now: T0 + 20 * HOUR }).pet;
+    expect(isFrozen(decay(played, T0 + 25 * HOUR))).toBe(true);
+  });
+
+  it('a frozen pet only responds to thawing, and 3 correct answers thaw it', () => {
+    let pet = decay(grown(5), T0 + 30 * HOUR);
+    const now = T0 + 30 * HOUR;
+    const fed = applyCare(pet, 'feed', right, { now });
+    expect(isFrozen(fed.pet)).toBe(true);
+    expect(fed.pet.growth).toBe(5);
+    expect(applyCare(pet, 'thaw', wrong, { now }).pet.thaw).toBe(0);
+    pet = applyCare(pet, 'thaw', right, { now }).pet;
+    pet = applyCare(pet, 'thaw', right, { now }).pet;
+    expect(pet.thaw).toBe(2);
+    expect(isFrozen(pet)).toBe(true);
+    pet = applyCare(pet, 'thaw', right, { now }).pet;
+    expect(isFrozen(pet)).toBe(false);
+    expect(pet.thaw).toBe(0);
+    expect(pet.lastFedAt).toBe(now);
+    expect(pet.fullness).toBe(40);
+  });
+
+  it('eggs never freeze, and hatching starts a fresh day', () => {
+    expect(isFrozen(decay(grown(0), T0 + 100 * HOUR))).toBe(false);
+    const r = applyCare(grown(2), 'hatch', right, { now: T0 + 100 * HOUR });
+    expect(r.grewTo).toBe('baby');
+    expect(r.pet.lastFedAt).toBe(T0 + 100 * HOUR);
+    expect(isFrozen(decay(r.pet, T0 + 110 * HOUR))).toBe(false);
+  });
+
+  it('old saves without a feeding time get a fresh day', () => {
+    const m = new Map<string, string>([[PET_KEY, JSON.stringify({ name: 'Old', species: 'cat', growth: 9, updatedAt: T0 })]]);
+    const back = loadPet({ getItem: (k: string) => m.get(k) ?? null })!;
+    expect(back.frozenAt).toBeNull();
+    expect(back.lastFedAt).toBeGreaterThan(T0);
   });
 });

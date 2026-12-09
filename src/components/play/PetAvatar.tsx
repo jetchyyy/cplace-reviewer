@@ -10,6 +10,8 @@ export interface PetAvatarProps {
   size?: number;
   /** Short bounce when this number changes (e.g. after a correct answer). */
   bounceKey?: number;
+  /** Encased in ice (left unfed for a day). Stops all motion. */
+  frozen?: boolean;
   className?: string;
 }
 
@@ -359,6 +361,23 @@ const HAT_ART: Record<string, React.ReactNode> = {
   ),
 };
 
+/** A translucent ice block over the pet, sized to its stage. */
+function IceBlock({ scale }: { scale: number }) {
+  return (
+    <g transform={`translate(100, 174) scale(${scale}) translate(-100, -174)`}>
+      <rect x="30" y="36" width="140" height="142" rx="16" fill="#bae6fd" fillOpacity={0.55} stroke="#0ea5e9" strokeWidth={3} />
+      <path d="M 44 58 L 44 110 M 52 50 L 80 50" stroke="#ffffff" strokeOpacity={0.85} strokeWidth={5} strokeLinecap="round" />
+      <path d="M 150 140 L 150 160 M 128 166 L 146 166" stroke="#ffffff" strokeOpacity={0.6} strokeWidth={4} strokeLinecap="round" />
+      <path d="M 120 52 L 112 70 L 124 78 L 116 96" fill="none" stroke="#0284c7" strokeOpacity={0.45} strokeWidth={2} strokeLinecap="round" />
+      {[[156, 30], [38, 26], [172, 76]].map(([x, y]) => (
+        <g key={`${x}-${y}`} stroke="#0ea5e9" strokeWidth={2.2} strokeLinecap="round">
+          <path d={`M ${x - 7} ${y} L ${x + 7} ${y} M ${x} ${y - 7} L ${x} ${y + 7} M ${x - 5} ${y - 5} L ${x + 5} ${y + 5} M ${x - 5} ${y + 5} L ${x + 5} ${y - 5}`} />
+        </g>
+      ))}
+    </g>
+  );
+}
+
 const pickArt = (map: Record<string, React.ReactNode>, id?: string) => (id && Object.hasOwn(map, id) ? map[id] : null);
 
 export const PetAvatar: React.FC<PetAvatarProps> = ({
@@ -368,10 +387,11 @@ export const PetAvatar: React.FC<PetAvatarProps> = ({
   wearing,
   size = 160,
   bounceKey,
+  frozen = false,
   className,
 }) => {
-  const label = buildAriaLabel(species, stage, mood, wearing);
-  const shouldBounce = bounceKey !== undefined && bounceKey !== 0;
+  const label = buildAriaLabel(species, stage, mood, wearing) + (frozen ? ', frozen in ice' : '');
+  const shouldBounce = !frozen && bounceKey !== undefined && bounceKey !== 0;
   const isEgg = stage === 'egg';
   const scale = isEgg ? 1 : STAGE_SCALE[stage];
   const egg = EGG_COLORS[species];
@@ -407,7 +427,7 @@ export const PetAvatar: React.FC<PetAvatarProps> = ({
       ) : (
         <g transform={`translate(100, 174) scale(${scale}) translate(-100, -174)`}>
           <g key={bounceKey} className={shouldBounce ? 'pet-bounce' : undefined}>
-            <g className="pet-idle">
+            <g className={frozen ? undefined : 'pet-idle'}>
               {renderCreature(species, stage === 'teen' || stage === 'adult', mood)}
               {pickArt(NECK_ART, wearing?.neck)}
               {pickArt(FACE_ART, wearing?.face)}
@@ -416,6 +436,7 @@ export const PetAvatar: React.FC<PetAvatarProps> = ({
           </g>
         </g>
       )}
+      {frozen && !isEgg && <IceBlock scale={scale} />}
     </svg>
   );
 };
