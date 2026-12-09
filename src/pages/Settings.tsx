@@ -58,6 +58,7 @@ export const Settings: React.FC = () => {
       localStorage.removeItem('cpa-game-progress');
       localStorage.removeItem('cpa-srs');
       localStorage.removeItem('cpa-snl-save');
+      localStorage.removeItem('cpa-pet');
       localStorage.removeItem('cpa-rank-seen');
       
       setIsResetDone(true);

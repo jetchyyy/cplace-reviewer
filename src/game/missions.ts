@@ -3,7 +3,7 @@ import { SUBJECT_CODES } from '../types';
 import { pick, seededRandom, shuffleWith } from './random';
 
 export type { SubjectCode };
-export type GameId = 'run' | 'swipe' | 'match' | 'lightning' | 'crossword' | 'snl';
+export type GameId = 'run' | 'swipe' | 'match' | 'lightning' | 'crossword' | 'snl' | 'pet';
 
 export type GameEvent =
   | { type: 'answer'; subject: SubjectCode; category: QuestionCategory; correct: boolean; combo: number; source: GameId | 'practice' | 'quiz' | 'mock' }

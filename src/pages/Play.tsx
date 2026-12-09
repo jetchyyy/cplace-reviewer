@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronRight, Dices, Layers, PenLine, Puzzle, Radio, Timer, Trophy, X, Zap } from 'lucide-react';
+import { ChevronRight, Dices, Egg, Layers, PenLine, Puzzle, Radio, Timer, Trophy, X, Zap } from 'lucide-react';
 import { PageWrapper } from '../components/layout/PageWrapper';
 import { Ody } from '../components/common/Ody';
 import { RankCard } from '../components/play/RankCard';
@@ -21,6 +21,7 @@ const GAMES = [
   { path: 'lightning', name: 'Lightning', blurb: '60 seconds of true or false', icon: Timer },
   { path: 'crossword', name: 'Crossword', blurb: 'CPA terms, laws and rates', icon: PenLine },
   { path: 'snakes-ladders', name: 'Snakes & Ladders', blurb: 'vs Ody or friends', icon: Dices },
+  { path: 'pet', name: 'Study Buddy', blurb: 'Raise a pet by answering questions', icon: Egg },
 ];
 
 function readSeen(): string | null {

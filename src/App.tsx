@@ -50,6 +50,7 @@ const Match = lazy(() => import('./pages/play/Match'));
 const Lightning = lazy(() => import('./pages/play/Lightning'));
 const Crossword = lazy(() => import('./pages/play/Crossword'));
 const SnakesLadders = lazy(() => import('./pages/play/SnakesLadders'));
+const Pet = lazy(() => import('./pages/play/Pet'));
 const LiveHub = lazy(() => import('./pages/play/live/LiveHub'));
 const LiveRoom = lazy(() => import('./pages/play/live/LiveRoom'));
 
@@ -214,6 +215,7 @@ const AppShell: React.FC = () => {
               <Route path="/play/lightning" element={<Lightning />} />
               <Route path="/play/crossword" element={<Crossword />} />
               <Route path="/play/snakes-ladders" element={<SnakesLadders />} />
+              <Route path="/play/pet" element={<Pet />} />
               <Route path="/play/live" element={<LiveHub />} />
               <Route path="/play/live/:code" element={<LiveRoom />} />
               <Route path="/subjects" element={<Subjects />} />
