@@ -513,7 +513,7 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
     case 'GET /api/leaderboard': {
       const user = await requireUser(sb);
       const boardParam = url.searchParams.get('board') ?? 'overall';
-      const validBoards = ['overall', 'lightning', 'match', 'run', 'crossword', 'snl'];
+      const validBoards = ['overall', 'lightning', 'match', 'run', 'crossword', 'snl', 'boss', 'daily', 'pet'];
       const board = validBoards.includes(boardParam) ? boardParam : 'overall';
       const trackParam = url.searchParams.get('track') ?? 'all';
       const track = (TRACKS as readonly string[]).includes(trackParam) ? trackParam : null;

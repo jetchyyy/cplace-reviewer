@@ -2,14 +2,17 @@ import { describe, it, expect } from 'vitest';
 import { formatLeaderboardScore, LEADERBOARD_BOARDS } from './leaderboard';
 
 describe('leaderboard helpers', () => {
-  it('defines overall and all 5 game boards', () => {
+  it('defines overall and every game board', () => {
     expect(LEADERBOARD_BOARDS.map((b) => b.id)).toEqual([
       'overall',
+      'daily',
       'lightning',
       'match',
       'run',
       'crossword',
       'snl',
+      'boss',
+      'pet',
     ]);
   });
 
@@ -22,5 +25,8 @@ describe('leaderboard helpers', () => {
     expect(formatLeaderboardScore('crossword', 7)).toBe('7 solved');
     expect(formatLeaderboardScore('snl', 1)).toBe('1 win');
     expect(formatLeaderboardScore('snl', 3)).toBe('3 wins');
+    expect(formatLeaderboardScore('daily', 4)).toBe('4/5');
+    expect(formatLeaderboardScore('boss', 1)).toBe('1 boss');
+    expect(formatLeaderboardScore('pet', 42)).toBe('42 growth');
   });
 });

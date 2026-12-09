@@ -1,10 +1,12 @@
 import React, { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { ArrowRight, Crown, Dices, Medal, PenLine, Puzzle, Timer, Trophy, Zap } from 'lucide-react';
+import { Link, useSearchParams } from 'react-router-dom';
+import { ArrowRight, CalendarCheck, Crown, Dices, Egg, Medal, PenLine, Puzzle, Swords, Timer, Trophy, Zap } from 'lucide-react';
 import { PageWrapper } from '../components/layout/PageWrapper';
 import { Card } from '../components/common/Card';
 import { Button } from '../components/common/Button';
 import { rankForXp } from '../game/xp';
+import { SPECIES, stageFor, type PetSpecies } from '../game/pet';
+import { PetAvatar } from '../components/play/PetAvatar';
 import { TRACKS, trackOf, useTrack, type TrackId } from '../lib/tracks';
 import {
   fetchLeaderboard,
@@ -12,6 +14,7 @@ import {
   LEADERBOARD_BOARDS,
   type LeaderboardBoard,
   type LeaderboardEntry,
+  type LeaderboardPet,
 } from '../lib/leaderboard';
 
 const BOARD_ICONS: Record<LeaderboardBoard, React.ComponentType<{ className?: string }>> = {
@@ -21,7 +24,28 @@ const BOARD_ICONS: Record<LeaderboardBoard, React.ComponentType<{ className?: st
   run: Zap,
   crossword: PenLine,
   snl: Dices,
+  daily: CalendarCheck,
+  boss: Swords,
+  pet: Egg,
 };
+
+const isSpecies = (s: string): s is PetSpecies => SPECIES.some((x) => x.id === s);
+
+/** A player's pet, small in the row and full size when visited. */
+function PetVisit({ pet, open, size }: { pet: LeaderboardPet; open: boolean; size: number }) {
+  if (!isSpecies(pet.species)) return null;
+  const { stage, name } = stageFor(pet.growth);
+  return (
+    <div className={open ? 'flex flex-col items-center text-center' : ''}>
+      <PetAvatar species={pet.species} stage={stage} mood="happy" wearing={pet.wearing} size={size} />
+      {open && (
+        <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">
+          {pet.name || 'Buddy'} · {name}
+        </p>
+      )}
+    </div>
+  );
+}
 
 function RankMedal({ rank }: { rank: number }) {
   if (rank === 1) {
@@ -54,7 +78,12 @@ function RankMedal({ rank }: { rank: number }) {
 
 export const Leaderboard: React.FC = () => {
   const userTrack = useTrack();
-  const [board, setBoard] = useState<LeaderboardBoard>('overall');
+  const [params] = useSearchParams();
+  const [board, setBoard] = useState<LeaderboardBoard>(() => {
+    const b = params.get('board');
+    return LEADERBOARD_BOARDS.find((x) => x.id === b)?.id ?? 'overall';
+  });
+  const [visiting, setVisiting] = useState<string | null>(null);
   const [trackFilter, setTrackFilter] = useState<TrackId | 'all'>(userTrack.id);
   const [entries, setEntries] = useState<LeaderboardEntry[]>([]);
   const [me, setMe] = useState<LeaderboardEntry | null>(null);
@@ -240,14 +269,28 @@ export const Leaderboard: React.FC = () => {
               const rankTitle = rankForXp(entry.xp).rank.name;
               const entryTrack = trackOf(entry.track);
               return (
-                <li
-                  key={entry.userId}
-                  className={`px-5 py-3.5 flex items-center justify-between gap-4 ${
-                    entry.isMe ? 'bg-blue-50/60 dark:bg-blue-950/25' : ''
-                  }`}
+                <li key={entry.userId} className={entry.isMe ? 'bg-blue-50/60 dark:bg-blue-950/25' : ''}>
+                <div
+                  className={`px-5 py-3.5 flex items-center justify-between gap-4 ${entry.pet ? 'cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/40' : ''}`}
+                  {...(entry.pet
+                    ? {
+                        role: 'button',
+                        tabIndex: 0,
+                        'aria-expanded': visiting === entry.userId,
+                        'aria-label': `Visit ${entry.name}'s Study Buddy`,
+                        onClick: () => setVisiting((v) => (v === entry.userId ? null : entry.userId)),
+                        onKeyDown: (e: React.KeyboardEvent) => {
+                          if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            setVisiting((v) => (v === entry.userId ? null : entry.userId));
+                          }
+                        },
+                      }
+                    : {})}
                 >
                   <div className="flex items-center gap-3.5 min-w-0">
                     <RankMedal rank={entry.rank} />
+                    {entry.pet && <PetVisit pet={entry.pet} open={false} size={44} />}
                     <div className="min-w-0">
                       <div className="flex items-center gap-2">
                         <span className="text-sm font-bold text-slate-900 dark:text-slate-100 truncate">
@@ -272,6 +315,12 @@ export const Leaderboard: React.FC = () => {
                       {formatLeaderboardScore(board, entry.score)}
                     </span>
                   </div>
+                </div>
+                {entry.pet && visiting === entry.userId && (
+                  <div className="px-5 pb-5">
+                    <PetVisit pet={entry.pet} open size={160} />
+                  </div>
+                )}
                 </li>
               );
             })}
