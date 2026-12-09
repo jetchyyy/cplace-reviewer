@@ -22,6 +22,10 @@ export const XP_MATCH_COMPLETE = 30;
 export const XP_CROSSWORD_BASE = 60;
 export const XP_CROSSWORD_HINT_COST = 10;
 export const XP_SNL_WIN = 50;
+export const XP_BOSS_WIN = 80;
+export const XP_DAILY_COMPLETE = 30;
+/** Per correct item in a puzzle game round. */
+export const XP_PUZZLE_CORRECT = 10;
 
 /** XP for a correct answer. `combo` counts consecutive correct answers including this one. */
 export function xpForAnswer(category: QuestionCategory, combo: number): number {

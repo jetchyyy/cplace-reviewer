@@ -3,7 +3,7 @@ import { SUBJECT_CODES } from '../types';
 import { pick, seededRandom, shuffleWith } from './random';
 
 export type { SubjectCode };
-export type GameId = 'run' | 'swipe' | 'match' | 'lightning' | 'crossword' | 'snl' | 'pet';
+export type GameId = 'run' | 'swipe' | 'match' | 'lightning' | 'crossword' | 'snl' | 'pet' | 'boss' | 'daily' | 'journal' | 'hangman' | 'spot';
 
 export type GameEvent =
   | { type: 'answer'; subject: SubjectCode; category: QuestionCategory; correct: boolean; combo: number; source: GameId | 'practice' | 'quiz' | 'mock' }
@@ -12,7 +12,13 @@ export type GameEvent =
   | { type: 'lightning_complete'; subject: SubjectCode | 'ALL'; score: number }
   | { type: 'crossword_complete'; subject: SubjectCode | 'ALL'; hints: number }
   | { type: 'snl_win' }
-  | { type: 'swipe_review'; gotIt: boolean };
+  | { type: 'swipe_review'; gotIt: boolean }
+  /** A subject boss was beaten in Boss Battle. */
+  | { type: 'boss_win'; subject: SubjectCode | 'ALL' }
+  /** Today's Daily Challenge was finished; `date` is the local YYYY-MM-DD it was played for. */
+  | { type: 'daily_complete'; date: string; score: number; total: number }
+  /** A round of a puzzle game (Journal Entry Builder, Term Hangman, Spot the Error) ended. */
+  | { type: 'puzzle_complete'; game: 'journal' | 'hangman' | 'spot'; correct: number; total: number };
 
 export interface Mission {
   id: string;

@@ -47,7 +47,7 @@ describe('evaluateBadges', () => {
   it('defines every badge it can award', () => {
     const p = p0();
     p.xp = 20000;
-    p.counters = { runs: 1, crosswords: 1, crosswordsNoHint: 1, snlWins: 1, flawlessRuns: 1 };
+    p.counters = { ...p.counters, runs: 1, crosswords: 1, crosswordsNoHint: 1, snlWins: 1, flawlessRuns: 1 };
     p.best['lightning:ALL'] = 30;
     for (const s of Object.keys(p.subjectStats) as (keyof typeof p.subjectStats)[]) p.subjectStats[s] = { answered: 20, correct: 20 };
     const ids = new Set(BADGES.map((b) => b.id));

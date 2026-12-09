@@ -78,4 +78,21 @@ describe('applyEvent', () => {
     expect(applyEvent({ ...today, missions: [] }, { type: 'crossword_complete', subject: 'ALL', hints: 1 }, ctx).xpGained).toBe(50);
     expect(applyEvent({ ...today, missions: [] }, { type: 'snl_win' }, ctx).xpGained).toBe(50);
   });
+  it('counts a Daily Challenge once per date', () => {
+    const e = { type: 'daily_complete' as const, date: '2026-12-09', score: 4, total: 5 };
+    const first = applyEvent({ ...today, missions: [] }, e, ctx);
+    expect(first.xpGained).toBe(30);
+    expect(first.progress.best['daily:2026-12-09']).toBe(4);
+    const again = applyEvent(first.progress, { ...e, score: 5 }, ctx);
+    expect(again.xpGained).toBe(0);
+    expect(again.progress.best['daily:2026-12-09']).toBe(4);
+  });
+  it('awards boss and puzzle XP', () => {
+    const boss = applyEvent({ ...today, missions: [] }, { type: 'boss_win', subject: 'FAR' }, ctx);
+    expect(boss.xpGained).toBe(80);
+    expect(boss.progress.counters.bossWins).toBe(1);
+    const puzzle = applyEvent({ ...today, missions: [] }, { type: 'puzzle_complete', game: 'spot', correct: 3, total: 5 }, ctx);
+    expect(puzzle.xpGained).toBe(30);
+    expect(puzzle.progress.best['spot:best']).toBe(3);
+  });
 });

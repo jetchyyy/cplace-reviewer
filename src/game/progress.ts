@@ -2,7 +2,9 @@ import type { SubjectCode } from '../types';
 import { SUBJECT_CODES } from '../types';
 import { advanceMissions, generateDailyMissions, type GameEvent, type Mission } from './missions';
 import { evaluateBadges } from './badges';
-import { crosswordReward, rankForXp, xpForAnswer, XP_LIGHTNING_CORRECT, XP_MATCH_COMPLETE, XP_SNL_WIN } from './xp';
+import {
+  crosswordReward, rankForXp, xpForAnswer, XP_BOSS_WIN, XP_DAILY_COMPLETE, XP_LIGHTNING_CORRECT, XP_MATCH_COMPLETE, XP_PUZZLE_CORRECT, XP_SNL_WIN,
+} from './xp';
 
 export const PROGRESS_KEY = 'cpa-game-progress';
 
@@ -14,7 +16,10 @@ export interface GameProgress {
   missions: Mission[];
   best: Record<string, number>;
   subjectStats: Record<SubjectCode, { answered: number; correct: number }>;
-  counters: { runs: number; crosswords: number; crosswordsNoHint: number; snlWins: number; flawlessRuns: number };
+  counters: {
+    runs: number; crosswords: number; crosswordsNoHint: number; snlWins: number; flawlessRuns: number;
+    bossWins: number; dailies: number; puzzles: number;
+  };
 }
 
 export function defaultProgress(): GameProgress {
@@ -26,7 +31,7 @@ export function defaultProgress(): GameProgress {
     missions: [],
     best: {},
     subjectStats: Object.fromEntries(SUBJECT_CODES.map((s) => [s, { answered: 0, correct: 0 }])) as GameProgress['subjectStats'],
-    counters: { runs: 0, crosswords: 0, crosswordsNoHint: 0, snlWins: 0, flawlessRuns: 0 },
+    counters: { runs: 0, crosswords: 0, crosswordsNoHint: 0, snlWins: 0, flawlessRuns: 0, bossWins: 0, dailies: 0, puzzles: 0 },
   };
 }
 
@@ -96,6 +101,9 @@ function eventXp(e: GameEvent): number {
     case 'match_complete': return XP_MATCH_COMPLETE;
     case 'crossword_complete': return crosswordReward(e.hints);
     case 'snl_win': return XP_SNL_WIN;
+    case 'boss_win': return XP_BOSS_WIN;
+    case 'daily_complete': return XP_DAILY_COMPLETE;
+    case 'puzzle_complete': return XP_PUZZLE_CORRECT * Math.max(0, e.correct);
     default: return 0;
   }
 }
@@ -126,6 +134,23 @@ export function applyEvent(p: GameProgress, event: GameEvent, ctx: { streak: num
     case 'snl_win':
       next.counters.snlWins += 1;
       break;
+    case 'boss_win':
+      next.counters.bossWins += 1;
+      break;
+    case 'daily_complete': {
+      // one Daily Challenge per date: replays don't add XP or counters
+      const k = `daily:${event.date}`;
+      if (next.best[k] !== undefined) return { progress: p, xpGained: 0, rankedUp: false, newBadges: [], completedMissions: [] };
+      next.best[k] = event.score;
+      next.counters.dailies += 1;
+      break;
+    }
+    case 'puzzle_complete': {
+      next.counters.puzzles += 1;
+      const k = `${event.game}:best`;
+      next.best[k] = Math.max(next.best[k] ?? 0, event.correct);
+      break;
+    }
     case 'lightning_complete': {
       const k = `lightning:${event.subject}`;
       next.best[k] = Math.max(next.best[k] ?? 0, event.score);
