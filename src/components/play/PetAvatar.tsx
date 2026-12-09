@@ -12,6 +12,8 @@ export interface PetAvatarProps {
   bounceKey?: number;
   /** Encased in ice (left unfed for a day). Stops all motion. */
   frozen?: boolean;
+  /** Crop to the pet itself instead of the full scene, so small stages still fill the box. */
+  tight?: boolean;
   className?: string;
 }
 
@@ -369,13 +371,20 @@ function IceBlock({ scale }: { scale: number }) {
       <path d="M 44 58 L 44 110 M 52 50 L 80 50" stroke="#ffffff" strokeOpacity={0.85} strokeWidth={5} strokeLinecap="round" />
       <path d="M 150 140 L 150 160 M 128 166 L 146 166" stroke="#ffffff" strokeOpacity={0.6} strokeWidth={4} strokeLinecap="round" />
       <path d="M 120 52 L 112 70 L 124 78 L 116 96" fill="none" stroke="#0284c7" strokeOpacity={0.45} strokeWidth={2} strokeLinecap="round" />
-      {[[156, 30], [38, 26], [172, 76]].map(([x, y]) => (
+      {[[150, 56], [54, 150], [158, 112]].map(([x, y]) => (
         <g key={`${x}-${y}`} stroke="#0ea5e9" strokeWidth={2.2} strokeLinecap="round">
           <path d={`M ${x - 7} ${y} L ${x + 7} ${y} M ${x} ${y - 7} L ${x} ${y + 7} M ${x - 5} ${y - 5} L ${x + 5} ${y + 5} M ${x - 5} ${y + 5} L ${x + 5} ${y - 5}`} />
         </g>
       ))}
     </g>
   );
+}
+
+/** A square box around the pet at its stage (it's drawn scaled from its feet at 100,174). */
+function tightViewBox(stage: PetStage): string {
+  if (stage === 'egg') return '42 72 116 116';
+  const side = 156 * STAGE_SCALE[stage];
+  return `${100 - side / 2} ${182 - side} ${side} ${side}`;
 }
 
 const pickArt = (map: Record<string, React.ReactNode>, id?: string) => (id && Object.hasOwn(map, id) ? map[id] : null);
@@ -388,6 +397,7 @@ export const PetAvatar: React.FC<PetAvatarProps> = ({
   size = 160,
   bounceKey,
   frozen = false,
+  tight = false,
   className,
 }) => {
   const label = buildAriaLabel(species, stage, mood, wearing) + (frozen ? ', frozen in ice' : '');
@@ -397,7 +407,7 @@ export const PetAvatar: React.FC<PetAvatarProps> = ({
   const egg = EGG_COLORS[species];
 
   return (
-    <svg viewBox="0 0 200 200" width={size} height={size} role="img" aria-label={label} className={className}>
+    <svg viewBox={tight ? tightViewBox(stage) : '0 0 200 200'} width={size} height={size} role="img" aria-label={label} className={className}>
       <style>{PET_STYLES}</style>
       <ellipse
         cx="100"

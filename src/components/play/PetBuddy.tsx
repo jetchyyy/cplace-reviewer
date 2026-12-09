@@ -172,8 +172,9 @@ export const PetBuddy: React.FC = () => {
           mood={status.mood}
           wearing={pet.wearing}
           frozen={status.frozen}
-          size={76}
-          className="drop-shadow-md"
+          size={112}
+          tight
+          className="w-24 h-24 md:w-28 md:h-28 drop-shadow-lg"
         />
         {status.urgent && (
           <span className="absolute top-1 right-1 w-3 h-3 rounded-full bg-red-500 ring-2 ring-white dark:ring-slate-900" aria-hidden />

@@ -37,7 +37,7 @@ function PetVisit({ pet, open, size }: { pet: LeaderboardPet; open: boolean; siz
   const { stage, name } = stageFor(pet.growth);
   return (
     <div className={open ? 'flex flex-col items-center text-center' : ''}>
-      <PetAvatar species={pet.species} stage={stage} mood="happy" wearing={pet.wearing} size={size} />
+      <PetAvatar species={pet.species} stage={stage} mood="happy" wearing={pet.wearing} size={size} tight={!open} />
       {open && (
         <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">
           {pet.name || 'Buddy'} · {name}
