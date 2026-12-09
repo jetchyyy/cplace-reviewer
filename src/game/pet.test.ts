@@ -1,5 +1,21 @@
 import { describe, it, expect } from 'vitest';
-import { applyCare, createPet, decay, isOwned, loadPet, moodOf, PET_KEY, savePet, stageFor, wear } from './pet';
+import {
+  activeSeason,
+  applyCare,
+  availableWardrobe,
+  canWorkOn,
+  createPet,
+  decay,
+  isInSeason,
+  isOwned,
+  loadPet,
+  moodOf,
+  PET_KEY,
+  savePet,
+  stageFor,
+  WARDROBE,
+  wear,
+} from './pet';
 
 const HOUR = 3_600_000;
 const T0 = 1_700_000_000_000;
@@ -81,5 +97,92 @@ describe('pet', () => {
     expect(loadPet(storage)).toBeNull();
     m.set(PET_KEY, 'not json');
     expect(loadPet(storage)).toBeNull();
+  });
+
+  it('handles seasons including year-boundary wrap and multi-range exam seasons', () => {
+    const byId = (id: string) => WARDROBE.find((w) => w.id === id)!;
+    const d = (y: number, m: number, day: number) => new Date(y, m - 1, day, 12, 0, 0);
+
+    // Christmas: 12-01..01-06
+    expect(isInSeason(byId('santa'), d(2026, 11, 30))).toBe(false);
+    expect(isInSeason(byId('santa'), d(2026, 12, 1))).toBe(true);
+    expect(isInSeason(byId('santa'), d(2026, 12, 31))).toBe(true);
+    expect(isInSeason(byId('santa'), d(2027, 1, 1))).toBe(true);
+    expect(isInSeason(byId('santa'), d(2027, 1, 6))).toBe(true);
+    expect(isInSeason(byId('santa'), d(2027, 1, 7))).toBe(false);
+    expect(isInSeason(byId('parol'), d(2027, 1, 6))).toBe(true);
+    expect(activeSeason(byId('santa'), d(2026, 12, 31))).toEqual({ label: 'Christmas', daysLeft: 6 });
+    expect(activeSeason(byId('santa'), d(2027, 1, 1))).toEqual({ label: 'Christmas', daysLeft: 5 });
+    expect(activeSeason(byId('santa'), d(2027, 1, 6))).toEqual({ label: 'Christmas', daysLeft: 0 });
+
+    // New Year: 12-26..01-10
+    expect(isInSeason(byId('party'), d(2026, 12, 25))).toBe(false);
+    expect(isInSeason(byId('party'), d(2026, 12, 26))).toBe(true);
+    expect(isInSeason(byId('party'), d(2027, 1, 10))).toBe(true);
+    expect(isInSeason(byId('party'), d(2027, 1, 11))).toBe(false);
+
+    // Valentine's: 02-07..02-20
+    expect(isInSeason(byId('heart'), d(2026, 2, 6))).toBe(false);
+    expect(isInSeason(byId('heart'), d(2026, 2, 14))).toBe(true);
+    expect(isInSeason(byId('heart'), d(2026, 2, 21))).toBe(false);
+
+    // Board exam season: 05-01..05-31 and 09-15..10-15
+    expect(isInSeason(byId('pencil'), d(2026, 4, 30))).toBe(false);
+    expect(isInSeason(byId('pencil'), d(2026, 5, 15))).toBe(true);
+    expect(isInSeason(byId('pencil'), d(2026, 6, 1))).toBe(false);
+    expect(isInSeason(byId('pencil'), d(2026, 9, 15))).toBe(true);
+    expect(isInSeason(byId('pencil'), d(2026, 10, 15))).toBe(true);
+    expect(isInSeason(byId('pencil'), d(2026, 10, 16))).toBe(false);
+
+    // Non-seasonal items always available
+    expect(isInSeason(byId('medal'), d(2026, 7, 4))).toBe(true);
+    const julIds = availableWardrobe(d(2026, 7, 4)).map((w) => w.id);
+    expect(julIds).toContain('medal');
+    expect(julIds).not.toContain('santa');
+    expect(julIds).not.toContain('pencil');
+
+    const dec28Ids = availableWardrobe(d(2026, 12, 28)).map((w) => w.id);
+    expect(dec28Ids).toEqual(expect.arrayContaining(['santa', 'parol', 'party', 'medal']));
+    expect(dec28Ids).not.toContain('heart');
+  });
+
+  it('refuses out-of-season unowned items but keeps owned seasonal items wearable', () => {
+    const july = new Date(2026, 6, 4, 12, 0, 0);
+    const dec = new Date(2026, 11, 20, 12, 0, 0);
+    const kid = grown(20);
+
+    expect(canWorkOn(kid, 'santa', july)).toBe(false);
+    expect(canWorkOn(kid, 'santa', dec)).toBe(true);
+
+    // applyCare refuses out-of-season dress progress
+    const blocked = applyCare(kid, 'dress', right, { itemId: 'santa', now: july.getTime() });
+    expect(blocked.pet.unlock.santa).toBeUndefined();
+
+    // Unlock santa during Christmas, then wear it in July
+    let pet = { ...kid, updatedAt: dec.getTime() };
+    for (let i = 0; i < 3; i++) {
+      pet = applyCare(pet, 'dress', right, { itemId: 'santa', now: dec.getTime() }).pet;
+    }
+    expect(isOwned(pet, 'santa')).toBe(true);
+    expect(canWorkOn(pet, 'santa', dec)).toBe(false);
+
+    const takenOff = wear(pet, 'hat', null);
+    expect(takenOff.wearing.hat).toBeUndefined();
+    const putBackOn = wear(takenOff, 'hat', 'santa');
+    expect(putBackOn.wearing.hat).toBe('santa');
+  });
+
+  it('loadPet keeps new seasonal and medal items', () => {
+    const m = new Map<string, string>();
+    const storage = { getItem: (k: string) => m.get(k) ?? null, setItem: (k: string, v: string) => void m.set(k, v) };
+    const pet = {
+      ...grown(80),
+      unlock: { santa: 3, parol: 4, party: 2, heart: 3, pencil: 4, medal: 10 },
+      wearing: { hat: 'santa', face: 'pencil', neck: 'medal' },
+    };
+    savePet(storage, pet);
+    const back = loadPet(storage)!;
+    expect(back.unlock).toEqual({ santa: 3, parol: 4, party: 2, heart: 3, pencil: 4, medal: 10 });
+    expect(back.wearing).toEqual({ hat: 'santa', face: 'pencil', neck: 'medal' });
   });
 });

@@ -16,7 +16,7 @@ import { getPool, subjectOf } from '../../data/questionBank';
 import { logMistake, recordStudyActivity } from '../../lib/activity';
 import { readDailyActivity, remainingFreeQuestions, useFreeLimits } from '../../lib/plan';
 import {
-  applyCare, canWorkOn, createPet, decay, isOwned, loadPet, moodOf, neediest, savePet, SPECIES, STAGES, stageFor, wear, WARDROBE,
+  activeSeason, applyCare, availableWardrobe, canWorkOn, createPet, decay, isOwned, loadPet, moodOf, neediest, savePet, SPECIES, STAGES, stageFor, wear, WARDROBE,
   type CareAction, type PetSpecies, type PetState, type PetStat, type WardrobeItem,
 } from '../../game/pet';
 import type { Question } from '../../types';
@@ -262,9 +262,27 @@ const Wardrobe: React.FC<{
   onEarn(itemId: string): void;
   onWear(slot: WardrobeItem['slot'], itemId: string | null): void;
 }> = ({ pet, disabled, onEarn, onWear }) => {
+  const today = new Date();
   const isEgg = stageFor(pet.growth).stage === 'egg';
+  const available = availableWardrobe(today);
+  const availableIds = new Set(available.map((item) => item.id));
+  const visibleItems = WARDROBE.filter((item) => availableIds.has(item.id) || isOwned(pet, item.id));
+  const seasonalLabels = Array.from(
+    new Set(
+      available
+        .map((item) => activeSeason(item, today)?.label)
+        .filter((label): label is string => Boolean(label)),
+    ),
+  );
+
   return (
     <Card className="p-5 md:p-6">
+      {seasonalLabels.length > 0 && (
+        <div className="mb-4 flex items-center gap-2 rounded-xl border border-amber-200 dark:border-amber-800/60 bg-amber-50 dark:bg-amber-950/40 px-3 py-2 text-xs font-semibold text-amber-800 dark:text-amber-200">
+          <Sparkles className="w-4 h-4 shrink-0" aria-hidden />
+          <span>{seasonalLabels.join(' & ')} outfits are available now — unlock them to keep forever!</span>
+        </div>
+      )}
       <div className="flex items-center gap-2">
         <Shirt className="w-5 h-5 text-blue-600 dark:text-blue-400" aria-hidden />
         <h2 className="font-display font-bold text-lg text-slate-900 dark:text-slate-50">Wardrobe</h2>
@@ -273,16 +291,32 @@ const Wardrobe: React.FC<{
         {isEgg ? 'Hatch your egg to start dressing up.' : 'Earn outfits by answering questions. Owned outfits are free to swap.'}
       </p>
       <ul className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-        {WARDROBE.map((item) => {
+        {visibleItems.map((item) => {
           const owned = isOwned(pet, item.id);
           const wearing = pet.wearing[item.slot] === item.id;
-          const workable = canWorkOn(pet, item.id);
+          const workable = canWorkOn(pet, item.id, today);
           const have = pet.unlock[item.id] ?? 0;
+          const seasonInfo = activeSeason(item, today);
+          const seasonLabel =
+            seasonInfo?.label ?? (Array.isArray(item.season) ? item.season[0]?.label : item.season?.label);
+          const leavingSoon = Boolean(seasonInfo && !owned && seasonInfo.daysLeft <= 5);
           return (
             <li key={item.id} className="flex items-center justify-between gap-3 rounded-xl border border-slate-200 dark:border-slate-800 p-3">
               <div className="min-w-0">
                 <p className="text-sm font-semibold text-slate-800 dark:text-slate-100 truncate">{item.name}</p>
-                <p className="text-xs text-slate-500 dark:text-slate-400">
+                {seasonLabel && (
+                  <div className="mt-1 flex flex-wrap items-center gap-1">
+                    <span className="inline-flex items-center rounded-full bg-amber-100 dark:bg-amber-900/40 px-2 py-0.5 text-[11px] font-semibold text-amber-800 dark:text-amber-200">
+                      {seasonLabel}
+                    </span>
+                    {leavingSoon && (
+                      <span className="inline-flex items-center rounded-full bg-rose-100 dark:bg-rose-900/40 px-2 py-0.5 text-[11px] font-semibold text-rose-700 dark:text-rose-200">
+                        Leaving soon
+                      </span>
+                    )}
+                  </div>
+                )}
+                <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
                   {owned ? (wearing ? 'Wearing' : 'Owned') : workable ? `${have}/${item.cost} correct answers` : `Unlocks at ${stageName(item.minStage)}`}
                 </p>
               </div>

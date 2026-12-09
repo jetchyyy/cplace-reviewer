@@ -41,6 +41,14 @@ export const STAGES: { id: PetStage; name: string; minGrowth: number }[] = [
   { id: 'adult', name: 'Board-Ready', minGrowth: 80 },
 ];
 
+export interface SeasonRange {
+  /** Inclusive start in MM-DD. */
+  from: string;
+  /** Inclusive end in MM-DD; may wrap across the new year (e.g. 12-01..01-06). */
+  to: string;
+  label: string;
+}
+
 export interface WardrobeItem {
   id: string;
   name: string;
@@ -48,6 +56,7 @@ export interface WardrobeItem {
   /** Correct answers needed to unlock. */
   cost: number;
   minStage: PetStage;
+  season?: SeasonRange | SeasonRange[];
 }
 
 export const WARDROBE: WardrobeItem[] = [
@@ -59,6 +68,50 @@ export const WARDROBE: WardrobeItem[] = [
   { id: 'shades', name: 'Sunglasses', slot: 'face', cost: 5, minStage: 'kid' },
   { id: 'visor', name: "Auditor's Visor", slot: 'hat', cost: 6, minStage: 'teen' },
   { id: 'grad', name: 'Graduation Cap', slot: 'hat', cost: 8, minStage: 'adult' },
+  { id: 'medal', name: 'Board Passer Medal', slot: 'neck', cost: 10, minStage: 'adult' },
+  {
+    id: 'santa',
+    name: 'Santa Hat',
+    slot: 'hat',
+    cost: 3,
+    minStage: 'baby',
+    season: { from: '12-01', to: '01-06', label: 'Christmas' },
+  },
+  {
+    id: 'parol',
+    name: 'Parol Lantern Necklace',
+    slot: 'neck',
+    cost: 4,
+    minStage: 'baby',
+    season: { from: '12-01', to: '01-06', label: 'Christmas' },
+  },
+  {
+    id: 'party',
+    name: 'New Year Party Hat',
+    slot: 'hat',
+    cost: 3,
+    minStage: 'baby',
+    season: { from: '12-26', to: '01-10', label: 'New Year' },
+  },
+  {
+    id: 'heart',
+    name: 'Heart Glasses',
+    slot: 'face',
+    cost: 3,
+    minStage: 'baby',
+    season: { from: '02-07', to: '02-20', label: "Valentine's" },
+  },
+  {
+    id: 'pencil',
+    name: 'Lucky Pencil',
+    slot: 'face',
+    cost: 4,
+    minStage: 'kid',
+    season: [
+      { from: '05-01', to: '05-31', label: 'Board exam season' },
+      { from: '09-15', to: '10-15', label: 'Board exam season' },
+    ],
+  },
 ];
 
 /** Points lost per hour, so a pet left alone for a day gets hungry but never disappears. */
@@ -166,14 +219,62 @@ export function neediest(pet: PetState): PetStat | null {
   return pet[low] < 50 ? low : null;
 }
 
+const DAY_MS = 86_400_000;
+
+function formatMmDd(date: Date): string {
+  return `${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
+}
+
+function seasonRanges(season: WardrobeItem['season']): SeasonRange[] {
+  if (!season) return [];
+  return Array.isArray(season) ? season : [season];
+}
+
+function matchRange(range: SeasonRange, date: Date): number | null {
+  const mmdd = formatMmDd(date);
+  const wraps = range.from > range.to;
+  const inRange = wraps ? mmdd >= range.from || mmdd <= range.to : mmdd >= range.from && mmdd <= range.to;
+  if (!inRange) return null;
+  const [toMonth, toDay] = range.to.split('-').map(Number);
+  const endYear = wraps && mmdd >= range.from ? date.getFullYear() + 1 : date.getFullYear();
+  const todayUtc = Date.UTC(date.getFullYear(), date.getMonth(), date.getDate());
+  const endUtc = Date.UTC(endYear, toMonth - 1, toDay);
+  return Math.max(0, Math.round((endUtc - todayUtc) / DAY_MS));
+}
+
+/** Returns the active season label and remaining days for a seasonal item, or null when not seasonal or out of season. */
+export function activeSeason(item: WardrobeItem, date: Date = new Date()): { label: string; daysLeft: number } | null {
+  for (const range of seasonRanges(item.season)) {
+    const daysLeft = matchRange(range, date);
+    if (daysLeft !== null) return { label: range.label, daysLeft };
+  }
+  return null;
+}
+
+/** True for non-seasonal items and for seasonal items whose date window includes `date`. */
+export function isInSeason(item: WardrobeItem, date: Date = new Date()): boolean {
+  if (!item.season) return true;
+  return activeSeason(item, date) !== null;
+}
+
+/** Non-seasonal wardrobe items plus seasonal items active on `date`. Owned items stay wearable regardless. */
+export function availableWardrobe(date: Date = new Date()): WardrobeItem[] {
+  return WARDROBE.filter((item) => isInSeason(item, date));
+}
+
 export function isOwned(pet: PetState, itemId: string): boolean {
   const item = WARDROBE.find((w) => w.id === itemId);
   return !!item && (pet.unlock[itemId] ?? 0) >= item.cost;
 }
 
-export function canWorkOn(pet: PetState, itemId: string): boolean {
+export function canWorkOn(pet: PetState, itemId: string, now: Date = new Date()): boolean {
   const item = WARDROBE.find((w) => w.id === itemId);
-  return !!item && !isOwned(pet, itemId) && stageIdx(stageFor(pet.growth).stage) >= stageIdx(item.minStage);
+  return (
+    !!item &&
+    !isOwned(pet, itemId) &&
+    isInSeason(item, now) &&
+    stageIdx(stageFor(pet.growth).stage) >= stageIdx(item.minStage)
+  );
 }
 
 export interface CareResult {
@@ -201,7 +302,8 @@ export function applyCare(
   let unlocked: WardrobeItem | null = null;
   if (action === 'dress') {
     const item = WARDROBE.find((w) => w.id === opts.itemId);
-    if (item && canWorkOn(before, item.id)) {
+    const nowDate = opts.now !== undefined ? new Date(opts.now) : new Date();
+    if (item && canWorkOn(before, item.id, nowDate)) {
       next.unlock[item.id] = (next.unlock[item.id] ?? 0) + 1;
       if (next.unlock[item.id] >= item.cost) {
         unlocked = item;

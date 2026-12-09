@@ -27,9 +27,26 @@ const EGG_COLORS: Record<PetSpecies, { shell: string; spot: string }> = {
   dragon: { shell: '#a7f3d0', spot: '#10b981' },
 };
 const SLOT_LABELS: Record<WearSlot, Record<string, string>> = {
-  hat: { cap: 'study cap', bow: 'bow', visor: 'auditor visor', grad: 'graduation cap' },
-  face: { glasses: 'reading glasses', shades: 'sunglasses' },
-  neck: { scarf: 'scarf', tie: 'necktie' },
+  hat: {
+    cap: 'study cap',
+    bow: 'bow',
+    visor: 'auditor visor',
+    grad: 'graduation cap',
+    santa: 'Santa hat',
+    party: 'New Year party hat',
+  },
+  face: {
+    glasses: 'reading glasses',
+    shades: 'sunglasses',
+    heart: 'heart glasses',
+    pencil: 'lucky pencil',
+  },
+  neck: {
+    scarf: 'scarf',
+    tie: 'necktie',
+    parol: 'parol lantern necklace',
+    medal: 'board passer medal',
+  },
 };
 
 const PET_STYLES = `@media (prefers-reduced-motion: no-preference) {
@@ -222,6 +239,30 @@ const NECK_ART: Record<string, React.ReactNode> = {
       <path d="M 95 135 L 105 135 L 103 142 L 97 142 Z" fill="#4338ca" />
     </g>
   ),
+  parol: (
+    <g {...STROKE} strokeWidth={2.6}>
+      <path d="M 64 133 Q 100 145 136 133" fill="none" stroke={OUTLINE} strokeWidth={2.6} />
+      <path d="M 93 160 L 90 167 M 107 160 L 110 167" stroke="#ef4444" strokeWidth={2.4} />
+      <circle cx="100" cy="151" r="12.5" fill="none" stroke="#f59e0b" strokeWidth={2.2} />
+      <path
+        d="M 100 138 L 103.6 146.4 L 112.5 147 L 105.6 152.6 L 107.8 161.4 L 100 156.6 L 92.2 161.4 L 94.4 152.6 L 87.5 147 L 96.4 146.4 Z"
+        fill="#facc15"
+      />
+      <circle cx="100" cy="151" r="3" fill="#ef4444" stroke="none" />
+    </g>
+  ),
+  medal: (
+    <g {...STROKE} strokeWidth={2.6}>
+      <path d="M 70 132 L 95 147 L 105 147 L 130 132 L 122 129 L 100 142 L 78 129 Z" fill="#2563eb" />
+      <circle cx="100" cy="154" r="11.5" fill="#facc15" />
+      <circle cx="100" cy="154" r="7.5" fill="#fde047" stroke="#b45309" strokeWidth={1.8} />
+      <path
+        d="M 100 148.5 L 101.6 152.2 L 105.6 152.5 L 102.5 155 L 103.5 158.9 L 100 156.8 L 96.5 158.9 L 97.5 155 L 94.4 152.5 L 98.4 152.2 Z"
+        fill="#d97706"
+        stroke="none"
+      />
+    </g>
+  ),
 };
 
 const FACE_ART: Record<string, React.ReactNode> = {
@@ -238,6 +279,32 @@ const FACE_ART: Record<string, React.ReactNode> = {
       <rect x="106" y="94" width="28" height="19" rx="6" fill={INK} />
       <path d="M 94 100 L 106 100 M 66 99 L 56 97 M 134 99 L 144 97" fill="none" />
       <path d="M 72 108 L 80 99 M 112 108 L 120 99" stroke="#f8fafc" strokeOpacity={0.65} strokeWidth={2.4} />
+    </g>
+  ),
+  heart: (
+    <g {...STROKE} strokeWidth={2.6}>
+      <path d="M 95 99 Q 100 96 105 99 M 67 98 L 56 96 M 133 98 L 144 96" fill="none" />
+      <path
+        d="M 81 116 C 72 110, 67 104, 67 98 C 67 93, 72 91, 76.5 93 C 78.5 94, 80 96, 81 98 C 82 96, 83.5 94, 85.5 93 C 90 91, 95 93, 95 98 C 95 104, 90 110, 81 116 Z"
+        fill="#f43f5e"
+        fillOpacity={0.82}
+      />
+      <path
+        d="M 119 116 C 110 110, 105 104, 105 98 C 105 93, 110 91, 114.5 93 C 116.5 94, 118 96, 119 98 C 120 96, 121.5 94, 123.5 93 C 128 91, 133 93, 133 98 C 133 104, 128 110, 119 116 Z"
+        fill="#f43f5e"
+        fillOpacity={0.82}
+      />
+      <path d="M 73 98 Q 75 95 78 96 M 111 98 Q 113 95 116 96" fill="none" stroke="#ffffff" strokeOpacity={0.75} strokeWidth={2} />
+    </g>
+  ),
+  pencil: (
+    <g {...STROKE} strokeWidth={2.6} transform="translate(148, 84) rotate(-35)">
+      <path d="M -16 -4.5 L -26 0 L -16 4.5 Z" fill="#fde68a" />
+      <path d="M -22.5 -1.6 L -26 0 L -22.5 1.6 Z" fill={INK} stroke="none" />
+      <rect x="-16" y="-4.5" width="24" height="9" fill="#facc15" />
+      <path d="M -14 0 L 6 0" stroke="#ca8a04" strokeWidth={1.6} />
+      <rect x="8" y="-4.5" width="5" height="9" fill="#cbd5e1" />
+      <path d="M 13 -4.5 L 17 -4.5 C 20 -4.5, 20 4.5, 17 4.5 L 13 4.5 Z" fill="#fb7185" />
     </g>
   ),
 };
@@ -271,6 +338,23 @@ const HAT_ART: Record<string, React.ReactNode> = {
       <path d="M 100 54 L 134 59 L 134 76" fill="none" stroke="#facc15" strokeWidth={2.6} />
       <circle cx="100" cy="54" r="3" fill="#facc15" strokeWidth={1.8} />
       <path d="M 134 74 L 130 83 L 138 83 Z" fill="#facc15" strokeWidth={2} />
+    </g>
+  ),
+  santa: (
+    <g {...STROKE} strokeWidth={2.8}>
+      <path d="M 68 66 C 72 34, 110 26, 136 46 C 142 50, 143 58, 138 62 C 126 54, 120 58, 128 66 Z" fill="#dc2626" />
+      <circle cx="141" cy="60" r="7.5" fill="#f8fafc" />
+      <path d="M 63 68 C 63 60, 137 60, 137 68 C 137 76, 63 76, 63 68 Z" fill="#f8fafc" />
+    </g>
+  ),
+  party: (
+    <g {...STROKE} strokeWidth={2.8}>
+      <path d="M 74 68 L 100 24 L 126 68 Q 100 74 74 68 Z" fill="#8b5cf6" />
+      <path d="M 88 46 L 114 52 M 80 59 L 121 63" stroke="#facc15" strokeWidth={3} />
+      <circle cx="96" cy="39" r="2.6" fill="#fb7185" stroke="none" />
+      <circle cx="106" cy="57" r="2.6" fill="#38bdf8" stroke="none" />
+      <circle cx="90" cy="64" r="2.4" fill="#fb7185" stroke="none" />
+      <circle cx="100" cy="22" r="6.5" fill="#facc15" />
     </g>
   ),
 };
