@@ -193,7 +193,7 @@ export const SPOT_THE_ERROR_PUZZLES: SpotErrorPuzzle[] = [
     id: 'far-ar-1',
     subject: 'FAR',
     topic: 'Receivables',
-    title: 'Bad Debt Expense via Aging of Accounts Receivable',
+    title: 'Bad Debt Expense via Percentage of Receivables',
     lines: [
       { label: 'Ending accounts receivable', amount: 600000 },
       { label: 'Required ending allowance (5% of ending AR)', amount: 30000 },
