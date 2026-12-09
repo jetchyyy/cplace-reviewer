@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronRight, Dices, Egg, Layers, PenLine, Puzzle, Radio, Timer, Trophy, X, Zap } from 'lucide-react';
+import { CalendarCheck, ChevronRight, Dices, Egg, NotebookPen, ScanSearch, SpellCheck, Swords, Layers, PenLine, Puzzle, Radio, Timer, Trophy, X, Zap } from 'lucide-react';
 import { PageWrapper } from '../components/layout/PageWrapper';
 import { Ody } from '../components/common/Ody';
 import { RankCard } from '../components/play/RankCard';
@@ -15,6 +15,8 @@ import { RANKS, rankForXp } from '../game/xp';
 const RANK_SEEN_KEY = 'cpa-rank-seen';
 
 const GAMES = [
+  { path: 'daily', name: 'Daily Challenge', blurb: 'Same 5 questions for everyone today', icon: CalendarCheck },
+  { path: 'boss', name: 'Boss Battle', blurb: 'Answer right to defeat the subject boss', icon: Swords },
   { path: 'run', name: 'Quick Run', blurb: '5-10 questions, build combos', icon: Zap },
   { path: 'swipe', name: 'Swipe Cards', blurb: 'Got it or not yet', icon: Layers },
   { path: 'match', name: 'Match', blurb: 'Pair terms with meanings', icon: Puzzle },
@@ -22,6 +24,9 @@ const GAMES = [
   { path: 'crossword', name: 'Crossword', blurb: 'CPA terms, laws and rates', icon: PenLine },
   { path: 'snakes-ladders', name: 'Snakes & Ladders', blurb: 'vs Ody or friends', icon: Dices },
   { path: 'pet', name: 'Study Buddy', blurb: 'Raise a pet by answering questions', icon: Egg },
+  { path: 'journal', name: 'Journal Entries', blurb: 'Build the debit and credit entry', icon: NotebookPen },
+  { path: 'term-guess', name: 'Term Guess', blurb: 'Guess the term letter by letter', icon: SpellCheck },
+  { path: 'spot-the-error', name: 'Spot the Error', blurb: 'Find the wrong line in a statement', icon: ScanSearch },
 ];
 
 function readSeen(): string | null {
