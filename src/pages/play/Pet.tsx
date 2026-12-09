@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useSearchParams } from 'react-router-dom';
 import { Bath, Check, Clock, Drumstick, Egg, Flame, Lock, Shirt, Snowflake, Sparkles, ToyBrick } from 'lucide-react';
 import { PageWrapper } from '../../components/layout/PageWrapper';
 import { Button } from '../../components/common/Button';
@@ -12,12 +12,13 @@ import { UpgradePrompt } from '../../components/plan/UpgradePrompt';
 import { FreeQuestionsHint } from '../../components/plan/FreeQuestionsHint';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
+import { usePet, usePetRoam } from '../../hooks/usePet';
 import { getPool, subjectOf } from '../../data/questionBank';
 import { logMistake, recordStudyActivity } from '../../lib/activity';
 import { readDailyActivity, remainingFreeQuestions, useFreeLimits } from '../../lib/plan';
 import {
-  activeSeason, applyCare, availableWardrobe, canWorkOn, createPet, decay, FREEZE_WARNING_MS, isFrozen, isOwned, loadPet, moodOf, msUntilFreeze, neediest,
-  savePet, SPECIES, STAGES, stageFor, THAW_NEEDED, wear, WARDROBE,
+  activeSeason, applyCare, availableWardrobe, canWorkOn, createPet, FREEZE_WARNING_MS, isFrozen, isOwned, moodOf, msUntilFreeze, neediest,
+  SPECIES, STAGES, stageFor, THAW_NEEDED, wear, WARDROBE,
   type CareAction, type PetSpecies, type PetState, type PetStat, type WardrobeItem,
 } from '../../game/pet';
 import type { Question } from '../../types';
@@ -37,14 +38,6 @@ function hoursLeft(ms: number): string {
   const h = Math.floor(ms / 3_600_000);
   const m = Math.floor((ms % 3_600_000) / 60_000);
   return h > 0 ? `${h}h ${m}m` : `${m}m`;
-}
-
-function storage(): Storage | null {
-  try {
-    return localStorage;
-  } catch {
-    return null;
-  }
 }
 
 function successText(pet: PetState, action: CareAction, unlocked: WardrobeItem | null, item?: WardrobeItem): string {
@@ -78,11 +71,9 @@ export const Pet: React.FC = () => {
   const { isPro, remainingQuestions, dailyLimit } = useFreeLimits();
   const pool = useMemo(() => getPool('ALL', 'all', null, scope), [scope]);
 
-  const [pet, setPet] = useState<PetState | null>(() => {
-    const s = storage();
-    const p = s ? loadPet(s) : null;
-    return p ? decay(p) : null;
-  });
+  const { pet, save: commit } = usePet();
+  const [roam, setRoam] = usePetRoam();
+  const [params, setParams] = useSearchParams();
   const [turn, setTurn] = useState<Turn | null>(null);
   const [hitLimit, setHitLimit] = useState(false);
   const [bounce, setBounce] = useState(0);
@@ -90,18 +81,6 @@ export const Pet: React.FC = () => {
   const comboRef = useRef(0);
   const recentRef = useRef<string[]>([]);
   const shownAt = useRef(0);
-
-  // Stats drift down while the page is open.
-  useEffect(() => {
-    const id = window.setInterval(() => setPet((p) => (p ? decay(p) : p)), 60_000);
-    return () => window.clearInterval(id);
-  }, []);
-
-  const commit = (next: PetState) => {
-    setPet(next);
-    const s = storage();
-    if (s) savePet(s, next);
-  };
 
   const exit = () => navigate(`/play${query}`);
 
@@ -122,6 +101,19 @@ export const Pet: React.FC = () => {
     setCelebrate(null);
     setTurn({ action, itemId, question: nextQuestion(), result: null });
   };
+
+  // The roaming buddy links to /play/pet?do=feed (or thaw) to jump straight into a question.
+  const requested = params.get('do');
+  useEffect(() => {
+    if (!requested || !pet || turn || pool.length === 0) return;
+    const action: CareAction | null = isFrozen(pet) ? 'thaw' : stageFor(pet.growth).stage === 'egg' ? 'hatch'
+      : requested === 'feed' || requested === 'play' || requested === 'clean' ? requested : null;
+    const next = new URLSearchParams(params);
+    next.delete('do');
+    setParams(next, { replace: true });
+    if (action) startTurn(action);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [requested, pet === null]);
 
   const onAnswered = (correct: boolean, chosenIdx: number) => {
     if (!pet || !turn) return;
@@ -282,6 +274,14 @@ export const Pet: React.FC = () => {
                 </div>
               </Card>
             )}
+
+            <label className="flex items-center justify-between gap-3 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 cursor-pointer">
+              <span>
+                <span className="block text-sm font-semibold text-slate-800 dark:text-slate-100">Show {pet.name} around the app</span>
+                <span className="block text-xs text-slate-500 dark:text-slate-400">{pet.name} waits in the corner of every page and tells you when it's hungry.</span>
+              </span>
+              <input type="checkbox" className="h-5 w-5 accent-blue-600 shrink-0" checked={roam} onChange={(e) => setRoam(e.target.checked)} />
+            </label>
 
             <Wardrobe pet={pet} disabled={frozen || (!!turn && !turn.result)} onEarn={(id) => startTurn('dress', id)} onWear={(slot, id) => commit(wear(pet, slot, id))} />
           </div>

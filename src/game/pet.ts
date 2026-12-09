@@ -195,12 +195,16 @@ export function loadPet(storage: Pick<Storage, 'getItem'>): PetState | null {
   return pet;
 }
 
+/** Fired on window after the pet is saved, so every view of it updates. */
+export const PET_CHANGE_EVENT = 'cpa-pet-change';
+
 export function savePet(storage: Pick<Storage, 'setItem'>, pet: PetState): void {
   try {
     storage.setItem(PET_KEY, JSON.stringify(pet));
   } catch {
     // storage full or blocked: the pet lives in memory for this session
   }
+  if (typeof window !== 'undefined') window.dispatchEvent(new CustomEvent(PET_CHANGE_EVENT, { detail: pet }));
 }
 
 export function stageFor(growth: number): { stage: PetStage; name: string; next: (typeof STAGES)[number] | null; progress: number } {

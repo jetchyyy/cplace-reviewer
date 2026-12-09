@@ -6,6 +6,7 @@ import ReferralRewardToast from './components/layout/ReferralRewardToast';
 import NotificationPrompt from './components/layout/NotificationPrompt';
 import ReferralSpotlight from './components/referral/ReferralSpotlight';
 import InstallAppPrompt from './components/layout/InstallAppPrompt';
+import PetBuddy from './components/play/PetBuddy';
 import Sidebar from './components/layout/Sidebar';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
@@ -250,6 +251,7 @@ const AppShell: React.FC = () => {
           <InstallAppPrompt />
           <NotificationPrompt />
           <ReferralRewardToast />
+          <PetBuddy />
           <ReferralSpotlight />
         </div>
 
