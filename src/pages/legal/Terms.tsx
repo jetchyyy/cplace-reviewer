@@ -4,7 +4,7 @@ import { BookOpenCheck, Gift, UserCheck } from 'lucide-react';
 import { LegalPage, type LegalSection } from '../../components/legal/LegalPage';
 import { DPO_EMAIL } from '../../lib/auth';
 
-const TERMS_UPDATED = 'December 7, 2026';
+const TERMS_UPDATED = 'December 10, 2026';
 const mail = <a href={`mailto:${DPO_EMAIL}`}>{DPO_EMAIL}</a>;
 
 const sections: LegalSection[] = [
@@ -47,12 +47,13 @@ const sections: LegalSection[] = [
         </p>
         <ul>
           <li>
-            Pro is a <strong>fixed period of access</strong> (for example 30 days or 180 days) that starts when we confirm your payment.
-            Buying again, or earning Pro days, adds days on top of the time you have left.
+            Pro is a <strong>fixed period of access</strong> (for example 30 days or the 180-day Season Pass) that starts once your payment
+            is confirmed. Buying again, or earning Pro days, adds days on top of the time you have left.
           </li>
           <li>
-            Pro <strong>does not renew automatically</strong>, and we never charge you on our own. When your Pro time ends, your account
-            returns to the Free plan and keeps all your progress.
+            <strong>One-time plans never renew automatically.</strong> Auto-renew is optional, available only on monthly plans, and only
+            charges you after you choose it at checkout. When your Pro time ends, your account returns to the Free plan and keeps all
+            your progress.
           </li>
           <li>
             Pro is for your own account only. It cannot be transferred, sold or exchanged for cash.
@@ -70,16 +71,72 @@ const sections: LegalSection[] = [
     ),
   },
   {
+    id: 'auto-renew',
+    title: 'Auto-renewing plans',
+    body: (
+      <>
+        <p>
+          Auto-renew is <strong>optional</strong>, available only on monthly plans, and applies only if you choose it at checkout.
+        </p>
+        <ul>
+          <li>
+            When you turn on auto-renew, you authorize HitPay to charge the price shown every month until you cancel. Each charge adds
+            about one month (31 days) of Pro.
+          </li>
+          <li>
+            You can cancel any time on the Plans page in the app. You can also revoke the payment authorization in your GCash or wallet
+            app, or with your card issuer.
+          </li>
+          <li>
+            Cancelling stops future charges. Pro time you already paid for stays active until its end date, with no partial refunds for
+            the current month.
+          </li>
+          <li>
+            We send an in-app or push reminder a few days before each renewal.
+          </li>
+          <li>
+            If we change the price of an auto-renewing plan, we will tell you at least 30 days before the new price applies to you, and
+            you can cancel before then.
+          </li>
+          <li>
+            If a renewal charge fails, we may retry it. If it still fails, Pro ends when your paid time runs out and your account
+            returns to the Free plan with all your progress kept.
+          </li>
+          <li>
+            Promo codes do not apply to auto-renew charges unless the code says so.
+          </li>
+        </ul>
+      </>
+    ),
+  },
+  {
     id: 'payments',
     title: 'Payments and refunds',
     body: (
       <>
         <p>
-          For now, you pay by sending the exact amount to one of the accounts shown at checkout (such as GCash, Maya or a bank account),
-          then submitting your reference number in the app. Your payment is made directly with that wallet or bank, under its own terms.
-          We do not receive or store your wallet PIN, card or bank login.
+          Depending on what&rsquo;s available at checkout, you pay online through HitPay or by manual transfer.
         </p>
+        <h3 className="font-display font-semibold text-lg text-slate-900 dark:text-slate-50 pt-2">Online checkout (HitPay)</h3>
         <ul>
+          <li>
+            Online payments are processed by <strong>HitPay</strong>, a third-party licensed payment provider, under its own terms, using
+            the payment methods shown at checkout (such as GCash, Maya, cards, QR Ph or ShopeePay).
+          </li>
+          <li>
+            We never see or store full card numbers, wallet PINs or bank logins.
+          </li>
+          <li>
+            Pro starts automatically once HitPay confirms your payment (usually within minutes). HitPay may also email you a receipt.
+          </li>
+        </ul>
+        <h3 className="font-display font-semibold text-lg text-slate-900 dark:text-slate-50 pt-2">Manual transfer</h3>
+        <ul>
+          <li>
+            You send the exact amount to one of the accounts shown at checkout (such as GCash, Maya or a bank account), then submit your
+            reference number in the app. Your payment is made directly with that wallet or bank, under its own terms, and we do not
+            receive or store your wallet PIN, card or bank login.
+          </li>
           <li>
             We check each payment by hand and usually confirm it within 24 hours. Pro starts only after we confirm the amount and
             reference number.
@@ -91,12 +148,26 @@ const sections: LegalSection[] = [
             If we cannot match your payment, or we reject it by mistake, contact us at {mail} with your receipt and we will fix it or
             refund the amount we received.
           </li>
+        </ul>
+        <h3 className="font-display font-semibold text-lg text-slate-900 dark:text-slate-50 pt-2">Refunds and disputes</h3>
+        <ul>
           <li>
-            If you paid twice or paid more than the price, we refund the extra amount to the account it came from.
+            HitPay refunds go back to the original payment method. How long a refund takes depends on your bank or wallet (often
+            5&ndash;15 business days).
+          </li>
+          <li>
+            Manual-transfer refunds go back to the account the money came from.
+          </li>
+          <li>
+            Duplicate charges or overpayments are always refunded. When a payment is refunded, the Pro days it gave may be removed.
           </li>
           <li>
             Once Pro is active, payments are not refundable for change of mind. This does not limit your rights under the Consumer Act
             of the Philippines, for example if CEEPA does not work as described.
+          </li>
+          <li>
+            Please contact us at {mail} before filing a chargeback or dispute with your bank or wallet so we can help resolve it first.
+            Fraudulent chargebacks may lead to account suspension.
           </li>
           <li>Submitting a fake or someone else&rsquo;s reference number may lead to account suspension.</li>
         </ul>
@@ -128,7 +199,8 @@ const sections: LegalSection[] = [
           </li>
           <li>
             <strong>Promo codes</strong> give the discount shown at checkout, only on the plans and dates stated, up to their usage
-            limits. They have no cash value, cannot be combined, and may be withdrawn if misused.
+            limits. Unless stated otherwise, they apply only to one-time payments (or the first payment), not to auto-renew charges.
+            They have no cash value, cannot be combined, and may be withdrawn if misused.
           </li>
         </ul>
       </>
@@ -244,7 +316,7 @@ const Terms: React.FC = () => (
     intro="Please read these terms before using CEEPA, the Philippine CPALE reviewer by OdysseyPH IT Solutions."
     updated={TERMS_UPDATED}
     cards={[
-      { icon: Gift, title: 'Free plan, always', text: 'Pro is optional, never auto-renews, and you see the price before you pay.' },
+      { icon: Gift, title: 'Free plan, always', text: 'Pro is optional, auto-renew is always your choice, and you see the price before you pay.' },
       { icon: BookOpenCheck, title: 'A study aid, not a guarantee', text: 'Not affiliated with PRC or BOA. Always check official sources.' },
       { icon: UserCheck, title: "You're in control", text: 'Download your data or delete your account any time.' },
     ]}

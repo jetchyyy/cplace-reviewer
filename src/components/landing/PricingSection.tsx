@@ -87,7 +87,7 @@ export const PricingSection: React.FC<{ plans: Plan[] | null }> = ({ plans }) =>
 
       <Reveal delay={0.1}>
         <p className="mt-5 text-sm text-slate-500 dark:text-slate-400">
-          Pay with GCash, Maya or bank transfer. No auto-renewal.
+          Pay with GCash, Maya, cards or bank transfer. One-time plans never auto-renew.
         </p>
       </Reveal>
 

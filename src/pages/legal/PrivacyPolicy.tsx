@@ -4,7 +4,7 @@ import { Download, Lock, ShieldCheck } from 'lucide-react';
 import { LegalPage, Short, type LegalSection } from '../../components/legal/LegalPage';
 import { DPO_EMAIL } from '../../lib/auth';
 
-const PRIVACY_UPDATED = 'December 7, 2026';
+const PRIVACY_UPDATED = 'December 10, 2026';
 const mail = <a href={`mailto:${DPO_EMAIL}`}>{DPO_EMAIL}</a>;
 
 const sections: LegalSection[] = [
@@ -45,11 +45,13 @@ const sections: LegalSection[] = [
           questions.
         </li>
         <li>
-          <strong>Plan and payment details:</strong> your plan and when your Pro time ends; and, for each payment you submit, the plan,
-          amount, any promo code and discount, the payment method you chose, the reference number, the name on the paying account and
-          any note you add. For the student plan, also your school email address and when you confirmed it, or any school ID /
-          enrollment proof photo you upload. You pay directly through
-          your wallet or bank; we never receive your wallet PIN, card number or bank login.
+          <strong>Plan and payment details:</strong> your plan, when your Pro time ends, and whether monthly auto-renew is active; and,
+          for each payment, the plan, amount, date, any promo code and discount, the payment type (such as GCash, Maya, card or bank
+          transfer), HitPay&rsquo;s payment reference or the reference number you submit, any refund record, and (for manual transfers)
+          the name on the paying account and any note you add. For the student plan, also your school email address and when you
+          confirmed it, or any school ID / enrollment proof photo you upload. For online checkout, HitPay collects your payment details
+          directly under its own privacy policy; for manual transfers, you pay directly through your wallet or bank. We never see or
+          store your full card number, wallet PIN or bank login.
         </li>
         <li>
           <strong>Referrals:</strong> your referral code, who invited you (if anyone), the friends who joined with your code, whether
@@ -84,8 +86,8 @@ const sections: LegalSection[] = [
             interest in giving accurate review material).
           </li>
           <li>
-            To sell and provide Pro: check payments, apply promo codes and give you the Pro time you paid for (to provide the service
-            you asked for).
+            To sell and provide Pro: process online payments through HitPay or check manual transfers, apply promo codes, manage
+            auto-renew if you choose it, handle refunds, and give you the Pro time you paid for (to provide the service you asked for).
           </li>
           <li>To check that you qualify for the student plan, by sending a code to your school email or checking your school ID / enrollment proof (to provide the service you asked for).</li>
           <li>
@@ -98,7 +100,7 @@ const sections: LegalSection[] = [
           <li>To reply to school and organization inquiries about partnerships (legitimate interest, or steps you asked for before a contract).</li>
           <li>To reply to your feedback and to show it on our website as a testimonial, only if you allow it (consent).</li>
           <li>To post service announcements inside the app, such as new content or exam reminders (legitimate interest).</li>
-          <li>To send the notifications you turn on: study reminders based on your streak, payment updates and, only if you choose them, news and Pro offers (consent). You can turn each kind off in Settings.</li>
+          <li>To send the notifications you turn on: study reminders based on your streak, payment and renewal updates and, only if you choose them, news and Pro offers (consent). You can turn each kind off in Settings.</li>
           <li>To meet legal obligations and respond to lawful requests from authorities (legal obligation).</li>
         </ul>
         <p>
@@ -128,8 +130,13 @@ const sections: LegalSection[] = [
           first names of friends who joined with your code and whether they qualified. Nothing else about either account is shared.
         </li>
         <li>
-          <strong>Your wallet or bank:</strong> when you pay, you deal directly with GCash, Maya or your bank under their own privacy
-          policies. We see only what you submit to us and what appears in our receiving account.
+          <strong>HitPay (payment processor):</strong> when you pay online, we share your name, email address, the plan and the amount
+          with HitPay to process your payment. HitPay collects your payment details directly under its own privacy policy. If you choose
+          monthly auto-renew, HitPay keeps the payment authorization needed to charge you monthly until you cancel.
+        </li>
+        <li>
+          <strong>Your wallet or bank:</strong> for manual transfers, you deal directly with GCash, Maya or your bank under their own
+          privacy policies. We see only what you submit to us and what appears in our receiving account.
         </li>
         <li>
           <strong>Your browser&rsquo;s notification service</strong> (Google, Apple, Mozilla or Microsoft), if you turn on notifications. It
@@ -167,7 +174,7 @@ const sections: LegalSection[] = [
               <td>Until you delete your account. A testimonial is taken down as soon as you withdraw permission.</td>
             </tr>
             <tr>
-              <td>Payment records (plan, amount, promo, reference number, payer name, review result)</td>
+              <td>Payment records (plan, amount, date, payment type, promo, HitPay or transfer reference, refunds, payer name, review result)</td>
               <td>
                 As long as Philippine tax and accounting rules require us to keep sales records. If you delete your account, these
                 records are kept but no longer linked to it.
