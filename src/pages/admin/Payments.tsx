@@ -1,10 +1,12 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Check, Copy, RefreshCw, TicketPercent, X } from 'lucide-react';
+import { Check, Copy, RefreshCw, RotateCcw, TicketPercent, X } from 'lucide-react';
 import { api } from '../../lib/api';
 import { formatPhp } from '../../lib/plan';
 import { proDaysLeft } from '../../lib/referral';
-import type { AdminPayment, PaymentStatus } from '../../shared/billing';
+import { cn } from '../../lib/utils';
+import type { AdminPayment, AdminRefundBody, PaymentProvider, PaymentStatus } from '../../shared/billing';
+import { formatMethodName, formatPeso } from './revenueHelpers';
 import { useAdminData } from './useAdmin';
 import { Badge, Btn, ErrorNote, Loading, PageTitle, Tabs, date, dateTime, useCanEdit } from './ui';
 import { Dialog } from './Dialog';
@@ -15,6 +17,14 @@ interface ReviewResponse {
   proUntil?: string;
 }
 
+interface RefundResponse {
+  status: PaymentStatus;
+  refundedPhp: number;
+  proUntil?: string | null;
+}
+
+type ProviderFilter = 'all' | PaymentProvider;
+
 const displayName = (p: AdminPayment) => p.userName || p.userEmail || 'this user';
 
 const promoMath = (p: AdminPayment) => {
@@ -22,8 +32,13 @@ const promoMath = (p: AdminPayment) => {
   return `${formatPhp(original)} − ${formatPhp(p.discountPhp)} promo = ${formatPhp(p.amountPhp)}`;
 };
 
-const methodText = (p: AdminPayment) =>
-  p.methodLabel || (p.amountPhp === 0 ? 'No payment needed' : 'Removed method');
+const methodText = (p: AdminPayment) => {
+  if (p.paymentType) return formatMethodName(p.paymentType);
+  if (p.methodLabel) return p.methodLabel;
+  if (p.amountPhp === 0) return 'No payment needed';
+  if (p.provider === 'hitpay') return p.subscriptionId ? 'HitPay auto-renew' : 'HitPay';
+  return 'Removed method';
+};
 
 const ProBadge: React.FC<{ proUntil: string | null }> = ({ proUntil }) => {
   const days = proDaysLeft(proUntil);
@@ -39,12 +54,25 @@ const ProBadge: React.FC<{ proUntil: string | null }> = ({ proUntil }) => {
   return <Badge>Free</Badge>;
 };
 
+const ProviderBadge: React.FC<{ p: AdminPayment }> = ({ p }) => {
+  if (p.subscriptionId) {
+    return (
+      <span title={`HitPay auto-renew · Subscription #${p.subscriptionId}`}>
+        <Badge tone="navy">Auto-renew</Badge>
+      </span>
+    );
+  }
+  if (p.provider === 'hitpay') return <Badge tone="orange">HitPay</Badge>;
+  return <Badge>Manual</Badge>;
+};
+
 const PaymentCard: React.FC<{
   p: AdminPayment;
   canEdit: boolean;
   onApprove?: (p: AdminPayment) => void;
   onReject?: (p: AdminPayment) => void;
-}> = ({ p, canEdit, onApprove, onReject }) => {
+  onRefund?: (p: AdminPayment) => void;
+}> = ({ p, canEdit, onApprove, onReject, onRefund }) => {
   const [copied, setCopied] = useState(false);
   const [proofExpanded, setProofExpanded] = useState(false);
   const timerRef = useRef<number | null>(null);
@@ -66,6 +94,10 @@ const PaymentCard: React.FC<{
     }
   };
 
+  const remainingRefundable = Math.max(0, p.amountPhp - (p.refundedPhp ?? 0));
+  const hasFee = p.feePhp !== null && p.feePhp !== undefined;
+  const hasRefund = (p.refundedPhp ?? 0) > 0;
+
   return (
     <li className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 p-4 sm:p-5">
       <div className="flex flex-wrap items-start justify-between gap-2 mb-3">
@@ -78,13 +110,19 @@ const PaymentCard: React.FC<{
           </Link>
         </div>
         <div className="flex flex-wrap items-center gap-1.5 shrink-0">
+          <ProviderBadge p={p} />
           <ProBadge proUntil={p.proUntil} />
           {p.amountPhp === 0 && <Badge tone="green">Free with promo</Badge>}
-          {p.status === 'pending' && <Badge tone="orange">Waiting</Badge>}
+          {p.status === 'pending' && <Badge tone="orange">Pending</Badge>}
           {p.status === 'approved' && (
             <Badge tone="green">Approved{p.daysGranted ? ` · +${p.daysGranted}d` : ''}</Badge>
           )}
+          {p.status === 'approved' && hasRefund && (
+            <Badge tone="red">Partially refunded · {formatPeso(p.refundedPhp)}</Badge>
+          )}
           {p.status === 'rejected' && <Badge tone="red">Rejected</Badge>}
+          {p.status === 'expired' && <Badge>Expired</Badge>}
+          {p.status === 'refunded' && <Badge tone="red">Refunded</Badge>}
         </div>
       </div>
 
@@ -135,7 +173,9 @@ const PaymentCard: React.FC<{
         </div>
         <div>
           <dt className="text-xs text-slate-500 dark:text-slate-400">Method</dt>
-          <dd className="text-slate-700 dark:text-slate-200">{methodText(p)}</dd>
+          <dd className="text-slate-700 dark:text-slate-200" title={p.paymentType ?? undefined}>
+            {methodText(p)}
+          </dd>
         </div>
         <div>
           <dt className="text-xs text-slate-500 dark:text-slate-400">Payer name</dt>
@@ -145,6 +185,20 @@ const PaymentCard: React.FC<{
           <dt className="text-xs text-slate-500 dark:text-slate-400">Submitted</dt>
           <dd className="text-slate-700 dark:text-slate-200">{dateTime(p.createdAt)}</dd>
         </div>
+        {hasFee && (
+          <div>
+            <dt className="text-xs text-slate-500 dark:text-slate-400">HitPay fee</dt>
+            <dd className="tabular-nums text-slate-700 dark:text-slate-200">{formatPeso(p.feePhp!)}</dd>
+          </div>
+        )}
+        {hasRefund && (
+          <div>
+            <dt className="text-xs text-slate-500 dark:text-slate-400">Refunded</dt>
+            <dd className="font-semibold tabular-nums text-red-700 dark:text-red-400">
+              {formatPeso(p.refundedPhp)}
+            </dd>
+          </div>
+        )}
       </dl>
 
       {p.note && (
@@ -179,9 +233,10 @@ const PaymentCard: React.FC<{
         </div>
       )}
 
-      {(p.reviewedAt || p.adminNote) && (
+      {(p.reviewedAt || p.refundedAt || p.adminNote) && (
         <div className="mt-3 text-xs text-slate-500 dark:text-slate-400 space-y-1">
           {p.reviewedAt && <p>Reviewed {dateTime(p.reviewedAt)}</p>}
+          {p.refundedAt && <p>Refunded {dateTime(p.refundedAt)}</p>}
           {p.adminNote && (
             <p className="text-sm text-slate-700 dark:text-slate-200">
               <span className="font-semibold">{p.status === 'rejected' ? 'Reason sent to user:' : 'Admin note:'}</span>{' '}
@@ -201,22 +256,48 @@ const PaymentCard: React.FC<{
           </Btn>
         </div>
       )}
+
+      {canEdit && p.status === 'approved' && remainingRefundable > 0 && onRefund && (
+        <div className="flex flex-wrap gap-2 mt-4 pt-3 border-t border-slate-100 dark:border-slate-800">
+          <Btn onClick={() => onRefund(p)}>
+            <RotateCcw className="w-4 h-4" /> Refund
+          </Btn>
+        </div>
+      )}
     </li>
   );
 };
 
-const PaymentHistoryList: React.FC<{ status: Exclude<PaymentStatus, 'pending'> }> = ({ status }) => {
-  const { data, error, loading } = useAdminData<{ items: AdminPayment[] }>(`/api/admin/payments?status=${status}`);
+const PaymentHistoryList: React.FC<{
+  status: Exclude<PaymentStatus, 'pending'>;
+  provider: ProviderFilter;
+  canEdit: boolean;
+  onRefund?: (p: AdminPayment) => void;
+}> = ({ status, provider, canEdit, onRefund }) => {
+  const path =
+    provider === 'all'
+      ? `/api/admin/payments?status=${status}`
+      : `/api/admin/payments?status=${status}&provider=${provider}`;
+  const { data, error, loading } = useAdminData<{ items: AdminPayment[] }>(path);
 
   if (error) return <ErrorNote error={error} />;
   if (loading && !data) return <Loading />;
   if (!data?.items.length) {
-    return <p className="py-16 text-center text-slate-500">No {status} payments yet.</p>;
+    return (
+      <p className="py-16 text-center text-slate-500">
+        {status === 'expired' ? 'No expired HitPay checkouts yet.' : `No ${status} payments yet.`}
+      </p>
+    );
   }
   return (
     <ul className="space-y-3">
       {data.items.map((p) => (
-        <PaymentCard key={p.id} p={p} canEdit={false} />
+        <PaymentCard
+          key={p.id}
+          p={p}
+          canEdit={canEdit}
+          onRefund={status === 'approved' ? onRefund : undefined}
+        />
       ))}
     </ul>
   );
@@ -225,12 +306,19 @@ const PaymentHistoryList: React.FC<{ status: Exclude<PaymentStatus, 'pending'> }
 const Payments: React.FC = () => {
   const canEdit = useCanEdit();
   const [status, setStatus] = useState<PaymentStatus>('pending');
+  const [provider, setProvider] = useState<ProviderFilter>('all');
   const [refreshKey, setRefreshKey] = useState(0);
   const pending = useAdminData<{ items: AdminPayment[] }>('/api/admin/payments?status=pending');
 
   const [approving, setApproving] = useState<AdminPayment | null>(null);
   const [rejecting, setRejecting] = useState<AdminPayment | null>(null);
   const [rejectReason, setRejectReason] = useState('');
+
+  const [refunding, setRefunding] = useState<AdminPayment | null>(null);
+  const [refundAmount, setRefundAmount] = useState('');
+  const [revokePro, setRevokePro] = useState(true);
+  const [refundNote, setRefundNote] = useState('');
+
   const [busy, setBusy] = useState(false);
   const [modalError, setModalError] = useState<string | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
@@ -246,6 +334,15 @@ const Payments: React.FC = () => {
     setModalError(null);
     setRejectReason('');
     setRejecting(p);
+  };
+
+  const openRefund = (p: AdminPayment) => {
+    const remaining = Math.max(0, p.amountPhp - (p.refundedPhp ?? 0));
+    setModalError(null);
+    setRefundAmount(String(remaining));
+    setRevokePro(true);
+    setRefundNote('');
+    setRefunding(p);
   };
 
   const confirmApprove = async () => {
@@ -292,16 +389,53 @@ const Payments: React.FC = () => {
     }
   };
 
+  const confirmRefund = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!refunding) return;
+    const remaining = Math.max(0, refunding.amountPhp - (refunding.refundedPhp ?? 0));
+    const parsed = Number(refundAmount.trim());
+    if (!Number.isInteger(parsed) || parsed < 1 || parsed > remaining) {
+      setModalError(`Enter a whole peso amount between ₱1 and ${formatPhp(remaining)}.`);
+      return;
+    }
+
+    setBusy(true);
+    setModalError(null);
+    try {
+      const trimmedNote = refundNote.trim();
+      const body: AdminRefundBody = {
+        amountPhp: parsed,
+        revokePro,
+        ...(trimmedNote ? { note: trimmedNote } : {}),
+      };
+      const res = await api<RefundResponse>(`/api/admin/payments/${refunding.id}/refund`, {
+        method: 'POST',
+        body,
+      });
+      const who = displayName(refunding);
+      const statusNote = res.status === 'refunded' ? 'Marked fully refunded.' : 'Partial refund recorded.';
+      setNotice(`Refunded ${formatPhp(parsed)} for ${who}. ${statusNote}`);
+      setRefunding(null);
+      setRefreshKey((k) => k + 1);
+    } catch (e) {
+      setModalError((e as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  };
+
   const refreshAll = () => {
     pending.reload();
     setRefreshKey((k) => k + 1);
   };
 
+  const refundRemaining = refunding ? Math.max(0, refunding.amountPhp - (refunding.refundedPhp ?? 0)) : 0;
+
   return (
     <>
       <PageTitle
         title="Payments"
-        sub="Check each reference number in your GCash/Maya/bank app before approving."
+        sub="Review manual reference numbers, track HitPay checkouts and auto-renews, and issue refunds."
         actions={
           <Btn onClick={refreshAll} disabled={pending.loading}>
             <RefreshCw className={`w-4 h-4 ${pending.loading ? 'animate-spin' : ''}`} /> Refresh
@@ -319,11 +453,41 @@ const Payments: React.FC = () => {
         value={status}
         onChange={(v) => setStatus(v as PaymentStatus)}
         options={[
-          { value: 'pending', label: pendingCount !== undefined ? `Waiting (${pendingCount})` : 'Waiting' },
+          { value: 'pending', label: pendingCount !== undefined ? `Pending (${pendingCount})` : 'Pending' },
           { value: 'approved', label: 'Approved' },
           { value: 'rejected', label: 'Rejected' },
+          { value: 'expired', label: 'Expired' },
+          { value: 'refunded', label: 'Refunded' },
         ]}
       />
+
+      {status !== 'pending' && (
+        <div className="flex flex-wrap items-center gap-2 mb-4" role="group" aria-label="Filter by provider">
+          <span className="text-xs font-medium text-slate-500 dark:text-slate-400">Provider:</span>
+          {(
+            [
+              { value: 'all', label: 'All' },
+              { value: 'manual', label: 'Manual' },
+              { value: 'hitpay', label: 'HitPay' },
+            ] as const
+          ).map((opt) => (
+            <button
+              key={opt.value}
+              type="button"
+              aria-pressed={provider === opt.value}
+              onClick={() => setProvider(opt.value)}
+              className={cn(
+                'h-8 px-3 rounded-lg text-xs font-semibold transition-colors',
+                provider === opt.value
+                  ? 'bg-blue-500 text-slate-900'
+                  : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800',
+              )}
+            >
+              {opt.label}
+            </button>
+          ))}
+        </div>
+      )}
 
       {status === 'pending' ? (
         <>
@@ -331,7 +495,7 @@ const Payments: React.FC = () => {
           {pending.loading && !pending.data ? (
             <Loading />
           ) : !pending.data?.items.length ? (
-            <p className="py-16 text-center text-slate-500">No payments waiting for verification.</p>
+            <p className="py-16 text-center text-slate-500">No manual payments waiting for verification.</p>
           ) : (
             <ul className="space-y-3">
               {pending.data.items.map((p) => (
@@ -341,7 +505,13 @@ const Payments: React.FC = () => {
           )}
         </>
       ) : (
-        <PaymentHistoryList key={`${status}-${refreshKey}`} status={status} />
+        <PaymentHistoryList
+          key={`${status}-${provider}-${refreshKey}`}
+          status={status}
+          provider={provider}
+          canEdit={canEdit}
+          onRefund={openRefund}
+        />
       )}
 
       {/* Approve confirmation dialog */}
@@ -420,6 +590,103 @@ const Payments: React.FC = () => {
               </Btn>
               <Btn type="submit" tone="danger" disabled={busy}>
                 <X className="w-4 h-4" /> {busy ? 'Rejecting…' : 'Reject payment'}
+              </Btn>
+            </div>
+          </form>
+        )}
+      </Dialog>
+
+      {/* Refund dialog (approved payments, admins only) */}
+      <Dialog open={Boolean(refunding)} title="Refund payment" onClose={() => setRefunding(null)} busy={busy}>
+        {refunding && (
+          <form onSubmit={confirmRefund} className="space-y-4">
+            <div
+              className={cn(
+                'rounded-xl border px-3.5 py-2.5 text-sm',
+                refunding.provider === 'manual'
+                  ? 'bg-amber-50 dark:bg-amber-950/30 border-amber-200 dark:border-amber-900/50 text-amber-800 dark:text-amber-200'
+                  : 'bg-blue-50/70 dark:bg-blue-950/30 border-blue-200 dark:border-blue-900/50 text-slate-700 dark:text-slate-200',
+              )}
+            >
+              {refunding.provider === 'manual'
+                ? 'Send the money back yourself first; this only records it.'
+                : "HitPay sends the refund to the buyer's original payment method."}
+            </div>
+
+            <dl className="rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-3.5 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1.5 text-sm">
+              <dt className="text-slate-500">User</dt>
+              <dd className="font-medium text-slate-900 dark:text-slate-50">{displayName(refunding)}</dd>
+              <dt className="text-slate-500">Plan</dt>
+              <dd className="text-slate-800 dark:text-slate-100">{refunding.planName}</dd>
+              <dt className="text-slate-500">Paid</dt>
+              <dd className="font-semibold tabular-nums text-slate-900 dark:text-slate-50">
+                {formatPhp(refunding.amountPhp)}
+              </dd>
+              {refunding.refundedPhp > 0 && (
+                <>
+                  <dt className="text-slate-500">Already refunded</dt>
+                  <dd className="tabular-nums text-red-700 dark:text-red-400">
+                    {formatPhp(refunding.refundedPhp)} (remaining {formatPhp(refundRemaining)})
+                  </dd>
+                </>
+              )}
+            </dl>
+
+            <label className="block text-sm">
+              <span className="text-slate-600 dark:text-slate-300">Refund amount (₱)</span>
+              <input
+                type="number"
+                inputMode="numeric"
+                min={1}
+                max={refundRemaining}
+                step={1}
+                required
+                value={refundAmount}
+                onChange={(e) => setRefundAmount(e.target.value)}
+                disabled={busy}
+                className="mt-1 w-full h-10 px-3 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-base sm:text-sm text-slate-900 dark:text-slate-50 tabular-nums"
+              />
+              <span className="block text-xs text-slate-400 mt-1">
+                Full remaining amount: {formatPhp(refundRemaining)}
+              </span>
+            </label>
+
+            <label className="inline-flex items-start gap-2.5 text-sm cursor-pointer">
+              <input
+                type="checkbox"
+                checked={revokePro}
+                onChange={(e) => setRevokePro(e.target.checked)}
+                disabled={busy}
+                className="w-4 h-4 mt-0.5 rounded accent-blue-500"
+              />
+              <span className="text-slate-700 dark:text-slate-200">
+                Also remove the Pro days from this account
+                {refunding.daysGranted ? ` (${refunding.daysGranted} days)` : ''}
+              </span>
+            </label>
+
+            <label className="block text-sm">
+              <span className="text-slate-600 dark:text-slate-300">Note (optional)</span>
+              <textarea
+                value={refundNote}
+                onChange={(e) => setRefundNote(e.target.value)}
+                maxLength={300}
+                rows={2}
+                placeholder="Reason for refund"
+                disabled={busy}
+                className="mt-1 w-full rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 px-3 py-2 text-base sm:text-sm text-slate-900 dark:text-slate-50"
+              />
+              <span className="block text-right text-xs text-slate-400">{refundNote.length}/300</span>
+            </label>
+
+            {modalError && <ErrorNote error={modalError} />}
+
+            <div className="flex flex-wrap justify-end gap-2 pt-1">
+              <Btn disabled={busy} onClick={() => setRefunding(null)}>
+                Cancel
+              </Btn>
+              <Btn type="submit" tone="danger" disabled={busy}>
+                <RotateCcw className="w-4 h-4" /> {busy ? 'Refunding…' : 'Confirm refund'}
               </Btn>
             </div>
           </form>
