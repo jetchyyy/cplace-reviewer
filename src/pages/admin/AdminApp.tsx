@@ -12,6 +12,7 @@ import {
   ScrollText,
   ShieldCheck,
   TicketPercent,
+  TrendingUp,
   Users,
   Wallet,
 } from 'lucide-react';
@@ -25,6 +26,7 @@ import Overview from './Overview';
 import UsersPage from './UsersPage';
 import UserDetail from './UserDetail';
 import Payments from './Payments';
+import Revenue from './Revenue';
 import Billing from './Billing';
 import Promos from './Promos';
 import Partners from './Partners';
@@ -38,6 +40,7 @@ const NAV = [
   { to: '/admin', label: 'Overview', icon: LayoutDashboard, end: true },
   { to: '/admin/users', label: 'Users', icon: Users, end: false },
   { to: '/admin/payments', label: 'Payments', icon: Wallet, end: false },
+  { to: '/admin/revenue', label: 'Revenue', icon: TrendingUp, end: false },
   { to: '/admin/billing', label: 'Plans & payment setup', icon: CreditCard, end: false },
   { to: '/admin/promos', label: 'Promo codes', icon: TicketPercent, end: false },
   { to: '/admin/partners', label: 'Partners', icon: School, end: false },
@@ -108,6 +111,7 @@ const AdminApp: React.FC = () => {
             <Route path="users" element={<UsersPage />} />
             <Route path="users/:id" element={<UserDetail />} />
             <Route path="payments" element={<Payments />} />
+            <Route path="revenue" element={<Revenue />} />
             <Route path="billing" element={<Billing />} />
             <Route path="promos" element={<Promos />} />
             <Route path="partners" element={<Partners />} />
