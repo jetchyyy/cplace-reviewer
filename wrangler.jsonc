@@ -3,6 +3,8 @@
 // Secrets (never in the app bundle): SUPABASE_URL, SUPABASE_KEY.
 //   Local: put them in .dev.vars. Production: `npx wrangler secret put SUPABASE_KEY` (and _URL),
 //   or Workers > ceepa-app > Settings > Variables and Secrets.
+// HitPay (automated payments, optional): HITPAY_API_KEY, HITPAY_WEBHOOK_SALT (the webhook endpoint's own salt),
+//   and HITPAY_SANDBOX=true while testing. Webhook URL: https://ceepa.odysseyph.com/api/hitpay/webhook
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "ceepa-app",
