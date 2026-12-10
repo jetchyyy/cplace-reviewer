@@ -574,7 +574,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
                                   <span className="font-semibold tabular-nums">{formatPhp(plan.pricePhp ?? 0)}</span>{' '}
                                   monthly until I cancel{' '}
                                   <Link
-                                    to="/terms#plans"
+                                    to="/terms#auto-renew"
                                     onClick={onClose}
                                     className="font-semibold text-blue-600 dark:text-blue-400 hover:underline"
                                   >

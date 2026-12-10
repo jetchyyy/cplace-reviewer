@@ -138,9 +138,22 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     reset(true);
   }, [reset]);
 
+  const setProUntil = useCallback((proUntil: string | null) => {
+    const s = sessionRef.current;
+    if (!s || s.proUntil === proUntil) return;
+    const next = { ...s, proUntil };
+    sessionRef.current = next;
+    setSession(next);
+    try {
+      localStorage.setItem(LAST_USER_KEY, JSON.stringify(next));
+    } catch {
+      /* ignore */
+    }
+  }, []);
+
   const value = useMemo(
-    () => ({ status, session, signOut, signedOutToLogin, refresh, announcement, offer }),
-    [status, session, signOut, signedOutToLogin, refresh, announcement, offer],
+    () => ({ status, session, signOut, signedOutToLogin, refresh, setProUntil, announcement, offer }),
+    [status, session, signOut, signedOutToLogin, refresh, setProUntil, announcement, offer],
   );
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 };

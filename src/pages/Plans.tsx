@@ -62,7 +62,7 @@ const Plans: React.FC = () => {
   const [promoCode, setPromoCode] = useState<string | null>(null);
   const { hash, search } = useLocation();
   const navigate = useNavigate();
-  const { offer } = useSession();
+  const { offer, setProUntil } = useSession();
   const [returnIntent, setReturnIntent] = useState<ReturnIntent | null>(() => readReturnIntent(search));
 
   const load = useCallback((silent = false) => {
@@ -77,6 +77,11 @@ const Plans: React.FC = () => {
   useEffect(() => {
     load(false);
   }, [load]);
+
+  // A payment confirmed here unlocks Pro across the app right away.
+  useEffect(() => {
+    if (data) setProUntil(data.proUntil);
+  }, [data, setProUntil]);
 
   useEffect(() => {
     const next = readReturnIntent(search);

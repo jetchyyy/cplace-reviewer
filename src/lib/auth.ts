@@ -32,6 +32,8 @@ export interface AuthValue {
   offer: Offer | null;
   /** Re-checks the session with the server (after login, sign-up or an email link). */
   refresh: () => Promise<void>;
+  /** Updates when Pro ends in place (after a payment), without re-syncing the whole session. */
+  setProUntil: (proUntil: string | null) => void;
 }
 
 export const AuthContext = createContext<AuthValue | null>(null);

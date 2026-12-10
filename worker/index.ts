@@ -169,7 +169,7 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
   const method = request.method;
 
   if (
-    (method === 'POST' && (path.startsWith('/api/auth/') || path.startsWith('/api/student/') || path.startsWith('/api/push/') || path === '/api/reports' || path === '/api/feedback' || path === '/api/referrals/claim' || path === '/api/payments' || path.startsWith('/api/checkout') || path.startsWith('/api/subscription') || path === '/api/partners' || path === '/api/promo/quote' || path === '/api/mp/rooms')) ||
+    (method === 'POST' && (path.startsWith('/api/auth/') || path.startsWith('/api/student/') || path.startsWith('/api/push/') || path === '/api/reports' || path === '/api/feedback' || path === '/api/referrals/claim' || path === '/api/payments' || path === '/api/checkout' || path === '/api/subscription' || path === '/api/subscription/cancel' || path === '/api/partners' || path === '/api/promo/quote' || path === '/api/mp/rooms')) ||
     path === '/api/referrals/inviter'
   ) {
     await rateLimit(request, env, path);
