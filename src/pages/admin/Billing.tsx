@@ -1,9 +1,33 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Check, ImageOff, Pencil, Plus, Trash2, Upload } from 'lucide-react';
+import {
+  AlertTriangle,
+  Check,
+  CheckCircle2,
+  Copy,
+  ImageOff,
+  Pencil,
+  Plus,
+  Trash2,
+  Upload,
+  XCircle,
+} from 'lucide-react';
 import { api } from '../../lib/api';
-import type { AdminBillingResponse, PaymentMethod, PaymentMethodInput, Plan, PlanKind } from '../../shared/billing';
+import { cn } from '../../lib/utils';
+import {
+  AUTO_RENEW_METHODS,
+  type AdminBillingResponse,
+  type AutoRenewMethod,
+  type BillingSettings,
+  type BillingSettingsInput,
+  type HitpayStatus,
+  type PaymentMethod,
+  type PaymentMethodInput,
+  type PaymentMode,
+  type Plan,
+  type PlanKind,
+} from '../../shared/billing';
 import { useAdminAction, useAdminData } from './useAdmin';
-import { Badge, Btn, ErrorNote, Loading, PageTitle, Panel, useCanEdit } from './ui';
+import { Badge, Btn, ErrorNote, Loading, PageTitle, Panel, dateTime, useCanEdit } from './ui';
 import { Dialog } from './Dialog';
 import { diffPlanPatch, planToDraft, processQrImage, type PlanDraft } from './billingHelpers';
 
@@ -15,6 +39,15 @@ const KIND_BADGE: Record<PlanKind, { label: string; tone: 'default' | 'orange' |
   paid: { label: 'Paid', tone: 'orange' },
   custom: { label: 'Custom', tone: 'navy' },
 };
+
+const AUTO_RENEW_METHOD_LABELS: Record<AutoRenewMethod, string> = {
+  gcash: 'GCash',
+  card: 'Credit/debit card',
+  shopee_pay: 'ShopeePay',
+};
+
+const isMonthlyDuration = (days: number | null): boolean =>
+  days !== null && Number.isInteger(days) && days >= 28 && days <= 31;
 
 interface MethodFormState {
   label: string;
@@ -51,6 +84,7 @@ const methodToForm = (m: PaymentMethod): MethodFormState => ({
 
 const PlanCard: React.FC<{ plan: Plan; canEdit: boolean; onSaved: () => void }> = ({ plan, canEdit, onSaved }) => {
   const [draft, setDraft] = useState<PlanDraft>(() => planToDraft(plan));
+  const [autoRenew, setAutoRenew] = useState<boolean>(plan.autoRenew);
   const [savedNotice, setSavedNotice] = useState(false);
   const [validationError, setValidationError] = useState<string | null>(null);
   const action = useAdminAction();
@@ -59,10 +93,27 @@ const PlanCard: React.FC<{ plan: Plan; canEdit: boolean; onSaved: () => void }> 
   const serverSignature = JSON.stringify(plan);
   useEffect(() => {
     setDraft(planToDraft(plan));
+    setAutoRenew(plan.autoRenew);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [serverSignature]);
 
-  const { patch, error: diffError } = useMemo(() => diffPlanPatch(plan, draft), [plan, draft]);
+  const draftDays = useMemo(() => {
+    const trimmed = draft.durationDays.trim();
+    if (!trimmed) return null;
+    const n = Number(trimmed);
+    return Number.isInteger(n) ? n : null;
+  }, [draft.durationDays]);
+
+  const canOfferAutoRenew = plan.kind === 'paid' && isMonthlyDuration(draftDays);
+  const effectiveAutoRenew = canOfferAutoRenew ? autoRenew : false;
+
+  const { patch, error: diffError } = useMemo(() => {
+    const res = diffPlanPatch(plan, draft);
+    if (plan.kind === 'paid' && effectiveAutoRenew !== plan.autoRenew) {
+      return { patch: { ...res.patch, autoRenew: effectiveAutoRenew }, error: res.error };
+    }
+    return res;
+  }, [plan, draft, effectiveAutoRenew]);
   const dirty = Object.keys(patch).length > 0 || Boolean(diffError);
 
   const set =
@@ -78,8 +129,15 @@ const PlanCard: React.FC<{ plan: Plan; canEdit: boolean; onSaved: () => void }> 
     setDraft((d) => ({ ...d, [k]: e.target.checked }));
   };
 
+  const toggleAutoRenew = (e: React.ChangeEvent<HTMLInputElement>) => {
+    setSavedNotice(false);
+    setValidationError(null);
+    setAutoRenew(e.target.checked);
+  };
+
   const reset = () => {
     setDraft(planToDraft(plan));
+    setAutoRenew(plan.autoRenew);
     setValidationError(null);
     action.setError(null);
     setSavedNotice(false);
@@ -93,11 +151,15 @@ const PlanCard: React.FC<{ plan: Plan; canEdit: boolean; onSaved: () => void }> 
       setValidationError(result.error);
       return;
     }
-    if (Object.keys(result.patch).length === 0) return;
+    const nextPatch =
+      plan.kind === 'paid' && effectiveAutoRenew !== plan.autoRenew
+        ? { ...result.patch, autoRenew: effectiveAutoRenew }
+        : result.patch;
+    if (Object.keys(nextPatch).length === 0) return;
 
     setValidationError(null);
     const ok = await action.run(
-      () => api(`/api/admin/plans/${plan.id}`, { method: 'PATCH', body: result.patch }),
+      () => api(`/api/admin/plans/${plan.id}`, { method: 'PATCH', body: nextPatch }),
       () => {
         setSavedNotice(true);
         onSaved();
@@ -119,6 +181,7 @@ const PlanCard: React.FC<{ plan: Plan; canEdit: boolean; onSaved: () => void }> 
           <Badge tone={kindInfo.tone}>{kindInfo.label}</Badge>
           {!plan.active && <Badge>Inactive</Badge>}
           {plan.highlight && <Badge tone="orange">Highlighted</Badge>}
+          {plan.kind === 'paid' && plan.autoRenew && <Badge tone="green">Auto-renew</Badge>}
         </div>
         <span className="font-mono text-xs text-slate-400">{plan.id}</span>
       </div>
@@ -268,6 +331,30 @@ const PlanCard: React.FC<{ plan: Plan; canEdit: boolean; onSaved: () => void }> 
           />
           <span className="text-slate-700 dark:text-slate-200">Active (visible on /plans)</span>
         </label>
+        {plan.kind === 'paid' && (
+          <div className="w-full space-y-1">
+            <label
+              className={cn(
+                'inline-flex items-center gap-2',
+                canEdit && canOfferAutoRenew ? 'cursor-pointer' : 'cursor-not-allowed opacity-60',
+              )}
+            >
+              <input
+                type="checkbox"
+                checked={effectiveAutoRenew}
+                onChange={toggleAutoRenew}
+                disabled={!canEdit || !canOfferAutoRenew}
+                className="w-4 h-4 rounded accent-blue-500"
+              />
+              <span className="text-slate-700 dark:text-slate-200">Allow auto-renew</span>
+            </label>
+            {!canOfferAutoRenew && (
+              <p className="text-xs text-slate-500 dark:text-slate-400">
+                Only allowed for monthly plans with duration 28–31 days.
+              </p>
+            )}
+          </div>
+        )}
       </div>
 
       {(validationError || action.error) && <ErrorNote error={validationError || action.error!} />}
@@ -293,10 +380,395 @@ const PlanCard: React.FC<{ plan: Plan; canEdit: boolean; onSaved: () => void }> 
   );
 };
 
+const PaymentModePanel: React.FC<{
+  settings: BillingSettings;
+  hitpay: HitpayStatus;
+  canEdit: boolean;
+  onUpdated: (next: BillingSettings, msg: string) => void;
+}> = ({ settings, hitpay, canEdit, onUpdated }) => {
+  const [pendingMode, setPendingMode] = useState<PaymentMode | null>(null);
+  const [saving, setSaving] = useState(false);
+  const [settingsError, setSettingsError] = useState<string | null>(null);
+  const [dialogError, setDialogError] = useState<string | null>(null);
+  const [copiedUrl, setCopiedUrl] = useState(false);
+  const timerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (timerRef.current !== null) window.clearTimeout(timerRef.current);
+    };
+  }, []);
+
+  const copyWebhookUrl = async () => {
+    try {
+      await navigator.clipboard.writeText(hitpay.webhookUrl);
+      setCopiedUrl(true);
+      if (timerRef.current !== null) window.clearTimeout(timerRef.current);
+      timerRef.current = window.setTimeout(() => setCopiedUrl(false), 1600);
+    } catch {
+      /* clipboard may be blocked; text is select-all */
+    }
+  };
+
+  const saveSettings = async (body: BillingSettingsInput, msg: string): Promise<boolean> => {
+    setSaving(true);
+    setSettingsError(null);
+    setDialogError(null);
+    try {
+      const updated = await api<BillingSettings>('/api/admin/billing/settings', { method: 'PUT', body });
+      onUpdated(updated, msg);
+      return true;
+    } catch (err) {
+      const message = (err as Error).message;
+      if (pendingMode) setDialogError(message);
+      else setSettingsError(message);
+      return false;
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  const confirmModeSwitch = async () => {
+    if (!pendingMode) return;
+    const label = pendingMode === 'automated' ? 'Automated payments (HitPay)' : 'Manual payments';
+    const ok = await saveSettings({ paymentMode: pendingMode }, `Switched to ${label}.`);
+    if (ok) setPendingMode(null);
+  };
+
+  const toggleAutoRenewEnabled = () => {
+    if (!canEdit || saving || settings.paymentMode !== 'automated') return;
+    const next = !settings.autoRenewEnabled;
+    void saveSettings(
+      { autoRenewEnabled: next },
+      next ? 'Monthly auto-renew turned on.' : 'Monthly auto-renew turned off.',
+    );
+  };
+
+  const toggleAutoRenewMethod = (method: AutoRenewMethod) => {
+    if (!canEdit || saving || settings.paymentMode !== 'automated') return;
+    const has = settings.autoRenewMethods.includes(method);
+    const next = has
+      ? settings.autoRenewMethods.filter((m) => m !== method)
+      : [...settings.autoRenewMethods, method];
+    void saveSettings({ autoRenewMethods: next }, 'Updated auto-renew payment methods.');
+  };
+
+  const automated = settings.paymentMode === 'automated';
+  const canPickAutomated = canEdit && hitpay.configured && !saving;
+
+  return (
+    <>
+      <Panel
+        title="Payment mode"
+        right={
+          <div className="flex flex-wrap items-center gap-2">
+            <Badge tone={automated ? 'green' : 'default'}>
+              {automated ? 'Automated (HitPay)' : 'Manual'}
+            </Badge>
+            <Badge tone={hitpay.sandbox ? 'orange' : 'green'}>
+              {hitpay.sandbox ? 'Sandbox' : 'Live'}
+            </Badge>
+          </div>
+        }
+      >
+        <div className="space-y-5">
+          {settingsError && <ErrorNote error={settingsError} />}
+
+          {/* Mode segmented control */}
+          <div>
+            <div className="grid sm:grid-cols-2 gap-3" role="radiogroup" aria-label="Payment mode">
+              <button
+                type="button"
+                role="radio"
+                aria-checked={!automated}
+                disabled={!canEdit || saving}
+                onClick={() => {
+                  if (automated) {
+                    setDialogError(null);
+                    setPendingMode('manual');
+                  }
+                }}
+                className={cn(
+                  'text-left rounded-xl border p-4 transition-colors disabled:cursor-not-allowed',
+                  !automated
+                    ? 'border-blue-500 bg-blue-50/70 dark:bg-blue-950/30 ring-1 ring-blue-500/30'
+                    : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 hover:border-slate-300 dark:hover:border-slate-700',
+                  !canEdit && 'opacity-75',
+                )}
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span className="font-display font-semibold text-slate-900 dark:text-slate-50">
+                    Manual payments
+                  </span>
+                  {!automated && <Badge tone="orange">Active</Badge>}
+                </div>
+                <p className="text-xs text-slate-600 dark:text-slate-300 mt-1">
+                  GCash/bank transfer, you approve each reference number.
+                </p>
+              </button>
+
+              <button
+                type="button"
+                role="radio"
+                aria-checked={automated}
+                disabled={!canPickAutomated && !automated}
+                onClick={() => {
+                  if (!automated && hitpay.configured && canEdit) {
+                    setDialogError(null);
+                    setPendingMode('automated');
+                  }
+                }}
+                className={cn(
+                  'text-left rounded-xl border p-4 transition-colors disabled:cursor-not-allowed',
+                  automated
+                    ? 'border-blue-500 bg-blue-50/70 dark:bg-blue-950/30 ring-1 ring-blue-500/30'
+                    : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 hover:border-slate-300 dark:hover:border-slate-700',
+                  (!hitpay.configured || !canEdit) && !automated && 'opacity-60',
+                )}
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span className="font-display font-semibold text-slate-900 dark:text-slate-50">
+                    Automated payments (HitPay)
+                  </span>
+                  {automated && <Badge tone="green">Active</Badge>}
+                </div>
+                <p className="text-xs text-slate-600 dark:text-slate-300 mt-1">
+                  Pro starts automatically after payment.
+                </p>
+                {!hitpay.configured && (
+                  <p className="text-xs font-medium text-amber-700 dark:text-amber-400 mt-2">
+                    Set the HITPAY_API_KEY secret on the Worker first.
+                  </p>
+                )}
+              </button>
+            </div>
+            {settings.updatedAt && (
+              <p className="text-xs text-slate-400 mt-2">Last updated {dateTime(settings.updatedAt)}</p>
+            )}
+          </div>
+
+          {/* HitPay status */}
+          <div className="rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-4 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h3 className="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
+                HitPay setup
+              </h3>
+              <Badge tone={hitpay.sandbox ? 'orange' : 'green'}>
+                {hitpay.sandbox ? 'Sandbox environment' : 'Live environment'}
+              </Badge>
+            </div>
+
+            <ul className="space-y-2 text-sm">
+              <li className="flex items-center gap-2">
+                {hitpay.configured ? (
+                  <CheckCircle2 className="w-4 h-4 text-green-600 dark:text-green-400 shrink-0" aria-hidden />
+                ) : (
+                  <XCircle className="w-4 h-4 text-red-600 dark:text-red-400 shrink-0" aria-hidden />
+                )}
+                <span className="text-slate-700 dark:text-slate-200">
+                  API key (<span className="font-mono text-xs">HITPAY_API_KEY</span>):{' '}
+                  <strong className={hitpay.configured ? 'text-green-700 dark:text-green-400' : 'text-red-700 dark:text-red-400'}>
+                    {hitpay.configured ? 'Set' : 'Missing'}
+                  </strong>
+                </span>
+              </li>
+              <li className="flex flex-wrap items-center gap-2">
+                {hitpay.webhookSalt ? (
+                  <CheckCircle2 className="w-4 h-4 text-green-600 dark:text-green-400 shrink-0" aria-hidden />
+                ) : (
+                  <XCircle className="w-4 h-4 text-red-600 dark:text-red-400 shrink-0" aria-hidden />
+                )}
+                <span className="text-slate-700 dark:text-slate-200">
+                  Webhook salt (<span className="font-mono text-xs">HITPAY_WEBHOOK_SALT</span>):{' '}
+                  <strong className={hitpay.webhookSalt ? 'text-green-700 dark:text-green-400' : 'text-red-700 dark:text-red-400'}>
+                    {hitpay.webhookSalt ? 'Set' : 'Missing'}
+                  </strong>
+                </span>
+              </li>
+            </ul>
+
+            {!hitpay.webhookSalt && (
+              <div
+                role="alert"
+                className="flex items-start gap-2 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-900/50 px-3 py-2 text-xs text-amber-800 dark:text-amber-300"
+              >
+                <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" aria-hidden />
+                <span>Webhooks are not signature-checked until HITPAY_WEBHOOK_SALT is set.</span>
+              </div>
+            )}
+
+            <div className="pt-1 space-y-1.5">
+              <p className="text-xs font-medium text-slate-600 dark:text-slate-300">Webhook URL</p>
+              <div className="flex flex-wrap items-center gap-2">
+                <code className="flex-1 min-w-0 font-mono text-xs sm:text-sm bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-3 py-2 text-slate-900 dark:text-slate-100 select-all break-all">
+                  {hitpay.webhookUrl}
+                </code>
+                <Btn onClick={copyWebhookUrl} aria-label="Copy HitPay webhook URL" className="shrink-0">
+                  {copiedUrl ? <Check className="w-4 h-4 text-green-600 dark:text-green-400" /> : <Copy className="w-4 h-4" />}
+                  {copiedUrl ? 'Copied' : 'Copy'}
+                </Btn>
+              </div>
+              <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+                Add this in HitPay → Developers → Webhook endpoints, subscribe to{' '}
+                <span className="font-mono">payment_request.completed</span>,{' '}
+                <span className="font-mono">charge.created</span> and{' '}
+                <span className="font-mono">recurring_billing</span> events, then paste that endpoint&rsquo;s salt into{' '}
+                <span className="font-mono">HITPAY_WEBHOOK_SALT</span>.
+              </p>
+            </div>
+          </div>
+
+          {/* Auto-renew settings */}
+          <div
+            className={cn(
+              'pt-4 border-t border-slate-100 dark:border-slate-800 space-y-3',
+              !automated && 'opacity-70',
+            )}
+          >
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h3 className="font-display font-semibold text-sm text-slate-900 dark:text-slate-50">
+                  Monthly auto-renew
+                </h3>
+                <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+                  {automated
+                    ? 'Let reviewees opt into monthly recurring billing on plans with Allow auto-renew enabled.'
+                    : 'Only applies when Automated payments (HitPay) is on.'}
+                </p>
+              </div>
+              <label
+                className={cn(
+                  'inline-flex items-center gap-2.5 text-sm font-medium',
+                  canEdit && automated ? 'cursor-pointer' : 'cursor-not-allowed',
+                )}
+              >
+                <button
+                  type="button"
+                  role="switch"
+                  aria-checked={settings.autoRenewEnabled}
+                  aria-label="Offer monthly auto-renew"
+                  disabled={!canEdit || saving || !automated}
+                  onClick={toggleAutoRenewEnabled}
+                  className={cn(
+                    'relative inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors disabled:opacity-50',
+                    settings.autoRenewEnabled ? 'bg-blue-500' : 'bg-slate-300 dark:bg-slate-700',
+                  )}
+                >
+                  <span
+                    className={cn(
+                      'inline-block h-4 w-4 rounded-full bg-white shadow transition-transform',
+                      settings.autoRenewEnabled ? 'translate-x-6' : 'translate-x-1',
+                    )}
+                  />
+                </button>
+                <span className="text-slate-700 dark:text-slate-200">Offer monthly auto-renew</span>
+              </label>
+            </div>
+
+            {automated && (
+              <div className="rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-3.5 space-y-2.5">
+                <div>
+                  <p className="text-xs font-semibold text-slate-700 dark:text-slate-200">
+                    Recurring payment methods
+                  </p>
+                  <p className="text-xs text-slate-500 dark:text-slate-400">
+                    Leave all unchecked to let HitPay decide which methods to show.
+                  </p>
+                </div>
+                <div className="flex flex-wrap gap-4 text-sm">
+                  {AUTO_RENEW_METHODS.map((method) => {
+                    const checked = settings.autoRenewMethods.includes(method);
+                    return (
+                      <label
+                        key={method}
+                        className={cn(
+                          'inline-flex items-center gap-2',
+                          canEdit ? 'cursor-pointer' : 'cursor-not-allowed opacity-70',
+                        )}
+                      >
+                        <input
+                          type="checkbox"
+                          checked={checked}
+                          disabled={!canEdit || saving}
+                          onChange={() => toggleAutoRenewMethod(method)}
+                          className="w-4 h-4 rounded accent-blue-500"
+                        />
+                        <span className="text-slate-700 dark:text-slate-200">
+                          {AUTO_RENEW_METHOD_LABELS[method]}
+                        </span>
+                      </label>
+                    );
+                  })}
+                </div>
+                <p className="text-xs text-slate-500 dark:text-slate-400">
+                  GCash recurring must be enabled in your HitPay dashboard first.
+                </p>
+              </div>
+            )}
+          </div>
+        </div>
+      </Panel>
+
+      {/* Confirm payment mode switch */}
+      <Dialog
+        open={Boolean(pendingMode)}
+        title={
+          pendingMode === 'automated'
+            ? 'Switch to automated payments (HitPay)?'
+            : 'Switch to manual payments?'
+        }
+        onClose={() => setPendingMode(null)}
+        busy={saving}
+      >
+        {pendingMode && (
+          <div className="space-y-4">
+            {pendingMode === 'automated' ? (
+              <p className="text-sm text-slate-700 dark:text-slate-200">
+                Reviewees on <span className="font-mono text-xs">/plans</span> will check out online through HitPay, and
+                Pro will activate automatically as soon as HitPay confirms payment. Any manual payments already waiting
+                stay reviewable in Payments.
+              </p>
+            ) : (
+              <p className="text-sm text-slate-700 dark:text-slate-200">
+                Reviewees on <span className="font-mono text-xs">/plans</span> will see your manual GCash/bank transfer
+                accounts and submit reference numbers for admin approval. New online checkouts and auto-renew sign-ups
+                will pause while manual mode is active.
+              </p>
+            )}
+            {dialogError && <ErrorNote error={dialogError} />}
+            <div className="flex flex-wrap justify-end gap-2 pt-1">
+              <Btn disabled={saving} onClick={() => setPendingMode(null)}>
+                Cancel
+              </Btn>
+              <Btn tone="primary" disabled={saving} onClick={confirmModeSwitch}>
+                <Check className="w-4 h-4" />{' '}
+                {saving
+                  ? 'Switching…'
+                  : pendingMode === 'automated'
+                    ? 'Turn on automated payments'
+                    : 'Switch to manual payments'}
+              </Btn>
+            </div>
+          </div>
+        )}
+      </Dialog>
+    </>
+  );
+};
+
 const Billing: React.FC = () => {
   const canEdit = useCanEdit();
   const { data, error, loading, reload } = useAdminData<AdminBillingResponse>('/api/admin/billing');
+  const [settingsOverride, setSettingsOverride] = useState<BillingSettings | null>(null);
   const methodAction = useAdminAction();
+
+  // Clear optimistic settings override once fresh billing data arrives.
+  const serverSettingsSig = data?.settings ? JSON.stringify(data.settings) : '';
+  useEffect(() => {
+    setSettingsOverride(null);
+  }, [serverSettingsSig]);
+
+  const effectiveSettings = settingsOverride ?? data?.settings ?? null;
 
   const [notice, setNotice] = useState<string | null>(null);
   const [modalOpen, setModalOpen] = useState(false);
@@ -446,7 +918,7 @@ const Billing: React.FC = () => {
     <>
       <PageTitle
         title="Plans & payment setup"
-        sub="Set the accounts reviewees send manual payments to, and manage the plans shown on /plans."
+        sub="Choose manual or HitPay checkout, set manual transfer accounts, and manage the plans shown on /plans."
       />
 
       {notice && (
@@ -464,7 +936,21 @@ const Billing: React.FC = () => {
         <Loading />
       ) : data ? (
         <div className="space-y-8">
-          {/* 1. Payment methods */}
+          {/* 1. Payment mode & HitPay setup */}
+          {effectiveSettings && (
+            <PaymentModePanel
+              settings={effectiveSettings}
+              hitpay={data.hitpay}
+              canEdit={canEdit}
+              onUpdated={(next, msg) => {
+                setSettingsOverride(next);
+                setNotice(msg);
+                reload();
+              }}
+            />
+          )}
+
+          {/* 2. Manual payment methods */}
           <Panel
             title="Payment methods"
             right={
@@ -475,6 +961,12 @@ const Billing: React.FC = () => {
               )
             }
           >
+            {effectiveSettings?.paymentMode === 'automated' && (
+              <p className="mb-4 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 px-3.5 py-2.5 text-xs text-slate-600 dark:text-slate-300">
+                Only used when manual payments are on.
+              </p>
+            )}
+
             {methodAction.error && (
               <div className="mb-4">
                 <ErrorNote error={methodAction.error} />
