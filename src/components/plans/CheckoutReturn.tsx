@@ -367,7 +367,7 @@ export const CheckoutReturn: React.FC<CheckoutReturnProps> = ({
         <div className="flex items-start gap-3 min-w-0">
           <AlertCircle className="w-5 h-5 text-red-600 dark:text-red-400 shrink-0 mt-0.5" />
           <p className="text-sm text-slate-800 dark:text-slate-100 leading-relaxed">
-            Your last renewal didn&rsquo;t go through. Update your payment in HitPay or pay once to keep Pro.
+            Your last renewal didn&rsquo;t go through. Update your payment in HitPay to keep Pro.
           </p>
         </div>
         <button

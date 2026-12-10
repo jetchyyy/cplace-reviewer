@@ -153,7 +153,6 @@ export function createRecurringBilling(
 ): Promise<HitpayRecurring> {
   return call(env, 'POST', '/recurring-billing', {
     name: `CEEPA ${p.planName}`.slice(0, 255),
-    description: 'CEEPA Pro, renews every month until you cancel.',
     customer_email: p.email,
     customer_name: p.name ?? undefined,
     amount: p.amountPhp.toFixed(2),
@@ -165,7 +164,6 @@ export function createRecurringBilling(
     reference: p.reference,
     redirect_url: p.redirectUrl,
     payment_methods: p.methods.length ? p.methods : undefined,
-    generate_direct_link: p.methods.length === 1 ? 'true' : undefined,
     send_email: 'true',
   });
 }

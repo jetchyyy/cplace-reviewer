@@ -547,7 +547,8 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
       } catch (e) {
         await svc.from('subscriptions').update({ status: 'expired', next_check_at: null }).eq('id', c.id);
         console.error('start subscription', user.id, e);
-        throw e instanceof HitpayError ? new HttpError(502, 'We couldn’t start auto-renew. Try again in a minute.') : e;
+        // Show HitPay's reason (e.g. a payment method not enabled for recurring) so it can be fixed in HitPay.
+        throw e instanceof HitpayError ? new HttpError(502, `HitPay couldn’t start auto-renew: ${e.message}`) : e;
       }
     }
 

@@ -148,7 +148,7 @@ export const AutoRenewCard: React.FC<AutoRenewCardProps> = ({ subscription, proU
             role="alert"
             className="text-xs text-red-700 dark:text-red-300 bg-red-50/80 dark:bg-red-950/30 border border-red-200/70 dark:border-red-900/60 rounded-xl px-3.5 py-2.5 leading-relaxed"
           >
-            Your last renewal didn&rsquo;t go through. Update your payment in HitPay or pay once to keep Pro.
+            Your last renewal didn&rsquo;t go through. Update your payment in HitPay to keep Pro.
           </p>
         )}
       </section>

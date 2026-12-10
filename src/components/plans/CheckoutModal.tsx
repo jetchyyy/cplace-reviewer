@@ -37,7 +37,6 @@ interface CheckoutModalProps {
   onSubmitted: () => void;
 }
 
-type BillingChoice = 'one-time' | 'auto-renew';
 
 /** Plan checkout dialog: HitPay online checkout (with optional auto-renew) or manual transfer. */
 export const CheckoutModal: React.FC<CheckoutModalProps> = ({
@@ -62,7 +61,6 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
   const [doneDays, setDoneDays] = useState<number | null>(null);
   const [doneProUntil, setDoneProUntil] = useState<string | null>(null);
   // Online auto-renew opt-in state.
-  const [billingChoice, setBillingChoice] = useState<BillingChoice>('one-time');
   const [agreeAutoRenew, setAgreeAutoRenew] = useState(false);
   // Promo code: typed text, and the server's price once applied.
   const [promoOpen, setPromoOpen] = useState(false);
@@ -89,7 +87,8 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
 
   const online = checkout.online;
   const offersAutoRenew = canOfferAutoRenew(checkout, plan);
-  const renewing = offersAutoRenew && billingChoice === 'auto-renew';
+  // Monthly plans are auto-renew only while auto-renew is on; one-time plans never renew.
+  const renewing = offersAutoRenew;
 
   const applyPromoForPlan = async (targetPlanId: string, input: string) => {
     const code = input.trim().toUpperCase();
@@ -124,7 +123,6 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
     setError(null);
     setDoneDays(null);
     setDoneProUntil(null);
-    setBillingChoice('one-time');
     setAgreeAutoRenew(false);
     setPromoOpen(Boolean(initialPromo));
     setPromoInput(initialPromo ?? '');
@@ -413,84 +411,16 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
                         )
                       )}
 
-                      {/* Online mode: Pay once vs Renew every month */}
-                      {offersAutoRenew && (
-                        <div className="space-y-2.5">
-                          <p className="text-sm font-semibold text-slate-800 dark:text-slate-100">
-                            How would you like to pay?
+                      {/* Monthly plans renew automatically when auto-renew is on */}
+                      {renewing && (
+                        <div className="rounded-2xl border border-blue-200 dark:border-blue-900/60 bg-blue-50/70 dark:bg-blue-950/30 p-3.5">
+                          <p className="font-semibold text-sm text-slate-900 dark:text-slate-50 flex items-center gap-1.5">
+                            <RefreshCw className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400 shrink-0" />
+                            Renews every month
                           </p>
-                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5" role="radiogroup" aria-label="Billing frequency">
-                            <button
-                              type="button"
-                              role="radio"
-                              aria-checked={!renewing}
-                              onClick={() => {
-                                setBillingChoice('one-time');
-                                setError(null);
-                              }}
-                              className={cn(
-                                'text-left rounded-2xl border p-3.5 transition-colors',
-                                !renewing
-                                  ? 'border-blue-500 bg-blue-50/70 dark:bg-blue-950/30'
-                                  : 'border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800/60',
-                              )}
-                            >
-                              <div className="flex items-center justify-between gap-2">
-                                <span className="font-semibold text-sm text-slate-900 dark:text-slate-50">
-                                  Pay once
-                                </span>
-                                <span
-                                  className={cn(
-                                    'w-4 h-4 rounded-full border-2 flex items-center justify-center shrink-0',
-                                    !renewing
-                                      ? 'border-blue-600 dark:border-blue-400'
-                                      : 'border-slate-300 dark:border-slate-600',
-                                  )}
-                                >
-                                  {!renewing && <span className="w-2 h-2 rounded-full bg-blue-600 dark:bg-blue-400" />}
-                                </span>
-                              </div>
-                              <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
-                                One-time payment, doesn&rsquo;t renew
-                              </p>
-                            </button>
-
-                            <button
-                              type="button"
-                              role="radio"
-                              aria-checked={renewing}
-                              onClick={() => {
-                                setBillingChoice('auto-renew');
-                                setError(null);
-                              }}
-                              className={cn(
-                                'text-left rounded-2xl border p-3.5 transition-colors',
-                                renewing
-                                  ? 'border-blue-500 bg-blue-50/70 dark:bg-blue-950/30'
-                                  : 'border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800/60',
-                              )}
-                            >
-                              <div className="flex items-center justify-between gap-2">
-                                <span className="font-semibold text-sm text-slate-900 dark:text-slate-50 flex items-center gap-1.5">
-                                  <RefreshCw className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400 shrink-0" />
-                                  Renew every month
-                                </span>
-                                <span
-                                  className={cn(
-                                    'w-4 h-4 rounded-full border-2 flex items-center justify-center shrink-0',
-                                    renewing
-                                      ? 'border-blue-600 dark:border-blue-400'
-                                      : 'border-slate-300 dark:border-slate-600',
-                                  )}
-                                >
-                                  {renewing && <span className="w-2 h-2 rounded-full bg-blue-600 dark:bg-blue-400" />}
-                                </span>
-                              </div>
-                              <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 tabular-nums">
-                                {plan.pricePhp !== null ? `${formatPhp(plan.pricePhp)}/month · ` : ''}Cancel any time
-                              </p>
-                            </button>
-                          </div>
+                          <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 tabular-nums">
+                            {plan.pricePhp !== null ? `${formatPhp(plan.pricePhp)}/month · ` : ''}Cancel any time from this page
+                          </p>
                         </div>
                       )}
 
