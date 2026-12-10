@@ -15,6 +15,7 @@ const PAID_PLAN: Plan = {
   highlight: true,
   active: true,
   sort: 30,
+  autoRenew: false,
 };
 
 const CUSTOM_PLAN: Plan = {
@@ -30,6 +31,7 @@ const CUSTOM_PLAN: Plan = {
   highlight: false,
   active: true,
   sort: 40,
+  autoRenew: false,
 };
 
 describe('fitDimensions', () => {

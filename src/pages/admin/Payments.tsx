@@ -205,7 +205,7 @@ const PaymentCard: React.FC<{
   );
 };
 
-const PaymentHistoryList: React.FC<{ status: 'approved' | 'rejected' }> = ({ status }) => {
+const PaymentHistoryList: React.FC<{ status: Exclude<PaymentStatus, 'pending'> }> = ({ status }) => {
   const { data, error, loading } = useAdminData<{ items: AdminPayment[] }>(`/api/admin/payments?status=${status}`);
 
   if (error) return <ErrorNote error={error} />;

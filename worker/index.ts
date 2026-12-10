@@ -18,8 +18,16 @@ import {
   PROMO_CODE_RE,
   QR_MAX_CHARS,
   STUDENT_PROOF_MAX_CHARS,
+  AUTO_RENEW_METHODS,
   type AdminPayment,
   type AdminProBody,
+  type AdminRefundBody,
+  type AdminSubscription,
+  type BillingSettings,
+  type CheckoutBody,
+  type CheckoutInfo,
+  type CheckoutResponse,
+  type Subscription,
   type Payment,
   type PaymentMethod,
   type PartnerInquiry,
@@ -33,12 +41,27 @@ import { confirmEmail, loginEmail, resetPasswordEmail, studentCodeEmail, type Em
 import { DEFAULT_PUSH_PREFS, PUSH_BODY_MAX, PUSH_TITLE_MAX, isAppPath, isPushEndpoint, type AdminPushInfo, type PushInfo, type PushPayload, type PushPrefs, type PushSubscribeBody } from '../src/shared/push';
 import { encryptPush, vapidPublicKey, vapidSigner, type PushTarget } from './webPush';
 import { GameRoom, RoomDirectory, type RoomsEnv } from './rooms';
+import {
+  cancelRecurringBilling,
+  createPaymentRequest,
+  createRecurringBilling,
+  getPaymentRequest,
+  getRecurringBilling,
+  HitpayError,
+  hitpayConfigured,
+  hitpaySandbox,
+  paidPayment,
+  refund as hitpayRefund,
+  verifySignature,
+  webhookHints,
+  type HitpayEnv,
+} from './hitpay';
 import { cleanSettings } from '../src/shared/mpRoom';
 import { ROOM_CODE_ALPHABET, ROOM_CODE_RE, type CreateRoomBody, type RoomKind } from '../src/shared/multiplayer';
 
 export { GameRoom, RoomDirectory };
 
-interface Env extends RoomsEnv {
+interface Env extends RoomsEnv, HitpayEnv {
   ASSETS: Fetcher;
   SUPABASE_URL: string;
   /** Publishable (or legacy anon) key: user requests, row-level security applies. */
@@ -79,6 +102,8 @@ export default {
     try {
       const ws = url.pathname.match(/^\/api\/mp\/rooms\/([^/]+)\/ws$/);
       if (ws) return await roomSocket(request, url, env, ws[1], cookies);
+      // HitPay calls this from its servers, so it skips the same-origin guard (it checks a signature instead).
+      if (url.pathname === '/api/hitpay/webhook' && request.method === 'POST') return await hitpayWebhook(request, env);
       guard(request, url);
       const sb = supabaseFor(request, env, url, cookies);
       const res = url.pathname.startsWith('/api/admin/') ? await adminRoute(request, url, env, sb) : await route(request, url, env, sb);
@@ -95,6 +120,8 @@ export default {
 
   /** Every minute (see wrangler.jsonc): send waiting push notifications. */
   async scheduled(_event: ScheduledController, env: Env): Promise<void> {
+    // Billing first: it may queue renewal reminders for the push run to send.
+    await billingTick(env).catch((e) => console.error('billing tick', e));
     await sendDuePushes(env);
   },
 } satisfies ExportedHandler<Env>;
@@ -142,7 +169,7 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
   const method = request.method;
 
   if (
-    (method === 'POST' && (path.startsWith('/api/auth/') || path.startsWith('/api/student/') || path.startsWith('/api/push/') || path === '/api/reports' || path === '/api/feedback' || path === '/api/referrals/claim' || path === '/api/payments' || path === '/api/partners' || path === '/api/promo/quote' || path === '/api/mp/rooms')) ||
+    (method === 'POST' && (path.startsWith('/api/auth/') || path.startsWith('/api/student/') || path.startsWith('/api/push/') || path === '/api/reports' || path === '/api/feedback' || path === '/api/referrals/claim' || path === '/api/payments' || path.startsWith('/api/checkout') || path.startsWith('/api/subscription') || path === '/api/partners' || path === '/api/promo/quote' || path === '/api/mp/rooms')) ||
     path === '/api/referrals/inviter'
   ) {
     await rateLimit(request, env, path);
@@ -324,12 +351,14 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
 
     case 'GET /api/plans': {
       const user = await requireUser(sb);
-      const [plans, methods, payments, profile, studentEmail] = await Promise.all([
+      const [plans, methods, payments, profile, studentEmail, settings, subscription] = await Promise.all([
         sb.from('plans').select('*').order('sort'),
         sb.from('payment_methods').select('*').order('sort'),
         sb.from('payments').select('*, plans(name), payment_methods(label), promo_codes(code)').eq('user_id', user.id).order('created_at', { ascending: false }).limit(10),
         sb.from('profiles').select('pro_until').eq('id', user.id).maybeSingle(),
         confirmedSchoolEmail(env, user.id),
+        loadSettings(sb),
+        latestSubscription(sb, user.id),
       ]);
       if (plans.error) throw new HttpError(503, 'Plans are not set up yet.');
       return json({
@@ -338,6 +367,8 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
         payments: (payments.data ?? []).map(toPayment),
         proUntil: profile.data?.pro_until ?? null,
         studentEmail,
+        checkout: checkoutInfo(env, settings),
+        subscription,
       });
     }
 
@@ -419,6 +450,7 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
 
     case 'POST /api/payments': {
       await requireUser(sb);
+      if (checkoutInfo(env, await loadSettings(sb)).online) throw new HttpError(400, 'Pay online with the Pay button instead.');
       const b = await body<SubmitPaymentBody>(request);
       const code = typeof b.promoCode === 'string' ? b.promoCode.trim().toUpperCase() : '';
       if (code && !PROMO_CODE_RE.test(code)) throw new HttpError(400, 'That promo code isn’t valid.');
@@ -445,6 +477,101 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
       });
       if (error) throw new HttpError(400, error.code === 'P0001' ? error.message : 'Could not submit your payment.');
       return json({ ok: true, ...(data as object) });
+    }
+
+    case 'POST /api/checkout': {
+      await requireUser(sb);
+      if (!checkoutInfo(env, await loadSettings(sb)).online) throw new HttpError(400, 'Online checkout is turned off right now. Pay by transfer instead.');
+      const b = await body<CheckoutBody>(request);
+      const code = typeof b.promoCode === 'string' ? b.promoCode.trim().toUpperCase() : '';
+      if (code && !PROMO_CODE_RE.test(code)) throw new HttpError(400, 'That promo code isn’t valid.');
+      const proof = cleanStudentProof(b.studentProof);
+      const { data, error } = await sb.rpc('start_checkout', { p_plan: String(b.planId ?? ''), p_code: code || null, p_student_proof: proof });
+      if (error) throw new HttpError(400, error.code === 'P0001' ? error.message : 'Could not start checkout.');
+      const c = data as { id: number; free: boolean; amountPhp: number; planName: string; reference?: string; email?: string; name?: string; proUntil?: string };
+      if (c.free) return json({ free: true, paymentId: c.id, proUntil: c.proUntil ?? '' } satisfies CheckoutResponse);
+      const svc = serviceClient(env);
+      try {
+        const pr = await createPaymentRequest(env, {
+          amountPhp: c.amountPhp,
+          email: c.email,
+          name: c.name,
+          purpose: `CEEPA ${c.planName}`,
+          reference: c.reference ?? `CEEPA-P${c.id}`,
+          redirectUrl: `${url.origin}/plans?checkout=${c.id}`,
+        });
+        await svc.rpc('attach_checkout', { p_id: c.id, p_ref: pr.id, p_url: pr.url });
+        return json({ free: false, paymentId: c.id, url: pr.url } satisfies CheckoutResponse);
+      } catch (e) {
+        await svc.from('payments').update({ status: 'expired', admin_note: 'HitPay checkout could not be opened.' }).eq('id', c.id);
+        throw e instanceof HitpayError ? new HttpError(502, 'We couldn’t open the checkout. Try again in a minute.') : e;
+      }
+    }
+
+    case 'POST /api/checkout/verify': {
+      const user = await requireUser(sb);
+      const { paymentId } = await body<{ paymentId: number }>(request);
+      const { data: pay } = await sb.from('payments').select('id, status, provider, provider_ref').eq('id', Number(paymentId)).eq('user_id', user.id).maybeSingle();
+      if (!pay) throw new HttpError(404, 'Payment not found.');
+      let status = pay.status as string;
+      if (pay.provider === 'hitpay' && pay.provider_ref && (status === 'pending' || status === 'expired') && hitpayConfigured(env)) {
+        const r = await confirmCheckout(env, pay.provider_ref);
+        if (r === 'approved') status = 'approved';
+      }
+      const { data: prof } = await sb.from('profiles').select('pro_until').eq('id', user.id).maybeSingle();
+      return json({ status, proUntil: prof?.pro_until ?? null });
+    }
+
+    case 'POST /api/subscription': {
+      const user = await requireUser(sb);
+      const settings = await loadSettings(sb);
+      if (!checkoutInfo(env, settings).autoRenew) throw new HttpError(400, 'Auto-renew isn’t available right now.');
+      const { planId } = await body<{ planId: string }>(request);
+      const { data, error } = await sb.rpc('start_subscription', { p_plan: String(planId ?? '') });
+      if (error) throw new HttpError(400, error.code === 'P0001' ? error.message : 'Could not start auto-renew.');
+      const c = data as { id: number; amountPhp: number; planName: string; reference: string; email: string; name: string };
+      const svc = serviceClient(env);
+      try {
+        const rb = await createRecurringBilling(env, {
+          amountPhp: c.amountPhp,
+          email: c.email,
+          name: c.name,
+          planName: c.planName,
+          reference: c.reference,
+          redirectUrl: `${url.origin}/plans?subscription=${c.id}`,
+          methods: settings.autoRenewMethods,
+        });
+        if (!rb?.id || !rb.url) throw new HitpayError(502, 'HitPay returned no sign-up page.');
+        await svc.rpc('attach_subscription', { p_id: c.id, p_ref: rb.id, p_url: rb.url });
+        return json({ subscriptionId: c.id, url: rb.url });
+      } catch (e) {
+        await svc.from('subscriptions').update({ status: 'expired', next_check_at: null }).eq('id', c.id);
+        console.error('start subscription', user.id, e);
+        throw e instanceof HitpayError ? new HttpError(502, 'We couldn’t start auto-renew. Try again in a minute.') : e;
+      }
+    }
+
+    case 'POST /api/subscription/sync': {
+      const user = await requireUser(sb);
+      const { data: sub } = await sb.from('subscriptions').select('provider_ref, status').eq('user_id', user.id).in('status', ['pending', 'active', 'past_due']).maybeSingle();
+      if (sub?.provider_ref && hitpayConfigured(env)) await reconcileSubscription(env, sub.provider_ref);
+      return subscriptionState(sb, user.id);
+    }
+
+    case 'POST /api/subscription/cancel': {
+      const user = await requireUser(sb);
+      const { data: sub } = await sb.from('subscriptions').select('id, provider_ref').eq('user_id', user.id).in('status', ['pending', 'active', 'past_due']).maybeSingle();
+      if (!sub) throw new HttpError(400, 'You don’t have auto-renew on.');
+      if (sub.provider_ref) {
+        try {
+          await cancelRecurringBilling(env, sub.provider_ref);
+        } catch (e) {
+          // Already gone on HitPay's side is fine; anything else must not look cancelled when it isn't.
+          if (!(e instanceof HitpayError && e.status === 404)) throw new HttpError(502, 'We couldn’t reach HitPay to cancel. Try again in a minute.');
+        }
+      }
+      await serviceClient(env).from('subscriptions').update({ status: 'cancelled', cancelled_at: new Date().toISOString(), next_check_at: null }).eq('id', sub.id);
+      return subscriptionState(sb, user.id);
     }
 
     case 'POST /api/partners': {
@@ -860,15 +987,17 @@ async function adminRoute(request: Request, url: URL, env: Env, sb: SupabaseClie
 
   if (section === 'payments') {
     if (!id && method === 'GET') {
-      const status = ['pending', 'approved', 'rejected'].includes(q.get('status') ?? '') ? q.get('status')! : 'pending';
-      const { data, error } = await s.svc
+      const status = ['pending', 'approved', 'rejected', 'expired', 'refunded'].includes(q.get('status') ?? '') ? q.get('status')! : 'pending';
+      let query = s.svc
         .from('payments')
         .select('*, plans(name), payment_methods(label), promo_codes(code)')
-        .eq('status', status)
-        .order('created_at', { ascending: status === 'pending' })
-        .limit(200);
+        .eq('status', status);
+      // ?provider=manual|hitpay narrows the list (pending defaults to manual: those are the ones to review).
+      const provider = q.get('provider') ?? (status === 'pending' ? 'manual' : null);
+      if (provider === 'manual' || provider === 'hitpay') query = query.eq('provider', provider);
+      const { data, error } = await query.order('created_at', { ascending: status === 'pending' }).limit(200);
       if (error) throw new Error(error.message);
-      const ids = [...new Set((data ?? []).map((r) => r.user_id as string))];
+      const ids = [...new Set((data ?? []).map((r) => r.user_id as string).filter(Boolean))];
       const { data: profiles } = ids.length
         ? await s.svc.from('profiles').select('id, first_name, pro_until').in('id', ids)
         : { data: [] as { id: string; first_name: string; pro_until: string | null }[] };
@@ -882,8 +1011,40 @@ async function adminRoute(request: Request, url: URL, env: Env, sb: SupabaseClie
         userName: byId.get(r.user_id)?.first_name || null,
         proUntil: byId.get(r.user_id)?.pro_until ?? null,
         studentProof: r.student_proof ?? null,
+        feePhp: r.fee_php === null || r.fee_php === undefined ? null : Number(r.fee_php),
+        providerPaymentId: r.provider_payment_id ?? null,
       }));
       return json({ items });
+    }
+    if (id && action === 'refund' && method === 'POST') {
+      const b = await body<AdminRefundBody>(request);
+      const { data: pay } = await s.svc.from('payments').select('id, status, provider, provider_payment_id, amount_php, refunded_php, user_id').eq('id', Number(id)).maybeSingle();
+      if (!pay) throw new HttpError(404, 'Payment not found.');
+      if (pay.status !== 'approved') throw new HttpError(400, 'Only approved payments can be refunded.');
+      const left = pay.amount_php - (pay.refunded_php ?? 0);
+      const amount = b.amountPhp === undefined || b.amountPhp === null ? left : Number(b.amountPhp);
+      if (!Number.isInteger(amount) || amount < 1 || amount > left) throw new HttpError(400, `Refund between ₱1 and ₱${left}.`);
+      // HitPay payments are refunded through HitPay first; manual ones are sent back by hand, then recorded here.
+      if (pay.provider === 'hitpay' && pay.provider_payment_id) {
+        try {
+          await hitpayRefund(env, pay.provider_payment_id, amount, `ceepa-refund-${pay.id}-${pay.refunded_php ?? 0}-${amount}`);
+        } catch (e) {
+          throw new HttpError(502, e instanceof HitpayError ? `HitPay refused the refund: ${e.message}` : 'Could not reach HitPay.');
+        }
+      }
+      const { data, error } = await s.svc.rpc('admin_refund_payment', {
+        p_id: pay.id,
+        p_amount: amount,
+        p_revoke: b.revokePro === true,
+        p_admin: s.user.id,
+        p_note: typeof b.note === 'string' ? b.note.trim().slice(0, 300) || null : null,
+      });
+      if (error) throw new HttpError(400, error.message);
+      await audit(s, 'payment.refund', id, { amount, revokePro: b.revokePro === true, provider: pay.provider });
+      if (pay.user_id) {
+        await s.svc.rpc('queue_account_push', { p_user: pay.user_id, p_title: 'Refund sent', p_body: `We refunded ₱${amount} to your original payment method.`, p_url: '/plans' });
+      }
+      return json(data);
     }
     if (id && method === 'POST') {
       const b = await body<{ approve: boolean; note?: string }>(request);
@@ -908,13 +1069,71 @@ async function adminRoute(request: Request, url: URL, env: Env, sb: SupabaseClie
     }
   }
 
-  if (section === 'billing' && method === 'GET') {
-    const [plans, methods] = await Promise.all([
+  if (section === 'billing' && !id && method === 'GET') {
+    const [plans, methods, settings] = await Promise.all([
       s.svc.from('plans').select('*').order('sort'),
       s.svc.from('payment_methods').select('*').order('sort'),
+      loadSettings(s.svc),
     ]);
     if (plans.error) throw new Error(plans.error.message);
-    return json({ plans: (plans.data ?? []).map(toPlan), methods: (methods.data ?? []).map(toMethod) });
+    return json({
+      plans: (plans.data ?? []).map(toPlan),
+      methods: (methods.data ?? []).map(toMethod),
+      settings,
+      hitpay: { configured: hitpayConfigured(env), webhookSalt: Boolean(env.HITPAY_WEBHOOK_SALT), sandbox: hitpaySandbox(env), webhookUrl: `${url.origin}/api/hitpay/webhook` },
+    });
+  }
+
+  if (section === 'billing' && id === 'settings' && method === 'PUT') {
+    const b = await body<Record<string, unknown>>(request);
+    const row: Row = { updated_by: s.user.id };
+    if ('paymentMode' in b) {
+      if (b.paymentMode !== 'manual' && b.paymentMode !== 'automated') throw new HttpError(400, 'Pick manual or automated.');
+      if (b.paymentMode === 'automated' && !hitpayConfigured(env)) throw new HttpError(400, 'Set HITPAY_API_KEY on the Worker before turning on automated payments.');
+      row.payment_mode = b.paymentMode;
+    }
+    if ('autoRenewEnabled' in b) row.auto_renew_enabled = b.autoRenewEnabled === true;
+    if ('autoRenewMethods' in b) {
+      if (!Array.isArray(b.autoRenewMethods)) throw new HttpError(400, 'Methods must be a list.');
+      row.auto_renew_methods = [...new Set(b.autoRenewMethods.filter((m) => (AUTO_RENEW_METHODS as readonly unknown[]).includes(m)))];
+    }
+    const { error } = await s.svc.from('billing_settings').update(row).eq('id', true);
+    if (error) throw new HttpError(400, error.message);
+    await audit(s, 'billing.settings', null, row);
+    return json(await loadSettings(s.svc));
+  }
+
+  if (section === 'revenue' && method === 'GET') {
+    const day = /^\d{4}-\d{2}-\d{2}$/;
+    const today = new Date(Date.now() + 8 * 3_600_000).toISOString().slice(0, 10); // Manila
+    const to = day.test(q.get('to') ?? '') ? q.get('to')! : today;
+    const fromDefault = new Date(Date.parse(`${to}T00:00:00Z`) - 29 * 86_400_000).toISOString().slice(0, 10);
+    const from = day.test(q.get('from') ?? '') ? q.get('from')! : fromDefault;
+    if (from > to) throw new HttpError(400, 'The start date is after the end date.');
+    if (Date.parse(to) - Date.parse(from) > 3 * 366 * 86_400_000) throw new HttpError(400, 'Pick at most 3 years.');
+    const bucket = ['day', 'week', 'month'].includes(q.get('bucket') ?? '') ? q.get('bucket')! : 'day';
+    const toExclusive = new Date(Date.parse(`${to}T00:00:00+08:00`) + 86_400_000).toISOString();
+    const { data, error } = await s.svc.rpc('admin_revenue', { p_from: `${from}T00:00:00+08:00`, p_to: toExclusive, p_bucket: bucket });
+    if (error) throw new HttpError(503, 'Run the HitPay migration (20261210000000_hitpay.sql) first.');
+    return json({ ...(data as object), from, to, bucket });
+  }
+
+  if (section === 'subscriptions' && method === 'GET') {
+    const status = q.get('status') ?? 'active';
+    let query = s.svc.from('subscriptions').select('*, plans(name)').order('created_at', { ascending: false }).limit(200);
+    if (status !== 'all') query = query.eq('status', status);
+    const { data, error } = await query;
+    if (error) throw new HttpError(503, 'Run the HitPay migration (20261210000000_hitpay.sql) first.');
+    const ids = [...new Set((data ?? []).map((r) => r.user_id as string).filter(Boolean))];
+    const { data: profiles } = ids.length ? await s.svc.from('profiles').select('id, first_name').in('id', ids) : { data: [] as Row[] };
+    const names = new Map((profiles ?? []).map((p) => [p.id, p.first_name || null]));
+    const items: AdminSubscription[] = (data ?? []).map((r) => ({
+      ...toSubscription(r),
+      userId: r.user_id ?? null,
+      userEmail: r.customer_email ?? null,
+      userName: names.get(r.user_id) ?? null,
+    }));
+    return json({ items });
   }
 
   if (section === 'plans' && id && method === 'PATCH') {
@@ -1071,6 +1290,7 @@ function toPlan(r: Row): Plan {
     highlight: r.highlight,
     active: r.active,
     sort: r.sort,
+    autoRenew: r.auto_renew === true,
   };
 }
 
@@ -1105,7 +1325,187 @@ function toPayment(r: Row): Payment {
     adminNote: r.admin_note,
     createdAt: r.created_at,
     reviewedAt: r.reviewed_at,
+    provider: r.provider === 'hitpay' ? 'hitpay' : 'manual',
+    paymentType: r.payment_type ?? null,
+    checkoutUrl: r.status === 'pending' ? (r.checkout_url ?? null) : null,
+    subscriptionId: r.subscription_id ?? null,
+    refundedPhp: r.refunded_php ?? 0,
+    refundedAt: r.refunded_at ?? null,
+    paidAt: r.paid_at ?? null,
   };
+}
+
+function cleanStudentProof(v: unknown): string | null {
+  if (v === undefined || v === null || v === '') return null;
+  if (typeof v !== 'string' || !/^data:image\/(png|jpeg|webp);base64,/.test(v) || v.length > STUDENT_PROOF_MAX_CHARS) {
+    throw new HttpError(400, 'Upload your school ID as a PNG, JPG, or WebP image under 500 KB.');
+  }
+  return v;
+}
+
+function toSettings(r: Row | null | undefined): BillingSettings {
+  return {
+    paymentMode: r?.payment_mode === 'automated' ? 'automated' : 'manual',
+    autoRenewEnabled: r?.auto_renew_enabled === true,
+    autoRenewMethods: ((r?.auto_renew_methods ?? []) as string[]).filter((m): m is BillingSettings['autoRenewMethods'][number] =>
+      (AUTO_RENEW_METHODS as readonly string[]).includes(m),
+    ),
+    updatedAt: r?.updated_at ?? null,
+  };
+}
+
+/** Billing settings (manual mode if the migration hasn't run). */
+async function loadSettings(client: SupabaseClient): Promise<BillingSettings> {
+  const { data } = await client.from('billing_settings').select('*').maybeSingle();
+  return toSettings(data);
+}
+
+function checkoutInfo(env: Env, s: BillingSettings): CheckoutInfo {
+  const online = s.paymentMode === 'automated' && hitpayConfigured(env) && Boolean(env.SUPABASE_SECRET_KEY);
+  return { mode: s.paymentMode, online, autoRenew: online && s.autoRenewEnabled };
+}
+
+function toSubscription(r: Row): Subscription {
+  let next: string | null = null;
+  if (r.status === 'active' && r.last_charge_at) {
+    const d = new Date(r.last_charge_at);
+    d.setMonth(d.getMonth() + 1);
+    next = d.toISOString();
+  }
+  return {
+    id: r.id,
+    planId: r.plan_id,
+    planName: r.plans?.name ?? r.plan_id,
+    status: r.status,
+    amountPhp: r.amount_php,
+    creditDays: r.credit_days,
+    chargesCredited: r.charges_credited,
+    createdAt: r.created_at,
+    activatedAt: r.activated_at,
+    lastChargeAt: r.last_charge_at,
+    cancelledAt: r.cancelled_at,
+    nextChargeAt: next,
+    checkoutUrl: r.status === 'pending' ? r.checkout_url : null,
+  };
+}
+
+/** The live subscription, else the latest one (null before the migration). */
+async function latestSubscription(client: SupabaseClient, userId: string): Promise<Subscription | null> {
+  const { data, error } = await client.from('subscriptions').select('*, plans(name)').eq('user_id', userId).order('created_at', { ascending: false }).limit(5);
+  if (error || !data?.length) return null;
+  const live = data.find((r) => ['pending', 'active', 'past_due'].includes(r.status));
+  return toSubscription(live ?? data[0]);
+}
+
+async function subscriptionState(sb: SupabaseClient, userId: string): Promise<Response> {
+  const [subscription, prof] = await Promise.all([latestSubscription(sb, userId), sb.from('profiles').select('pro_until').eq('id', userId).maybeSingle()]);
+  return json({ subscription, proUntil: prof.data?.pro_until ?? null });
+}
+
+/** Reads a checkout back from HitPay and approves it if paid. Returns the resulting status. */
+async function confirmCheckout(env: Env, providerRef: string): Promise<string> {
+  const pr = await getPaymentRequest(env, providerRef);
+  const paid = paidPayment(pr);
+  if (!paid) return pr.status;
+  const svc = serviceClient(env);
+  const fee = Number(paid.fees);
+  const { data, error } = await svc.rpc('confirm_hitpay_payment', {
+    p_ref: pr.id,
+    p_payment_id: paid.id,
+    p_amount: Number(paid.amount ?? pr.amount),
+    p_currency: paid.currency ?? pr.currency,
+    p_payment_type: paid.payment_type ?? null,
+    p_fee: paid.fees !== undefined && paid.fees !== null && Number.isFinite(fee) ? fee : null,
+  });
+  if (error) throw new Error(error.message);
+  const r = data as { status: string; userId?: string; newlyApproved?: boolean; daysGranted?: number };
+  if (r.newlyApproved && r.userId) {
+    const { error: pushError } = await svc.rpc('queue_account_push', {
+      p_user: r.userId,
+      p_title: 'Payment received',
+      p_body: `${r.daysGranted ?? 'Your'} days of Pro added. Happy reviewing!`,
+      p_url: '/plans',
+    });
+    if (pushError) console.error('queue_account_push', pushError.message);
+  }
+  return r.status;
+}
+
+/** Reads a subscription back from HitPay and credits any new charges. */
+async function reconcileSubscription(env: Env, providerRef: string): Promise<void> {
+  let rb: { status: string; times_charged?: number | null; amount?: string | number | null; currency?: string | null };
+  try {
+    rb = await getRecurringBilling(env, providerRef);
+  } catch (e) {
+    if (e instanceof HitpayError && e.status === 404) rb = { status: 'expired', times_charged: null };
+    else throw e;
+  }
+  const svc = serviceClient(env);
+  const amount = Number(rb.amount);
+  const { data, error } = await svc.rpc('sync_subscription', {
+    p_ref: providerRef,
+    p_status: rb.status,
+    p_times_charged: Number.isInteger(rb.times_charged) ? rb.times_charged : null,
+    p_amount: Number.isFinite(amount) && amount > 0 ? amount : null,
+    p_currency: rb.currency ?? 'PHP',
+  });
+  if (error) throw new Error(error.message);
+  const r = data as { userId?: string; status: string; newCharges?: number };
+  if (r.userId && (r.newCharges ?? 0) > 0) {
+    await svc.rpc('queue_account_push', { p_user: r.userId, p_title: 'Pro renewed', p_body: 'Your monthly Pro renewed. Keep it up!', p_url: '/plans' });
+  }
+}
+
+/**
+ * POST /api/hitpay/webhook. The body only tells us what changed; every grant re-reads HitPay.
+ * Answers 200 for events we can't act on, so HitPay doesn't retry them forever.
+ */
+async function hitpayWebhook(request: Request, env: Env): Promise<Response> {
+  const raw = await request.text();
+  if (raw.length > 200_000) return json({ ok: false }, 413);
+  if (env.HITPAY_WEBHOOK_SALT && !(await verifySignature(env.HITPAY_WEBHOOK_SALT, raw, request.headers.get('Hitpay-Signature')))) {
+    console.error('HitPay webhook: bad signature', request.headers.get('Hitpay-Event-Type'), request.headers.get('Hitpay-Event-Object'));
+    return json({ ok: false }, 401);
+  }
+  if (!hitpayConfigured(env) || !env.SUPABASE_SECRET_KEY) return json({ ok: true });
+  const hints = webhookHints(raw, request.headers.get('Content-Type'));
+  const object = request.headers.get('Hitpay-Event-Object') ?? '';
+  const svc = serviceClient(env);
+  const none = Promise.resolve({ data: [] as Row[] });
+
+  // One-time checkouts: by HitPay payment request id or our reference (CEEPA-P<id>).
+  const payIds = hints.refs.map((r) => /^CEEPA-P(\d+)$/.exec(r)?.[1]).filter(Boolean).map(Number);
+  const [{ data: byRef }, { data: byId }] = await Promise.all([
+    hints.ids.length ? svc.from('payments').select('provider_ref').in('provider_ref', hints.ids) : none,
+    payIds.length ? svc.from('payments').select('provider_ref').in('id', payIds).eq('provider', 'hitpay') : none,
+  ]);
+  const checkoutRefs = [...new Set([...(byRef ?? []), ...(byId ?? [])].map((r) => r.provider_ref as string).filter(Boolean))];
+  for (const ref of checkoutRefs.slice(0, 3)) await confirmCheckout(env, ref);
+
+  // Subscriptions: by recurring billing id, our reference (CEEPA-S<id>), or (charge events) the customer email.
+  if (!checkoutRefs.length || hints.recurring || object.includes('recurring')) {
+    const subIds = hints.refs.map((r) => /^CEEPA-S(\d+)/.exec(r)?.[1]).filter(Boolean).map(Number);
+    const [{ data: s1 }, { data: s2 }, { data: s3 }] = await Promise.all([
+      hints.ids.length ? svc.from('subscriptions').select('provider_ref').in('provider_ref', hints.ids) : none,
+      subIds.length ? svc.from('subscriptions').select('provider_ref').in('id', subIds) : none,
+      hints.emails.length && hints.recurring
+        ? svc.from('subscriptions').select('provider_ref').in('customer_email', hints.emails).in('status', ['pending', 'active', 'past_due'])
+        : none,
+    ]);
+    const subRefs = [...new Set([...(s1 ?? []), ...(s2 ?? []), ...(s3 ?? [])].map((r) => r.provider_ref as string).filter(Boolean))];
+    for (const ref of subRefs.slice(0, 3)) await reconcileSubscription(env, ref);
+  }
+  return json({ ok: true });
+}
+
+/** Every minute: expire abandoned checkouts, queue renewal reminders, re-check a few subscriptions. */
+async function billingTick(env: Env) {
+  if (!env.SUPABASE_SECRET_KEY) return;
+  const { data, error } = await serviceClient(env).rpc('billing_tick', { p_limit: hitpayConfigured(env) ? 4 : 0 });
+  if (error) return; // the migration hasn't been run
+  for (const s of (data ?? []) as { ref: string }[]) {
+    await reconcileSubscription(env, s.ref).catch((e) => console.error('reconcile', s.ref, e));
+  }
 }
 
 /** The user's school email if confirmed in the last year (same rule as submit_payment). */
@@ -1327,6 +1727,7 @@ function cleanPlanPatch(b: Row) {
   if ('highlight' in b) row.highlight = Boolean(b.highlight);
   if ('active' in b) row.active = Boolean(b.active);
   if ('sort' in b) row.sort = optInt(b.sort, -1000, 1000) ?? 0;
+  if ('autoRenew' in b) row.auto_renew = Boolean(b.autoRenew);
   return row;
 }
 

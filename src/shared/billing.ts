@@ -40,6 +40,8 @@ export interface Plan {
   highlight: boolean;
   active: boolean;
   sort: number;
+  /** Can be bought with monthly auto-renew (HitPay recurring billing). */
+  autoRenew: boolean;
 }
 
 export interface PaymentMethod {
@@ -54,7 +56,17 @@ export interface PaymentMethod {
   sort: number;
 }
 
-export type PaymentStatus = 'pending' | 'approved' | 'rejected';
+/**
+ * pending: waiting for an admin (manual) or for HitPay (automated checkout).
+ * expired: a HitPay checkout that was never paid. refunded: fully refunded.
+ */
+export type PaymentStatus = 'pending' | 'approved' | 'rejected' | 'expired' | 'refunded';
+
+/** manual: transfer + reference number, approved by hand. hitpay: online checkout or auto-renew charge. */
+export type PaymentProvider = 'manual' | 'hitpay';
+
+/** Admin switch: which checkout the Plans page offers. */
+export type PaymentMode = 'manual' | 'automated';
 
 export interface Payment {
   id: number;
@@ -75,6 +87,16 @@ export interface Payment {
   adminNote: string | null;
   createdAt: string;
   reviewedAt: string | null;
+  provider: PaymentProvider;
+  /** How the buyer paid on HitPay (gcash, card, qrph_netbank, ...). */
+  paymentType: string | null;
+  /** HitPay checkout page, while a checkout is pending. */
+  checkoutUrl: string | null;
+  /** Set on auto-renew charges. */
+  subscriptionId: number | null;
+  refundedPhp: number;
+  refundedAt: string | null;
+  paidAt: string | null;
 }
 
 /** Admin list row: a payment plus who sent it. */
@@ -85,6 +107,42 @@ export interface AdminPayment extends Payment {
   proUntil: string | null;
   /** Optional data:image URL of a school ID / enrollment proof for student plan payments. */
   studentProof?: string | null;
+  /** HitPay processing fee in pesos, when known. */
+  feePhp?: number | null;
+  /** HitPay payment id (what a refund uses). */
+  providerPaymentId?: string | null;
+}
+
+export type SubscriptionStatus = 'pending' | 'active' | 'past_due' | 'cancelled' | 'expired';
+
+/** Monthly auto-renew through HitPay recurring billing. */
+export interface Subscription {
+  id: number;
+  planId: string;
+  planName: string;
+  status: SubscriptionStatus;
+  amountPhp: number;
+  /** Pro days each charge adds. */
+  creditDays: number;
+  chargesCredited: number;
+  createdAt: string;
+  activatedAt: string | null;
+  lastChargeAt: string | null;
+  cancelledAt: string | null;
+  /** Roughly when the next charge happens (last charge + one month); null if none is expected. */
+  nextChargeAt: string | null;
+  /** HitPay page to finish setting it up, while pending. */
+  checkoutUrl: string | null;
+}
+
+/** What checkout the Plans page should show. */
+export interface CheckoutInfo {
+  /** The admin's choice. */
+  mode: PaymentMode;
+  /** True when mode is automated and HitPay is configured on the server. Otherwise show manual payment. */
+  online: boolean;
+  /** Offer the monthly auto-renew option (plans with autoRenew). */
+  autoRenew: boolean;
 }
 
 /** GET /api/plans */
@@ -96,6 +154,146 @@ export interface PlansResponse {
   proUntil: string | null;
   /** School email confirmed in the last year, for the student plan. */
   studentEmail: string | null;
+  checkout: CheckoutInfo;
+  /** The user's live (pending, active or past_due) auto-renew, else their latest one, else null. */
+  subscription: Subscription | null;
+}
+
+/** POST /api/checkout: open a HitPay checkout (online mode only). */
+export interface CheckoutBody {
+  planId: string;
+  promoCode?: string;
+  /** Same rules as SubmitPaymentBody.studentProof. */
+  studentProof?: string;
+}
+
+/** POST /api/checkout → send the browser to `url`, or (free with a promo code) Pro is already on. */
+export type CheckoutResponse =
+  | { free: false; paymentId: number; url: string }
+  | { free: true; paymentId: number; proUntil: string };
+
+/**
+ * POST /api/checkout/verify { paymentId } → asks HitPay now (used on return from checkout,
+ * in case the webhook is late). Poll every few seconds until status isn't 'pending'.
+ */
+export interface CheckoutVerifyResponse {
+  status: PaymentStatus;
+  proUntil: string | null;
+}
+
+/** POST /api/subscription { planId } → send the browser to `url` to authorize GCash/card. */
+export interface SubscriptionStartResponse {
+  subscriptionId: number;
+  url: string;
+}
+
+/**
+ * POST /api/subscription/cancel → stops future charges; Pro already paid for stays.
+ * POST /api/subscription/sync → re-reads the subscription from HitPay (use on return from HitPay).
+ * Both return { subscription, proUntil }.
+ */
+export interface SubscriptionStateResponse {
+  subscription: Subscription | null;
+  proUntil: string | null;
+}
+
+/** Return URLs: /plans?checkout=<paymentId> and /plans?subscription=<subscriptionId>. */
+export const CHECKOUT_RETURN_PARAM = 'checkout';
+export const SUBSCRIPTION_RETURN_PARAM = 'subscription';
+
+/** HitPay recurring payment methods an admin can offer. */
+export const AUTO_RENEW_METHODS = ['gcash', 'card', 'shopee_pay'] as const;
+export type AutoRenewMethod = (typeof AUTO_RENEW_METHODS)[number];
+
+export interface BillingSettings {
+  paymentMode: PaymentMode;
+  autoRenewEnabled: boolean;
+  /** Empty = HitPay decides. */
+  autoRenewMethods: AutoRenewMethod[];
+  updatedAt: string | null;
+}
+
+/** HitPay setup as the Worker sees it (secrets are never sent, only whether they are set). */
+export interface HitpayStatus {
+  /** HITPAY_API_KEY is set. Without it, automated mode falls back to manual. */
+  configured: boolean;
+  /** HITPAY_WEBHOOK_SALT is set (webhooks are signature-checked). */
+  webhookSalt: boolean;
+  sandbox: boolean;
+  /** Paste this into HitPay > Developers > Webhook endpoints. */
+  webhookUrl: string;
+}
+
+/** PUT /api/admin/billing/settings (any subset). */
+export type BillingSettingsInput = Partial<Omit<BillingSettings, 'updatedAt'>>;
+
+/** POST /api/admin/payments/:id/refund. Omit amountPhp for a full refund. */
+export interface AdminRefundBody {
+  amountPhp?: number;
+  /** Take the payment's Pro days back off the account. */
+  revokePro: boolean;
+  note?: string;
+}
+
+/** GET /api/admin/subscriptions?status=active|past_due|cancelled|pending|expired|all */
+export interface AdminSubscription extends Subscription {
+  userId: string | null;
+  userEmail: string | null;
+  userName: string | null;
+}
+
+export type RevenueBucket = 'day' | 'week' | 'month';
+
+/** GET /api/admin/revenue?from=YYYY-MM-DD&to=YYYY-MM-DD&bucket=day|week|month (Manila dates, `to` inclusive). */
+export interface AdminRevenueResponse {
+  from: string;
+  to: string;
+  bucket: RevenueBucket;
+  totals: {
+    /** Money received in the range (approved + later refunded payments), before refunds and fees. */
+    grossPhp: number;
+    /** Refunds made in the range. */
+    refundsPhp: number;
+    /** HitPay fees on payments in the range (manual payments have none recorded). */
+    feesPhp: number;
+    /** Promo discounts given on paid payments in the range. */
+    discountsPhp: number;
+    paidCount: number;
+    /** Plans unlocked with a 100% promo code. */
+    freePromoCount: number;
+    payingUsers: number;
+    /** Paying users whose first ever payment is in the range. */
+    newPayingUsers: number;
+    /** Auto-renew charges in the range. */
+    renewalsCount: number;
+    /** Manual payments waiting for review now (not range-bound). */
+    pendingCount: number;
+    pendingPhp: number;
+    /** HitPay one-time checkouts opened in the range, and how many were paid. */
+    checkoutsStarted: number;
+    checkoutsPaid: number;
+    /** Now (not range-bound). */
+    activeSubscriptions: number;
+    pastDueSubscriptions: number;
+    /** Monthly recurring revenue: sum of active auto-renew prices. */
+    mrrPhp: number;
+    cancelledSubscriptions: number;
+    /** Accounts with Pro right now (any source). */
+    activePro: number;
+  };
+  lifetime: { grossPhp: number; refundsPhp: number; feesPhp: number; paidCount: number };
+  /** One point per bucket, oldest first. bucket is the bucket's start date (YYYY-MM-DD, Manila). */
+  series: { bucket: string; grossPhp: number; refundsPhp: number; feesPhp: number; count: number }[];
+  byPlan: { planId: string; planName: string; count: number; grossPhp: number }[];
+  byProvider: { provider: PaymentProvider; count: number; grossPhp: number; feesPhp: number }[];
+  /** gcash, card, a manual method label, ... */
+  byMethod: { method: string; count: number; grossPhp: number }[];
+  byPromo: { code: string; uses: number; grossPhp: number; discountPhp: number }[];
+}
+
+/** Net = gross - refunds - fees. */
+export function netRevenue(t: { grossPhp: number; refundsPhp: number; feesPhp: number }): number {
+  return Math.round((t.grossPhp - t.refundsPhp - t.feesPhp) * 100) / 100;
 }
 
 /** POST /api/payments */
@@ -148,6 +346,8 @@ export interface PartnerInquiry extends Required<Omit<PartnerInquiryBody, 'conta
 export interface AdminBillingResponse {
   plans: Plan[];
   methods: PaymentMethod[];
+  settings: BillingSettings;
+  hitpay: HitpayStatus;
 }
 
 /** Body for POST /api/admin/methods and PATCH /api/admin/methods/:id (PATCH may send a subset). */
