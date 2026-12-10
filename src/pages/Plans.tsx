@@ -1,21 +1,37 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowRight, Check, ChevronDown, Crown, Gift, HelpCircle, Receipt } from 'lucide-react';
+import { ArrowRight, Check, ChevronDown, Crown, ExternalLink, Gift, HelpCircle, Receipt } from 'lucide-react';
 import { PageWrapper } from '../components/layout/PageWrapper';
 import { Button } from '../components/common/Button';
 import { InlineLoader } from '../components/common/Loader';
+import { AutoRenewCard } from '../components/plans/AutoRenewCard';
 import { CheckoutModal } from '../components/plans/CheckoutModal';
+import { CheckoutReturn, type ReturnIntent } from '../components/plans/CheckoutReturn';
 import { PartnerInquirySection } from '../components/plans/PartnerInquirySection';
+import {
+  canFinishPayment,
+  formatBillingDate,
+  parsePositiveIntParam,
+  partialRefundLabel,
+  paymentProviderLabels,
+  paymentStatusBadge,
+} from '../components/plans/billingUi';
 import { api } from '../lib/api';
 import { useSession } from '../lib/auth';
 import { FIVE_PLAN_GRID, FREE_LIMITS, formatPhp } from '../lib/plan';
 import { proDaysLeft } from '../lib/referral';
 import { cn } from '../lib/utils';
-import { PROMO_HASH_RE, STUDENT_PLAN_ID, type Payment, type Plan, type PlansResponse } from '../shared/billing';
+import {
+  CHECKOUT_RETURN_PARAM,
+  PROMO_HASH_RE,
+  STUDENT_PLAN_ID,
+  SUBSCRIPTION_RETURN_PARAM,
+  type Plan,
+  type PlansResponse,
+  type SubscriptionStateResponse,
+} from '../shared/billing';
 import { STUDENT_CODE_HASH_RE } from '../shared/emails';
-
-const dateFmt = new Intl.DateTimeFormat('en-PH', { month: 'short', day: 'numeric', year: 'numeric' });
 
 const COMPARISON_ROWS = [
   { label: 'Questions per day', free: `${FREE_LIMITS.dailyQuestions}`, pro: 'Unlimited' },
@@ -25,27 +41,16 @@ const COMPARISON_ROWS = [
   { label: 'Invite friends for free Pro', free: 'Yes', pro: 'Yes' },
 ] as const;
 
-function paymentStatusBadge(p: Payment): { text: string; cls: string } {
-  if (p.status === 'approved') {
-    const days = p.daysGranted ? `, +${p.daysGranted} ${p.daysGranted === 1 ? 'day' : 'days'}` : '';
-    return {
-      text: `Approved${days}`,
-      cls: 'bg-green-50 text-green-700 dark:bg-green-950/40 dark:text-green-400',
-    };
-  }
-  if (p.status === 'rejected') {
-    return {
-      text: 'Rejected',
-      cls: 'bg-red-50 text-red-700 dark:bg-red-950/30 dark:text-red-400',
-    };
-  }
-  return {
-    text: 'Waiting for review',
-    cls: 'bg-amber-50 text-amber-700 dark:bg-amber-950/30 dark:text-amber-400',
-  };
+function readReturnIntent(search: string): ReturnIntent | null {
+  const params = new URLSearchParams(search);
+  const checkoutId = parsePositiveIntParam(params.get(CHECKOUT_RETURN_PARAM));
+  if (checkoutId !== null) return { kind: 'checkout', id: checkoutId };
+  const subscriptionId = parsePositiveIntParam(params.get(SUBSCRIPTION_RETURN_PARAM));
+  if (subscriptionId !== null) return { kind: 'subscription', id: subscriptionId };
+  return null;
 }
 
-/** Plans page: compare Free & Pro, submit a manual payment, or inquire for a school/council. */
+/** Plans page: compare Free & Pro, pay online or manually, manage auto-renew, or inquire for a school/council. */
 const Plans: React.FC = () => {
   const [data, setData] = useState<PlansResponse | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -55,9 +60,10 @@ const Plans: React.FC = () => {
   const linkHandled = useRef(false);
   // From an offer banner or a shared /plans#promo=CODE link; filled in at checkout.
   const [promoCode, setPromoCode] = useState<string | null>(null);
-  const { hash } = useLocation();
+  const { hash, search } = useLocation();
   const navigate = useNavigate();
   const { offer } = useSession();
+  const [returnIntent, setReturnIntent] = useState<ReturnIntent | null>(() => readReturnIntent(search));
 
   const load = useCallback((silent = false) => {
     if (!silent) setError(null);
@@ -71,6 +77,11 @@ const Plans: React.FC = () => {
   useEffect(() => {
     load(false);
   }, [load]);
+
+  useEffect(() => {
+    const next = readReturnIntent(search);
+    if (next) setReturnIntent(next);
+  }, [search]);
 
   useEffect(() => {
     if (!data || !studentCode || linkHandled.current) return;
@@ -87,6 +98,20 @@ const Plans: React.FC = () => {
     // A one-plan offer goes straight to that plan's checkout.
     if (offer?.code === code && offer.plan) setCheckoutPlan(data.plans.find((p) => p.id === offer.plan?.id && p.active) ?? null);
   }, [data, hash, offer, navigate]);
+
+  const clearReturnQuery = useCallback(() => {
+    navigate('/plans', { replace: true });
+  }, [navigate]);
+
+  const applySubscriptionState = useCallback(
+    (state: SubscriptionStateResponse) => {
+      setData((prev) =>
+        prev ? { ...prev, subscription: state.subscription, proUntil: state.proUntil } : prev,
+      );
+      load(true);
+    },
+    [load],
+  );
 
   if (error) {
     return (
@@ -107,12 +132,32 @@ const Plans: React.FC = () => {
 
   const daysLeft = proDaysLeft(data.proUntil);
   const isPro = daysLeft > 0;
+  const proUntilLabel = formatBillingDate(data.proUntil);
   const activePlans = data.plans.filter((p) => p.active);
   const activeMethods = data.methods.filter((m) => m.active);
+  const hasAutoRenewPlan = data.checkout.online && data.checkout.autoRenew && activePlans.some((p) => p.autoRenew);
 
   const scrollToPartner = () => {
     const el = document.getElementById('partner');
     el?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+
+  const handleReturnTryAgain = (intent: ReturnIntent) => {
+    setReturnIntent(null);
+    const matchingPlanId =
+      intent.kind === 'checkout'
+        ? data.payments.find((p) => p.id === intent.id)?.planId
+        : data.subscription?.id === intent.id
+          ? data.subscription.planId
+          : undefined;
+    const planToOpen = matchingPlanId
+      ? activePlans.find((p) => p.id === matchingPlanId && p.kind === 'paid') ?? null
+      : null;
+    if (planToOpen) {
+      setCheckoutPlan(planToOpen);
+    } else {
+      document.getElementById('available-plans')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
   };
 
   return (
@@ -132,7 +177,21 @@ const Plans: React.FC = () => {
             </p>
           </div>
 
-          {isPro && data.proUntil && (
+          {returnIntent && (
+            <CheckoutReturn
+              intent={returnIntent}
+              onClearQuery={clearReturnQuery}
+              onResolved={() => load(true)}
+              onSubscriptionSynced={applySubscriptionState}
+              onTryAgain={handleReturnTryAgain}
+              onDismiss={() => {
+                setReturnIntent(null);
+                if (readReturnIntent(search)) clearReturnQuery();
+              }}
+            />
+          )}
+
+          {isPro && proUntilLabel && (
             <div className="rounded-2xl bg-blue-50 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-900 px-5 py-4 flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center gap-3">
                 <span className="w-9 h-9 rounded-xl bg-blue-500/15 dark:bg-blue-500/20 flex items-center justify-center shrink-0">
@@ -140,7 +199,7 @@ const Plans: React.FC = () => {
                 </span>
                 <div>
                   <p className="font-semibold text-sm md:text-base text-slate-900 dark:text-slate-50">
-                    You have Pro: {daysLeft} {daysLeft === 1 ? 'day' : 'days'} left (until {dateFmt.format(new Date(data.proUntil))})
+                    You have Pro: {daysLeft} {daysLeft === 1 ? 'day' : 'days'} left (until {proUntilLabel})
                   </p>
                   <p className="text-xs text-slate-600 dark:text-slate-300 mt-0.5">
                     Buying another pass adds days on top of your current Pro time.
@@ -149,6 +208,13 @@ const Plans: React.FC = () => {
               </div>
             </div>
           )}
+
+          <AutoRenewCard
+            subscription={data.subscription}
+            proUntil={data.proUntil}
+            onUpdated={applySubscriptionState}
+          />
+
           {promoCode && (
             <p role="status" className="rounded-2xl bg-blue-50 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-900 px-5 py-4 text-sm text-slate-800 dark:text-slate-100">
               Promo code <strong>{promoCode}</strong> will be filled in when you choose a plan.
@@ -157,7 +223,7 @@ const Plans: React.FC = () => {
         </header>
 
         {/* Plan cards */}
-        <section aria-label="Available plans">
+        <section id="available-plans" aria-label="Available plans">
           <div className={cn('grid gap-5 items-stretch', activePlans.length === 5 ? FIVE_PLAN_GRID : 'grid-cols-1 md:grid-cols-2 xl:grid-cols-4')}>
             {activePlans.map((plan, index) => (
               <PlanCard
@@ -223,8 +289,28 @@ const Plans: React.FC = () => {
             <ul className="divide-y divide-slate-100 dark:divide-slate-800">
               {data.payments.map((p) => {
                 const badge = paymentStatusBadge(p);
+                const partialRefund = partialRefundLabel(p);
+                const providerLabels = paymentProviderLabels(p);
+                const paymentDate = formatBillingDate(p.paidAt ?? p.createdAt);
+                const finishable = canFinishPayment(p);
+
+                const metaParts: string[] = [];
+                if (p.provider === 'hitpay') {
+                  metaParts.push(...providerLabels);
+                  if (p.referenceNo) metaParts.push(`Ref: ${p.referenceNo}`);
+                } else {
+                  if (p.referenceNo) metaParts.push(`Ref: ${p.referenceNo}`);
+                  metaParts.push(...providerLabels);
+                }
+                if (p.promoCode) {
+                  metaParts.push(`Promo ${p.promoCode} (−${formatPhp(p.discountPhp)})`);
+                }
+                if (paymentDate) {
+                  metaParts.push(paymentDate);
+                }
+
                 return (
-                  <li key={p.id} className="py-3.5 first:pt-0 last:pb-0 space-y-1.5">
+                  <li key={p.id} className="py-3.5 first:pt-0 last:pb-0 space-y-2">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <div className="min-w-0">
                         <p className="font-semibold text-slate-900 dark:text-slate-100">
@@ -233,17 +319,38 @@ const Plans: React.FC = () => {
                             {formatPhp(p.amountPhp)}
                           </span>
                         </p>
-                        <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5 flex flex-wrap items-center gap-x-2 gap-y-0.5">
-                          <span className="tabular-nums">Ref: {p.referenceNo}</span>
-                          {p.methodLabel && <span>&middot; {p.methodLabel}</span>}
-                          {p.promoCode && <span>&middot; Promo {p.promoCode} (−{formatPhp(p.discountPhp)})</span>}
-                          <span>&middot; {dateFmt.format(new Date(p.createdAt))}</span>
+                        <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5 flex flex-wrap items-center gap-x-2 gap-y-0.5 tabular-nums">
+                          {metaParts.map((part, idx) => (
+                            <span key={`${part}-${idx}`}>
+                              {idx > 0 ? `· ${part}` : part}
+                            </span>
+                          ))}
                         </p>
                       </div>
-                      <span className={cn('text-xs font-semibold px-2.5 py-1 rounded-full shrink-0', badge.cls)}>
-                        {badge.text}
-                      </span>
+                      <div className="flex flex-wrap items-center gap-1.5 shrink-0">
+                        <span className={cn('text-xs font-semibold px-2.5 py-1 rounded-full', badge.cls)}>
+                          {badge.text}
+                        </span>
+                        {partialRefund && (
+                          <span className="text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300 tabular-nums">
+                            {partialRefund}
+                          </span>
+                        )}
+                      </div>
                     </div>
+
+                    {finishable && (
+                      <div>
+                        <a
+                          href={p.checkoutUrl}
+                          className="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline"
+                        >
+                          Finish payment
+                          <ExternalLink className="w-3.5 h-3.5" />
+                        </a>
+                      </div>
+                    )}
+
                     {p.status === 'rejected' && p.adminNote && (
                       <p className="text-xs text-red-600 dark:text-red-400 bg-red-50/70 dark:bg-red-950/20 rounded-lg px-3 py-2">
                         Note: {p.adminNote}
@@ -267,12 +374,14 @@ const Plans: React.FC = () => {
           </h2>
           <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 divide-y divide-slate-100 dark:divide-slate-800">
             <FaqItem question="How do I pay?">
-              Pick a Pro plan, send the exact amount via GCash, Maya, or bank transfer using the account details shown in
-              checkout, then submit your reference number.
+              {data.checkout.online
+                ? 'Pick a Pro plan and pay online through HitPay using GCash, Maya, cards, QR Ph, and more. Your Pro access starts as soon as HitPay confirms your payment.'
+                : 'Pick a Pro plan, send the exact amount via GCash, Maya, or bank transfer using the account details shown in checkout, then submit your reference number.'}
             </FaqItem>
-            <FaqItem question="How long does verification take?">
-              Within 24 hours. Once we verify your reference number, we add the Pro days to your account and update the
-              status on this page.
+            <FaqItem question={data.checkout.online ? 'When does Pro start?' : 'How long does verification take?'}>
+              {data.checkout.online
+                ? 'Right away. Pro starts as soon as HitPay confirms your payment, usually within seconds.'
+                : 'Within 24 hours. Once we verify your reference number, we add the Pro days to your account and update the status on this page.'}
             </FaqItem>
             {activePlans.some((p) => p.id === STUDENT_PLAN_ID) && (
               <FaqItem question="Who can get the student plan?">
@@ -282,7 +391,9 @@ const Plans: React.FC = () => {
               </FaqItem>
             )}
             <FaqItem question="Does it auto-renew?">
-              No. You pay once for the pass you choose, and you will not be charged again automatically.
+              {hasAutoRenewPlan
+                ? 'Only if you turn it on. One-time plans never renew. Monthly auto-renew is opt-in during checkout, and you can turn it off any time on this page.'
+                : 'One-time plans never renew. Auto-renew is opt-in only when offered on eligible monthly plans.'}
             </FaqItem>
             <FaqItem question="Can I get Pro free?">
               Yes. Invite friends to review on CEEPA and earn free Pro days when they join and answer questions.{' '}
@@ -301,6 +412,7 @@ const Plans: React.FC = () => {
 
       <CheckoutModal
         plan={checkoutPlan}
+        checkout={data.checkout}
         methods={activeMethods}
         studentEmail={data.studentEmail}
         studentCode={studentCode}
