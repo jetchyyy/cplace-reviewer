@@ -679,6 +679,7 @@ async function route(request: Request, url: URL, env: Env, sb: SupabaseClient): 
       const { confirm } = await body<{ confirm: string }>(request);
       if (confirm !== 'DELETE') throw new HttpError(400, 'Type DELETE to confirm.');
       const svc = serviceClient(env);
+      await stopAutoRenew(env, svc, user.id);
       const { error } = await svc.auth.admin.deleteUser(user.id);
       if (error) throw new HttpError(400, 'Could not delete the account. Please contact dpo@odysseyph.com.');
       await svc.from('audit_log').insert({ actor_id: null, actor_email: user.email, action: 'account.self_delete', target: user.id });
@@ -858,6 +859,7 @@ async function adminRoute(request: Request, url: URL, env: Env, sb: SupabaseClie
     if (!action && method === 'DELETE') {
       if (id === s.user.id) throw new HttpError(400, "You can't delete your own account here.");
       const { data } = await s.svc.auth.admin.getUserById(id);
+      await stopAutoRenew(env, s.svc, id);
       const { error } = await s.svc.auth.admin.deleteUser(id);
       if (error) throw new HttpError(400, error.message);
       await audit(s, 'user.delete', id, { email: data.user?.email });
@@ -1445,7 +1447,7 @@ async function reconcileSubscription(env: Env, providerRef: string): Promise<voi
   const { data, error } = await svc.rpc('sync_subscription', {
     p_ref: providerRef,
     p_status: rb.status,
-    p_times_charged: Number.isInteger(rb.times_charged) ? rb.times_charged : null,
+    p_times_charged: Number.isInteger(Number(rb.times_charged)) && rb.times_charged !== null ? Number(rb.times_charged) : null,
     p_amount: Number.isFinite(amount) && amount > 0 ? amount : null,
     p_currency: rb.currency ?? 'PHP',
   });
@@ -1496,6 +1498,22 @@ async function hitpayWebhook(request: Request, env: Env): Promise<Response> {
     for (const ref of subRefs.slice(0, 3)) await reconcileSubscription(env, ref);
   }
   return json({ ok: true });
+}
+
+/** Cancels a person's live auto-renew on HitPay (before their account is deleted). Throws if HitPay can't be reached. */
+async function stopAutoRenew(env: Env, svc: SupabaseClient, userId: string) {
+  const { data, error } = await svc.from('subscriptions').select('id, provider_ref').eq('user_id', userId).in('status', ['pending', 'active', 'past_due']);
+  if (error) return; // the migration hasn't been run
+  for (const sub of data ?? []) {
+    if (sub.provider_ref && hitpayConfigured(env)) {
+      try {
+        await cancelRecurringBilling(env, sub.provider_ref);
+      } catch (e) {
+        if (!(e instanceof HitpayError && e.status === 404)) throw new HttpError(502, 'We couldn’t turn off your auto-renew. Try again in a minute.');
+      }
+    }
+    await svc.from('subscriptions').update({ status: 'cancelled', cancelled_at: new Date().toISOString(), next_check_at: null }).eq('id', sub.id);
+  }
 }
 
 /** Every minute: expire abandoned checkouts, queue renewal reminders, re-check a few subscriptions. */

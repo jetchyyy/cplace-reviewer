@@ -368,7 +368,8 @@ begin
   next_status := case
     when hp in ('canceled', 'cancelled') then 'cancelled'
     when hp in ('expired', 'completed') then 'expired'
-    when hp in ('inactive', 'paused', 'failed') then 'past_due'
+    -- Before the first charge, "inactive" just means not authorized yet.
+    when hp in ('inactive', 'paused', 'failed') and sub.charges_credited + fresh > 0 then 'past_due'
     when sub.charges_credited + fresh > 0 then 'active'
     else sub.status
   end;
@@ -515,8 +516,12 @@ begin
     select * from public.payments where provider = 'hitpay' and subscription_id is null and created_at >= p_from and created_at < p_to
   ),
   series as (
-    select date_trunc(b, gs at time zone 'Asia/Manila') as bucket
-    from generate_series(p_from, p_to - interval '1 second', ('1 ' || b)::interval) gs
+    select gs as bucket
+    from generate_series(
+      date_trunc(b, p_from at time zone 'Asia/Manila'),
+      date_trunc(b, (p_to - interval '1 second') at time zone 'Asia/Manila'),
+      ('1 ' || b)::interval
+    ) gs
   )
   select jsonb_build_object(
     'from', p_from, 'to', p_to, 'bucket', b,
