@@ -9,6 +9,7 @@ import { GameHeader } from '../../components/play/GameHeader';
 import { NotEnoughItems } from '../../components/play/NotEnoughItems';
 import { GameQuestion } from '../../components/play/GameQuestion';
 import { GameReview } from '../../components/play/GameReview';
+import { HintBar } from '../../components/play/HintBar';
 import { UpgradePrompt } from '../../components/plan/UpgradePrompt';
 import { FreeQuestionsHint } from '../../components/plan/FreeQuestionsHint';
 import type { ReviewItem } from '../../game/review';
@@ -22,6 +23,7 @@ import {
   type BossArchetype,
   type BossBattleState,
 } from '../../game/boss';
+import { useChoiceHints } from '../../hooks/useChoiceHints';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { getPool, subjectOf } from '../../data/questionBank';
@@ -271,6 +273,15 @@ export const BossBattle: React.FC = () => {
     setTurnKey((k) => k + 1);
     setAnswered(false);
   };
+
+  const currentQ = phase === 'play' ? deck[idx] : undefined;
+  const clue = currentQ ? [currentQ.topic, currentQ.reference].filter(Boolean).join(' · ') : undefined;
+  const hints = useChoiceHints(
+    currentQ ? `${turnKey}:${currentQ.id}` : 'none',
+    currentQ?.options.length ?? 0,
+    currentQ?.answer ?? -1,
+    Boolean(clue),
+  );
 
   if (!isPro && (hitLimit || (phase === 'setup' && remainingQuestions <= 0))) {
     return (
@@ -562,7 +573,13 @@ export const BossBattle: React.FC = () => {
           </Card>
         </motion.div>
 
-        <GameQuestion key={turnKey} question={deck[idx]} onAnswered={onAnswered} />
+        <GameQuestion
+          key={turnKey}
+          question={deck[idx]}
+          onAnswered={onAnswered}
+          removedOptions={hints.removed}
+          hintSlot={<HintBar hints={hints} clue={clue} disabled={answered} />}
+        />
 
         {answered && (
           <div className="flex justify-end">

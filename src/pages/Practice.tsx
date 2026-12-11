@@ -6,7 +6,9 @@ import { Button } from '../components/common/Button';
 import { Card } from '../components/common/Card';
 import { ProgressBar } from '../components/quiz/ProgressBar';
 import { QuestionCard } from '../components/quiz/QuestionCard';
+import { HintBar } from '../components/play/HintBar';
 import { UpgradePrompt } from '../components/plan/UpgradePrompt';
+import { useChoiceHints } from '../hooks/useChoiceHints';
 import { useQuiz } from '../hooks/useQuiz';
 import { shuffleArray } from '../lib/utils';
 import { QUESTION_TYPE_LABELS, filterByQuestionType, parseQuestionType } from '../lib/questionCategory';
@@ -95,6 +97,10 @@ export const Practice: React.FC = () => {
   }, [blocked, setIsPaused]);
 
   useEffect(() => () => flushPracticeTime(), []);
+
+  // Hints for the current question: locked once an answer is picked. Topic and reference are already shown.
+  const hintQ = practiceQuestions[currentIdx];
+  const hints = useChoiceHints(hintQ ? `${currentIdx}:${hintQ.id}` : 'none', hintQ?.options.length ?? 0, hintQ?.answer ?? -1, false);
 
   if (blocked) {
     return (
@@ -191,6 +197,8 @@ export const Practice: React.FC = () => {
           isBookmarked={isBookmarked(currentQuestion.id)}
           onBookmarkToggle={() => toggleBookmark(currentQuestion.id)}
           onSelectOption={(idx) => selectAnswer(currentIdx, idx)}
+          removedOptions={hints.removed}
+          hintSlot={<HintBar hints={hints} disabled={hasSelected || isQuestionChecked} />}
         />
 
         {/* Verify / Next buttons */}

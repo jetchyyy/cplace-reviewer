@@ -9,10 +9,12 @@ import { GameHeader } from '../../components/play/GameHeader';
 import { NotEnoughItems } from '../../components/play/NotEnoughItems';
 import { GameQuestion } from '../../components/play/GameQuestion';
 import { GameReview } from '../../components/play/GameReview';
+import { HintBar } from '../../components/play/HintBar';
 import { UpgradePrompt } from '../../components/plan/UpgradePrompt';
 import { FreeQuestionsHint } from '../../components/plan/FreeQuestionsHint';
 import type { ReviewItem } from '../../game/review';
 import { SnlBoard } from '../../components/play/SnlBoard';
+import { useChoiceHints } from '../../hooks/useChoiceHints';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { getPool, subjectOf } from '../../data/questionBank';
@@ -245,6 +247,20 @@ export const SnakesLadders: React.FC = () => {
       setHitLimit(true);
     }
   };
+
+  const activePending = state && state.winner === null && !state.players[state.turn]?.isOdy ? state.pending : null;
+  const activePendingQuestion = activePending ? questionById.get(activePending.questionId) : undefined;
+  const clue = activePendingQuestion
+    ? [activePendingQuestion.topic, activePendingQuestion.reference].filter(Boolean).join(' · ')
+    : undefined;
+  const hints = useChoiceHints(
+    state && activePending && activePendingQuestion
+      ? `${state.turn}:${activePending.from}:${activePendingQuestion.id}`
+      : 'none',
+    activePendingQuestion?.options.length ?? 0,
+    activePendingQuestion?.answer ?? -1,
+    Boolean(clue),
+  );
 
   if (!isPro && (hitLimit || (!state && remainingQuestions <= 0))) {
     return (
@@ -479,7 +495,13 @@ export const SnakesLadders: React.FC = () => {
                       : `Snake (${state.pending.from} → ${state.pending.to}): Answer right to dodge!`}
                   </span>
                 </Card>
-                <GameQuestion question={pendingQuestion} onAnswered={handleAnswered} compact />
+                <GameQuestion
+                  question={pendingQuestion}
+                  onAnswered={handleAnswered}
+                  compact
+                  removedOptions={hints.removed}
+                  hintSlot={<HintBar hints={hints} clue={clue} disabled={pendingAnswered !== null} />}
+                />
                 {pendingAnswered !== null && (
                   <Button variant="accent" fullWidth onClick={handleContinue}>Continue</Button>
                 )}

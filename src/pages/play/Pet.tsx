@@ -6,10 +6,12 @@ import { Button } from '../../components/common/Button';
 import { Card } from '../../components/common/Card';
 import { GameHeader } from '../../components/play/GameHeader';
 import { GameQuestion } from '../../components/play/GameQuestion';
+import { HintBar } from '../../components/play/HintBar';
 import { NotEnoughItems } from '../../components/play/NotEnoughItems';
 import { PetAvatar } from '../../components/play/PetAvatar';
 import { UpgradePrompt } from '../../components/plan/UpgradePrompt';
 import { FreeQuestionsHint } from '../../components/plan/FreeQuestionsHint';
+import { useChoiceHints } from '../../hooks/useChoiceHints';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { usePet, usePetRoam } from '../../hooks/usePet';
@@ -57,6 +59,7 @@ function successText(pet: PetState, action: CareAction, unlocked: WardrobeItem |
 }
 
 interface Turn {
+  seq: number;
   action: CareAction;
   itemId?: string;
   question: Question;
@@ -81,6 +84,7 @@ export const Pet: React.FC = () => {
   const comboRef = useRef(0);
   const recentRef = useRef<string[]>([]);
   const shownAt = useRef(0);
+  const turnSeqRef = useRef(0);
 
   const exit = () => navigate(`/play${query}`);
 
@@ -99,7 +103,8 @@ export const Pet: React.FC = () => {
     }
     shownAt.current = Date.now();
     setCelebrate(null);
-    setTurn({ action, itemId, question: nextQuestion(), result: null });
+    turnSeqRef.current += 1;
+    setTurn({ seq: turnSeqRef.current, action, itemId, question: nextQuestion(), result: null });
   };
 
   // The roaming buddy links to /play/pet?do=feed (or thaw) to jump straight into a question.
@@ -136,6 +141,15 @@ export const Pet: React.FC = () => {
     if (r.grewTo) setCelebrate(r.grewTo === 'baby' ? `${pet.name} hatched!` : `${pet.name} grew into a ${stageName(r.grewTo)}!`);
     setTurn({ ...turn, result: { correct, text } });
   };
+
+  const turnQ = turn?.question;
+  const clue = turnQ ? [turnQ.topic, turnQ.reference].filter(Boolean).join(' · ') : undefined;
+  const hints = useChoiceHints(
+    turn ? `${turn.seq}:${turn.question.id}` : 'none',
+    turnQ?.options.length ?? 0,
+    turnQ?.answer ?? -1,
+    Boolean(clue),
+  );
 
   if (pool.length === 0) {
     return (
@@ -212,7 +226,14 @@ export const Pet: React.FC = () => {
                 <p className="mb-3 text-sm font-semibold text-slate-600 dark:text-slate-300">
                   Answer correctly to {turn.action === 'hatch' ? 'warm the egg' : turn.action === 'thaw' ? `melt the ice (${pet.thaw}/${THAW_NEEDED})` : turn.action === 'dress' ? 'earn the outfit' : `${ACTIONS.find((a) => a.id === turn.action)?.label.toLowerCase()} ${pet.name}`}.
                 </p>
-                <GameQuestion question={turn.question} onAnswered={onAnswered} compact />
+                <GameQuestion
+                  key={turn.seq}
+                  question={turn.question}
+                  onAnswered={onAnswered}
+                  compact
+                  removedOptions={hints.removed}
+                  hintSlot={<HintBar hints={hints} clue={clue} disabled={turn.result !== null} />}
+                />
                 {turn.result && (
                   <Card className="p-4 mt-4" borderType={turn.result.correct ? 'success' : 'slate'}>
                     <p className="text-sm font-semibold text-slate-800 dark:text-slate-100">{turn.result.text}</p>

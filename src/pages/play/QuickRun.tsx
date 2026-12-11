@@ -8,9 +8,11 @@ import { GameHeader } from '../../components/play/GameHeader';
 import { NotEnoughItems } from '../../components/play/NotEnoughItems';
 import { GameQuestion } from '../../components/play/GameQuestion';
 import { GameReview } from '../../components/play/GameReview';
+import { HintBar } from '../../components/play/HintBar';
 import { UpgradePrompt } from '../../components/plan/UpgradePrompt';
 import { FreeQuestionsHint } from '../../components/plan/FreeQuestionsHint';
 import type { ReviewItem } from '../../game/review';
+import { useChoiceHints } from '../../hooks/useChoiceHints';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { getPool, subjectOf } from '../../data/questionBank';
@@ -113,6 +115,15 @@ export const QuickRun: React.FC = () => {
     setPhase('done');
   };
 
+  const currentQ = phase === 'play' ? questions[idx] : undefined;
+  const clue = currentQ ? [currentQ.topic, currentQ.reference].filter(Boolean).join(' · ') : undefined;
+  const hints = useChoiceHints(
+    currentQ ? `${idx}:${currentQ.id}` : 'none',
+    currentQ?.options.length ?? 0,
+    currentQ?.answer ?? -1,
+    Boolean(clue),
+  );
+
   if (!isPro && (hitLimit || (phase === 'setup' && remainingQuestions <= 0))) {
     return (
       <PageWrapper>
@@ -204,7 +215,12 @@ export const QuickRun: React.FC = () => {
             </>
           }
         />
-        <GameQuestion question={questions[idx]} onAnswered={onAnswered} />
+        <GameQuestion
+          question={questions[idx]}
+          onAnswered={onAnswered}
+          removedOptions={hints.removed}
+          hintSlot={<HintBar hints={hints} clue={clue} disabled={answered} />}
+        />
         {answered && (
           <div className="flex justify-end mt-4">
             <Button variant="accent" onClick={next} autoFocus>

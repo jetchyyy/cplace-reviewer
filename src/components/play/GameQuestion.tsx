@@ -12,15 +12,29 @@ interface GameQuestionProps {
   onAnswered(correct: boolean, chosenIdx: number): void;
   /** Collapse the explanation behind a toggle (used inside board games). */
   compact?: boolean;
+  /** Option indices (in `question.options` order) removed by hints. */
+  removedOptions?: ReadonlySet<number>;
+  /** Rendered between the question and the choices (the hint bar). */
+  hintSlot?: React.ReactNode;
 }
 
 const LETTERS = ['A', 'B', 'C', 'D'] as const;
 
 /** One multiple-choice question with shuffled options, instant feedback and the explanation. */
-export const GameQuestion: React.FC<GameQuestionProps> = ({ question, onAnswered, compact = false }) => {
+export const GameQuestion: React.FC<GameQuestionProps> = ({
+  question,
+  onAnswered,
+  compact = false,
+  removedOptions,
+  hintSlot,
+}) => {
   const shuffled = useMemo(() => {
-    const options = shuffleArray(question.options);
-    return { options, answer: options.indexOf(question.options[question.answer]) };
+    const order = shuffleArray(question.options.map((_, i) => i));
+    return {
+      order,
+      options: order.map((i) => question.options[i]),
+      answer: order.indexOf(question.answer),
+    };
   }, [question]);
   const [chosen, setChosen] = useState<number | null>(null);
   const [showWhy, setShowWhy] = useState(!compact);
@@ -32,11 +46,12 @@ export const GameQuestion: React.FC<GameQuestionProps> = ({ question, onAnswered
 
   const answered = chosen !== null;
   const correct = chosen === shuffled.answer;
+  const isRemoved = (idx: number) => removedOptions?.has(shuffled.order[idx]) ?? false;
 
   const choose = (idx: number) => {
-    if (answered) return;
+    if (answered || isRemoved(idx)) return;
     setChosen(idx);
-    onAnswered(idx === shuffled.answer, question.options.indexOf(shuffled.options[idx]));
+    onAnswered(idx === shuffled.answer, shuffled.order[idx]);
   };
 
   useEffect(() => {
@@ -63,6 +78,7 @@ export const GameQuestion: React.FC<GameQuestionProps> = ({ question, onAnswered
         <p className="font-semibold text-base md:text-lg leading-relaxed whitespace-pre-line text-slate-900 dark:text-slate-50 mb-5">
           {question.question}
         </p>
+        {hintSlot && <div className="-mt-1 mb-4">{hintSlot}</div>}
         <div className="grid gap-3">
           {shuffled.options.map((opt, idx) => (
             <AnswerOption
@@ -74,6 +90,7 @@ export const GameQuestion: React.FC<GameQuestionProps> = ({ question, onAnswered
               isIncorrect={answered && chosen === idx && !correct}
               showFeedback={answered}
               disabled={answered}
+              removed={isRemoved(idx)}
               onClick={() => choose(idx)}
             />
           ))}
