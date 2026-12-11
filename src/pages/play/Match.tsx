@@ -15,6 +15,7 @@ import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { dateKey, seededRandom, shuffleWith } from '../../game/random';
 import { generateCrossword } from '../../game/crossword';
+import { pickMatchRound } from '../../game/match';
 import { recordStudyActivity } from '../../lib/activity';
 import { readDailyActivity, remainingFreeQuestions, useFreeLimits } from '../../lib/plan';
 import glossaryRaw from '../../data/glossary';
@@ -35,23 +36,25 @@ export const Match: React.FC = () => {
   const reduceMotion = useReducedMotion();
 
   const [round, setRound] = useState(0);
+  /** term id -> round it last appeared in, so new rounds rotate through the pool instead of repeating. */
+  const lastShown = useRef(new Map<string, number>());
   const entries = useMemo(() => {
     const rng = seededRandom(`match:${subject}:${Date.now()}:${round}`);
     const pool = byTopic(GLOSSARY.filter((g) => matches(g.subjectCode)), topic);
     if (pool.length <= PAIRS) return shuffleWith(rng, pool);
+    // Today's crossword words are a tiebreaker only: preferring them away used to pin the
+    // few remaining terms of a topic into every round.
     const cwIds = new Set(
       generateCrossword(
         pool.map((g) => ({ id: g.id, answer: g.answer, clue: g.clue })),
         `daily:${subject}:${topic ?? 'all'}:${dateKey()}`,
       ).words.map((w) => w.id),
     );
-    const fresh = pool.filter((g) => !cwIds.has(g.id));
-    const ordered =
-      fresh.length >= PAIRS
-        ? shuffleWith(rng, fresh)
-        : [...shuffleWith(rng, fresh), ...shuffleWith(rng, pool.filter((g) => cwIds.has(g.id)))];
-    return ordered.slice(0, PAIRS);
+    return pickMatchRound(pool, PAIRS, rng, lastShown.current, cwIds);
   }, [subject, topic, round, scope]);
+  useEffect(() => {
+    entries.forEach((e) => lastShown.current.set(e.id, round));
+  }, [entries]);
   const terms = useMemo(() => shuffleWith(Math.random, entries), [entries]);
   const meanings = useMemo(() => shuffleWith(Math.random, entries), [entries]);
 
