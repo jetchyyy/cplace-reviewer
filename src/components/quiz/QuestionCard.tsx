@@ -13,6 +13,10 @@ interface QuestionCardProps {
   isBookmarked: boolean;
   onBookmarkToggle: () => void;
   onSelectOption: (optionIdx: number) => void;
+  /** Option indices removed by hints. */
+  removedOptions?: ReadonlySet<number>;
+  /** Rendered between the question and the choices (the hint bar). */
+  hintSlot?: React.ReactNode;
 }
 
 export const QuestionCard: React.FC<QuestionCardProps> = ({
@@ -22,6 +26,8 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
   isBookmarked,
   onBookmarkToggle,
   onSelectOption,
+  removedOptions,
+  hintSlot,
 }) => {
   const letters: ('A' | 'B' | 'C' | 'D')[] = ['A', 'B', 'C', 'D'];
 
@@ -65,6 +71,8 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
           {question.question}
         </p>
 
+        {hintSlot && <div className="-mt-2 mb-4">{hintSlot}</div>}
+
         {/* Option Choices */}
         <div className="grid grid-cols-1 gap-3">
           {question.options.map((option, idx) => {
@@ -83,6 +91,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                 showFeedback={showFeedback}
                 onClick={() => onSelectOption(idx)}
                 disabled={showFeedback}
+                removed={removedOptions?.has(idx)}
               />
             );
           })}

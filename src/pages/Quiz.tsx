@@ -7,6 +7,8 @@ import { Card } from '../components/common/Card';
 import { Timer } from '../components/quiz/Timer';
 import { ProgressBar } from '../components/quiz/ProgressBar';
 import { QuestionCard } from '../components/quiz/QuestionCard';
+import { HintBar } from '../components/play/HintBar';
+import { useChoiceHints } from '../hooks/useChoiceHints';
 import { ScoreModal } from '../components/quiz/ScoreModal';
 import { UpgradePrompt } from '../components/plan/UpgradePrompt';
 import { useQuiz } from '../hooks/useQuiz';
@@ -104,6 +106,10 @@ export const Quiz: React.FC = () => {
       saveDailyChallengeResult(track.id, score, quizQuestions.length);
     }
   }, [isDaily, isFinished, score, quizQuestions.length, track.id]);
+
+  // Hints for the current question: off in the Daily Challenge, locked once an answer is picked.
+  const hintQ = quizQuestions[currentIdx];
+  const hints = useChoiceHints(hintQ ? `${currentIdx}:${hintQ.id}` : 'none', hintQ?.options.length ?? 0, hintQ?.answer ?? -1, false);
 
   if (blocked) {
     return (
@@ -204,6 +210,8 @@ export const Quiz: React.FC = () => {
             isBookmarked={isBookmarked(currentQuestion.id)}
             onBookmarkToggle={() => toggleBookmark(currentQuestion.id)}
             onSelectOption={(idx) => selectAnswer(currentIdx, idx)}
+            removedOptions={hints.removed}
+            hintSlot={isDaily ? undefined : <HintBar hints={hints} disabled={hasSelected} />}
           />
 
           {/* Next / Submit buttons */}

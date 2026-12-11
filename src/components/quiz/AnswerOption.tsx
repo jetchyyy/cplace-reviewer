@@ -11,6 +11,8 @@ interface AnswerOptionProps {
   showFeedback: boolean;
   onClick: () => void;
   disabled?: boolean;
+  /** Taken out by a hint: shown struck through and not selectable. */
+  removed?: boolean;
 }
 
 export const AnswerOption: React.FC<AnswerOptionProps> = ({
@@ -22,12 +24,15 @@ export const AnswerOption: React.FC<AnswerOptionProps> = ({
   showFeedback,
   onClick,
   disabled = false,
+  removed = false,
 }) => {
   return (
     <button
       onClick={onClick}
-      disabled={disabled}
+      disabled={disabled || removed}
+      aria-label={removed ? `${letter}: removed by hint` : undefined}
       className={cn(
+        removed && "opacity-40 line-through pointer-events-none",
         "w-full text-left flex items-start gap-4 p-4 rounded-xl border font-sans text-sm font-medium transition-all duration-200 select-none",
         
         // Default Hover State

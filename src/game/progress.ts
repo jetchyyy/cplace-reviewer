@@ -1,5 +1,6 @@
 import type { SubjectCode } from '../types';
 import { SUBJECT_CODES } from '../types';
+import { coinsForEvent, COIN_WIN_BONUS } from './coins';
 import { advanceMissions, generateDailyMissions, type GameEvent, type Mission } from './missions';
 import { evaluateBadges } from './badges';
 import {
@@ -11,6 +12,10 @@ export const PROGRESS_KEY = 'cpa-game-progress';
 export interface GameProgress {
   version: 1;
   xp: number;
+  /** Spendable on hints; earned by answering (see game/coins.ts). */
+  coins: number;
+  /** Local date the Pro daily coin bonus was last claimed. */
+  coinBonusDate: string;
   badges: string[];
   missionsDate: string;
   missions: Mission[];
@@ -26,6 +31,8 @@ export function defaultProgress(): GameProgress {
   return {
     version: 1,
     xp: 0,
+    coins: 0,
+    coinBonusDate: '',
     badges: [],
     missionsDate: '',
     missions: [],
@@ -51,6 +58,8 @@ export function loadProgress(storage: Pick<Storage, 'getItem'>): GameProgress {
   if (!isObj(raw)) return p;
 
   p.xp = num(raw.xp, 0);
+  p.coins = Math.floor(num(raw.coins, 0));
+  if (typeof raw.coinBonusDate === 'string') p.coinBonusDate = raw.coinBonusDate;
   if (Array.isArray(raw.badges)) p.badges = raw.badges.filter((b): b is string => typeof b === 'string');
   if (typeof raw.missionsDate === 'string' && Array.isArray(raw.missions)) {
     const ms = raw.missions.filter(
@@ -169,6 +178,7 @@ export function applyEvent(p: GameProgress, event: GameEvent, ctx: { streak: num
 
   const xpGained = eventXp(event) + completedMissions.reduce((sum, m) => sum + m.reward, 0);
   next.xp = p.xp + xpGained;
+  next.coins = p.coins + coinsForEvent(event) + COIN_WIN_BONUS * completedMissions.length;
   const rankedUp = rankForXp(next.xp).rank.id !== rankForXp(p.xp).rank.id;
 
   const newBadges = evaluateBadges(next, ctx);

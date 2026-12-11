@@ -71,3 +71,33 @@ export function recordEvents(events: GameEvent[], opts: { storage?: Storage | nu
   }
   return result;
 }
+
+function commit(storage: Storage | null, progress: GameProgress): void {
+  if (storage) saveProgress(storage, progress);
+  if (typeof window !== 'undefined') {
+    window.dispatchEvent(new CustomEvent(SYNC_EVENT, { detail: { key: PROGRESS_KEY, value: progress } }));
+  }
+}
+
+/**
+ * Spends coins on a hint. Returns the updated progress, or null (and changes nothing) when the
+ * balance is too low.
+ */
+export function spendCoins(amount: number, opts: { storage?: Storage | null; today?: string } = {}): GameProgress | null {
+  const storage = opts.storage === undefined ? defaultStorage() : opts.storage;
+  const progress = readProgress({ storage, today: opts.today });
+  if (!Number.isFinite(amount) || amount < 0 || progress.coins < amount) return null;
+  const next = { ...progress, coins: progress.coins - amount };
+  commit(storage, next);
+  return next;
+}
+
+/** Grants the Pro daily coin bonus once per local date. Returns the coins added (0 if already claimed). */
+export function claimDailyCoinBonus(bonus: number, opts: { storage?: Storage | null; today?: string } = {}): number {
+  const storage = opts.storage === undefined ? defaultStorage() : opts.storage;
+  const today = opts.today ?? dateKey();
+  const progress = readProgress({ storage, today });
+  if (progress.coinBonusDate === today) return 0;
+  commit(storage, { ...progress, coins: progress.coins + bonus, coinBonusDate: today });
+  return bonus;
+}

@@ -97,7 +97,7 @@ export const Match: React.FC = () => {
         const secs = Math.max(1, Math.round((Date.now() - startedAt.current) / 1000));
         setSeconds(secs);
         setDone(true);
-        const r = record({ type: 'match_complete', subject, seconds: secs });
+        const r = record({ type: 'match_complete', subject, seconds: secs, pairs: entries.length });
         setXp(r.xpGained);
         recordStudyActivity({ questionsAnswered: entries.length, correct: entries.length, seconds: secs });
       }

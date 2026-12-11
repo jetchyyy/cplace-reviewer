@@ -8,7 +8,7 @@ export type GameId = 'run' | 'swipe' | 'match' | 'lightning' | 'crossword' | 'sn
 export type GameEvent =
   | { type: 'answer'; subject: SubjectCode; category: QuestionCategory; correct: boolean; combo: number; source: GameId | 'practice' | 'quiz' | 'mock' }
   | { type: 'run_complete'; correct: number; total: number }
-  | { type: 'match_complete'; subject: SubjectCode | 'ALL'; seconds: number }
+  | { type: 'match_complete'; subject: SubjectCode | 'ALL'; seconds: number; pairs?: number }
   | { type: 'lightning_complete'; subject: SubjectCode | 'ALL'; score: number }
   | { type: 'crossword_complete'; subject: SubjectCode | 'ALL'; hints: number }
   | { type: 'snl_win' }
