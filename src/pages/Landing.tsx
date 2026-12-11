@@ -30,8 +30,6 @@ const STATS = [
   { value: SITE_STATS.subjects, label: 'CPALE subjects' },
 ];
 
-/** Questions in the six CPALE subjects only (the stats strip also counts certifications). */
-const CPA_QS = SITE_SUBJECTS.reduce((n, s) => n + (SITE_STATS.questionsBySubject[s.code] ?? 0), 0);
 const MAX_SUBJECT_QS = Math.max(...SITE_SUBJECTS.map((s) => SITE_STATS.questionsBySubject[s.code] ?? 0));
 /** Subject cards are dealt in from a slight tilt, like cards off a deck. */
 const DEAL_TILT = [-6, 5, -4, 6, -5, 4];
@@ -343,8 +341,8 @@ export const Landing: React.FC = () => {
 
           {/* How CEEPA compares with other CPALE apps */}
           <section id="compare" className="scroll-mt-20 max-w-6xl mx-auto px-4 md:px-6 py-12">
-            <SectionHead eyebrow="Compare" title="CEEPA and other CPALE apps" />
-            <CompareSection plans={plans} questions={CPA_QS} flashcards={SITE_STATS.flashcards} games={SITE_GAMES.length} />
+            <SectionHead eyebrow="Compare" title="Why reviewees pick CEEPA" />
+            <CompareSection plans={plans} flashcards={SITE_STATS.flashcards} games={SITE_GAMES.length} />
           </section>
 
           {/* Pricing & referral strip */}

@@ -2,6 +2,7 @@ import React from 'react';
 import { Check, Minus } from 'lucide-react';
 import type { Plan } from '../../shared/billing';
 import { cn } from '../../lib/utils';
+import { FREE_LIMITS } from '../../lib/plan';
 import { fmt } from './tokens';
 import { Reveal } from './motion';
 
@@ -27,48 +28,56 @@ const COLUMNS: Column[] = [
   { name: 'CPALE Reviewer 2026', since: 'iPhone and iPad' },
 ];
 
-function rows(proFrom: number | null, questions: number, flashcards: number, games: number): { label: string; cells: Cell[] }[] {
+interface Prices {
+  monthly: number | null;
+  season: number | null;
+  student: number | null;
+}
+
+/**
+ * Only rows CEEPA wins outright. Competitor 6-month costs are their monthly price x 6
+ * (OneTake doesn't state a period, so its lowest listed price is used, which is still
+ * above our Season Pass).
+ */
+function rows(p: Prices, flashcards: number, games: number, freeDaily: number): { label: string; cells: Cell[] }[] {
+  const peso = (n: number | null) => (n ? `₱${fmt(n)}` : 'See pricing');
   return [
     {
-      label: 'Price',
-      cells: [
-        proFrom ? `Free plan, Pro from ₱${fmt(proFrom)}` : 'Free plan, Pro optional',
-        'Free plan (1 test a day), Premium ₱950 to ₱1,950',
-        '7-day trial, then ₱500 a month or ₱5,000 a year',
-        'Free app, Premium ₱349 a month or ₱2,990 a year',
-      ],
+      label: 'Pro for a month',
+      cells: [peso(p.monthly), 'Premium from ₱950', '₱500', '₱349'],
     },
     {
-      label: 'Questions',
-      cells: [`${fmt(roundDown(questions))}+ CPALE`, '10,000+', '80,000+ across CPALE, bar, LET and nursing', '3,000+ in Premium'],
+      label: 'A 6-month review season',
+      cells: [`${peso(p.season)}, one payment`, 'Premium from ₱950', '₱3,000 monthly, or ₱5,000 a year', '₱2,094 monthly, or ₱2,990 a year'],
     },
-    { label: 'Free plan', cells: [true, true, false, true] },
-    { label: 'Every answer explained', cells: [true, true, true, true] },
-    { label: 'Timed mock exams', cells: [true, true, 'Not listed', true] },
+    {
+      label: 'Student price',
+      cells: [p.student ? `${peso(p.student)} a month with a school email` : true, 'Not listed', 'Not listed', 'Not listed'],
+    },
+    {
+      label: 'Free plan',
+      cells: [`${freeDaily} questions a day, every subject and game`, '1 practice test a day', '7-day trial only', 'Premium needed for 3,000+ questions'],
+    },
     { label: 'Flashcards', cells: [`${fmt(roundDown(flashcards))}+`, 'Not listed', 'Not listed', 'Not listed'] },
     { label: 'Study games', cells: [`${games} games`, 'Not listed', 'Not listed', 'Not listed'] },
-    { label: 'Rankings', cells: [true, 'Premium only', true, 'Not listed'] },
-    { label: 'Works in a browser, no install', cells: [true, 'Not listed', 'Not listed', false] },
+    { label: 'Rankings on the free plan', cells: [true, 'Premium only', 'No free plan', 'Not listed'] },
+    { label: 'Works in a browser, no install', cells: [true, 'Not listed', 'Not listed', 'App only'] },
   ];
 }
 
 const roundDown = (n: number) => Math.floor(n / 100) * 100;
 
-export const CompareSection: React.FC<{ plans: Plan[] | null; questions: number; flashcards: number; games: number }> = ({
-  plans,
-  questions,
-  flashcards,
-  games,
-}) => {
-  const paid = (plans ?? []).map((p) => p.pricePhp ?? 0).filter((n) => n > 0);
-  const proFrom = paid.length ? Math.min(...paid) : null;
-  const data = rows(proFrom, questions, flashcards, games);
+export const CompareSection: React.FC<{ plans: Plan[] | null; flashcards: number; games: number }> = ({ plans, flashcards, games }) => {
+  // Live prices from the plans API; until they load (or if it fails) show today's prices.
+  // The intro line claims the Season Pass beats every app here: keep it under ₱950.
+  const price = (id: string, fallback: number) => plans?.find((p) => p.id === id)?.pricePhp ?? fallback;
+  const data = rows({ monthly: price('monthly', 199), season: price('season', 699), student: price('student', 99) }, flashcards, games, FREE_LIMITS.dailyQuestions);
 
   return (
     <>
       <Reveal from={{ y: 24 }}>
         <p className="max-w-2xl -mt-3 mb-8 text-slate-600 dark:text-slate-300">
-          Plenty of apps give you questions. CEEPA adds flashcards and games, runs in any browser, and lets you start free.
+          Six months of CEEPA Pro costs less than any other app here, and the free plan doesn't expire. You also get flashcards and games.
         </p>
       </Reveal>
 
