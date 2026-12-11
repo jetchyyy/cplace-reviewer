@@ -4,7 +4,7 @@ import { coinsForEvent, COIN_WIN_BONUS } from './coins';
 import { advanceMissions, generateDailyMissions, type GameEvent, type Mission } from './missions';
 import { evaluateBadges } from './badges';
 import {
-  crosswordReward, rankForXp, xpForAnswer, XP_BOSS_WIN, XP_DAILY_COMPLETE, XP_LIGHTNING_CORRECT, XP_MATCH_COMPLETE, XP_PUZZLE_CORRECT, XP_SNL_WIN,
+  crosswordReward, rankForXp, xpForAnswer, XP_CROSSWORD_WORD, XP_MATCH_PAIR, XP_SWIPE_GOT_IT, XP_BOSS_WIN, XP_DAILY_COMPLETE, XP_LIGHTNING_CORRECT, XP_MATCH_COMPLETE, XP_PUZZLE_CORRECT, XP_SNL_WIN,
 } from './xp';
 
 export const PROGRESS_KEY = 'cpa-game-progress';
@@ -113,6 +113,11 @@ function eventXp(e: GameEvent): number {
     case 'boss_win': return XP_BOSS_WIN;
     case 'daily_complete': return XP_DAILY_COMPLETE;
     case 'puzzle_complete': return XP_PUZZLE_CORRECT * Math.max(0, e.correct);
+    case 'swipe_review': return e.gotIt ? XP_SWIPE_GOT_IT : 0;
+    case 'round_exit': {
+      const per = { journal: XP_PUZZLE_CORRECT, hangman: XP_PUZZLE_CORRECT, spot: XP_PUZZLE_CORRECT, lightning: XP_LIGHTNING_CORRECT, match: XP_MATCH_PAIR, crossword: XP_CROSSWORD_WORD }[e.game];
+      return per * Math.max(0, e.correct);
+    }
     default: return 0;
   }
 }

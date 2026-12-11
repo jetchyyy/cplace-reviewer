@@ -82,3 +82,28 @@ describe('removing choices', () => {
     expect(removableChoices(4, 0, new Set([1]))).toEqual([2, 3]);
   });
 });
+
+describe('XP for every correct answer', () => {
+  it('Swipe Cards pays XP for "Got it" only', () => {
+    const s = memStorage();
+    expect(recordEvents([{ type: 'swipe_review', gotIt: true }], { storage: s, today }).xpGained).toBeGreaterThanOrEqual(5);
+    const before = loadProgress(s).xp;
+    recordEvents([{ type: 'swipe_review', gotIt: false }], { storage: s, today });
+    expect(loadProgress(s).xp - before).toBeLessThan(5 + 1); // only a mission reward could add more
+  });
+
+  it('leaving a round early still pays for correct answers, without counting a finished round', () => {
+    const s = memStorage();
+    const r = recordEvents([{ type: 'round_exit', game: 'spot', answered: 3, correct: 2 }], { storage: s, today });
+    expect(r.xpGained).toBe(20);
+    const p = loadProgress(s);
+    expect(p.counters.puzzles).toBe(0);
+    expect(p.best['spot:best']).toBeUndefined();
+    expect(p.coins).toBe(5);
+  });
+
+  it('pays nothing when nothing was answered correctly', () => {
+    const s = memStorage();
+    expect(recordEvents([{ type: 'round_exit', game: 'match', answered: 0, correct: 0 }], { storage: s, today }).xpGained).toBe(0);
+  });
+});

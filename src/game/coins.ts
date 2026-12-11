@@ -42,6 +42,8 @@ export function coinsForEvent(e: GameEvent): number {
       return (COIN_PER_ANSWER + COIN_CORRECT_BONUS) * Math.max(0, e.score);
     case 'puzzle_complete':
       return COIN_PER_ANSWER * Math.max(0, e.total) + COIN_CORRECT_BONUS * Math.max(0, e.correct);
+    case 'round_exit':
+      return COIN_PER_ANSWER * Math.max(0, e.answered) + COIN_CORRECT_BONUS * Math.max(0, e.correct);
     case 'crossword_complete':
       return COIN_WIN_BONUS * 2;
     case 'snl_win':

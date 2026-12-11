@@ -25,6 +25,12 @@ export const XP_BOSS_WIN = 80;
 export const XP_DAILY_COMPLETE = 30;
 /** Per correct item in a puzzle game round. */
 export const XP_PUZZLE_CORRECT = 10;
+/** Per "Got it" in Swipe Cards (self-graded, so less than a quiz answer). */
+export const XP_SWIPE_GOT_IT = 5;
+/** Per matched pair when leaving a Match round early (a full round of 6 pays XP_MATCH_COMPLETE). */
+export const XP_MATCH_PAIR = 5;
+/** Per solved word when leaving a Crossword early. */
+export const XP_CROSSWORD_WORD = 10;
 
 /** XP for a correct answer. `combo` counts consecutive correct answers including this one. */
 export function xpForAnswer(category: QuestionCategory, combo: number): number {

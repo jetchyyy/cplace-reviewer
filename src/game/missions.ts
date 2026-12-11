@@ -18,7 +18,15 @@ export type GameEvent =
   /** Today's Daily Challenge was finished; `date` is the local YYYY-MM-DD it was played for. */
   | { type: 'daily_complete'; date: string; score: number; total: number }
   /** A round of a puzzle game (Journal Entry Builder, Term Hangman, Spot the Error) ended. */
-  | { type: 'puzzle_complete'; game: 'journal' | 'hangman' | 'spot'; correct: number; total: number };
+  | { type: 'puzzle_complete'; game: 'journal' | 'hangman' | 'spot'; correct: number; total: number }
+  /**
+   * The player left a round before finishing it. Pays XP and coins for what they got right
+   * (and coins for what they answered) without counting as a finished round for missions,
+   * badges or best scores.
+   */
+  | { type: 'round_exit'; game: RoundExitGame; answered: number; correct: number };
+
+export type RoundExitGame = 'journal' | 'hangman' | 'spot' | 'lightning' | 'match' | 'crossword';
 
 export interface Mission {
   id: string;
