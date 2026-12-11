@@ -6526,5 +6526,1589 @@
     "difficulty": "hard",
     "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)",
     "reference": "RA 11199 Sec. 22(a)"
+  },
+  {
+    "id": "rfbt-409",
+    "category": "problem",
+    "question": "Clarissa bought a residential townhouse in Bulacan on installment from Malolos Homes Corp. She paid installments for 9 years, totaling P1,080,000 (including down payment and deposits). In March 2026, she defaulted. Under Section 3 of the Maceda Law (RA 6552), what is her statutory grace period without additional interest, and if the contract is cancelled after the grace period, how much cash surrender value must Malolos Homes Corp. refund?",
+    "options": [
+      "9 months grace period; P756,000 cash surrender value",
+      "9 months grace period; P540,000 cash surrender value",
+      "60 days grace period; P756,000 cash surrender value",
+      "9 months grace period; P810,000 cash surrender value"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 3 of RA 6552 (Maceda Law), a buyer who has paid at least two (2) years of installments is entitled to: (1) a grace period of one (1) month for every year of installment payments made without additional interest (9 years = 9 months, exercisable once every 5 years); and (2) if cancelled, a cash surrender value (CSV) equal to 50% of total payments made plus 5% per year AFTER five (5) years of installments, capped at 90%. Step 1: Years beyond 5 = 9 - 5 = 4 years. Step 2: CSV rate = 50% + (4 x 5%) = 70%. Step 3: CSV = P1,080,000 x 70% = P756,000. P540,000 omits the 5% annual increments after year 5, while P810,000 mistakenly adds 5% for 5 years instead of 4.",
+    "difficulty": "medium",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)",
+    "reference": "RA 6552 Sec. 3"
+  },
+  {
+    "id": "rfbt-410",
+    "category": "theory",
+    "question": "Which of the following real estate installment sales is EXPRESSLY EXCLUDED from the coverage of the Realty Installment Buyer Act (Maceda Law, RA 6552)?",
+    "options": [
+      "A residential condominium unit purchased by a private employee on a 10-year installment plan",
+      "An industrial lot or commercial building sold on installment",
+      "A residential subdivision lot purchased on a 5-year installment plan",
+      "A residential house and lot paid through down payment plus monthly amortizations"
+    ],
+    "answer": 1,
+    "explanation": "Section 3 of RA 6552 protects buyers of residential real estate on installment payments, expressly INCLUDING residential condominium apartments, but expressly EXCLUDING industrial lots, commercial buildings, and sales to tenants under the Agricultural Land Reform Code (RA 3844). Residential condominiums are a frequent distractor, but the statute explicitly brings them within its protection.",
+    "difficulty": "easy",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)",
+    "reference": "RA 6552 Sec. 3"
+  },
+  {
+    "id": "rfbt-411",
+    "category": "problem",
+    "question": "In February 2026, Bayanihan Logistics Inc. leased a commercial delivery truck from Quezon Fleet Corp. for P1,800,000 payable in 36 monthly installments of P50,000, with an option to buy the truck for P1 at the end of the lease term. After paying 10 installments, Bayanihan Logistics failed to pay three consecutive monthly installments. Quezon Fleet repossessed the truck and cancelled the contract, and now sues Bayanihan Logistics for the remaining P1,300,000 balance. Under the Civil Code, can Quezon Fleet recover the P1,300,000 balance?",
+    "options": [
+      "Yes, because the Recto Law applies only to sales of personal property and never to lease contracts",
+      "Yes, because the lessor may simultaneously cancel the lease and collect all remaining rentals as liquidated damages",
+      "No, because Article 1485 extends the Recto Law to leases of personal property with an option to buy when the lessor deprives the lessee of possession, and the remedies under Article 1484 are alternative, not cumulative",
+      "No, because the buyer had not yet paid at least two years of installments"
+    ],
+    "answer": 2,
+    "explanation": "Article 1485 of the Civil Code expressly applies Article 1484 (Recto Law) to contracts purporting to be leases of personal property with an option to buy whenever the lessor has deprived the lessee of the possession or enjoyment of the thing. Under Article 1484, the vendor's three remedies (exact fulfillment, cancel the sale upon failure to pay two or more installments, or foreclose the chattel mortgage) are ALTERNATIVE, not cumulative. Having repossessed the truck and cancelled the contract, Quezon Fleet is barred from suing for the unpaid balance. The two-year installment rule belongs to the Maceda Law (real estate), not the Recto Law.",
+    "difficulty": "hard",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)",
+    "reference": "Civil Code Arts. 1484, 1485"
+  },
+  {
+    "id": "rfbt-412",
+    "category": "problem",
+    "question": "On April 2, 2026, Ernesto sold his specific vintage espresso machine to Felipe for P180,000 under a private (unnotarized) written contract, agreeing to deliver it on April 10, 2026. On April 5, 2026, Ernesto sold and physically delivered the same espresso machine to Graciela, who paid P190,000 in cash and had no knowledge of the earlier sale to Felipe. Under Article 1544 of the Civil Code, who has the better right to the espresso machine?",
+    "options": [
+      "Felipe, because his contract of sale bears the oldest date",
+      "Felipe, because ownership of movable property passes automatically upon perfection of the sale",
+      "Both Felipe and Graciela as co-owners in proportion to the prices they paid",
+      "Graciela, because in a double sale of movable property, ownership transfers to the vendee who first takes possession in good faith"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 1544, paragraph 1 of the Civil Code, if the same movable property is sold to different vendees, ownership transfers to the person who may have FIRST TAKEN POSSESSION thereof in good faith. Because Felipe's contract was a private instrument with no delivery yet, he had neither actual nor constructive possession. Graciela took actual possession in good faith first and therefore acquires ownership; Felipe's remedy is an action for damages against Ernesto. Oldest title only breaks a tie for immovables when there is neither registration nor possession in good faith.",
+    "difficulty": "medium",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)",
+    "reference": "Civil Code Art. 1544"
+  },
+  {
+    "id": "rfbt-413",
+    "category": "theory",
+    "question": "Under Article 1467 of the Civil Code, when is a contract for the delivery of an article to be manufactured classified as a CONTRACT FOR A PIECE OF WORK rather than a contract of sale?",
+    "options": [
+      "When the goods are to be manufactured specially for the customer upon his special order, and not for the general market",
+      "Whenever the goods are not yet on hand at the time the contract is entered into",
+      "Whenever the labor cost is lower than the cost of raw materials",
+      "Whenever the buyer pays a down payment before manufacturing begins"
+    ],
+    "answer": 0,
+    "explanation": "Article 1467 adopts the Massachusetts rule: a contract for the delivery at a certain price of an article that the vendor in the ordinary course of business manufactures or procures for the general market—whether on hand at the time or not—is a contract of SALE. Only when the goods are to be manufactured specially for the customer upon his special order, and not for the general market, is it a contract for a PIECE OF WORK. Mere unavailability on hand at perfection does not convert a sale into a piece-of-work contract.",
+    "difficulty": "easy",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)",
+    "reference": "Civil Code Art. 1467"
+  },
+  {
+    "id": "rfbt-414",
+    "category": "problem",
+    "question": "In May 2026, Domingo sold a fenced agricultural parcel of land in Batangas to Beatriz for a lump sum of P6,000,000. The deed specified the exact four boundaries of the property and stated its area as \"approximately 2,000 square meters.\" A geodetic survey later showed that the land within those boundaries actually measures 2,180 square meters. Domingo demands an additional P540,000 for the excess 180 square meters. Under Article 1542 of the Civil Code, is Domingo entitled to the price increase?",
+    "options": [
+      "Yes, because the excess area is 9%, which allows proportional price adjustment",
+      "No, because in a sale of real estate for a lump sum (a cuerpo cierto), there is no increase or decrease in price even if the actual area exceeds or falls short of that stated in the contract",
+      "Yes, unless Beatriz elects to rescind the entire contract",
+      "No, but Domingo may retain the excess 180 square meters for himself"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 1542 of the Civil Code, in a sale of real estate made for a lump sum (a cuerpo cierto) rather than at a rate per unit of measure, there shall be NO increase or decrease of the price even if there is a greater or lesser area than stated in the contract. Furthermore, the vendor is bound to deliver everything included within the stated boundaries, even when it exceeds the stated area. The proportional adjustment and 1/10 rescission rules under Articles 1539–1540 apply only to sales at a rate per unit of measure.",
+    "difficulty": "medium",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)",
+    "reference": "Civil Code Art. 1542"
+  },
+  {
+    "id": "rfbt-415",
+    "category": "theory",
+    "question": "Under Articles 1490 and 1491 of the Civil Code on relative incapacity to buy, which of the following sales is PROHIBITED and VOID?",
+    "options": [
+      "An agent purchasing his principal's delivery van with the principal's express written consent",
+      "Spouses governed by a marriage settlement of complete separation of property selling a parcel of land to each other",
+      "A lawyer purchasing a parcel of land that is the subject of a pending ownership dispute in which the lawyer represents the seller",
+      "A 20-year-old university student purchasing a laptop on installment without parental consent"
+    ],
+    "answer": 2,
+    "explanation": "Article 1491(5) strictly prohibits justices, judges, prosecuting attorneys, clerks of court, and lawyers from acquiring by purchase—even at a public or judicial auction—property and rights in litigation before the court within whose jurisdiction they exercise their functions or in which they take part by virtue of their profession; such sales are void as against public policy. By contrast, an agent may validly buy property entrusted to him if the principal consents (Art. 1491(2)), spouses with separation of property may sell to each other (Art. 1490(1)), and a 20-year-old is already of legal age (18).",
+    "difficulty": "medium",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)",
+    "reference": "Civil Code Arts. 1490, 1491"
+  },
+  {
+    "id": "rfbt-416",
+    "category": "problem",
+    "question": "In January 2026, Teodoro sold a parcel of land in Cavite to Marisol for P4,000,000. In the deed, Marisol expressly waived the warranty against eviction WITHOUT knowing of any risk of eviction (waiver consciente). Teodoro acted in good faith. A year later, a third party won a final judgment evicting Marisol based on a prior title, when the land had a fair value of P4,500,000. Under Article 1554 of the Civil Code, how much must Teodoro pay Marisol?",
+    "options": [
+      "P0, because any express waiver of the warranty against eviction totally exempts the vendor from liability",
+      "P4,000,000, limited strictly to the original purchase price paid by Marisol",
+      "P4,500,000 plus income or fruits, litigation costs, and moral damages",
+      "P4,500,000, representing solely the value of the land at the time of eviction"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 1554 of the Civil Code, if the vendee renounced the warranty against eviction WITHOUT knowledge of the risks of eviction (waiver consciente), the vendor is NOT totally absolved; the vendor must still pay ONLY the value that the thing sold had AT THE TIME OF THE EVICTION (P4,500,000)—without liability for fruits, costs, or damages. Total exemption (P0) applies only to a waiver intencionada, where the vendee waived the warranty WITH knowledge of the risks of eviction and assumed its consequences. Full damages under Article 1555 apply only when there was no waiver.",
+    "difficulty": "hard",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)",
+    "reference": "Civil Code Art. 1554"
+  },
+  {
+    "id": "rfbt-417",
+    "category": "theory",
+    "question": "Under Article 1502 of the Civil Code, how does a \"sale or return\" differ from a \"sale on trial or approval\" with respect to the transfer of ownership?",
+    "options": [
+      "In a \"sale or return,\" ownership passes to the buyer upon delivery (subject to revesting in the seller upon return); in a \"sale on trial or approval,\" ownership passes only when the buyer signifies approval or retains the goods beyond the fixed or reasonable time without rejecting them",
+      "In a \"sale or return,\" ownership stays with the seller until full payment; in a \"sale on trial or approval,\" ownership passes immediately upon delivery",
+      "In both contracts, ownership passes only after the buyer pays the entire purchase price in cash",
+      "In a \"sale or return,\" the risk of loss stays with the seller during the return period; in a \"sale on trial or approval,\" the risk of loss immediately shifts to the buyer upon delivery"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1502 of the Civil Code, in a \"sale or return,\" the transaction is subject to a resolutory condition: ownership (and therefore risk of loss under res perit domino) passes to the buyer upon delivery, though the buyer may revest ownership in the seller by returning or tendering the goods within the stipulated or reasonable time. In a \"sale on trial, approval, or satisfaction,\" the transaction is subject to a suspensive condition: ownership remains with the seller until the buyer signifies approval/acceptance or retains the goods past the fixed or reasonable period without giving notice of rejection.",
+    "difficulty": "easy",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)",
+    "reference": "Civil Code Art. 1502"
+  },
+  {
+    "id": "rfbt-418",
+    "category": "problem",
+    "question": "On March 15, 2026, Danilo sold his farmland in Laguna to Elena under a pacto de retro sale, expressly stipulating that Danilo may repurchase the land within fifteen (15) years from the date of the contract. Under Article 1606 of the Civil Code, what is the legal effect of this 15-year stipulation?",
+    "options": [
+      "The entire pacto de retro sale is void for violating the statutory ceiling",
+      "The stipulation is valid only up to ten (10) years (until March 15, 2036), and the excess of five (5) years is void",
+      "The repurchase period is automatically reduced to four (4) years as if no period were agreed upon",
+      "The 15-year period is fully valid under the principle of autonomy of contracts"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 1606 of the Civil Code, if the parties agree on a period for conventional redemption, the period CANNOT exceed ten (10) years. Where a stipulation fixes a period longer than ten years, the contract is not voided; instead, the period is reduced to the statutory maximum of 10 years, and only the excess (here, 5 years) is void. The 4-year default period applies only when there is NO express agreement on the period of repurchase.",
+    "difficulty": "medium",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)",
+    "reference": "Civil Code Art. 1606"
+  },
+  {
+    "id": "rfbt-419",
+    "category": "problem",
+    "question": "Bonifacio owns a 0.8-hectare irrigated rice field in Nueva Ecija bounded directly by two adjoining rural landowners: Mateo (who owns a 3-hectare lot) and Natividad (who owns a 1.5-hectare lot), with no brooks, drains, ravines, or roads separating the lots. In June 2026, Bonifacio sold his 0.8-hectare field to Oscar, who already owns several rural lots in the province. Both Mateo and Natividad timely seek to exercise legal redemption under Article 1621 of the Civil Code. Who should be preferred?",
+    "options": [
+      "Neither Mateo nor Natividad, because legal redemption applies only to co-owners and never to adjoining landowners",
+      "Mateo, because the owner of the larger adjoining land can consolidate the farm more efficiently",
+      "Natividad, because when two or more adjoining rural landowners seek to redeem a rural lot not exceeding one hectare, the owner of the adjoining land of smaller area is preferred",
+      "Both Mateo and Natividad must redeem the 0.8-hectare lot in equal shares"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 1621 of the Civil Code, owners of adjoining lands have the right of legal redemption when a piece of rural land whose area does NOT exceed one hectare (here, 0.8 hectare) is alienated, unless the grantee does not own any rural land (Oscar already owns rural lots, so redemption applies). When two or more adjoining owners desire to exercise the right at the same time, the owner of the adjoining land of SMALLER area (Natividad's 1.5 hectares vs. Mateo's 3 hectares) is preferred; only if both have the same area does priority go to the one who first requested redemption.",
+    "difficulty": "medium",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)",
+    "reference": "Civil Code Art. 1621"
+  },
+  {
+    "id": "rfbt-420",
+    "category": "theory",
+    "question": "In a contract of sale of immovable property where the parties stipulated that rescission shall automatically take place upon the buyer's failure to pay the price on the due date, up to what point may the buyer STILL pay and prevent rescission under Article 1592 of the Civil Code?",
+    "options": [
+      "Only until 11:59 PM on the stipulated due date, because automatic rescission operates ipso jure",
+      "At any time before the court issues a final judgment of rescission, even after a notarial demand has been served",
+      "Within 60 days after default, regardless of whether a judicial demand was already filed",
+      "Even after the expiration of the stipulated period, for as long as no demand for rescission has been made upon the buyer either judicially or by a notarial act"
+    ],
+    "answer": 3,
+    "explanation": "Article 1592 of the Civil Code provides that in a sale of immovable property—even if automatic rescission upon default is stipulated—the vendee may still pay after the period expires as long as no demand for rescission has been made upon him either judicially or by a notarial act. Once such judicial or notarial demand is made, however, the court may no longer grant the vendee a new term. Note that Article 1592 applies to a contract of sale (where ownership passes), not a mere contract to sell, which for residential installment sales is governed by RA 6552.",
+    "difficulty": "hard",
+    "topic": "Law on Sales (Civil Code, Recto & Maceda Laws)",
+    "reference": "Civil Code Art. 1592"
+  },
+  {
+    "id": "rfbt-421",
+    "category": "theory",
+    "question": "Under Article 68(f) of the Consumer Act of the Philippines (RA 7394), what remedies are available to a consumer in case of breach of an EXPRESS warranty, and within what period must repair work be completed if repair is elected?",
+    "options": [
+      "The consumer may elect to have the goods repaired (which must be made to conform within 30 days) or to have the purchase price refunded by the warrantor",
+      "The consumer is strictly limited to repair and may demand a refund only after four failed repair attempts",
+      "The consumer may only demand a store credit voucher valid for 90 days",
+      "The consumer must first file a criminal complaint with the DOJ before demanding repair or refund"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 68(f)(1) of RA 7394, in case of breach of an express warranty, the consumer may elect either to have the goods repaired or to have its purchase price refunded by the warrantor. If the consumer elects repair, the warranty work must be made to conform to the express warranty within thirty (30) days by the warrantor or his representative (which may be extended only for conditions beyond the warrantor's control). The four-repair-attempt rule applies specifically to brand-new motor vehicles under the Philippine Lemon Law (RA 10642), not general consumer goods under RA 7394.",
+    "difficulty": "easy",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)",
+    "reference": "RA 7394 Art. 68(f)"
+  },
+  {
+    "id": "rfbt-422",
+    "category": "problem",
+    "question": "In April 2026, Luzon Appliances Inc. manufactured an electric kettle that passed all safety checks. A consumer bought a unit from an unauthorized street vendor who had tampered with the wiring and bypassed the thermal fuse, causing a short circuit that burned the consumer. Under Article 97 of the Consumer Act of the Philippines (RA 7394), can Luzon Appliances Inc. avoid strict product liability?",
+    "options": [
+      "No, because strict product liability under Article 97 is absolute and admits of no statutory defenses",
+      "Yes, if Luzon Appliances proves that the kettle had no defect when placed on the market and that the third party who tampered with it is solely at fault",
+      "Yes, merely by proving that it had no direct contractual privity with the injured consumer",
+      "No, unless the consumer signed a written waiver of warranty at the time of purchase"
+    ],
+    "answer": 1,
+    "explanation": "While Article 97 of RA 7394 imposes strict liability on manufacturers, producers, and importers regardless of fault or contractual privity, paragraph 3 explicitly provides three defenses—the manufacturer shall NOT be held liable when it evidences: (1) that it did not place the product on the market; (2) that although it placed the product on the market, the product has NO defect; or (3) that the consumer or a THIRD PARTY is solely at fault. Lack of privity is not a defense under Article 97, and strict liability is not absolute because these three statutory defenses exist.",
+    "difficulty": "medium",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)",
+    "reference": "RA 7394 Art. 97"
+  },
+  {
+    "id": "rfbt-423",
+    "category": "theory",
+    "question": "Under Article 52 of the Consumer Act of the Philippines (RA 7394), when is a sales act or practice considered \"unfair or unconscionable\"?",
+    "options": [
+      "Whenever a retailer sells a product at a higher price than its closest competitor",
+      "Whenever a seller refuses to accept returns of non-defective items bought on impulse",
+      "Whenever a producer, manufacturer, distributor, supplier, or seller takes advantage of the consumer's physical or mental infirmity, ignorance, illiteracy, lack of time, or general conditions to induce a transaction grossly inimical to the consumer or grossly one-sided in the seller's favor",
+      "Only when the seller fails to issue a BIR-registered invoice"
+    ],
+    "answer": 2,
+    "explanation": "Article 52 of RA 7394 defines an unfair or unconscionable sales act or practice as one where the seller takes advantage of the consumer's physical or mental infirmity, ignorance, illiteracy, lack of time, or the general conditions of the environment or surroundings to induce the consumer into a sales or lease transaction that is grossly inimical to the consumer's interests or grossly one-sided in favor of the seller. By contrast, merely charging a higher price than a competitor or refusing change-of-mind returns of non-defective goods is not unlawful under RA 7394.",
+    "difficulty": "easy",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)",
+    "reference": "RA 7394 Art. 52"
+  },
+  {
+    "id": "rfbt-424",
+    "category": "theory",
+    "question": "Under Section 7 of the Philippine Lemon Law (RA 10642), after a consumer validly serves a notice of availment of Lemon Law rights and brings the motor vehicle in for the final repair attempt, what must the manufacturer, distributor, authorized dealer, or retailer provide to compensate for the non-usage of the vehicle during repair?",
+    "options": [
+      "A reasonable daily transportation allowance or a service vehicle, at the option of the manufacturer, distributor, authorized dealer, or retailer",
+      "A full refund of the first year's comprehensive motor insurance premium",
+      "A brand-new replacement vehicle immediately on the first day of repair",
+      "Nothing, because compensation applies only after the DTI issues a formal adjudication order"
+    ],
+    "answer": 0,
+    "explanation": "Section 7 of RA 10642 mandates that during the period of repair and availment of Lemon Law rights, to compensate the consumer for non-usage of the vehicle, the manufacturer, distributor, authorized dealer, or retailer shall provide either a reasonable daily transportation allowance (an amount covering the cost of air-conditioned taxi fare or an agreed amount) OR a service vehicle, at the option of the manufacturer/distributor/dealer/retailer. Immediate replacement is only a remedy if the nonconformity remains unresolved after the final repair attempt.",
+    "difficulty": "medium",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)",
+    "reference": "RA 10642 Sec. 7"
+  },
+  {
+    "id": "rfbt-425",
+    "category": "theory",
+    "question": "Under Article 6 of the Consumer Act of the Philippines (RA 7394), which government department is designated as the primary implementing agency with respect to food, drugs, cosmetics, medical devices, and hazardous substances?",
+    "options": [
+      "Department of Trade and Industry (DTI)",
+      "Department of Health (DOH)",
+      "Department of Agriculture (DA)",
+      "Philippine Competition Commission (PCC)"
+    ],
+    "answer": 1,
+    "explanation": "Article 6 of RA 7394 allocates primary implementation among three departments: (1) Department of Health (DOH) (acting through the FDA) for food, drugs, cosmetics, devices, and substances; (2) Department of Agriculture (DA) for products related to agriculture; and (3) Department of Trade and Industry (DTI) for all other consumer products not specified under DOH or DA. Many examinees default to DTI for all RA 7394 matters, overlooking DOH's jurisdiction over food, drugs, cosmetics, and devices.",
+    "difficulty": "medium",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)",
+    "reference": "RA 7394 Art. 6"
+  },
+  {
+    "id": "rfbt-426",
+    "category": "problem",
+    "question": "In 2026, three competing cement manufacturers in the Visayas entered into an agreement dividing the region into three exclusive sales territories—Cebu for Firm A, Iloilo for Firm B, and Bacolod for Firm C—so that none of them would sell in the others' territories (outside of any auction or bidding). Under Section 14 of the Philippine Competition Act (RA 10667), how is this territorial market-sharing agreement classified?",
+    "options": [
+      "It is lawful as long as no single firm holds a 50% market share",
+      "It is per se prohibited under Section 14(a), requiring no showing of anti-competitive object or effect",
+      "It is prohibited under Section 14(b) if it has the object or effect of substantially preventing, restricting, or lessening competition",
+      "It is classified solely as an abuse of dominant position under Section 15"
+    ],
+    "answer": 2,
+    "explanation": "A critical distinction under Section 14 of RA 10667 is that ONLY two agreements between competitors are per se prohibited under Section 14(a): (1) price fixing and (2) bid rigging (fixing price at an auction or bidding, including bid-rigging market allocation). By contrast, dividing or sharing the market by territory, volume, or customers OUTSIDE of bidding falls under Section 14(b)(2), which is prohibited when it has the \"object or effect of substantially preventing, restricting, or lessening competition.\" Section 15 covers unilateral abuse of dominance, not horizontal agreements.",
+    "difficulty": "medium",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)",
+    "reference": "RA 10667 Sec. 14(a), 14(b)"
+  },
+  {
+    "id": "rfbt-427",
+    "category": "theory",
+    "question": "Under Section 3 of the Philippine Competition Act (RA 10667), which of the following is EXPRESSLY EXCLUDED from the scope and application of the Act?",
+    "options": [
+      "Foreign corporations whose acts committed abroad have direct, substantial, and reasonably foreseeable effects on Philippine commerce",
+      "Government-owned or controlled corporations engaged in commercial trade",
+      "Small and medium enterprises participating in a local price-fixing cartel",
+      "Combinations or activities of workers or employees, or agreements with their employers, designed solely to facilitate collective bargaining regarding conditions of employment"
+    ],
+    "answer": 3,
+    "explanation": "Section 3 of RA 10667 explicitly provides that the Act shall NOT apply to the combinations or activities of workers or employees, nor to agreements or arrangements with their employers, when designed solely to facilitate collective bargaining in respect of conditions of employment. On the other hand, Section 3 expressly extends the Act extraterritorially to international trade and acts committed outside the Philippines that have direct, substantial, and reasonably foreseeable effects on Philippine trade, industry, or commerce (the effects doctrine).",
+    "difficulty": "easy",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)",
+    "reference": "RA 10667 Sec. 3"
+  },
+  {
+    "id": "rfbt-428",
+    "category": "problem",
+    "question": "Visayas Packaging Corp. holds a 68% share in the Philippine corrugated box market. In 2026, it deliberately sold corrugated boxes below cost for eight consecutive months with the object of driving two smaller regional competitors out of the market, intending to hike prices once they exit. Under Section 15 of the Philippine Competition Act (RA 10667), what prohibited act is Visayas Packaging Corp. committing?",
+    "options": [
+      "Abuse of dominant position through predatory pricing (selling goods below cost with the object of driving competition out of the relevant market)",
+      "Per se unlawful price fixing under Section 14(a)",
+      "Permissible aggressive price competition, since low prices always benefit consumers under RA 10667",
+      "Unlawful gun-jumping under Section 17"
+    ],
+    "answer": 0,
+    "explanation": "Section 15(a) of RA 10667 expressly prohibits an entity from abusing its dominant position by \"selling goods or services below cost with the object of driving competition out of the relevant market\" (predatory pricing). While the PCC considers whether a below-cost price was set in good faith merely to meet a competitor's lower price, deliberate below-cost pricing aimed at eliminating rivals violates Section 15(a). Price fixing (Sec. 14(a)) requires an agreement among competitors, whereas predatory pricing here is unilateral conduct by a dominant firm.",
+    "difficulty": "hard",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)",
+    "reference": "RA 10667 Sec. 15(a)"
+  },
+  {
+    "id": "rfbt-429",
+    "category": "theory",
+    "question": "Under Section 21 of the Philippine Competition Act (RA 10667), a merger or acquisition that would otherwise substantially prevent, restrict, or lessen competition may still be EXEMPTED from prohibition if the parties establish which statutory ground?",
+    "options": [
+      "That both merging corporations are 100% Filipino-owned",
+      "That the concentration brings about gains in efficiencies greater than the effects of any limitation on competition, OR that a party faces actual or imminent financial failure and the merger is the least anti-competitive alternative (failing firm defense)",
+      "That the merging companies voluntarily donated 5% of their annual net income to charity",
+      "That the merger was approved by a unanimous vote of both corporations' boards of directors"
+    ],
+    "answer": 1,
+    "explanation": "Section 21 of RA 10667 sets forth two express statutory exemptions from the prohibition against anti-competitive mergers and acquisitions: (a) Efficiency gains—the concentration has brought about or is likely to bring about gains in efficiencies that are greater than the effects of any limitation on competition; OR (b) Failing firm defense—a party to the merger or acquisition is faced with actual or imminent financial failure, and the agreement represents the least anti-competitive arrangement among the known alternative uses for the failing entity's assets. Corporate nationality or board unanimity does not exempt an anti-competitive merger.",
+    "difficulty": "medium",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)",
+    "reference": "RA 10667 Sec. 21"
+  },
+  {
+    "id": "rfbt-430",
+    "category": "problem",
+    "question": "Following an investigation in 2026, the Philippine Competition Commission found that MegaTel Corp. unilaterally abused its dominant position under Section 15 of RA 10667 by imposing unfair tying conditions on distributors. A rival firm demands that the DOJ criminally prosecute MegaTel's executives for imprisonment under Section 30 of RA 10667. Does criminal imprisonment under Section 30 apply to MegaTel's violation?",
+    "options": [
+      "Yes, because all violations of Sections 14, 15, and 20 of RA 10667 carry mandatory imprisonment of 2 to 7 years",
+      "Yes, provided the PCC first revokes MegaTel's corporate franchise",
+      "No, because criminal penalties (imprisonment of 2 to 7 years and fine) under Section 30 apply ONLY to anti-competitive agreements under Section 14(a) and Section 14(b), whereas abuse of dominant position under Section 15 carries administrative penalties",
+      "No, because RA 10667 imposes no criminal penalties for any violation whatsoever"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 30 of RA 10667, criminal penalties—imprisonment from two (2) to seven (7) years and a fine of P50,000,000 to P250,000,000—apply ONLY to entities and responsible officers who enter into anti-competitive agreements prohibited under Section 14(a) (price fixing, bid rigging) and Section 14(b) (output restriction, market allocation). Unilateral abuse of dominant position (Section 15), catch-all agreements under Section 14(c), and anti-competitive mergers (Section 20) are subject to administrative fines and remedies under Section 29, not criminal imprisonment under Section 30.",
+    "difficulty": "hard",
+    "topic": "Consumer Protection & Philippine Competition Act (RA 7394, RA 10667)",
+    "reference": "RA 10667 Secs. 15, 29, 30"
+  },
+  {
+    "id": "rfbt-431",
+    "category": "problem",
+    "question": "In January 2026, Cebu Hardware Trading Inc. submitted a complete RENEWAL application for its annual city business permit, paid all required fees, and received an acknowledgment receipt. The city's Citizen's Charter classifies permit renewal as a simple transaction (3 working days). Ten working days elapsed without any action or prior notice of extension from the city licensing office. Under Section 10 of RA 11032 (Ease of Doing Business Act), what is the legal status of the company's existing business permit?",
+    "options": [
+      "It is deemed automatically expired and the business must immediately cease operations",
+      "It is deemed automatically converted into a permanent lifetime license",
+      "The company must pay a double renewal fee to trigger a second 3-day processing period",
+      "The existing business permit is deemed AUTOMATICALLY EXTENDED upon the agency's failure to act within the prescribed period"
+    ],
+    "answer": 3,
+    "explanation": "Section 10 of RA 11032 distinguishes between original and renewal applications when a government agency fails to approve or disapprove within the prescribed processing time (given complete requirements and payment of fees): an ORIGINAL application is deemed automatically APPROVED, whereas an application for RENEWAL of an existing license, clearance, permit, certification, or authorization results in the AUTOMATIC EXTENSION of the existing permit or license. Inaction never causes automatic expiration or penalizes a compliant applicant.",
+    "difficulty": "easy",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
+    "reference": "RA 11032 Sec. 10"
+  },
+  {
+    "id": "rfbt-432",
+    "category": "theory",
+    "question": "Under Section 7 of the New Government Procurement Act (RA 12009), what is the mandatory planning prerequisite before any procuring entity may undertake a procurement activity?",
+    "options": [
+      "Prior approval of the procurement contract by the Commission on Audit (COA)",
+      "Prior publication of the winning bidder's name in a newspaper of general circulation",
+      "Prior certification from the Anti-Red Tape Authority (ARTA)",
+      "All procurement must be within the approved budget of the procuring entity and undertaken strictly in accordance with an approved Annual Procurement Plan (APP)"
+    ],
+    "answer": 3,
+    "explanation": "RA 12009 (NGPA) strictly mandates that all procurement shall be within the approved budget of the procuring entity and that NO procurement shall be undertaken unless it is in accordance with the approved Annual Procurement Plan (APP), including any duly approved supplemental or updated APP, which must be posted on PhilGEPS and the agency's website. COA performs post-audit rather than prior contract approval, and ARTA implements RA 11032 rather than approving procurement plans.",
+    "difficulty": "easy",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
+    "reference": "RA 12009 (New Government Procurement Act) and its IRR"
+  },
+  {
+    "id": "rfbt-433",
+    "category": "theory",
+    "question": "Under the New Government Procurement Act (RA 12009), how are bids submitted and evaluated during bid opening in Competitive Bidding?",
+    "options": [
+      "Bidders submit Technical and Financial components simultaneously in two separate sealed envelopes (or encrypted electronic files); the BAC opens the Technical component first using a non-discretionary \"pass/fail\" criterion and opens the Financial component only for bidders who pass",
+      "Bidders submit only a single envelope containing the bid price, and technical qualifications are checked only after the contract is signed",
+      "The BAC opens the Financial component first so it can immediately disqualify all bids above the lowest price before checking technical compliance",
+      "Bidders verbally announce their bid prices during an open auction chaired by the Head of the Procuring Entity"
+    ],
+    "answer": 0,
+    "explanation": "Under RA 12009 (NGPA), competitive bidding employs the two-envelope (or two-component electronic) system: bidders submit their Technical Component (eligibility, technical specifications, bid security) and Financial Component (bid price) simultaneously. During bid opening, the BAC evaluates the Technical Component first using a non-discretionary \"pass/fail\" criterion, and only bidders rated \"passed\" have their Financial Component opened. Opening the financial proposal first is prohibited because price must not bias the objective evaluation of technical compliance.",
+    "difficulty": "easy",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
+    "reference": "RA 12009 (New Government Procurement Act) and its IRR"
+  },
+  {
+    "id": "rfbt-434",
+    "category": "problem",
+    "question": "During competitive bidding in May 2026 for a P25,000,000 provincial hospital upgrade, the Bids and Awards Committee (BAC) uncovered prima facie evidence of bid-rigging collusion among all three participating contractors. Under the Reservation Clause of the New Government Procurement Act (RA 12009), may the Head of the Procuring Entity (HoPE) reject all bids and declare a failure of bidding?",
+    "options": [
+      "No, because once bids are opened, the HoPE is ministerially compelled to award the contract to the lowest bidder",
+      "Yes, because the HoPE reserves the right to reject any and all bids, declare a failure of bidding, or not award the contract when there is prima facie evidence of collusion among bidders or between bidders and public officers",
+      "No, unless the Commission on Audit first issues a Notice of Disallowance",
+      "Yes, but only after paying each disqualified bidder liquidated damages equal to 5% of the ABC"
+    ],
+    "answer": 1,
+    "explanation": "Under the Reservation Clause of RA 12009 (NGPA), the Head of the Procuring Entity (HoPE) reserves the right to reject any and all bids, declare a failure of bidding, or not award the contract in three situations: (1) prima facie evidence of collusion between appropriate public officers/employees, between the BAC and any bidder, or among bidders; (2) failure of the BAC to follow prescribed bidding procedures; or (3) any justifiable and reasonable ground where awarding the contract will not redound to the benefit of the government. The government incurs no liability to bidders when validly invoking the Reservation Clause.",
+    "difficulty": "medium",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
+    "reference": "RA 12009 (New Government Procurement Act) and its IRR"
+  },
+  {
+    "id": "rfbt-435",
+    "category": "theory",
+    "question": "Under the New Government Procurement Act (RA 12009), when is the newly introduced procurement modality of \"Competitive Dialogue\" appropriately used?",
+    "options": [
+      "For routine purchases of ordinary office paper and printer ink below P50,000",
+      "Whenever the Head of the Procuring Entity wants to award a contract privately to a single preferred friend without advertising",
+      "For complex or innovative procurements (such as sophisticated IT systems or complex infrastructure) where the procuring entity cannot objectively define technical specifications in advance and conducts structured dialogues with shortlisted bidders to develop solutions before inviting final bids",
+      "Only during declared states of national calamity after two failed competitive biddings"
+    ],
+    "answer": 2,
+    "explanation": "Competitive Dialogue is one of the fit-for-purpose procurement modes introduced by RA 12009 (NGPA). It is designed for complex or innovative projects—such as major IT architectures, specialized systems, or complex infrastructure—where the procuring entity knows its needs and objectives but cannot objectively predefine the exact technical, legal, or financial specifications. Shortlisted suppliers participate in structured dialogues with the procuring entity to develop viable solutions before submitting final bids. Routine office supplies are instead acquired via the PhilGEPS eMarketplace or Direct Acquisition.",
+    "difficulty": "medium",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
+    "reference": "RA 12009 (New Government Procurement Act) and its IRR"
+  },
+  {
+    "id": "rfbt-436",
+    "category": "problem",
+    "question": "In April 2026, Luzon Builders Corp. was disqualified by an agency's Bids and Awards Committee (BAC) during bid opening for an alleged missing eligibility document. Wishing to overturn the disqualification, Luzon Builders immediately filed a petition directly in the Regional Trial Court without first requesting reconsideration from the BAC or filing a protest with the Head of the Procuring Entity (HoPE). Under the New Government Procurement Act (RA 12009), will the court entertain the suit?",
+    "options": [
+      "Yes, because bidders have an unrestricted constitutional right to go straight to court at any stage of bidding",
+      "Yes, because BAC decisions are immediately final and executory and cannot be reviewed by the HoPE",
+      "No, because procurement disputes fall exclusively within the jurisdiction of the Supreme Court",
+      "No, because a bidder must first exhaust administrative remedies by filing a request for reconsideration with the BAC and, if denied, a verified protest with the HoPE (with the required non-refundable protest fee) before resorting to judicial review"
+    ],
+    "answer": 3,
+    "explanation": "Under RA 12009 (carrying forward the protest mechanism of Philippine procurement law), decisions of the BAC at any stage of procurement may be questioned ONLY by first filing a request for reconsideration with the BAC, and if denied, filing a verified protest with the Head of the Procuring Entity (HoPE) accompanied by a non-refundable protest fee. Court action (via Rule 65 petition for certiorari before the Regional Trial Court) is allowed ONLY AFTER the protest has been resolved by the HoPE; bypassing the BAC and HoPE violates the mandatory doctrine of exhaustion of administrative remedies.",
+    "difficulty": "hard",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
+    "reference": "RA 12009 (New Government Procurement Act) and its IRR"
+  },
+  {
+    "id": "rfbt-437",
+    "category": "theory",
+    "question": "Under the New Government Procurement Act (RA 12009), what is the specific purpose of the PERFORMANCE SECURITY posted by the winning bidder prior to signing the contract?",
+    "options": [
+      "To guarantee the faithful performance by the winning bidder of its obligations under the contract in accordance with the bidding documents",
+      "To guarantee only that the bidder will attend the pre-bid conference",
+      "To serve as an advance income tax payment to the Bureau of Internal Revenue",
+      "To replace the requirement of posting an invitation to bid on PhilGEPS"
+    ],
+    "answer": 0,
+    "explanation": "In government procurement under RA 12009, three distinct securities serve different stages: (1) Bid Security accompanies the bid and guarantees that the winning bidder will sign the contract and post the performance security; (2) Performance Security is posted by the winning bidder prior to contract signing to guarantee the faithful performance of its contractual obligations; and (3) Warranty Security (retention money or special bank guarantee) covers manufacturing or structural defects after project acceptance.",
+    "difficulty": "easy",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
+    "reference": "RA 12009 (New Government Procurement Act) and its IRR"
+  },
+  {
+    "id": "rfbt-438",
+    "category": "theory",
+    "question": "Under the New Government Procurement Act (RA 12009), which inter-agency body serves as the central policy-making, rule-making, and monitoring authority for Philippine government procurement, and who chairs it?",
+    "options": [
+      "The Commission on Audit (COA), chaired by the COA Chairperson",
+      "The Government Procurement Policy Board (GPPB), chaired by the Secretary of Budget and Management (DBM)",
+      "The Anti-Red Tape Authority (ARTA), chaired by the Executive Secretary",
+      "The Department of Trade and Industry (DTI), chaired by the DTI Secretary"
+    ],
+    "answer": 1,
+    "explanation": "Under RA 12009 (NGPA), the Government Procurement Policy Board (GPPB) remains the central inter-agency policy-making and rule-making body for public procurement (responsible for formulating and amending the IRR, standard bidding documents, and monitoring compliance), and it is chaired by the Secretary of the Department of Budget and Management (DBM). COA is the independent constitutional auditing body, while ARTA oversees the Ease of Doing Business Act (RA 11032).",
+    "difficulty": "medium",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
+    "reference": "RA 12009 (New Government Procurement Act) and its IRR"
+  },
+  {
+    "id": "rfbt-439",
+    "category": "problem",
+    "question": "On June 1, 2026, Davao Agritech Inc. filed a complete application for an environmental endorsement classified under the agency's Citizen's Charter as a \"complex transaction.\" Before the initial processing period lapsed, the agency properly notified Davao Agritech in writing of a one-time extension stating valid reasons. Under Section 9(b) of RA 11032 (Ease of Doing Business Act), what is the MAXIMUM total number of working days the agency may lawfully take to act on this application?",
+    "options": [
+      "7 working days, because complex transactions cannot be extended",
+      "10 working days (7 initial working days plus a 3-day grace extension)",
+      "14 working days (the initial 7-working-day period plus one extension of the same 7-working-day duration)",
+      "20 working days, which is the standard cap for all extended applications"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 9(b) of RA 11032, the prescribed processing periods are 3 working days for simple transactions, 7 working days for complex transactions, and 20 working days for highly technical applications. Section 9(b)(2) allows the prescribed period to be extended ONLY ONCE for the SAME number of days, provided the agency notifies the applicant in writing before the original period lapses and states the reasons. Step 1: Initial period for complex transaction = 7 working days. Step 2: One allowable extension = 7 working days. Total maximum = 7 + 7 = 14 working days.",
+    "difficulty": "medium",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
+    "reference": "RA 11032 Sec. 9(b)"
+  },
+  {
+    "id": "rfbt-440",
+    "category": "theory",
+    "question": "Under Section 12 of the Ease of Doing Business Act (RA 11032), within what maximum period must the Bureau of Fire Protection (BFP) issue a Fire Safety Evaluation Clearance (FSEC) or Fire Safety Inspection Certificate (FSIC) upon submission of complete requirements, and what specific commercial activity is prohibited for BFP personnel?",
+    "options": [
+      "Within 20 working days; BFP personnel may sell fire extinguishers only during business hours",
+      "Within 3 working days; BFP personnel are prohibited from inspecting residential condominiums",
+      "Within 15 working days; BFP personnel may recommend accredited brands of fire alarms",
+      "Within seven (7) working days; BFP personnel are strictly prohibited from selling, offering to sell, or recommending specific brands of fire extinguishers and other fire safety equipment"
+    ],
+    "answer": 3,
+    "explanation": "Section 12 of RA 11032 expressly streamlines fire safety clearances by mandating that the issuance of a Fire Safety Evaluation Clearance (FSEC) and Fire Safety Inspection Certificate (FSIC) shall in NO case take longer than seven (7) working days. To curb conflict of interest and extortion, Section 12 further strictly prohibits BFP officials and employees from selling, offering to sell, or recommending specific brands of fire extinguishers and other fire safety equipment to any applicant or requesting party.",
+    "difficulty": "easy",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
+    "reference": "RA 11032 Sec. 12"
+  },
+  {
+    "id": "rfbt-441",
+    "category": "problem",
+    "question": "In March 2026, a municipal licensing clerk with no prior disciplinary record was caught for the FIRST time colluding with an outside fixer to expedite a business permit in exchange for P15,000. The clerk argues that because it is his first offense under RA 11032, he can only be suspended for six (6) months. Under Section 22 of RA 11032 (Ease of Doing Business Act), is the clerk correct?",
+    "options": [
+      "No, because fixing and/or collusion with fixers under Section 21(g) carries immediate dismissal, perpetual disqualification from public service, forfeiture of retirement benefits, and criminal imprisonment of 1 to 6 years plus a fine of P500,000 to P2,000,000 even on the FIRST offense",
+      "Yes, because all violations of RA 11032 carry a mandatory penalty of six months suspension on the first offense without exception",
+      "No, because the first offense penalty for fixing is only a fine of P50,000 with no dismissal",
+      "Yes, unless the applicant also testifies that the permit was actually issued"
+    ],
+    "answer": 0,
+    "explanation": "While Section 22 of RA 11032 imposes an administrative penalty of six (6) months suspension on the first offense for ordinary violations (such as simple delay or refusal to accept complete applications), Section 22 expressly CARVES OUT \"fixing and/or collusion with fixers\" under Section 21(g). For fixing or collusion with fixers, the severe penalty—dismissal from service, perpetual disqualification from holding public office, forfeiture of retirement benefits, and criminal liability of 1 to 6 years imprisonment and a fine of P500,000 to P2,000,000—applies IMMEDIATELY ON THE FIRST OFFENSE.",
+    "difficulty": "hard",
+    "topic": "Government Procurement & Ease of Doing Business (RA 12009, RA 11032)",
+    "reference": "RA 11032 Secs. 21(g), 22"
+  },
+  {
+    "id": "rfbt-442",
+    "category": "problem",
+    "question": "Mateo is a rank-and-file factory technician in Laguna earning a daily basic wage of P1,000 for an 8-hour workday. On August 21, 2026 (Ninoy Aquino Day, a special non-working day), which was NOT his scheduled rest day, Mateo was required to work his regular 8 hours. Under the Labor Code and DOLE wage rules, how much is Mateo's total pay for that day?",
+    "options": [
+      "P1,000 (100% of daily basic wage)",
+      "P1,300 (130% of daily basic wage)",
+      "P1,500 (150% of daily basic wage)",
+      "P2,000 (200% of daily basic wage)"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 93 of the Labor Code and DOLE wage guidelines, work performed on a SPECIAL NON-WORKING DAY (that does not fall on the employee's scheduled rest day) is compensated at 130% of the daily basic wage (basic wage plus 30% premium). Step 1: Daily rate = P1,000. Step 2: Total pay = P1,000 x 130% = P1,300. By contrast, 150% (P1,500) applies only if the special non-working day ALSO falls on the employee's scheduled rest day, and 200% (P2,000) applies to work performed on a REGULAR holiday.",
+    "difficulty": "medium",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)",
+    "reference": "Labor Code Art. 93"
+  },
+  {
+    "id": "rfbt-443",
+    "category": "problem",
+    "question": "Clarita is a rank-and-file employee earning a daily basic rate of P800 for 8 hours (P100/hour). On Sunday, May 10, 2026—her scheduled weekly rest day—she worked 10 hours (8 regular hours plus 2 hours of overtime). Under Articles 87 and 93 of the Labor Code, how much is her total gross pay for that Sunday?",
+    "options": [
+      "P1,290",
+      "P1,365",
+      "P1,378",
+      "P1,060"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 93, work on a scheduled rest day is paid at 130% of the regular hourly rate. Under Article 87, overtime work on a holiday or rest day is paid an additional 30% of the hourly rate for the first eight hours on that rest day (NOT 25%). Step 1: Rest-day hourly rate = P100 x 130% = P130/hour. Step 2: Pay for first 8 hours = 8 x P130 = P1,040. Step 3: Rest-day overtime hourly rate = P130 x 130% = P169/hour. Step 4: Pay for 2 hours OT = 2 x P169 = P338. Step 5: Total gross pay = P1,040 + P338 = P1,378. P1,365 mistakenly applies the ordinary-day 25% OT premium instead of 30%, while P1,290 computes 25% OT on the base P100 rate.",
+    "difficulty": "hard",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)",
+    "reference": "Labor Code Arts. 87, 93"
+  },
+  {
+    "id": "rfbt-444",
+    "category": "theory",
+    "question": "Under Article 82 of the Labor Code, which of the following private-sector employees is EXEMPT from the statutory provisions on hours of work, overtime pay, night shift differential, and weekly rest periods?",
+    "options": [
+      "A probationary accounting clerk working a fixed 8:00 AM to 5:00 PM schedule",
+      "A regular factory assembly-line worker paid a monthly salary",
+      "A rank-and-file warehouse security guard assigned to night shifts",
+      "A managerial employee whose primary duty is managing the establishment or a department and who has authority to lay down and execute management policies or effectively recommend hiring, promotion, or discipline"
+    ],
+    "answer": 3,
+    "explanation": "Article 82 of the Labor Code expressly excludes the following from Title I, Book III (Working Conditions and Rest Periods): government employees, managerial employees, officers or members of a managerial staff, field personnel (whose actual hours of work in the field cannot be determined with reasonable certainty), dependent family members of the employer, domestic helpers, persons in the personal service of another, and workers paid by results as determined by DOLE. Probationary, monthly-paid rank-and-file, and security employees with fixed schedules remain fully covered.",
+    "difficulty": "easy",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)",
+    "reference": "Labor Code Art. 82"
+  },
+  {
+    "id": "rfbt-445",
+    "category": "theory",
+    "question": "Under Article 298 (formerly Art. 283) of the Labor Code, what procedural due process requirement must an employer satisfy before validly terminating an employee for an AUTHORIZED CAUSE such as redundancy or retrenchment?",
+    "options": [
+      "Serve a written notice on BOTH the affected employee AND the Department of Labor and Employment (DOLE) at least one (1) month (30 days) before the intended date of termination",
+      "Serve two written notices on the employee and hold an administrative hearing, without notifying DOLE",
+      "Obtain a prior final judgment from the National Labor Relations Commission (NLRC) authorizing the layoff",
+      "Give the employee a 5-day oral notice and pay the separation pay within one year after dismissal"
+    ],
+    "answer": 0,
+    "explanation": "Article 298 of the Labor Code mandates that termination for authorized causes (installation of labor-saving devices, redundancy, retrenchment to prevent losses, or closure/cessation of business) requires serving a written notice on BOTH the affected workers AND the Department of Labor and Employment (DOLE) at least one (1) month (30 days) before the intended date of termination. By contrast, the twin-notice rule and administrative hearing/conference apply to termination for JUST causes (employee fault) under Article 297 and Article 292(b).",
+    "difficulty": "medium",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)",
+    "reference": "Labor Code Art. 298"
+  },
+  {
+    "id": "rfbt-446",
+    "category": "problem",
+    "question": "On January 5, 2026, Makati Software Solutions Inc. hired Teresa as a probationary junior accountant for a 6-month probationary period. Management never informed Teresa of any reasonable standards for regularization at the time she was hired. On June 20, 2026, management dismissed her for \"failing to meet company expectations,\" without proving any just or authorized cause. Under Article 296 (formerly Art. 281) of the Labor Code, what is Teresa's legal status?",
+    "options": [
+      "She remained a probationary employee validly dismissed within the 6-month window",
+      "She is deemed a REGULAR employee from the start of her employment because the employer failed to make known the reasonable standards for regularization at the time of engagement, making her dismissal illegal",
+      "She is deemed a project employee entitled only to completion pay",
+      "Her probationary period is automatically extended for another 6 months so management can now set standards"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 296 (formerly Art. 281) of the Labor Code, an employer who hires an employee on probation MUST communicate the reasonable standards under which the employee will qualify as a regular employee AT THE TIME OF ENGAGEMENT. If the employer fails to do so, the law deems the employee a REGULAR employee from day one. Consequently, dismissing Teresa without proving a valid just or authorized cause constitutes illegal dismissal, even though the dismissal occurred before the 6-month mark.",
+    "difficulty": "medium",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)",
+    "reference": "Labor Code Art. 296"
+  },
+  {
+    "id": "rfbt-447",
+    "category": "problem",
+    "question": "Ramon, a regular private-sector employee in Cebu, is legally married to and cohabiting with his wife, Carla. In March 2026, Carla gave birth to their third child. Under the Paternity Leave Act of 1996 (RA 8187), how many days of paid paternity leave is Ramon entitled to, and up to how many deliveries of his legitimate spouse does the law grant this benefit?",
+    "options": [
+      "15 working days with full pay; unlimited number of deliveries",
+      "5 working days with full pay; up to the first two (2) deliveries",
+      "7 working days with full pay; up to the first four (4) deliveries (childbirth or miscarriage) of his legitimate spouse with whom he is cohabiting",
+      "105 calendar days with full pay; up to the first four (4) deliveries"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 2 of RA 8187 (Paternity Leave Act of 1996), every married male employee in the private and public sectors is entitled to paternity leave of seven (7) working days with full pay for the first four (4) deliveries (including childbirth or miscarriage) of the legitimate spouse with whom he is cohabiting. Because this is Carla's third delivery and Ramon is legally married to and cohabiting with her, he qualifies for 7 working days of paid paternity leave. (Note: under RA 11210, the mother may also separately allocate up to 7 days of her 105-day maternity leave to the child's father.)",
+    "difficulty": "easy",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)",
+    "reference": "RA 8187 Sec. 2"
+  },
+  {
+    "id": "rfbt-448",
+    "category": "theory",
+    "question": "Under the Expanded Solo Parents Welfare Act (RA 11861, amending RA 8972), how many days of forfeitable paid parental leave per year is a qualified solo parent employee entitled to, and what is the minimum length of service required?",
+    "options": [
+      "5 working days per year; at least 2 years of service",
+      "10 working days per year; no minimum service required",
+      "7 working days per year; at least 1 year of service",
+      "7 working days per year; at least 6 months of service"
+    ],
+    "answer": 3,
+    "explanation": "RA 11861 (Expanded Solo Parents Welfare Act, amending Section 8 of RA 8972) grants every qualified solo parent employee a forfeitable parental leave of not more than seven (7) working days with pay every year, and LOWERED the qualifying service requirement from the former one (1) year to at least six (6) months of service (whether continuous or broken). Selecting \"1 year of service\" reflects the superseded pre-2022 rule under RA 8972.",
+    "difficulty": "easy",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)",
+    "reference": "RA 11861 Sec. 8"
+  },
+  {
+    "id": "rfbt-449",
+    "category": "problem",
+    "question": "In April 2026, Danilo is employed by Taguig Logistics Inc. with a Monthly Salary Credit (MSC) of P20,000. Under the Social Security Act of 2018 (RA 11199) contribution schedule effective January 2025 and continuing in 2026 (15% total rate, excluding the separate Employees' Compensation contribution), how much are the monthly SSS contributions of Taguig Logistics Inc. and Danilo, respectively?",
+    "options": [
+      "P2,000 employer share (10%) and P1,000 employee share (5%)",
+      "P1,900 employer share (9.5%) and P900 employee share (4.5%)",
+      "P1,500 employer share (7.5%) and P1,500 employee share (7.5%)",
+      "P1,700 employer share (8.5%) and P900 employee share (4.5%)"
+    ],
+    "answer": 0,
+    "explanation": "Under the statutory contribution schedule of RA 11199 (Social Security Act of 2018), effective January 2025 and continuing in 2026, the SSS contribution rate reached its final scheduled rate of 15% of the Monthly Salary Credit (MSC), shared as 10% by the employer and 5% by the employee. Step 1: Employer share = 10% x P20,000 = P2,000. Step 2: Employee share = 5% x P20,000 = P1,000 (total P3,000). The 14% (9.5%/4.5%) rate applied in 2023–2024, and equal 50/50 sharing applies to PhilHealth and Pag-IBIG rather than SSS.",
+    "difficulty": "medium",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)",
+    "reference": "RA 11199 Sec. 4(a)(9)"
+  },
+  {
+    "id": "rfbt-450",
+    "category": "theory",
+    "question": "Under Section 14 of the Social Security Act of 2018 (RA 11199), which of the following sets of conditions is required for an employed SSS member to qualify for the daily SSS sickness benefit (90% of average daily salary credit)?",
+    "options": [
+      "Confinement for at least 1 day; at least 36 monthly contributions; up to 365 days per year",
+      "Confinement for at least four (4) days; at least three (3) monthly contributions in the 12-month period immediately preceding the semester of sickness; exhaustion of current company sick leaves with pay; payable up to 120 days in one calendar year",
+      "Confinement in a government hospital only; at least 120 monthly contributions; payable up to 60 days per year",
+      "Confinement for at least 7 days; no contribution requirement as long as currently employed"
+    ],
+    "answer": 1,
+    "explanation": "Section 14 of RA 11199 grants a daily sickness allowance equal to 90% of the member's average daily salary credit if the member: (1) is confined for at least four (4) days in a hospital or elsewhere with SSS approval; (2) has paid at least three (3) monthly contributions within the 12-month period immediately preceding the semester of sickness or injury; and (3) for employed members, has exhausted all current company sick leaves with pay. The benefit is payable for a maximum of 120 days in one calendar year (and not more than 240 days for the same confinement), advanced by the employer and 100% reimbursed by SSS.",
+    "difficulty": "medium",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)",
+    "reference": "RA 11199 Sec. 14"
+  },
+  {
+    "id": "rfbt-451",
+    "category": "problem",
+    "question": "In May 2026, Marco, aged 42, was involuntarily separated from employment due to company retrenchment after paying 60 monthly SSS contributions (including 18 contributions in the immediately preceding 18 months). He has never previously claimed SSS unemployment benefits, and his Average Monthly Salary Credit (AMSC) is P20,000. Under Section 14-B of RA 11199, how much SSS Unemployment Insurance benefit is Marco entitled to receive?",
+    "options": [
+      "P0, because at least 120 monthly contributions are required for unemployment benefits",
+      "P10,000 (50% of AMSC for one month only)",
+      "P20,000 (50% of AMSC for a maximum of two months, paid in lump sum)",
+      "P40,000 (100% of AMSC for two months)"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 14-B of RA 11199, an employee (not over 60 years old) who is involuntarily unemployed or separated—not due to his own fault—qualifies for the Unemployment Insurance benefit if he has paid at least 36 monthly contributions, 12 of which were in the 18-month period immediately preceding separation (claimable only once every 3 years). Marco meets all requirements. The cash benefit equals 50% of the Average Monthly Salary Credit (AMSC) for a maximum of two (2) months. Step 1: Monthly benefit = 50% x P20,000 = P10,000. Step 2: Total for 2 months = P10,000 x 2 = P20,000. The 120-contribution rule applies to monthly retirement pensions, not unemployment benefits.",
+    "difficulty": "hard",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)",
+    "reference": "RA 11199 Sec. 14-B"
+  },
+  {
+    "id": "rfbt-452",
+    "category": "theory",
+    "question": "Under Section 8(k) of the Social Security Act of 2018 (RA 11199), who are classified as the PRIMARY beneficiaries of a deceased SSS member?",
+    "options": [
+      "The member's dependent parents and dependent siblings",
+      "Any person designated by the member in the SSS registration form, even if a dependent spouse and children exist",
+      "Only the dependent legitimate spouse, excluding illegitimate children",
+      "The dependent spouse until he or she remarries, and the dependent legitimate, legitimated or legally adopted, and illegitimate children"
+    ],
+    "answer": 3,
+    "explanation": "Section 8(k) of RA 11199 defines PRIMARY beneficiaries as the dependent spouse (until remarriage) AND the dependent legitimate, legitimated or legally adopted, and illegitimate children (with illegitimate children entitled to 50% of the share of legitimate children, up to five children). Dependent parents are SECONDARY beneficiaries who inherit death benefits only in the ABSENCE of primary beneficiaries, and designated beneficiaries receive benefits only in the absence of both primary and secondary beneficiaries.",
+    "difficulty": "medium",
+    "topic": "Labor Law & Social Security Legislation (Labor Code, RA 11199)",
+    "reference": "RA 11199 Sec. 8(k)"
+  },
+  {
+    "id": "rfbt-453",
+    "category": "theory",
+    "question": "Under Article 2047 of the Civil Code, what is the fundamental distinction between a GUARANTOR and a SURETY?",
+    "options": [
+      "A guarantor is subsidiarily liable and enjoys the benefit of excussion (exhaustion of the debtor's property), whereas a surety binds himself solidarily with the principal debtor, is primarily liable, and has no benefit of excussion",
+      "A guarantor is solidarily liable with the debtor, whereas a surety is only subsidiarily liable",
+      "A guaranty must be in a public instrument to be valid, whereas suretyship may always be purely oral",
+      "A surety cannot seek reimbursement from the principal debtor after paying the debt, whereas a guarantor can"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 2047 of the Civil Code, guaranty is a subsidiary undertaking—the guarantor pays only if the principal debtor cannot pay and enjoys the benefit of excussion (Art. 2058). By contrast, when a person binds himself SOLIDARILY with the principal debtor, the contract is called SURETYSHIP: the surety assumes primary, direct, and solidary liability with the debtor and is NOT entitled to the benefit of excussion. Both are covered by the Statute of Frauds (must be in writing to be enforceable, Art. 1403(2)(b)), and both have a right of reimbursement after payment.",
+    "difficulty": "easy",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)",
+    "reference": "Civil Code Arts. 2047, 2058"
+  },
+  {
+    "id": "rfbt-454",
+    "category": "problem",
+    "question": "Visayas Textile Mills Corp. (a domestic stock corporation) mortgaged its factory lot to Metrobank to secure a P20,000,000 loan. Following default, Metrobank extrajudicially foreclosed the mortgage under Act No. 3135. The auction sale occurred on March 10, 2026, and the Certificate of Sale was registered with the Registry of Deeds on April 20, 2026. Under Section 47 of the General Banking Law of 2000 (RA 8791), what was the LAST day for Visayas Textile Mills Corp. to redeem the property?",
+    "options": [
+      "April 20, 2027 (one year from registration of the Certificate of Sale)",
+      "April 20, 2026 (the date of registration of the Certificate of Sale, since it came earlier than three months from the March 10, 2026 foreclosure sale)",
+      "June 10, 2026 (three months from the March 10, 2026 foreclosure sale)",
+      "March 10, 2027 (one year from the foreclosure sale)"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 47 of the General Banking Law (RA 8791), while a NATURAL person mortgagor has one (1) year from registration of the certificate of sale to redeem after extrajudicial foreclosure, a JURIDICAL person whose property is extrajudicially foreclosed by a BANK has the right to redeem ONLY until, but NOT after, the registration of the certificate of foreclosure sale, which in no case shall be more than three (3) months after foreclosure, WHICHEVER IS EARLIER. Step 1: Three months from the March 10, 2026 auction = June 10, 2026. Step 2: Registration date = April 20, 2026. Step 3: Whichever is earlier = April 20, 2026.",
+    "difficulty": "hard",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)",
+    "reference": "RA 8791 Sec. 47; Act No. 3135 Sec. 6"
+  },
+  {
+    "id": "rfbt-455",
+    "category": "theory",
+    "question": "Under Article 2130 of the Civil Code, what is the legal status of a stipulation in a real estate mortgage contract prohibiting the mortgagor from selling or alienating the mortgaged land to a third person (pactum de non alienando)?",
+    "options": [
+      "Valid and enforceable, because the mortgagee has a right to stop any transfer of ownership",
+      "Voidable at the option of the mortgagor within four years",
+      "Void, because the owner cannot be forbidden from alienating mortgaged immovable property",
+      "Valid only if annotated on the Transfer Certificate of Title"
+    ],
+    "answer": 2,
+    "explanation": "Article 2130 of the Civil Code explicitly declares that \"a stipulation forbidding the owner from alienating the immovable mortgaged shall be VOID.\" The prohibition is unnecessary and contrary to free alienation of property because, under Article 2126, a real estate mortgage directly and immediately subjects the property to the fulfillment of the obligation whoever its possessor may be—meaning the mortgage lien automatically follows the land into the hands of any buyer.",
+    "difficulty": "easy",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)",
+    "reference": "Civil Code Arts. 2126, 2130"
+  },
+  {
+    "id": "rfbt-456",
+    "category": "problem",
+    "question": "In January 2026, Ernesto borrowed P1,000,000 from Flor at 12% annual interest and executed a written contract of antichresis over his mango orchard specifying both the principal and the 12% interest rate. During 2026, Flor harvested mangoes yielding P350,000 in gross proceeds, while paying P30,000 in real property taxes and P20,000 in necessary maintenance expenses on the orchard. Under Articles 2132 and 2135 of the Civil Code, how much of the 2026 fruits is applied to reduce the PRINCIPAL of the P1,000,000 loan?",
+    "options": [
+      "P300,000",
+      "P230,000",
+      "P120,000",
+      "P180,000"
+    ],
+    "answer": 3,
+    "explanation": "Under Article 2135 of the Civil Code, the antichretic creditor is obliged to pay taxes and charges on the estate and necessary expenses for preservation and repair, and sums spent for these purposes are deducted from the fruits. Under Article 2132, the remaining net fruits are applied FIRST to the payment of interest, and THEREAFTER to the principal. Step 1: Net fruits = P350,000 - P30,000 (taxes) - P20,000 (necessary expenses) = P300,000. Step 2: Annual interest = P1,000,000 x 12% = P120,000. Step 3: Applied to principal = P300,000 - P120,000 = P180,000 (leaving P820,000 principal). P230,000 forgets to deduct taxes and expenses, while P300,000 ignores the priority payment of interest.",
+    "difficulty": "hard",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)",
+    "reference": "Civil Code Arts. 2132, 2135"
+  },
+  {
+    "id": "rfbt-457",
+    "category": "theory",
+    "question": "Under Section 4 of the Personal Property Security Act (RA 11057), which of the following security interests over movable property is EXPRESSLY EXCLUDED from the scope of the PPSA?",
+    "options": [
+      "A security interest over a wholesaler's present and future inventory and accounts receivable",
+      "A security interest over a fleet of commercial delivery trucks",
+      "Interests in aircraft subject to the Civil Aviation Authority Act (RA 9497) and interests in ships subject to the Ship Mortgage Decree (PD 1521)",
+      "A security interest over a borrower's bank deposit account and investment securities"
+    ],
+    "answer": 2,
+    "explanation": "Section 4 of RA 11057 provides that the PPSA applies to all transactions of any form that secure an obligation with movable collateral—including inventory, accounts receivable, motor vehicles, deposit accounts, and investment property—EXCEPT interests in aircrafts subject to RA 9497 (Civil Aviation Authority Act of 2008) and interests in ships subject to PD 1521 (Ship Mortgage Decree of 1978). Real estate mortgages are also outside the PPSA because they involve immovable property.",
+    "difficulty": "medium",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)",
+    "reference": "RA 11057 Sec. 4"
+  },
+  {
+    "id": "rfbt-458",
+    "category": "problem",
+    "question": "In March 2026, Luzon Delivery Corp. granted Metro Finance Corp. a perfected, registered PPSA security interest over its delivery truck. In July 2026, the truck broke down and Luzon Delivery brought it to Juan's Auto Repair Shop in Pampanga, which performed P85,000 worth of engine repairs in the ordinary course of business and retained possession of the truck awaiting payment. When Luzon Delivery defaulted on its loan, Metro Finance demanded the truck. Under Section 19 of the PPSA (RA 11057), who has priority over the truck?",
+    "options": [
+      "Juan's Auto Repair Shop, because a person who provides services or materials with respect to goods in the ordinary course of business and retains possession of them has priority over a perfected security interest until paid",
+      "Metro Finance Corp., because a registered PPSA security interest always defeats any subsequent repairer's lien",
+      "Metro Finance Corp., unless Juan's Auto Repair Shop registered a notice in the PPSA Registry before starting the repairs",
+      "Both share pro rata in the truck's auction proceeds regardless of who holds possession"
+    ],
+    "answer": 0,
+    "explanation": "Section 19 of RA 11057 (Priority of Specific Liens) expressly provides that a person who provides services or materials with respect to the goods, in the ordinary course of business, and RETAINS POSSESSION of the goods shall have priority over a perfected security interest in the goods until payment thereof. This statutory mechanic's/repairer's possessory lien enjoys superpriority over Metro Finance's earlier registered security interest for as long as Juan's Auto Repair Shop keeps possession.",
+    "difficulty": "medium",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)",
+    "reference": "RA 11057 (PPSA) Sec. 19"
+  },
+  {
+    "id": "rfbt-459",
+    "category": "theory",
+    "question": "Under Section 26 of the Personal Property Security Act (RA 11057), which government agency is mandated to establish and administer the centralized electronic Registry for security interests over movable collateral?",
+    "options": [
+      "Securities and Exchange Commission (SEC)",
+      "Land Registration Authority (LRA)",
+      "Bangko Sentral ng Pilipinas (BSP)",
+      "Department of Trade and Industry (DTI)"
+    ],
+    "answer": 1,
+    "explanation": "Section 26 of RA 11057 mandates the Land Registration Authority (LRA) to establish and administer the centralized, nationwide electronic Personal Property Security Registry (PPSR). Unlike the old chattel mortgage system where deeds were filed manually in provincial Registries of Deeds, the LRA-administered PPSR operates as a single online notice-filing registry. The SEC registers corporations, while the BSP supervises financial institutions.",
+    "difficulty": "easy",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)",
+    "reference": "RA 11057 (PPSA) Sec. 26"
+  },
+  {
+    "id": "rfbt-460",
+    "category": "problem",
+    "question": "Batangas Cold Storage Inc. defaulted on a P2,000,000 loan secured by a perfected PPSA security interest over industrial chillers in favor of Southern Bank. Southern Bank peacefully repossessed the chillers, incurred P50,000 in reasonable repossession and storage costs, and sent notice of a private sale. Three days BEFORE the scheduled sale—before Southern Bank had disposed of or contracted to sell the chillers—Batangas Cold Storage tendered P2,050,000 (the full obligation plus reasonable enforcement expenses) to redeem the chillers. Under Section 45 of RA 11057, must Southern Bank allow the redemption?",
+    "options": [
+      "No, because the right of redemption is permanently extinguished the moment the creditor repossesses the collateral",
+      "No, because redemption under the PPSA applies only to judicial foreclosure and never to private disposition",
+      "Yes, because under Section 45 of the PPSA, a grantor or entitled party may redeem the collateral at any time BEFORE the secured creditor has disposed of, contracted to dispose of, or retained it in satisfaction of the obligation, by paying the obligation plus reasonable enforcement expenses",
+      "Yes, and Batangas Cold Storage also has an additional one-year statutory redemption period even after the private sale is completed"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 45 of RA 11057 (Right of Redemption), any person entitled to receive a notice of disposition (including the grantor) may redeem the collateral at any time BEFORE the secured creditor has disposed of, contracted to dispose of, or accepted/retained the collateral in satisfaction of the obligation, by fulfilling the secured obligation plus reasonable expenses of repossession, holding, and preparing the collateral for disposition (P2,000,000 + P50,000 = P2,050,000). Unlike real estate mortgages under Act No. 3135, there is NO 1-year post-sale redemption period under the PPSA.",
+    "difficulty": "hard",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)",
+    "reference": "RA 11057 (PPSA) Sec. 45"
+  },
+  {
+    "id": "rfbt-461",
+    "category": "theory",
+    "question": "Under Article 1942 of the Civil Code, a bailee in a contract of COMMODATUM is generally NOT liable for loss of the borrowed thing due to a fortuitous event. In which of the following situations IS the bailee liable even if the loss is caused by a fortuitous event?",
+    "options": [
+      "When the thing suffers ordinary wear and tear solely from the agreed use without the bailee's fault",
+      "When the thing was lent without any appraisal of its value and the bailee used it strictly for the agreed purpose",
+      "When the bailee returned the thing ahead of the stipulated return date",
+      "When the bailee keeps the thing longer than the stipulated period, devotes it to a different purpose, lends it to a non-household third person, or chooses to save his own property instead of the borrowed thing when able to save either"
+    ],
+    "answer": 3,
+    "explanation": "Article 1942 of the Civil Code lists five exceptions where the bailee in commodatum IS liable for loss even through a fortuitous event: (1) devoting the thing to a purpose different from that agreed upon; (2) keeping it longer than the stipulated period or after accomplishment of the use; (3) delivery with appraisal of value (unless expressly exempted); (4) lending or leasing the thing to a third person who is not a member of his household; and (5) choosing to save his own thing when able to save either the borrowed thing or his own. Ordinary wear and tear from agreed use never makes the bailee liable (Art. 1943).",
+    "difficulty": "medium",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)",
+    "reference": "Civil Code Art. 1942"
+  },
+  {
+    "id": "rfbt-462",
+    "category": "problem",
+    "question": "In February 2026, Nestor lent P300,000 in cash to his friend Paolo under a purely ORAL agreement that Paolo would repay the loan in February 2027 with \"10% annual interest.\" No written agreement regarding interest was ever executed. On the due date in February 2027, Paolo offered to pay before incurring any delay, and Nestor demanded P330,000. Under Article 1956 of the Civil Code, how much is Paolo legally bound to pay?",
+    "options": [
+      "P300,000 only, because no conventional interest is due unless it has been expressly stipulated in writing",
+      "P330,000, because a contract of loan is valid even when purely oral",
+      "P318,000, because the legal interest rate of 6% per annum automatically replaces an oral interest stipulation even before default",
+      "P0, because an oral loan exceeding P500 is completely void under the Civil Code"
+    ],
+    "answer": 0,
+    "explanation": "Article 1956 of the Civil Code explicitly provides that \"no interest shall be due unless it has been expressly stipulated in writing.\" While the principal contract of simple loan (mutuum) is valid even if oral—so Paolo must repay the P300,000 principal—the oral stipulation for 10% conventional interest is unenforceable. Legal interest of 6% per annum applies as compensatory damages only if the debtor incurs delay (default) under Article 2209, which did not happen here.",
+    "difficulty": "medium",
+    "topic": "Credit Transactions & PPSA (Real Mortgage, Antichresis, RA 11057)",
+    "reference": "Civil Code Art. 1956"
+  },
+  {
+    "id": "rfbt-463",
+    "category": "problem",
+    "question": "In April 2026, Cebu Shipping Logistics Inc. began negotiating an Out-of-Court or Informal Restructuring Agreement (OCRA) with its creditors under FRIA (RA 10142). Creditors representing 55% of the company's total liabilities approved a standstill agreement barring enforcement of claims during negotiations, and notice of the standstill was published once a week for two consecutive weeks in a newspaper of general circulation. Under Section 85 of FRIA, is this standstill agreement binding on non-signatory creditors, and what is its maximum duration?",
+    "options": [
+      "No, because a standstill agreement requires the same 85% creditor approval as a final OCRA",
+      "Yes, because it was approved by creditors representing more than 50% of total liabilities and properly published, and it may last for a maximum of 120 days from effectivity",
+      "Yes, and it remains in force indefinitely until all negotiations are concluded",
+      "No, because only a rehabilitation court can issue a binding stay or standstill order"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 85 of RA 10142 (FRIA), a standstill period pending negotiation and finalization of an OCRA is effective and enforceable against ALL creditors (including non-signatories) provided three requisites are met: (1) approval by creditors representing MORE THAN 50% of the debtor's total liabilities (here, 55%); (2) publication of notice once a week for two consecutive weeks in a newspaper of general circulation; and (3) a duration NOT exceeding 120 days from effectivity. The 85% total / 67% secured / 75% unsecured thresholds apply to the final OCRA itself under Section 84, not the temporary standstill.",
+    "difficulty": "hard",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
+    "reference": "RA 10142 (FRIA) Sec. 85"
+  },
+  {
+    "id": "rfbt-464",
+    "category": "theory",
+    "question": "Under Section 12 of the Financial Rehabilitation and Insolvency Act (FRIA, RA 10142), what internal approval is required before an insolvent PARTNERSHIP may file a verified petition for voluntary court-supervised rehabilitation?",
+    "options": [
+      "Unanimous approval of all partners and all partnership creditors",
+      "Approval of the managing partner alone, even if opposed by all other partners",
+      "Approval by a majority of the partners",
+      "Approval by at least two-thirds (2/3) of the partners holding at least 75% of the capital"
+    ],
+    "answer": 2,
+    "explanation": "Section 12 of RA 10142 specifies the internal authorization required for voluntary court-supervised rehabilitation depending on business form: (1) sole proprietorship—approved by the owner; (2) partnership—approved by a MAJORITY of the partners; and (3) corporation—approved by a majority vote of the board of directors/trustees AND authorized by stockholders representing at least two-thirds (2/3) of the outstanding capital stock (or 2/3 of members in a nonstock corporation). The 2/3 supermajority applies to corporations, not partnerships.",
+    "difficulty": "easy",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
+    "reference": "RA 10142 (FRIA) Sec. 12"
+  },
+  {
+    "id": "rfbt-465",
+    "category": "problem",
+    "question": "Mindanao Food Processing Corp. has total liabilities of P90,000,000, consisting of P60,000,000 in secured claims and P30,000,000 in unsecured claims. In May 2026, it seeks to file a petition for court approval of a Pre-Negotiated Rehabilitation Plan under Section 76 of FRIA (RA 10142). Secured creditors holding P36,000,000 (60%) and unsecured creditors holding P21,000,000 (70%) endorsed the plan—representing P57,000,000 in total claims. Does this endorsement satisfy Section 76?",
+    "options": [
+      "Yes, because more than 50% of both secured and unsecured creditors approved the plan",
+      "Yes, because the endorsing creditors exceed 50% of total liabilities",
+      "No, because at least 67% of secured claims and 75% of unsecured claims are required",
+      "No, because although both the >50% secured and >50% unsecured thresholds were met, total endorsements of P57,000,000 (63.33%) fall short of the required at least two-thirds (2/3) of total liabilities (P60,000,000)"
+    ],
+    "answer": 3,
+    "explanation": "Section 76 of RA 10142 requires ALL THREE thresholds to be met concurrently for a Pre-Negotiated Rehabilitation Plan: (1) at least two-thirds (2/3) of TOTAL liabilities (2/3 x P90,000,000 = P60,000,000); (2) MORE THAN 50% of secured claims (>P30,000,000); and (3) MORE THAN 50% of unsecured claims (>P15,000,000). Step 1: Secured = P36M / P60M = 60% (met). Step 2: Unsecured = P21M / P30M = 70% (met). Step 3: Total = P57M / P90M = 63.33% < 66.67% (P60M required) — FAILED! The 67%/75%/85% thresholds belong to OCRA (Sec. 84), not Pre-Negotiated Rehabilitation.",
+    "difficulty": "hard",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
+    "reference": "RA 10142 (FRIA) Sec. 76"
+  },
+  {
+    "id": "rfbt-466",
+    "category": "theory",
+    "question": "Under Section 19 of FRIA (RA 10142), what is the legal treatment of national and local taxes, fees, penalties, and interests due from a debtor upon the court's issuance of a Commencement Order in rehabilitation proceedings?",
+    "options": [
+      "The imposition of all taxes and fees, including penalties, interests, and charges due to the national government or LGUs, is considered WAIVED from issuance of the Commencement Order until approval of the Rehabilitation Plan or dismissal of the petition, whichever is earlier",
+      "All national taxes double in rate during rehabilitation to protect government revenues",
+      "Only local business taxes are waived, while BIR national taxes continue to accrue with full surcharges",
+      "All pre-existing and future taxes are permanently condoned forever, even after the debtor returns to profitability"
+    ],
+    "answer": 0,
+    "explanation": "Section 19 of RA 10142 expressly provides that upon issuance of the Commencement Order by the rehabilitation court, and until the approval of the Rehabilitation Plan or dismissal of the petition (whichever is earlier), the imposition of ALL taxes and fees—including penalties, interests, and charges thereof—due to the national government or to local government units (LGUs) shall be considered WAIVED, in furtherance of the objectives of rehabilitation. The waiver is temporary during the rehabilitation proceedings, not permanent after approval/dismissal.",
+    "difficulty": "easy",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
+    "reference": "RA 10142 (FRIA) Sec. 19"
+  },
+  {
+    "id": "rfbt-467",
+    "category": "theory",
+    "question": "Under Sections 28, 31, and 36 of FRIA (RA 10142), which of the following statements about a Rehabilitation Receiver is CORRECT?",
+    "options": [
+      "Only a natural person who is a member of the Philippine Bar may be appointed as a rehabilitation receiver",
+      "Either a qualified natural person OR a juridical person (acting through a qualified natural person representative, with both solidarily liable) may serve as rehabilitation receiver, acting as an officer of the court without automatically taking over day-to-day management of the debtor",
+      "Upon appointment, the rehabilitation receiver automatically replaces the debtor's board of directors and takes over daily business operations in all cases",
+      "A major unsecured creditor of the debtor is automatically disqualified from ever nominating a rehabilitation receiver"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 28 of RA 10142, any qualified natural OR juridical person (e.g., an accounting or restructuring firm, which designates a qualified individual representative, with both solidarily liable) may serve as a rehabilitation receiver. Under Section 31, the receiver is deemed an officer of the court tasked with preserving asset value and assessing viability, and does NOT automatically displace existing management—management remains with the debtor unless the court appoints a Management Committee or empowers the receiver to take over upon a showing of clear danger of dissipation, loss, or fraud under Section 36.",
+    "difficulty": "medium",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
+    "reference": "RA 10142 (FRIA) Secs. 28, 31, 36"
+  },
+  {
+    "id": "rfbt-468",
+    "category": "problem",
+    "question": "Pampanga Steelworks Corp. filed a verified petition for voluntary court-supervised rehabilitation on March 2, 2026. By March 2, 2027 (one year from the filing of the petition), no Rehabilitation Plan had yet been confirmed by the rehabilitation court. Under Section 72 of FRIA (RA 10142), what action may the rehabilitation court take?",
+    "options": [
+      "It must automatically grant an unconditional 5-year extension to the debtor",
+      "It must automatically confirm the debtor's draft plan without any creditor voting",
+      "Upon motion or motu proprio, it may convert the rehabilitation proceedings into one for the LIQUIDATION of the debtor, because the court has a maximum period of one (1) year from the filing of the petition to confirm a Rehabilitation Plan",
+      "It must permanently dismiss the petition and extinguish all creditor claims"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 72 of RA 10142, the rehabilitation court has a maximum period of ONE (1) YEAR from the date of the FILING OF THE PETITION to confirm a Rehabilitation Plan. If no Rehabilitation Plan is confirmed within that one-year period, the proceedings may, upon motion or motu proprio, be converted into one for the LIQUIDATION of the debtor (Section 72 and Section 25(c)). This strict timeline prevents insolvent debtors from abusing the stay order indefinitely.",
+    "difficulty": "medium",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
+    "reference": "RA 10142 (FRIA) Sec. 72"
+  },
+  {
+    "id": "rfbt-469",
+    "category": "theory",
+    "question": "Under Section 114 of FRIA (RA 10142), what is the effect of a court-issued Liquidation Order on the rights of a SECURED CREDITOR?",
+    "options": [
+      "It automatically extinguishes the secured creditor's mortgage or security interest and converts the claim into an ordinary unsecured credit",
+      "It forfeits the collateral in favor of the State without compensation",
+      "It permanently bars the secured creditor from ever enforcing its lien against the collateral",
+      "It does NOT affect the right of the secured creditor to enforce its lien; the secured creditor may either waive the security to share in the liquidation distribution as an unsecured creditor, OR maintain its rights under the security or lien"
+    ],
+    "answer": 3,
+    "explanation": "Section 114 of RA 10142 expressly provides that a Liquidation Order shall NOT affect the right of a secured creditor to enforce his lien in accordance with the applicable contract or law. Specifically, a secured creditor has two statutory options: (1) waive his right under the security or lien, prove his claim in the liquidation proceedings, and share in the distribution of the debtor's assets; OR (2) maintain his rights under the security or lien (which may be enforced or valued/conveyed through the liquidator).",
+    "difficulty": "medium",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
+    "reference": "RA 10142 (FRIA) Sec. 114"
+  },
+  {
+    "id": "rfbt-470",
+    "category": "problem",
+    "question": "In April 2026, Arturo, an individual debtor in Suspension of Payments proceedings under Chapter VI of FRIA (RA 10142), held a creditors' meeting. He has 10 creditors with total claims of P10,000,000. Eight (8) creditors holding P8,000,000 in claims attended and voted (satisfying the 3/5 quorum). Six (6) of those eight voting creditors (75%) voted in favor of Arturo's proposed payment schedule, but their combined claims total only P5,500,000 (55% of total liabilities). Under Section 97 of FRIA, is Arturo's proposal approved?",
+    "options": [
+      "No, because Section 97 requires a DOUBLE MAJORITY: at least two-thirds (2/3) of the creditors voting AND claims representing at least three-fifths (3/5, or 60% = P6,000,000) of the debtor's total liabilities—and P5,500,000 falls short of P6,000,000",
+      "Yes, because 6 out of 8 voting creditors (75%) exceeds the two-thirds requirement",
+      "Yes, because 55% exceeds a simple majority of total liabilities",
+      "No, because Suspension of Payments requires unanimous approval of all 10 creditors"
+    ],
+    "answer": 0,
+    "explanation": "Section 97 of RA 10142 imposes a strict DOUBLE MAJORITY to approve a proposed payment agreement in Suspension of Payments proceedings: (1) at least TWO-THIRDS (2/3) of the creditors voting must unite on the proposition (here, 6 of 8 = 75% >= 66.67% — MET); AND (2) the claims represented by that majority vote must amount to at least THREE-FIFTHS (3/5, or 60%) of the debtor's TOTAL liabilities mentioned in the petition (60% x P10,000,000 = P6,000,000). Because the approving creditors hold only P5,500,000 (55% < 60%), the second prong failed and the proposal is REJECTED.",
+    "difficulty": "hard",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
+    "reference": "RA 10142 (FRIA) Sec. 97"
+  },
+  {
+    "id": "rfbt-471",
+    "category": "theory",
+    "question": "Under Section 133 of FRIA (RA 10142), what statutory rules govern the order of priority in distributing the debtor's liquidated assets under a Liquidation Plan?",
+    "options": [
+      "All creditors, whether secured, preferred, or ordinary, must always be paid strictly on a first-come, first-served basis",
+      "The rules on concurrence and preference of credits enumerated in the Civil Code of the Philippines and other relevant laws, unless a preferred creditor voluntarily waives his preference",
+      "The discretionary ranking chosen by the debtor's former board of directors",
+      "Equal per-capita distribution giving every creditor the exact same peso amount regardless of claim size"
+    ],
+    "answer": 1,
+    "explanation": "Section 133 of RA 10142 mandates that the Liquidation Plan and its implementation shall ensure that the concurrence and preference of credits as enumerated in the Civil Code of the Philippines (Articles 2241–2251) and other relevant laws (such as worker preferences under the Labor Code) are observed, unless a preferred creditor voluntarily waives his preference. Ordinary common credits without preference share pro rata in whatever remains after preferred claims are satisfied.",
+    "difficulty": "easy",
+    "topic": "Financial Rehabilitation & Insolvency (FRIA, RA 10142)",
+    "reference": "RA 10142 (FRIA) Sec. 133"
+  },
+  {
+    "id": "rfbt-472",
+    "category": "problem",
+    "question": "Mateo, Noel, and Oscar are solidarily indebted to Petra for P150,000, sharing equally (P50,000 each). On April 1, 2026, Mateo paid Petra the entire P150,000. On April 5, 2026, Petra executed a signed letter gratuitously remitting Oscar's P50,000 share. When Mateo demanded P50,000 reimbursement from Oscar, Oscar refused based on Petra's remission. Under Article 1219 of the Civil Code, must Oscar reimburse Mateo P50,000?",
+    "options": [
+      "No, because a creditor's remission of one solidary debtor's share always extinguishes his liability to co-debtors",
+      "No, because Mateo should instead recover the P50,000 back from Petra",
+      "Yes, because under Article 1219, remission of one solidary debtor's share does NOT release him from responsibility toward his co-debtors when the debt had already been totally paid by a co-debtor BEFORE the remission was effected",
+      "Yes, but Oscar is liable for only P25,000 since Noel must absorb half of the remitted share"
+    ],
+    "answer": 2,
+    "explanation": "Article 1219 of the Civil Code expressly provides that \"the remission made by the creditor of the share which affects one of the solidary debtors does NOT release the latter from his responsibility towards the co-debtors, in case the debt had been totally paid by anyone of them BEFORE the remission was effected.\" When Mateo paid the full P150,000 on April 1, the entire obligation to Petra was extinguished; Petra had nothing left to remit on April 5. Thus, Oscar remains fully liable to reimburse Mateo P50,000 (plus interest from payment under Art. 1217).",
+    "difficulty": "hard",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)",
+    "reference": "Civil Code Arts. 1217, 1219"
+  },
+  {
+    "id": "rfbt-473",
+    "category": "problem",
+    "question": "On May 15, 2026, the due date of her P200,000 loan to Renato, Elena went to Renato's residence to pay, only to discover that Renato had moved abroad without leaving any authorized representative and his whereabouts were unknown. Elena immediately initiated judicial consignation and deposited P200,000 in court without first making a personal tender of payment. Under Article 1256 of the Civil Code, is Elena's consignation valid?",
+    "options": [
+      "No, because prior personal tender of payment is an absolute prerequisite to consignation with zero exceptions",
+      "No, because Elena must wait 10 years for the loan to prescribe instead of consigning",
+      "Yes, only if Elena first pays a 10% judicial penalty fee to the court",
+      "Yes, because under Article 1256, consignation alone produces the effect of payment without prior tender when the creditor is absent or unknown, or does not appear at the place of payment"
+    ],
+    "answer": 3,
+    "explanation": "As a general rule, consignation must be preceded by a valid tender of payment. However, Article 1256, paragraph 2 of the Civil Code enumerates five exceptions where CONSIGNATION ALONE produces the same extinguishing effect without prior tender: (1) when the creditor is absent or unknown, or does not appear at the place of payment; (2) when he is incapacitated to receive payment at the time it is due; (3) when, without just cause, he refuses to give a receipt; (4) when two or more persons claim the same right to collect; and (5) when the title of the obligation has been lost. Because Renato is absent and his whereabouts are unknown, Elena's consignation is valid.",
+    "difficulty": "medium",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)",
+    "reference": "Civil Code Art. 1256"
+  },
+  {
+    "id": "rfbt-474",
+    "category": "theory",
+    "question": "In a FACULTATIVE obligation under Article 1206 of the Civil Code (where only one principal prestation is due, but the debtor may render a substitute prestation), what is the legal effect if the SUBSTITUTE thing is lost through the debtor's fault BEFORE substitution has been communicated?",
+    "options": [
+      "The debtor is NOT liable for the loss of the substitute; the obligation simply continues as to the principal prestation",
+      "The entire obligation is immediately extinguished and the debtor owes nothing",
+      "The creditor may automatically demand the monetary value of the lost substitute plus damages",
+      "The obligation automatically converts into an alternative obligation where the creditor gets to choose"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1206 of the Civil Code, in a facultative obligation, ONLY the principal prestation is due prior to substitution. Therefore, \"the loss or deterioration of the thing intended as a substitute, through the negligence of the obligor, does NOT render him liable.\" The debtor simply remains bound to deliver the principal thing. Only AFTER the substitution has been made and communicated does the debtor become liable for the loss of the substitute through delay, negligence, or fraud.",
+    "difficulty": "easy",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)",
+    "reference": "Civil Code Art. 1206"
+  },
+  {
+    "id": "rfbt-475",
+    "category": "problem",
+    "question": "Bernardo owed Carmen P400,000. Without Bernardo's knowledge or consent, his cousin Daniel approached Carmen and offered to assume Bernardo's P400,000 debt, and Carmen accepted and expressly released Bernardo (expromision). When the debt matured in 2026, Daniel turned out to be totally insolvent. Under Article 1294 of the Civil Code, may Carmen revive the obligation and collect the P400,000 from Bernardo?",
+    "options": [
+      "Yes, because the original debtor always remains a subsidiary guarantor of the new debtor's solvency",
+      "No, because in expromision (substitution without the knowledge or against the will of the original debtor), the new debtor's insolvency or non-fulfillment does NOT give rise to any liability on the part of the original debtor",
+      "Yes, if Daniel's insolvency was already of public knowledge at the time of substitution",
+      "Yes, up to 50% of the unpaid loan amount"
+    ],
+    "answer": 1,
+    "explanation": "Article 1294 of the Civil Code governs EXPROMISION (substitution of a new debtor without the knowledge or against the will of the original debtor) and states clearly that the new debtor's insolvency or non-fulfillment shall NOT give rise to ANY liability on the part of the original debtor. The exception—where the original debtor remains liable if the new debtor's insolvency was already existing and of public knowledge or known to the original debtor—applies ONLY to DELEGACION (where the original debtor himself proposed the new debtor) under Article 1295.",
+    "difficulty": "medium",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)",
+    "reference": "Civil Code Arts. 1294, 1295"
+  },
+  {
+    "id": "rfbt-476",
+    "category": "theory",
+    "question": "Under Article 1191 of the Civil Code governing reciprocal obligations, if the injured party initially elected FULFILLMENT (specific performance) upon the other party's breach, may the injured party still ask for RESCISSION afterward?",
+    "options": [
+      "No, because the remedies of fulfillment and rescission are mutually exclusive under all circumstances",
+      "Yes, the injured party may simultaneously obtain both full performance and rescission at the same time",
+      "Yes, the injured party may still seek rescission even after choosing fulfillment if fulfillment subsequently becomes impossible, with damages in either case",
+      "Only if the injured party first waives all claims for damages"
+    ],
+    "answer": 2,
+    "explanation": "Article 1191, paragraph 2 of the Civil Code provides that in reciprocal obligations, the injured party may choose between fulfillment and rescission (resolution), with the payment of damages in either case—and expressly adds: \"He may also seek rescission, even after he has chosen fulfillment, if the latter should become impossible.\" The remedies are alternative rather than cumulative, so a party cannot get both simultaneously, nor demand fulfillment after validly electing rescission; however, supervening impossibility of fulfillment unlocks the fallback right to rescind.",
+    "difficulty": "medium",
+    "topic": "Law on Obligations (Civil Code Arts. 1156–1304)",
+    "reference": "Civil Code Art. 1191"
+  },
+  {
+    "id": "rfbt-477",
+    "category": "theory",
+    "question": "Under Articles 1345 and 1346 of the Civil Code, what is the legal effect of a RELATIVELY SIMULATED contract (where the parties conceal their true agreement behind an ostensible contract)?",
+    "options": [
+      "It is always completely void and inexistent, just like an absolutely simulated contract",
+      "It is always voidable at the option of the party who drafted it",
+      "It is unenforceable unless ratified before a notary public within four years",
+      "It binds the parties to their real agreement, provided it does not prejudice a third person and is not intended for any purpose contrary to law, morals, good customs, public order, or public policy"
+    ],
+    "answer": 3,
+    "explanation": "Articles 1345 and 1346 distinguish between absolute and relative simulation. An ABSOLUTELY simulated (fictitious) contract—where the parties do not intend to be bound at all—is VOID. By contrast, a RELATIVELY simulated contract—where the parties genuinely intend to be bound but conceal their true agreement (e.g., disguising a donation as a sale)—BINDS the parties to their REAL agreement, so long as it does not prejudice a third person and is not intended for any purpose contrary to law, morals, good customs, public order, or public policy.",
+    "difficulty": "easy",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)",
+    "reference": "Civil Code Arts. 1345, 1346"
+  },
+  {
+    "id": "rfbt-478",
+    "category": "problem",
+    "question": "In March 2026, Don Vicente wrote and signed a private (unnotarized) letter donating a P5,000,000 residential lot in Iloilo to his niece, Bianca. Bianca signed her written acceptance at the bottom of the same private letter and immediately took physical possession of the lot. Under Articles 749 and 1356 of the Civil Code, what is the legal status of this donation?",
+    "options": [
+      "Void, because a donation of immovable property is a formal (solemn) contract that must be made—and accepted—in a public instrument for validity, and taking possession cannot cure a void donation",
+      "Unenforceable under the Statute of Frauds, but cured and validated when Bianca took physical possession",
+      "Valid and binding between Don Vicente and Bianca, needing a public instrument only for convenience and registration",
+      "Merely voidable, giving Don Vicente four years to annul it"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1356 of the Civil Code, when the law requires a contract to be in a particular form in order that it may be VALID (a solemn or formal contract), that form is absolute and indispensable. Article 749 explicitly requires that a donation of immovable property—as well as its acceptance—must be made in a PUBLIC DOCUMENT (notarized) to be valid. Because Don Vicente's donation was only in a private document, it is VOID ab initio (Art. 1409). Unlike an oral sale of land (which is merely unenforceable under the Statute of Frauds and cured by partial performance), a void donation cannot be ratified by possession.",
+    "difficulty": "medium",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)",
+    "reference": "Civil Code Arts. 749, 1356"
+  },
+  {
+    "id": "rfbt-479",
+    "category": "theory",
+    "question": "Under Article 1366 of the Civil Code, in which of the following instruments is the equitable remedy of REFORMATION OF INSTRUMENTS expressly PROHIBITED?",
+    "options": [
+      "A notarized deed of absolute sale that mistakenly omitted a parcel of land agreed upon by both parties",
+      "Simple donations inter vivos wherein no condition is imposed, wills, and cases where the real agreement itself is void",
+      "A loan contract with mortgage that was erroneously drafted as a pacto de retro sale",
+      "A commercial lease agreement containing a typographical error in the monthly rental figure"
+    ],
+    "answer": 1,
+    "explanation": "Article 1366 of the Civil Code expressly enumerates three situations where reformation of an instrument is NOT allowed: (1) simple donations inter vivos wherein no condition is imposed (pure acts of liberality); (2) wills (which are strictly personal, unilateral acts revocable until death); and (3) when the real agreement is VOID (since reformation cannot breathe life into a void contract). By contrast, sales, leases, and mortgages whose written text fails to express the parties' true meeting of minds due to mistake, fraud, or accident may be reformed under Articles 1359–1361.",
+    "difficulty": "medium",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)",
+    "reference": "Civil Code Art. 1366"
+  },
+  {
+    "id": "rfbt-480",
+    "category": "problem",
+    "question": "On January 10, 2026, through grave threats of bodily harm (intimidation), Victor forced Wilma to sign a deed selling him her parcel of land for P1,000,000. Victor's threats continued until August 10, 2026, when Victor was arrested and detained on another charge, ending the intimidation. Under Articles 1391 and 1397 of the Civil Code, who may file the action for annulment, and until when may it be brought?",
+    "options": [
+      "Either Victor or Wilma, until January 10, 2030 (four years from signing the contract)",
+      "Wilma only, until January 10, 2030 (four years from signing the contract)",
+      "Wilma only, until August 10, 2030 (four years from the time the intimidation ceased)",
+      "Wilma only, at any time because a contract procured by intimidation is void and imprescriptible"
+    ],
+    "answer": 2,
+    "explanation": "Under Article 1390, a contract where consent is vitiated by intimidation is VOIDABLE (not void). Under Article 1397, the person who exerted intimidation (Victor) CANNOT bring the action to annul; only the injured party (Wilma) may sue. Under Article 1391, the four-year prescriptive period for annulment in cases of intimidation, violence, or undue influence begins to run FROM THE TIME THE DEFECT OF CONSENT CEASES (August 10, 2026)—NOT from the date the contract was signed (January 10, 2026). Adding 4 years from August 10, 2026 yields August 10, 2030.",
+    "difficulty": "hard",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)",
+    "reference": "Civil Code Arts. 1390, 1391, 1397"
+  },
+  {
+    "id": "rfbt-481",
+    "category": "theory",
+    "question": "Under Article 1377 of the Civil Code, how must an obscure or ambiguous stipulation in a pre-printed standard-form contract (contract of adhesion) drafted solely by a bank or insurer be construed?",
+    "options": [
+      "In favor of the bank or insurer, because it has greater technical expertise in drafting contracts",
+      "The entire contract is automatically declared void whenever any single clause is ambiguous",
+      "By allowing the bank or insurer to unilaterally amend the obscure clause after a dispute arises",
+      "Against the party who caused the obscurity—meaning strictly against the drafter (bank or insurer) and in favor of the adhering client"
+    ],
+    "answer": 3,
+    "explanation": "Article 1377 of the Civil Code embodies the contra proferentem rule: \"The interpretation of obscure words or stipulations in a contract shall NOT favor the party who caused the obscurity.\" While contracts of adhesion (take-it-or-leave-it standard forms) are not invalid per se, any ambiguity or obscurity in their terms is strictly construed against the party that prepared the contract and in favor of the adhering party.",
+    "difficulty": "easy",
+    "topic": "Law on Contracts (Civil Code Arts. 1305–1422)",
+    "reference": "Civil Code Art. 1377"
+  },
+  {
+    "id": "rfbt-482",
+    "category": "problem",
+    "question": "In the Articles of Partnership of Rizal Catering Services (a general partnership), partner Arturo was expressly designated as the sole managing partner. In 2026, partners holding 60% of the controlling interest voted to remove Arturo as managing partner WITHOUT any just or lawful cause, simply because they preferred another partner to manage. Under Article 1800 of the Civil Code, is Arturo's removal valid?",
+    "options": [
+      "Yes, because a managing partner may always be removed at any time by a simple majority vote of the partners",
+      "No, because the authority of a managing partner appointed in the Articles of Partnership is irrevocable without just or lawful cause (and even with just or lawful cause requires the vote of partners representing the controlling interest)",
+      "Yes, because Arturo's power is valid only for one year from formation of the partnership",
+      "No, because a managing partner appointed in the Articles of Partnership can never be removed even for fraud or gross mismanagement"
+    ],
+    "answer": 1,
+    "explanation": "Article 1800 of the Civil Code draws a sharp distinction based on HOW a managing partner was appointed: (1) If appointed in the ARTICLES OF PARTNERSHIP, his power is IRREVOCABLE without just or lawful cause (requiring unanimous consent of all partners to amend the articles if there is no cause), and even WITH just or lawful cause, revocation requires the vote of partners representing the controlling interest; (2) If appointed AFTER the partnership was constituted (in a separate instrument), his power may be revoked at any time, with or without cause, by the controlling interest. Because Arturo was appointed in the Articles and there is no just cause, the 60% vote cannot remove him.",
+    "difficulty": "medium",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)",
+    "reference": "Civil Code Art. 1800"
+  },
+  {
+    "id": "rfbt-483",
+    "category": "problem",
+    "question": "Ernesto is the authorized managing partner of Mabuhay Hardware Partnership. A customer, Tomas, owes Ernesto personally P100,000 (due) and also owes Mabuhay Hardware Partnership P300,000 (also due), with neither debt being more onerous to Tomas. In May 2026, Tomas paid Ernesto P80,000, and Ernesto issued a receipt in his own personal name only. Under Article 1792 of the Civil Code, how must the P80,000 payment be applied?",
+    "options": [
+      "P20,000 to Ernesto's personal credit and P60,000 to the partnership credit, in proportion to their amounts",
+      "The entire P80,000 to Ernesto's personal credit, because the receipt was issued in his own name",
+      "The entire P80,000 to the partnership credit as a penalty for conflict of interest",
+      "P40,000 to Ernesto and P40,000 to the partnership in equal shares"
+    ],
+    "answer": 0,
+    "explanation": "Under Article 1792 of the Civil Code, when a partner authorized to manage collects a demandable sum owed to him in his own name from a debtor who also owes the partnership another demandable sum (and the partner's personal debt is not more onerous), the amount collected shall be applied to the two credits IN PROPORTION to their amounts, even if the managing partner issued a receipt for his own credit only. Step 1: Total demandable debts = P100,000 + P300,000 = P400,000. Step 2: Ernesto's share = (P100,000 / P400,000) x P80,000 = P20,000. Step 3: Partnership's share = (P300,000 / P400,000) x P80,000 = P60,000. (Full application to the partnership occurs only if the receipt was issued for the partnership's account.)",
+    "difficulty": "hard",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)",
+    "reference": "Civil Code Art. 1792"
+  },
+  {
+    "id": "rfbt-484",
+    "category": "theory",
+    "question": "Under Article 1813 of the Civil Code, if a partner conveys his whole interest in a partnership to a third party without the other partners' consent, what is the legal effect on the partnership and what right does the assignee acquire during the continuance of the partnership?",
+    "options": [
+      "The partnership is automatically dissolved, and the assignee immediately becomes a managing partner",
+      "The conveyance does NOT of itself dissolve the partnership; the assignee cannot interfere in management or inspect partnership books, and is merely entitled to receive the profits to which the assigning partner would otherwise be entitled",
+      "The conveyance is completely void unless registered with the Securities and Exchange Commission",
+      "The assignee acquires the right to vote in all partnership meetings and inspect books, though without sharing in profits"
+    ],
+    "answer": 1,
+    "explanation": "Article 1813 of the Civil Code reflects the delectus personae principle: a partner's conveyance of his whole interest does NOT of itself dissolve the partnership, nor does it make the assignee a partner. During the continuance of the partnership, the assignee has NO right to interfere in management or administration, require information or an account, or inspect partnership books; the assignee is merely entitled to receive the profits (and upon dissolution, the interest) to which the assigning partner would otherwise be entitled.",
+    "difficulty": "easy",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)",
+    "reference": "Civil Code Art. 1813"
+  },
+  {
+    "id": "rfbt-485",
+    "category": "problem",
+    "question": "Partners Ana, Ben, and Carlo share profits and losses equally in ABC Trading Partnership. Customer Dino owed the partnership P120,000. In March 2026, Ana collected her P40,000 share of the partnership credit from Dino and gave Dino a receipt for her share only. Shortly thereafter, Dino became totally insolvent, leaving Ben and Carlo unable to collect the remaining P80,000. Under Article 1793 of the Civil Code, what is Ana's legal obligation?",
+    "options": [
+      "Ana may keep the entire P40,000 because she was diligent in collecting her share first",
+      "Ana must personally pay Ben and Carlo P80,000 out of her own pocket",
+      "Ana is obliged to bring the P40,000 she received back to the partnership capital so it may be shared by all the partners, even though she issued a receipt for her share only",
+      "Ana must return P20,000 to Dino's insolvency estate"
+    ],
+    "answer": 2,
+    "explanation": "Article 1793 of the Civil Code protects partnership equity when a debtor subsequently becomes insolvent: \"A partner who has received, in whole or in part, his share of a partnership credit, when the other partners have not collected theirs, shall be obliged, if the debtor should thereafter become insolvent, to bring to the partnership capital what he received even though he may have given receipt for his share only.\" Because Dino became insolvent before Ben and Carlo could collect, Ana must return the P40,000 to the partnership capital to be shared among all three partners.",
+    "difficulty": "medium",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)",
+    "reference": "Civil Code Art. 1793"
+  },
+  {
+    "id": "rfbt-486",
+    "category": "theory",
+    "question": "Under Article 1845 of the Civil Code, what may a LIMITED PARTNER validly contribute to a limited partnership?",
+    "options": [
+      "Cash, property, or industry (services)",
+      "Cash only, never real or personal property",
+      "Services only, while general partners contribute all the capital",
+      "Cash or other property, but NOT services"
+    ],
+    "answer": 3,
+    "explanation": "Article 1845 of the Civil Code explicitly provides: \"The contributions of a limited partner may be cash or other property, but NOT services.\" Because a limited partner cannot be an industrial partner, a person who contributes only services (industry) to a limited partnership must be a general partner with unlimited personal liability. A limited partner may validly contribute real or personal property in addition to cash.",
+    "difficulty": "medium",
+    "topic": "Law on Partnerships (Civil Code Arts. 1767–1867)",
+    "reference": "Civil Code Art. 1845"
+  },
+  {
+    "id": "rfbt-487",
+    "category": "theory",
+    "question": "Under Section 9(c) of the Anti-Money Laundering Act (RA 9160, as amended), within what statutory period must covered persons report covered transactions and suspicious transactions to the Anti-Money Laundering Council (AMLC)?",
+    "options": [
+      "Within five (5) working days from occurrence thereof, unless the AMLC prescribes a different period not exceeding fifteen (15) working days",
+      "Within thirty (30) calendar days from the end of each calendar quarter",
+      "Within twenty-four (24) hours for covered transactions and ninety (90) days for suspicious transactions",
+      "Once a year alongside the covered person's annual income tax return"
+    ],
+    "answer": 0,
+    "explanation": "Section 9(c) of RA 9160 (as amended) mandates that covered persons shall report to the AMLC all covered transactions and suspicious transactions within five (5) working days from occurrence thereof, unless the AMLC prescribes a different period NOT exceeding fifteen (15) working days. (Note: Under the AMLA IRR, suspicious transactions are required to be reported promptly within the next working day from occurrence/determination, well within the statutory 5-to-15-working-day ceiling.)",
+    "difficulty": "easy",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)",
+    "reference": "RA 9160 Sec. 9(c)"
+  },
+  {
+    "id": "rfbt-488",
+    "category": "problem",
+    "question": "On March 2, 2026, upon a verified ex parte petition by the AMLC showing probable cause that P45,000,000 in bank deposits were linked to illegal drug trafficking, the Court of Appeals issued a Freeze Order. Under Section 10 of the Anti-Money Laundering Act (RA 9160, as amended), how long is the freeze order initially effective, and what is the MAXIMUM total period it may remain in force if no case is filed against the account holder?",
+    "options": [
+      "Initially effective for 10 days; maximum total period of 30 days",
+      "Initially effective for twenty (20) days; after a summary hearing with notice to the parties, the Court of Appeals may extend it for a total period NOT exceeding six (6) months, after which it is ipso facto lifted if no case is filed",
+      "Initially effective for 60 days; maximum total period of 2 years",
+      "Initially effective indefinitely until the accused is acquitted by final judgment"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 10 of RA 9160 (as amended by RA 10365, RA 10927, and RA 11521), a Freeze Order issued by the Court of Appeals upon verified ex parte petition of the AMLC is effective immediately for a period of TWENTY (20) DAYS. Within that 20-day period, the Court of Appeals must conduct a summary hearing, with notice to the parties, to determine whether to modify or lift the freeze order, or extend its effectivity—provided that the TOTAL period of the freeze order shall NOT exceed SIX (6) MONTHS. If no case is filed within the period determined by the Court of Appeals, the freeze order is deemed ipso facto lifted.",
+    "difficulty": "medium",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)",
+    "reference": "RA 9160 Sec. 10 (as amended)"
+  },
+  {
+    "id": "rfbt-489",
+    "category": "problem",
+    "question": "In April 2026, a licensed dealer in precious metals and precious stones in Binondo, Manila sold a diamond necklace for P900,000 paid in physical cash in a single transaction. The customer was a known longtime buyer and nothing about the purchase raised any suspicion. Under the Anti-Money Laundering Act (RA 9160, as amended by RA 10365), must the jewelry dealer file a Covered Transaction Report (CTR) with the AMLC?",
+    "options": [
+      "Yes, because the general P500,000 threshold applies to all covered persons without exception",
+      "Yes, because any cash purchase of luxury goods above P100,000 requires a CTR",
+      "No, because dealers in precious metals and precious stones are covered persons only for transactions IN EXCESS of P1,000,000, and there is no suspicious circumstance requiring an STR",
+      "No, because jewelry dealers are not covered persons under the AMLA regardless of amount"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 3(a)(4) and Section 3(b) of RA 9160 (as amended by RA 10365), dealers in precious metals and dealers in precious stones are covered persons specifically for transactions IN EXCESS OF P1,000,000 (distinct from the general P500,000 threshold for banks, P5,000,000 for casinos, and P7,500,000 for real estate developers/brokers). Because the P900,000 cash sale does not exceed P1,000,000 and no suspicious indicator exists to trigger a Suspicious Transaction Report (STR), no CTR is required.",
+    "difficulty": "hard",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)",
+    "reference": "RA 9160 Sec. 3(a)(4), 3(b) (as amended by RA 10365)"
+  },
+  {
+    "id": "rfbt-490",
+    "category": "theory",
+    "question": "Under Section 4 of the Anti-Money Laundering Act (RA 9160, as amended by RA 10365), what is the criminal classification when a covered person—KNOWING that a covered or suspicious transaction is required to be reported to the AMLC—willfully FAILS to report it?",
+    "options": [
+      "It is only a minor civil infraction punishable solely by a written warning",
+      "It is not punishable at all unless the client is first convicted of a predicate crime",
+      "It is punishable exclusively under the Bank Secrecy Law (RA 1405)",
+      "It constitutes the crime of MONEY LAUNDERING itself under Section 4 of the AMLA"
+    ],
+    "answer": 3,
+    "explanation": "Section 4 (last paragraph) of RA 9160, as amended by RA 10365, expressly provides: \"Money laundering is also committed by any covered person who, knowing that a covered or suspicious transaction is required under this Act to be reported to the Anti-Money Laundering Council (AMLC), fails to do so.\" Examinees often mistake non-reporting for a purely administrative lapse, when the statute elevates knowing failure to report into a substantive money laundering offense punishable under Section 14.",
+    "difficulty": "medium",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)",
+    "reference": "RA 9160 Sec. 4 (as amended by RA 10365)"
+  },
+  {
+    "id": "rfbt-491",
+    "category": "theory",
+    "question": "Under Section 6(b) of the Anti-Money Laundering Act (RA 9160, as amended), must an accused first be convicted by final judgment of the predicate \"unlawful activity\" (such as plunder or estafa) before being charged and prosecuted for money laundering?",
+    "options": [
+      "No, because the prosecution of money laundering proceeds independently of any proceeding relating to the unlawful activity, and a person may be charged with and convicted of both offenses",
+      "Yes, because final conviction of the predicate offense is a jurisdictional prerequisite to filing a money laundering information",
+      "No, but charging a person with money laundering automatically bars prosecuting him for the predicate crime due to double jeopardy",
+      "Yes, except when the predicate offense involves kidnapping for ransom"
+    ],
+    "answer": 0,
+    "explanation": "Section 6(b) of RA 9160 (as amended) clearly states that \"the prosecution of any offense or violation under this Act shall proceed independently of any proceeding relating to the unlawful activity.\" Moreover, Section 6(a) confirms that any person may be charged with and convicted of BOTH the offense of money laundering and the unlawful activity without violating double jeopardy, because their statutory elements are distinct.",
+    "difficulty": "easy",
+    "topic": "Anti-Money Laundering Act (RA 9160 as amended)",
+    "reference": "RA 9160 Sec. 6"
+  },
+  {
+    "id": "rfbt-492",
+    "category": "problem",
+    "question": "Sofia is employed full-time as an accounting clerk at Makati Retail Corp. Outside her regularly assigned accounting duties, Sofia wrote and illustrated a children's storybook—even drafting several chapters on her office computer during lunch breaks. Her employment contract contains no stipulation transferring copyright of personal works to the company. Under Section 178.3 of the Intellectual Property Code (RA 8293), who owns the copyright to the storybook?",
+    "options": [
+      "Makati Retail Corp., because Sofia used the company's computer during office lunch breaks",
+      "Sofia (the employee), because creating the storybook was NOT part of her regularly assigned duties, even if she used the time, facilities, and materials of her employer",
+      "Both Sofia and Makati Retail Corp. as equal co-owners of the copyright",
+      "Makati Retail Corp. owns the economic rights while Sofia owns only the moral rights"
+    ],
+    "answer": 1,
+    "explanation": "Section 178.3 of RA 8293 establishes a clear rule for works created by an employee during employment: (a) Copyright belongs to the EMPLOYEE if the creation of the object of copyright is NOT a part of his regular duties—EVEN IF the employee uses the time, facilities, and materials of the employer; (b) Copyright belongs to the EMPLOYER only if the work is the result of the performance of the employee's regularly assigned duties (unless there is an agreement to the contrary). Because writing a children's storybook is outside Sofia's regular accounting duties, she owns the copyright.",
+    "difficulty": "medium",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)",
+    "reference": "RA 8293 Sec. 178.3"
+  },
+  {
+    "id": "rfbt-493",
+    "category": "theory",
+    "question": "Under Sections 193 and 198 of the Intellectual Property Code (RA 8293, as amended), which statement about an author's MORAL RIGHTS (such as the right of attribution and the right to object to distortion of the work) is CORRECT?",
+    "options": [
+      "Moral rights are automatically extinguished the moment the author assigns or sells his economic copyright to a publisher",
+      "Moral rights may be freely assigned and sold to third-party corporations just like economic rights",
+      "Moral rights are independent of the author's economic rights and remain with the author even after assignment of economic rights; the right of attribution lasts during the author's lifetime and in perpetuity after death",
+      "Moral rights apply only to patented inventions and never to literary or artistic works"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 193 of RA 8293, an author's moral rights (including the right to require attribution of authorship, make alterations, and object to any distortion, mutilation, or derogatory action prejudicial to his honor or reputation) are INDEPENDENT of economic rights and subsist even after the author assigns or licenses his economic rights. Under Section 198 (as amended by RA 10372), the right of attribution lasts during the author's lifetime and in perpetuity after death, while the other moral rights are coterminous with the economic rights (lifetime plus 50 years). Moral rights cannot be assigned (Sec. 198).",
+    "difficulty": "easy",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)",
+    "reference": "RA 8293 Secs. 193, 198"
+  },
+  {
+    "id": "rfbt-494",
+    "category": "problem",
+    "question": "In June 2026, a Philippine mobile fitness app that merely counts daily walking steps required every user to upload scanned copies of their passport, Tax Identification Number (TIN), blood type, and religious affiliation during sign-up, stating \"we might use them for future marketing.\" Under Section 11 of the Data Privacy Act of 2012 (RA 10173) and its IRR, which general data privacy principle is MOST DIRECTLY violated?",
+    "options": [
+      "The principle of Data Portability",
+      "The principle of Right to Erasure",
+      "The principle of Reciprocity",
+      "The principle of Proportionality, which requires that processing of personal information be adequate, relevant, suitable, necessary, and NOT excessive in relation to a declared and specified purpose"
+    ],
+    "answer": 3,
+    "explanation": "Section 11 of RA 10173 and Section 18 of its IRR establish three general data privacy principles: (1) Transparency (informing the data subject of the nature, purpose, and extent of processing); (2) Legitimate Purpose (processing compatible with a declared, specified, lawful purpose); and (3) Proportionality (processing must be adequate, relevant, suitable, necessary, and NOT EXCESSIVE in relation to a declared and specified purpose). Collecting passports, TINs, blood types, and religion merely to count steps is grossly excessive and directly violates Proportionality.",
+    "difficulty": "hard",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)",
+    "reference": "RA 10173 Sec. 11; DPA IRR Sec. 18"
+  },
+  {
+    "id": "rfbt-495",
+    "category": "problem",
+    "question": "In May 2026, Gabriel purchased a brand-new 256GB smartphone from an online merchant through a Philippine e-marketplace for P25,000 via e-wallet. The parcel delivered to him contained a used, scratched 64GB phone—materially different from the online listing. Under Section 21 of the Internet Transactions Act of 2023 (RA 11967), what redress is Gabriel entitled to from the online merchant?",
+    "options": [
+      "Repair, replacement, refund, or other appropriate remedy (without prejudice to damages), with the online merchant bearing the return shipping costs for the wrong or defective item",
+      "No remedy against the online merchant if the e-marketplace terms of service disclaim merchant errors",
+      "Only a partial 50% store voucher, because online purchases are always \"as is, where is\"",
+      "Refund only if Gabriel pays double the return shipping cost and waits 180 days"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 21 of RA 11967 (Internet Transactions Act of 2023), when goods delivered to an online consumer are defective, malfunctioning, lost, or materially different from what was advertised or ordered, the online consumer has the statutory right to seek repair, replacement, refund, or other appropriate remedies (without prejudice to damages), and the online merchant is responsible for the return shipping costs of defective or non-conforming goods. Additionally, under Sections 25–26, the e-marketplace may incur subsidiary or solidary liability depending on its diligence.",
+    "difficulty": "medium",
+    "topic": "Intellectual Property, Data Privacy & E-Commerce (RA 8293, RA 10173, RA 8792, RA 11967)",
+    "reference": "RA 11967 Secs. 21, 25, 26"
+  },
+  {
+    "id": "rfbt-496",
+    "category": "problem",
+    "question": "In April 2026, Luzon Thrift Bank was ordered closed by the Monetary Board. At closure, Elena held the following valid peso deposits at the bank (with no past-due loans and no special sharing stipulations): (1) a single savings account in her sole name of P750,000; (2) a joint \"and/or\" account with Felix of P1,600,000; and (3) a joint \"and/or\" account with Felix and Grace of P900,000. Under the PDIC Charter (RA 3591, as amended by RA 11840, with P1,000,000 maximum deposit insurance coverage effective March 15, 2025), what is Elena's TOTAL insured deposit?",
+    "options": [
+      "P1,000,000",
+      "P1,550,000",
+      "P1,750,000",
+      "P1,850,000"
+    ],
+    "answer": 1,
+    "explanation": "Under Section 5(g) of the PDIC Charter (RA 3591, as amended; MDIC P1,000,000 effective March 15, 2025), joint accounts are insured separately from single accounts, and for each joint account held by natural persons, the account's MAXIMUM insured deposit (capped at P1,000,000 per joint account) is divided equally among the co-depositors, with each depositor's aggregate joint shares also capped at P1,000,000. Step 1: Single account = P750,000 (within P1,000,000 cap). Step 2: Joint with Felix (P1,600,000) -> capped at P1,000,000 / 2 = P500,000 for Elena. Step 3: Joint with Felix & Grace (P900,000) -> P900,000 / 3 = P300,000 for Elena. Step 4: Aggregate joint shares = P500,000 + P300,000 = P800,000 (within P1,000,000 cap). Step 5: Total insured for Elena = P750,000 + P800,000 = P1,550,000. P1,750,000 and P1,850,000 erroneously divide P1,600,000 by 2 BEFORE applying the P1,000,000 per-account cap.",
+    "difficulty": "hard",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
+    "reference": "RA 3591 Sec. 5(g) (as amended by RA 11840)"
+  },
+  {
+    "id": "rfbt-497",
+    "category": "theory",
+    "question": "Under Section 1, paragraph 2 of the Bouncing Checks Law (BP 22), if a drawer HAD sufficient funds in his checking account at the time he drew and issued a check, when can he STILL be held criminally liable under BP 22?",
+    "options": [
+      "Never, because having sufficient funds on the date of issuance is an absolute defense under BP 22",
+      "Only if the check is presented for payment within 10 banking days from issuance",
+      "When he fails to keep sufficient funds or maintain a credit to cover the full amount of the check if presented within ninety (90) days from the date appearing on the check, and the check is dishonored for that reason",
+      "Only if the payee proves deceit and prior fraudulent intent at the time of issuance"
+    ],
+    "answer": 2,
+    "explanation": "Section 1 of BP 22 punishes TWO distinct ways of violating the statute: (1) making/drawing and issuing a check knowing at the time of issue that one does not have sufficient funds or credit; AND (2) having sufficient funds at the time of issue, but failing to keep sufficient funds or maintain a credit to cover the full amount of the check if presented within a period of NINETY (90) DAYS from the date appearing thereon, resulting in dishonor. Deceit is an element of estafa under Article 315(2)(d) of the Revised Penal Code, NOT BP 22 (which is malum prohibitum).",
+    "difficulty": "easy",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
+    "reference": "BP 22 Sec. 1"
+  },
+  {
+    "id": "rfbt-498",
+    "category": "theory",
+    "question": "Under Section 5(g) of the PDIC Charter (RA 3591, as amended), how is the maximum insured deposit allocated when a joint deposit account is held by a JURIDICAL person or entity jointly with one or more NATURAL persons?",
+    "options": [
+      "It is always divided equally among the juridical entity and the natural persons",
+      "The joint account is completely disqualified from PDIC deposit insurance",
+      "The maximum insured deposit is presumed to belong entirely to the natural persons",
+      "The maximum insured deposit is presumed to belong ENTIRELY to the juridical person or entity"
+    ],
+    "answer": 3,
+    "explanation": "Section 5(g) of the PDIC Charter (RA 3591, as amended) sets two distinct presumptions for joint accounts: (1) If held jointly by two or more natural persons, or by two or more juridical persons, the maximum insured deposit is divided into equal shares (unless otherwise stipulated); (2) If held by a JURIDICAL person or entity jointly with one or more NATURAL persons (e.g., \"ABC Corp. and/or Juan Cruz\"), the maximum insured deposit is presumed to belong ENTIRELY to such juridical person or entity. Equal division does NOT apply to mixed juridical-and-natural joint accounts.",
+    "difficulty": "medium",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
+    "reference": "RA 3591 Sec. 5(g)"
+  },
+  {
+    "id": "rfbt-499",
+    "category": "theory",
+    "question": "Under the Unclaimed Balances Law (Act No. 3936, as amended by PD 679), after a bank submits a sworn statement reporting deposit accounts that have been dormant for at least ten (10) years to the Treasurer of the Philippines, how are those unclaimed balances legally transferred to the Republic of the Philippines?",
+    "options": [
+      "Through judicial escheat proceedings instituted by the Solicitor General in the Regional Trial Court of the province or city where the bank is located, with notice by publication, before a court judgment transfers the balances to the State",
+      "By automatic forfeiture to the bank itself as miscellaneous bank income after 10 years",
+      "By immediate administrative seizure by the Bangko Sentral ng Pilipinas without any court action or publication",
+      "By transferring the funds to the PDIC Deposit Insurance Fund without judicial proceedings"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 3 of Act No. 3936 (as amended by PD 679), dormant deposits of ten (10) years or more are NOT automatically forfeited to the bank or confiscated administratively. After banks file their sworn statements of unclaimed balances with the Treasurer of the Philippines, the SOLICITOR GENERAL initiates judicial ESCHEAT PROCEEDINGS in the Regional Trial Court (RTC) where the bank is situated, accompanied by required publication so depositors or heirs may still claim their funds before final judgment escheats the balances to the Republic.",
+    "difficulty": "medium",
+    "topic": "Banking Laws & Bouncing Checks (PDIC, Bank Secrecy, Truth in Lending, BP 22)",
+    "reference": "Act No. 3936 Secs. 2, 3 (as amended by PD 679)"
+  },
+  {
+    "id": "rfbt-500",
+    "category": "problem",
+    "question": "Bulacan Farmers Primary Cooperative was registered with the Cooperative Development Authority (CDA) in January 2024. For calendar year 2026 (its third year of operation), it earned a net surplus of P800,000. Under Article 86 of the Philippine Cooperative Code of 2008 (RA 9520), what is the MINIMUM amount it must allocate to its Reserve Fund for 2026?",
+    "options": [
+      "P80,000 (10% of net surplus)",
+      "P400,000 (50% of net surplus)",
+      "P240,000 (30% of net surplus)",
+      "P160,000 (20% of net surplus)"
+    ],
+    "answer": 1,
+    "explanation": "Under Article 86(1) of RA 9520 (Philippine Cooperative Code), the statutory minimum allocation to the Reserve Fund depends on the cooperative's age: during the FIRST FIVE (5) YEARS of operation after registration, the allocation shall NOT be less than FIFTY PERCENT (50%) of the net surplus; only AFTER the first five years of operation does the minimum drop to at least ten percent (10%) of net surplus. Because 2026 is only Bulacan Farmers Primary Cooperative's third year of operation: P800,000 x 50% = P400,000. Selecting P80,000 mistakenly applies the post-5-year 10% rate.",
+    "difficulty": "hard",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
+    "reference": "RA 9520 Art. 86(1)"
+  },
+  {
+    "id": "rfbt-501",
+    "category": "theory",
+    "question": "Under Article 14(5) of the Philippine Cooperative Code of 2008 (RA 9520), what are the minimum share capital subscription and paid-up capital requirements to register a primary cooperative with the CDA?",
+    "options": [
+      "No minimum subscription or paid-up capital requirement, just like an ordinary stock corporation under RA 11232",
+      "At least 50% of authorized share capital subscribed and 50% paid up, not less than P50,000",
+      "At least 25% of authorized share capital must be subscribed and at least 25% of the total subscription must be paid upon subscription, provided paid-up share capital shall in no case be less than P15,000",
+      "At least 25% subscribed and 25% paid up, provided paid-up share capital shall not be less than P5,000"
+    ],
+    "answer": 2,
+    "explanation": "Article 14(5) of RA 9520 expressly retains a minimum capital rule for primary cooperatives: at least twenty-five percent (25%) of the authorized share capital must be subscribed, and at least twenty-five percent (25%) of the total subscription must be paid upon subscription, PROVIDED that in no case shall the paid-up share capital be less than Fifteen Thousand Pesos (P15,000). By contrast, the Revised Corporation Code (RA 11232) eliminated the old 25%/25% and P5,000 minimum capital stock rules for ordinary stock corporations.",
+    "difficulty": "easy",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
+    "reference": "RA 9520 Art. 14(5)"
+  },
+  {
+    "id": "rfbt-502",
+    "category": "problem",
+    "question": "On January 15, 2024, Miguel obtained a P3,000,000 individual life insurance policy naming his wife as beneficiary; the policy contained no clause shortening the statutory suicide period. On March 10, 2026 (more than two years after issuance), Miguel committed suicide while completely SANE. Under Section 183 of the Insurance Code (RA 10607), is the insurer liable to pay the P3,000,000 proceeds?",
+    "options": [
+      "No, because suicide while sane is a willful act of the insured that is never compensable regardless of when it occurs",
+      "No, because the insurer is liable only if the insured was clinically insane at the time of suicide",
+      "Yes, but limited strictly to a refund of premiums paid without interest",
+      "Yes, because under Section 183 of the Insurance Code, the insurer is liable in case of suicide committed AFTER the policy has been in force for two (2) years from issuance or last reinstatement, even if the insured was sane"
+    ],
+    "answer": 3,
+    "explanation": "Section 183 of the Insurance Code (PD 1460, as amended by RA 10607) sets two clear rules for suicide in life insurance: (1) If committed in a state of INSANITY, suicide is compensable regardless of the date of commission; (2) If committed while SANE, the insurer is liable ONLY when it is committed AFTER the policy has been in force for a period of TWO (2) YEARS from the date of issue or last reinstatement (unless the policy provides a shorter period). Because Miguel's policy had been in force for over two years (January 15, 2024 to March 10, 2026), the insurer MUST pay the full P3,000,000 proceeds.",
+    "difficulty": "medium",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
+    "reference": "PD 1460 / RA 10607 Sec. 183"
+  },
+  {
+    "id": "rfbt-503",
+    "category": "theory",
+    "question": "Under Section 249 of the Insurance Code (RA 10607), within what statutory period must an insurer pay a PROPERTY (non-life) insurance claim once proof of loss is received and the loss is ascertained?",
+    "options": [
+      "Within thirty (30) days after proof of loss is received and ascertainment of the loss is made; or if ascertainment is not made within 60 days after receipt of proof of loss, then within ninety (90) days after such receipt",
+      "Within sixty (60) days after filing of the claim and proof of loss, regardless of ascertainment",
+      "Within fifteen (15) calendar days from the occurrence of the fire or peril",
+      "Within one (1) year after filing of proof of loss"
+    ],
+    "answer": 0,
+    "explanation": "Section 249 of the Insurance Code governs non-life (property) insurance claims and mandates payment within THIRTY (30) DAYS after proof of loss is received by the insurer AND ascertainment of the loss or damage is made either by agreement or arbitration. If such ascertainment is not made within sixty (60) days after receipt of proof of loss, then the loss shall be paid within NINETY (90) DAYS after such receipt. (By contrast, 60 days from filing of claim and proof of death under Section 248 applies to LIFE insurance proceeds.)",
+    "difficulty": "medium",
+    "topic": "Cooperatives & Insurance Code (RA 9520, RA 10607)",
+    "reference": "PD 1460 / RA 10607 Sec. 249"
+  },
+  {
+    "id": "rfbt-504",
+    "category": "theory",
+    "question": "Under Section 181 of the Revised Corporation Code (RA 11232), a corporation may include an arbitration agreement in its articles of incorporation or bylaws to resolve intra-corporate disputes. Which disputes are EXPRESSLY declared NON-ARBITRABLE under Section 181?",
+    "options": [
+      "Disputes involving the validity of corporate elections or stockholders' meetings",
+      "Disputes that involve criminal offenses and interests of third parties",
+      "Disputes involving the interpretation of the corporate bylaws",
+      "Disputes between stockholders and the board of directors regarding dividend declarations"
+    ],
+    "answer": 1,
+    "explanation": "Section 181 of RA 11232 introduced arbitration agreements in articles of incorporation or bylaws for disputes between the corporation, its stockholders or members, and officers arising from the implementation of the articles/bylaws or from intra-corporate relations. However, Section 181 expressly carves out that \"a dispute shall be nonarbitrable when it involves CRIMINAL OFFENSES and INTERESTS OF THIRD PARTIES.\" Intra-corporate governance disputes over bylaws, meetings, and elections remain arbitrable if covered by a valid clause.",
+    "difficulty": "easy",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 181"
+  },
+  {
+    "id": "rfbt-505",
+    "category": "problem",
+    "question": "In February 2026, Rafael acquired 100% of the outstanding shares of Laguna Packaging Corp. (an ordinary stock corporation) and applied with the SEC to convert it into \"Laguna Packaging OPC.\" Prior to the conversion, Laguna Packaging Corp. owed Cebu Paper Mills Inc. P4,000,000 for raw materials. After the SEC issued the Certificate of Filing of Amended Articles of Incorporation converting the company into an OPC, Rafael claimed the prior debt was extinguished by the conversion. Under Section 131 of the Revised Corporation Code (RA 11232), is Laguna Packaging OPC liable for the P4,000,000 debt?",
+    "options": [
+      "No, because conversion into a One Person Corporation creates a brand-new juridical entity free of prior corporate debts",
+      "No, Cebu Paper Mills Inc. can collect only from the former minority stockholders who sold their shares to Rafael",
+      "Yes, because a One Person Corporation converted from an ordinary stock corporation succeeds the latter and is legally responsible for ALL of the latter's outstanding liabilities as of the date of conversion",
+      "Yes, but only up to 50% of the OPC's remaining net assets"
+    ],
+    "answer": 2,
+    "explanation": "Section 131 of RA 11232 provides that when a single stockholder acquires all the stocks of an ordinary stock corporation, the corporation may apply for conversion into a One Person Corporation (OPC). Crucially, the statute states: \"The One Person Corporation converted from an ordinary stock corporation under this section shall SUCCEED the latter and be LEGALLY RESPONSIBLE FOR ALL THE LATTER'S OUTSTANDING LIABILITIES as of the date of conversion.\" Conversion changes the corporate form without extinguishing existing creditor claims.",
+    "difficulty": "medium",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 131"
+  },
+  {
+    "id": "rfbt-506",
+    "category": "theory",
+    "question": "Under Section 144 of the Revised Corporation Code (RA 11232), who may validly be appointed as the RESIDENT AGENT of a foreign corporation applying for a license to transact business in the Philippines?",
+    "options": [
+      "Only a natural-born Filipino citizen who is a licensed lawyer residing in Metro Manila",
+      "Only an SEC-accredited auditing firm with at least 10 partners",
+      "Any foreign national residing abroad, provided he appoints a local courier service",
+      "Either an individual residing in the Philippines of good moral character and sound financial standing, OR a domestic corporation lawfully transacting business in the Philippines that is of sound financial standing and certified by the SEC to be in good standing"
+    ],
+    "answer": 3,
+    "explanation": "Section 144 of RA 11232 specifies that a resident agent (authorized to receive summons and legal processes on behalf of the licensed foreign corporation) may be EITHER: (1) an individual residing in the Philippines who is of good moral character and of sound financial standing (note: Philippine CITIZENSHIP is NOT required, only Philippine residence); OR (2) a domestic corporation lawfully transacting business in the Philippines that is of sound financial standing and shows proof that it is in good standing as certified by the SEC.",
+    "difficulty": "hard",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 11232 Sec. 144"
+  },
+  {
+    "id": "rfbt-507",
+    "category": "problem",
+    "question": "Three days before MegaRetail Corp. (a PSE-listed company) publicly announced a major acquisition in May 2026, the Chief Financial Officer's brother—who had never previously traded MegaRetail stock—purchased P5,000,000 worth of MegaRetail shares and sold them immediately after the public announcement for a P1,800,000 gain. Under Section 27.3 of the Securities Regulation Code (RA 8799), what legal presumption applies to the CFO's brother's purchase?",
+    "options": [
+      "Because he is a relative of an insider within the second degree of consanguinity who traded after material nonpublic information came into existence and before public dissemination, he is rebuttably presumed to have traded while in possession of material nonpublic information",
+      "No presumption applies, because the statutory insider-trading presumption covers only the insider himself and his legal spouse, never siblings",
+      "He is conclusively and irrebuttably guilty of insider trading, with no right to present counter-evidence",
+      "No presumption applies unless the CFO personally transferred cash to his brother's brokerage account"
+    ],
+    "answer": 0,
+    "explanation": "Section 27.3 of RA 8799 (Securities Regulation Code) establishes a rebuttable statutory presumption: a purchase or sale of an issuer's security made by an insider, OR by such insider's SPOUSE or RELATIVES BY AFFINITY OR CONSANGUINITY WITHIN THE SECOND DEGREE (legitimate or common-law)—which includes a sibling (2nd degree of consanguinity)—is PRESUMED to have been effected while in possession of material nonpublic information if transacted after such information came into existence but before public dissemination and a reasonable time for market absorption. Because the presumption is rebuttable (not irrebuttable), the relative may overcome it by proving lack of knowledge of the material nonpublic information.",
+    "difficulty": "hard",
+    "topic": "Corporations & Securities Regulation (RA 11232, RA 8799)",
+    "reference": "RA 8799 (SRC) Sec. 27.3"
   }
 ]

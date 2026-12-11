@@ -5422,5 +5422,1605 @@
     "difficulty": "medium",
     "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
     "reference": "Macroeconomics (MS 3.1)"
+  },
+  {
+    "id": "mas-340",
+    "category": "theory",
+    "question": "In 2026, Elena Santos wants to buy 2,000 shares of a Philippine Stock Exchange (PSE)-listed utility company ONLY at P45.00 per share or lower. Which type of brokerage order should she place?",
+    "options": [
+      "A limit buy order at P45.00",
+      "A market buy order",
+      "A stop-loss sell order at P45.00",
+      "A short-sale order at P45.00"
+    ],
+    "answer": 0,
+    "explanation": "A limit buy order specifies the maximum price (P45.00) the buyer is willing to pay; the broker executes the order only at P45.00 or better (lower). A market buy order executes immediately at the best prevailing ask price regardless of whether it exceeds P45.00. A stop-loss sell order is used by an existing holder to trigger a sale if the price drops to a specified level, while a short-sale order sells borrowed shares in anticipation of a price decline.",
+    "difficulty": "easy",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "PSE Trading Mechanics: Order Types (MS 2.7)"
+  },
+  {
+    "id": "mas-341",
+    "category": "theory",
+    "question": "In the Philippine financial market infrastructure, which exchange operates the organized secondary trading platform primarily for government securities and corporate fixed-income bonds rather than listed equities?",
+    "options": [
+      "Philippine Stock Exchange (PSE)",
+      "Philippine Dealing & Exchange Corp. (PDEx)",
+      "Philippine Deposit Insurance Corporation (PDIC)",
+      "Bureau of the Treasury (BTr)"
+    ],
+    "answer": 1,
+    "explanation": "The Philippine Dealing & Exchange Corp. (PDEx) is the SEC-registered fixed-income exchange in the Philippines where Republic of the Philippines Treasury bonds, Retail Treasury Bonds (RTBs), and listed corporate bonds are traded. The PSE is the organized exchange for listed equity securities (stocks and REITs). The BTr issues national government debt in the primary market (auctions), while PDIC insures bank deposits rather than operating a securities exchange.",
+    "difficulty": "easy",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Philippine Financial Market Structure: PDEx vs. PSE (MS 2.7)"
+  },
+  {
+    "id": "mas-342",
+    "category": "theory",
+    "question": "When the yield curve for Philippine government securities is INVERTED (downward-sloping), which interpretation is MOST widely accepted under the expectations theory of the term structure of interest rates?",
+    "options": [
+      "Investors expect future short-term interest rates to rise sharply due to accelerating inflation",
+      "Long-term government bonds carry higher default risk than short-term Treasury bills",
+      "Investors expect future short-term interest rates to fall, often signaling an anticipated economic slowdown",
+      "Short-term securities are completely illiquid compared with long-term bonds"
+    ],
+    "answer": 2,
+    "explanation": "Under the expectations theory, long-term yields reflect the geometric average of current and expected future short-term rates. An inverted yield curve (short-term yields higher than long-term yields) implies that market participants expect future short-term interest rates to decline—often because they expect slower economic growth and eventual monetary easing by the central bank. Rising expected rates produce an upward-sloping (normal) curve, and sovereign debt in domestic currency carries minimal default risk across maturities.",
+    "difficulty": "medium",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Term Structure of Interest Rates: Yield Curve (MS 2.7)"
+  },
+  {
+    "id": "mas-343",
+    "category": "theory",
+    "question": "Under the WEAK form of the Efficient Market Hypothesis (EMH), which investment approach is unable to consistently generate abnormal risk-adjusted returns?",
+    "options": [
+      "Trading on material nonpublic corporate information before it is disclosed",
+      "Fundamental analysis of newly released audited financial statements and macroeconomic forecasts",
+      "Combining insider information with industry supply-chain intelligence",
+      "Technical analysis based solely on historical share prices and trading volume patterns"
+    ],
+    "answer": 3,
+    "explanation": "Weak-form efficiency states that current security prices already fully reflect all historical market data (past prices, returns, and trading volumes). Consequently, technical analysis (charting and trend-following) cannot consistently earn abnormal returns. Fundamental analysis of public information is ruled out only under semi-strong efficiency, and abnormal profits from nonpublic inside information are ruled out only under strong-form efficiency.",
+    "difficulty": "medium",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Efficient Market Hypothesis: Weak Form (MS 2.7)"
+  },
+  {
+    "id": "mas-344",
+    "category": "theory",
+    "question": "Which statement correctly describes the rights and obligations of the BUYER of a standard European call option on a corporation's common stock?",
+    "options": [
+      "The buyer has the right, but not the obligation, to purchase the underlying shares at the strike price on the expiration date",
+      "The buyer is obligated to purchase the underlying shares at the strike price on the expiration date regardless of market price",
+      "The buyer has the right, but not the obligation, to sell the underlying shares at the strike price on the expiration date",
+      "The buyer faces unlimited potential loss if the market price of the stock falls to zero"
+    ],
+    "answer": 0,
+    "explanation": "A call option gives its holder (buyer) the right, without obligation, to buy the underlying asset at the exercise (strike) price—for a European option, specifically on the expiration date. The buyer's maximum loss is strictly limited to the option premium paid, because if the stock price is below the strike price, the buyer simply lets the option expire worthless. The right to sell belongs to a put option buyer, while an obligation to transact applies to futures/forwards or to the option writer (seller) upon exercise.",
+    "difficulty": "medium",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Derivative Markets: Options (MS 2.7)"
+  },
+  {
+    "id": "mas-345",
+    "category": "theory",
+    "question": "Holding credit quality and initial yield to maturity constant, which of the following non-callable peso corporate bonds will experience the GREATEST percentage drop in market price if prevailing interest rates rise by 100 basis points?",
+    "options": [
+      "A 3-year bond with a 9% annual coupon",
+      "A 15-year bond with a 4% annual coupon",
+      "A 15-year bond with a 9% annual coupon",
+      "A 3-year bond with a 4% annual coupon"
+    ],
+    "answer": 1,
+    "explanation": "Bond price sensitivity to interest rate changes (interest rate risk) is measured by duration. Duration increases with LONGER time to maturity and with LOWER coupon rates (because a larger proportion of total cash flows is received further in the future at maturity). Therefore, the 15-year, 4% coupon bond has the longest duration and will suffer the largest percentage price decline when yields rise. The 15-year, 9% bond returns more cash earlier via coupons, while both 3-year bonds have much shorter durations.",
+    "difficulty": "hard",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Bond Pricing Theorems & Interest Rate Risk (MS 2.7)"
+  },
+  {
+    "id": "mas-346",
+    "category": "problem",
+    "question": "In March 2026, Marco Reyes buys a 180-day Philippine Treasury bill with a face value of P500,000 quoted at a bank discount rate of 6.00% per annum. Using a 360-day year, how much does he pay for the Treasury bill?",
+    "options": [
+      "P470,000",
+      "P485,437",
+      "P485,000",
+      "P485,205"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Compute the peso bank discount = Face value x Bank discount rate x (Days / 360)\n= P500,000 x 0.06 x (180 / 360) = P500,000 x 0.03 = P15,000.\n\nStep 2: Purchase price = Face value - Discount\n= P500,000 - P15,000 = P485,000.\n\nP470,000 deducts a full year's 6% discount (P30,000) without prorating for 180/360 days. P485,437 divides P500,000 by 1.03 (treating 6% as an add-on yield rather than a bank discount rate). P485,205 mistakenly uses a 365-day year instead of the 360-day bank discount convention.",
+    "difficulty": "easy",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Money Market Instruments: Bank Discount Pricing (MS 2.7)"
+  },
+  {
+    "id": "mas-347",
+    "category": "problem",
+    "question": "In January 2026, Clark Energy Corp. issued 3-year bonds with a face value of P1,000,000 and a stated annual coupon rate of 10%, payable semi-annually. Comparable bonds yield a nominal 8% per year (4% per semi-annual period).\nPresent value factors at 4% for 6 periods:\n- PV of 1 = 0.7903\n- PV of an ordinary annuity of 1 = 5.2421\nWhat is the issue price of the bonds, and are they issued at a premium or a discount?",
+    "options": [
+      "P947,595; issued at a discount",
+      "P1,051,510; issued at a premium",
+      "P1,314,510; issued at a premium",
+      "P1,052,405; issued at a premium"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Semi-annual coupon payment = P1,000,000 x (10% / 2) = P50,000 for 6 semi-annual periods.\n\nStep 2: PV of semi-annual coupons at 4% for 6 periods\n= P50,000 x 5.2421 = P262,105.\n\nStep 3: PV of principal at maturity\n= P1,000,000 x 0.7903 = P790,300.\n\nStep 4: Bond price = P262,105 + P790,300 = P1,052,405.\nBecause the 10% stated coupon rate exceeds the 8% market yield, the bonds sell at a premium of P52,405.\n\nP1,051,510 mistakenly discounts annual coupons (P100,000 at 8% for 3 periods). P1,314,510 uses the full P100,000 annual coupon with the 6-period semi-annual annuity factor. P947,595 subtracts the P52,405 premium from face value instead of adding it.",
+    "difficulty": "medium",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Capital Markets: Semi-Annual Bond Valuation (MS 2.7)"
+  },
+  {
+    "id": "mas-348",
+    "category": "problem",
+    "question": "A 5-year corporate bond of Cebu Pacific Logistics has a face value of P1,000, pays an annual coupon of 7%, and currently trades on PDEx at P920. What is the bond's approximate yield to maturity (YTM)?",
+    "options": [
+      "8.96%",
+      "7.61%",
+      "8.60%",
+      "5.63%"
+    ],
+    "answer": 0,
+    "explanation": "Formula: Approximate YTM = [Annual Coupon + (Face Value - Market Price) / n] / [(Face Value + Market Price) / 2]\n\nStep 1: Annual coupon = P1,000 x 7% = P70.\nStep 2: Annualized discount amortization = (P1,000 - P920) / 5 = P80 / 5 = P16.\nStep 3: Average investment = (P1,000 + P920) / 2 = P960.\nStep 4: Approximate YTM = (P70 + P16) / P960 = P86 / P960 = 8.9583%, or 8.96%.\n\n7.61% (P70 / P920) is only the current yield and ignores the P80 capital gain at maturity. 8.60% divides P86 by face value (P1,000) instead of average price. 5.63% mistakenly subtracts P16 instead of adding it.",
+    "difficulty": "medium",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Bond Valuation: Approximate Yield to Maturity (MS 2.7)"
+  },
+  {
+    "id": "mas-349",
+    "category": "problem",
+    "question": "Batangas Grid Corp. has perpetual 9% preferred shares with a P50 par value currently listed on the PSE. If investors require a 7.5% annual rate of return on preferred stock of similar risk, what is the intrinsic value of one preferred share?",
+    "options": [
+      "P50.00",
+      "P60.00",
+      "P41.67",
+      "P64.50"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Annual preferred dividend (Dp) = Par value x Stated dividend rate = P50 x 9% = P4.50.\n\nStep 2: Intrinsic value of perpetual preferred stock (P0) = Dp / kp\n= P4.50 / 0.075 = P60.00.\n\nBecause the required yield (7.5%) is lower than the stated dividend rate (9%), the share trades above par. P50.00 divides P4.50 by the stated rate of 9% instead of the required return. P41.67 reverses the rates (P50 x 7.5% / 9%). P64.50 wrongly multiplies P4.50 by (1 + 0.075) before dividing by 0.075.",
+    "difficulty": "medium",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Equity Valuation: Preferred Stock (MS 2.7)"
+  },
+  {
+    "id": "mas-350",
+    "category": "problem",
+    "question": "Iloilo Broadband Inc. just paid an annual common dividend (D0) of P2.50 per share in 2026. Dividends are expected to grow at 20% per year for the next 2 years and then grow at a constant 5% per year indefinitely. Investors require a 10% rate of return. What is the intrinsic value per share today (rounded to the nearest centavo)?",
+    "options": [
+      "P81.30",
+      "P65.21",
+      "P68.18",
+      "P62.50"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Project dividends during the supernormal growth phase and Year 3:\n- D1 = P2.50 x 1.20 = P3.00\n- D2 = P3.00 x 1.20 = P3.60\n- D3 = P3.60 x 1.05 = P3.78\n\nStep 2: Compute terminal value at the end of Year 2 (P2) using the constant-growth model:\nP2 = D3 / (k - g) = P3.78 / (0.10 - 0.05) = P3.78 / 0.05 = P75.60.\n\nStep 3: Discount cash flows back to today at 10%:\n- PV(D1) = P3.00 / 1.10 = P2.7273\n- PV(D2 + P2) = (P3.60 + P75.60) / 1.10^2 = P79.20 / 1.21 = P65.4545\n- P0 = P2.7273 + P65.4545 = P68.18.\n\nP81.30 forgets to discount P2 back to Year 0. P65.21 uses D2 (P3.60) instead of D3 (P3.78) to compute P2. P62.50 discounts P2 for 3 years instead of 2 years.",
+    "difficulty": "hard",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Equity Valuation: Two-Stage Dividend Discount Model (MS 2.7)"
+  },
+  {
+    "id": "mas-351",
+    "category": "problem",
+    "question": "In 2026, Cagayan Holdings announces a stock rights offering to raise expansion capital. Its common shares currently trade rights-on at P64.00 per share on the PSE. Existing shareholders need 3 rights plus a subscription price of P52.00 to buy 1 new share. What are the theoretical value of ONE right (rights-on) and the theoretical ex-rights share price?",
+    "options": [
+      "P4.00 per right; P60.00 ex-rights price",
+      "P3.00 per right; P55.00 ex-rights price",
+      "P4.00 per right; P61.00 ex-rights price",
+      "P3.00 per right; P61.00 ex-rights price"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Theoretical value of one right (rights-on) = (Market price rights-on - Subscription price) / (N + 1)\n= (P64.00 - P52.00) / (3 + 1) = P12.00 / 4 = P3.00.\n\nStep 2: Theoretical ex-rights share price = Market price rights-on - Value of one right\n= P64.00 - P3.00 = P61.00.\n(Check: 3 shares at P64 + 1 new share at P52 = P244 for 4 shares -> P244 / 4 = P61.00; ex-rights value of a right = (P61 - P52) / 3 = P3.00.)\n\nP4.00 divides by N (3) instead of N + 1 (4), which is the formula only AFTER the stock goes ex-rights. P55.00 adds the right value to the subscription price instead of subtracting it from the rights-on price.",
+    "difficulty": "hard",
+    "topic": "Financial Markets & the Philippine Stock Exchange",
+    "reference": "Equity Financing: Stock Rights Offering (MS 2.7)"
+  },
+  {
+    "id": "mas-352",
+    "category": "theory",
+    "question": "Establishing corporate profit targets, formulating annual operating budgets, and selecting among alternative courses of action before operations begin represent which primary management function?",
+    "options": [
+      "Planning",
+      "Controlling",
+      "Evaluating",
+      "Auditing"
+    ],
+    "answer": 0,
+    "explanation": "Planning is the forward-looking management function of setting goals and objectives, specifying how to achieve them, and translating strategies into formal budgets and action plans. Controlling occurs after plans are executed and involves comparing actual results against plans to take corrective action. Evaluating is part of the control/feedback loop, and auditing is an independent assurance activity rather than a core internal management function.",
+    "difficulty": "easy",
+    "topic": "Management Accounting: Objectives, Role & Ethics",
+    "reference": "Management Accounting Fundamentals: Functions of Management (MS 1.1)"
+  },
+  {
+    "id": "mas-353",
+    "category": "theory",
+    "question": "In a manufacturing corporation, which statement accurately describes the authority exercised by the plant controller?",
+    "options": [
+      "The controller holds line authority over factory production supervisors and assembly workers",
+      "The controller serves in a staff capacity to operating departments but exercises line authority over personnel within the accounting department",
+      "The controller has neither line nor staff authority anywhere in the organization",
+      "The controller exercises direct line authority over sales managers when setting customer selling prices"
+    ],
+    "answer": 1,
+    "explanation": "The controller's primary organizational role is staff (advisory and support) relative to production and sales managers, who hold line authority directly tied to the company's core revenue-generating mission. However, inside the controller's own accounting department, the controller exercises direct line authority over cost accountants, bookkeepers, and analysts. Controllers do not directly command factory supervisors or sales managers.",
+    "difficulty": "easy",
+    "topic": "Management Accounting: Objectives, Role & Ethics",
+    "reference": "Organizational Structure: Line and Staff Authority (MS 1.1)"
+  },
+  {
+    "id": "mas-354",
+    "category": "theory",
+    "question": "A budget analyst at a PSE-listed manufacturing firm learns from internal monthly drafts that third-quarter earnings will sharply beat market expectations. Before the public release, she tells her brother to buy the company's shares. Which ethical standard in the IMA Statement of Ethical Professional Practice did she MOST directly violate?",
+    "options": [
+      "Competence",
+      "Credibility",
+      "Confidentiality",
+      "Objectivity"
+    ],
+    "answer": 2,
+    "explanation": "The IMA Confidentiality standard explicitly requires management accountants to keep information confidential except when disclosure is authorized or legally required, AND to refrain from using confidential information for unethical or illegal advantage (such as insider trading or tipping relatives). Competence deals with expertise and laws/standards in performing duties, Credibility covers fair and objective reporting, and Objectivity is an overarching ethical principle (not one of the four standards).",
+    "difficulty": "easy",
+    "topic": "Management Accounting: Objectives, Role & Ethics",
+    "reference": "IMA Statement of Ethical Professional Practice - Confidentiality"
+  },
+  {
+    "id": "mas-355",
+    "category": "theory",
+    "question": "Under the IMA Statement of Ethical Professional Practice, regularly attending continuing professional development seminars on new cost-management tools and applying current tax and accounting standards in internal analyses fulfill which ethical standard?",
+    "options": [
+      "Confidentiality",
+      "Integrity",
+      "Credibility",
+      "Competence"
+    ],
+    "answer": 3,
+    "explanation": "The IMA Competence standard requires members to maintain an appropriate level of professional leadership and expertise by enhancing knowledge and skills, and to perform professional duties in accordance with relevant laws, regulations, and technical standards. Confidentiality governs safeguarding nonpublic information, Integrity covers conflicts of interest and ethical conduct, and Credibility covers fair, objective, and full communication of relevant information.",
+    "difficulty": "easy",
+    "topic": "Management Accounting: Objectives, Role & Ethics",
+    "reference": "IMA Statement of Ethical Professional Practice - Competence"
+  },
+  {
+    "id": "mas-356",
+    "category": "theory",
+    "question": "To safeguard organizational independence and objectivity in corporate governance, the Chief Audit Executive (head of internal audit) should report FUNCTIONALLY to which body?",
+    "options": [
+      "The Audit Committee of the Board of Directors",
+      "The Corporate Controller",
+      "The Corporate Treasurer",
+      "The Vice President for Operations"
+    ],
+    "answer": 0,
+    "explanation": "Best corporate governance practice (including SEC Code of Corporate Governance for Publicly-Listed Companies and IIA Standards) establishes a dual reporting line for internal audit: functionally to the Audit Committee of the Board of Directors (which approves the audit charter, plan, and CAE appointment/removal) and administratively to the CEO. Reporting functionally to the controller, treasurer, or operations VP would impair independence because internal audit must objectively evaluate their areas.",
+    "difficulty": "easy",
+    "topic": "Management Accounting: Objectives, Role & Ethics",
+    "reference": "Corporate Governance & Role of Internal Audit (MS 1.1)"
+  },
+  {
+    "id": "mas-357",
+    "category": "theory",
+    "question": "Modern management accounting emphasizes analyzing the entire VALUE CHAIN rather than focusing solely on factory production costs. Which sequence best represents the internal business functions of a manufacturing company's value chain?",
+    "options": [
+      "Treasury, tax compliance, financial reporting, and external auditing",
+      "Research and development, product design, production, marketing, distribution, and customer service",
+      "Raw materials purchasing, direct labor payroll, and factory overhead allocation only",
+      "Board oversight, shareholder voting, dividend declaration, and share buybacks"
+    ],
+    "answer": 1,
+    "explanation": "The value chain is the set of linked business functions that add usefulness (value) to a company's products or services from the customer's perspective: R&D, design, production, marketing, distribution, and customer service. Management accountants provide cost and performance data across ALL of these links so managers can optimize total life-cycle profitability, not just factory manufacturing costs. The other choices list either administrative/governance functions or only the production link.",
+    "difficulty": "easy",
+    "topic": "Management Accounting: Objectives, Role & Ethics",
+    "reference": "Management Accounting & Value Chain Analysis (MS 1.1)"
+  },
+  {
+    "id": "mas-358",
+    "category": "theory",
+    "question": "Paolo Villanueva, a senior cost accountant, is assigned to evaluate competitive bids from three packaging suppliers for his employer's 2026 supply contract. One of the bidders is a corporation 40% owned by his spouse. Under the IMA Statement of Ethical Professional Practice, disclosing this relationship and recusing himself from the vendor selection primarily upholds which standard?",
+    "options": [
+      "Competence",
+      "Confidentiality",
+      "Integrity",
+      "Credibility"
+    ],
+    "answer": 2,
+    "explanation": "Under the IMA Integrity standard, management accountants must mitigate actual conflicts of interest and regularly communicate with business associates to avoid apparent conflicts of interest, advising all parties of any potential conflicts. Disclosing a spouse's ownership stake and stepping aside directly addresses an actual and apparent conflict of interest. Credibility governs fair disclosure in financial communications, Confidentiality protects nonpublic data, and Competence deals with technical expertise.",
+    "difficulty": "medium",
+    "topic": "Management Accounting: Objectives, Role & Ethics",
+    "reference": "IMA Statement of Ethical Professional Practice - Integrity"
+  },
+  {
+    "id": "mas-359",
+    "category": "theory",
+    "question": "Bianca Cruz, a CPA working as divisional finance manager, is responsible for estimating the division's year-end allowance for warranty claims. Her annual cash bonus depends directly on whether the division hits its net income target. Under the Code of Ethics for Professional Accountants in the Philippines, this situation MOST directly creates which category of ethical threat?",
+    "options": [
+      "Advocacy threat",
+      "Familiarity threat",
+      "Intimidation threat",
+      "Self-interest threat"
+    ],
+    "answer": 3,
+    "explanation": "A self-interest threat arises when a financial or other personal interest (here, a profit-linked cash bonus) could inappropriately influence the accountant's judgment or behavior—for example, tempting her to understate the warranty provision to boost reported net income. An intimidation threat involves actual or perceived pressure or coercion from others (like a threat of dismissal), a familiarity threat arises from a long or close personal relationship, and an advocacy threat involves promoting an employer's position to the point that objectivity is compromised.",
+    "difficulty": "medium",
+    "topic": "Management Accounting: Objectives, Role & Ethics",
+    "reference": "Code of Ethics for Professional Accountants in the Philippines - Threats"
+  },
+  {
+    "id": "mas-360",
+    "category": "theory",
+    "question": "Under the IMA Statement of Ethical Professional Practice guidelines for resolving ethical issues, if a management accountant has exhausted all internal escalation channels—including the audit committee—and the unethical issue remains unresolved, which action is appropriate?",
+    "options": [
+      "Consult an objective advisor such as the IMA Ethics Helpline or the accountant's own legal counsel regarding legal obligations and rights, and consider resigning",
+      "Immediately leak the company's confidential financial workpapers to business journalists and social media",
+      "Ignore the issue and sign off on the misstated reports because internal escalation was already attempted",
+      "Share the confidential internal documents with a competing company to force market correction"
+    ],
+    "answer": 0,
+    "explanation": "When internal policies and escalation up to the audit committee/board fail to resolve an ethical conflict, the IMA guidance advises clarifying relevant ethical issues with an objective advisor (such as the IMA Ethics Helpline), consulting one's own attorney regarding legal obligations and rights, and if necessary dissociating from the matter or resigning. Communicating confidential matters to unauthorized outsiders such as the media or competitors is generally NOT appropriate unless legally prescribed.",
+    "difficulty": "medium",
+    "topic": "Management Accounting: Objectives, Role & Ethics",
+    "reference": "IMA Statement of Ethical Professional Practice - Resolving Ethical Issues"
+  },
+  {
+    "id": "mas-361",
+    "category": "theory",
+    "question": "Which statement BEST describes the nature of Management Advisory Services (MAS) performed by a CPA firm for a client?",
+    "options": [
+      "The CPA assumes executive management authority and makes binding operational decisions on behalf of the client",
+      "The engagement is advisory in nature, leaving ultimate decision-making authority and implementation responsibility with client management",
+      "MAS engagements require the CPA to express a standard statutory audit opinion on historical financial statements",
+      "A CPA performing MAS is exempt from the fundamental ethical principles of integrity, objectivity, and confidentiality"
+    ],
+    "answer": 1,
+    "explanation": "Management Advisory Services (consulting) are analytical and advisory in nature: the CPA diagnoses problems, develops recommendations, and assists with design or training, while client management retains sole responsibility for making policy and operating decisions. Assuming management responsibilities impairs objectivity and (for an audit client) destroys auditor independence. MAS does not culminate in a statutory financial statement audit opinion, and CPAs remain bound by the Code of Ethics in all professional services.",
+    "difficulty": "medium",
+    "topic": "Management Accounting: Objectives, Role & Ethics",
+    "reference": "Practice of Management Advisory Services (MS 1.1)"
+  },
+  {
+    "id": "mas-362",
+    "category": "theory",
+    "question": "Under Enterprise Risk Management (COSO ERM), when a Philippine electronics exporter purchases a forward currency contract to lock in the peso value of its future US dollar receivables, which risk response strategy is it applying?",
+    "options": [
+      "Risk avoidance",
+      "Risk acceptance",
+      "Risk sharing (or transfer/reduction via hedging)",
+      "Risk exploitation"
+    ],
+    "answer": 2,
+    "explanation": "Entering into a forward foreign exchange contract hedges (reduces/transfers) exposure to unfavorable peso-dollar fluctuations by shifting currency volatility to a financial counterparty—classic risk sharing/reduction. Risk avoidance would mean exiting USD export markets altogether. Risk acceptance means retaining the unhedged exposure without taking protective action. Risk exploitation refers to actively pursuing upside opportunities rather than hedging downside currency risk.",
+    "difficulty": "hard",
+    "topic": "Management Accounting: Objectives, Role & Ethics",
+    "reference": "COSO Enterprise Risk Management Framework: Risk Responses (MS 1.1)"
+  },
+  {
+    "id": "mas-363",
+    "category": "theory",
+    "question": "Under the Non-Compliance with Laws and Regulations (NOCLAR) provisions of the Code of Ethics for Professional Accountants in the Philippines, what is the FIRST required step for a senior professional accountant in business (such as a CFO or controller) upon becoming aware of suspected illegal dumping of hazardous waste by the company?",
+    "options": [
+      "Immediately resign without discussing the matter with anyone inside the organization",
+      "Conceal the matter permanently under the duty of confidentiality so the company avoids fines",
+      "Report the suspicion directly to the media before verifying the facts",
+      "Obtain an understanding of the matter and discuss it with the immediate superior (or next higher level/those charged with governance) so appropriate rectifying action can be taken"
+    ],
+    "answer": 3,
+    "explanation": "Under NOCLAR rules for senior professional accountants in business, the accountant must first obtain an understanding of the suspected noncompliance (including applicable laws and potential public harm) and discuss it with their immediate superior—or, if the superior appears involved, the next higher level of authority or those charged with governance—to ensure management takes timely corrective action. Only if management fails to respond appropriately does the accountant assess whether further action (such as disclosure to an appropriate authority or resignation) is needed in the public interest. Blind concealment violates NOCLAR, while premature media leaks breach confidentiality.",
+    "difficulty": "hard",
+    "topic": "Management Accounting: Objectives, Role & Ethics",
+    "reference": "Code of Ethics for Professional Accountants in the Philippines - NOCLAR"
+  },
+  {
+    "id": "mas-364",
+    "category": "problem",
+    "question": "Albay Renewables Corp. is currently all-equity financed with an unlevered (asset) beta of 1.00. In 2026, management plans to recapitalize to a target debt-to-equity (D/E) ratio of 0.80. The corporate income tax rate under CREATE is 25%, the risk-free rate is 5.0%, and the market risk premium is 6.0%. Using the Hamada equation and CAPM, what will be Albay Renewables' levered cost of common equity?",
+    "options": [
+      "11.0%",
+      "12.2%",
+      "14.6%",
+      "15.8%"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Compute the levered beta using the Hamada equation:\nBeta_L = Beta_U x [1 + (1 - T) x (D/E)]\n= 1.00 x [1 + (1 - 0.25) x 0.80]\n= 1.00 x [1 + 0.60] = 1.60.\n\nStep 2: Apply CAPM to find the levered cost of equity:\nks = Rf + Beta_L x (Rm - Rf)\n= 5.0% + 1.60 x 6.0% = 5.0% + 9.6% = 14.6%.\n\n15.8% omits the (1 - T) tax shield in the Hamada equation (Beta_L = 1.80). 12.2% multiplies D/E by T (0.25) instead of (1 - T) (0.75). 11.0% is the unlevered cost of equity using Beta_U = 1.00.",
+    "difficulty": "hard",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Capital Structure & Leverage: Hamada Equation and CAPM (MS 2.6)"
+  },
+  {
+    "id": "mas-365",
+    "category": "theory",
+    "question": "Under the PECKING ORDER THEORY of capital structure (based on asymmetric information between managers and outside investors), in what order do firms prefer to finance new capital investments?",
+    "options": [
+      "Internal funds (retained earnings) first, then debt, and issuing new common equity only as a last resort",
+      "New common equity first, then preferred stock, and internal retained earnings last",
+      "Debt first up to 100% of assets, then new common equity, and never retained earnings",
+      "Short-term trade credit first, followed by new common stock, and long-term bonds last"
+    ],
+    "answer": 0,
+    "explanation": "The pecking order theory (Myers and Majluf) argues that because managers know more about the firm's true prospects than outside investors, issuing new common stock sends a negative signal that shares may be overvalued. Firms therefore prefer internal retained earnings first (no issuance costs or adverse signaling), followed by relatively safe debt, and issue new common equity only as a last resort. Unlike the trade-off theory, pecking order does not posit a rigid target debt-to-equity ratio.",
+    "difficulty": "medium",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Capital Structure Theories: Pecking Order Theory (MS 2.6)"
+  },
+  {
+    "id": "mas-366",
+    "category": "theory",
+    "question": "On May 5, 2026, Cebu Property Holdings declares a cash dividend of P2.00 per share payable on June 15, 2026 to shareholders of record on May 28, 2026. The PSE sets the ex-dividend date on May 27, 2026. If Patricia Navarro buys 1,000 shares of the company on May 27, 2026, who receives the declared cash dividend?",
+    "options": [
+      "Patricia Navarro (the buyer), because she purchased the shares before the date of record",
+      "The seller of the shares, because shares purchased on or after the ex-dividend date trade without the right to the upcoming dividend",
+      "Both buyer and seller split the dividend equally under PSE settlement rules",
+      "Neither party receives the dividend; it reverts to the corporation as retained earnings"
+    ],
+    "answer": 1,
+    "explanation": "To receive a declared cash dividend, an investor must buy the shares BEFORE the ex-dividend date so that the trade settles by the date of record (under T+2/T+1 exchange settlement conventions, the ex-dividend date is the first trading day on which the stock trades without the dividend). Because Patricia bought ON the ex-dividend date (May 27), the seller retains the right to the P2.00 dividend, and the share price typically drops by roughly the dividend amount on that day.",
+    "difficulty": "easy",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Dividend Policy & Payment Chronology (MS 2.6)"
+  },
+  {
+    "id": "mas-367",
+    "category": "problem",
+    "question": "Lipa Food Processing Inc., a domestic corporation qualified as an MSME taxed at the 20% corporate income tax rate under the CREATE Law, issues 5-year promissory notes at par carrying an annual interest rate of 8.50% in 2026. What is the company's after-tax cost of debt?",
+    "options": [
+      "1.70%",
+      "6.38%",
+      "6.80%",
+      "8.50%"
+    ],
+    "answer": 2,
+    "explanation": "Formula: After-tax cost of debt = Pre-tax cost of debt x (1 - Tax rate).\n= 8.50% x (1 - 0.20) = 8.50% x 0.80 = 6.80%.\n\nUnder the CREATE Law, domestic corporations with net taxable income not exceeding P5,000,000 and total assets not exceeding P100,000,000 (excluding land) are taxed at 20%. 6.38% wrongly applies the regular 25% RCIT rate [8.50% x 0.75]. 1.70% is only the tax shield (8.50% x 0.20). 8.50% ignores the tax deductibility of interest.",
+    "difficulty": "easy",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Cost of Capital: After-Tax Cost of Debt under CREATE (MS 2.6)"
+  },
+  {
+    "id": "mas-368",
+    "category": "problem",
+    "question": "Rafael Aquino is evaluating an investment in Negros Solar Corp. for 2026 under three possible economic scenarios:\n- Boom (30% probability): +30% return\n- Normal (50% probability): +10% return\n- Recession (20% probability): -10% return\nWhat are the expected rate of return and the standard deviation of returns for this investment?",
+    "options": [
+      "Expected return 10.0%; standard deviation 14.0%",
+      "Expected return 12.0%; standard deviation 19.6%",
+      "Expected return 12.0%; standard deviation 10.0%",
+      "Expected return 12.0%; standard deviation 14.0%"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Expected return E(R) = Sum of [Probability x Return]\n= 0.30(30%) + 0.50(10%) + 0.20(-10%)\n= 9.0% + 5.0% - 2.0% = 12.0%.\n\nStep 2: Variance = Sum of [Probability x (Return - E(R))^2]\n= 0.30(30 - 12)^2 + 0.50(10 - 12)^2 + 0.20(-10 - 12)^2\n= 0.30(324) + 0.50(4) + 0.20(484)\n= 97.2 + 2.0 + 96.8 = 196.0 (in squared percentage points).\n\nStep 3: Standard deviation = sqrt(196.0) = 14.0%.\n\n10.0% is the unweighted simple average of the three returns. 19.6% divides variance by 10 instead of taking the square root.",
+    "difficulty": "medium",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Risk & Return: Expected Return and Standard Deviation (MS 2.6)"
+  },
+  {
+    "id": "mas-369",
+    "category": "problem",
+    "question": "Subic Port Services Inc. projects 2026 net income of P12,000,000 and has identified P15,000,000 of positive-NPV capital projects. The company maintains an optimal capital structure of 40% debt and 60% common equity. If Subic Port Services follows a strict residual dividend policy, what total cash dividend will it distribute and what will its dividend payout ratio be?",
+    "options": [
+      "P3,000,000 cash dividend; 25% payout ratio",
+      "P6,000,000 cash dividend; 50% payout ratio",
+      "P0 cash dividend; 0% payout ratio",
+      "P9,000,000 cash dividend; 75% payout ratio"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Determine equity financing required for the capital budget:\nEquity required = Total capital budget x Equity weight = P15,000,000 x 60% = P9,000,000 (the remaining P6,000,000 is funded by new debt).\n\nStep 2: Compute residual cash dividend:\nResidual dividend = Net income - Retained earnings needed\n= P12,000,000 - P9,000,000 = P3,000,000.\n\nStep 3: Dividend payout ratio = P3,000,000 / P12,000,000 = 25%.\n\nP9,000,000 (75%) is the retained earnings kept for reinvestment, not the dividend. P6,000,000 (50%) mistakenly applies the 40% debt weight to the capital budget and subtracts P6,000,000 from net income. P0 assumes the entire P15,000,000 budget must be paid from net income without debt financing.",
+    "difficulty": "medium",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Dividend Policy: Residual Dividend Model (MS 2.6)"
+  },
+  {
+    "id": "mas-370",
+    "category": "problem",
+    "question": "Dumaguete Pharma Corp. consistently earns a return on equity (ROE) of 16% and retains 50% of its annual earnings for reinvestment. Next year's expected dividend (D1) is P3.60 per share, and its common stock currently sells for P60.00 per share on the PSE. Using the constant-growth dividend model, what is the company's cost of retained earnings?",
+    "options": [
+      "12.0%",
+      "14.0%",
+      "16.0%",
+      "22.0%"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Compute the sustainable dividend growth rate (g):\ng = Retention ratio (b) x ROE = 50% x 16% = 8.0%.\n\nStep 2: Compute the dividend yield:\nD1 / P0 = P3.60 / P60.00 = 6.0%.\n\nStep 3: Cost of retained earnings (ks) = (D1 / P0) + g\n= 6.0% + 8.0% = 14.0%.\n\n22.0% adds the full 16% ROE instead of multiplying ROE by the 50% retention ratio. 16.0% simply equates cost of equity to ROE. 12.0% doubles the 6% dividend yield.",
+    "difficulty": "medium",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Cost of Common Equity: Sustainable Growth & Gordon Model (MS 2.6)"
+  },
+  {
+    "id": "mas-371",
+    "category": "problem",
+    "question": "Naga Industrial Corp. is currently an all-equity firm with a total market value of P40,000,000. In 2026, management plans to issue P12,000,000 of perpetual 8% bonds at par and use all proceeds to repurchase common shares. Assuming the Modigliani-Miller framework WITH a 25% corporate income tax rate (CREATE) and no financial distress costs, what will be the total market value of the levered firm?",
+    "options": [
+      "P40,000,000",
+      "P52,000,000",
+      "P43,000,000",
+      "P49,000,000"
+    ],
+    "answer": 2,
+    "explanation": "Under Modigliani-Miller Proposition I with corporate taxes (and perpetual debt):\nValue of levered firm (VL) = Value of unlevered firm (VU) + Present value of tax shield (T x D)\n= P40,000,000 + (0.25 x P12,000,000)\n= P40,000,000 + P3,000,000 = P43,000,000.\n\nP40,000,000 holds only in the no-tax MM world (capital structure irrelevance). P49,000,000 mistakenly uses (1 - T) x D = P9,000,000 as the tax shield. P52,000,000 adds the entire P12,000,000 debt without accounting for the share repurchase.",
+    "difficulty": "medium",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Modigliani-Miller Proposition I with Corporate Taxes (MS 2.6)"
+  },
+  {
+    "id": "mas-372",
+    "category": "problem",
+    "question": "Bacolod Sugar Mills has a target capital structure of 30% debt, 10% preferred stock, and 60% common equity, and is subject to the 25% CREATE corporate income tax rate. For 2026:\n- Pre-tax cost of debt: 8.0%\n- Cost of preferred stock: 9.0%\n- Cost of retained earnings: 13.0%\n- Cost of newly issued common stock: 15.0%\n- Expected retained earnings available for reinvestment: P6,000,000\nIf the company plans a P14,000,000 capital budget, what is its marginal weighted average cost of capital (WACC) for the portion of capital raised ABOVE the retained earnings break point?",
+    "options": [
+      "10.50%",
+      "12.30%",
+      "11.10%",
+      "11.70%"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Verify the retained earnings break point:\nBreak point = Retained earnings / Common equity weight = P6,000,000 / 0.60 = P10,000,000.\nBecause the P14,000,000 budget exceeds P10,000,000, financing above the break point must use newly issued common stock (15.0%) instead of retained earnings (13.0%).\n\nStep 2: After-tax cost of debt = 8.0% x (1 - 0.25) = 6.0%.\n\nStep 3: Marginal WACC above P10,000,000:\n= (0.30 x 6.0%) + (0.10 x 9.0%) + (0.60 x 15.0%)\n= 1.80% + 0.90% + 9.00% = 11.70%.\n\n10.50% uses the 13.0% cost of retained earnings (valid only up to P10,000,000). 12.30% forgets to tax-adjust the 8.0% cost of debt. 11.10% averages the 13% and 15% equity costs.",
+    "difficulty": "hard",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Marginal Cost of Capital & Retained Earnings Break Point (MS 2.6)"
+  },
+  {
+    "id": "mas-373",
+    "category": "problem",
+    "question": "In 2026, Calamba Electronics reports contribution margin of P12,000,000, fixed operating costs of P7,000,000, interest expense of P1,000,000, and annual preferred stock dividends of P750,000. Its corporate income tax rate under CREATE is 25%. What is the company's degree of total (combined) leverage (DTL)?",
+    "options": [
+      "4.00",
+      "3.69",
+      "3.00",
+      "2.40"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Compute EBIT = Contribution margin - Fixed operating costs = P12,000,000 - P7,000,000 = P5,000,000.\n\nStep 2: Degree of operating leverage (DOL) = CM / EBIT = P12,000,000 / P5,000,000 = 2.40.\n\nStep 3: Pre-tax equivalent of preferred dividends = Dp / (1 - T) = P750,000 / (1 - 0.25) = P1,000,000.\n\nStep 4: Degree of financial leverage (DFL) = EBIT / [EBIT - Interest - Dp/(1 - T)]\n= P5,000,000 / (P5,000,000 - P1,000,000 - P1,000,000) = P5,000,000 / P3,000,000 = 1.6667.\n\nStep 5: DTL = DOL x DFL = 2.40 x (5/3) = 4.00 (or directly: CM / [EBIT - I - Dp/(1-T)] = P12,000,000 / P3,000,000 = 4.00).\n\n3.69 forgets to gross up preferred dividends by (1 - T). 3.00 omits preferred dividends altogether. 2.40 is only DOL.",
+    "difficulty": "hard",
+    "topic": "Risk, Leverage, Cost of Capital & Capital Structure",
+    "reference": "Operating, Financial & Combined Leverage (MS 2.6)"
+  },
+  {
+    "id": "mas-374",
+    "category": "theory",
+    "question": "A cold-storage warehouse in Navotas hires one additional shift supervisor at P45,000 per month for every 1,000 pallets handled (or fraction thereof). Over a wide range of 0 to 5,000 pallets, how is this supervision cost classified?",
+    "options": [
+      "Purely variable cost",
+      "Step-fixed (step) cost",
+      "Discretionary fixed cost",
+      "Sunk cost"
+    ],
+    "answer": 1,
+    "explanation": "A step-fixed (or step) cost remains constant within a narrow band of activity (e.g., 1 to 1,000 pallets) and then jumps abruptly to a higher fixed plateau whenever activity crosses a capacity threshold (e.g., 1,001 pallets). A purely variable cost changes smoothly in direct proportion to every single pallet handled. A discretionary fixed cost is set periodically by management policy (such as advertising) without a rigid capacity trigger, while a sunk cost is a past, irreversible expenditure.",
+    "difficulty": "easy",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing",
+    "reference": "Cost Behavior Patterns: Step-Fixed Costs (MS 1.2)"
+  },
+  {
+    "id": "mas-375",
+    "category": "theory",
+    "question": "Under THROUGHPUT COSTING (also called super-variable costing), which manufacturing cost(s) are treated as inventoriable product costs?",
+    "options": [
+      "Direct materials, direct labor, variable manufacturing overhead, and fixed manufacturing overhead",
+      "Direct materials, direct labor, and variable manufacturing overhead only",
+      "Direct materials only",
+      "Direct materials and direct labor (prime costs) only"
+    ],
+    "answer": 2,
+    "explanation": "Throughput costing (super-variable costing), aligned with the Theory of Constraints, treats ONLY direct materials as inventoriable product costs because direct labor and all manufacturing overhead are viewed as largely fixed operating expenses in the short run. Absorption costing inventories all four manufacturing costs, while conventional variable costing inventories direct materials, direct labor, and variable manufacturing overhead.",
+    "difficulty": "medium",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing",
+    "reference": "Costing Systems: Throughput vs. Variable vs. Absorption Costing (MS 1.2)"
+  },
+  {
+    "id": "mas-376",
+    "category": "problem",
+    "question": "San Fernando Plastics started 2026 with zero inventory, produced 20,000 units, and sold 16,500 units. Its manufacturing and selling costs were:\n- Direct materials: P45 per unit\n- Direct labor: P30 per unit\n- Variable manufacturing overhead: P15 per unit\n- Total fixed manufacturing overhead: P600,000\n- Variable selling expense: P12 per unit sold\n- Total fixed selling and administrative expense: P240,000\nWhat is the carrying value of ending finished goods inventory under ABSORPTION costing?",
+    "options": [
+      "P315,000",
+      "P462,000",
+      "P357,000",
+      "P420,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Ending inventory in units = Produced - Sold = 20,000 - 16,500 = 3,500 units.\n\nStep 2: Fixed manufacturing overhead per unit = P600,000 / 20,000 units produced = P30 per unit.\n\nStep 3: Absorption product cost per unit = DM P45 + DL P30 + VMOH P15 + FMOH P30 = P120 per unit.\n(Selling expenses—both variable and fixed—are period costs and are never inventoried.)\n\nStep 4: Ending finished goods inventory = 3,500 units x P120 = P420,000.\n\nP315,000 (3,500 x P90) is the variable costing inventory value. P462,000 (3,500 x P132) wrongly inventories the P12 variable selling expense. P357,000 (3,500 x P102) adds variable selling expense to variable manufacturing cost.",
+    "difficulty": "easy",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing",
+    "reference": "Absorption Costing: Product Cost & Inventory Valuation (MS 1.2)"
+  },
+  {
+    "id": "mas-377",
+    "category": "problem",
+    "question": "Using the ACCOUNT ANALYSIS method, Surigao Packaging classifies its April 2026 operating costs at an output of 10,000 units as follows:\n- Direct materials (100% variable): P400,000\n- Direct labor (100% variable): P250,000\n- Factory utilities (40% fixed, 60% variable): P150,000\n- Supervision and depreciation (100% fixed): P340,000\nWithin the relevant range, what is the estimated total operating cost at 12,500 units?",
+    "options": [
+      "P1,325,000",
+      "P1,425,000",
+      "P1,340,000",
+      "P1,302,500"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Separate total April costs into fixed and variable pools:\n- Total variable cost at 10,000 units = P400,000 + P250,000 + (60% x P150,000) = P400,000 + P250,000 + P90,000 = P740,000.\n- Variable cost per unit = P740,000 / 10,000 units = P74 per unit.\n- Total fixed cost = (40% x P150,000) + P340,000 = P60,000 + P340,000 = P400,000.\n\nStep 2: Estimate total cost at 12,500 units:\nY = P400,000 + (P74 x 12,500) = P400,000 + P925,000 = P1,325,000.\n\nP1,425,000 wrongly scales all P1,140,000 of costs upward by 25%. P1,340,000 treats utilities as 100% variable, while P1,302,500 treats utilities as 100% fixed.",
+    "difficulty": "easy",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing",
+    "reference": "Cost Estimation: Account Analysis Method (MS 1.2)"
+  },
+  {
+    "id": "mas-378",
+    "category": "problem",
+    "question": "In 2026, Bohol Ceramics began the year with 6,000 finished units on hand, produced 18,000 units, and sold 21,000 units. Fixed manufacturing overhead was P25 per unit in both 2025 and 2026, and there were no production volume variances. If variable costing operating income for 2026 was P820,000, what was ABSORPTION costing operating income?",
+    "options": [
+      "P895,000",
+      "P745,000",
+      "P820,000",
+      "P670,000"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Compute change in finished goods inventory:\nEnding inventory = 6,000 + 18,000 - 21,000 = 3,000 units.\nChange in inventory = 3,000 - 6,000 = -3,000 units (a decrease of 3,000 units because sales exceeded production).\n\nStep 2: Reconcile variable to absorption income:\nWhen inventory decreases, prior-period fixed manufacturing overhead deferred in beginning inventory is released into absorption cost of goods sold, making absorption income LOWER than variable income.\nAbsorption OI = Variable OI + (Change in inventory x Fixed MOH per unit)\n= P820,000 + (-3,000 x P25) = P820,000 - P75,000 = P745,000.\n\nP895,000 wrongly adds P75,000 (as if inventory had increased). P670,000 subtracts fixed overhead on the entire 6,000 beginning units.",
+    "difficulty": "medium",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing",
+    "reference": "Variable vs. Absorption Costing Income Reconciliation (MS 1.2)"
+  },
+  {
+    "id": "mas-379",
+    "category": "problem",
+    "question": "Antipolo Catering incurs the following monthly costs for banquet events in 2026:\n- Variable food and beverage cost: P180 per guest\n- Base fixed kitchen rent and utilities: P120,000 per month\n- Event supervisors (step-fixed): P35,000 per supervisor, with 1 supervisor required for every 500 guests or fraction thereof\nWhat is the total budgeted cost for a month with 1,200 guests?",
+    "options": [
+      "P406,000",
+      "P420,000",
+      "P441,000",
+      "P371,000"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Variable food and beverage cost = 1,200 guests x P180 = P216,000.\n\nStep 2: Number of supervisors required for 1,200 guests:\n1,200 / 500 = 2.4 -> must round UP to 3 full supervisors (1 for 1–500, 2 for 501–1,000, 3 for 1,001–1,500).\nStep-fixed supervision cost = 3 x P35,000 = P105,000.\n\nStep 3: Total budgeted cost = P216,000 + P120,000 + P105,000 = P441,000.\n\nP406,000 rounds down to 2 supervisors. P420,000 erroneously prorates 2.4 supervisors (P84,000) as if supervision were continuously variable. P371,000 includes only 1 supervisor.",
+    "difficulty": "medium",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing",
+    "reference": "Cost Behavior: Mixed and Step-Fixed Cost Estimation (MS 1.2)"
+  },
+  {
+    "id": "mas-380",
+    "category": "problem",
+    "question": "In 2026, Dagupan Appliances started with zero inventory, produced 10,000 units, and sold 8,500 units at P300 per unit. Costs incurred during the year were:\n- Direct materials: P100 per unit produced\n- Direct labor: P40 per unit produced\n- Variable manufacturing overhead: P20 per unit produced\n- Fixed manufacturing overhead: P400,000\n- Fixed selling and administrative expenses: P300,000\nWhat is operating income under THROUGHPUT (super-variable) costing?",
+    "options": [
+      "P550,000",
+      "P490,000",
+      "P610,000",
+      "P400,000"
+    ],
+    "answer": 3,
+    "explanation": "Under throughput costing, ONLY direct materials (P100/unit) are inventoried; all direct labor, variable manufacturing overhead, fixed manufacturing overhead, and S&A costs incurred during the period are expensed in full.\n\nStep 1: Throughput margin = Sales - Direct materials cost of units sold\n= 8,500 x (P300 - P100) = 8,500 x P200 = P1,700,000.\n\nStep 2: Total period operating costs incurred for 10,000 units produced:\n- Direct labor: 10,000 x P40 = P400,000\n- Variable MOH: 10,000 x P20 = P200,000\n- Fixed MOH: P400,000\n- Fixed S&A: P300,000\nTotal operating costs = P1,300,000.\n\nStep 3: Throughput operating income = P1,700,000 - P1,300,000 = P400,000.\n\nP490,000 is variable costing operating income (which defers P60 of DL + VMOH in the 1,500 ending units = P90,000). P550,000 is absorption costing operating income (defers an extra P60,000 of FMOH).",
+    "difficulty": "medium",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing",
+    "reference": "Throughput (Super-Variable) Costing Income Statement (MS 1.2)"
+  },
+  {
+    "id": "mas-381",
+    "category": "problem",
+    "question": "Cagayan de Oro Metalworks uses standard absorption costing based on a normal capacity of 25,000 units per year and closes any production volume variance directly to Cost of Goods Sold. Data for 2026 (no beginning inventory):\n- Budgeted and actual fixed manufacturing overhead: P1,000,000\n- Actual production: 22,000 units; Actual sales: 20,000 units at P220 per unit\n- Variable manufacturing cost: P110 per unit\n- Variable selling and administrative expense: P15 per unit sold\n- Fixed selling and administrative expense: P320,000\nWhat is the company's 2026 operating income under absorption costing?",
+    "options": [
+      "P660,000",
+      "P580,000",
+      "P780,000",
+      "P900,000"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Predetermined fixed MOH rate = P1,000,000 / 25,000 normal units = P40 per unit.\nStandard absorption cost per unit = P110 + P40 = P150.\n\nStep 2: Compute fixed overhead volume variance (underapplied FMOH):\nApplied FMOH = 22,000 units produced x P40 = P880,000.\nUnderapplied FMOH = P1,000,000 - P880,000 = P120,000 unfavorable (added to COGS).\n\nStep 3: Compute absorption operating income:\n- Sales: 20,000 x P220 = P4,400,000\n- Unadjusted COGS: 20,000 x P150 = P3,000,000\n- Plus unfavorable volume variance: +P120,000 -> Adjusted COGS = P3,120,000\n- Gross profit = P1,280,000\n- Less S&A expenses: (20,000 x P15) + P320,000 = P620,000\n- Absorption operating income = P1,280,000 - P620,000 = P660,000.\n(Cross-check via variable costing: Var OI = 20,000 x P95 - P1,320,000 = P580,000; plus 2,000 ending units x P40 = P80,000 -> P660,000.)\n\nP580,000 is variable costing income. P780,000 ignores the P120,000 unfavorable volume variance. P900,000 subtracts the volume variance from COGS instead of adding it.",
+    "difficulty": "hard",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing",
+    "reference": "Standard Absorption Costing & Production Volume Variance (MS 1.2)"
+  },
+  {
+    "id": "mas-382",
+    "category": "problem",
+    "question": "A least-squares regression analysis of monthly delivery expenses (Y) against delivery kilometers driven (X) for Pasig Express Logistics in 2026 produced the following output:\n- Intercept (a): P85,000\n- Slope (b): P42.50 per kilometer\n- Coefficient of correlation (r): 0.90\nBased on this regression model, what is the predicted delivery expense for a month with 6,000 kilometers driven, and what percentage of the total variation in delivery expense is explained by kilometers driven?",
+    "options": [
+      "P340,000; 90% explained",
+      "P340,000; 81% explained",
+      "P255,000; 81% explained",
+      "P306,000; 90% explained"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Predict monthly delivery expense using Y = a + bX:\nY = P85,000 + (P42.50 x 6,000) = P85,000 + P255,000 = P340,000.\n\nStep 2: Compute the coefficient of determination (R-squared), which measures the proportion of variation in Y explained by X:\nR-squared = r^2 = (0.90)^2 = 0.81, or 81%.\n\n90% confuses the correlation coefficient (r) with the coefficient of determination (R-squared). P255,000 omits the P85,000 fixed intercept. P306,000 mistakenly multiplies P340,000 by 0.90.",
+    "difficulty": "hard",
+    "topic": "Cost Behavior, Cost Segregation & Variable vs. Absorption Costing",
+    "reference": "Regression Analysis: Cost Prediction & R-Squared (MS 1.2)"
+  },
+  {
+    "id": "mas-383",
+    "category": "theory",
+    "question": "In cost-volume-profit (CVP) analysis, what does a company's MARGIN OF SAFETY measure?",
+    "options": [
+      "The percentage of each sales peso remaining after covering variable costs",
+      "The excess of total contribution margin over variable costs",
+      "The amount by which budgeted or actual sales can decline before the company incurs an operating loss",
+      "The ratio of fixed operating costs to total operating costs"
+    ],
+    "answer": 2,
+    "explanation": "The margin of safety equals budgeted (or actual) sales minus breakeven sales, indicating the cushion or maximum drop in sales a company can withstand before falling into an operating loss. The percentage of each sales peso left after variable costs is the contribution margin ratio. The ratio of fixed costs to total costs reflects cost structure/operating leverage, not margin of safety.",
+    "difficulty": "easy",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven",
+    "reference": "CVP Analysis: Margin of Safety (MS 1.3)"
+  },
+  {
+    "id": "mas-384",
+    "category": "theory",
+    "question": "Two competing Philippine beverage bottlers currently earn identical operating income on identical peso sales. Bottler A uses highly automated equipment (high fixed costs, low variable costs), whereas Bottler B uses manual labor (low fixed costs, high variable costs). Which statement is CORRECT?",
+    "options": [
+      "Bottler A has a lower breakeven point and lower operating risk than Bottler B",
+      "Bottler B has a higher contribution margin ratio and higher degree of operating leverage than Bottler A",
+      "If industry sales drop by 15%, Bottler A will suffer a smaller percentage decline in operating income than Bottler B",
+      "Bottler A has a higher contribution margin ratio, a higher breakeven point, and larger percentage profit swings when sales rise or fall"
+    ],
+    "answer": 3,
+    "explanation": "A firm with higher fixed costs and lower variable costs per unit (Bottler A) has a higher contribution margin ratio and higher operating leverage (DOL = CM / OI). Because fixed costs are higher, its breakeven point is higher; above breakeven, each additional peso of sales generates more profit, but when sales decline, fixed costs cannot be cut quickly—causing steeper percentage drops in operating income than for labor-intensive Bottler B.",
+    "difficulty": "medium",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven",
+    "reference": "CVP Analysis: Cost Structure & Operating Leverage (MS 1.3)"
+  },
+  {
+    "id": "mas-385",
+    "category": "problem",
+    "question": "Vigan Crafts Inc., a domestic MSME subject to the 20% corporate income tax rate under the CREATE Law, sells handwoven lamps for P250 per unit. Variable cost is P150 per unit and annual fixed costs are P600,000. How many lamps must Vigan Crafts sell in 2026 to earn an AFTER-TAX net income of P320,000?",
+    "options": [
+      "10,000 units",
+      "9,200 units",
+      "10,267 units",
+      "8,560 units"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Convert target after-tax net income to required pre-tax operating income:\nPre-tax target income = P320,000 / (1 - 0.20) = P320,000 / 0.80 = P400,000.\n\nStep 2: Unit contribution margin (UCM) = P250 - P150 = P100 per unit.\n\nStep 3: Required unit sales = (Fixed costs + Pre-tax target income) / UCM\n= (P600,000 + P400,000) / P100 = P1,000,000 / P100 = 10,000 units.\n\n9,200 units ignores income taxes [(600,000 + 320,000) / 100]. 10,267 units wrongly applies the regular 25% RCIT rate instead of the 20% CREATE MSME rate. 8,560 units multiplies P320,000 by 0.80 instead of dividing by 0.80.",
+    "difficulty": "easy",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven",
+    "reference": "CVP Analysis: Target After-Tax Profit under CREATE (MS 1.3)"
+  },
+  {
+    "id": "mas-386",
+    "category": "problem",
+    "question": "In 2026, General Santos Cannery projects actual sales of P8,000,000, a margin of safety ratio of 25%, and a contribution margin ratio of 30%. What are the company's total fixed costs?",
+    "options": [
+      "P600,000",
+      "P1,800,000",
+      "P2,400,000",
+      "P2,000,000"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Find breakeven sales from the margin of safety ratio:\nBreakeven sales ratio = 1 - Margin of safety ratio = 1 - 0.25 = 75%.\nBreakeven sales = 75% x P8,000,000 = P6,000,000.\n\nStep 2: At breakeven, Total contribution margin = Total fixed costs:\nFixed costs = Breakeven sales x Contribution margin ratio\n= P6,000,000 x 30% = P1,800,000.\n\nP600,000 is the projected operating income (MOS P2,000,000 x 30% CMR). P2,400,000 is total contribution margin at P8,000,000 sales. P2,000,000 is the margin of safety in pesos.",
+    "difficulty": "medium",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven",
+    "reference": "CVP Analysis: Margin of Safety & Fixed Cost Relationships (MS 1.3)"
+  },
+  {
+    "id": "mas-387",
+    "category": "problem",
+    "question": "Legazpi Hardware sells a power drill at P500 per unit. Variable cost is P300 per unit and annual fixed costs are P1,200,000. The company is subject to the 25% corporate income tax rate under CREATE. How many units must Legazpi Hardware sell to achieve an AFTER-TAX net income equal to 12% of total peso sales?",
+    "options": [
+      "8,571 units",
+      "7,742 units",
+      "10,000 units",
+      "6,000 units"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Convert the 12% after-tax return on sales into a pre-tax return on sales:\nPre-tax profit % of sales = 12% / (1 - 0.25) = 12% / 0.75 = 16% of sales.\nIn pesos per unit: 16% x P500 = P80 pre-tax profit per unit.\n\nStep 2: Solve for units (Q) using: Sales - VC - FC = Pre-tax profit\nP500Q - P300Q - P1,200,000 = P80Q\nP200Q - P80Q = P1,200,000\nP120Q = P1,200,000 -> Q = 10,000 units.\n(Check: Sales P5,000,000; CM P2,000,000; Pre-tax income P800,000; Tax 25% P200,000; After-tax NI P600,000 = 12% of P5,000,000.)\n\n8,571 units forgets income tax (P1,200,000 / P140). 7,742 units multiplies 12% by 0.75 instead of dividing. 6,000 units is merely the breakeven point.",
+    "difficulty": "hard",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven",
+    "reference": "CVP Analysis: Target Profit as Percentage of Sales (MS 1.3)"
+  },
+  {
+    "id": "mas-388",
+    "category": "problem",
+    "question": "Zamboanga Coffee Roasters currently sells 40,000 bags per year at P300 per bag. Variable cost is P180 per bag and annual fixed costs are P3,600,000. For 2026, the marketing manager proposes cutting the selling price by 10% and spending an extra P400,000 on digital advertising, projecting unit sales will increase by 40%. If the proposal is adopted, what will be the net effect on annual operating income?",
+    "options": [
+      "Increase of P240,000",
+      "Increase of P160,000",
+      "Decrease of P400,000",
+      "Decrease of P160,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Current contribution margin = 40,000 bags x (P300 - P180) = 40,000 x P120 = P4,800,000.\nCurrent operating income = P4,800,000 - P3,600,000 = P1,200,000.\n\nStep 2: Proposed contribution margin:\n- New selling price = P300 x 0.90 = P270 per bag\n- New UCM = P270 - P180 = P90 per bag\n- New volume = 40,000 x 1.40 = 56,000 bags\n- Proposed CM = 56,000 x P90 = P5,040,000 (an increase of P240,000).\n\nStep 3: Net change in operating income = Change in CM - Additional fixed advertising\n= +P240,000 - P400,000 = -P160,000 (operating income drops from P1,200,000 to P1,040,000).\n\nAn increase of P240,000 ignores the P400,000 advertising cost. An increase of P160,000 reverses the sign.",
+    "difficulty": "medium",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven",
+    "reference": "CVP Analysis: Sensitivity & What-If Profit Planning (MS 1.3)"
+  },
+  {
+    "id": "mas-389",
+    "category": "problem",
+    "question": "Marikina Leatherworks sells handcrafted messenger bags for P1,200 each with a variable cost of P700 per bag. Annual fixed costs behave in steps according to production and sales volume:\n- 0 to 3,000 bags: P1,800,000\n- 3,001 to 5,000 bags: P2,250,000\n- 5,001 to 7,000 bags: P3,600,000\nWhat is the company's valid breakeven point in units?",
+    "options": [
+      "3,600 bags",
+      "4,500 bags",
+      "7,200 bags",
+      "5,100 bags"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Unit contribution margin = P1,200 - P700 = P500 per bag.\n\nStep 2: Test the implied breakeven volume in EACH fixed-cost band to see if it falls within that band's capacity range:\n- Band 1 (0–3,000 bags): P1,800,000 / P500 = 3,600 bags -> INVALID (exceeds the 3,000-bag ceiling of Band 1).\n- Band 2 (3,001–5,000 bags): P2,250,000 / P500 = 4,500 bags -> VALID (lies within 3,001–5,000 bags).\n- Band 3 (5,001–7,000 bags): P3,600,000 / P500 = 7,200 bags -> INVALID (exceeds the 7,000-bag ceiling of Band 3).\n\nTherefore, the unique valid breakeven point is 4,500 bags. 3,600 and 7,200 fail the feasibility check for their respective cost bands.",
+    "difficulty": "hard",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven",
+    "reference": "CVP Analysis with Step-Fixed Costs (MS 1.3)"
+  },
+  {
+    "id": "mas-390",
+    "category": "problem",
+    "question": "Dagupan Packaging Corp. sells three sizes of insulated containers in a constant unit sales mix of 50% Small, 30% Medium, and 20% Large. Unit price and variable cost data for 2026 are:\n- Small: selling price P100, variable cost P60\n- Medium: selling price P180, variable cost P110\n- Large: selling price P250, variable cost P155\nTotal annual fixed costs are P1,800,000. How many units of MEDIUM containers must be sold at the overall breakeven point?",
+    "options": [
+      "9,000 units",
+      "30,000 units",
+      "15,000 units",
+      "25,714 units"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Compute each product's unit contribution margin (UCM):\n- Small: P100 - P60 = P40\n- Medium: P180 - P110 = P70\n- Large: P250 - P155 = P95\n\nStep 2: Compute weighted-average UCM using the unit sales mix:\nWeighted-average UCM = (0.50 x P40) + (0.30 x P70) + (0.20 x P95)\n= P20 + P21 + P19 = P60 per composite unit.\n\nStep 3: Total breakeven units = P1,800,000 / P60 = 30,000 total units.\n\nStep 4: Medium breakeven units = 30,000 x 30% = 9,000 units.\n\n30,000 units is the combined total for all three products. 15,000 units is the breakeven volume of Small containers. 25,714 units divides all fixed costs solely by Medium's P70 UCM.",
+    "difficulty": "medium",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven",
+    "reference": "Multi-Product CVP Analysis: Weighted-Average UCM (MS 1.3)"
+  },
+  {
+    "id": "mas-391",
+    "category": "problem",
+    "question": "Makati MedTech is evaluating two compensation plans for its regional sales manager in 2026:\n- Plan A: Fixed monthly salary of P90,000 plus a 5% commission on monthly sales\n- Plan B: Fixed monthly salary of P30,000 plus an 11% commission on monthly sales\nAt what level of monthly peso sales will both plans result in the EXACT same compensation cost, and which plan is less costly to the company if monthly sales exceed that level?",
+    "options": [
+      "P1,000,000; Plan B is less costly above P1,000,000",
+      "P1,000,000; Plan A is less costly above P1,000,000",
+      "P1,500,000; Plan A is less costly above P1,500,000",
+      "P750,000; Plan B is less costly above P750,000"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Set total cost of Plan A equal to total cost of Plan B (let S = monthly peso sales):\nP90,000 + 0.05S = P30,000 + 0.11S\nP60,000 = 0.06S\nS = P60,000 / 0.06 = P1,000,000.\n\nStep 2: Compare costs above P1,000,000 (for example, at S = P1,200,000):\n- Plan A = P90,000 + 0.05(P1,200,000) = P150,000\n- Plan B = P30,000 + 0.11(P1,200,000) = P162,000\nBecause Plan A has a lower variable commission rate (5% vs. 11%), Plan A becomes cheaper for the company at all sales volumes ABOVE P1,000,000.\n\nP750,000 and P1,500,000 miscompute the difference in fixed salaries or commission rates.",
+    "difficulty": "hard",
+    "topic": "Cost-Volume-Profit (CVP) Analysis & Breakeven",
+    "reference": "CVP Analysis: Cost Indifference Point (MS 1.3)"
+  },
+  {
+    "id": "mas-392",
+    "category": "theory",
+    "question": "Compared with an authoritative (top-down) budget imposed solely by senior executives, what is the PRIMARY advantage of participative (bottom-up) budgeting?",
+    "options": [
+      "It completely eliminates budgetary slack and guarantees lower expenses",
+      "It takes less time and administrative effort to complete each year",
+      "It fosters greater goal congruence, motivation, and accuracy by incorporating operating managers' first-hand knowledge",
+      "It removes the need for senior management review and approval of departmental budgets"
+    ],
+    "answer": 2,
+    "explanation": "Participative budgeting involves lower- and middle-level managers in setting their own budget targets. Its primary strengths are higher employee motivation and ownership of targets, along with more realistic estimates informed by front-line operational knowledge. However, participative budgeting typically takes MORE time, still requires top-management review to ensure alignment with corporate goals, and carries the behavioral risk of budgetary slack rather than eliminating it.",
+    "difficulty": "easy",
+    "topic": "Master & Flexible Budgeting",
+    "reference": "Budgeting Behavioral Aspects: Participative vs. Authoritative Budgeting (MS 1.4)"
+  },
+  {
+    "id": "mas-393",
+    "category": "theory",
+    "question": "In preparing the operating budgets of a manufacturing company's master budget, why must the PRODUCTION BUDGET be completed BEFORE the direct materials, direct labor, and manufacturing overhead budgets?",
+    "options": [
+      "Because the cash budget requires fixed overhead depreciation before sales can be estimated",
+      "Because direct labor rates depend directly on the company's ending accounts receivable balance",
+      "Because manufacturing overhead is fixed and therefore determines how many units the sales team can sell",
+      "Because required production units—after adjusting budgeted unit sales for beginning and desired ending finished goods inventory—drive the input quantities needed for materials, labor, and overhead"
+    ],
+    "answer": 3,
+    "explanation": "In a manufacturing master budget, the sales budget comes first, followed immediately by the production budget (Budgeted Sales + Desired Ending FG Inventory - Beginning FG Inventory = Units to Produce). Only after required production units are known can management determine how many kilograms of raw materials to buy, how many direct labor hours to schedule, and what variable and total manufacturing overhead costs will be incurred.",
+    "difficulty": "medium",
+    "topic": "Master & Flexible Budgeting",
+    "reference": "Master Budget Preparation Sequence (MS 1.4)"
+  },
+  {
+    "id": "mas-394",
+    "category": "problem",
+    "question": "Malolos Furniture Corp. plans to produce 5,000 wooden office desks in Q2 2026. Each desk requires 4 board-feet of kiln-dried timber costing P150 per board-foot. Beginning timber inventory on April 1 is 2,500 board-feet, and management wants an ending inventory on June 30 of 3,500 board-feet. What is the budgeted peso cost of timber purchases for Q2 2026?",
+    "options": [
+      "P3,150,000",
+      "P2,850,000",
+      "P3,000,000",
+      "P3,525,000"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Timber needed for production = 5,000 desks x 4 board-feet = 20,000 board-feet.\n\nStep 2: Required timber purchases in board-feet:\n= Production needs + Desired ending inventory - Beginning inventory\n= 20,000 + 3,500 - 2,500 = 21,000 board-feet.\n\nStep 3: Budgeted peso cost of purchases = 21,000 board-feet x P150 = P3,150,000.\n\nP2,850,000 reverses beginning and ending inventory (19,000 x P150). P3,000,000 ignores inventory changes entirely (20,000 x P150). P3,525,000 forgets to subtract the 2,500 board-feet of beginning inventory.",
+    "difficulty": "easy",
+    "topic": "Master & Flexible Budgeting",
+    "reference": "Master Budget: Direct Materials Purchases Budget (MS 1.4)"
+  },
+  {
+    "id": "mas-395",
+    "category": "problem",
+    "question": "Olongapo Metalworks plans to produce 4,600 industrial valves in May 2026. Each valve requires 2 direct labor hours. The regular workforce can supply up to 8,000 direct labor hours per month at a regular wage rate of P120 per hour. Any direct labor hours required beyond 8,000 hours must be worked as overtime paid at 125% of the regular rate. What is the total budgeted direct labor cost for May 2026?",
+    "options": [
+      "P1,104,000",
+      "P1,140,000",
+      "P1,176,000",
+      "P1,380,000"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Total direct labor hours required = 4,600 valves x 2 DLH = 9,200 hours.\n\nStep 2: Split into regular and overtime hours:\n- Regular hours: 8,000 hours x P120 = P960,000\n- Overtime hours: (9,200 - 8,000) = 1,200 hours\n- Overtime rate: P120 x 125% = P150 per hour\n- Overtime labor cost: 1,200 hours x P150 = P180,000\n\nStep 3: Total budgeted direct labor cost = P960,000 + P180,000 = P1,140,000.\n\nP1,104,000 prices all 9,200 hours at the P120 regular rate. P1,176,000 wrongly uses a 150% overtime rate (P180/hr). P1,380,000 prices all 9,200 hours at the P150 overtime rate.",
+    "difficulty": "easy",
+    "topic": "Master & Flexible Budgeting",
+    "reference": "Master Budget: Direct Labor Budget with Overtime (MS 1.4)"
+  },
+  {
+    "id": "mas-396",
+    "category": "problem",
+    "question": "Makati Office Supplies reports actual and budgeted total sales for 2026 as follows: May P1,500,000; June P1,750,000; July P2,000,000. Each month, 20% of total sales are cash sales and 80% are credit sales. Credit sales are collected as follows: 50% in the month of sale (all of which take a 2% cash discount), 35% in the month following sale, 10% in the second month after sale, and 5% uncollectible. What are the total budgeted cash collections in July 2026?",
+    "options": [
+      "P1,810,000",
+      "P1,394,000",
+      "P1,794,000",
+      "P1,742,500"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Separate monthly cash and credit sales (20% cash, 80% credit):\n- May credit sales: 80% x P1,500,000 = P1,200,000\n- June credit sales: 80% x P1,750,000 = P1,400,000\n- July cash sales: 20% x P2,000,000 = P400,000; July credit sales = P1,600,000\n\nStep 2: Compute July cash collections:\n- July cash sales: P400,000\n- From July credit sales (net of 2% discount): P1,600,000 x 50% x (1 - 0.02) = P800,000 x 0.98 = P784,000\n- From June credit sales: P1,400,000 x 35% = P490,000\n- From May credit sales: P1,200,000 x 10% = P120,000\nTotal July cash collections = P400,000 + P784,000 + P490,000 + P120,000 = P1,794,000.\n\nP1,810,000 forgets to deduct the P16,000 cash discount. P1,394,000 omits July's P400,000 cash sales. P1,742,500 applies the credit collection percentages to total sales instead of credit sales.",
+    "difficulty": "medium",
+    "topic": "Master & Flexible Budgeting",
+    "reference": "Cash Budget: Schedule of Expected Cash Collections (MS 1.4)"
+  },
+  {
+    "id": "mas-397",
+    "category": "problem",
+    "question": "Tuguegarao Distributors budgets merchandise purchases on account for Q2 2026 as follows: April P500,000; May P650,000; June P700,000. Suppliers are paid 30% in the month of purchase, 55% in the following month, and 15% in the second month after purchase. What is the budgeted Accounts Payable balance as of June 30, 2026?",
+    "options": [
+      "P490,000",
+      "P642,500",
+      "P307,500",
+      "P587,500"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Identify unpaid portions of each month's purchases as of June 30:\n- April purchases: 30% paid in April + 55% paid in May + 15% paid in June = 100% paid (P0 unpaid).\n- May purchases: 30% paid in May + 55% paid in June = 85% paid -> 15% still unpaid = 15% x P650,000 = P97,500.\n- June purchases: 30% paid in June -> 70% still unpaid = 70% x P700,000 = P490,000.\n\nStep 2: Budgeted Accounts Payable on June 30 = P97,500 + P490,000 = P587,500.\n\nP490,000 omits the remaining 15% of May purchases. P642,500 is total cash disbursements in June, not the ending payable. P307,500 wrongly takes 30% (paid portion) of June purchases instead of 70%.",
+    "difficulty": "medium",
+    "topic": "Master & Flexible Budgeting",
+    "reference": "Cash Budget & Budgeted Balance Sheet: Accounts Payable (MS 1.4)"
+  },
+  {
+    "id": "mas-398",
+    "category": "problem",
+    "question": "Cavite Pharma budgets August 2026 sales of P4,500,000. Variable selling and administrative (S&A) expenses are 6% of peso sales. Monthly fixed S&A expenses total P420,000, which includes P55,000 of office equipment depreciation and P25,000 monthly amortization of an annual insurance policy prepaid in January. All other S&A expenses are paid in cash in the month incurred. What are the budgeted cash disbursements for S&A expenses in August 2026?",
+    "options": [
+      "P610,000",
+      "P690,000",
+      "P635,000",
+      "P665,000"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Budgeted variable S&A expenses = 6% x P4,500,000 = P270,000 (cash).\n\nStep 2: Deduct ALL non-cash fixed S&A items (both depreciation and amortization of prepaid insurance already paid in January):\nCash fixed S&A = P420,000 - P55,000 - P25,000 = P340,000.\n\nStep 3: Total cash disbursements for S&A = P270,000 + P340,000 = P610,000.\n\nP690,000 includes both non-cash items. P635,000 deducts depreciation but forgets to deduct the P25,000 prepaid insurance amortization. P665,000 deducts only insurance amortization.",
+    "difficulty": "medium",
+    "topic": "Master & Flexible Budgeting",
+    "reference": "Master Budget: Selling & Administrative Cash Disbursements (MS 1.4)"
+  },
+  {
+    "id": "mas-399",
+    "category": "problem",
+    "question": "Roxas Bottling prepared its Q1 2026 static budget for 20,000 cases at a selling price of P180 per case, variable cost of P110 per case, and fixed costs of P900,000. Actual results for Q1 2026 were 22,000 cases sold at P176 per case, actual variable cost of P112 per case, and actual fixed costs of P915,000. What is the FLEXIBLE BUDGET VARIANCE for operating income?",
+    "options": [
+      "P7,000 unfavorable",
+      "P147,000 unfavorable",
+      "P140,000 favorable",
+      "P147,000 favorable"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Compute Flexible Budget operating income at the ACTUAL volume of 22,000 cases (using budgeted prices and costs):\n- Flexible budget CM = 22,000 x (P180 - P110) = 22,000 x P70 = P1,540,000\n- Less budgeted fixed costs: P900,000\n- Flexible budget operating income = P640,000.\n\nStep 2: Compute Actual operating income:\n- Actual CM = 22,000 x (P176 - P112) = 22,000 x P64 = P1,408,000\n- Less actual fixed costs: P915,000\n- Actual operating income = P493,000.\n\nStep 3: Flexible budget variance = Actual OI - Flexible budget OI\n= P493,000 - P640,000 = -P147,000, or P147,000 unfavorable.\n\nP7,000 unfavorable is the total static budget variance (Actual P493,000 vs. Static P500,000). P140,000 favorable is the sales volume variance (Flexible P640,000 vs. Static P500,000).",
+    "difficulty": "medium",
+    "topic": "Master & Flexible Budgeting",
+    "reference": "Flexible Budgeting: Flexible Budget Variance vs. Sales Volume Variance (MS 1.4)"
+  },
+  {
+    "id": "mas-400",
+    "category": "problem",
+    "question": "Lucena Hardware maintains a minimum cash balance of P100,000. On January 1, 2026, it borrowed P300,000 on a short-term bank credit line bearing 12% simple annual interest, with interest payable in full when principal is repaid. During Q2 2026 (April 1 to June 30), beginning cash is P105,000, budgeted cash receipts are P1,850,000, and budgeted operating cash disbursements (before financing) are P1,520,000. If Lucena Hardware repays as much principal as possible on June 30 (in P10,000 multiples) plus all accrued interest on the repaid amount while preserving its P100,000 minimum cash balance, what is its budgeted ending cash balance on June 30, 2026?",
+    "options": [
+      "P126,000",
+      "P135,000",
+      "P117,000",
+      "P99,000"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Cash available before financing on June 30:\n= Beginning cash + Receipts - Operating disbursements\n= P105,000 + P1,850,000 - P1,520,000 = P435,000.\n\nStep 2: Excess cash available for debt service above the P100,000 minimum:\n= P435,000 - P100,000 = P335,000.\n\nStep 3: Compute interest accrued from January 1 to June 30 (6 months) on the P300,000 loan:\nInterest = P300,000 x 12% x (6 / 12) = P18,000.\nTotal required to pay off the loan in full = P300,000 + P18,000 = P318,000.\n\nStep 4: Because P318,000 <= P335,000, Lucena Hardware repays the entire loan and accrued interest:\nEnding cash balance = P435,000 - P318,000 = P117,000.\n\nP126,000 calculates only 3 months of interest (P9,000) instead of 6 months. P135,000 forgets to pay interest. P99,000 charges a full 12 months of interest (P36,000).",
+    "difficulty": "hard",
+    "topic": "Master & Flexible Budgeting",
+    "reference": "Cash Budget: Short-Term Borrowing & Repayment with Interest (MS 1.4)"
+  },
+  {
+    "id": "mas-401",
+    "category": "theory",
+    "question": "Why do most behavioral accountants caution against using IDEAL (perfection) standards for routine employee performance evaluation?",
+    "options": [
+      "Ideal standards are too loose and encourage workers to slow down production",
+      "Ideal standards cannot be expressed in monetary peso terms",
+      "Ideal standards omit direct materials costs from standard product cost cards",
+      "Ideal standards allow no normal downtime, rest, or spoilage, causing persistent unfavorable variances that can demotivate employees"
+    ],
+    "answer": 3,
+    "explanation": "Ideal (theoretical or perfection) standards assume maximum efficiency under flawless operating conditions with zero machine breakdowns, idle time, or normal spoilage. Because they are virtually impossible to meet consistently, employees face chronic unfavorable variances, which tends to cause frustration, lower morale, and encourage dysfunctional shortcuts (such as sacrificing quality). Practical (currently attainable) standards are therefore preferred for motivation and control.",
+    "difficulty": "easy",
+    "topic": "Standard Costing & Variance Analysis",
+    "reference": "Standard Costing: Ideal vs. Practical Standards (MS 1.5)"
+  },
+  {
+    "id": "mas-402",
+    "category": "theory",
+    "question": "In TWO-WAY factory overhead variance analysis, the CONTROLLABLE (flexible budget) variance is equal to the algebraic sum of which variances from four-way overhead variance analysis?",
+    "options": [
+      "Variable overhead spending variance, variable overhead efficiency variance, and fixed overhead spending (budget) variance",
+      "Variable overhead spending variance and fixed overhead volume variance only",
+      "Fixed overhead spending variance and fixed overhead volume variance only",
+      "Variable overhead efficiency variance and fixed overhead volume variance only"
+    ],
+    "answer": 0,
+    "explanation": "Two-way overhead analysis splits total overhead variance into: (1) Controllable (budget) variance = Actual total overhead minus Budget Allowance Based on Standard Hours (BASH), which equals Variable OH Spending + Variable OH Efficiency + Fixed OH Spending; and (2) Volume variance = BASH minus Applied overhead, which equals the Fixed OH Volume variance alone. Note that in three-way analysis, spending (VOH + FOH spending) and VOH efficiency are separated from volume.",
+    "difficulty": "medium",
+    "topic": "Standard Costing & Variance Analysis",
+    "reference": "Overhead Variance Analysis: 2-Way, 3-Way & 4-Way Reconciliation (MS 1.5)"
+  },
+  {
+    "id": "mas-403",
+    "category": "problem",
+    "question": "Laoag Garments sets a standard of 2.5 direct labor hours per jacket at P90 per hour. In June 2026, the factory produced 4,000 jackets using 10,400 actual direct labor hours at a total actual direct labor cost of P915,200. What are the direct labor rate variance and direct labor efficiency variance?",
+    "options": [
+      "Rate variance P20,800 unfavorable; Efficiency variance P36,000 favorable",
+      "Rate variance P20,800 favorable; Efficiency variance P36,000 unfavorable",
+      "Rate variance P20,000 favorable; Efficiency variance P35,200 unfavorable",
+      "Rate variance P15,200 unfavorable; Efficiency variance P36,000 unfavorable"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Compute actual rate and standard hours allowed:\n- Actual rate (AR) = P915,200 / 10,400 hours = P88 per hour.\n- Standard hours allowed (SH) = 4,000 jackets x 2.5 DLH = 10,000 hours.\n\nStep 2: Direct labor rate variance = Actual hours x (AR - SR)\n= 10,400 x (P88 - P90) = -P20,800 -> P20,800 Favorable (paid P2/hr less than standard).\n\nStep 3: Direct labor efficiency variance = Standard rate x (AH - SH)\n= P90 x (10,400 - 10,000) = +P36,000 -> P36,000 Unfavorable (used 400 more hours than standard).\n(Check: Net labor variance = P915,200 - P900,000 = P15,200 U = P36,000 U - P20,800 F.)\n\nP20,000 F and P35,200 U mistakenly use standard hours for the rate variance and actual rate for the efficiency variance.",
+    "difficulty": "easy",
+    "topic": "Standard Costing & Variance Analysis",
+    "reference": "Direct Labor Variances: Rate and Efficiency (MS 1.5)"
+  },
+  {
+    "id": "mas-404",
+    "category": "problem",
+    "question": "Tarlac Plastics applies factory overhead based on direct labor hours (DLH). For 2026, budgeted fixed overhead is P600,000 at a normal capacity of 30,000 DLH (P20 per DLH), and the standard variable overhead rate is P12 per DLH. During 2026, actual total overhead incurred was P950,000, actual hours worked were 29,000 DLH, and standard hours allowed for actual production were 28,000 DLH. Under TWO-WAY overhead variance analysis, what are the controllable (budget) variance and volume variance?",
+    "options": [
+      "Controllable P2,000 unfavorable; Volume P40,000 unfavorable",
+      "Controllable P14,000 favorable; Volume P40,000 favorable",
+      "Controllable P14,000 unfavorable; Volume P40,000 unfavorable",
+      "Controllable P14,000 unfavorable; Volume P20,000 unfavorable"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Compute Budget Allowance Based on Standard Hours (BASH):\nBASH = Budgeted fixed OH + (Standard VOH rate x Standard hours allowed)\n= P600,000 + (P12 x 28,000) = P600,000 + P336,000 = P936,000.\n\nStep 2: Controllable (budget) variance = Actual total OH - BASH\n= P950,000 - P936,000 = P14,000 Unfavorable.\n\nStep 3: Standard overhead applied = 28,000 SH x (P20 + P12) = 28,000 x P32 = P896,000.\nVolume variance = BASH - Applied OH = P936,000 - P896,000 = P40,000 Unfavorable.\n(Check: (Normal 30,000 - Standard 28,000) x P20 FOH rate = P40,000 U.)\n\nP2,000 U uses actual hours (BAAH = P948,000), which is the 3-way spending variance rather than the 2-way controllable variance. P20,000 U uses actual hours (29,000) instead of standard hours (28,000) for volume variance.",
+    "difficulty": "medium",
+    "topic": "Standard Costing & Variance Analysis",
+    "reference": "Factory Overhead Variances: Two-Way Analysis (MS 1.5)"
+  },
+  {
+    "id": "mas-405",
+    "category": "problem",
+    "question": "Cavite Precision Assembly uses two substitutable labor classes. A standard batch of 100 direct labor hours consists of 60 hours of Skilled labor at P150 per hour and 40 hours of Semi-skilled labor at P100 per hour, yielding 50 finished units. During October 2026, the plant produced 480 finished units using 650 actual hours of Skilled labor and 350 actual hours of Semi-skilled labor (1,000 total actual hours). What are the direct labor MIX variance and direct labor YIELD variance?",
+    "options": [
+      "Mix variance P2,500 favorable; Yield variance P5,200 favorable",
+      "Mix variance P5,200 unfavorable; Yield variance P2,500 unfavorable",
+      "Mix variance P2,500 unfavorable; Yield variance P5,200 favorable",
+      "Mix variance P2,500 unfavorable; Yield variance P5,200 unfavorable"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Compute weighted-average standard labor rate per input hour and standard input hours allowed:\n- Standard cost per 100-hour batch = (60 x P150) + (40 x P100) = P9,000 + P4,000 = P13,000 -> Weighted-average standard rate = P130 per hour.\n- Standard hours per unit = 100 hrs / 50 units = 2 hrs/unit.\n- Standard hours allowed for 480 units = 480 x 2 = 960 hours.\n\nStep 2: Direct labor MIX variance (comparing actual mix vs. standard mix for the 1,000 total actual hours, at standard rates):\n- Actual hours at standard rates = (650 x P150) + (350 x P100) = P97,500 + P35,000 = P132,500\n- Standard mix for 1,000 hours at standard rates = (600 x P150) + (400 x P100) = 1,000 x P130 = P130,000\n- Mix variance = P132,500 - P130,000 = P2,500 Unfavorable (used 50 more hours of the costlier Skilled labor).\n\nStep 3: Direct labor YIELD variance = (Actual total hours - Standard hours allowed) x Weighted-average standard rate\n= (1,000 - 960) x P130 = 40 x P130 = P5,200 Unfavorable.\n(Check: Total labor efficiency variance = P132,500 - (960 x P130 = P124,800) = P7,700 U = P2,500 U + P5,200 U.)",
+    "difficulty": "hard",
+    "topic": "Standard Costing & Variance Analysis",
+    "reference": "Variance Analysis: Direct Labor Mix and Yield Variances (MS 1.5)"
+  },
+  {
+    "id": "mas-406",
+    "category": "problem",
+    "question": "Bulacan Beverages budgeted Q3 2026 sales of 6,000 cases of Mango Juice (budgeted UCM P50) and 4,000 cases of Calamansi Juice (budgeted UCM P80). Actual Q3 2026 sales were 5,000 cases of Mango Juice and 7,000 cases of Calamansi Juice (12,000 total cases). What is the SALES MIX VARIANCE in terms of contribution margin?",
+    "options": [
+      "P66,000 favorable",
+      "P124,000 favorable",
+      "P190,000 favorable",
+      "P66,000 unfavorable"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Determine budgeted sales mix percentages:\nTotal budgeted cases = 6,000 + 4,000 = 10,000 cases -> Mango 60%, Calamansi 40%.\n\nStep 2: Apply budgeted mix to ACTUAL total sales volume (12,000 cases):\n- Budgeted mix for Mango: 12,000 x 60% = 7,200 cases\n- Budgeted mix for Calamansi: 12,000 x 40% = 4,800 cases\n\nStep 3: Sales Mix Variance = Sum of [(Actual units - Actual total units at budgeted mix) x Budgeted UCM]\n- Mango: (5,000 - 7,200) x P50 = -2,200 x P50 = -P110,000 (Unfavorable)\n- Calamansi: (7,000 - 4,800) x P80 = +2,200 x P80 = +P176,000 (Favorable)\n- Net Sales Mix Variance = +P176,000 - P110,000 = P66,000 Favorable (mix shifted toward higher-margin Calamansi).\n\nP124,000 favorable is the Sales Quantity Variance [(12,000 - 10,000) x weighted-average UCM P62]. P190,000 favorable is the combined Sales Volume Variance (P66,000 F + P124,000 F).",
+    "difficulty": "hard",
+    "topic": "Standard Costing & Variance Analysis",
+    "reference": "Revenue & Contribution Margin Variances: Sales Mix Variance (MS 1.5)"
+  },
+  {
+    "id": "mas-407",
+    "category": "theory",
+    "question": "Among the standard capital budgeting evaluation techniques, which method relies on ACCRUAL ACCOUNTING NET INCOME (after depreciation) rather than cash flows and ignores the time value of money?",
+    "options": [
+      "Net Present Value (NPV)",
+      "Accounting Rate of Return (ARR)",
+      "Discounted Payback Period",
+      "Profitability Index (PI)"
+    ],
+    "answer": 1,
+    "explanation": "The Accounting Rate of Return (ARR, or book rate of return) divides average annual incremental accrual accounting net income (after depreciation and taxes) by the initial or average investment. Unlike NPV, Discounted Payback, and Profitability Index—all of which discount incremental after-tax cash flows—ARR ignores both the timing of cash flows and the time value of money.",
+    "difficulty": "easy",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting Methods: Accounting Rate of Return (MS 2.5)"
+  },
+  {
+    "id": "mas-408",
+    "category": "theory",
+    "question": "How does the Modified Internal Rate of Return (MIRR) overcome two major theoretical limitations of the conventional Internal Rate of Return (IRR)?",
+    "options": [
+      "MIRR ignores the project's initial outlay and uses accrual net income instead of cash flows",
+      "MIRR assumes intermediate cash inflows are reinvested at zero percent interest",
+      "MIRR assumes intermediate cash inflows are reinvested at the firm's cost of capital (WACC) and produces a single unique rate even for non-normal cash flows",
+      "MIRR always yields a higher percentage return than conventional IRR whenever NPV is positive"
+    ],
+    "answer": 2,
+    "explanation": "Conventional IRR implicitly assumes intermediate inflows are reinvested at the project's own IRR (often unrealistically high) and can produce multiple IRRs when cash flows change signs more than once. MIRR compounds positive cash inflows forward to the terminal date at the firm's cost of capital (WACC) and discounts negative outlays back to t = 0, guaranteeing a unique rate and a more realistic reinvestment assumption. Note that when NPV > 0 (IRR > WACC), MIRR is LOWER than conventional IRR, not higher.",
+    "difficulty": "medium",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting: Modified Internal Rate of Return (MS 2.5)"
+  },
+  {
+    "id": "mas-409",
+    "category": "problem",
+    "question": "In 2026, Cavite Printworks evaluates an offset press costing P600,000 that will generate annual net cash inflows of P160,000. Estimated net salvage (disposal) values of the press if abandoned at the end of each year are: Year 1, P380,000; Year 2, P280,000; Year 3, P180,000; Year 4, P100,000. What is the BAILOUT PAYBACK PERIOD of the press?",
+    "options": [
+      "3.75 years",
+      "1.50 years",
+      "3.00 years",
+      "2.00 years"
+    ],
+    "answer": 3,
+    "explanation": "The bailout payback period incorporates both cumulative operating cash inflows AND estimated salvage value at the end of each year to measure how quickly the initial investment can be recovered if the project is abandoned:\n- End of Year 1: Cumulative operating CF P160,000 + Salvage P380,000 = P540,000 (< P600,000)\n- End of Year 2: Cumulative operating CF P320,000 + Salvage P280,000 = P600,000 (= P600,000)\n\nThe full P600,000 outlay is recovered exactly at the end of Year 2, so the bailout payback period is 2.00 years.\n\n3.75 years (P600,000 / P160,000) is the conventional payback period ignoring salvage value. 3.00 years exceeds the recovery point (P480,000 + P180,000 = P660,000).",
+    "difficulty": "medium",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting: Bailout Payback Period (MS 2.5)"
+  },
+  {
+    "id": "mas-410",
+    "category": "problem",
+    "question": "Samar Logistics Corp. is evaluating a 2-year fleet upgrade in 2026 requiring an immediate cash outlay of P1,000,000. The project will produce after-tax cash inflows of P600,000 at the end of Year 1 and P780,000 at the end of Year 2. If the company's weighted average cost of capital (WACC) is 10%, what is the project's Modified Internal Rate of Return (MIRR)?",
+    "options": [
+      "20.00%",
+      "17.47%",
+      "22.00%",
+      "10.00%"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Compute Terminal Value (TV) at the end of Year 2 by compounding Year 1 inflow at WACC (10%):\n- Year 1 inflow compounded 1 year: P600,000 x 1.10 = P660,000\n- Year 2 inflow (already at Year 2): P780,000\n- Terminal Value (TV) = P660,000 + P780,000 = P1,440,000.\n\nStep 2: Solve for MIRR from PV of Outflows x (1 + MIRR)^n = TV:\nP1,000,000 x (1 + MIRR)^2 = P1,440,000\n(1 + MIRR)^2 = 1.44\n1 + MIRR = sqrt(1.44) = 1.20 -> MIRR = 20.00%.\n\n17.47% fails to reinvest the Year 1 cash flow at WACC [sqrt(1,380,000 / 1,000,000) - 1]. 10.00% is merely the WACC.",
+    "difficulty": "hard",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting: Modified Internal Rate of Return Computation (MS 2.5)"
+  },
+  {
+    "id": "mas-411",
+    "category": "problem",
+    "question": "Mindoro Port Authority must choose between two mutually exclusive container cranes that will be replaced indefinitely at the end of their useful lives. The discount rate is 10%:\n- Crane Alpha: NPV = P379,080; useful life = 5 years (PV of ordinary annuity at 10% for 5 years = 3.7908)\n- Crane Beta: NPV = P298,428; useful life = 3 years (PV of ordinary annuity at 10% for 3 years = 2.4869)\nUsing the Equivalent Annual Annuity (EAA) method, which crane should be selected and what is its EAA?",
+    "options": [
+      "Crane Alpha; EAA of P100,000",
+      "Crane Beta; EAA of P120,000",
+      "Crane Alpha; EAA of P75,816",
+      "Crane Beta; EAA of P99,476"
+    ],
+    "answer": 1,
+    "explanation": "Formula: EAA = NPV / PV of an ordinary annuity of 1 for n years at the cost of capital.\n\nStep 1: Crane Alpha EAA = P379,080 / 3.7908 = P100,000 per year.\n\nStep 2: Crane Beta EAA = P298,428 / 2.4869 = P120,000 per year.\n\nAlthough Crane Alpha has the higher single-cycle NPV, Crane Beta creates more value per year on a repeatable basis (P120,000 > P100,000) and should be chosen.\n\nP75,816 (P379,080 / 5) and P99,476 (P298,428 / 3) wrongly divide NPV by the number of years instead of the annuity discount factor.",
+    "difficulty": "medium",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting: Equivalent Annual Annuity for Unequal Lives (MS 2.5)"
+  },
+  {
+    "id": "mas-412",
+    "category": "problem",
+    "question": "In January 2026, Pampanga Cold Chain considers replacing an old refrigeration unit with a new unit costing P2,000,000 (4-year life, zero salvage value, straight-line depreciation). Relevant data (corporate income tax rate = 25% under CREATE; cost of capital = 12%):\n- Old unit: 4 years remaining life, current book value P400,000 (straight-line depreciation P100,000/year), zero salvage in 4 years, can be sold TODAY for P280,000.\n- Additional net working capital required today: P150,000 (fully recovered at the end of Year 4).\n- Annual incremental pre-tax cash operating cost savings: P720,000.\nPresent value factors at 12% for 4 periods: PV of 1 = 0.6355; PV of ordinary annuity = 3.0373.\nWhat is the Net Present Value (NPV) of replacing the old unit?",
+    "options": [
+      "P103,872",
+      "P169,197",
+      "P199,197",
+      "P275,130"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Net initial investment at t = 0:\n- Cost of new unit: P2,000,000\n- Less after-tax disposal of old unit: Sale proceeds P280,000 + Tax saving on P120,000 loss (P120,000 x 25% = P30,000) = P310,000\n- Plus working capital outlay: +P150,000\n- Net initial outlay = P2,000,000 - P310,000 + P150,000 = P1,840,000.\n\nStep 2: Annual incremental after-tax operating cash flow (Years 1–4):\n- Incremental annual depreciation = (P2,000,000 / 4) - P100,000 = P500,000 - P100,000 = P400,000\n- After-tax cash savings = P720,000 x (1 - 0.25) = P540,000\n- Incremental depreciation tax shield = P400,000 x 25% = P100,000\n- Annual incremental OCF = P540,000 + P100,000 = P640,000.\n\nStep 3: Compute NPV:\n- PV of operating cash flows = P640,000 x 3.0373 = P1,943,872\n- PV of NWC recovery at Year 4 = P150,000 x 0.6355 = P95,325\n- NPV = P1,943,872 + P95,325 - P1,840,000 = P199,197.\n\nP103,872 forgets the Year 4 NWC recovery. P169,197 omits the P30,000 tax saving on the disposal loss. P275,130 uses the full P500,000 new depreciation instead of incremental depreciation.",
+    "difficulty": "hard",
+    "topic": "Capital Budgeting & Long-Term Investment Decisions",
+    "reference": "Capital Budgeting: Replacement Project NPV under CREATE (MS 2.5)"
+  },
+  {
+    "id": "mas-413",
+    "category": "theory",
+    "question": "In a Cost of Quality (COQ) report, warranty repair expenses, product recall logistics, and legal liability settlements arising from defective products discovered AFTER delivery to customers are classified as:",
+    "options": [
+      "External failure costs",
+      "Internal failure costs",
+      "Appraisal costs",
+      "Prevention costs"
+    ],
+    "answer": 0,
+    "explanation": "External failure costs occur when defective products reach customers—including warranty claims, recalls, field repairs, customer returns, and lost market share. Internal failure costs (such as scrap, rework, and re-inspection) occur when defects are caught BEFORE shipment. Appraisal costs cover inspection and testing to detect defects, while prevention costs (training, supplier certification, quality design) aim to keep defects from occurring in the first place.",
+    "difficulty": "easy",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)",
+    "reference": "Strategic Cost Management: Cost of Quality Categories (MS 1.6)"
+  },
+  {
+    "id": "mas-414",
+    "category": "theory",
+    "question": "In an Activity-Based Costing (ABC) cost hierarchy, the cost of modifying engineering blueprints, maintaining technical specifications, and renewing patents for a specific product line—regardless of how many batches or units are manufactured—is classified as a:",
+    "options": [
+      "Unit-level activity",
+      "Batch-level activity",
+      "Facility-sustaining activity",
+      "Product-sustaining (product-level) activity"
+    ],
+    "answer": 3,
+    "explanation": "Product-sustaining (product-level) activities support a specific product or product line as a whole (such as product design, engineering change orders, patent upkeep, and maintaining bills of materials), independent of the number of batches run or units produced. Unit-level activities vary with each unit (machine power, direct labor), batch-level activities vary with each production run or order (setups, purchase orders), and facility-sustaining activities support the entire plant (factory rent, security, plant management).",
+    "difficulty": "medium",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)",
+    "reference": "Activity-Based Costing: Four-Level Cost Hierarchy (MS 1.6)"
+  },
+  {
+    "id": "mas-415",
+    "category": "problem",
+    "question": "In 2026, Cabanatuan Auto Parts adopts a Just-in-Time (JIT) inventory system that reduces its average inventory investment from P6,000,000 to P1,000,000. The company's required rate of return on working capital is 12% per year, and warehouse insurance and handling costs drop by P180,000 annually. However, smaller and more frequent supplier deliveries increase annual ordering and expediting costs by P220,000. What is the NET annual financial benefit of adopting JIT?",
+    "options": [
+      "P560,000",
+      "P780,000",
+      "P380,000",
+      "P680,000"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Compute opportunity cost savings from reduced inventory:\nInventory reduction = P6,000,000 - P1,000,000 = P5,000,000.\nAnnual carrying (capital) savings = P5,000,000 x 12% = P600,000.\n\nStep 2: Add direct warehouse savings and deduct incremental ordering costs:\n- Capital carrying savings: +P600,000\n- Warehouse insurance and handling savings: +P180,000\n- Less increased ordering and expediting costs: -P220,000\n- Net annual benefit = P600,000 + P180,000 - P220,000 = P560,000.\n\nP780,000 ignores the P220,000 increase in ordering costs. P380,000 omits the P180,000 warehouse savings. P680,000 applies 12% to the entire P6,000,000 original inventory instead of the P5,000,000 reduction.",
+    "difficulty": "easy",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)",
+    "reference": "Just-in-Time (JIT) Inventory Cost-Benefit Analysis (MS 1.6)"
+  },
+  {
+    "id": "mas-416",
+    "category": "problem",
+    "question": "Angeles Beverage Distributors uses Activity-Based Costing (ABC) to analyze customer profitability in 2026. Customer Metro Mart generated a gross margin of P850,000 during the year and consumed the following customer-level activities:\n- Order processing: 120 orders at P400 per order\n- Rush deliveries: 18 deliveries at P2,500 per delivery\n- Sales representative visits: 20 visits at P1,500 per visit\n- Sales returns handling: 10 returns at P3,000 per return\nWhat is Customer Metro Mart's net customer operating profit?",
+    "options": [
+      "P727,000",
+      "P697,000",
+      "P742,000",
+      "P153,000"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Compute total customer-level ABC service costs:\n- Order processing: 120 x P400 = P48,000\n- Rush deliveries: 18 x P2,500 = P45,000\n- Sales visits: 20 x P1,500 = P30,000\n- Returns handling: 10 x P3,000 = P30,000\nTotal customer service costs = P48,000 + P45,000 + P30,000 + P30,000 = P153,000.\n\nStep 2: Net customer operating profit = Gross margin - Customer service costs\n= P850,000 - P153,000 = P697,000.\n\nP153,000 is total service cost rather than net profit. P727,000 omits either sales visits or returns handling (P30,000). P742,000 omits rush deliveries (P45,000).",
+    "difficulty": "medium",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)",
+    "reference": "Activity-Based Management: Customer Profitability Analysis (MS 1.6)"
+  },
+  {
+    "id": "mas-417",
+    "category": "problem",
+    "question": "San Pablo Packaging manufactures two molded containers using a single bottleneck injection-molding machine limited to 2,500 minutes per week. Weekly product data for 2026 are:\n- Container P: selling price P400, direct materials P160, molding time 4 minutes/unit, max weekly demand 400 units\n- Container Q: selling price P520, direct materials P220, molding time 6 minutes/unit, max weekly demand 300 units\nUnder the Theory of Constraints (TOC), what is the MAXIMUM weekly throughput contribution the company can earn?",
+    "options": [
+      "P132,000",
+      "P150,000",
+      "P141,000",
+      "P96,000"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Compute throughput contribution (Selling price - Direct materials) per unit and per bottleneck minute:\n- Container P: P400 - P160 = P240/unit -> P240 / 4 min = P60 per bottleneck minute.\n- Container Q: P520 - P220 = P300/unit -> P300 / 6 min = P50 per bottleneck minute.\n\nStep 2: Prioritize Container P (higher throughput per minute) up to its 400-unit weekly demand:\n- Produce 400 units of P -> uses 400 x 4 = 1,600 minutes.\n- Remaining bottleneck capacity = 2,500 - 1,600 = 900 minutes.\n- Produce Container Q with remaining time: 900 / 6 = 150 units (within its 300-unit demand).\n\nStep 3: Maximum weekly throughput contribution:\n= (400 x P240) + (150 x P300) = P96,000 + P45,000 = P141,000.\n\nP132,000 mistakenly prioritizes Container Q based on higher unit throughput (P300 > P240) instead of throughput per bottleneck minute. P150,000 ignores P's 400-unit demand cap. P96,000 leaves the remaining 900 minutes idle.",
+    "difficulty": "medium",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)",
+    "reference": "Theory of Constraints: Throughput Contribution & Bottleneck Mix (MS 1.6)"
+  },
+  {
+    "id": "mas-418",
+    "category": "problem",
+    "question": "Sta. Rosa Electronics currently reports annual quality-related costs of: prevention P300,000; appraisal P420,000; internal failure P680,000; and external failure P950,000. For 2026, management proposes a Six Sigma quality-improvement program that will add P350,000 to prevention costs and P50,000 to appraisal costs, while reducing internal failure costs by 50% and external failure costs by 60%. What is the expected NET annual reduction in total Cost of Quality?",
+    "options": [
+      "P910,000",
+      "P400,000",
+      "P1,840,000",
+      "P510,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Compute additional conformance costs (prevention + appraisal):\nAdditional conformance costs = P350,000 + P50,000 = P400,000.\n\nStep 2: Compute savings in non-conformance (failure) costs:\n- Internal failure savings: 50% x P680,000 = P340,000\n- External failure savings: 60% x P950,000 = P570,000\n- Total failure cost savings = P340,000 + P570,000 = P910,000.\n\nStep 3: Net annual reduction in total Cost of Quality = P910,000 - P400,000 = P510,000.\n(Total COQ falls from P2,350,000 to P1,840,000.)\n\nP910,000 is gross failure savings before deducting the P400,000 program cost. P400,000 is the added conformance outlay. P1,840,000 is the new total Cost of Quality, not the net reduction.",
+    "difficulty": "hard",
+    "topic": "Strategic Cost Management (ABC, JIT, TOC, Target & Kaizen)",
+    "reference": "Cost of Quality: Conformance vs. Non-Conformance Trade-Off (MS 1.6)"
+  },
+  {
+    "id": "mas-419",
+    "category": "theory",
+    "question": "When factory assembly-line workers lose their jobs permanently because automated robotics replace their tasks and their skills do not match newly created software engineering jobs, this is classified as:",
+    "options": [
+      "Structural unemployment",
+      "Frictional unemployment",
+      "Cyclical unemployment",
+      "Seasonal unemployment"
+    ],
+    "answer": 0,
+    "explanation": "Structural unemployment arises from a fundamental mismatch between workers' skills (or geographic locations) and the requirements of available jobs, often driven by technological automation, globalization, or permanent shifts in industry demand. Frictional unemployment is short-term job search between positions. Cyclical unemployment is caused by temporary downturns in aggregate demand during recessions, while seasonal unemployment reflects predictable calendar swings in demand (such as holiday retail or harvest seasons).",
+    "difficulty": "easy",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Macroeconomics: Types of Unemployment (MS 3.1)"
+  },
+  {
+    "id": "mas-420",
+    "category": "theory",
+    "question": "In the classic KINKED DEMAND CURVE model of an oligopoly (such as a market dominated by a few major telecommunications or fuel retailers), why do market prices tend to remain rigid (sticky) over time?",
+    "options": [
+      "Because oligopolists are pure price takers facing a perfectly horizontal demand curve",
+      "Because each firm expects rivals to match any price cut (making demand inelastic below the current price) but ignore any price increase (making demand elastic above it)",
+      "Because government price ceilings prohibit any price reductions in oligopolistic markets",
+      "Because marginal cost curves in oligopoly are always completely vertical"
+    ],
+    "answer": 1,
+    "explanation": "Under the kinked demand curve model (Sweezy), an oligopolist facing mutual interdependence believes that if it raises its price, competitors will NOT follow—causing it to lose substantial market share (elastic upper segment). Conversely, if it cuts its price, competitors WILL match the cut to protect market share—yielding little gain in volume (inelastic lower segment). This creates a kink in demand and a vertical discontinuity (gap) in marginal revenue, so prices stay sticky even when marginal costs shift modestly.",
+    "difficulty": "medium",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Microeconomics: Oligopoly & Kinked Demand Curve (MS 3.1)"
+  },
+  {
+    "id": "mas-421",
+    "category": "theory",
+    "question": "Which statement BEST explains how AUTOMATIC STABILIZERS work in macroeconomic fiscal policy?",
+    "options": [
+      "They require Congress to pass an emergency supplemental budget bill every time GDP falls",
+      "They are central bank open-market operations executed by the Bangko Sentral ng Pilipinas",
+      "They are built-in fiscal mechanisms—such as progressive income taxes and unemployment benefits—that automatically reduce disposable income during booms and cushion income during recessions without new legislation",
+      "They guarantee a balanced national government budget in every single fiscal year"
+    ],
+    "answer": 2,
+    "explanation": "Automatic (built-in) stabilizers moderate business-cycle swings without discretionary legislative action: during an economic expansion, progressive income tax collections automatically rise faster than income while welfare/unemployment payouts fall (cooling overheating demand); during a recession, tax collections drop and safety-net transfers rise (supporting aggregate demand). Requiring new legislation describes discretionary fiscal policy, while open-market operations are monetary policy.",
+    "difficulty": "medium",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Macroeconomics: Fiscal Policy & Automatic Stabilizers (MS 3.1)"
+  },
+  {
+    "id": "mas-422",
+    "category": "problem",
+    "question": "Assume the Bangko Sentral ng Pilipinas (BSP) sets a uniform reserve requirement ratio of 5% on bank deposits, banks hold zero excess reserves, and the public holds no additional currency. If the BSP injects P200,000,000 of new reserves into the banking system through an open-market purchase of Treasury bonds, what is the MAXIMUM potential expansion in the money supply?",
+    "options": [
+      "P10,000,000",
+      "P200,000,000",
+      "P1,000,000,000",
+      "P4,000,000,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Compute the simple money (deposit) multiplier = 1 / Reserve requirement ratio\n= 1 / 0.05 = 20.\n\nStep 2: Maximum potential expansion in the money supply = Initial reserve injection x Money multiplier\n= P200,000,000 x 20 = P4,000,000,000 (P4.0 billion).\n\nP10,000,000 multiplies P200,000,000 by 0.05 instead of dividing by 0.05. P200,000,000 ignores fractional-reserve deposit creation. P1,000,000,000 uses a multiplier of 5 instead of 20.",
+    "difficulty": "easy",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Macroeconomics: Money Multiplier & Fractional-Reserve Banking (MS 3.1)"
+  },
+  {
+    "id": "mas-423",
+    "category": "problem",
+    "question": "In a simplified closed economy with a marginal propensity to consume (MPC) of 0.75, the government increases public infrastructure spending by P40 billion in 2026 and simultaneously raises lump-sum taxes by P20 billion. Ignoring crowding-out effects and price-level changes, what is the net change in equilibrium GDP?",
+    "options": [
+      "Increase of P100 billion",
+      "Increase of P80 billion",
+      "Increase of P160 billion",
+      "Increase of P220 billion"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Compute the government spending multiplier and the lump-sum tax multiplier:\n- Spending multiplier = 1 / (1 - MPC) = 1 / (1 - 0.75) = 1 / 0.25 = 4.\n- Tax multiplier = -MPC / (1 - MPC) = -0.75 / 0.25 = -3.\n\nStep 2: Compute the separate GDP impacts:\n- From +P40 billion government spending: +P40B x 4 = +P160 billion.\n- From +P20 billion lump-sum tax hike: +P20B x (-3) = -P60 billion.\n\nStep 3: Net change in equilibrium GDP = +P160B - P60B = +P100 billion.\n(Cross-check via balanced-budget multiplier = 1: the P20B tax-funded spending adds +P20B, plus the P20B deficit-funded spending adds P20B x 4 = +P80B -> total +P100B.)\n\nP80 billion wrongly applies the spending multiplier of 4 to the P20B net deficit [(40 - 20) x 4]. P160 billion ignores the tax hike. P220 billion adds P60 billion instead of subtracting it.",
+    "difficulty": "hard",
+    "topic": "Economic Concepts (Microeconomics & Macroeconomics)",
+    "reference": "Macroeconomics: Spending, Tax & Balanced-Budget Multipliers (MS 3.1)"
+  },
+  {
+    "id": "mas-424",
+    "category": "theory",
+    "question": "When a Philippine manufacturing firm maintains a reserve balance of cash and short-term Treasury bills specifically to cushion against unexpected supply-chain disruptions or sudden delays in customer collections, it is holding cash primarily for which motive?",
+    "options": [
+      "Speculative motive",
+      "Precautionary motive",
+      "Transactions motive",
+      "Compensating-balance motive"
+    ],
+    "answer": 1,
+    "explanation": "Keynes' three classic motives for holding cash are: (1) Transactions motive—paying routine, predictable operating disbursements like payroll and supplier invoices; (2) Precautionary motive—maintaining a safety buffer against unexpected cash shortfalls, emergencies, or collection delays; and (3) Speculative motive—holding cash to seize sudden bargain purchases or favorable investment opportunities. A compensating balance is a contractual minimum bank deposit required under a loan agreement.",
+    "difficulty": "easy",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Working Capital Management: Motives for Holding Cash (MS 2.4)"
+  },
+  {
+    "id": "mas-425",
+    "category": "problem",
+    "question": "In 2026, Davao Builders Corp. establishes a P10,000,000 revolving credit agreement with a local commercial bank. The bank charges 9.00% annual interest on amounts actually borrowed plus a 0.50% annual commitment fee on the UNUSED portion of the credit line. If Davao Builders borrows an average of P6,000,000 throughout the year, what is the effective annual financing cost of the funds borrowed?",
+    "options": [
+      "9.00%",
+      "9.83%",
+      "9.33%",
+      "5.60%"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Compute annual interest on borrowed funds = P6,000,000 x 9.00% = P540,000.\n\nStep 2: Compute annual commitment fee on the unused portion:\nUnused credit line = P10,000,000 - P6,000,000 = P4,000,000.\nCommitment fee = P4,000,000 x 0.50% = P20,000.\n\nStep 3: Total annual financing cost = P540,000 + P20,000 = P560,000.\n\nStep 4: Effective annual rate on funds borrowed = P560,000 / P6,000,000 = 9.333%, or 9.33%.\n\n9.00% omits the commitment fee. 9.83% wrongly charges the 0.50% fee on the full P10,000,000 credit line (P50,000). 5.60% divides total cost by the P10,000,000 credit limit instead of the P6,000,000 actually borrowed.",
+    "difficulty": "medium",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Short-Term Financing: Revolving Credit & Commitment Fees (MS 2.4)"
+  },
+  {
+    "id": "mas-426",
+    "category": "problem",
+    "question": "Baguio Logistics borrows P500,000 for one year under a bank installment loan carrying a 9% add-on interest rate, repayable in 12 equal monthly installments of principal plus interest. What is the APPROXIMATE effective annual interest rate (EAR) on this installment loan?",
+    "options": [
+      "9.00%",
+      "9.89%",
+      "13.50%",
+      "18.00%"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Compute total interest paid over the year = Principal x Add-on rate = P500,000 x 9% = P45,000.\n\nStep 2: Because the borrower repays principal in 12 equal monthly installments, the average loan balance available over the year is approximately half the face amount:\nAverage usable principal = P500,000 / 2 = P250,000.\n\nStep 3: Approximate EAR = Annual interest / Average principal\n= P45,000 / P250,000 = 18.00% (roughly double the 9% stated add-on rate).\n\n9.00% is the stated add-on rate, which ignores declining principal. 9.89% is the effective rate of a discounted single-payment loan [45,000 / (500,000 - 45,000)]. 13.50% uses 1.5x the stated rate instead of 2x.",
+    "difficulty": "medium",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Short-Term Financing: Installment (Add-On) Loan Effective Rate (MS 2.4)"
+  },
+  {
+    "id": "mas-427",
+    "category": "problem",
+    "question": "Tacloban Auto Supply places 10 orders per year for a critical engine belt. Annual carrying cost is P120 per unit, and each unit short during a stockout costs P50 in lost margin and expediting fees. The reorder point before safety stock is 100 units, and lead-time demand has the following probability distribution:\n- 100 units: 50% probability\n- 120 units: 30% probability\n- 150 units: 20% probability\nTo minimize total annual carrying plus expected stockout costs, what is the OPTIMAL safety stock level and its total relevant annual cost?",
+    "options": [
+      "20 units; total relevant cost P5,400",
+      "0 units; total relevant cost P8,000",
+      "50 units; total relevant cost P6,000",
+      "20 units; total relevant cost P3,000"
+    ],
+    "answer": 0,
+    "explanation": "Compare total annual relevant cost = (Safety stock x P120) + (10 orders/yr x Expected stockout cost per order) across the three candidate safety stock levels:\n\n1. Safety stock = 0 units (covers up to 100 units):\n- Carrying cost = P0\n- Expected stockout cost = 10 x [0.30(20 x P50) + 0.20(50 x P50)] = 10 x [P300 + P500] = P8,000\n- Total = P8,000.\n\n2. Safety stock = 20 units (covers up to 120 units):\n- Carrying cost = 20 x P120 = P2,400\n- Expected stockout cost (short by 30 units only when demand is 150) = 10 x [0.20(30 x P50)] = 10 x P300 = P3,000\n- Total = P2,400 + P3,000 = P5,400 (MINIMUM).\n\n3. Safety stock = 50 units (covers up to 150 units):\n- Carrying cost = 50 x P120 = P6,000\n- Expected stockout cost = P0\n- Total = P6,000.\n\nThus, 20 units of safety stock minimizes total relevant cost at P5,400. P3,000 omits the P2,400 carrying cost.",
+    "difficulty": "hard",
+    "topic": "Working Capital Management & Short-Term Financing",
+    "reference": "Inventory Management: Optimal Safety Stock Level (MS 2.4)"
+  },
+  {
+    "id": "mas-428",
+    "category": "theory",
+    "question": "When a Philippine fintech startup launches a new mobile payment terminal at an intentionally LOW initial price to capture rapid market share, build economies of scale, and discourage rivals from entering, it is using which pricing strategy?",
+    "options": [
+      "Price skimming",
+      "Penetration pricing",
+      "Predatory dumping",
+      "Cost-plus absorption pricing"
+    ],
+    "answer": 1,
+    "explanation": "Penetration pricing sets a relatively low introductory price on a new product or service to stimulate rapid adoption, quickly build high market share and volume economies, and deter potential competitors. Price skimming is the opposite—charging a high initial price to capture early adopters willing to pay a premium before gradually lowering price. Cost-plus pricing simply adds a fixed markup to unit cost without targeting rapid market entry.",
+    "difficulty": "easy",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Pricing Strategies: Penetration Pricing vs. Price Skimming (MS 1.8)"
+  },
+  {
+    "id": "mas-429",
+    "category": "problem",
+    "question": "Ilocos Brickworks sells clay bricks at P40 per unit with a variable cost of P28 per unit. Normal monthly fixed operating costs are P480,000. During an anticipated two-month construction slowdown in 2026, management estimates that temporarily shutting down the kiln would still leave P300,000 per month of unavoidable fixed costs (depreciation, security, and property taxes), and shutting down plus restarting the kiln would cost P36,000 for the month. Below what monthly sales volume should the company temporarily shut down?",
+    "options": [
+      "15,000 units",
+      "18,000 units",
+      "12,000 units",
+      "22,000 units"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Compute unit contribution margin = P40 - P28 = P12 per unit.\n\nStep 2: Compute net avoidable fixed costs from shutting down:\n- Avoidable fixed costs = Total fixed costs - Unavoidable fixed costs = P480,000 - P300,000 = P180,000.\n- Less one-time shutdown/restart cost = -P36,000.\n- Net savings from shutting down = P180,000 - P36,000 = P144,000.\n\nStep 3: Shutdown point in units = Net avoidable fixed costs / UCM = P144,000 / P12 = 12,000 units.\n(Check: At 12,000 units, operating loss = 12,000(P12) - P480,000 = -P336,000; shutdown loss = -P300,000 - P36,000 = -P336,000.)\n\n15,000 units omits the P36,000 restart cost. 18,000 units mistakenly adds P36,000 instead of subtracting it. 22,000 units uses unavoidable fixed costs instead of avoidable fixed costs.",
+    "difficulty": "medium",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Relevant Costing: Temporary Plant Shutdown Point (MS 1.8)"
+  },
+  {
+    "id": "mas-430",
+    "category": "problem",
+    "question": "Cagayan Agri-Export must choose between building a Large processing plant or a Small processing plant for 2026. Payoffs (in P thousands) under three demand states are:\n- High demand (30% probability): Large = P900; Small = P500\n- Medium demand (50% probability): Large = P400; Small = P450\n- Low demand (20% probability): Large = -P200; Small = P250\nWhat is the Expected Value of Perfect Information (EVPI) regarding future demand?",
+    "options": [
+      "P430,000",
+      "P545,000",
+      "P120,000",
+      "P115,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Compute Expected Monetary Value (EMV) of each action without perfect information:\n- EMV(Large) = 0.30(P900k) + 0.50(P400k) + 0.20(-P200k) = P270k + P200k - P40k = P430,000.\n- EMV(Small) = 0.30(P500k) + 0.50(P450k) + 0.20(P250k) = P150k + P225k + P50k = P425,000.\nBest action under uncertainty = Large plant with EMV = P430,000.\n\nStep 2: Compute Expected Value with Perfect Information (EVwPI) by picking the highest payoff in EACH state:\n- High: max(900, 500) = P900k\n- Medium: max(400, 450) = P450k\n- Low: max(-200, 250) = P250k\nEVwPI = 0.30(P900k) + 0.50(P450k) + 0.20(P250k) = P270k + P225k + P50k = P545,000.\n\nStep 3: EVPI = EVwPI - Best EMV = P545,000 - P430,000 = P115,000.\n\nP545,000 is EVwPI rather than EVPI. P430,000 is the best EMV without information. P120,000 subtracts the lower EMV(Small) P425,000 instead of the optimal EMV(Large) P430,000.",
+    "difficulty": "hard",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Decision Analysis under Uncertainty: EVPI (MS 1.8)"
+  },
+  {
+    "id": "mas-431",
+    "category": "problem",
+    "question": "In 2026, Cebu Food Innovations is deciding whether to spend P80,000 on a market pilot test before deciding to launch a new snack line or abandon it (abandonment yields P0):\n- Pilot test results will be Favorable (60% probability) or Unfavorable (40% probability).\n- If Favorable and launched: payoff is +P1,400,000 (70% probability) or +P200,000 (30% probability).\n- If Unfavorable and launched: payoff is +P500,000 (20% probability) or -P300,000 (80% probability).\nBy rolling back the decision tree (assuming management makes the optimal launch-or-abandon choice after seeing the test result), what is the NET expected monetary value of conducting the pilot test?",
+    "options": [
+      "P488,000",
+      "P544,000",
+      "P624,000",
+      "P500,000"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Roll back the Favorable-result branch:\n- EV(Launch | Favorable) = 0.70(P1,400,000) + 0.30(P200,000) = P980,000 + P60,000 = P1,040,000.\n- Compare with Abandon (P0) -> Optimal choice is Launch = P1,040,000.\n\nStep 2: Roll back the Unfavorable-result branch:\n- EV(Launch | Unfavorable) = 0.20(P500,000) + 0.80(-P300,000) = P100,000 - P240,000 = -P140,000.\n- Compare with Abandon (P0) -> Optimal choice is Abandon = P0 (avoiding the expected P140,000 loss).\n\nStep 3: Roll back to the pilot test decision node and subtract the P80,000 test cost:\n- Gross EV of pilot test = 0.60(P1,040,000) + 0.40(P0) = P624,000.\n- Net EV of pilot test = P624,000 - P80,000 = P544,000.\n\nP624,000 forgets to subtract the P80,000 test fee. P488,000 assumes management foolishly launches even after an unfavorable test [0.60(1,040,000) + 0.40(-140,000) - 80,000].",
+    "difficulty": "hard",
+    "topic": "Relevant Costing, Pricing & Quantitative Decision Methods",
+    "reference": "Quantitative Decision Methods: Decision Tree Rollback (MS 1.8)"
+  },
+  {
+    "id": "mas-432",
+    "category": "theory",
+    "question": "In the three-component DuPont decomposition of Return on Equity (ROE = Net Profit Margin x Total Asset Turnover x Equity Multiplier), which performance dimension does TOTAL ASSET TURNOVER specifically measure?",
+    "options": [
+      "Operating cost control and profitability per peso of sales",
+      "Degree of financial leverage used to finance company assets",
+      "Asset-use efficiency—how effectively the firm generates sales revenue from its invested assets",
+      "Short-term liquidity and ability to pay maturing current liabilities"
+    ],
+    "answer": 2,
+    "explanation": "The DuPont equation separates ROE into three distinct drivers: (1) Net Profit Margin (NI / Sales) measures operating efficiency and cost control; (2) Total Asset Turnover (Sales / Total Assets) measures asset-use efficiency—how many pesos of sales each peso of assets produces; and (3) Equity Multiplier (Total Assets / Equity) measures financial leverage. Liquidity is evaluated separately via ratios like the current or quick ratio.",
+    "difficulty": "easy",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis: DuPont Identity (MS 2.2)"
+  },
+  {
+    "id": "mas-433",
+    "category": "theory",
+    "question": "A profitable corporation currently has a current ratio of 2.0 and a debt-to-equity ratio of 0.80. On November 15, 2026, its Board of Directors DECLARES a substantial cash dividend payable on December 20, 2026. What is the IMMEDIATE effect of the declaration on the current ratio and the debt-to-equity ratio?",
+    "options": [
+      "Current ratio increases; debt-to-equity ratio decreases",
+      "Current ratio is unchanged; debt-to-equity ratio increases",
+      "Current ratio decreases; debt-to-equity ratio is unchanged",
+      "Current ratio decreases; debt-to-equity ratio increases"
+    ],
+    "answer": 3,
+    "explanation": "Declaring a cash dividend records a Debit to Retained Earnings (reducing shareholders' equity) and a Credit to Dividends Payable (increasing current liabilities and total liabilities), with no immediate change in current assets. Because current liabilities increase while current assets stay the same, the Current Ratio (CA / CL) DECREASES. Because total liabilities increase and shareholders' equity decreases, the Debt-to-Equity ratio (Total Liabilities / Equity) INCREASES.",
+    "difficulty": "medium",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis: Transaction Effects on Ratios (MS 2.2)"
+  },
+  {
+    "id": "mas-434",
+    "category": "problem",
+    "question": "Bataan Agri-Foods reports a 2026 return on assets (ROA) of 12.50% and a dividend payout ratio of 60% (retaining 40% of net income). What is the company's INTERNAL GROWTH RATE—the maximum annual sales growth rate achievable using ONLY internally generated retained earnings with zero external debt or equity financing?",
+    "options": [
+      "5.26%",
+      "5.00%",
+      "8.11%",
+      "7.50%"
+    ],
+    "answer": 0,
+    "explanation": "Formula: Internal Growth Rate (IGR) = (ROA x b) / [1 - (ROA x b)], where b = retention (plowback) ratio.\n\nStep 1: Compute ROA x b = 12.50% x 40% = 0.125 x 0.40 = 0.050 (5.00%).\n\nStep 2: IGR = 0.050 / (1 - 0.050) = 0.050 / 0.950 = 0.05263, or 5.26%.\n\n5.00% omits the (1 - ROA x b) denominator (which is valid only if ROA uses beginning assets rather than ending assets). 8.11% and 7.50% mistakenly use the 60% dividend payout ratio instead of the 40% retention ratio.",
+    "difficulty": "medium",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Planning: Internal Growth Rate (MS 2.3)"
+  },
+  {
+    "id": "mas-435",
+    "category": "problem",
+    "question": "Mandaluyong Trading Corp. reported the following financial metrics for 2026:\n- Net sales: P24,000,000\n- Total asset turnover: 2.0 times\n- Debt-to-assets ratio: 40%\n- Return on equity (ROE): 15%\nWhat were the company's 2026 net income and net profit margin?",
+    "options": [
+      "Net income P1,800,000; net profit margin 7.50%",
+      "Net income P720,000; net profit margin 3.00%",
+      "Net income P1,080,000; net profit margin 9.00%",
+      "Net income P1,080,000; net profit margin 4.50%"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Find Total Assets from Total Asset Turnover:\nTotal Assets = Sales / Total Asset Turnover = P24,000,000 / 2.0 = P12,000,000.\n\nStep 2: Find Shareholders' Equity from the Debt-to-Assets ratio:\nIf debt is 40% of assets, equity is 60% of assets:\nEquity = P12,000,000 x (1 - 0.40) = P7,200,000.\n\nStep 3: Find Net Income from ROE:\nNet Income = ROE x Equity = 15% x P7,200,000 = P1,080,000.\n\nStep 4: Find Net Profit Margin:\nNet Profit Margin = P1,080,000 / P24,000,000 = 4.50%.\n(DuPont check: Equity multiplier = 1 / 0.60 = 1.6667; ROE = 4.50% x 2.0 x 1.6667 = 15.0%.)\n\nP1,800,000 applies the 15% ROE to total assets (P12,000,000) instead of equity. P720,000 mistakenly multiplies 15% by total debt (P4,800,000). 9.00% is ROA (P1,080,000 / P12,000,000), not net profit margin.",
+    "difficulty": "hard",
+    "topic": "Financial Management Fundamentals & Financial Statement Analysis",
+    "reference": "Financial Statement Analysis: Ratio Synthesis & DuPont Links (MS 2.2)"
+  },
+  {
+    "id": "mas-436",
+    "category": "theory",
+    "question": "A regional sales office of a Philippine appliance distributor is evaluated primarily on meeting quarterly peso sales quotas and controlling its own direct selling commissions, but its manager has NO authority over factory production costs or capital asset investments. How is this unit BEST classified?",
+    "options": [
+      "Revenue center",
+      "Investment center",
+      "Standard cost center",
+      "Profit center"
+    ],
+    "answer": 0,
+    "explanation": "A revenue center is a responsibility center whose manager is primarily accountable for generating sales revenue (and sometimes direct marketing/selling expenses), without responsibility for manufacturing costs or invested capital. A cost center controls only costs (no revenue), a profit center controls both revenues and major operating costs (including cost of goods sold), and an investment center controls revenues, costs, and invested operating assets.",
+    "difficulty": "easy",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard",
+    "reference": "Responsibility Accounting: Types of Responsibility Centers (MS 1.7)"
+  },
+  {
+    "id": "mas-437",
+    "category": "problem",
+    "question": "The Luzon Division of Quezon Conglomerate currently has average operating assets of P10,000,000 and earns operating income of P2,000,000 (an ROI of 20.0%). Corporate headquarters sets a minimum required rate of return of 14.0%. In 2026, the division is offered an expansion project requiring P2,500,000 of additional operating assets that will generate P425,000 in annual operating income (17.0% project ROI). If the division accepts the project, what will be its NEW divisional ROI and the CHANGE in its Residual Income (RI)?",
+    "options": [
+      "New ROI 19.40%; Residual Income decreases by P75,000",
+      "New ROI 19.40%; Residual Income increases by P75,000",
+      "New ROI 18.50%; Residual Income increases by P75,000",
+      "New ROI 19.40%; Residual Income increases by P425,000"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Compute new divisional ROI after accepting the project:\n- New operating income = P2,000,000 + P425,000 = P2,425,000\n- New operating assets = P10,000,000 + P2,500,000 = P12,500,000\n- New ROI = P2,425,000 / P12,500,000 = 19.40% (down from 20.00%).\n\nStep 2: Compute the change in Residual Income:\n- Project RI = Project OI - (Hurdle rate x Project assets)\n= P425,000 - (14.0% x P2,500,000) = P425,000 - P350,000 = +P75,000.\n(Check: Old RI = P2,000,000 - P1,400,000 = P600,000; New RI = P2,425,000 - P1,750,000 = P675,000 -> increase of P75,000.)\n\nThis illustrates why RI promotes goal congruence: an ROI-evaluated manager might reject this 17% project because it lowers division ROI from 20% to 19.4%, even though it beats the 14% hurdle rate and adds P75,000 of economic value. 18.50% wrongly takes the unweighted midpoint of 20% and 17%.",
+    "difficulty": "medium",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard",
+    "reference": "Responsibility Accounting: ROI vs. Residual Income Goal Congruence (MS 1.7)"
+  },
+  {
+    "id": "mas-438",
+    "category": "problem",
+    "question": "For 2026, the Davao Division of Mindanao Holdings forecasts sales of P15,000,000 and average operating assets of P10,000,000. Corporate management requires a minimum return of 12% on operating assets. What operating profit margin (operating income / sales) must the Davao Division achieve to earn a target Residual Income of P600,000?",
+    "options": [
+      "18.0%",
+      "8.0%",
+      "12.0%",
+      "15.0%"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Determine required operating income to hit the P600,000 Residual Income target:\nResidual Income = Operating Income - (Minimum required return x Operating assets)\nP600,000 = Operating Income - (12% x P10,000,000)\nP600,000 = Operating Income - P1,200,000\nRequired Operating Income = P1,800,000.\n\nStep 2: Convert required operating income into operating profit margin:\nOperating Profit Margin = P1,800,000 / P15,000,000 = 12.0%.\n\n18.0% is the required ROI (P1,800,000 / P10,000,000), not the operating profit margin. 8.0% covers only the P1,200,000 capital charge (zero RI). 15.0% confuses asset turnover (1.5x) with profit margin.",
+    "difficulty": "medium",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard",
+    "reference": "Responsibility Accounting: Target Residual Income & Profit Margin (MS 1.7)"
+  },
+  {
+    "id": "mas-439",
+    "category": "problem",
+    "question": "Visayas Tech Group owns two operating subsidiaries in 2026:\n- Alpha Components, an export-registered ecozone enterprise taxed at a 5% preferential income tax rate\n- Beta Assembly, a domestic market enterprise taxed at the regular 25% corporate income tax rate under CREATE\nAlpha Components transfers 20,000 circuit boards annually to Beta Assembly. Under arm's-length transfer pricing guidelines, a transfer price anywhere between P180 and P240 per board is permissible. Compared with setting the transfer price at P180, how much TOTAL CONSOLIDATED AFTER-TAX INCOME does Visayas Tech Group gain per year by setting the transfer price at P240?",
+    "options": [
+      "P1,200,000",
+      "P300,000",
+      "P360,000",
+      "P240,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Compute pre-tax profit shifted from high-tax Beta (25%) to low-tax Alpha (5%):\nPrice increase per unit = P240 - P180 = P60.\nTotal pre-tax income shifted = 20,000 units x P60 = P1,200,000.\n(Alpha's pre-tax income rises by P1,200,000; Beta's pre-tax income falls by P1,200,000 due to higher cost of goods sold—zero effect on consolidated pre-tax income.)\n\nStep 2: Compute net corporate income tax savings (gain in consolidated after-tax income):\n- Additional tax paid by Alpha (5%): P1,200,000 x 5% = +P60,000\n- Tax saved by Beta (25%): P1,200,000 x 25% = -P300,000\n- Net consolidated tax savings = P300,000 - P60,000 = P240,000 [directly: P1,200,000 x (25% - 5%) = P240,000].\n\nP1,200,000 is the pre-tax income shift between divisions. P300,000 ignores Alpha's 5% tax. P360,000 wrongly adds the two tax rates (30%) instead of taking their difference (20%).",
+    "difficulty": "hard",
+    "topic": "Responsibility Accounting, Transfer Pricing & Balanced Scorecard",
+    "reference": "Transfer Pricing: Tax-Minimizing Multi-Jurisdiction Transfers (MS 1.7)"
   }
 ]
