@@ -17,6 +17,7 @@ import { TryQuestion } from '../components/landing/TryQuestion';
 import { TopicMarquee } from '../components/landing/TopicMarquee';
 import { RankClimb } from '../components/landing/RankClimb';
 import { PricingSection } from '../components/landing/PricingSection';
+import { CompareSection } from '../components/landing/CompareSection';
 import { PartnerInquirySection } from '../components/plans/PartnerInquirySection';
 import { GreekKey, Laurel, MeanderField } from '../components/common/Greek';
 
@@ -95,6 +96,7 @@ export const Landing: React.FC = () => {
                 ['#try', 'Try it'],
                 ['#subjects', 'Subjects'],
                 ['#games', 'Games'],
+                ['#compare', 'Compare'],
                 ['#pricing', 'Pricing'],
                 ['#partner', 'For schools'],
                 ...(testimonials.length ? [['#feedback', 'Feedback']] : []),
@@ -335,6 +337,12 @@ export const Landing: React.FC = () => {
                 );
               })}
             </div>
+          </section>
+
+          {/* How CEEPA compares with review schools */}
+          <section id="compare" className="scroll-mt-20 max-w-6xl mx-auto px-4 md:px-6 py-12">
+            <SectionHead eyebrow="Compare" title="CEEPA and the review schools" />
+            <CompareSection plans={plans} questions={SITE_STATS.questions} />
           </section>
 
           {/* Pricing & referral strip */}
