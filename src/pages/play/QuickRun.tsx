@@ -116,7 +116,7 @@ export const QuickRun: React.FC = () => {
   };
 
   const currentQ = phase === 'play' ? questions[idx] : undefined;
-  const clue = currentQ ? [currentQ.topic, currentQ.reference].filter(Boolean).join(' · ') : undefined;
+  const clue = currentQ ? (currentQ.reference ? `Reference: ${currentQ.reference}` : undefined) : undefined;
   const hints = useChoiceHints(
     currentQ ? `${idx}:${currentQ.id}` : 'none',
     currentQ?.options.length ?? 0,

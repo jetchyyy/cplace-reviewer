@@ -143,7 +143,7 @@ export const Pet: React.FC = () => {
   };
 
   const turnQ = turn?.question;
-  const clue = turnQ ? [turnQ.topic, turnQ.reference].filter(Boolean).join(' · ') : undefined;
+  const clue = turnQ ? (turnQ.reference ? `Reference: ${turnQ.reference}` : undefined) : undefined;
   const hints = useChoiceHints(
     turn ? `${turn.seq}:${turn.question.id}` : 'none',
     turnQ?.options.length ?? 0,

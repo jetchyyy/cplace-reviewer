@@ -275,7 +275,7 @@ export const BossBattle: React.FC = () => {
   };
 
   const currentQ = phase === 'play' ? deck[idx] : undefined;
-  const clue = currentQ ? [currentQ.topic, currentQ.reference].filter(Boolean).join(' · ') : undefined;
+  const clue = currentQ ? (currentQ.reference ? `Reference: ${currentQ.reference}` : undefined) : undefined;
   const hints = useChoiceHints(
     currentQ ? `${turnKey}:${currentQ.id}` : 'none',
     currentQ?.options.length ?? 0,

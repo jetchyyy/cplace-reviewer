@@ -251,7 +251,7 @@ export const SnakesLadders: React.FC = () => {
   const activePending = state && state.winner === null && !state.players[state.turn]?.isOdy ? state.pending : null;
   const activePendingQuestion = activePending ? questionById.get(activePending.questionId) : undefined;
   const clue = activePendingQuestion
-    ? [activePendingQuestion.topic, activePendingQuestion.reference].filter(Boolean).join(' · ')
+    ? (activePendingQuestion.reference ? `Reference: ${activePendingQuestion.reference}` : undefined)
     : undefined;
   const hints = useChoiceHints(
     state && activePending && activePendingQuestion
