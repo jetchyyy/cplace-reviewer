@@ -5070,5 +5070,1541 @@
     "difficulty": "easy",
     "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)",
     "reference": "Revised SRC Rule 68"
+  },
+  {
+    "id": "far-318",
+    "category": "theory",
+    "question": "Under Republic Act No. 9298 (Philippine Accountancy Act of 2004), a candidate in the CPA Licensure Examination obtains a rating of 75% or higher in four of the six subjects, but gets a general average below 75%. What is the candidate's examination status?",
+    "options": [
+      "Conditional, and the candidate must retake the remaining two subjects within two years from the preceding examination",
+      "Passed, because obtaining at least 75% in a majority of subjects waives the general average requirement",
+      "Failed, because any general average below 75% automatically requires retaking all six subjects",
+      "Conditional, and the candidate must retake the remaining two subjects within one year from the preceding examination"
+    ],
+    "answer": 0,
+    "explanation": "Under Section 16 of RA 9298, a candidate who obtains a rating of 75% and above in at least a majority of the subjects (four out of six) receives conditional credit for the subjects passed and must take an examination in the remaining subjects within two (2) years from the preceding examination. Obtaining at least 75% in a majority of subjects does not waive the overall passing requirement (general average of 75% with no grade below 65%), so the candidate has not passed. The removal period is two years, not one year.",
+    "difficulty": "easy",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation",
+    "reference": "RA 9298, Sec. 16"
+  },
+  {
+    "id": "far-319",
+    "category": "theory",
+    "question": "Under Republic Act No. 9298, what is required of a candidate who fails in two (2) complete CPA Licensure Examinations before being allowed to take another examination?",
+    "options": [
+      "Complete at least 12 units of continuing professional development (CPD) accredited by PICPA",
+      "Wait for a mandatory cooling-off period of three years without enrolling in any course",
+      "Submit a certificate of completion of a refresher course of at least 24 units of subjects given in the licensure examination",
+      "Retake only the subjects in which the candidate scored below 65% after completing 12 academic units"
+    ],
+    "answer": 2,
+    "explanation": "Section 18 of RA 9298 provides that any candidate who fails in two (2) complete Certified Public Accountant Board Examinations shall be disqualified from taking another set of examinations unless the candidate submits evidence to the satisfaction of the Board that they enrolled in and completed at least twenty-four (24) units of subjects given in the licensure examination (the CPA refresher course). CPD units under RA 10912 apply to licensed professionals renewing their PIC, not to examinees. There is no three-year cooling-off alternative, and failing a complete examination requires retaking all subjects, not only those below 65%.",
+    "difficulty": "medium",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation",
+    "reference": "RA 9298, Sec. 18"
+  },
+  {
+    "id": "far-320",
+    "category": "theory",
+    "question": "Under Republic Act No. 9298, what is the term of office and reappointment limit of the Chairman and members of the Professional Regulatory Board of Accountancy (BOA)?",
+    "options": [
+      "A term of five years, with no eligibility for reappointment",
+      "A term of three years, and no person who has served two successive complete terms is eligible for reappointment until the lapse of one year",
+      "A term of three years, with unlimited consecutive reappointments at the discretion of the President of the Philippines",
+      "A term of four years, renewable once for a maximum cumulative service of eight years"
+    ],
+    "answer": 1,
+    "explanation": "Section 7 of RA 9298 states that the Chairman and members of the Board of Accountancy hold office for a term of three (3) years. Any vacancy occurring within the term of a member is filled for the unexpired portion only. No person who has served two (2) successive complete terms shall be eligible for reappointment until the lapse of one (1) year, and appointment to fill an unexpired term is not considered a complete term. Terms of four or five years and unlimited consecutive reappointments are contrary to the statute.",
+    "difficulty": "medium",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation",
+    "reference": "RA 9298, Sec. 7"
+  },
+  {
+    "id": "far-321",
+    "category": "theory",
+    "question": "Under Republic Act No. 9298, before a CPA (whether as a single practitioner or a partner in a firm) can be accredited by the PRC/BOA to practice public accountancy in the Philippines, how much meaningful experience in public practice is required?",
+    "options": [
+      "At least one year of experience in any sector of accountancy",
+      "At least two years of experience exclusively in external audit",
+      "At least five years of experience in commerce and industry or public practice",
+      "At least three years of meaningful experience in any of the areas of public practice, including taxation"
+    ],
+    "answer": 3,
+    "explanation": "Section 28 of RA 9298 requires that single practitioners and partners of partnerships organized for the practice of public accountancy must be registered CPAs who have acquired a minimum of three (3) years of meaningful experience in any of the areas of public practice, including taxation. Experience solely in commerce and industry or a shorter period of one or two years does not satisfy the statutory accreditation requirement for public practice.",
+    "difficulty": "easy",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation",
+    "reference": "RA 9298, Sec. 28"
+  },
+  {
+    "id": "far-322",
+    "category": "theory",
+    "question": "Under Section 28 of Republic Act No. 9298, which form of business organization is PROHIBITED from engaging in the practice of public accountancy in the Philippines?",
+    "options": [
+      "A corporation registered with the Securities and Exchange Commission",
+      "A single practitioner registered with the PRC and BOA",
+      "A general professional partnership of registered CPAs",
+      "A sole proprietorship owned by an accredited CPA"
+    ],
+    "answer": 0,
+    "explanation": "Section 28 of RA 9298 explicitly limits the practice of public accountancy to single practitioners (sole proprietors) and partnerships of CPAs registered with the SEC, and prohibits the SEC from registering any corporation organized for the practice of public accountancy. The prohibition preserves unlimited personal professional accountability of public practitioners, which the corporate veil would otherwise shield.",
+    "difficulty": "easy",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation",
+    "reference": "RA 9298, Sec. 28"
+  },
+  {
+    "id": "far-323",
+    "category": "theory",
+    "question": "Under the IFRS Foundation Due Process Handbook, which of the following steps is OPTIONAL (not mandatory) when the International Accounting Standards Board (IASB) develops a new IFRS Accounting Standard?",
+    "options": [
+      "Debating technical proposals in meetings open to the public",
+      "Publishing a Discussion Paper before issuing an Exposure Draft",
+      "Publishing an Exposure Draft for public comment",
+      "Considering comment letters received within the comment period on a timely basis"
+    ],
+    "answer": 1,
+    "explanation": "Under the IFRS Foundation Due Process Handbook, mandatory steps for developing a new IFRS Accounting Standard include debating proposals in public meetings, publishing an Exposure Draft for public comment, and considering all comment letters received on a timely basis (as well as consulting the IFRS Advisory Council). Publishing a Discussion Paper (like holding public hearings or conducting field tests) is an optional step—often used for major projects, but not strictly required before issuing an Exposure Draft.",
+    "difficulty": "hard",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation",
+    "reference": "IFRS Foundation Due Process Handbook, Sec. 3 & 4"
+  },
+  {
+    "id": "far-324",
+    "category": "theory",
+    "question": "How do PFRS S1 and PFRS S2 (adopted by the FSRSC from the ISSB's IFRS Sustainability Disclosure Standards) relate to each other, and what four core content areas structure their disclosures?",
+    "options": [
+      "PFRS S1 covers environmental disclosures only, while PFRS S2 covers social and governance disclosures; structured around Inputs, Outputs, Outcomes, and Impacts",
+      "PFRS S1 sets general requirements for sustainability-related financial disclosures, while PFRS S2 sets climate-specific requirements; both are structured around Governance, Strategy, Risk Management, and Metrics and Targets",
+      "PFRS S1 replaces PAS 1 for financial statements, while PFRS S2 replaces PAS 7 for cash flows; both follow Operating, Investing, Financing, and Tax categories",
+      "PFRS S1 applies only to listed entities, while PFRS S2 applies to SMEs; both are structured around Assets, Liabilities, Equity, and Income"
+    ],
+    "answer": 1,
+    "explanation": "PFRS S1 (General Requirements for Disclosure of Sustainability-related Financial Information) establishes the overarching framework for disclosing material sustainability-related risks and opportunities useful to primary users of general purpose financial reports. PFRS S2 (Climate-related Disclosures) sets out specific disclosure requirements for climate-related risks and opportunities and is applied together with PFRS S1. Both standards organize disclosures around four core pillars derived from the TCFD framework: Governance, Strategy, Risk Management, and Metrics and Targets. PFRS 18—not PFRS S1—replaces PAS 1.",
+    "difficulty": "medium",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation",
+    "reference": "PFRS S1 par. 25; PFRS S2 par. 1–2"
+  },
+  {
+    "id": "far-325",
+    "category": "theory",
+    "question": "Under Republic Act No. 9298, how does a CPA's Certificate of Registration differ from the Professional Identification Card (PIC) issued by the Professional Regulation Commission?",
+    "options": [
+      "The Certificate of Registration must be renewed every three years, whereas the PIC is permanent and valid for life",
+      "Both the Certificate of Registration and the PIC expire every three years unless renewed with CPD units",
+      "The Certificate of Registration remains in full force and effect until withdrawn, suspended, or revoked, whereas the PIC is renewable every three years",
+      "The PIC is issued only to CPAs in public practice, whereas the Certificate of Registration is issued to all CPAs"
+    ],
+    "answer": 2,
+    "explanation": "Under Section 20 of RA 9298, a Certificate of Registration is issued to examinees who pass the licensure examination and remains in full force and effect until withdrawn, suspended, or revoked in accordance with the Act. By contrast, a Professional Identification Card (PIC) bearing the registration number, date of issuance, and expiry date is renewable every three (3) years upon payment of prescribed fees and compliance with applicable CPD requirements. All registered CPAs—across all four sectors—receive both documents.",
+    "difficulty": "easy",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation",
+    "reference": "RA 9298, Sec. 20"
+  },
+  {
+    "id": "far-326",
+    "category": "theory",
+    "question": "Under Section 35 of Republic Act No. 9298, a foreign CPA whose home country does NOT grant reciprocity to Filipino CPAs may STILL be issued a special/temporary permit by the BOA (subject to PRC approval) in which situation?",
+    "options": [
+      "When the foreign CPA has resided in the Philippines for at least two years and passes an oral interview by PICPA",
+      "When the foreign CPA is a partner in a Philippine general professional partnership regardless of specialization",
+      "When the foreign CPA holds an MBA degree from a recognized university and is employed as a bank controller",
+      "When the foreign CPA is internationally known to be a specialist or outstanding expert in any branch of accountancy whose services are essential to the advancement of accountancy in the Philippines, or is engaged as a professor/consultant where no Filipino CPA is available"
+    ],
+    "answer": 3,
+    "explanation": "While Section 34 of RA 9298 establishes the general rule of foreign reciprocity, Section 35 allows the BOA, subject to PRC approval, to issue special/temporary permits to foreign CPAs in specific cases: (a) a foreign CPA called for consultation or for a specific purpose deemed essential for the development of the country where there are no Filipino CPAs qualified for such consultation or specific purposes; (b) a foreign CPA engaged as professor, lecturer, or critic in fields essential to accountancy education in the Philippines (confined to teaching only); and (c) a foreign CPA who is an internationally recognized expert or specialist in any branch of accountancy whose services are essential for the advancement of accountancy in the Philippines. Residency, PICPA interviews, or an MBA do not confer special permit eligibility.",
+    "difficulty": "hard",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation",
+    "reference": "RA 9298, Sec. 34–35"
+  },
+  {
+    "id": "far-327",
+    "category": "theory",
+    "question": "Under Section 29 of Republic Act No. 9298, who owns the working papers, schedules, and memoranda prepared by a CPA in the course of an audit or professional engagement for a client?",
+    "options": [
+      "The client, because the client paid the professional fees for the engagement",
+      "The CPA, who owns them as confidential property and generally cannot disclose them without the client's consent unless required by subpoena or applicable law",
+      "The Securities and Exchange Commission, which holds legal title over all statutory audit documentation",
+      "Jointly the CPA and the client, requiring mutual written consent before either party may retain copies"
+    ],
+    "answer": 1,
+    "explanation": "Section 29 of RA 9298 explicitly declares that all working papers, schedules, and memoranda made by a CPA and their staff in the course of an examination (including those prepared and submitted by the client, except reports submitted by the CPA to the client) are and remain the property of such CPA in the absence of a written agreement to the contrary. However, they are treated as confidential and privileged and cannot be shown or transferred without the client's consent, except when required by subpoena issued by a court, tribunal, or government regulatory or administrative body. Paying audit fees buys the auditor's report, not title to the working papers.",
+    "difficulty": "medium",
+    "topic": "Standard-Setting Bodies & Accountancy Regulation",
+    "reference": "RA 9298, Sec. 29"
+  },
+  {
+    "id": "far-328",
+    "category": "problem",
+    "question": "On April 1, 2026, Masbate Shipping Corp. issued P4,000,000 face amount of 9% bonds dated January 1, 2026 at 103 plus accrued interest. Interest is payable semiannually on January 1 and July 1. No bond issue costs were incurred. What are (1) the total cash received by Masbate on April 1, 2026, and (2) the initial carrying amount of the bonds payable?",
+    "options": [
+      "(1) P4,210,000; (2) P4,120,000",
+      "(1) P4,210,000; (2) P4,210,000",
+      "(1) P4,120,000; (2) P4,120,000",
+      "(1) P4,300,000; (2) P4,120,000"
+    ],
+    "answer": 0,
+    "explanation": "When bonds are issued between interest payment dates, buyers pay the quoted issue price PLUS accrued interest from the last interest date (or bond date) to the issue date:\n- Issue price (excluding accrued interest): P4,000,000 x 103% = P4,120,000\n- Accrued interest (Jan 1 to Apr 1, 2026 = 3 months): P4,000,000 x 9% x 3/12 = P90,000\n- Total cash received: P4,120,000 + P90,000 = P4,210,000\n\nThe P90,000 accrued interest collected is credited to Interest Payable (or Interest Expense) and is NOT part of the carrying amount of the bonds payable. Thus, the initial carrying amount of Bonds Payable (net of premium of P120,000) is P4,120,000.\n\nP4,210,000 for carrying amount wrongly capitalizes accrued interest into the bond premium. P4,120,000 for cash ignores the accrued interest collected. P4,300,000 wrongly computes 6 months of accrued interest (P180,000) instead of 3 months.",
+    "difficulty": "easy",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)",
+    "reference": "PFRS 9 par. 5.1.1"
+  },
+  {
+    "id": "far-329",
+    "category": "problem",
+    "question": "On January 1, 2026, Bataan Power Corp. issued P6,000,000 of 8% serial bonds maturing in three equal annual principal installments of P2,000,000 on December 31, 2026, December 31, 2027, and December 31, 2028. Interest is payable annually every December 31 on the unpaid principal balance. The effective interest rate on the issue date is 10%. Present value factors of 1 at 10% are: 1 period = 0.9091; 2 periods = 0.8264; 3 periods = 0.7513. Using the given factors, what is the issue price of the serial bonds?",
+    "options": [
+      "P5,620,840",
+      "P5,794,624",
+      "P5,840,000",
+      "P5,912,480"
+    ],
+    "answer": 1,
+    "explanation": "For serial bonds, each year's total cash outflow (principal installment + interest on the declining unpaid balance) is discounted at the effective interest rate (10%):\n- Dec 31, 2026: Principal P2,000,000 + Interest (P6,000,000 x 8% = P480,000) = P2,480,000\n PV = P2,480,000 x 0.9091 = P2,254,568\n- Dec 31, 2027: Principal P2,000,000 + Interest (P4,000,000 x 8% = P320,000) = P2,320,000\n PV = P2,320,000 x 0.8264 = P1,917,248\n- Dec 31, 2028: Principal P2,000,000 + Interest (P2,000,000 x 8% = P160,000) = P2,160,000\n PV = P2,160,000 x 0.7513 = P1,622,808\nTotal issue price = P2,254,568 + P1,917,248 + P1,622,808 = P5,794,624.\n\nP5,620,840 treats the bonds as a term bond maturing in Year 3 instead of serial installments. P5,840,000 and P5,912,480 miscompute the declining interest or omit discounting properly.",
+    "difficulty": "medium",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)",
+    "reference": "PFRS 9 par. 5.1.1 & B5.1.1"
+  },
+  {
+    "id": "far-330",
+    "category": "problem",
+    "question": "On January 1, 2026, Zamboanga Steel Corp. issued P5,000,000 face amount of 10%, 5-year bonds for P5,405,545, a price that yields an effective annual interest rate of 8%. Interest is payable semiannually on June 30 and December 31. Using the effective interest method (rounded to the nearest peso each period), what is the carrying amount of the bonds payable on December 31, 2026?",
+    "options": [
+      "P5,324,436",
+      "P5,371,767",
+      "P5,337,989",
+      "P5,336,638"
+    ],
+    "answer": 3,
+    "explanation": "Because interest is paid semiannually, both the nominal rate (10% / 2 = 5%) and the effective rate (8% / 2 = 4%) must be applied per 6-month period:\nSemiannual cash interest = P5,000,000 x 5% = P250,000.\n\nPeriod 1 (Jan 1 – Jun 30, 2026):\n- Effective interest expense: P5,405,545 x 4% = P216,222\n- Premium amortization: P250,000 - P216,222 = P33,778\n- Carrying amount, Jun 30, 2026: P5,405,545 - P33,778 = P5,371,767\n\nPeriod 2 (Jul 1 – Dec 31, 2026):\n- Effective interest expense: P5,371,767 x 4% = P214,871\n- Premium amortization: P250,000 - P214,871 = P35,129\n- Carrying amount, Dec 31, 2026: P5,371,767 - P35,129 = P5,336,638.\n\nP5,371,767 is the June 30 carrying amount (only one period amortized). P5,337,989 wrongly computes interest annually at 8% once instead of semiannually at 4% twice. P5,324,436 uses straight-line amortization (P405,545 / 5 = P81,109).",
+    "difficulty": "medium",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)",
+    "reference": "PFRS 9 par. 5.3.1 & B5.4.4"
+  },
+  {
+    "id": "far-331",
+    "category": "problem",
+    "question": "On January 1, 2026, Cagayan Energy Corp. issued 5,000 bonds (P1,000 face amount each) at 106, receiving P5,300,000 cash. Each P1,000 bond carried 10 detachable share warrants, and each warrant entitled the holder to buy one P50 par ordinary share at P70. Without the warrants, the bonds would have sold at 98. On July 1, 2026, holders exercised 30,000 warrants. What amount should Cagayan credit to Share Premium – Ordinary upon the exercise of the 30,000 warrants?",
+    "options": [
+      "P600,000",
+      "P840,000",
+      "P1,000,000",
+      "P780,000"
+    ],
+    "answer": 1,
+    "explanation": "Under PAS 32, bonds with detachable share warrants are compound financial instruments. Proceeds are allocated using the residual approach (liability measured first at fair value ex-warrants; remainder to equity):\n- Total issue proceeds: P5,300,000\n- Liability component (fair value of bonds ex-warrants): P5,000,000 x 98% = P4,900,000\n- Equity component (Share Warrants Outstanding for 50,000 warrants): P5,300,000 - P4,900,000 = P400,000 (or P8 per warrant)\n\nExercise of 30,000 warrants (60% of 50,000 warrants) on July 1, 2026:\n- Cash received: 30,000 x P70 = P2,100,000\n- Share Warrants Outstanding derecognized: 60% x P400,000 = P240,000\n- Total credit to share capital & share premium: P2,100,000 + P240,000 = P2,340,000\n- Ordinary Share Capital (par): 30,000 x P50 = P1,500,000\n- Share Premium – Ordinary: P2,340,000 - P1,500,000 = P840,000.\n\nP600,000 omits transferring the P240,000 Share Warrants Outstanding balance. P1,000,000 transfers all P400,000 of warrants instead of only the 60% exercised. P780,000 uses the bond premium (P300,000 x 60% = P180,000) instead of the residual equity component (P400,000 x 60%).",
+    "difficulty": "hard",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)",
+    "reference": "PAS 32 par. 28–32"
+  },
+  {
+    "id": "far-332",
+    "category": "problem",
+    "question": "On December 31, 2026, Oriental Mindoro Logistics had a P10,000,000 bank loan (carrying amount P10,000,000, original effective interest rate 10%, no accrued interest). To assist the company, the bank modified the loan: principal remained P10,000,000, the annual stated interest rate was reduced to 8% payable every December 31, and maturity was extended by 3 years to December 31, 2029, with no fees paid. The market interest rate on December 31, 2026 for similar loans was 12%. Present value factors for 3 periods:\n- At 10%: PV of 1 = 0.7513; PV of ordinary annuity of 1 = 2.4869\n- At 12%: PV of 1 = 0.7118; PV of ordinary annuity of 1 = 2.4018\nUnder PFRS 9, what gain on modification of debt should Oriental Mindoro recognize in 2026 profit or loss?",
+    "options": [
+      "P0, because the modification is not substantial",
+      "P960,560",
+      "P497,480",
+      "P600,000"
+    ],
+    "answer": 2,
+    "explanation": "Step 1 — Perform the 10% quantitative test using the ORIGINAL effective interest rate (10%):\n- Modified cash flows: P10,000,000 principal at Year 3 and P800,000 annual interest (P10,000,000 x 8%) for 3 years.\n- PV at 10%: (P10,000,000 x 0.7513) + (P800,000 x 2.4869) = P7,513,000 + P1,989,520 = P9,502,520.\n- Difference from carrying amount: P10,000,000 - P9,502,520 = P497,480, which is 4.97% (< 10%).\n\nStep 2 — Non-substantial modification accounting under PFRS 9 par. B5.4.6:\nBecause the difference is less than 10% (and there are no qualitative factors indicating extinguishment), the old liability is NOT derecognized. Instead, its gross carrying amount is recalculated as the present value of the modified contractual cash flows discounted at the ORIGINAL effective interest rate (P9,502,520), and the adjustment of P497,480 is recognized immediately as a modification gain in profit or loss.\n\nP0 reflects an outdated PAS 39 misconception (under PFRS 9, non-substantial modifications still produce an immediate P&L gain or loss). P960,560 wrongly discounts at the new 12% market rate (P9,039,440), which applies only when a modification is substantial (>=10%) and causes derecognition. P600,000 is the undiscounted 3-year interest reduction (P200,000 x 3).",
+    "difficulty": "hard",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)",
+    "reference": "PFRS 9 par. 3.3.2, B3.3.6 & B5.4.6"
+  },
+  {
+    "id": "far-333",
+    "category": "problem",
+    "question": "On December 31, 2026, Bohol Agri-Ventures owed a creditor a P8,000,000 note payable plus P640,000 of accrued interest. In full settlement of the debt (dacion en pago), Bohol transferred a parcel of land with a carrying amount of P6,200,000 and a fair value of P7,500,000. Under PFRS 9, what total net gain should Bohol recognize in 2026 profit or loss from this settlement?",
+    "options": [
+      "P1,140,000",
+      "P1,800,000",
+      "P1,300,000",
+      "P2,440,000"
+    ],
+    "answer": 3,
+    "explanation": "Under PFRS 9 par. 3.3.3, the difference between the carrying amount of a financial liability extinguished and the consideration paid, including any non-cash assets transferred, is recognized in profit or loss:\n- Carrying amount of liability extinguished: P8,000,000 principal + P640,000 accrued interest = P8,640,000\n- Less carrying amount of land transferred: (P6,200,000)\n- Total net gain recognized in profit or loss = P2,440,000.\n\nNote that even if one views the transfer in two conceptual parts—a gain on disposal of land (P7,500,000 - P6,200,000 = P1,300,000) plus a gain on extinguishment of debt (P8,640,000 - P7,500,000 = P1,140,000)—the total net effect in profit or loss is still P2,440,000. P1,140,000 omits the gain on the land; P1,300,000 omits the debt extinguishment gain; P1,800,000 omits the P640,000 accrued interest.",
+    "difficulty": "medium",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)",
+    "reference": "PFRS 9 par. 3.3.3"
+  },
+  {
+    "id": "far-334",
+    "category": "problem",
+    "question": "On December 31, 2026, Palawan Resorts retired all of its convertible bonds (face amount P5,000,000) prior to maturity by paying P5,400,000 cash (accrued interest was settled separately). On that date, the carrying amount of the liability component was P4,820,000, and the equity component (Share Premium – Conversion Privilege) had a balance of P520,000. The fair value of similar non-convertible bonds on December 31, 2026 was P4,950,000. Under PAS 32, what gain or loss should Palawan recognize in 2026 PROFIT OR LOSS on the retirement?",
+    "options": [
+      "Loss of P130,000",
+      "Loss of P580,000",
+      "Loss of P60,000",
+      "Gain of P70,000"
+    ],
+    "answer": 0,
+    "explanation": "Under PAS 32 par. AG33, when a convertible bond is repurchased or extinguished before maturity, the entity allocates the consideration paid between the liability and equity components using the same method applied at issuance (fair value of similar non-convertible debt at retirement date first; residual to equity):\n- Total cash paid: P5,400,000\n- Allocated to liability component (FV of non-convertible debt): P4,950,000\n- Allocated to equity component (residual): P5,400,000 - P4,950,000 = P450,000\n\nEffect on Profit or Loss (liability component only):\n- Carrying amount of liability extinguished: P4,820,000\n- Less consideration allocated to liability: (P4,950,000)\n- Loss on extinguishment recognized in profit or loss = P130,000.\n\nEffect on Equity (no P&L impact): Carrying amount of equity component (P520,000) minus consideration allocated to equity (P450,000) leaves a P70,000 credit within equity.\n\nLoss of P580,000 wrongly compares total cash (P5,400,000) to the liability carrying amount (P4,820,000). Loss of P60,000 wrongly nets the P70,000 equity difference into profit or loss. Gain of P70,000 confuses the equity adjustment with a P&L gain.",
+    "difficulty": "hard",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)",
+    "reference": "PAS 32 par. AG33"
+  },
+  {
+    "id": "far-335",
+    "category": "problem",
+    "question": "On January 1, 2026, Negros Food Corp. acquired processing equipment by issuing a 3-year, P4,000,000 promissory note with a stated annual interest rate of 4%, payable every December 31. The equipment has no readily determinable cash price, and the prevailing market rate for similar notes is 10%. Present value factors at 10% for 3 periods are: PV of 1 = 0.7513; PV of an ordinary annuity of 1 = 2.4869. Using the given factors, at what amount should Negros initially recognize the note payable on January 1, 2026?",
+    "options": [
+      "P4,000,000",
+      "P3,005,200",
+      "P3,403,104",
+      "P3,520,000"
+    ],
+    "answer": 2,
+    "explanation": "When an interest-bearing note has an unrealistic (below-market) stated interest rate and the acquired asset's cash price is unknown, the note is initially measured at the present value of all future contractual cash flows (both principal and stated interest) discounted at the prevailing market interest rate (10%):\n- Annual stated interest: P4,000,000 x 4% = P160,000\n- PV of principal: P4,000,000 x 0.7513 = P3,005,200\n- PV of stated interest: P160,000 x 2.4869 = P397,904\n- Initial carrying amount of note payable: P3,005,200 + P397,904 = P3,403,104.\n\nP4,000,000 ignores discounting for the below-market stated rate. P3,005,200 discounts only the principal and forgets the 4% stated interest payments. P3,520,000 merely subtracts three years of undiscounted stated interest (P480,000) from the face amount.",
+    "difficulty": "easy",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)",
+    "reference": "PFRS 9 par. 5.1.1 & B5.1.1"
+  },
+  {
+    "id": "far-336",
+    "category": "theory",
+    "question": "Under PAS 32, a written call option (share warrant) issued by an entity that will be settled by delivering its own ordinary shares is classified as an EQUITY instrument only if it satisfies the 'fixed-for-fixed' criterion. What does this criterion require?",
+    "options": [
+      "The contract must be settled by exchanging a fixed amount of cash or another financial asset for a fixed number of the entity's own equity instruments",
+      "The contract must be exercisable only at a fixed maturity date and must prohibit net-share settlement even if the share price exceeds par",
+      "The contract must be denominated in Philippine pesos and guarantee a fixed dividend rate after exercise",
+      "The contract must require the holder to pay a variable amount of cash tied to market price for a fixed number of shares"
+    ],
+    "answer": 0,
+    "explanation": "Under PAS 32 par. 16(b)(ii), a derivative contract on an entity's own equity instruments is classified as equity ONLY if it will be settled by the issuer exchanging a fixed amount of cash or another financial asset for a fixed number of its own equity instruments ('fixed-for-fixed'). If either the cash amount is variable (for example, denominated in a foreign currency or indexed to a market price) or the number of shares to be delivered is variable, the contract fails the fixed-for-fixed test and is classified as a financial liability (or financial asset). Options with an exercise window rather than a single exercise date can still meet fixed-for-fixed.",
+    "difficulty": "easy",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)",
+    "reference": "PAS 32 par. 16(b)(ii) & 22"
+  },
+  {
+    "id": "far-337",
+    "category": "theory",
+    "question": "Under PAS 32, a financial asset and a financial liability shall be OFFSET and the net amount presented in the statement of financial position ONLY when the entity:",
+    "options": [
+      "Has a master netting agreement that becomes enforceable upon the counterparty's bankruptcy, even if it settles transactions gross in the normal course of business",
+      "Has a legally enforceable right to set off the recognized amounts, regardless of whether it intends to settle net",
+      "Currently has a legally enforceable right to set off the recognized amounts AND intends either to settle on a net basis or to realize the asset and settle the liability simultaneously",
+      "Owes and is owed amounts by the same counterparty in the same currency with matching maturity dates"
+    ],
+    "answer": 2,
+    "explanation": "PAS 32 par. 42 establishes two cumulative conditions for offsetting a financial asset and a financial liability: (a) the entity CURRENTLY has a legally enforceable right to set off the recognized amounts (meaning the right is not contingent on a future event such as default or bankruptcy, and is enforceable in the normal course of business as well as in insolvency); AND (b) the entity intends either to settle on a net basis, or to realize the asset and settle the liability simultaneously. A master netting agreement enforceable only upon default fails condition (a), and having a legal right without intent to settle net or simultaneously fails condition (b).",
+    "difficulty": "medium",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)",
+    "reference": "PAS 32 par. 42 & AG38A–AG38F"
+  },
+  {
+    "id": "far-338",
+    "category": "theory",
+    "question": "In 2026, Camarines Corp. changes its treasury risk-management strategy and wishes to reclassify its bonds payable from amortized cost to fair value through profit or loss. Under PFRS 9, how should Camarines account for this proposed reclassification?",
+    "options": [
+      "Reclassify the bonds prospectively at the first day of the next reporting period and recognize any fair value difference in profit or loss",
+      "Do not reclassify the bonds, because PFRS 9 prohibits the reclassification of any financial liability after initial recognition",
+      "Reclassify the bonds retrospectively as a change in accounting policy under PAS 8",
+      "Reclassify the bonds only if the entity can demonstrate that doing so eliminates an accounting mismatch"
+    ],
+    "answer": 1,
+    "explanation": "Under PFRS 9 par. 4.4.2, an entity SHALL NOT reclassify any financial liability. While PFRS 9 par. 4.4.1 requires prospective reclassification of financial assets when (and only when) an entity changes its business model for managing financial assets, no such reclassification is permitted for financial liabilities under any circumstances—not even to eliminate an accounting mismatch (the fair value option must be elected irrevocably at initial recognition).",
+    "difficulty": "medium",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)",
+    "reference": "PFRS 9 par. 4.4.2"
+  },
+  {
+    "id": "far-339",
+    "category": "theory",
+    "question": "Catanduanes Corp. irrevocably designated its bonds payable at fair value through profit or loss at initial recognition. Over the life of the bonds, P400,000 of cumulative gains attributable to changes in Catanduanes's own credit risk were recognized in other comprehensive income (OCI). When the bonds are subsequently derecognized at maturity or early settlement, how are those cumulative own-credit gains in OCI treated under PFRS 9?",
+    "options": [
+      "They are reclassified (recycled) to profit or loss as part of the gain or loss on derecognition",
+      "They are amortized to profit or loss over the remaining original term of the bonds",
+      "They are reversed directly against the carrying amount of the cash paid to settle the bonds",
+      "They are never reclassified to profit or loss, although the entity may transfer the cumulative amount within equity (such as to retained earnings)"
+    ],
+    "answer": 3,
+    "explanation": "Under PFRS 9 par. 5.7.7 and B5.7.9, amounts presented in OCI for changes in the own credit risk of a financial liability designated at FVPL SHALL NOT be subsequently transferred (recycled) to profit or loss, even upon derecognition of the liability. However, the entity may transfer the cumulative gain or loss within equity (for example, directly to retained earnings). Recycling to profit or loss would produce the counterintuitive result of recognizing a profit when an entity's own creditworthiness deteriorates.",
+    "difficulty": "hard",
+    "topic": "Financial Liabilities & Compound Instruments (PFRS 9, PAS 32)",
+    "reference": "PFRS 9 par. 5.7.7 & B5.7.9"
+  },
+  {
+    "id": "far-340",
+    "category": "theory",
+    "question": "Which statement about MATERIALITY under the Conceptual Framework for Financial Reporting (2018) is CORRECT?",
+    "options": [
+      "Materiality is an entity-specific aspect of relevance based on the nature or magnitude, or both, of the items to which the information relates in the context of an individual entity's financial report",
+      "Materiality is a separate enhancing qualitative characteristic governed by a uniform 5%-of-profit threshold set by the IASB",
+      "Materiality is a component of faithful representation that permits omitting immaterial items even if intentionally done to achieve a particular presentation",
+      "Materiality applies only to quantitative errors in the statement of profit or loss and does not apply to note disclosures"
+    ],
+    "answer": 0,
+    "explanation": "Under paragraph 2.11 of the 2018 Conceptual Framework, information is material if omitting, misstating, or obscuring it could reasonably be expected to influence decisions that primary users make on the basis of financial statements. Materiality is an entity-specific aspect of RELEVANCE based on nature or magnitude, or both; consequently, the IASB cannot specify a uniform quantitative threshold (such as 5% of profit). Materiality applies to both quantitative figures and qualitative disclosures, and intentional misstatements to achieve a particular presentation are never immaterial.",
+    "difficulty": "easy",
+    "topic": "Conceptual Framework & Accounting Process",
+    "reference": "Conceptual Framework (2018) par. 2.11"
+  },
+  {
+    "id": "far-341",
+    "category": "problem",
+    "question": "During 2026, Samar Hardware paid P3,850,000 cash to trade merchandise suppliers and separately paid P65,000 cash for freight-in. All merchandise purchases were made on credit, and purchase returns and allowances of P75,000 were credited directly against unpaid supplier accounts. Selected balances were:\n- Trade accounts payable: January 1, P420,000; December 31, P510,000\n- Merchandise inventory: January 1, P600,000; December 31, P480,000\nWhat is Samar's accrual-basis cost of goods sold for 2026?",
+    "options": [
+      "P4,050,000",
+      "P4,125,000",
+      "P3,945,000",
+      "P4,200,000"
+    ],
+    "answer": 1,
+    "explanation": "Reconstruct accrual-basis net purchases from the Accounts Payable T-account:\nEnding AP = Beginning AP + Gross Purchases - Purchase Returns (applied to AP) - Cash Paid\nTherefore, Net Purchases (Gross Purchases - Purchase Returns) = Cash Paid + Ending AP - Beginning AP:\n- Net purchases = P3,850,000 + P510,000 - P420,000 = P3,940,000\n(Check: Gross purchases were P4,015,000; deducting P75,000 returns gives net purchases of P3,940,000.)\n- Add freight-in: P3,940,000 + P65,000 = P4,005,000 (cost of goods purchased)\n- Cost of goods sold = Beginning inventory (P600,000) + Cost of goods purchased (P4,005,000) - Ending inventory (P480,000) = P4,125,000.\n\nP4,050,000 double-deducts the P75,000 purchase returns (which were already reflected in the lower ending accounts payable balance). P4,200,000 adds back P75,000 returns to net purchases. P3,945,000 reverses the direction of the accounts payable change.",
+    "difficulty": "medium",
+    "topic": "Conceptual Framework & Accounting Process",
+    "reference": "Conceptual Framework (2018) par. 1.17; PAS 2 par. 10–11"
+  },
+  {
+    "id": "far-342",
+    "category": "theory",
+    "question": "Under PAS 37, what is the primary characteristic that distinguishes a PROVISION from other liabilities such as trade payables and accruals?",
+    "options": [
+      "A provision arises exclusively from constructive obligations, whereas trade payables arise from legal obligations",
+      "A provision is a liability of uncertain timing or amount, whereas trade payables and accruals involve far less uncertainty regarding timing and amount",
+      "A provision is always classified as a non-current liability, whereas accruals are always classified as current liabilities",
+      "A provision is disclosed only in the notes and is never recognized in the statement of financial position"
+    ],
+    "answer": 1,
+    "explanation": "PAS 37 par. 10–11 defines a provision as a liability of uncertain timing or amount. Although accruals (such as accrued utilities or vacation pay) sometimes require estimation, the uncertainty is generally much less than for provisions, so accruals are reported as part of trade and other payables rather than provisions. Provisions can arise from either legal or constructive obligations, can be current or non-current depending on settlement timing, and ARE recognized on the statement of financial position (unlike contingent liabilities, which are only disclosed).",
+    "difficulty": "easy",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)",
+    "reference": "PAS 37 par. 10–11"
+  },
+  {
+    "id": "far-343",
+    "category": "theory",
+    "question": "Mindoro Chemicals is a defendant in a sensitive patent infringement dispute. Management concludes that disclosing the estimated financial effect of the contingent liability in the notes could seriously prejudice the company's legal defense. Under PAS 37, what should Mindoro do?",
+    "options": [
+      "Omit all mention of the dispute from the financial statements until a final court verdict is issued",
+      "Disclose the exact peso estimate anyway, because PAS 37 allows no exceptions to contingent liability disclosures",
+      "Refrain from disclosing the prejudicial details, but disclose the general nature of the dispute together with the fact that, and reason why, the information has not been disclosed",
+      "Recognize a provision at the maximum possible claim so that note disclosure is no longer required"
+    ],
+    "answer": 2,
+    "explanation": "PAS 37 par. 92 provides a narrow exception for 'extremely rare cases' where disclosing some or all of the required information about a provision, contingent liability, or contingent asset can be expected to prejudice seriously the position of the entity in a dispute with other parties. In such cases, the entity need not disclose the prejudicial information, but it MUST disclose the general nature of the dispute, together with the fact that, and reason why, the information has not been disclosed. Complete omission is prohibited, and recognizing an unjustified provision violates recognition criteria.",
+    "difficulty": "medium",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)",
+    "reference": "PAS 37 par. 92"
+  },
+  {
+    "id": "far-344",
+    "category": "theory",
+    "question": "Palawan Offshore Corp. measures its drilling platform under the PAS 16 cost model and has a recognized decommissioning provision. At the end of 2026, a decrease in the market discount rate increases the present value of the decommissioning provision by P1,200,000. Under Philippine Interpretation IFRIC 1, how should Palawan account for this P1,200,000 increase?",
+    "options": [
+      "Recognize the entire P1,200,000 immediately as a finance cost in 2026 profit or loss",
+      "Recognize the P1,200,000 directly in other comprehensive income as a revaluation loss",
+      "Adjust opening retained earnings retrospectively under PAS 8 as a prior period adjustment",
+      "Add the P1,200,000 to the cost of the drilling platform and depreciate the adjusted carrying amount prospectively over the asset's remaining useful life"
+    ],
+    "answer": 3,
+    "explanation": "Under IFRIC 1 par. 5, when the related asset is measured using the PAS 16 cost model, changes in an existing decommissioning, restoration, or similar liability resulting from changes in estimated cash flows or changes in the discount rate are added to (or deducted from) the cost of the related asset in the current period, and the adjusted depreciable amount is depreciated prospectively over its remaining useful life (subject to impairment testing if the revised cost may not be recoverable). Only the periodic unwinding of the discount due to the passage of time—not a change in the discount rate—is recognized as a finance cost in profit or loss. Direct OCI treatment applies under the revaluation model, not the cost model.",
+    "difficulty": "medium",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)",
+    "reference": "IFRIC 1 par. 5 & 8"
+  },
+  {
+    "id": "far-345",
+    "category": "theory",
+    "question": "Under local legislation, commercial banks operating in a municipality on January 1 of each year must pay an annual regulatory levy measured as 0.5% of their prior-year gross receipts. Under Philippine Interpretation IFRIC 21 (Levies), when should a calendar-year bank recognize the liability for the 2027 levy?",
+    "options": [
+      "In full on January 1, 2027, because operating as a bank on January 1, 2027 is the obligating event identified by the legislation",
+      "Progressively throughout 2026 as the 2026 gross receipts are earned",
+      "Progressively over the 12 months of 2027 because the levy grants the right to operate during 2027",
+      "On December 31, 2026, because the bank has an economic compulsion to continue operating on January 1, 2027"
+    ],
+    "answer": 0,
+    "explanation": "Under IFRIC 21 par. 8–12, the obligating event that gives rise to a liability to pay a levy is the activity that triggers the payment of the levy as identified by the legislation. Here, operating as a bank on January 1, 2027 triggers the levy; prior-year gross receipts merely determine the measurement, not the obligating event. IFRIC 21 par. 9–10 specifically clarifies that an entity does NOT have a constructive obligation to pay a levy triggered by operating in a future period even if it is economically compelled to continue operating or prepares financial statements on a going-concern basis. Thus, the liability is recognized in full at a point in time on January 1, 2027.",
+    "difficulty": "hard",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)",
+    "reference": "IFRIC 21 par. 8–12"
+  },
+  {
+    "id": "far-346",
+    "category": "theory",
+    "question": "Aklan Construction and Capiz Builders are jointly and severally liable for a P10,000,000 environmental cleanup obligation. Based on their consortium agreement and Capiz's strong financial position, Aklan expects to pay P4,000,000 and expects Capiz to pay the remaining P6,000,000. Under PAS 37, how should Aklan report this obligation?",
+    "options": [
+      "Recognize a provision of P10,000,000 and disclose no contingent liability",
+      "Recognize a provision of P4,000,000 and treat the P6,000,000 expected to be met by Capiz as a contingent liability",
+      "Recognize no provision and disclose the entire P10,000,000 as a contingent liability",
+      "Recognize a provision of P5,000,000 based on an equal split between the two parties"
+    ],
+    "answer": 1,
+    "explanation": "PAS 37 par. 29 states that where an entity is jointly and severally liable for an obligation, the part of the obligation that is expected to be met by other parties is treated as a CONTINGENT LIABILITY (disclosed unless the possibility of outflow is remote), while the entity recognizes a PROVISION for the part of the obligation for which an outflow of resources embodying economic benefits is probable (except in the extremely rare circumstance where no reliable estimate can be made). Therefore, Aklan recognizes a P4,000,000 provision and discloses the P6,000,000 portion as a contingent liability.",
+    "difficulty": "easy",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)",
+    "reference": "PAS 37 par. 29"
+  },
+  {
+    "id": "far-347",
+    "category": "problem",
+    "question": "Bulacan Motors began operations in 2025 and sells motorcycles with a three-year assurance-type warranty. Management estimates total warranty costs at 6% of sales (2% in the year of sale, 3% in the second year, and 1% in the third year). Sales and actual warranty expenditures were:\n- 2025: Sales P10,000,000; actual warranty repairs paid P180,000\n- 2026: Sales P14,000,000; actual warranty repairs paid P520,000\nAssuming management's 6% estimate remains unchanged, what warranty provision should Bulacan report on December 31, 2026?",
+    "options": [
+      "P320,000",
+      "P840,000",
+      "P740,000",
+      "P920,000"
+    ],
+    "answer": 2,
+    "explanation": "Under PAS 37, the full estimated warranty obligation (6%) is recognized as an expense and a provision in the year the covered units are sold:\n- 2025 warranty expense: P10,000,000 x 6% = P600,000\n- 2026 warranty expense: P14,000,000 x 6% = P840,000\n- Cumulative warranty expense (2025–2026): P600,000 + P840,000 = P1,440,000\n- Less cumulative actual warranty repairs paid: P180,000 + P520,000 = P700,000\n- Warranty provision at December 31, 2026: P1,440,000 - P700,000 = P740,000.\n(Because the warranty period is three years, warranties on 2025 sales remain unexpired through 2027, so no expired balance is reversed yet.)\n\nP320,000 considers only 2026 sales and repairs (P840,000 - P520,000) and ignores the carryover provision from 2025. P840,000 is the 2026 warranty expense alone. P920,000 omits subtracting the P180,000 paid in 2025.",
+    "difficulty": "easy",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)",
+    "reference": "PAS 37 par. 14 & 36"
+  },
+  {
+    "id": "far-348",
+    "category": "problem",
+    "question": "On December 10, 2026, Negros Textiles' board approved and publicly announced to affected employees and unions a detailed formal plan to permanently close its Bacolod weaving division in early 2027. Estimated costs associated with the plan are:\n- Severance and termination benefits for affected division employees: P1,800,000\n- Penalty to cancel the division's non-cancellable factory lease: P450,000\n- Retraining and relocating continuing staff to the Iloilo plant: P320,000\n- Marketing campaign to rebrand the remaining business: P250,000\n- Expected operating losses of the Bacolod division until final closure in 2027: P600,000\n- External legal and advisory fees directly required to execute the shutdown: P150,000\nUnder PAS 37, what restructuring provision should Negros recognize at December 31, 2026?",
+    "options": [
+      "P2,250,000",
+      "P2,720,000",
+      "P3,000,000",
+      "P2,400,000"
+    ],
+    "answer": 3,
+    "explanation": "Under PAS 37 par. 80–81, a restructuring provision includes ONLY direct expenditures necessarily entailed by the restructuring and NOT associated with the ongoing activities of the entity:\n- Employee severance and termination benefits: P1,800,000 (include)\n- Penalty to cancel non-cancellable lease: P450,000 (include)\n- Direct shutdown legal and advisory fees: P150,000 (include)\nTotal restructuring provision = P1,800,000 + P450,000 + P150,000 = P2,400,000.\n\nPAS 37 par. 81 explicitly EXCLUDES retraining or relocating continuing staff (P320,000) and marketing (P250,000), and PAS 37 par. 63 & 82 exclude future operating losses (P600,000).\n\nP2,250,000 omits the direct shutdown legal fees. P2,720,000 wrongly includes retraining/relocation costs. P3,000,000 wrongly includes the P600,000 future operating losses.",
+    "difficulty": "medium",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)",
+    "reference": "PAS 37 par. 72 & 80–82"
+  },
+  {
+    "id": "far-349",
+    "category": "problem",
+    "question": "Laguna Beverages delivers soft drinks in returnable plastic crates and charges customers a refundable deposit per crate. At January 1, 2026, the Liability for Returnable Deposits had a balance of P240,000. During 2026:\n- Deposits collected from customers on crates delivered: P600,000\n- Deposits refunded to customers upon return of crates: P480,000\n- Deposits forfeited because customers failed to return crates within the return window: P70,000 (the forfeited crates had a carrying amount of P50,000)\nWhat are (1) the Liability for Returnable Deposits at December 31, 2026, and (2) the net gain on forfeited deposits recognized in 2026?",
+    "options": [
+      "(1) P290,000; (2) P20,000",
+      "(1) P360,000; (2) P20,000",
+      "(1) P290,000; (2) P70,000",
+      "(1) P310,000; (2) P50,000"
+    ],
+    "answer": 0,
+    "explanation": "Liability for Returnable Deposits roll-forward:\n- Beginning balance, January 1, 2026: P240,000\n- Add deposits collected in 2026: P600,000\n- Less deposits refunded on returned crates: (P480,000)\n- Less deposits forfeited on unreturned crates: (P70,000)\n- Ending Liability for Returnable Deposits, December 31, 2026 = P290,000.\n\nGain on forfeited deposits:\nWhen customers forfeit their deposits, Laguna derecognizes the P70,000 deposit liability and derecognizes the P50,000 carrying amount of the unreturned crates, resulting in a net gain of P70,000 - P50,000 = P20,000.\n\nP360,000 forgets to derecognize the P70,000 forfeited deposits from the liability. P70,000 ignores the P50,000 carrying amount of the crates lost. P310,000 deducts the P50,000 crate cost instead of the P70,000 deposit from the liability.",
+    "difficulty": "medium",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)",
+    "reference": "Conceptual Framework par. 4.26; PAS 16 par. 67–68"
+  },
+  {
+    "id": "far-350",
+    "category": "problem",
+    "question": "Cavite Precision Corp. grants its general manager an annual bonus equal to 10% of profit AFTER deducting both the bonus and corporate income tax. For 2026, Cavite's profit before bonus and income tax is P8,600,000. The corporate income tax rate is 25%, and the bonus is tax-deductible in 2026. What is the accrued bonus liability at December 31, 2026?",
+    "options": [
+      "P645,000",
+      "P781,818",
+      "P600,000",
+      "P586,364"
+    ],
+    "answer": 2,
+    "explanation": "Let B = bonus, P = profit before bonus and tax (P8,600,000), and T = income tax = 0.25(P - B):\n1. B = 0.10(P - B - T)\n2. Substitute T = 0.25(P - B): P - B - T = 0.75(P - B)\n3. B = 0.10 x 0.75(P - B) = 0.075(P - B)\n4. B + 0.075B = 0.075P => 1.075B = 0.075(P8,600,000) = P645,000\n5. B = P645,000 / 1.075 = P600,000.\n\nVerification:\n- Profit after bonus: P8,600,000 - P600,000 = P8,000,000\n- Income tax (25%): P2,000,000\n- Profit after bonus and tax: P8,000,000 - P2,000,000 = P6,000,000\n- 10% of P6,000,000 = P600,000 (exact match).\n\nP645,000 computes 10% after tax only (0.10 x 0.75 x P8,600,000) without deducting the bonus. P781,818 computes 10% after bonus only (P8,600,000 x 0.10 / 1.10) without deducting tax. P586,364 wrongly divides P645,000 by 1.10 instead of 1.075.",
+    "difficulty": "medium",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)",
+    "reference": "PAS 19 par. 19"
+  },
+  {
+    "id": "far-351",
+    "category": "problem",
+    "question": "During 2026, Cebu Promenade Mall sold P2,000,000 of non-refundable gift certificates. Based on reliable historical experience, 10% of gift certificates sold are never redeemed (breakage), and Cebu expects to be entitled to the breakage amount. During 2026, customers redeemed P1,260,000 of gift certificates for merchandise. Under PFRS 15, what are (1) the total gift certificate revenue recognized in 2026 (including breakage), and (2) the contract liability for unredeemed gift certificates at December 31, 2026?",
+    "options": [
+      "(1) P1,260,000; (2) P740,000",
+      "(1) P1,460,000; (2) P540,000",
+      "(1) P1,386,000; (2) P614,000",
+      "(1) P1,400,000; (2) P600,000"
+    ],
+    "answer": 3,
+    "explanation": "Under PFRS 15 par. B46, when an entity expects to be entitled to a breakage amount in a contract liability, it recognizes the expected breakage as revenue in proportion to the pattern of rights exercised by the customer:\n- Expected total redemptions: P2,000,000 x 90% = P1,800,000\n- Expected total breakage: P2,000,000 x 10% = P200,000\n- Proportion exercised in 2026: P1,260,000 / P1,800,000 = 70%\n- Breakage revenue recognized in 2026: 70% x P200,000 = P140,000\n- Total gift certificate revenue in 2026: P1,260,000 + P140,000 = P1,400,000 (shortcut: P1,260,000 / 0.90 = P1,400,000)\n- Contract liability at December 31, 2026: P2,000,000 - P1,400,000 = P600,000.\n\nP1,260,000/P740,000 ignores breakage recognition. P1,460,000/P540,000 wrongly recognizes 100% of the P200,000 expected breakage immediately in 2026. P1,386,000/P614,000 computes breakage as 10% of actual redemptions (P126,000) instead of dividing by 90%.",
+    "difficulty": "medium",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)",
+    "reference": "PFRS 15 par. B44–B46"
+  },
+  {
+    "id": "far-352",
+    "category": "problem",
+    "question": "On January 1, 2026, Zambales Mining Corp. had a mine site asset (measured under the PAS 16 cost model) with a carrying amount of P12,000,000, a remaining useful life of 4 years, and no residual value (straight-line depreciation). On the same date, the related decommissioning provision was P2,000,000, discounted at 8%. During 2026, Zambales recorded normal depreciation and the 8% unwinding of discount on the provision. On December 31, 2026, stricter environmental regulations increased the present value of the decommissioning obligation to P2,760,000. Under IFRIC 1, what are (1) the revised carrying amount of the mine asset at December 31, 2026, and (2) the depreciation expense for 2027?",
+    "options": [
+      "(1) P9,600,000; (2) P3,200,000",
+      "(1) P9,760,000; (2) P3,253,333",
+      "(1) P9,000,000; (2) P3,000,000",
+      "(1) P9,600,000; (2) P2,400,000"
+    ],
+    "answer": 0,
+    "explanation": "Step 1 — Carrying amount of the mine asset before the December 31, 2026 revision:\n- 2026 depreciation: P12,000,000 / 4 years = P3,000,000\n- Carrying amount before revision: P12,000,000 - P3,000,000 = P9,000,000.\n\nStep 2 — Provision balance before revision vs. revised obligation:\n- Provision before unwinding (Jan 1, 2026): P2,000,000\n- Unwinding of discount for 2026 (recognized as finance cost): P2,000,000 x 8% = P160,000\n- Provision after unwinding (Dec 31, 2026): P2,160,000\n- Increase due to regulatory change: P2,760,000 - P2,160,000 = P600,000.\n\nStep 3 — Apply IFRIC 1 par. 5 (cost model):\n- Add the P600,000 increase in the decommissioning liability to the cost of the asset:\n Revised carrying amount at December 31, 2026 = P9,000,000 + P600,000 = P9,600,000.\n- Depreciate prospectively over the remaining 3 years (2027–2029):\n 2027 depreciation = P9,600,000 / 3 = P3,200,000.\n\nP9,760,000 wrongly capitalizes the P160,000 unwinding of discount into the asset instead of expensing it as finance cost. P9,000,000/P3,000,000 wrongly expenses the P600,000 change immediately in profit or loss. P2,400,000 divides by the original 4 years instead of the 3 remaining years.",
+    "difficulty": "hard",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)",
+    "reference": "IFRIC 1 par. 5 & 8; PAS 37 par. 60"
+  },
+  {
+    "id": "far-353",
+    "category": "problem",
+    "question": "At December 31, 2026, Batangas Metalworks has a non-cancellable contract to supply 5,000 specialized parts in 2027 for total fixed revenue of P5,000,000. Cancelling the contract would require paying a penalty of P2,000,000. The total cost of fulfilling the contract is P6,500,000, which includes P900,000 of depreciation on dedicated tooling (carrying amount P900,000; recoverable amount P500,000) that will be fully consumed by this contract. Under PAS 37, what are (1) the impairment loss on the dedicated tooling and (2) the separate onerous contract provision to recognize at December 31, 2026?",
+    "options": [
+      "(1) P0; (2) P1,500,000",
+      "(1) P400,000; (2) P1,500,000",
+      "(1) P400,000; (2) P1,100,000",
+      "(1) P400,000; (2) P1,600,000"
+    ],
+    "answer": 2,
+    "explanation": "Under PAS 37 par. 69, BEFORE a separate provision for an onerous contract is established, an entity recognizes any impairment loss that has occurred on assets used in fulfilling the contract:\n1. Impairment loss on dedicated tooling: Carrying amount P900,000 - Recoverable amount P500,000 = P400,000.\n2. Remaining unavoidable cost of fulfilling the contract (after writing down the tooling by P400,000): P6,500,000 - P400,000 = P6,100,000.\n3. Net cost of fulfilling the contract: P6,100,000 - P5,000,000 revenue = P1,100,000.\n4. Compare to cancellation penalty (P2,000,000): Lower unavoidable cost is P1,100,000 -> Separate onerous contract provision = P1,100,000.\n(Total loss recognized in 2026 is P400,000 impairment + P1,100,000 provision = P1,500,000, avoiding double-counting.)\n\nP0/P1,500,000 skips testing the dedicated asset for impairment first. P400,000/P1,500,000 double-counts the P400,000 impairment (total loss P1,900,000). P400,000/P1,600,000 uses the P2,000,000 cancellation penalty less P400,000 instead of the lower cost of fulfilling.",
+    "difficulty": "hard",
+    "topic": "Non-Financial Liabilities, Provisions & Contingencies (PAS 37)",
+    "reference": "PAS 37 par. 66–69"
+  },
+  {
+    "id": "far-354",
+    "category": "theory",
+    "question": "Under the Conceptual Framework for Financial Reporting (2018), how is profit measured under the PHYSICAL capital maintenance concept?",
+    "options": [
+      "Profit is earned only if the financial (money) amount of net assets at the end of the period exceeds the financial amount of net assets at the beginning, excluding owner transactions",
+      "Profit is earned only if the physical productive capacity (or operating capability) of the entity at the end of the period exceeds that at the beginning, excluding owner contributions and distributions",
+      "Profit includes all holding gains from price increases on assets held during the period",
+      "Profit is measured exclusively using historical cost adjusted for general purchasing power indices"
+    ],
+    "answer": 1,
+    "explanation": "Under paragraphs 8.3(b) and 8.9 of the 2018 Conceptual Framework, under physical capital maintenance, capital is regarded as the productive capacity (operating capability) of the entity, and profit is earned only if the physical productive capacity at the end of the period exceeds the physical productive capacity at the beginning of the period, after excluding distributions to and contributions from owners. Physical capital maintenance requires the current cost measurement basis, and all price changes affecting assets and liabilities are treated as capital maintenance adjustments in equity rather than as profit. Financial (money) net assets and general purchasing power indices describe financial capital maintenance.",
+    "difficulty": "easy",
+    "topic": "Conceptual Framework & Accounting Process",
+    "reference": "Conceptual Framework (2018) par. 8.3 & 8.9"
+  },
+  {
+    "id": "far-355",
+    "category": "theory",
+    "question": "Under the Conceptual Framework for Financial Reporting (2018), when does DERECOGNITION of a recognized asset or liability normally occur?",
+    "options": [
+      "For an asset, when its fair value falls to zero; for a liability, when payment is expected to be delayed beyond one year",
+      "For both assets and liabilities, only when cash is physically received or disbursed",
+      "For an asset, when the entity loses control of all or part of the recognized asset; for a liability, when the entity no longer has a present obligation for all or part of the recognized liability",
+      "Only when the entity sells the entire operating segment to which the asset or liability belongs"
+    ],
+    "answer": 2,
+    "explanation": "Paragraph 5.26 of the 2018 Conceptual Framework states that derecognition is the removal of all or part of a recognized asset or liability from an entity's statement of financial position. Derecognition normally occurs when that item no longer meets the definition of an asset or of a liability: (a) for an asset, when the entity loses control of all or part of the recognized asset; and (b) for a liability, when the entity no longer has a present obligation for all or part of the recognized liability. Cash settlement is not required (e.g., extinguishment by equity swap or non-cash transfer), and fair value falling to zero does not itself eliminate control.",
+    "difficulty": "medium",
+    "topic": "Conceptual Framework & Accounting Process",
+    "reference": "Conceptual Framework (2018) par. 5.26"
+  },
+  {
+    "id": "far-356",
+    "category": "theory",
+    "question": "On December 20, 2026, Romblon Marble signed a non-cancellable purchase contract to buy 5,000 tons of raw stone at fair market value in March 2027. Neither party has delivered goods or paid cash by December 31, 2026, and the contract is not onerous. How is this executory contract treated under the Conceptual Framework (2018)?",
+    "options": [
+      "Recognize an inventory asset and an accounts payable liability at the contract price on December 20, 2026",
+      "Recognize a net receivable or payable only if the supplier has begun quarrying the stone",
+      "Recognize an asset for the right to receive stone, but defer recognizing the liability until March 2027",
+      "Do not recognize a separate asset or liability at December 31, 2026, because an equally unperformed executory contract establishes a combined right and obligation measured at zero until one party performs (unless onerous)"
+    ],
+    "answer": 3,
+    "explanation": "Under paragraphs 4.56–4.58 of the 2018 Conceptual Framework, an executory contract is a contract that is equally unperformed—neither party has fulfilled any of its obligations, or both parties have partially fulfilled them to an equal extent. It establishes a single combined right and obligation to exchange economic resources, which is normally measured at zero (hence no asset or liability is recognized) until one party performs or the contract becomes unfavorable/onerous (in which case a liability is recognized). Recognizing both gross inventory and payable before performance violates the Conceptual Framework.",
+    "difficulty": "medium",
+    "topic": "Conceptual Framework & Accounting Process",
+    "reference": "Conceptual Framework (2018) par. 4.56–4.58"
+  },
+  {
+    "id": "far-357",
+    "category": "theory",
+    "question": "Under the Conceptual Framework for Financial Reporting (2018), how does FULFILLMENT VALUE differ from FAIR VALUE as a current value measurement basis for a liability?",
+    "options": [
+      "Fulfillment value reflects entity-specific expectations of the present value of cash or other economic resources the entity expects to be obliged to transfer as it fulfills a liability, whereas fair value reflects market participants' assumptions",
+      "Fulfillment value is an entry value based on original proceeds received, whereas fair value is an exit value",
+      "Fulfillment value ignores the time value of money, whereas fair value always discounts future cash flows",
+      "Fulfillment value excludes transaction costs of fulfilling the liability, whereas fair value includes them"
+    ],
+    "answer": 0,
+    "explanation": "Under paragraphs 6.12 and 6.17–6.20 of the 2018 Conceptual Framework, fair value is the price that would be paid to transfer a liability in an orderly transaction between MARKET PARTICIPANTS at the measurement date (market-participant perspective, excluding transaction costs). By contrast, fulfillment value is the present value of the cash or other economic resources that an entity expects to be obliged to transfer as it fulfills a liability—it reflects ENTITY-SPECIFIC assumptions rather than market-participant assumptions, includes the present value of transaction costs expected to be incurred in fulfilling the liability, and reflects the time value of money.",
+    "difficulty": "hard",
+    "topic": "Conceptual Framework & Accounting Process",
+    "reference": "Conceptual Framework (2018) par. 6.12 & 6.17–6.20"
+  },
+  {
+    "id": "far-358",
+    "category": "problem",
+    "question": "On December 31, 2026, Pampanga Services properly recorded an adjusting entry accruing P140,000 of unpaid employee salaries. The company normally prepares reversing entries on January 1. On January 15, 2027, Pampanga paid its bi-weekly payroll of P320,000 (which included the P140,000 accrued at December 31, 2026) and routinely debited Salaries Expense for P320,000 and credited Cash for P320,000. What is the balance of Salaries Expense on January 15, 2027 (1) if the January 1 reversing entry WAS made, and (2) if the bookkeeper FORGOT to make the January 1 reversing entry?",
+    "options": [
+      "(1) P180,000; (2) P180,000",
+      "(1) P180,000; (2) P320,000",
+      "(1) P320,000; (2) P460,000",
+      "(1) P140,000; (2) P320,000"
+    ],
+    "answer": 1,
+    "explanation": "(1) With the January 1, 2027 reversing entry:\n- Jan 1 reversing entry: Dr Salaries Payable P140,000; Cr Salaries Expense P140,000.\n- Jan 15 payroll entry: Dr Salaries Expense P320,000; Cr Cash P320,000.\n- Net balance of Salaries Expense = P320,000 debit - P140,000 credit = P180,000 (the true 2027 salaries expense).\n\n(2) If the January 1 reversing entry was FORGOTTEN (while still debiting Salaries Expense for the full P320,000 on Jan 15):\n- Salaries Expense shows P320,000 (overstated by P140,000), and Salaries Payable remains overstated at P140,000 instead of being cleared to P0.\n\nReversing entries are optional, but if an entity's routine payment entry debits the full payment to expense, omitting the reversing entry causes double-counting of the prior period's accrued expense.",
+    "difficulty": "easy",
+    "topic": "Conceptual Framework & Accounting Process",
+    "reference": "Accounting Cycle — Adjusting and Reversing Entries"
+  },
+  {
+    "id": "far-359",
+    "category": "problem",
+    "question": "Selected accounts from the December 31, 2026 adjusted trial balance of Quezon Logistics Corp. are:\n- Service Revenue: P3,400,000\n- Interest Income: P120,000\n- Unearned Service Revenue: P180,000\n- Operating Expenses: P2,150,000\n- Income Tax Expense: P342,500\n- Retained Earnings (January 1, 2026): P1,600,000\n- Cash Dividends Declared: P400,000\n- Ordinary Share Capital: P2,500,000\nAfter all closing entries are posted, what are (1) the net credit transferred from Income Summary to Retained Earnings, and (2) the ending Retained Earnings balance on the post-closing trial balance?",
+    "options": [
+      "(1) P1,207,500; (2) P2,407,500",
+      "(1) P1,027,500; (2) P2,627,500",
+      "(1) P1,027,500; (2) P2,227,500",
+      "(1) P627,500; (2) P2,227,500"
+    ],
+    "answer": 2,
+    "explanation": "Step 1 — Close nominal revenue and expense accounts to Income Summary:\n- Revenues closed to Income Summary: Service Revenue P3,400,000 + Interest Income P120,000 = P3,520,000\n- Expenses closed to Income Summary: Operating Expenses P2,150,000 + Income Tax Expense P342,500 = P2,492,500\n- Net credit balance in Income Summary (2026 Profit) transferred to Retained Earnings: P3,520,000 - P2,492,500 = P1,027,500.\n(Unearned Service Revenue of P180,000 is a real/permanent liability account and is NOT closed.)\n\nStep 2 — Close Dividends Declared directly to Retained Earnings (not through Income Summary):\n- Ending Retained Earnings = P1,600,000 + P1,027,500 - P400,000 = P2,227,500.\n\nP1,207,500 wrongly closes Unearned Service Revenue to Income Summary. P2,627,500 forgets to close Cash Dividends Declared to Retained Earnings. P627,500 wrongly closes Dividends Declared through Income Summary.",
+    "difficulty": "medium",
+    "topic": "Conceptual Framework & Accounting Process",
+    "reference": "Accounting Cycle — Closing Entries and Post-Closing Trial Balance"
+  },
+  {
+    "id": "far-360",
+    "category": "problem",
+    "question": "Sorsogon Variety Store keeps incomplete accounting records. All merchandise is bought and sold on credit, and the store consistently earns a 20% gross profit on sales. Data for 2026 are:\n- Merchandise inventory: January 1, P350,000; December 31, P410,000\n- Trade accounts payable: January 1, P280,000; December 31, P340,000\n- Cash paid to trade suppliers during 2026: P2,900,000\n- Trade accounts receivable, January 1, 2026: P220,000\n- Cash collected from customers during 2026: P3,480,000\nThere were no discounts, returns, or write-offs. What is the estimated trade accounts receivable at December 31, 2026?",
+    "options": [
+      "P220,000",
+      "P320,000",
+      "P485,000",
+      "P365,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1 — Reconstruct accrual-basis purchases:\nPurchases = Cash paid to suppliers (P2,900,000) + Ending AP (P340,000) - Beginning AP (P280,000) = P2,960,000.\n\nStep 2 — Compute cost of goods sold:\nCOGS = Beginning inventory (P350,000) + Purchases (P2,960,000) - Ending inventory (P410,000) = P2,900,000.\n\nStep 3 — Compute sales from the 20% gross profit rate on sales (meaning COGS = 80% of sales):\nSales = P2,900,000 / 0.80 = P3,625,000.\n\nStep 4 — Compute ending accounts receivable:\nEnding AR = Beginning AR (P220,000) + Credit Sales (P3,625,000) - Collections (P3,480,000) = P365,000.\n\nP220,000 wrongly applies a 20% markup on cost (Sales = P2,900,000 x 1.20 = P3,480,000) instead of 20% gross profit on sales. P485,000 reverses the inventory change (COGS = P3,020,000 -> Sales = P3,775,000 -> AR = P515,000, or reverses AP change -> P215,000). P320,000 miscomputes COGS or sales.",
+    "difficulty": "medium",
+    "topic": "Conceptual Framework & Accounting Process",
+    "reference": "Accounting Process — Incomplete Records (Single-Entry Reconstruction)"
+  },
+  {
+    "id": "far-361",
+    "category": "problem",
+    "question": "Before year-end adjusting entries, Cebu Trading's working capital (current assets minus current liabilities) at December 31, 2026 was P1,800,000. The following four year-end adjustments had NOT yet been recorded:\n1. Accrued utilities expense for December 2026: P75,000.\n2. Unearned commission revenue (recorded as a current liability) that was earned by December 31, 2026: P120,000.\n3. Depreciation on delivery trucks for 2026: P200,000.\n4. Expired portion of a 12-month insurance policy originally debited to Prepaid Insurance: P90,000.\nAfter recording all four adjustments, what is Cebu's adjusted working capital at December 31, 2026?",
+    "options": [
+      "P1,755,000",
+      "P1,555,000",
+      "P1,515,000",
+      "P1,845,000"
+    ],
+    "answer": 0,
+    "explanation": "Evaluate each adjusting entry's effect on current assets (CA) and current liabilities (CL), where Working Capital = CA - CL:\n- Unadjusted working capital: P1,800,000\n1. Accrued utilities (Dr Utilities Expense; Cr Utilities Payable): CL increases by P75,000 -> WC decreases by P75,000.\n2. Earned commission (Dr Unearned Commission Revenue; Cr Commission Revenue): CL decreases by P120,000 -> WC increases by P120,000.\n3. Depreciation on delivery trucks (Dr Depreciation Expense; Cr Accumulated Depreciation): Affects only non-current assets and equity -> P0 effect on WC.\n4. Expired prepaid insurance (Dr Insurance Expense; Cr Prepaid Insurance): CA decreases by P90,000 -> WC decreases by P90,000.\n\nAdjusted working capital = P1,800,000 - P75,000 + P120,000 - P90,000 = P1,755,000.\n\nP1,555,000 wrongly deducts the P200,000 non-current depreciation from working capital. P1,515,000 wrongly deducts the P120,000 earned revenue instead of adding it (P1,800,000 - P75,000 - P120,000 - P90,000). P1,845,000 omits the P90,000 expired prepaid insurance.",
+    "difficulty": "hard",
+    "topic": "Conceptual Framework & Accounting Process",
+    "reference": "Accounting Cycle — Adjusting Entries; PAS 1 par. 66 & 69"
+  },
+  {
+    "id": "far-362",
+    "category": "theory",
+    "question": "Under PFRS 18 (Presentation and Disclosure in Financial Statements), how does a commercial bank—whose specified main business activity is providing financing to customers—classify interest income from customer loans and interest expense on customer deposits in its statement of profit or loss?",
+    "options": [
+      "Interest income in the investing category and interest expense in the financing category, just like a manufacturing company",
+      "Both interest income from customer loans and interest expense related to providing financing to customers in the operating category",
+      "Interest income in the operating category, but all interest expense strictly in the financing category",
+      "Both items in a separate 'Financial Intermediation' category outside operating, investing, and financing"
+    ],
+    "answer": 1,
+    "explanation": "PFRS 18 par. 49–51 and 65–66 establish specific classification rules for entities with 'specified main business activities'—namely, investing in assets or providing financing to customers (such as banks). Because providing financing to customers is a main business activity of a commercial bank, interest income from customer loans and interest expense on liabilities that arise from transactions involving only the raising of finance related to providing financing to customers (such as customer deposits) are classified in the OPERATING category (not investing or financing), so that operating profit faithfully reflects the bank's core operations. PFRS 18 does not create a sixth 'Financial Intermediation' category.",
+    "difficulty": "easy",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)",
+    "reference": "PFRS 18 par. 49–51 & 65–66"
+  },
+  {
+    "id": "far-363",
+    "category": "theory",
+    "question": "Under PFRS 18, if an entity presents one or more line items in the operating category of its statement of profit or loss by FUNCTION (such as Cost of Sales or Distribution Costs), which disclosure is REQUIRED in a single note to the financial statements?",
+    "options": [
+      "A complete second statement of profit or loss prepared entirely by nature of expense",
+      "Only total depreciation and total employee benefits, without breaking them down by operating line item",
+      "The total amounts and the amounts included in each line item of the operating category for five specified expenses by nature: depreciation, amortization, employee benefits, impairment losses (and reversals), and write-downs of inventories (and reversals)",
+      "No additional expense-by-nature disclosure is required as long as gross profit is presented on the face of the statement"
+    ],
+    "answer": 2,
+    "explanation": "Under PFRS 18 par. 83, an entity that presents one or more line items comprising expenses classified by function in the operating category MUST disclose in a SINGLE NOTE the total amount and the amount included in each line item in the operating category for five specified expenses by nature: (1) depreciation, (2) amortization, (3) employee benefits, (4) impairment losses and reversals of impairment losses (under PAS 36), and (5) write-downs and reversals of write-downs of inventories (under PAS 2). PFRS 18 does not require a full second income statement by nature, and providing only totals without line-item attribution fails par. 83.",
+    "difficulty": "medium",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)",
+    "reference": "PFRS 18 par. 78–83"
+  },
+  {
+    "id": "far-364",
+    "category": "theory",
+    "question": "Under PAS 7 (Statement of Cash Flows) as amended by PFRS 18 (effective January 1, 2027), what is the MANDATORY starting point when an entity presents cash flows from operating activities using the indirect method?",
+    "options": [
+      "Profit or loss for the period",
+      "Profit or loss before tax",
+      "Total comprehensive income",
+      "Operating profit or loss"
+    ],
+    "answer": 3,
+    "explanation": "Before PFRS 18, PAS 7 allowed entities using the indirect method to start from different figures (such as profit or loss, profit before tax, or operating profit), reducing comparability. Consequential amendments to PAS 7 par. 18(b) and 20 issued with PFRS 18 establish OPERATING PROFIT OR LOSS as the single mandatory starting point for the indirect method of reporting operating cash flows for all entities, simplifying the reconciliation by automatically excluding investing, financing, and income tax category items.",
+    "difficulty": "medium",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)",
+    "reference": "PAS 7 par. 18(b) & 20 (as amended by PFRS 18)"
+  },
+  {
+    "id": "far-365",
+    "category": "problem",
+    "question": "During 2026, Iloilo Holdings Corp. had the following transactions:\n- Issued new ordinary shares for cash: P4,500,000\n- Reacquired its own ordinary shares as treasury shares for cash: P600,000\n- Borrowed cash under a 5-year bank loan: P3,000,000\n- Repaid principal on maturing bonds payable: P1,800,000\n- Paid cash dividends to ordinary shareholders (classified as financing): P750,000\n- Paid P430,000 on an equipment lease (P350,000 principal portion and P80,000 interest portion; interest paid is classified as operating)\n- Converted P1,000,000 carrying amount of convertible bonds into ordinary shares\nUnder PAS 7, what is Iloilo's net cash provided by financing activities for 2026?",
+    "options": [
+      "P3,920,000",
+      "P4,000,000",
+      "P5,000,000",
+      "P4,350,000"
+    ],
+    "answer": 1,
+    "explanation": "Cash flows from financing activities (PAS 7 par. 17):\n- Cash proceeds from issuing ordinary shares: +P4,500,000\n- Cash paid to acquire treasury shares: -P600,000\n- Cash proceeds from 5-year bank loan: +P3,000,000\n- Cash repayment of bonds payable principal: -P1,800,000\n- Cash dividends paid (financing): -P750,000\n- Cash payment for principal portion of lease liability: -P350,000\nNet cash provided by financing activities = P4,500,000 - P600,000 + P3,000,000 - P1,800,000 - P750,000 - P350,000 = P4,000,000.\n\nThe P80,000 lease interest paid is classified as operating per the entity's policy here (note: under PAS 7 as amended by PFRS 18 starting 2027, interest paid is financing for entities without specified main business activities, whereas in 2026 the entity's stated operating policy applies). The P1,000,000 bond conversion is a non-cash financing transaction disclosed in the notes and excluded from the statement of cash flows (PAS 7 par. 43).\n\nP3,920,000 wrongly includes the P80,000 operating lease interest. P5,000,000 wrongly includes the non-cash P1,000,000 bond conversion. P4,350,000 omits the P350,000 lease principal repayment.",
+    "difficulty": "medium",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)",
+    "reference": "PAS 7 par. 17 & 43; PFRS 16 par. 50"
+  },
+  {
+    "id": "far-366",
+    "category": "problem",
+    "question": "In 2027, Bulacan Manufacturing (an entity with no specified main business activity) prepares its financial statements under PFRS 18 and amended PAS 7 using the indirect method. Its 2027 records show:\n- Operating profit (per statement of profit or loss): P3,200,000\n- Depreciation and amortization included in operating profit: P480,000\n- Gain on sale of factory equipment included in operating profit: P110,000\n- Share in profit of an associate (presented in the investing category): P300,000\n- Interest expense on bank loans (presented in the financing category): P240,000\n- Increase in trade receivables: P180,000\n- Increase in inventory: P90,000\n- Increase in trade accounts payable: P130,000\n- Income taxes paid during 2027 (operating cash flow): P620,000\nWhat is Bulacan's net cash provided by operating activities for 2027?",
+    "options": [
+      "P2,750,000",
+      "P3,430,000",
+      "P2,810,000",
+      "P3,030,000"
+    ],
+    "answer": 2,
+    "explanation": "Under PAS 7 as amended by PFRS 18, the indirect method starts from OPERATING PROFIT (P3,200,000). Because associate income (investing) and loan interest expense (financing) are NOT included in operating profit, NO adjustment is made for them:\n- Operating profit: P3,200,000\n- Add non-cash depreciation and amortization: +P480,000\n- Less gain on sale of factory equipment (investing cash flow): -P110,000\n- Less increase in trade receivables: -P180,000\n- Less increase in inventory: -P90,000\n- Add increase in trade accounts payable: +P130,000\n- Less income taxes paid: -P620,000\nNet cash provided by operating activities = P3,200,000 + P480,000 - P110,000 - P180,000 - P90,000 + P130,000 - P620,000 = P2,810,000.\n\nP2,750,000 wrongly adjusts operating profit for the associate share (-P300,000) and loan interest expense (+P240,000), which were never inside operating profit. P3,430,000 forgets to deduct the P620,000 income taxes paid. P3,030,000 adds the P110,000 gain instead of subtracting it.",
+    "difficulty": "hard",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)",
+    "reference": "PAS 7 par. 18(b), 20 & 35 (as amended by PFRS 18)"
+  },
+  {
+    "id": "far-367",
+    "category": "theory",
+    "question": "Management of Capiz Corp. completed draft financial statements for the year ended December 31, 2026 on February 18, 2027. The Board of Directors reviewed and approved the financial statements for issue on March 5, 2027. The company announced its profit publicly on March 8, 2027, made the financial statements available to shareholders on March 15, 2027, and shareholders approved them at the annual meeting on April 20, 2027. Under PAS 10, what is the date the financial statements were authorized for issue?",
+    "options": [
+      "March 5, 2027",
+      "February 18, 2027",
+      "March 15, 2027",
+      "April 20, 2027"
+    ],
+    "answer": 0,
+    "explanation": "Under PAS 10 par. 5–6, when management is required to submit financial statements to the board of directors for approval before they are issued, the financial statements are authorized for issue on the date the BOARD OF DIRECTORS approves them for issue—here, March 5, 2027. The later approval by shareholders at the annual meeting (April 20, 2027) or the date they are distributed to shareholders (March 15, 2027) does NOT extend the events-after-the-reporting-period window. Completion of drafts by management (February 18) precedes board authorization.",
+    "difficulty": "easy",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)",
+    "reference": "PAS 10 par. 5–6"
+  },
+  {
+    "id": "far-368",
+    "category": "theory",
+    "question": "Siquijor Power Corp. has a 5-year bank loan maturing on December 31, 2029. The loan agreement requires Siquijor to maintain a debt-to-equity ratio of no more than 2.0:1, tested annually on March 31 of each year (starting March 31, 2027). At December 31, 2026, Siquijor's debt-to-equity ratio is 2.3:1, but no covenant test applies on December 31, 2026. Under PAS 1 (as amended) and PFRS 18, how should Siquijor classify the loan at December 31, 2026?",
+    "options": [
+      "Current liability, because the entity would have failed the ratio if tested at December 31, 2026",
+      "Non-current liability, because only covenants with which an entity must comply on or before the reporting date affect classification; future covenants require note disclosure instead",
+      "Split between current and non-current based on the probability of passing the March 31, 2027 test",
+      "Current liability, unless the bank grants a formal waiver on or before December 31, 2026"
+    ],
+    "answer": 1,
+    "explanation": "Under the 2022 Amendments to PAS 1 (Non-current Liabilities with Covenants, effective January 1, 2024) carried forward into PFRS 18 par. 101 and B102–B105, ONLY covenants with which an entity is required to comply ON OR BEFORE the reporting date affect whether the entity has the right to defer settlement at the reporting date. Covenants that the entity must comply with only AFTER the reporting date (such as March 31, 2027) do NOT affect classification at December 31, 2026—so the loan remains NON-CURRENT. However, the entity must disclose in the notes information about the future covenant, carrying amount of the liability, and facts indicating potential difficulty complying. A waiver before year-end is required only when an actual breach occurs on or before the reporting date.",
+    "difficulty": "medium",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)",
+    "reference": "PAS 1 par. 72B & 76ZA; PFRS 18 par. B102–B105"
+  },
+  {
+    "id": "far-369",
+    "category": "theory",
+    "question": "Under PFRS 18, how should a manufacturing company (with no specified main business activity) classify foreign exchange gains and losses included in profit or loss—such as those arising from foreign-currency bank loans, foreign-currency trade payables, and foreign-currency bond investments?",
+    "options": [
+      "All foreign exchange gains and losses must be grouped in a single line item in the financing category",
+      "All foreign exchange gains and losses must be presented in other comprehensive income until settled in cash",
+      "Each foreign exchange difference is classified in the same category (operating, investing, financing, or income taxes) as the income and expenses from the underlying item that gave rise to it—unless doing so involves undue cost or effort, in which case it is classified in the operating category",
+      "All foreign exchange gains are classified in the investing category and all foreign exchange losses are classified in the operating category"
+    ],
+    "answer": 2,
+    "explanation": "Under PFRS 18 par. B65–B68, an entity classifies foreign exchange differences included in profit or loss in the SAME category as the income and expenses from the items that gave rise to those foreign exchange differences. For a typical manufacturer: FX differences on trade payables go to operating; FX differences on foreign-currency bank loans go to financing; FX differences on foreign-currency bond investments go to investing; and FX differences on income tax liabilities go to income taxes. If applying this rule involves undue cost or effort, the entity classifies the affected foreign exchange differences in the OPERATING category (not financing or OCI).",
+    "difficulty": "hard",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)",
+    "reference": "PFRS 18 par. B65–B68"
+  },
+  {
+    "id": "far-370",
+    "category": "problem",
+    "question": "Antique Distributors prepares its 2026 statement of cash flows using the direct method. Selected 2026 data are:\n- Net credit sales: P8,400,000\n- Accounts receivable (gross): January 1, P920,000; December 31, P1,080,000\n- Allowance for doubtful accounts: January 1, P45,000; December 31, P60,000\n- Doubtful accounts expense for 2026 (no recoveries of previously written-off accounts): P55,000\n- Customer advances (unearned revenue): January 1, P110,000; December 31, P170,000\nWhat amount should Antique report as cash collected from customers in 2026?",
+    "options": [
+      "P8,300,000",
+      "P8,140,000",
+      "P8,245,000",
+      "P8,260,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1 — Derive accounts receivable written off during 2026 from the Allowance T-account:\nEnding Allowance = Beginning Allowance + Doubtful Accounts Expense - Write-offs\nP60,000 = P45,000 + P55,000 - Write-offs => Write-offs = P40,000.\n\nStep 2 — Compute cash collected from customers:\n- Net credit sales: P8,400,000\n- Less increase in gross accounts receivable (P1,080,000 - P920,000): (P160,000)\n- Less uncollectible accounts written off (reduced AR without cash): (P40,000)\n- Add increase in unearned customer advances (P170,000 - P110,000): +P60,000\nCash collected from customers = P8,400,000 - P160,000 - P40,000 + P60,000 = P8,260,000.\n\nP8,300,000 omits subtracting the P40,000 write-offs. P8,245,000 wrongly deducts the P55,000 doubtful accounts expense instead of the P40,000 write-offs. P8,140,000 reverses the sign of the P60,000 increase in customer advances.",
+    "difficulty": "easy",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)",
+    "reference": "PAS 7 par. 18(a) & 19"
+  },
+  {
+    "id": "far-371",
+    "category": "problem",
+    "question": "On January 1, 2024, Leyte Packaging acquired equipment for P4,000,000 with an original estimated useful life of 10 years and a residual value of P400,000 (straight-line depreciation). At the start of 2026, two facts came to light:\n1. Management discovered that 2025 depreciation had erroneously been recorded at P180,000 instead of the correct annual depreciation.\n2. Based on new technical data available in January 2026, management revised the equipment's TOTAL useful life from 10 years to 6 years (4 years remaining from January 1, 2026) and lowered the estimated residual value to P200,000.\nIgnoring income taxes, what are (1) the prior period adjustment reducing January 1, 2026 Retained Earnings, and (2) the depreciation expense for 2026?",
+    "options": [
+      "(1) P180,000; (2) P770,000",
+      "(1) P180,000; (2) P815,000",
+      "(1) P0; (2) P815,000",
+      "(1) P500,000; (2) P633,333"
+    ],
+    "answer": 0,
+    "explanation": "Step 1 — Correct the 2025 prior period error retrospectively (PAS 8 par. 42):\n- Correct annual depreciation for 2024 and 2025: (P4,000,000 - P400,000) / 10 years = P360,000/year.\n- 2025 depreciation recorded: P180,000 -> Understatement = P360,000 - P180,000 = P180,000.\n- Prior period adjustment reducing January 1, 2026 Retained Earnings = P180,000.\n- Corrected carrying amount at January 1, 2026 = P4,000,000 - (2 x P360,000) = P3,280,000.\n\nStep 2 — Account for the change in useful life and residual value prospectively (PAS 8 par. 36):\n- Remaining useful life from January 1, 2026 = 6 - 2 = 4 years.\n- 2026 depreciation expense = (P3,280,000 - P200,000) / 4 = P3,080,000 / 4 = P770,000.\n\nP815,000 fails to deduct the P180,000 prior error from carrying amount before computing 2026 depreciation ((P3,460,000 - P200,000) / 4). P0/P815,000 treats the error prospectively. P500,000/P633,333 wrongly applies the change in estimate retrospectively.",
+    "difficulty": "medium",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)",
+    "reference": "PAS 8 par. 36 & 42"
+  },
+  {
+    "id": "far-372",
+    "category": "problem",
+    "question": "Davao Industrial Corp. has a normal operating cycle of 18 months. At December 31, 2026, its asset accounts include:\n- Cash in bank (unrestricted): P1,200,000\n- Cash restricted in a bond sinking fund for bonds maturing in 2030: P800,000\n- Trade accounts receivable (net), including P200,000 collectible in 15 months: P1,650,000\n- Merchandise inventory: P2,100,000\n- Prepaid rent covering January–December 2027: P180,000\n- Advances to company officers (no fixed maturity, not expected to be collected in 2027): P300,000\n- Deferred tax asset expected to reverse in 2027: P250,000\n- Equipment properly classified as held for sale under PFRS 5: P470,000\nWhat total amount should Davao report as CURRENT ASSETS at December 31, 2026?",
+    "options": [
+      "P5,400,000",
+      "P5,850,000",
+      "P5,130,000",
+      "P5,600,000"
+    ],
+    "answer": 3,
+    "explanation": "Under PAS 1 par. 66 (carried into PFRS 18 par. 99), an asset is current if it is expected to be realized within the entity's normal operating cycle (even if >12 months), held for trading, expected to be realized within 12 months, or unrestricted cash:\n- Cash in bank (unrestricted): P1,200,000 (current)\n- Trade accounts receivable (all P1,650,000 is realized within the 18-month normal operating cycle): P1,650,000 (current)\n- Merchandise inventory: P2,100,000 (current)\n- Prepaid rent (12 months): P180,000 (current)\n- Equipment held for sale under PFRS 5: P470,000 (current)\nTotal current assets = P1,200,000 + P1,650,000 + P2,100,000 + P180,000 + P470,000 = P5,600,000.\n\nExcluded (non-current): Bond sinking fund cash restricted for 2030 debt (P800,000); non-trade advances to officers not collectible within 12 months (P300,000); and deferred tax asset (P250,000 — ALWAYS classified as non-current under PAS 1 par. 56 / PFRS 18 even if expected to reverse within 12 months).\n\nP5,400,000 wrongly excludes the P200,000 trade receivable collectible in 15 months. P5,850,000 wrongly includes the P250,000 deferred tax asset. P5,130,000 omits the P470,000 held-for-sale equipment.",
+    "difficulty": "hard",
+    "topic": "Financial Statement Presentation, Cash Flows & Disclosures (PAS 1/PFRS 18, PAS 7/8/10)",
+    "reference": "PAS 1 par. 56 & 66; PFRS 5 par. 38; PFRS 18 par. 99"
+  },
+  {
+    "id": "far-373",
+    "category": "theory",
+    "question": "Under PAS 2 (Inventories), when is the SPECIFIC IDENTIFICATION cost formula required, and when is it inappropriate?",
+    "options": [
+      "It is required for items that are not ordinarily interchangeable and goods segregated for specific projects, and inappropriate when there are large numbers of ordinarily interchangeable items",
+      "It is permitted as a free policy choice for any type of inventory, including homogeneous commodities",
+      "It is required for all high-value retail inventories whenever barcode tracking is available",
+      "It is prohibited under PAS 2 because only FIFO and weighted average are permitted"
+    ],
+    "answer": 0,
+    "explanation": "PAS 2 par. 23–24 requires specific identification of cost for items that are NOT ordinarily interchangeable and for goods or services produced and segregated for specific projects (such as custom-built yachts or bespoke jewelry). However, PAS 2 par. 24 states that specific identification is INAPPROPRIATE when there are large numbers of items of inventory that are ordinarily interchangeable, because the method of selecting which items remain in inventory could be used to obtain predetermined effects on profit or loss (earnings manipulation).",
+    "difficulty": "easy",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)",
+    "reference": "PAS 2 par. 23–24"
+  },
+  {
+    "id": "far-374",
+    "category": "theory",
+    "question": "Baguio Crafts (consignor) ships handmade furniture costing P400,000 on consignment to Manila Galleries (consignee), paying P25,000 freight to deliver the goods to the consignee's showroom. Later, Manila Galleries returns unsold damaged items to Baguio Crafts, and Baguio pays P8,000 return freight. How should Baguio account for the consigned goods and the two freight costs?",
+    "options": [
+      "Exclude the consigned goods from Baguio's inventory upon shipment; expense both P25,000 and P8,000 freight",
+      "Include unsold consigned goods in Baguio's inventory; capitalize the P25,000 outbound shipping freight as inventory cost, and expense the P8,000 return freight",
+      "Include unsold consigned goods in Baguio's inventory; capitalize both P25,000 outbound freight and P8,000 return freight into inventory cost",
+      "Include unsold consigned goods in Manila Galleries' inventory because Manila Galleries has physical possession"
+    ],
+    "answer": 1,
+    "explanation": "In a consignment arrangement, legal title and control remain with the CONSIGNOR (Baguio Crafts) until the consignee sells the goods to a third-party buyer. Therefore, unsold consigned goods remain in the consignor's inventory. Under PAS 2 par. 10, costs necessary to bring inventory to its present location and condition—including the P25,000 freight to ship goods to the consignee's showroom—are capitalized as inventory cost. However, the P8,000 return freight on unsold goods sent back to the consignor does not add value or bring the goods to a saleable location; it is expensed immediately as a selling/period cost.",
+    "difficulty": "easy",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)",
+    "reference": "PAS 2 par. 10 & 16; PFRS 15 par. B77–B78"
+  },
+  {
+    "id": "far-375",
+    "category": "theory",
+    "question": "When a manufacturing process simultaneously produces a main product and an immaterial by-product whose conversion costs cannot be separately identified, how does PAS 2 treat the by-product?",
+    "options": [
+      "Measure the by-product at historical average unit cost equal to the main product",
+      "Measure the by-product at zero and recognize revenue only when cash is collected, without affecting main product cost",
+      "Often measure the by-product at net realizable value (NRV) and deduct that value from the cost of the main product",
+      "Recognize the by-product's estimated sales value as other comprehensive income"
+    ],
+    "answer": 2,
+    "explanation": "PAS 2 par. 14 states that when the costs of conversion of each product are not separately identifiable, they are allocated between the products on a rational and consistent basis (such as relative sales value). However, most by-products, by their nature, are immaterial; when this is the case, they are often measured at NET REALIZABLE VALUE, and this value is DEDUCTED from the cost of the main product. As a result, the carrying amount of the main product is not materially different from its cost. Assigning equal unit cost to a by-product would overstate its value.",
+    "difficulty": "medium",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)",
+    "reference": "PAS 2 par. 14"
+  },
+  {
+    "id": "far-376",
+    "category": "theory",
+    "question": "Under PAS 2, why might an inventory item's NET REALIZABLE VALUE (NRV) differ from its FAIR VALUE LESS COSTS TO SELL?",
+    "options": [
+      "NRV excludes estimated costs necessary to make the sale, whereas fair value less costs to sell deducts them",
+      "NRV is always measured at replacement cost, whereas fair value is measured at historical cost",
+      "NRV applies only to work-in-process inventory, whereas fair value applies only to finished goods",
+      "NRV is an entity-specific value reflecting what the entity itself expects to realize from selling the inventory in the ordinary course of business, whereas fair value is a market-based price between market participants"
+    ],
+    "answer": 3,
+    "explanation": "PAS 2 par. 7 explicitly distinguishes the two concepts: Net realizable value refers to the net amount that an entity expects to realize from the sale of inventory in the ordinary course of business—it is an ENTITY-SPECIFIC value (for example, influenced by a firm sales contract held by the entity). Fair value reflects the price at which an orderly transaction to sell the same inventory in the principal (or most advantageous) market would take place between MARKET PARTICIPANTS at the measurement date. Because of this entity-specific vs. market-based distinction, NRV for inventories may not equal fair value less costs to sell. Both NRV and fair value less costs to sell deduct selling costs.",
+    "difficulty": "medium",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)",
+    "reference": "PAS 2 par. 6–7"
+  },
+  {
+    "id": "far-377",
+    "category": "problem",
+    "question": "On December 20, 2026, Laguna Trading purchased merchandise on credit with an invoice price of P1,000,000 and credit terms of 2/10, n/30. Laguna records merchandise purchases using the NET method. The company missed the December 30, 2026 discount deadline and paid the full P1,000,000 on January 5, 2027. What are (1) the cost of the merchandise recorded on December 20, 2026, and (2) the Purchase Discounts Lost recognized in 2026 profit or loss?",
+    "options": [
+      "(1) P980,000; (2) P20,000",
+      "(1) P980,000; (2) P0",
+      "(1) P1,000,000; (2) P0",
+      "(1) P1,000,000; (2) P20,000"
+    ],
+    "answer": 0,
+    "explanation": "Under the NET method of recording purchase discounts:\n1. On December 20, 2026, inventory (or purchases) and accounts payable are recorded net of the available 2% cash discount:\n P1,000,000 x 98% = P980,000.\n2. The 10-day discount period expired on December 30, 2026—BEFORE the December 31, 2026 reporting date. Therefore, at December 31, 2026, Laguna must record an adjusting entry to accrue the lapsed discount:\n Dr Purchase Discounts Lost P20,000; Cr Accounts Payable P20,000.\nThus, Purchase Discounts Lost recognized in 2026 profit or loss is P20,000 (not deferred to the January 5, 2027 payment date).\n\nP980,000/P0 wrongly defers the lapsed discount until payment in 2027. P1,000,000 reflects the gross method rather than the net method.",
+    "difficulty": "easy",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)",
+    "reference": "PAS 2 par. 11; Accrual Basis"
+  },
+  {
+    "id": "far-378",
+    "category": "problem",
+    "question": "Bohol Department Store uses the FIFO retail inventory method. Its 2026 records show:\n- Beginning inventory: Cost P400,000; Retail P640,000\n- Net purchases: Cost P2,650,000; Retail P3,800,000\n- Freight-in: P80,000\n- Net markups: P300,000\n- Net markdowns: P200,000\n- Net sales: P3,640,000\n- Normal shrinkage (at retail): P100,000\nUnder the FIFO retail inventory method, what is the estimated cost of ending inventory at December 31, 2026?",
+    "options": [
+      "P528,000",
+      "P560,000",
+      "P551,542",
+      "P630,000"
+    ],
+    "answer": 1,
+    "explanation": "Under the FIFO retail inventory method, the cost-to-retail ratio is computed using ONLY current-period purchases (excluding beginning inventory) and includes BOTH net markups and net markdowns:\n1. Current-period cost: Net purchases P2,650,000 + Freight-in P80,000 = P2,730,000.\n2. Current-period retail: Net purchases P3,800,000 + Net markups P300,000 - Net markdowns P200,000 = P3,900,000.\n3. FIFO cost ratio: P2,730,000 / P3,900,000 = 70%.\n4. Goods available for sale at retail: Beginning P640,000 + Current-period P3,900,000 = P4,540,000.\n5. Ending inventory at retail: P4,540,000 - Net sales P3,640,000 - Normal shrinkage P100,000 = P800,000.\n6. Estimated ending inventory at FIFO cost: P800,000 x 70% = P560,000.\n\nP551,542 uses the AVERAGE retail cost ratio ((P400,000 + P2,730,000) / P4,540,000 = 68.943%). P528,000 excludes net markdowns from the FIFO denominator (66.58% x P800,000 ≈ P532,683, or miscomputes ratio). P630,000 forgets to deduct the P100,000 normal shrinkage from ending inventory at retail (P900,000 x 70%).",
+    "difficulty": "medium",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)",
+    "reference": "PAS 2 par. 21–22 (Retail Inventory Method — FIFO)"
+  },
+  {
+    "id": "far-379",
+    "category": "problem",
+    "question": "A flood destroyed Cavite Hardware's warehouse on August 31, 2026. Accounting records from January 1 to August 31, 2026 show:\n- Merchandise inventory, January 1, 2026: P500,000\n- Net purchases: P3,700,000\n- Gross sales: P4,620,000\n- Sales returns: P120,000\n- Sales discounts: P80,000\nCavite consistently prices merchandise at a 25% markup on COST. Goods costing P180,000 were out on consignment with a dealer and were undamaged; damaged goods recovered from the warehouse have a net realizable value of P40,000. Using the gross profit method, what is the estimated inventory flood loss?",
+    "options": [
+      "P444,000",
+      "P605,000",
+      "P380,000",
+      "P560,000"
+    ],
+    "answer": 2,
+    "explanation": "Step 1 — Goods available for sale: P500,000 + P3,700,000 = P4,200,000.\nStep 2 — Net sales for the gross profit method (deduct sales returns, which represent physical goods returned, but DO NOT deduct sales discounts, which are price concessions that do not reduce the physical volume of goods sold):\nNet sales = P4,620,000 - P120,000 = P4,500,000.\nStep 3 — Estimated COGS (25% markup on cost means Sales = 125% of Cost):\nEstimated COGS = P4,500,000 / 1.25 = P3,600,000.\nStep 4 — Estimated total ending inventory before the flood:\nP4,200,000 - P3,600,000 = P600,000.\nStep 5 — Estimated flood loss:\n- Less undamaged goods out on consignment: (P180,000)\n- Less salvage value (NRV) of damaged warehouse goods: (P40,000)\n- Estimated inventory flood loss = P600,000 - P180,000 - P40,000 = P380,000.\n\nP444,000 wrongly deducts the P80,000 sales discounts (Net sales P4,420,000 / 1.25 = P3,536,000 COGS -> loss P444,000). P605,000 wrongly treats 25% as gross profit on SALES instead of markup on cost (COGS = P4,500,000 x 75% = P3,375,000 -> loss P605,000). P560,000 forgets to subtract the P180,000 undamaged consigned goods.",
+    "difficulty": "medium",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)",
+    "reference": "Gross Profit Method of Inventory Estimation"
+  },
+  {
+    "id": "far-380",
+    "category": "problem",
+    "question": "At December 31, 2026, Ilocos Garments holds two types of raw materials:\n- Cotton fabric: historical cost P2,000,000; current replacement cost P1,650,000. The finished shirts into which the cotton fabric will be incorporated are expected to be sold BELOW cost (selling price less conversion and selling costs equals P1,650,000).\n- Denim cloth: historical cost P1,200,000; current replacement cost P1,050,000. The finished jackets into which the denim cloth will be incorporated are expected to be sold AT A PROFIT (well above cost).\nUnder PAS 2, at what total amount should Ilocos report these raw materials on December 31, 2026?",
+    "options": [
+      "P2,700,000",
+      "P3,200,000",
+      "P3,050,000",
+      "P2,850,000"
+    ],
+    "answer": 3,
+    "explanation": "Under PAS 2 par. 32, raw materials held for use in production are NOT written down below cost if the finished products in which they will be incorporated are expected to be sold at or above cost. However, when a decline in material prices indicates that the cost of the finished products exceeds net realizable value, the materials are written down to net realizable value (with replacement cost often being the best available measure):\n- Cotton fabric (finished shirts sold BELOW cost): write down to replacement cost / NRV = P1,650,000 (write-down of P350,000).\n- Denim cloth (finished jackets sold ABOVE cost): DO NOT write down; keep at historical cost = P1,200,000.\nTotal raw materials carrying amount = P1,650,000 + P1,200,000 = P2,850,000.\n\nP2,700,000 wrongly writes down the denim cloth to replacement cost despite profitable finished jackets. P3,200,000 fails to write down the cotton fabric. P3,050,000 writes down denim instead of cotton.",
+    "difficulty": "medium",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)",
+    "reference": "PAS 2 par. 32"
+  },
+  {
+    "id": "far-381",
+    "category": "problem",
+    "question": "Samar Plastics has a normal production capacity of 100,000 units per year. Due to an unusual surge in demand during 2026, actual production jumped to 125,000 units (abnormally high production). During 2026, Samar had no beginning inventory, incurred variable production costs of P60 per unit and fixed production overhead of P2,500,000, and sold 105,000 units (leaving 20,000 units in ending inventory). Under PAS 2, what is the cost of Samar's ending inventory at December 31, 2026?",
+    "options": [
+      "P1,600,000",
+      "P1,700,000",
+      "P1,200,000",
+      "P1,500,000"
+    ],
+    "answer": 0,
+    "explanation": "Under PAS 2 par. 13, fixed production overhead is normally allocated based on normal capacity, EXCEPT in periods of abnormally HIGH production, when the amount of fixed overhead allocated to each unit is DECREASED (by dividing by actual production) so that inventories are not measured above actual cost:\n- Fixed overhead per unit = P2,500,000 / 125,000 actual units = P20/unit.\n (Using normal capacity of 100,000 units would give P25/unit x 125,000 = P3,125,000 allocated, exceeding the actual P2,500,000 incurred!)\n- Total production cost per unit = P60 variable + P20 fixed = P80/unit.\n- Ending inventory (20,000 units) = 20,000 x P80 = P1,600,000.\n\nP1,700,000 wrongly allocates fixed overhead using normal capacity (P25/unit -> 20,000 x P85), overvaluing inventory above cost. P1,200,000 omits fixed production overhead altogether (variable costing is not permitted under PAS 2). P1,500,000 miscomputes unit cost as P75.",
+    "difficulty": "hard",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)",
+    "reference": "PAS 2 par. 13"
+  },
+  {
+    "id": "far-382",
+    "category": "problem",
+    "question": "Tagaytay Land Corp., a real estate developer, acquired a tract of raw land for P18,000,000 and spent P6,000,000 on grading, roads, and drainage to subdivide it into three classes of residential lots held as inventory:\n- Class A: 20 lots priced at P1,000,000 per lot\n- Class B: 30 lots priced at P400,000 per lot\n- Class C: 40 lots priced at P200,000 per lot\nDuring 2026, Tagaytay sold 12 Class A lots, 20 Class B lots, and 10 Class C lots. Using the relative sales value method, what is the cost of the UNSOLD lots (ending inventory) at December 31, 2026?",
+    "options": [
+      "P13,200,000",
+      "P10,800,000",
+      "P12,800,000",
+      "P8,100,000"
+    ],
+    "answer": 1,
+    "explanation": "Step 1 — Total joint inventory cost: P18,000,000 + P6,000,000 = P24,000,000.\nStep 2 — Total relative sales value of all lots:\n- Class A: 20 x P1,000,000 = P20,000,000\n- Class B: 30 x P400,000 = P12,000,000\n- Class C: 40 x P200,000 = P8,000,000\n- Total sales value = P40,000,000.\nStep 3 — Cost-to-sales-value ratio: P24,000,000 / P40,000,000 = 60%.\nStep 4 — Cost of UNSOLD lots at December 31, 2026:\n- Class A unsold (20 - 12 = 8 lots): 8 x P1,000,000 x 60% = P4,800,000\n- Class B unsold (30 - 20 = 10 lots): 10 x P400,000 x 60% = P2,400,000\n- Class C unsold (40 - 10 = 30 lots): 30 x P200,000 x 60% = P3,600,000\n- Total ending inventory = P4,800,000 + P2,400,000 + P3,600,000 = P10,800,000.\n\nP13,200,000 is the cost of lots SOLD (P24,000,000 - P10,800,000), not ending inventory. P12,800,000 allocates cost evenly per lot (48/90 x P24,000,000) instead of by relative sales value. P8,100,000 omits the P6,000,000 subdivision development costs (P18,000,000 / P40,000,000 = 45% x P18,000,000 unsold sales value).",
+    "difficulty": "hard",
+    "topic": "Inventories & Cost of Goods Sold (PAS 2)",
+    "reference": "PAS 2 par. 14 (Relative Sales Value Allocation)"
+  },
+  {
+    "id": "far-383",
+    "category": "theory",
+    "question": "While testing a newly installed packaging line in 2026 to verify that it functions properly before commercial operation, Pampanga Foods produced sample packs costing P120,000 and sold them for P150,000. Under PAS 16 (as amended for Proceeds before Intended Use), how should Pampanga account for the P150,000 sales proceeds and the P120,000 production cost?",
+    "options": [
+      "Deduct the net proceeds of P30,000 from the capitalized cost of the packaging line",
+      "Capitalize the P120,000 testing production cost into the machine and recognize P150,000 as other income",
+      "Recognize the P150,000 sales proceeds and the P120,000 cost of producing those items in profit or loss in accordance with applicable standards (such as PFRS 15 and PAS 2)",
+      "Defer the P30,000 net proceeds as a liability and amortize it over the machine's useful life"
+    ],
+    "answer": 2,
+    "explanation": "Under the 2020 Amendments to PAS 16 (Property, Plant and Equipment—Proceeds before Intended Use, par. 17(e) and 20A), an entity is PROHIBITED from deducting from the cost of an item of PPE any proceeds received from selling items produced while bringing that asset to the location and condition necessary for it to operate as intended. Instead, the entity recognizes the proceeds from selling such items (P150,000) and the cost of producing those items (P120,000, measured under PAS 2) directly in PROFIT OR LOSS. Deducting net proceeds from PPE cost was the old pre-2022 practice that the amendment eliminated.",
+    "difficulty": "easy",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)",
+    "reference": "PAS 16 par. 17(e) & 20A"
+  },
+  {
+    "id": "far-384",
+    "category": "theory",
+    "question": "Makati Properties carries an office building as an investment property under the PAS 40 FAIR VALUE model (carrying amount P80,000,000 on December 31, 2025). On July 1, 2026, Makati moves its corporate headquarters into the entire building, transferring it to owner-occupied PPE. On July 1, 2026, the building's fair value is P88,000,000. Under PAS 40, how should Makati account for this transfer?",
+    "options": [
+      "Transfer the building at P80,000,000 carrying amount and ignore the P8,000,000 fair value increase",
+      "Transfer the building at P88,000,000 deemed cost for PAS 16 and recognize the P8,000,000 increase in other comprehensive income (revaluation surplus)",
+      "Restate the building back to its original historical cost less accumulated depreciation under PAS 16",
+      "Measure the building at its P88,000,000 fair value on July 1, 2026 as its deemed cost for subsequent accounting under PAS 16, and recognize the P8,000,000 fair value gain in 2026 profit or loss"
+    ],
+    "answer": 3,
+    "explanation": "Under PAS 40 par. 60, for a transfer FROM investment property carried at fair value TO owner-occupied property (or inventories), the property's DEEMED COST for subsequent accounting under PAS 16 (or PAS 2) is its FAIR VALUE at the date of change in use (P88,000,000). Because the property was still measured under the PAS 40 fair value model up to the transfer date, the P8,000,000 increase from P80,000,000 to P88,000,000 is recognized in PROFIT OR LOSS (not OCI). Revaluation surplus in OCI applies to the reverse transfer—from owner-occupied PPE (cost model) TO investment property at fair value (PAS 40 par. 61).",
+    "difficulty": "medium",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)",
+    "reference": "PAS 40 par. 60"
+  },
+  {
+    "id": "far-385",
+    "category": "problem",
+    "question": "On January 1, 2025, Nueva Ecija Solar Corp. acquired solar panels for P5,000,000 (5-year useful life, no residual value, straight-line depreciation) and received a P1,000,000 government grant, which it deducted directly from the carrying amount of the asset. On January 1, 2027, after recording depreciation for 2025 and 2026, Nueva Ecija failed to meet a grant condition and had to repay the entire P1,000,000 grant. Under PAS 20, what are (1) the immediate catch-up depreciation recognized on January 1, 2027, and (2) the TOTAL depreciation expense for 2027?",
+    "options": [
+      "(1) P400,000; (2) P1,400,000",
+      "(1) P0; (2) P1,133,333",
+      "(1) P400,000; (2) P1,200,000",
+      "(1) P200,000; (2) P1,200,000"
+    ],
+    "answer": 0,
+    "explanation": "Under PAS 20 par. 32, repayment of a government grant related to an asset that was deducted from the asset's carrying amount is accounted for as a change in accounting estimate by: (a) increasing the carrying amount of the asset by the repayment (P1,000,000), and (b) recognizing IMMEDIATELY in profit or loss the cumulative additional depreciation that would have been recognized to date in the absence of the grant:\n- Annual depreciation with grant: (P5,000,000 - P1,000,000) / 5 = P800,000/year.\n- Annual depreciation without grant: P5,000,000 / 5 = P1,000,000/year.\n- Cumulative additional depreciation for 2025 and 2026 (2 years): 2 x (P1,000,000 - P800,000) = P400,000 (recognized immediately on January 1, 2027).\n- Normal 2027 depreciation on the restored carrying amount: P1,000,000.\n- Total 2027 depreciation expense = P400,000 + P1,000,000 = P1,400,000.\n\nP0/P1,133,333 spreads the entire P1,000,000 repayment prospectively over the remaining 3 years ((P2,400,000 + P1,000,000)/3), ignoring PAS 20 par. 32's mandatory immediate catch-up rule. P400,000/P1,200,000 keeps normal 2027 depreciation at P800,000 instead of P1,000,000.",
+    "difficulty": "easy",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)",
+    "reference": "PAS 20 par. 32"
+  },
+  {
+    "id": "far-386",
+    "category": "problem",
+    "question": "On January 1, 2026, Cagayan de Oro Cement borrowed P10,000,000 specifically at 10% annual interest to construct a new kiln (a qualifying asset). Construction ran throughout 2026 EXCEPT from May 1 to July 31, 2026 (3 months), when all work was halted due to a prolonged labor strike. Unused proceeds of the specific loan were temporarily invested and earned interest income of P180,000 during the 9 active construction months and P45,000 during the 3-month strike. Under PAS 23, what amount of borrowing costs should Cagayan de Oro capitalize to the kiln in 2026?",
+    "options": [
+      "P775,000",
+      "P570,000",
+      "P525,000",
+      "P750,000"
+    ],
+    "answer": 1,
+    "explanation": "Under PAS 23 par. 20–21, capitalization of borrowing costs MUST BE SUSPENDED during extended periods in which active development of a qualifying asset is interrupted (a prolonged labor strike is NOT a necessary technical/administrative delay). Under PAS 23 par. 12, for specific borrowings, capitalizable borrowing costs equal actual borrowing costs incurred during active construction LESS any investment income earned on the temporary investment of those borrowings during the capitalization period:\n- Active construction period in 2026: 12 - 3 = 9 months.\n- Actual interest during active period: P10,000,000 x 10% x 9/12 = P750,000.\n- Less temporary investment income earned during active period: (P180,000).\n- Capitalized borrowing costs = P750,000 - P180,000 = P570,000.\n(The P250,000 interest incurred and P45,000 investment income earned during the 3-month strike are recognized directly in profit or loss.)\n\nP775,000 fails to suspend capitalization during the strike (P1,000,000 - P225,000). P525,000 wrongly deducts the P45,000 strike-period investment income from capitalized costs. P750,000 omits deducting the P180,000 temporary investment income.",
+    "difficulty": "medium",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)",
+    "reference": "PAS 23 par. 12 & 20–21"
+  },
+  {
+    "id": "far-387",
+    "category": "problem",
+    "question": "Laoag Logistics exchanged an old delivery truck (cost P1,800,000; accumulated depreciation P1,050,000; fair value P900,000) for a similar delivery truck owned by Vigan Transport (fair value P820,000) and received P80,000 cash. The configuration of cash flows of the received truck does not differ significantly from the old truck, so the exchange LACKS commercial substance. Under PAS 16, what are (1) the initial cost of the new truck and (2) the gain on exchange recognized by Laoag?",
+    "options": [
+      "(1) P820,000; (2) P150,000",
+      "(1) P750,000; (2) P80,000",
+      "(1) P670,000; (2) P0",
+      "(1) P830,000; (2) P0"
+    ],
+    "answer": 2,
+    "explanation": "Under PAS 16 par. 24, when a non-monetary exchange LACKS commercial substance, the acquired item of PPE is NOT measured at fair value; instead, its cost is measured at the CARRYING AMOUNT of the asset given up, adjusted for any cash paid or received, and NO gain or loss is recognized:\n- Carrying amount of old truck given up: P1,800,000 - P1,050,000 = P750,000\n- Less cash received: (P80,000)\n- Initial cost of new truck = P670,000\n- Gain on exchange = P0.\n\nP820,000/P150,000 applies commercial-substance (fair value) accounting. P750,000/P80,000 wrongly recognizes the cash received as a gain. P830,000 adds the P80,000 cash received instead of subtracting it (adding applies when cash is PAID).",
+    "difficulty": "medium",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)",
+    "reference": "PAS 16 par. 24–25"
+  },
+  {
+    "id": "far-388",
+    "category": "problem",
+    "question": "On January 1, 2026, Bukidnon Livestock owned a herd of 100 two-year-old dairy heifers. No heifers were purchased, sold, or born during 2026. Fair values less costs to sell per animal were:\n- 2-year-old heifer on January 1, 2026: P45,000\n- 2-year-old heifer on December 31, 2026: P49,000\n- 3-year-old heifer on December 31, 2026: P58,000\nUnder PAS 41, how is the P1,300,000 total fair value gain for 2026 disaggregated between (1) price change and (2) physical change?",
+    "options": [
+      "(1) Price change P900,000; (2) Physical change P400,000",
+      "(1) Price change P400,000; (2) Physical change P1,300,000",
+      "(1) Price change P1,300,000; (2) Physical change P0",
+      "(1) Price change P400,000; (2) Physical change P900,000"
+    ],
+    "answer": 3,
+    "explanation": "PAS 41 par. 51 encourages separating the change in fair value less costs to sell into price change and physical change:\n- Price change (hold age constant at 2 years old; change the date from Jan 1 to Dec 31):\n 100 animals x (P49,000 - P45,000) = P400,000.\n- Physical change (hold date constant at Dec 31; change age from 2 years old to 3 years old):\n 100 animals x (P58,000 - P49,000) = P900,000.\nCheck: P400,000 + P900,000 = P1,300,000 total gain [100 x (P58,000 - P45,000)].\n\nP900,000/P400,000 swaps the two components. P400,000/P1,300,000 double-counts the price change inside physical change. P1,300,000/P0 ignores biological growth (aging from 2 to 3 years).",
+    "difficulty": "hard",
+    "topic": "PPE, Borrowing Costs, Investment Property & Biological Assets (PAS 16/20/23/40/41)",
+    "reference": "PAS 41 par. 26 & 51"
+  },
+  {
+    "id": "far-389",
+    "category": "theory",
+    "question": "In 2026, Pasig Retail enters into a 3-year Software-as-a-Service (SaaS) cloud computing contract that gives it only a right to access the supplier's application software over the internet (Pasig does not control the underlying software). Pasig pays a third-party IT consultant P600,000 to configure settings in the cloud software; this work creates no separate software code controlled by Pasig. Under PAS 38 and the IFRS Interpretations Committee Agenda Decision on Configuration or Customisation Costs in a Cloud Computing Arrangement, how should Pasig account for the P600,000 fee?",
+    "options": [
+      "Expense the P600,000 as the configuration services are received, because Pasig does not control an intangible asset and the services are distinct from the SaaS supplier's access service",
+      "Capitalize the P600,000 as an intangible asset and amortize it over the 3-year SaaS contract term",
+      "Capitalize the P600,000 as a right-of-use asset under PFRS 16",
+      "Capitalize the P600,000 as an indefinite-life intangible asset tested annually for impairment"
+    ],
+    "answer": 0,
+    "explanation": "Under the April 2021 IFRS Interpretations Committee (IFRIC) Agenda Decision applying PAS 38, a SaaS arrangement giving the customer merely a right to receive future access to the supplier's cloud software is a service contract, NOT a software intangible asset or a lease under PFRS 16. Because the configuration work does not create a resource controlled by the customer separate from the cloud software, no intangible asset is recognized under PAS 38. Since a third-party consultant performed distinct configuration services, Pasig recognizes the P600,000 as an EXPENSE when those services are received (it would be recognized as a prepayment over the SaaS term only if performed by the SaaS supplier or its subcontractor and NOT distinct from the cloud access).",
+    "difficulty": "easy",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)",
+    "reference": "PAS 38 par. 13 & 69; IFRIC Agenda Decision (April 2021)"
+  },
+  {
+    "id": "far-390",
+    "category": "theory",
+    "question": "Under PAS 36 (Impairment of Assets), how is a CORPORATE ASSET (such as a corporate headquarters building that does not generate cash inflows independently of other assets) tested for impairment when a portion of its carrying amount CANNOT be allocated on a reasonable and consistent basis to an individual cash-generating unit (CGU)?",
+    "options": [
+      "Write off the unallocable corporate asset immediately to profit or loss whenever any CGU is impaired",
+      "Exclude the corporate asset permanently from impairment testing and test it only upon disposal",
+      "First test the individual CGU without the corporate asset; then identify the smallest group of CGUs that includes the CGU under review and to which a portion of the corporate asset CAN be allocated on a reasonable and consistent basis, and test that larger group (including the corporate asset) for impairment",
+      "Allocate the corporate asset equally across all CGUs regardless of size or usage"
+    ],
+    "answer": 2,
+    "explanation": "PAS 36 par. 102 prescribes a two-step test when a portion of a corporate asset's carrying amount CANNOT be allocated on a reasonable and consistent basis to an individual CGU: (1) compare the carrying amount of the individual CGU (excluding the corporate asset) with its recoverable amount and recognize any impairment loss; (2) identify the smallest group of CGUs that includes the CGU under review and to which a portion of the corporate asset CAN be allocated on a reasonable and consistent basis, compare that group's carrying amount (including the allocated corporate asset) with its recoverable amount, and recognize any additional impairment loss under par. 104. Arbitrary equal allocation violates the 'reasonable and consistent basis' requirement.",
+    "difficulty": "medium",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)",
+    "reference": "PAS 36 par. 100–102"
+  },
+  {
+    "id": "far-391",
+    "category": "problem",
+    "question": "On January 1, 2024, Panay Maritime acquired a port crane for P5,000,000 (10-year useful life, no residual value, straight-line depreciation, cost model). On December 31, 2025, after recording two years of depreciation, the crane was impaired to a recoverable amount of P2,800,000 (remaining useful life unchanged at 8 years). On December 31, 2027, after recording depreciation for 2026 and 2027, favorable shipping demand increased the crane's recoverable amount to P3,500,000. Under PAS 36, what reversal of impairment loss should Panay recognize in 2027 profit or loss?",
+    "options": [
+      "P1,400,000",
+      "P1,200,000",
+      "P700,000",
+      "P900,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1 — Carrying amount on December 31, 2027 before reversal:\n- Post-impairment carrying amount on December 31, 2025: P2,800,000 (remaining life 8 years).\n- Revised annual depreciation (2026 and 2027): P2,800,000 / 8 = P350,000/year.\n- Carrying amount on December 31, 2027 before reversal: P2,800,000 - (2 x P350,000) = P2,100,000.\n\nStep 2 — Determine the PAS 36 par. 117 reversal ceiling (what carrying amount would have been at December 31, 2027 had NO impairment ever occurred):\n- Original annual depreciation: P5,000,000 / 10 = P500,000/year.\n- Unimpaired carrying amount after 4 years (2024–2027): P5,000,000 - (4 x P500,000) = P3,000,000.\n\nStep 3 — Compute reversal gain:\n- New carrying amount = lower of recoverable amount (P3,500,000) and ceiling (P3,000,000) = P3,000,000.\n- Reversal of impairment loss = P3,000,000 - P2,100,000 = P900,000.\n\nP1,400,000 ignores the ceiling (P3,500,000 - P2,100,000). P1,200,000 wrongly caps the reversal at the full 2025 impairment loss (P4,000,000 - P2,800,000) without accounting for the lower depreciation taken in 2026–2027. P700,000 compares P2,800,000 to P2,100,000.",
+    "difficulty": "hard",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)",
+    "reference": "PAS 36 par. 117–119"
+  },
+  {
+    "id": "far-392",
+    "category": "problem",
+    "question": "During 2026, Cebu MedTech internally developed proprietary diagnostic software. Project costs were:\n- January 1 – March 31, 2026 (research and feasibility before technical feasibility was established): P450,000\n- April 1 – September 30, 2026 (after all six PAS 38 par. 57 development criteria were met):\n  - Direct developer salaries and coding costs: P1,100,000\n  - Software testing and debugging prior to launch: P280,000\n  - Legal and patent registration fees for the software: P70,000\n  - Training of hospital staff to operate the software: P120,000\n  - Allocated general administrative overhead: P90,000\n- October 1, 2026: software was available for use (estimated useful life 5 years, no residual value, straight-line amortization)\n- October 1 – December 31, 2026: initial operating losses while building market demand: P160,000\nUnder PAS 38, what are (1) the initial capitalized cost of the software and (2) its carrying amount at December 31, 2026?",
+    "options": [
+      "(1) P1,450,000; (2) P1,377,500",
+      "(1) P1,570,000; (2) P1,491,500",
+      "(1) P1,660,000; (2) P1,577,000",
+      "(1) P1,450,000; (2) P1,160,000"
+    ],
+    "answer": 0,
+    "explanation": "Under PAS 38 par. 54, 57, and 66–67, only directly attributable development costs incurred AFTER all six capitalization criteria are met may be capitalized; research costs (P450,000), staff training (P120,000), general administrative overhead (P90,000), and initial operating losses (P160,000) are expensed:\n- Capitalized cost = Direct developer salaries P1,100,000 + Testing/debugging P280,000 + Registration fees P70,000 = P1,450,000.\n- Amortization begins when the asset is available for use (October 1, 2026 = 3 months in 2026):\n 2026 amortization = (P1,450,000 / 5 years) x 3/12 = P72,500.\n- Carrying amount at December 31, 2026 = P1,450,000 - P72,500 = P1,377,500.\n\nP1,570,000 wrongly capitalizes staff training (P120,000). P1,660,000 wrongly capitalizes both staff training and general administrative overhead. P1,160,000 takes a full year of amortization (P290,000) instead of 3 months.",
+    "difficulty": "medium",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)",
+    "reference": "PAS 38 par. 54, 57, 66–67 & 97"
+  },
+  {
+    "id": "far-393",
+    "category": "problem",
+    "question": "At December 31, 2026, Zamboanga Canning tested a specialized processing line (carrying amount P5,000,000; fair value less costs of disposal P3,400,000) for impairment. Management prepared a 3-year cash flow projection (end-of-year cash flows, pre-tax discount rate 10%):\n- Gross cash inflows from operating the line in its current condition: P2,200,000 per year\n- Day-to-day maintenance and operating cash outflows: P600,000 per year\n- Net disposal proceeds at the end of Year 3: P400,000\nManagement's projection also listed: income tax payments of P300,000 per year; interest payments on the equipment loan of P150,000 per year; and an uncommitted future upgrade in Year 2 costing P500,000 that would boost Year 3 inflows by P800,000. Present value factors at 10% for 3 periods: PV of an ordinary annuity of 1 = 2.4869; PV of 1 = 0.7513. Using the given factors, what impairment loss should Zamboanga recognize under PAS 36?",
+    "options": [
+      "P1,600,000",
+      "P720,440",
+      "P1,466,510",
+      "P532,615"
+    ],
+    "answer": 1,
+    "explanation": "Under PAS 36 par. 39, 44, and 50, cash flow projections for value in use MUST EXCLUDE: (a) income tax receipts/payments (P300,000/yr), (b) cash flows from financing activities such as loan interest (P150,000/yr), and (c) cash outflows/inflows from future uncommitted restructurings or asset enhancements (Year 2 upgrade P500,000 and resulting Year 3 extra inflow P800,000):\n- Eligible annual net pre-tax operating cash flow (current condition): P2,200,000 - P600,000 = P1,600,000.\n- Value in use:\n PV of operating inflows = P1,600,000 x 2.4869 = P3,979,040\n PV of Year 3 disposal proceeds = P400,000 x 0.7513 = P300,520\n Total Value in Use = P3,979,040 + P300,520 = P4,279,560.\n- Recoverable amount = higher of FVLCD (P3,400,000) and Value in Use (P4,279,560) = P4,279,560.\n- Impairment loss = Carrying amount P5,000,000 - Recoverable amount P4,279,560 = P720,440.\n\nP1,600,000 wrongly uses the lower FVLCD (P3,400,000) instead of the higher value in use. P1,466,510 wrongly deducts the P300,000 annual income taxes from operating cash flows (P1,300,000 x 2.4869 + P300,520 = P3,533,490). P532,615 wrongly includes the uncommitted Year 2 upgrade and Year 3 incremental inflows.",
+    "difficulty": "hard",
+    "topic": "Intangible Assets & Impairment of Assets (PAS 38, PAS 36)",
+    "reference": "PAS 36 par. 18, 39, 44 & 50"
+  },
+  {
+    "id": "far-394",
+    "category": "theory",
+    "question": "Under PFRS 16, how does a LESSOR distinguish a finance lease from an operating lease?",
+    "options": [
+      "A lease is a finance lease only if legal title to the underlying asset automatically transfers to the lessee by the end of the lease term",
+      "A lessor accounts for all leases as finance leases unless the lease term is 12 months or less",
+      "A lease is classified as a finance lease if it transfers substantially all the risks and rewards incidental to ownership of an underlying asset, even if legal title is not transferred",
+      "A lease is classified as an operating lease whenever the lessor retains responsibility for insuring the underlying asset"
+    ],
+    "answer": 2,
+    "explanation": "Unlike lessees (who apply a single right-of-use model with limited short-term and low-value exemptions), lessors under PFRS 16 par. 61–63 still classify each lease as either a finance lease or an operating lease. A lease is a FINANCE LEASE if it transfers substantially all the risks and rewards incidental to ownership of an underlying asset—whether or not legal title is eventually transferred (for example, when the lease term covers the major part of the asset's economic life, the present value of lease payments amounts to substantially all of the asset's fair value, or the asset is so specialized that only the lessee can use it without major modifications). The short-term exemption applies to lessees, not lessors.",
+    "difficulty": "easy",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)",
+    "reference": "PFRS 16 par. 61–63"
+  },
+  {
+    "id": "far-395",
+    "category": "theory",
+    "question": "Taguig Corp. grants a senior executive a share-based payment award in which the EXECUTIVE (counterparty) has the right to choose whether to settle the award in cash (indexed to share price) or by receiving Taguig's ordinary shares. Under PFRS 2, how should Taguig account for this award?",
+    "options": [
+      "Account for the entire award as an equity-settled transaction unless Taguig has a past practice of settling in cash",
+      "Account for the entire award as a cash-settled liability only, ignoring any equity component",
+      "Defer recognition of any expense until the executive exercises the choice at settlement date",
+      "Account for the award as a compound financial instrument with a debt component (the executive's right to demand cash) and an equity component (the executive's right to demand shares, measured as the residual fair value at grant date)"
+    ],
+    "answer": 3,
+    "explanation": "Under PFRS 2 par. 34–38, when the COUNTERPARTY (employee) has the choice of settlement in cash or equity instruments, the entity has granted a COMPOUND FINANCIAL INSTRUMENT comprising: (1) a debt component (measured at the fair value of the cash alternative and remeasured to fair value at each reporting date like a cash-settled award), and (2) an equity component (measured at grant date as the excess, if any, of the fair value of the equity alternative over the fair value of the cash alternative, and NOT subsequently remeasured). By contrast, treating the award as equity-settled unless there is a present obligation/past practice to settle in cash applies when the ENTITY—not the employee—holds the choice of settlement (PFRS 2 par. 41–43).",
+    "difficulty": "medium",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)",
+    "reference": "PFRS 2 par. 34–38 & 41–43"
+  },
+  {
+    "id": "far-396",
+    "category": "problem",
+    "question": "On January 1, 2026, Ortigas Realty (lessor) leased a commercial unit to a retail tenant under a 5-year operating lease. As a lease incentive, the tenant pays no rent for the first 6 months (January–June 2026) and thereafter pays P120,000 per month for the remaining 54 months. On January 1, 2026, Ortigas paid P180,000 of brokerage commissions (initial direct costs) to obtain the lease. Ignoring building depreciation, what is the NET impact of this lease on Ortigas's 2026 profit or loss?",
+    "options": [
+      "P1,260,000",
+      "P1,296,000",
+      "P540,000",
+      "P1,116,000"
+    ],
+    "answer": 0,
+    "explanation": "Under PFRS 16 par. 81, a lessor recognizes lease payments from operating leases as income on a straight-line basis (unless another systematic basis is more representative), spreading the rent-free incentive over the entire 5-year lease term:\n- Total lease payments over 5 years: 54 months x P120,000 = P6,480,000.\n- 2026 rental income: P6,480,000 / 5 years = P1,296,000.\n\nUnder PFRS 16 par. 83, a lessor adds initial direct costs incurred in obtaining an operating lease (P180,000) to the carrying amount of the underlying asset and recognizes them as an expense over the lease term on the same basis as the lease income:\n- 2026 amortization of initial direct costs: P180,000 / 5 years = P36,000.\n\nNet impact on 2026 profit or loss = P1,296,000 - P36,000 = P1,260,000.\n\nP1,296,000 omits amortizing the initial direct costs. P1,116,000 wrongly expenses the entire P180,000 brokerage commission in 2026 (P1,296,000 - P180,000). P540,000 recognizes only the 6 months of cash collected in 2026 (P720,000) minus the full P180,000 commission.",
+    "difficulty": "medium",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)",
+    "reference": "PFRS 16 par. 81 & 83"
+  },
+  {
+    "id": "far-397",
+    "category": "problem",
+    "question": "On January 1, 2024, Albay Logistics entered into a 5-year lease for 2,000 square meters of warehouse space. On January 1, 2026 (with 3 years remaining), the right-of-use (ROU) asset had a carrying amount of P2,400,000 and the lease liability had a carrying amount of P2,577,100. On January 1, 2026, Albay and the lessor modified the lease to reduce the leased space by 50% (to 1,000 square meters) for the remaining 3 years, lowering the annual lease payment to P520,000 payable every December 31. Albay's incremental borrowing rate on January 1, 2026 was 10% (PV of an ordinary annuity of 1 at 10% for 3 periods = 2.4869). Under PFRS 16, what are (1) the gain on partial lease termination recognized in 2026 profit or loss, and (2) the adjusted carrying amount of the ROU asset immediately after the modification?",
+    "options": [
+      "(1) P0; (2) P1,116,088",
+      "(1) P88,550; (2) P1,204,638",
+      "(1) P88,550; (2) P1,200,000",
+      "(1) P83,912; (2) P1,200,000"
+    ],
+    "answer": 1,
+    "explanation": "Under PFRS 16 par. 46(a), a lease modification that DECREASES the scope of a lease (reducing space by 50%) is accounted for in two steps:\n\nStep 1 — Partial termination (50% reduction in scope):\n- Derecognize 50% of ROU asset: 50% x P2,400,000 = P1,200,000 (remaining ROU = P1,200,000).\n- Derecognize 50% of lease liability: 50% x P2,577,100 = P1,288,550 (remaining liability = P1,288,550).\n- Gain on partial termination recognized in 2026 profit or loss = P1,288,550 - P1,200,000 = P88,550.\n\nStep 2 — Remeasure the remaining 50% lease liability using the revised discount rate (10%) and adjust the remaining ROU asset (par. 46(b)):\n- Remeasured lease liability = P520,000 x 2.4869 = P1,293,188.\n- Adjustment to lease liability = P1,293,188 - P1,288,550 = +P4,638.\n- Adjusted ROU asset = P1,200,000 + P4,638 = P1,204,638.\n\nP0/P1,116,088 fails to recognize a termination gain in profit or loss and dumps the entire liability change (P2,577,100 - P1,293,188 = P1,283,912) into the ROU asset. P88,550/P1,200,000 omits Step 2's remeasurement adjustment. P83,912/P1,200,000 wrongly puts the Step 2 remeasurement (-P4,638) into profit or loss instead of adjusting the ROU asset.",
+    "difficulty": "hard",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)",
+    "reference": "PFRS 16 par. 45–46"
+  },
+  {
+    "id": "far-398",
+    "category": "problem",
+    "question": "On January 1, 2025, Cebu Tech granted 1,000 equity-settled share options to each of 40 managers (40,000 options total), vesting after 3 years of continuous service (December 31, 2027), with a grant-date fair value of P30 per option. No managers left or are expected to leave. On January 1, 2026, after Cebu's share price fell, the board repriced the options by lowering the exercise price. Immediately before the modification, the fair value of the original options was P14 per option; immediately after the modification, the fair value of the repriced options was P26 per option. Under PFRS 2, what total share-based payment expense should Cebu recognize in 2026?",
+    "options": [
+      "P400,000",
+      "P560,000",
+      "P640,000",
+      "P720,000"
+    ],
+    "answer": 2,
+    "explanation": "Under PFRS 2 par. 27 and B43(a), when an entity modifies the terms of equity-settled share options in a way that increases their fair value (such as repricing downward), it must recognize:\n1. The original grant-date fair value over the original 3-year vesting period:\n (40,000 options x P30) / 3 years = P400,000 per year (in 2025, 2026, and 2027).\n2. PLUS the INCREMENTAL fair value granted—measured as the difference between the fair value of the modified options and the fair value of the original options IMMEDIATELY BEFORE and AFTER modification—recognized over the REMAINING vesting period (2 years: 2026 and 2027):\n - Incremental fair value per option: P26 - P14 = P12.\n - Total incremental fair value: 40,000 x P12 = P480,000.\n - Annual incremental expense (2026 and 2027): P480,000 / 2 years = P240,000.\n\nTotal 2026 share-based payment expense = P400,000 + P240,000 = P640,000.\n\nP400,000 ignores the incremental fair value from repricing. P560,000 spreads the P480,000 incremental fair value over the original 3 years (P160,000/yr) instead of the remaining 2 years. P720,000 wrongly recognizes the full P480,000 incremental fair value over 2 years plus uses P26 instead of P30.",
+    "difficulty": "medium",
+    "topic": "Leases & Share-Based Payments (PFRS 16, PFRS 2)",
+    "reference": "PFRS 2 par. 27 & B43(a)"
+  },
+  {
+    "id": "far-399",
+    "category": "theory",
+    "question": "At December 31, 2026, Marinduque Corp. revalues its land upward by P4,000,000 under the PAS 16 revaluation model, creating a P1,000,000 deferred tax liability (at 25%). Under PAS 12, where should Marinduque recognize the P1,000,000 deferred tax expense arising from this revaluation?",
+    "options": [
+      "In profit or loss as part of income tax expense from continuing operations",
+      "Directly against the carrying amount of the revalued land",
+      "Deferred as a prepaid asset until the land is eventually sold",
+      "In other comprehensive income (reducing the revaluation surplus), because current and deferred tax follow the accounting treatment of the underlying transaction or event"
+    ],
+    "answer": 3,
+    "explanation": "Under PAS 12 par. 58 and 61A (intraperiod tax allocation), current and deferred tax are recognized outside profit or loss if the tax relates to items that are recognized, in the same or a different period, outside profit or loss. Because a revaluation increase on PPE under PAS 16 is recognized in OTHER COMPREHENSIVE INCOME (OCI), the related P1,000,000 deferred tax MUST ALSO be recognized in OCI—resulting in a net-of-tax revaluation surplus of P3,000,000. Recognizing it in profit or loss would distort profit even though the revaluation gain itself bypassed profit or loss.",
+    "difficulty": "easy",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)",
+    "reference": "PAS 12 par. 58 & 61A"
+  },
+  {
+    "id": "far-400",
+    "category": "theory",
+    "question": "Even if a publicly listed entity operates in only ONE reportable operating segment under PFRS 8 (Operating Segments), which entity-wide disclosure is STILL REQUIRED regarding major customers?",
+    "options": [
+      "If revenues from transactions with a single external customer amount to 10% or more of total entity revenues, disclose that fact, the total amount of revenues from each such customer, and the identity of the segment(s) reporting the revenues (the customer's name need not be disclosed)",
+      "Disclose the exact legal name and credit rating of the top five customers regardless of their revenue percentage",
+      "No entity-wide disclosures apply when an entity has only a single reportable segment",
+      "Disclose major customers only when a single external customer accounts for 25% or more of total entity revenues"
+    ],
+    "answer": 0,
+    "explanation": "PFRS 8 par. 31 states that entity-wide disclosures (products and services, geographical areas, and major customers) apply to ALL entities subject to PFRS 8, INCLUDING those that have a SINGLE reportable segment. Specifically, PFRS 8 par. 34 requires that if revenues from transactions with a single external customer amount to 10% OR MORE of an entity's revenues, the entity must disclose: (1) that fact, (2) the total amount of revenues from each such customer, and (3) the identity of the segment or segments reporting the revenues. Notably, the entity is NOT required to disclose the identity (name) of the major customer. The threshold is 10%, not 25%.",
+    "difficulty": "medium",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)",
+    "reference": "PFRS 8 par. 31 & 34"
+  },
+  {
+    "id": "far-401",
+    "category": "problem",
+    "question": "At December 31, 2026, Batangas Corp. has a cumulative taxable temporary difference of P4,000,000 arising from accelerated tax depreciation. The temporary difference is scheduled to reverse P1,500,000 in 2027 and P2,500,000 in 2028. Under a tax amendment substantively enacted in December 2026, the corporate income tax rate is 25% for 2026 and 2027, and decreases to 20% effective January 1, 2028. Under PAS 12, what deferred tax liability should Batangas report at December 31, 2026?",
+    "options": [
+      "P1,000,000",
+      "P875,000",
+      "P800,000",
+      "P925,000"
+    ],
+    "answer": 1,
+    "explanation": "Under PAS 12 par. 47, deferred tax assets and liabilities are measured at the tax rates that are EXPECTED TO APPLY to the period when the asset is realized or the liability is settled, based on tax rates (and tax laws) that have been enacted or substantively enacted by the end of the reporting period:\n- 2027 reversal: P1,500,000 x 25% = P375,000\n- 2028 reversal: P2,500,000 x 20% = P500,000\nTotal Deferred Tax Liability at December 31, 2026 = P375,000 + P500,000 = P875,000.\n\nP1,000,000 wrongly applies the current 2026 rate (25%) to the entire P4,000,000. P800,000 wrongly applies the future 20% rate to the entire P4,000,000 (including the 2027 reversal). P925,000 reverses the amounts multiplied by 25% and 20% (P2,500,000 x 25% + P1,500,000 x 20%).",
+    "difficulty": "easy",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)",
+    "reference": "PAS 12 par. 47"
+  },
+  {
+    "id": "far-402",
+    "category": "problem",
+    "question": "Data for Mindanao Corp.'s defined benefit pension plan for 2026 are:\n- Defined benefit obligation (DBO), January 1, 2026: P12,000,000\n- Fair value of plan assets, January 1, 2026: P9,000,000\n- Discount rate: 6%\n- Current service cost: P1,400,000\n- Past service cost from a July 1, 2026 plan amendment (benefits vest over 5 years): P500,000\n- Actual return on plan assets during 2026: P720,000\n- Actuarial loss on DBO from changes in demographic assumptions: P350,000\nUnder PAS 19, what are (1) the defined benefit cost recognized in 2026 PROFIT OR LOSS, and (2) the net remeasurement recognized in 2026 OTHER COMPREHENSIVE INCOME (OCI)?",
+    "options": [
+      "(1) P1,680,000; (2) Loss of P170,000",
+      "(1) P2,080,000; (2) Loss of P350,000",
+      "(1) P2,080,000; (2) Loss of P170,000",
+      "(1) P1,900,000; (2) Gain of P370,000"
+    ],
+    "answer": 2,
+    "explanation": "Step 1 — Defined benefit cost in PROFIT OR LOSS (PAS 19 par. 103 & 120):\n- Current service cost: P1,400,000\n- Past service cost (recognized IMMEDIATELY in full in profit or loss regardless of whether the benefits are vested or unvested): P500,000\n- Net interest on the net defined benefit liability: (DBO P12,000,000 - Plan assets P9,000,000) x 6% = P180,000\n (Equivalently: Interest cost P720,000 - Interest income on plan assets P540,000 = P180,000)\nTotal in Profit or Loss = P1,400,000 + P500,000 + P180,000 = P2,080,000.\n\nStep 2 — Remeasurements in OTHER COMPREHENSIVE INCOME (PAS 19 par. 120 & 127):\n- Return on plan assets excluding amount included in net interest: Actual return P720,000 - Interest income (P9,000,000 x 6% = P540,000) = Gain of P180,000\n- Actuarial loss on DBO: (P350,000)\nNet remeasurement in OCI = +P180,000 - P350,000 = Loss of P170,000.\n\nP1,680,000 wrongly amortizes the P500,000 unvested past service cost over 5 years (P100,000/yr) instead of expensing it immediately. Loss of P350,000 in OCI omits the P180,000 excess return on plan assets. P1,900,000 omits net interest.",
+    "difficulty": "hard",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)",
+    "reference": "PAS 19 par. 103, 120 & 127"
+  },
+  {
+    "id": "far-403",
+    "category": "problem",
+    "question": "During the first quarter ended March 31, 2026, Davao Hardware had the following items:\n- On March 31, 2026, inventory was written down by P180,000 to its net realizable value due to a seasonal drop in prices; management expects prices to recover in the third quarter.\n- Management plans to perform a major annual factory overhaul in November 2026 estimated to cost P400,000 (no contract signed or obligation incurred as of March 31).\n- On January 1, 2026, Davao paid P240,000 for a one-year fire insurance policy covering January 1 to December 31, 2026.\n- Employees are contractually entitled to a year-end bonus of P600,000 for 2026 that is earned ratably throughout the year and can be reliably estimated.\nUnder PAS 34, what total expense from these four items should Davao recognize in its Q1 2026 interim income statement?",
+    "options": [
+      "P490,000",
+      "P210,000",
+      "P310,000",
+      "P390,000"
+    ],
+    "answer": 3,
+    "explanation": "Evaluate each item under PAS 34 (discrete-period principles with year-end measurement rules):\n1. Inventory NRV write-down (P180,000): Recognized IN FULL in Q1 2026 (PAS 34 par. B25). Even if market prices are expected to recover later in the year, an interim write-down cannot be deferred; any future recovery is recognized when it actually occurs.\n2. Planned major overhaul in November 2026 (P400,000): P0 in Q1 (PAS 34 par. 39 & B2). Planned future maintenance with no present legal or constructive obligation at March 31 is NEVER anticipated or accrued in an interim period.\n3. One-year fire insurance paid January 1 (P240,000): Benefits all four quarters -> P240,000 / 4 = P60,000 in Q1.\n4. Contractual annual employee bonus earned ratably (P600,000): Because a present legal/constructive obligation exists and can be reliably estimated (PAS 34 par. B5), accrue one quarter -> P600,000 / 4 = P150,000 in Q1.\n\nTotal Q1 2026 expense = P180,000 + P0 + P60,000 + P150,000 = P390,000.\n\nP490,000 wrongly accrues 1/4 of the planned November overhaul (P100,000). P210,000 wrongly defers the P180,000 inventory write-down because recovery is expected later. P310,000 accrues the overhaul (P100,000) while deferring the inventory write-down.",
+    "difficulty": "medium",
+    "topic": "Income Taxes, Employee Benefits, Interim & Segments (PAS 12/19/34, PFRS 8)",
+    "reference": "PAS 34 par. 28, 39, B2, B5 & B25"
+  },
+  {
+    "id": "far-404",
+    "category": "theory",
+    "question": "Under the SEC's Revised SRC Rule 68, Samar Micro-Mart is a non-publicly accountable domestic corporation with total assets of P2,400,000 and total liabilities of P1,100,000 (a micro entity). Which financial reporting frameworks may Samar Micro-Mart choose from?",
+    "options": [
+      "Full PFRS only, because all domestic stock corporations must follow Full PFRS",
+      "Cash basis of accounting only, because accrual accounting is prohibited for micro entities",
+      "Either the income tax basis or PFRS for Small Entities",
+      "PFRS for SMEs only, with no option to use the income tax basis"
+    ],
+    "answer": 2,
+    "explanation": "Under Revised SRC Rule 68, micro entities—defined as non-publicly accountable entities whose total assets AND total liabilities are both below P3,000,000—have the option to use EITHER the INCOME TAX BASIS OR PFRS FOR SMALL ENTITIES (provided the chosen basis is applied consistently and disclosed in the notes). Micro entities are not forced to adopt Full PFRS or PFRS for SMEs, nor are they restricted solely to a pure cash basis.",
+    "difficulty": "medium",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)",
+    "reference": "Revised SRC Rule 68 (Micro Entities)"
+  },
+  {
+    "id": "far-405",
+    "category": "theory",
+    "question": "Under PFRS for SMEs, when is an entity permitted to present a single combined STATEMENT OF INCOME AND RETAINED EARNINGS in place of both the statement of comprehensive income and the statement of changes in equity?",
+    "options": [
+      "Whenever the SME has total assets below P150,000,000, regardless of its equity transactions",
+      "Whenever the SME elects the cost model for property, plant and equipment, even if it issued new shares during the year",
+      "Under no circumstances, because PFRS for SMEs always requires separate statements of comprehensive income and changes in equity",
+      "Only if the ONLY changes to equity during the periods for which financial statements are presented arise from profit or loss, payment of dividends, corrections of prior period errors, and changes in accounting policy"
+    ],
+    "answer": 3,
+    "explanation": "Under PFRS for SMEs Section 3.18 and Section 6.4, an SME is permitted to present a single Statement of Income and Retained Earnings in place of the Statement of Comprehensive Income and Statement of Changes in Equity ONLY IF the sole changes to its equity during the periods presented arise from: (1) profit or loss, (2) payment of dividends, (3) corrections of prior period errors, and (4) changes in accounting policy. If the SME has ANY other comprehensive income (such as revaluation surplus or foreign translation differences) or ANY owner capital transactions (such as issuing new shares or buying treasury shares), it CANNOT use the combined statement.",
+    "difficulty": "medium",
+    "topic": "Other Reporting Frameworks (PFRS for SMEs, Small Entities & Micro)",
+    "reference": "PFRS for SMEs Sec. 3.18 & 6.4"
+  },
+  {
+    "id": "far-406",
+    "category": "theory",
+    "question": "Under PFRS 9, a DEBT financial asset (such as a corporate bond investment) shall be measured at FAIR VALUE THROUGH OTHER COMPREHENSIVE INCOME (FVOCI) if which two conditions are BOTH met?",
+    "options": [
+      "The asset is held solely to collect contractual cash flows, AND management irrevocably elects FVOCI at initial recognition",
+      "The asset is held within a business model whose objective is achieved by both collecting contractual cash flows and selling financial assets, AND its contractual terms give rise on specified dates to cash flows that are solely payments of principal and interest (SPPI)",
+      "The asset is actively traded for short-term profit, AND its fair value is reliably measurable in an active market",
+      "The asset is held within a 'hold to collect and sell' business model, regardless of whether its cash flows pass the SPPI test"
+    ],
+    "answer": 1,
+    "explanation": "Under PFRS 9 par. 4.1.2A, a financial asset is measured at FVOCI (mandatory, not an election—unless the fair value option to eliminate an accounting mismatch is chosen) if BOTH conditions are met: (a) the financial asset is held within a business model whose objective is achieved by BOTH collecting contractual cash flows AND selling financial assets; AND (b) the contractual terms give rise on specified dates to cash flows that are solely payments of principal and interest (SPPI) on the principal amount outstanding. If a debt instrument fails the SPPI test, it MUST be measured at FVPL regardless of business model. The irrevocable FVOCI election applies only to non-trading EQUITY investments, not debt investments.",
+    "difficulty": "easy",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)",
+    "reference": "PFRS 9 par. 4.1.2A"
+  },
+  {
+    "id": "far-407",
+    "category": "problem",
+    "question": "At December 31, 2026, Pampanga Retail's cash in bank per general ledger was P1,840,000. Investigation revealed the following reconciling items:\n- A customer note collected by the bank for Pampanga: P200,000 principal plus P12,000 interest, less a P2,000 collection fee\n- Customer NSF check returned by the bank: P65,000\n- Bank service charge for December: P5,000\n- Book error: a check written to a supplier for P84,000 was erroneously recorded in the books as P48,000\n- Deposits in transit at December 31, 2026: P310,000\n- Outstanding checks at December 31, 2026: P300,000, which includes a P40,000 check already certified by the bank\nWhat are (1) the adjusted cash balance and (2) the unadjusted cash balance per bank statement at December 31, 2026?",
+    "options": [
+      "(1) P1,944,000; (2) P1,934,000",
+      "(1) P2,016,000; (2) P1,966,000",
+      "(1) P1,944,000; (2) P1,894,000",
+      "(1) P1,980,000; (2) P1,930,000"
+    ],
+    "answer": 2,
+    "explanation": "Step 1 — Adjusted cash balance from the book side:\n- Unadjusted book balance: P1,840,000\n- Add net note collected by bank (P200,000 + P12,000 - P2,000): +P210,000\n- Less customer NSF check: (P65,000)\n- Less bank service charge: (P5,000)\n- Less book error (disbursement understated by P84,000 - P48,000): (P36,000)\n- Adjusted cash balance = P1,944,000.\n\nStep 2 — Work backward to unadjusted bank statement balance:\nA certified check (P40,000) is IMMEDIATELY deducted by the bank when certified, so it is EXCLUDED from true outstanding checks:\n- True outstanding checks = P300,000 - P40,000 = P260,000.\n- Since Bank Balance + DIT - True OC = Adjusted Cash:\n Unadjusted Bank Balance = P1,944,000 - P310,000 + P260,000 = P1,894,000.\n(Check: P1,894,000 + P310,000 - P260,000 = P1,944,000.)\n\nP1,934,000 fails to exclude the P40,000 certified check from outstanding checks. P2,016,000 adds the P36,000 book error instead of deducting it. P1,980,000 omits the P36,000 book error.",
+    "difficulty": "easy",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)",
+    "reference": "PAS 7 par. 6; Bank Reconciliation"
+  },
+  {
+    "id": "far-408",
+    "category": "problem",
+    "question": "On January 1, 2026, Cebu Holdings purchased P2,000,000 face value, 8% corporate bonds for P1,900,000 (an effective yield of 10%), and properly classified them at fair value through other comprehensive income (FVOCI). Interest is payable annually every December 31. On December 31, 2026, the bonds had a fair value of P1,960,000 (credit risk remained negligible with no expected credit loss). On January 2, 2027, Cebu sold all the bonds for P1,980,000 cash. Under PFRS 9, what are (1) the unrealized fair value gain recognized in 2026 OCI, and (2) the TOTAL realized gain recognized in 2027 profit or loss on the sale?",
+    "options": [
+      "(1) P60,000; (2) P20,000",
+      "(1) P30,000; (2) P20,000",
+      "(1) P60,000; (2) P80,000",
+      "(1) P30,000; (2) P50,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1 — Amortized cost of the FVOCI debt investment at December 31, 2026:\n- Effective interest income for 2026: P1,900,000 x 10% = P190,000.\n- Cash interest received: P2,000,000 x 8% = P160,000.\n- Discount amortization: P190,000 - P160,000 = P30,000.\n- Amortized cost at December 31, 2026: P1,900,000 + P30,000 = P1,930,000.\n\nStep 2 — Unrealized gain in 2026 OCI:\n- Fair value (P1,960,000) - Amortized cost (P1,930,000) = P30,000 unrealized gain in 2026 OCI.\n\nStep 3 — Total realized gain in 2027 profit or loss upon sale (PFRS 9 par. 5.7.10):\nFor DEBT investments at FVOCI, cumulative OCI IS RECYCLED to profit or loss upon derecognition:\n- Direct gain over Dec 31 carrying amount (P1,980,000 - P1,960,000): P20,000\n- Plus reclassification (recycling) of cumulative OCI gain: +P30,000\n- Total realized gain in 2027 profit or loss = P50,000 (shortcut: Proceeds P1,980,000 - Amortized cost P1,930,000).\n\nP60,000 in 2026 OCI ignores the P30,000 discount amortization (P1,960,000 - P1,900,000). P20,000 in 2027 P&L forgets to recycle the P30,000 OCI gain (treating it as an equity investment at FVOCI instead of a debt investment).",
+    "difficulty": "medium",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)",
+    "reference": "PFRS 9 par. 5.7.10"
+  },
+  {
+    "id": "far-409",
+    "category": "problem",
+    "question": "On January 1, 2026, Manila Corp. paid P5,000,000 for 30% of Davao Co.'s ordinary shares, acquiring significant influence. On that date, Davao's net assets had a carrying amount of P14,000,000; all identifiable assets and liabilities approximated fair value EXCEPT depreciable equipment (5-year remaining useful life, straight-line) whose fair value exceeded its carrying amount by P2,000,000. Any remaining excess was goodwill. During 2026, Davao reported profit of P2,400,000 and paid cash dividends of P600,000. Also during 2026, Manila sold inventory to Davao (downstream sale) at a gross profit of P300,000; 40% of those goods remained unsold by Davao at December 31, 2026. Under PAS 28, what are (1) Manila's share in profit of the associate for 2026, and (2) the carrying amount of the investment at December 31, 2026?",
+    "options": [
+      "(1) P564,000; (2) P5,384,000",
+      "(1) P600,000; (2) P5,420,000",
+      "(1) P480,000; (2) P5,300,000",
+      "(1) P564,000; (2) P5,564,000"
+    ],
+    "answer": 0,
+    "explanation": "Step 1 — Allocation of acquisition excess on January 1, 2026:\n- Purchase price: P5,000,000\n- Investor's share of carrying amount of net assets (30% x P14,000,000): P4,200,000\n- Total excess: P800,000\n - Attributable to undervalued equipment (30% x P2,000,000): P600,000 (amortized over 5 years = P120,000/yr)\n - Goodwill (not amortized): P200,000.\n\nStep 2 — Share in profit of associate for 2026 (PAS 28 par. 28 & 32):\n- Unadjusted share of profit (30% x P2,400,000): P720,000\n- Less amortization of equipment fair value excess (P600,000 / 5): (P120,000)\n- Less investor's share of unrealized downstream profit (P300,000 x 40% unsold x 30%): (P36,000)\n- Share in profit of associate = P720,000 - P120,000 - P36,000 = P564,000.\n\nStep 3 — Carrying amount at December 31, 2026:\n- Initial cost P5,000,000 + Share in profit P564,000 - Share of dividends (30% x P600,000 = P180,000) = P5,384,000.\n\nP600,000/P5,420,000 omits the P36,000 unrealized downstream profit elimination. P480,000/P5,300,000 eliminates 100% of the P120,000 unrealized profit instead of only the investor's 30% share (P36,000). P5,564,000 forgets to deduct the P180,000 dividends received.",
+    "difficulty": "hard",
+    "topic": "Cash, Receivables & Financial Assets (PAS 7, PFRS 9, PAS 28)",
+    "reference": "PAS 28 par. 28 & 32"
+  },
+  {
+    "id": "far-410",
+    "category": "theory",
+    "question": "Under Philippine Interpretation IFRIC 17 (Distributions of Non-cash Assets to Owners), how should an entity measure a property dividend payable at declaration and account for any difference upon settlement?",
+    "options": [
+      "Measure the dividend payable at the carrying amount of the asset to be distributed and recognize no gain or loss upon settlement",
+      "Measure the dividend payable at the fair value of the assets to be distributed (remeasuring it at each reporting date and at settlement through equity), and upon settlement recognize in profit or loss any difference between the carrying amount of the assets distributed and the carrying amount of the dividend payable",
+      "Measure the dividend payable at fair value and recognize all subsequent remeasurements of the dividend payable directly in profit or loss",
+      "Measure the dividend payable at fair value, but recognize any difference between carrying amount and dividend payable upon settlement in other comprehensive income"
+    ],
+    "answer": 1,
+    "explanation": "Under IFRIC 17 par. 11–14: (1) an entity measures a liability to distribute non-cash assets as a dividend to its owners at the FAIR VALUE of the assets to be distributed; (2) at the end of each reporting period and at the date of settlement, the entity reviews and adjusts the carrying amount of the dividend payable, with any changes recognized in EQUITY (retained earnings) as adjustments to the amount of the distribution; and (3) when the entity settles the dividend payable, it recognizes the difference, if any, between the carrying amount of the assets distributed and the carrying amount of the dividend payable in PROFIT OR LOSS. Measuring at carrying amount with zero gain/loss is incorrect under IFRIC 17.",
+    "difficulty": "easy",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)",
+    "reference": "IFRIC 17 par. 11–14"
+  },
+  {
+    "id": "far-411",
+    "category": "theory",
+    "question": "Under PAS 33 (Earnings per Share), when an entity has multiple different issues of potential ordinary shares (such as share options, convertible preference shares, and convertible bonds), how must it determine which issues to include in diluted earnings per share?",
+    "options": [
+      "Include all potential ordinary shares simultaneously in a single step, and treat the combined group as dilutive if total diluted EPS is lower than basic EPS",
+      "Include convertible bonds first, then convertible preference shares, and finally share options, based on seniority in liquidation",
+      "Include only those potential ordinary shares whose conversion price is below the year-end closing share price",
+      "Rank each issue separately from most dilutive to least dilutive based on its earnings per incremental share (lowest incremental EPS first), and add them sequentially until the next issue would increase (rather than decrease) diluted EPS from continuing operations"
+    ],
+    "answer": 3,
+    "explanation": "PAS 33 par. 44 requires that to maximize the dilution of basic EPS, each issue or series of potential ordinary shares MUST be considered in sequence from the MOST DILUTIVE to the LEAST DILUTIVE—meaning the entity computes each issue's 'earnings per incremental share' (incremental profit effect divided by incremental shares), ranks them from lowest to highest (options with zero numerator effect typically come first), and incorporates them one by one into the running diluted EPS calculation. Once an issue's incremental EPS exceeds the running diluted EPS from continuing operations, that issue (and any less dilutive issues after it) is anti-dilutive and excluded. Testing all issues simultaneously in one lump sum could mask an anti-dilutive security behind a heavily dilutive one.",
+    "difficulty": "hard",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)",
+    "reference": "PAS 33 par. 41–44"
+  },
+  {
+    "id": "far-412",
+    "category": "problem",
+    "question": "On January 1, 2026, Iloilo Corp. had 900,000 ordinary shares outstanding (no preference shares). On July 1, 2026, Iloilo conducted a 1-for-3 rights issue to existing shareholders, issuing 300,000 new ordinary shares at an exercise price of P12 per share. Immediately prior to the exercise of the rights, the fair value (market price) of Iloilo's ordinary shares was P28 per share. Iloilo's profit for 2026 was P4,500,000. Under PAS 33, what is Iloilo's 2026 basic earnings per share?",
+    "options": [
+      "P4.29",
+      "P3.75",
+      "P4.50",
+      "P4.00"
+    ],
+    "answer": 3,
+    "explanation": "Because the rights exercise price (P12) is below fair value (P28), the rights issue contains a BONUS ELEMENT that must be applied retrospectively to shares outstanding before the rights issue (PAS 33 par. 26 & A2):\n\nStep 1 — Theoretical ex-rights fair value per share (TERP):\nTERP = [(3 shares x P28) + (1 share x P12)] / (3 + 1) = (P84 + P12) / 4 = P24.\n\nStep 2 — Adjustment (bonus) factor:\nFactor = Fair value immediately before rights (P28) / TERP (P24) = 28/24 = 7/6.\n\nStep 3 — Weighted average ordinary shares for 2026:\n- Jan 1 – Jun 30 (6 months): 900,000 x (7/6) x (6/12) = 525,000\n- Jul 1 – Dec 31 (6 months): 1,200,000 x (6/12) = 600,000\n- Total weighted average shares = 525,000 + 600,000 = 1,125,000.\n\nStep 4 — Basic EPS = P4,500,000 / 1,125,000 = P4.00.\n\nP4.29 ignores the bonus element completely (900,000 x 6/12 + 1,200,000 x 6/12 = 1,050,000 shares -> P4,500,000 / 1,050,000). P3.75 treats the entire 300,000-share rights issue as a pure bonus issue from January 1 (1,200,000 shares). P4.50 miscomputes the weighted average as 1,000,000 shares.",
+    "difficulty": "hard",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)",
+    "reference": "PAS 33 par. 26–27 & A2"
+  },
+  {
+    "id": "far-413",
+    "category": "problem",
+    "question": "At December 31, 2026, Laguna Industrial Corp.'s shareholders' equity consisted of:\n- 10% Preference Share Capital, P100 par, 10,000 shares issued and outstanding (cumulative, fully participating; liquidation value equals par): P1,000,000\n- Ordinary Share Capital, P50 par, 40,000 shares issued and outstanding: P2,000,000\n- Share Premium: P600,000\n- Retained Earnings: P1,900,000\nPreference dividends for 2025 are in arrears, and no dividends were declared in 2026. What are (1) the book value per PREFERENCE share and (2) the book value per ORDINARY share at December 31, 2026?",
+    "options": [
+      "(1) P190.00; (2) P90.00",
+      "(1) P120.00; (2) P107.50",
+      "(1) P183.33; (2) P91.67",
+      "(1) P196.67; (2) P88.33"
+    ],
+    "answer": 0,
+    "explanation": "Total Shareholders' Equity = P1,000,000 + P2,000,000 + P600,000 + P1,900,000 = P5,500,000.\nExcess equity over total par value (P3,000,000) = P2,500,000.\n\nAllocate the P2,500,000 excess equity between cumulative, fully participating preference shares and ordinary shares:\n1. Preference dividend in arrears (2025): 10% x P1,000,000 = P100,000\n2. Preference current-year dividend (2026): 10% x P1,000,000 = P100,000\n3. Ordinary basic matching dividend (2026 ONLY — ordinary shares do NOT get arrears): 10% x P2,000,000 = P200,000\n4. Remaining excess for pro-rata participation: P2,500,000 - P400,000 = P2,100,000, split by total par value (Preference P1M/P3M = 1/3; Ordinary P2M/P3M = 2/3):\n - Preference participation (1/3 x P2,100,000) = P700,000\n - Ordinary participation (2/3 x P2,100,000) = P1,400,000\n\nTotal Preference Equity = P1,000,000 + P100,000 + P100,000 + P700,000 = P1,900,000\n-> Book value per preference share = P1,900,000 / 10,000 = P190.00.\n\nTotal Ordinary Equity = P2,000,000 + P200,000 + P1,400,000 = P3,600,000\n-> Book value per ordinary share = P3,600,000 / 40,000 = P90.00.\n\nP120.00/P107.50 treats the preference shares as non-participating. P183.33/P91.67 wrongly gives ordinary shares a 2025 arrears match (P200,000). P196.67/P88.33 forgets to give ordinary shares the 2026 basic 10% match before pro-rata participation.",
+    "difficulty": "hard",
+    "topic": "Shareholders' Equity, Book Value & Earnings Per Share (PAS 32, PAS 33)",
+    "reference": "Shareholders' Equity — Book Value Per Share (Participating Preference)"
   }
 ]

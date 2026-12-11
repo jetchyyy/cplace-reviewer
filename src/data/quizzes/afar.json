@@ -5230,5 +5230,1605 @@
     "difficulty": "hard",
     "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
     "reference": "Cost Accounting (Process Costing) - spoilage"
+  },
+  {
+    "id": "afar-328",
+    "category": "problem",
+    "question": "On October 1, 2026, Boracay Resorts Inc. (functional currency: Philippine peso) borrowed US$200,000 from a foreign bank at 6% annual interest, payable in full with interest on September 30, 2027. Relevant exchange rates per US$1 were: October 1, 2026 — P56.00; average rate for the fourth quarter of 2026 — P57.20; December 31, 2026 — P58.00. Using the average rate for interest expense, what total foreign exchange loss should Boracay Resorts recognize in profit or loss for 2026?",
+    "options": [
+      "P402,400",
+      "P400,000",
+      "P406,000",
+      "P240,000"
+    ],
+    "answer": 0,
+    "explanation": "Both the loan principal and accrued interest payable are foreign currency monetary liabilities that must be remeasured at the December 31, 2026 closing rate (P58.00).\n\nStep 1: Foreign exchange loss on loan principal\n- Carrying amount on October 1, 2026: US$200,000 x P56.00 = P11,200,000\n- Remeasured on December 31, 2026: US$200,000 x P58.00 = P11,600,000\n- FX loss on principal = P11,600,000 - P11,200,000 = P400,000\n\nStep 2: Foreign exchange loss on accrued interest payable\n- Accrued interest for 3 months (Oct 1 to Dec 31): US$200,000 x 6% x 3/12 = US$3,000\n- Interest expense recorded at Q4 average rate: US$3,000 x P57.20 = P171,600\n- Interest payable at closing rate: US$3,000 x P58.00 = P174,000\n- FX loss on interest payable = P174,000 - P171,600 = P2,400\n\nTotal foreign exchange loss in 2026 profit or loss = P400,000 + P2,400 = P402,400.",
+    "difficulty": "medium",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)",
+    "reference": "PAS 21 par. 21-23, 28"
+  },
+  {
+    "id": "afar-329",
+    "category": "problem",
+    "question": "On November 15, 2026, Cordillera Electronics Corp. imported specialized components from a German supplier for €10,000 when the spot rate was P61.00 = €1. The components remained unsold on December 31, 2026, when the spot rate rose to P63.00 = €1 and the estimated net realizable value (NRV) of the components fell to €9,500. At what carrying amount should Cordillera Electronics report the inventory on December 31, 2026?",
+    "options": [
+      "P610,000",
+      "P598,500",
+      "P579,500",
+      "P630,000"
+    ],
+    "answer": 1,
+    "explanation": "Under PAS 21 par. 25, when a non-monetary asset such as inventory is measured at the lower of cost and net realizable value (NRV) under PAS 2, the carrying amount is determined by comparing:\n1. Historical cost translated at the transaction-date spot rate: €10,000 x P61.00 = P610,000\n2. NRV translated at the exchange rate on the date NRV is determined (closing rate): €9,500 x P63.00 = P598,500\n\nLower of cost (P610,000) and NRV (P598,500) = P598,500. Cordillera recognizes an inventory write-down of P11,500 in profit or loss. Translating €9,500 at the historical rate P61.00 (P579,500) or remeasuring historical cost at the closing rate (P630,000) violates PAS 21 par. 23 and 25.",
+    "difficulty": "medium",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)",
+    "reference": "PAS 21 par. 25; PAS 2 par. 9"
+  },
+  {
+    "id": "afar-330",
+    "category": "problem",
+    "question": "On July 1, 2026, Maharlika Holdings Inc. acquired 5,000 ordinary shares of a Tokyo-listed company for ¥2,000 per share (total ¥10,000,000) when the spot rate was P0.36 = ¥1, and irrevocably designated the equity investment at fair value through other comprehensive income (FVOCI) under PFRS 9. On December 31, 2026, the shares traded at ¥2,200 per share (total ¥11,000,000) and the spot rate was P0.38 = ¥1. How much total gain should Maharlika recognize in OCI and in profit or loss for 2026?",
+    "options": [
+      "P380,000 in OCI and P200,000 in profit or loss",
+      "P360,000 in OCI and P220,000 in profit or loss",
+      "P580,000 in OCI and P0 in profit or loss",
+      "P0 in OCI and P580,000 in profit or loss"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Compute the change in peso carrying amount of the equity investment:\n- Initial cost (July 1, 2026): ¥10,000,000 x P0.36 = P3,600,000\n- Fair value (December 31, 2026): ¥11,000,000 x P0.38 = P4,180,000\n- Total fair value gain = P4,180,000 - P3,600,000 = P580,000\n\nStep 2: Apply PAS 21 par. 30 for non-monetary items:\nEquity shares are non-monetary items. When a gain or loss on a non-monetary item is recognized in OCI (as with an equity investment designated at FVOCI), ANY exchange component of that gain or loss is also recognized in OCI. Therefore, the entire P580,000 is recognized in OCI and P0 in profit or loss.\n\nSplitting the P200,000 exchange component on cost into profit or loss applies to monetary debt instruments measured at FVOCI, not to non-monetary equity instruments.",
+    "difficulty": "hard",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)",
+    "reference": "PAS 21 par. 23(c), 30; PFRS 9 par. B5.7.3"
+  },
+  {
+    "id": "afar-331",
+    "category": "problem",
+    "question": "Silangan Corp. (presentation currency: Philippine peso) owns 100% of a Singapore subsidiary whose functional currency is the Singapore dollar (SGD). On January 1, 2026, the subsidiary's net assets were SGD 500,000. During 2026, it earned net income of SGD 120,000 evenly throughout the year and declared and paid cash dividends of SGD 40,000 on July 1, 2026. Exchange rates per SGD 1 were: January 1, 2026 — P42.00; July 1, 2026 — P43.50; 2026 average — P43.00; December 31, 2026 — P44.00. What translation gain should Silangan recognize in OCI for 2026?",
+    "options": [
+      "P1,120,000",
+      "P1,080,000",
+      "P1,160,000",
+      "P1,100,000"
+    ],
+    "answer": 3,
+    "explanation": "Under PAS 21 par. 39, ending net assets are translated at the closing rate, while changes in net assets during the year are translated at their historical/transaction rates (or average rate for income earned evenly).\n\nStep 1: Ending net assets in SGD = 500,000 + 120,000 - 40,000 = SGD 580,000\n- Ending net assets at closing rate (P44.00): SGD 580,000 x P44.00 = P25,520,000\n\nStep 2: Components translated at respective rates:\n- Beginning net assets: SGD 500,000 x P42.00 = P21,000,000\n- Net income: SGD 120,000 x P43.00 = P5,160,000\n- Dividends declared: (SGD 40,000 x P43.50) = (P1,740,000)\n- Total translated components = P21,000,000 + P5,160,000 - P1,740,000 = P24,420,000\n\nStep 3: Translation gain (OCI) = P25,520,000 - P24,420,000 = P1,100,000.\n\nVerification by rate differences: 500,000(44.00 - 42.00) + 120,000(44.00 - 43.00) - 40,000(44.00 - 43.50) = P1,000,000 + P120,000 - P20,000 = P1,100,000.",
+    "difficulty": "hard",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)",
+    "reference": "PAS 21 par. 39-41"
+  },
+  {
+    "id": "afar-332",
+    "category": "problem",
+    "question": "An entity operating in a hyperinflationary economy under PAS 29 acquired manufacturing machinery on January 1, 2025 for FC 2,000,000. The machinery has a 5-year useful life, zero residual value, and is depreciated straight-line. The general price index (GPI) was 125 on January 1, 2025, 200 on December 31, 2025, and 250 on December 31, 2026. What is the restated carrying amount of the machinery on December 31, 2026?",
+    "options": [
+      "FC 2,400,000",
+      "FC 1,500,000",
+      "FC 1,200,000",
+      "FC 3,200,000"
+    ],
+    "answer": 0,
+    "explanation": "Under PAS 29 par. 15 and 24, non-monetary assets carried at historical cost (and their accumulated depreciation) are restated by applying the change in the general price index from the date of acquisition to the end of the reporting period.\n\nStep 1: Restate historical cost to December 31, 2026 measuring unit:\n- FC 2,000,000 x (250 / 125) = FC 4,000,000\n\nStep 2: Compute restated accumulated depreciation for 2 years (2025 and 2026):\n- Annual restated depreciation = FC 4,000,000 / 5 = FC 800,000\n- Accumulated depreciation after 2 years = FC 800,000 x 2 = FC 1,600,000\n\nStep 3: Restated carrying amount = FC 4,000,000 - FC 1,600,000 = FC 2,400,000.\n\nAlternatively, historical carrying amount (FC 2,000,000 x 3/5 = FC 1,200,000) x (250 / 125) = FC 2,400,000. Multiplying by 250/200 (FC 1,500,000) ignores 2025 inflation.",
+    "difficulty": "medium",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)",
+    "reference": "PAS 29 par. 15, 24"
+  },
+  {
+    "id": "afar-333",
+    "category": "problem",
+    "question": "A Philippine parent owns 100% of a foreign subsidiary whose functional currency (FC) is the currency of a hyperinflationary economy. Before PAS 29 restatement, the subsidiary's 2026 revenue (earned evenly throughout the year) was FC 10,000,000. The general price index averaged 200 during 2026 and stood at 250 on December 31, 2026. Exchange rates were P0.42 = FC 1 (2026 average) and P0.30 = FC 1 (December 31, 2026 closing rate). At what peso amount should the subsidiary's 2026 revenue be included in the consolidated financial statements?",
+    "options": [
+      "P4,200,000",
+      "P3,750,000",
+      "P5,250,000",
+      "P3,000,000"
+    ],
+    "answer": 1,
+    "explanation": "Under PAS 21 par. 42-43, when translating the financial statements of a foreign operation whose functional currency is hyperinflationary into a non-hyperinflationary presentation currency:\n\nStep 1: Restate all amounts under PAS 29 into the measuring unit current at the end of the reporting period:\n- Restated 2026 revenue = FC 10,000,000 x (250 / 200) = FC 12,500,000\n\nStep 2: Translate ALL amounts (assets, liabilities, equity, AND income and expenses) at the CLOSING exchange rate on December 31, 2026:\n- Consolidated revenue = FC 12,500,000 x P0.30 = P3,750,000.\n\nUnlike non-hyperinflationary foreign operations (where income is translated at the average rate), PAS 21 par. 42(a) requires the closing rate for income and expenses after PAS 29 restatement. Using the average rate on restated revenue (P5,250,000) or skipping PAS 29 restatement (P3,000,000 or P4,200,000) is incorrect.",
+    "difficulty": "hard",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)",
+    "reference": "PAS 21 par. 42-43; PAS 29 par. 26"
+  },
+  {
+    "id": "afar-334",
+    "category": "theory",
+    "question": "Under PAS 21, which of the following foreign-currency-denominated items is classified as a NON-MONETARY item on the statement of financial position?",
+    "options": [
+      "Lease liability payable in US dollars over five years",
+      "Provision for legal settlement to be paid in Japanese yen",
+      "Prepaid insurance covering a 12-month policy paid in euros",
+      "Trade accounts receivable collectible in Singapore dollars"
+    ],
+    "answer": 2,
+    "explanation": "Under PAS 21 par. 16, the essential feature of a monetary item is a right to receive (or an obligation to deliver) a fixed or determinable number of units of currency. Prepaid insurance represents a right to receive future insurance coverage rather than cash, making it a non-monetary item translated at the historical exchange rate.\n\nLease liabilities, cash-settled provisions, and trade receivables all represent rights or obligations to receive or pay fixed or determinable amounts of foreign currency, so they are monetary items remeasured at the closing rate.",
+    "difficulty": "easy",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)",
+    "reference": "PAS 21 par. 16"
+  },
+  {
+    "id": "afar-335",
+    "category": "theory",
+    "question": "A Philippine parent extends a US-dollar-denominated loan to its foreign subsidiary for which settlement is neither planned nor likely to occur in the foreseeable future (part of the net investment in the foreign operation). Under PAS 21, where are the exchange differences on this loan recognized?",
+    "options": [
+      "In other comprehensive income in both the parent's separate financial statements and the consolidated financial statements",
+      "In profit or loss in both the parent's separate financial statements and the consolidated financial statements",
+      "In other comprehensive income in the parent's separate financial statements, and in profit or loss in the consolidated financial statements",
+      "In profit or loss in the parent's separate financial statements, and in other comprehensive income in the consolidated financial statements"
+    ],
+    "answer": 3,
+    "explanation": "Under PAS 21 par. 15 and 32, a monetary receivable from a foreign operation for which settlement is neither planned nor likely in the foreseeable future is, in substance, part of the entity's net investment in that foreign operation. Exchange differences on this item are recognized in profit or loss in the separate financial statements of the reporting entity (or the individual financial statements of the foreign operation), whereas in the consolidated financial statements they are recognized initially in OCI and reclassified from equity to profit or loss upon disposal of the net investment.\n\nRecognizing the exchange differences in OCI in the parent's separate financial statements is a common error prohibited by PAS 21 par. 32.",
+    "difficulty": "medium",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)",
+    "reference": "PAS 21 par. 15, 32"
+  },
+  {
+    "id": "afar-336",
+    "category": "theory",
+    "question": "A Philippine parent owns 80% of a foreign subsidiary and has accumulated translation gains in other comprehensive income (OCI). In 2026, the parent sells a 20% interest in the subsidiary to outside investors, reducing its ownership to 60% while retaining control. Under PAS 21, how should the parent treat the cumulative translation gains related to the 20% interest sold?",
+    "options": [
+      "Reattribute the proportionate share of cumulative translation gains to non-controlling interests, with no reclassification to profit or loss",
+      "Reclassify 20% of the cumulative translation gains from OCI to profit or loss as part of the gain on sale",
+      "Reclassify 100% of the cumulative translation gains from OCI to profit or loss",
+      "Transfer the proportionate share of cumulative translation gains directly to retained earnings"
+    ],
+    "answer": 0,
+    "explanation": "Under PAS 21 par. 48C, on the partial disposal of a subsidiary that includes a foreign operation WITHOUT loss of control, the entity must reattribute the proportionate share of the cumulative amount of exchange differences recognized in OCI to the non-controlling interests in that foreign operation. No amount is reclassified to profit or loss because control has not been lost.\n\nReclassifying to profit or loss (proportionately or in full) applies only when control is lost (full disposal or partial disposal resulting in loss of control) or on partial disposal of an associate or joint venture.",
+    "difficulty": "medium",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)",
+    "reference": "PAS 21 par. 48C"
+  },
+  {
+    "id": "afar-337",
+    "category": "theory",
+    "question": "PAS 29 (Financial Reporting in Hyperinflationary Economies) does not establish an absolute inflation rate at which hyperinflation is deemed to arise, but provides indicators of hyperinflation. Which of the following is an indicator listed in PAS 29?",
+    "options": [
+      "An annual inflation rate exceeding 10% in any single fiscal year",
+      "A cumulative inflation rate over three years approaching, or exceeding, 100%",
+      "A cumulative depreciation of the local currency by more than 20% against the US dollar over five years",
+      "A central bank policy interest rate exceeding 15% for two consecutive quarters"
+    ],
+    "answer": 1,
+    "explanation": "PAS 29 par. 3 lists five characteristics of a hyperinflationary economic environment, including that the cumulative inflation rate over three years is approaching, or exceeds, 100%. Other indicators include the general population keeping wealth in non-monetary assets or stable foreign currency, pricing and credit sales quoting amounts in stable foreign currency or compensating for purchasing power loss, and wages/prices linked to a price index.\n\nSingle-year 10% inflation, 20% currency depreciation over five years, and central bank rates above 15% are not PAS 29 hyperinflation criteria.",
+    "difficulty": "easy",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)",
+    "reference": "PAS 29 par. 3"
+  },
+  {
+    "id": "afar-338",
+    "category": "theory",
+    "question": "Under the PAS 21 amendments on Lack of Exchangeability (effective January 1, 2025), when an entity determines that a currency is not exchangeable into another currency at a measurement date, what objective must its estimated spot exchange rate achieve?",
+    "options": [
+      "It must equal the most recent official central bank rate published before the currency became unexchangeable",
+      "It must equal the simple average of the last twelve monthly closing rates prior to the reporting date",
+      "It must reflect the rate at which an orderly exchange transaction would take place at the measurement date between market participants under prevailing economic conditions",
+      "It must use the lowest unofficial parallel-market rate observed during the reporting period to ensure conservatism"
+    ],
+    "answer": 2,
+    "explanation": "Under PAS 21 par. 19A, an entity's objective in estimating the spot exchange rate when a currency lacks exchangeability is to reflect the rate at which an orderly exchange transaction would take place at the measurement date between market participants under prevailing economic conditions. The entity may use an observable exchange rate without adjustment (if it meets the objective) or another estimation technique, and must disclose how the lack of exchangeability affects its financial statements.\n\nFreezing an outdated official rate, taking a 12-month average, or arbitrarily picking the lowest parallel rate does not comply with PAS 21 par. 19A-19B.",
+    "difficulty": "hard",
+    "topic": "Foreign Currency Transactions & Translation (PAS 21 / PAS 29)",
+    "reference": "PAS 21 par. 19A-19B, A11-A17"
+  },
+  {
+    "id": "afar-339",
+    "category": "problem",
+    "question": "St. Jude Mission Hospital (a private not-for-profit hospital) reported the following for 2026:\n- Net patient service revenue: P18,000,000\n- Cafeteria and parking revenue: P900,000\n- Unrestricted contributions: P600,000\n- Net assets released from restrictions used for nursing operations: P500,000\n- Net assets released from restrictions used to acquire medical imaging equipment: P1,200,000\n- Operating expenses (including depreciation): P17,400,000\n\nWhat amount should St. Jude report as its performance indicator (excess of revenues, gains, and other support over expenses) for 2026?",
+    "options": [
+      "P3,800,000",
+      "P2,100,000",
+      "P1,700,000",
+      "P2,600,000"
+    ],
+    "answer": 3,
+    "explanation": "Under FASB ASC 954 (Healthcare Entities), a private not-for-profit hospital's statement of operations must report a performance indicator (analogous to income from continuing operations). Net assets released from restrictions used for the purchase of property and equipment are explicitly EXCLUDED from the performance indicator and reported below it.\n\nComputation of performance indicator:\n- Net patient service revenue: P18,000,000\n- Cafeteria and parking revenue (other operating revenue): P900,000\n- Unrestricted contributions: P600,000\n- Net assets released from restrictions used for operations: P500,000\n- Total revenues, gains, and other support in performance indicator = P20,000,000\n- Less: Operating expenses = (P17,400,000)\n- Performance indicator = P2,600,000.\n\nIncluding the P1,200,000 released for equipment gives P3,800,000, which is the total increase in net assets without donor restrictions, not the performance indicator.",
+    "difficulty": "medium",
+    "topic": "Not-for-Profit Organizations",
+    "reference": "FASB ASC 954-225-45-4, 45-7"
+  },
+  {
+    "id": "afar-340",
+    "category": "problem",
+    "question": "On January 1, 2026, Katipunan University (a private not-for-profit university) had P4,500,000 in net assets without donor restrictions and P0 in net assets with donor restrictions. On that date, it received a P10,000,000 permanent endowment (principal restricted in perpetuity, investment return restricted for faculty research). During 2026, the endowment earned P300,000 in dividends and incurred P1,100,000 in unrealized market losses, leaving a year-end fair value of P9,200,000. Assuming no other transactions, what are the ending balances of net assets WITHOUT donor restrictions and net assets WITH donor restrictions on December 31, 2026?",
+    "options": [
+      "P4,500,000 without donor restrictions; P9,200,000 with donor restrictions",
+      "P3,700,000 without donor restrictions; P10,000,000 with donor restrictions",
+      "P4,800,000 without donor restrictions; P8,900,000 with donor restrictions",
+      "P3,400,000 without donor restrictions; P10,300,000 with donor restrictions"
+    ],
+    "answer": 0,
+    "explanation": "Under FASB ASU 2016-14 (ASC 958-205-45-13H), when a donor-restricted endowment fund becomes 'underwater' (its fair value falls below the original gift amount or the level required by donor/law), the entire accumulated deficiency is reported within NET ASSETS WITH DONOR RESTRICTIONS, rather than reducing net assets without donor restrictions.\n\nComputation:\n- Net assets without donor restrictions = P4,500,000 (unchanged)\n- Net assets with donor restrictions = P10,000,000 (original gift) + P300,000 (restricted dividends) - P1,100,000 (unrealized loss) = P9,200,000.\n\nReporting the P800,000 underwater deficiency as a reduction of unrestricted net assets (P3,700,000 / P10,000,000) reflects the superseded pre-ASU 2016-14 accounting rule.",
+    "difficulty": "hard",
+    "topic": "Not-for-Profit Organizations",
+    "reference": "FASB ASU 2016-14 (ASC 958-205-45-13H)"
+  },
+  {
+    "id": "afar-341",
+    "category": "problem",
+    "question": "On January 1, 2026, Malasakit Foundation (a private not-for-profit organization) received an unconditional written promise from a donor to pay P1,210,000 on December 31, 2027, with no purpose restriction. Using a 10% risk-adjusted discount rate, the present value on January 1, 2026 is P1,000,000. How should Malasakit report the initial pledge and the 2026 discount amortization on its 2026 statement of activities?",
+    "options": [
+      "P1,000,000 as contribution revenue with donor restrictions and P100,000 as unrestricted interest income",
+      "P1,100,000 total contribution revenue with donor restrictions (P1,000,000 initial pledge plus P100,000 discount amortization)",
+      "P1,210,000 as contribution revenue with donor restrictions and P0 discount amortization",
+      "P1,000,000 as contribution revenue without donor restrictions and P100,000 as interest income"
+    ],
+    "answer": 1,
+    "explanation": "Under ASC 958-605-30-4 through 30-6:\n1. Unconditional promises to give collectible in more than one year are measured at the present value of estimated future cash flows: P1,210,000 / (1.10)^2 = P1,000,000.\n2. Because payment is due in a future period (December 31, 2027), the pledge carries an implied TIME restriction and is classified as net assets WITH donor restrictions.\n3. Subsequent amortization of the discount (P1,000,000 x 10% = P100,000 for 2026) is reported as CONTRIBUTION REVENUE (not interest income) in the same net asset class (with donor restrictions).\n\nTotal 2026 contribution revenue with donor restrictions = P1,000,000 + P100,000 = P1,100,000. Classifying discount amortization as interest income or ignoring discounting violates ASC 958-605.",
+    "difficulty": "medium",
+    "topic": "Not-for-Profit Organizations",
+    "reference": "FASB ASC 958-605-30-4 to 30-6"
+  },
+  {
+    "id": "afar-342",
+    "category": "problem",
+    "question": "During 2026, Pag-asa Youth Center (a private not-for-profit organization) received free use of an office suite for the entire year from a local developer (fair rental value P480,000). Pag-asa also hosted a fundraising gala dinner, selling 500 tickets at P2,000 each; the fair value of the meal and entertainment received by each attendee was P700. What total contribution revenue should Pag-asa recognize in 2026 from these two items?",
+    "options": [
+      "P1,480,000",
+      "P650,000",
+      "P1,130,000",
+      "P1,000,000"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Free use of office space (contributed use of facilities)\nUnder ASC 958-605-30-11, free use of facilities is recognized at fair rental value as both contribution revenue and rent expense = P480,000.\n\nStep 2: Fundraising gala dinner (bifurcation between exchange and contribution)\n- Total ticket proceeds = 500 x P2,000 = P1,000,000\n- Fair value of direct benefits to attendees (exchange revenue) = 500 x P700 = P350,000\n- Contribution portion = P1,000,000 - P350,000 = P650,000 (500 x P1,300)\n\nTotal contribution revenue = P480,000 + P650,000 = P1,130,000.\n\nReporting the full P1,000,000 ticket price as contribution revenue (yielding P1,480,000) ignores the exchange component for the dinner received by attendees.",
+    "difficulty": "medium",
+    "topic": "Not-for-Profit Organizations",
+    "reference": "FASB ASC 958-605-30-11; ASC 958-605-55-6"
+  },
+  {
+    "id": "afar-343",
+    "category": "problem",
+    "question": "During 2026, Silay Charity Foundation (a private not-for-profit organization) received the following cash inflows:\n- Unrestricted donations: P1,500,000\n- Donor-restricted contributions specifically for constructing a new community clinic: P800,000\n- Donor-restricted contributions to establish a permanent endowment: P500,000\n- Unrestricted dividends and interest received in cash: P200,000\n\nWhat total amount should Silay Charity Foundation report as cash inflows from FINANCING activities on its 2026 statement of cash flows?",
+    "options": [
+      "P500,000",
+      "P0",
+      "P800,000",
+      "P1,300,000"
+    ],
+    "answer": 3,
+    "explanation": "Under FASB ASC 230 and ASC 958-230, cash contributions that are donor-restricted for LONG-TERM purposes—specifically for acquiring, constructing, or improving long-lived assets (such as a clinic) or establishing a permanent endowment—are classified as cash flows from FINANCING activities.\n\nFinancing cash inflows:\n- Donor-restricted for clinic construction: P800,000\n- Donor-restricted for permanent endowment: P500,000\n- Total financing inflows = P1,300,000.\n\nUnrestricted donations (P1,500,000) and unrestricted investment income (P200,000) are classified as operating cash inflows.",
+    "difficulty": "easy",
+    "topic": "Not-for-Profit Organizations",
+    "reference": "FASB ASC 230-10-45-14; ASC 958-230-55"
+  },
+  {
+    "id": "afar-344",
+    "category": "theory",
+    "question": "Under FASB ASU 2016-14 (ASC 958), which complete set of primary financial statements is required for ALL private not-for-profit organizations (including hospitals, universities, and charitable foundations)?",
+    "options": [
+      "Statement of Financial Position, Statement of Activities, and Statement of Cash Flows (with expense analysis by nature and function presented in one location)",
+      "Statement of Financial Position, Statement of Activities, Statement of Cash Flows, and a separate Statement of Functional Expenses mandatory for every NPO",
+      "Statement of Financial Position, Statement of Activities, Statement of Changes in Equity, and Statement of Cash Flows",
+      "Statement of Financial Position and Statement of Activities only, because NPOs are exempt from preparing a Statement of Cash Flows"
+    ],
+    "answer": 0,
+    "explanation": "Under FASB ASU 2016-14 (ASC 958-205-45-4), all private NPOs must present three basic financial statements: a Statement of Financial Position, a Statement of Activities, and a Statement of Cash Flows, accompanied by notes. Every NPO must also present an analysis of expenses by both natural and functional classifications in one location—either on the face of the statement of activities, as a separate statement of functional expenses, OR in the notes.\n\nA separate Statement of Functional Expenses is optional (not mandatory as a standalone statement), and NPOs report net assets rather than shareholders' equity.",
+    "difficulty": "easy",
+    "topic": "Not-for-Profit Organizations",
+    "reference": "FASB ASU 2016-14 (ASC 958-205-45-4; ASC 958-720-45-15)"
+  },
+  {
+    "id": "afar-345",
+    "category": "theory",
+    "question": "The board of trustees of Bantay Kalikasan Foundation (a private not-for-profit organization) passes a formal resolution designating P3,000,000 of unrestricted cash as a quasi-endowment reserved exclusively for future reforestation projects. How should this P3,000,000 be classified on the statement of financial position?",
+    "options": [
+      "Within net assets with donor restrictions because the board resolution legally binds management",
+      "Within net assets without donor restrictions, with the amount and purpose of the board designation disclosed on the face of the statement or in the notes",
+      "As a long-term liability until the reforestation funds are expended",
+      "As a separate third category of net assets titled 'Board-Restricted Net Assets'"
+    ],
+    "answer": 1,
+    "explanation": "Under FASB ASU 2016-14 (ASC 958-210-45-11), only external DONOR-imposed stipulations create net assets with donor restrictions. Because the governing board can modify or reverse its own resolution at any time, board-designated reserves (including quasi-endowments) remain part of net assets WITHOUT donor restrictions. ASU 2016-14 requires enhanced disclosure of the amounts and purposes of governing-board designations on the face of the statement of financial position or in the notes.\n\nThere is no third net asset class under ASU 2016-14, nor does an internal board vote create a liability.",
+    "difficulty": "easy",
+    "topic": "Not-for-Profit Organizations",
+    "reference": "FASB ASU 2016-14 (ASC 958-210-45-11, 50-3)"
+  },
+  {
+    "id": "afar-346",
+    "category": "theory",
+    "question": "Under FASB ASU 2016-14 (ASC 958), how should a private not-for-profit organization present external investment advisory fees and direct internal investment expenses on its statement of activities?",
+    "options": [
+      "As management and general expenses within the functional expense schedule",
+      "As fundraising expenses separate from program services",
+      "Netted against investment return on the statement of activities, and excluded from the analysis of expenses by nature and function",
+      "Capitalized as part of the carrying amount of the investment portfolio"
+    ],
+    "answer": 2,
+    "explanation": "FASB ASU 2016-14 (ASC 958-225-45-6) requires all private NPOs to report investment return NET of external investment expenses (such as custodial and investment management fees) and direct internal investment expenses (such as salaries of internal staff directly managing investments). To avoid double counting, these netted investment expenses are excluded from the schedule of expenses by nature and function.\n\nReporting investment fees as management and general expenses was common prior to ASU 2016-14 but is no longer permitted.",
+    "difficulty": "easy",
+    "topic": "Not-for-Profit Organizations",
+    "reference": "FASB ASU 2016-14 (ASC 958-225-45-6)"
+  },
+  {
+    "id": "afar-347",
+    "category": "theory",
+    "question": "Cebu Community Foundation (a private not-for-profit organization) receives P2,000,000 from a corporate donor who names a specific local orphanage as the intended beneficiary. However, the written gift agreement explicitly grants Cebu Community Foundation unilateral variance power to redirect the funds to another charitable organization without the donor's approval. How should Cebu Community Foundation record the receipt?",
+    "options": [
+      "As a liability (Refundable Advance / Funds Held for Others) until the cash is transferred to the orphanage",
+      "As an agency memo entry with no asset or revenue recognized",
+      "As an equity transfer directly to net assets without donor restrictions",
+      "As contribution revenue (with donor restrictions, if purpose-restricted), because variance power makes the foundation a donee rather than an agent"
+    ],
+    "answer": 3,
+    "explanation": "Under ASC 958-605-25-25, a recipient organization that receives assets for a specified beneficiary normally records a liability (acting as an agent). However, when the donor explicitly grants the recipient VARIANCE POWER—the unilateral ability to redirect the use of the transferred assets to another beneficiary—the recipient is no longer a mere intermediary. Instead, it recognizes the assets and CONTRIBUTION REVENUE upon receipt.\n\nRecording a liability applies only when the recipient lacks variance power and the recipient and beneficiary are not financially interrelated.",
+    "difficulty": "medium",
+    "topic": "Not-for-Profit Organizations",
+    "reference": "FASB ASC 958-605-25-25 to 25-26"
+  },
+  {
+    "id": "afar-348",
+    "category": "theory",
+    "question": "Under FASB ASU 2020-07 (ASC 958-605), how must a private not-for-profit organization present contributed nonfinancial assets (gifts-in-kind, such as donated medicines, food, or equipment) on its statement of activities?",
+    "options": [
+      "As a separate line item apart from contributions of cash and other financial assets, measured at fair value on the date of donation",
+      "Combined with cash contributions in a single 'Total Contributions' line with no separate disaggregation required",
+      "Disclosed only in the notes to financial statements at nominal or zero carrying value",
+      "Recorded at the donor's historical cost basis and presented as other operating income"
+    ],
+    "answer": 0,
+    "explanation": "FASB ASU 2020-07 (effective for fiscal years beginning after June 15, 2021) amended ASC 958-605 to increase transparency around gifts-in-kind. NPOs must present contributed nonfinancial assets as a SEPARATE line item in the statement of activities, apart from contributions of cash and other financial assets, measured at fair value on the donation date, and provide disaggregated footnote disclosures on how the assets were monetized or utilized, any donor restrictions, and the valuation techniques used.\n\nCombining gifts-in-kind with cash contributions on the face of the statement of activities or recording them at the donor's historical cost violates ASC 958-605.",
+    "difficulty": "easy",
+    "topic": "Not-for-Profit Organizations",
+    "reference": "FASB ASU 2020-07 (ASC 958-605-45-7A, 50-1G)"
+  },
+  {
+    "id": "afar-349",
+    "category": "theory",
+    "question": "Which liquidity disclosure is specifically mandated by FASB ASU 2016-14 (ASC 958-210) in the financial statements of a private not-for-profit organization?",
+    "options": [
+      "A five-year cash flow projection accompanied by an auditor's examination report",
+      "Both qualitative information on how the NPO manages its liquid resources and quantitative information showing the availability of financial assets at the balance sheet date to meet cash needs for general expenditures within one year",
+      "A mandatory classified statement of financial position separating current and noncurrent assets and liabilities for all NPOs",
+      "A computation of the quick ratio, current ratio, and debt-to-net-assets ratio on the face of the statement of financial position"
+    ],
+    "answer": 1,
+    "explanation": "FASB ASU 2016-14 (ASC 958-210-50-1A) requires every private NPO to disclose: (1) qualitative information communicating how it manages its liquid available resources to meet cash needs for general expenditures within one year of the balance sheet date, and (2) quantitative information (either on the face of the balance sheet or in the notes) showing the availability of its financial assets to meet general expenditure cash needs within one year, considering donor restrictions, board designations, and contractual limits.\n\nASU 2016-14 does NOT mandate a classified balance sheet for all NPOs, nor does it require five-year projections or financial ratios.",
+    "difficulty": "medium",
+    "topic": "Not-for-Profit Organizations",
+    "reference": "FASB ASU 2016-14 (ASC 958-210-50-1A)"
+  },
+  {
+    "id": "afar-350",
+    "category": "problem",
+    "question": "Katipunan Manufacturing Corp. is undergoing corporate liquidation in 2026. Its statement of affairs indicates that unsecured creditors without priority are expected to recover 60% of their claims. Other data from the statement of affairs:\n- Assets pledged to fully secured creditors: estimated realizable value P900,000 (fully secured claims P700,000)\n- Assets pledged to partially secured creditors: estimated realizable value P450,000 (partially secured claims P650,000)\n- Unsecured liabilities with priority: P180,000\n- Unsecured liabilities without priority (originally unsecured): P800,000\n\nWhat is the estimated realizable value of the FREE (unpledged) assets?",
+    "options": [
+      "P460,000",
+      "P620,000",
+      "P580,000",
+      "P780,000"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Compute total unsecured claims without priority:\n- Originally unsecured liabilities without priority = P800,000\n- Unsecured deficiency of partially secured claims = P650,000 - P450,000 = P200,000\n- Total unsecured claims without priority = P800,000 + P200,000 = P1,000,000\n\nStep 2: Compute Net Free Assets from the 60% expected recovery rate:\n- Net Free Assets = 60% x P1,000,000 = P600,000\n\nStep 3: Work backward to Free (unpledged) Assets:\n- Total Free Assets = Net Free Assets + Unsecured Liabilities with Priority = P600,000 + P180,000 = P780,000\n- Excess from assets pledged to fully secured creditors = P900,000 - P700,000 = P200,000\n- Free (unpledged) Assets = P780,000 - P200,000 = P580,000.\n\nCheck: (P580,000 + P200,000 - P180,000) / P1,000,000 = P600,000 / P1,000,000 = 60%.",
+    "difficulty": "hard",
+    "topic": "Corporate Liquidation",
+    "reference": "Corporate Liquidation — Statement of Affairs"
+  },
+  {
+    "id": "afar-351",
+    "category": "problem",
+    "question": "Visayas Logistics Inc. is in corporate liquidation in 2026. Its statement of affairs reports total free assets (including excess from fully secured assets) of P540,000, unsecured liabilities with priority of P140,000, and total unsecured claims without priority (including the unsecured deficiency of partially secured creditors) of P1,000,000. Bank of Cebu holds a P500,000 note from Visayas Logistics secured by delivery trucks with an estimated realizable value of P320,000. How much is Bank of Cebu expected to collect in total?",
+    "options": [
+      "P200,000",
+      "P417,200",
+      "P320,000",
+      "P392,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Compute Net Free Assets and recovery percentage for unsecured creditors without priority:\n- Net Free Assets = Total Free Assets P540,000 - Unsecured Liabilities with Priority P140,000 = P400,000\n- Expected recovery rate = P400,000 / P1,000,000 = 40%\n\nStep 2: Compute Bank of Cebu's expected total collection (partially secured creditor):\n- Secured portion (from pledged delivery trucks, paid 100%) = P320,000\n- Unsecured deficiency = P500,000 - P320,000 = P180,000\n- Recovery on unsecured deficiency = P180,000 x 40% = P72,000\n- Total expected collection = P320,000 + P72,000 = P392,000.\n\nApplying 40% to the entire P500,000 (P200,000) ignores the security interest, while failing to deduct priority claims yields 54% recovery and overstates collection at P417,200.",
+    "difficulty": "medium",
+    "topic": "Corporate Liquidation",
+    "reference": "Corporate Liquidation — Statement of Affairs"
+  },
+  {
+    "id": "afar-352",
+    "category": "theory",
+    "question": "In corporate liquidation accounting, what is the primary purpose of the Statement of Deficiency (or Statement of Estimated Deficiency to Unsecured Creditors) prepared alongside the Statement of Affairs?",
+    "options": [
+      "To reconcile shareholders' equity at book value to the estimated deficiency to unsecured creditors by detailing estimated gains and losses on asset realization and any unrecorded liabilities",
+      "To summarize actual cash receipts and disbursements made by the liquidator during the winding-up period",
+      "To rank secured creditors by the date their mortgage liens were registered",
+      "To calculate the corporate income tax payable on gains from selling pledged collateral"
+    ],
+    "answer": 0,
+    "explanation": "The Statement of Deficiency accompanies the Statement of Affairs to explain how the estimated deficiency to unsecured creditors arose. It reconciles the estimated net loss on realization of assets plus any previously unrecorded liabilities or estimated liquidation expenses against the shareholders' equity (book value of net assets) absorbed by the owners, arriving at the net estimated deficiency borne by unsecured creditors.\n\nActual cash receipts and disbursements are reported in the trustee's Statement of Realization and Liquidation (and Cash Receipts and Disbursements schedule), not the Statement of Deficiency.",
+    "difficulty": "easy",
+    "topic": "Corporate Liquidation",
+    "reference": "Corporate Liquidation — Statement of Deficiency"
+  },
+  {
+    "id": "afar-353",
+    "category": "problem",
+    "question": "A national government agency purchased a service vehicle for P2,400,000, which became available for use on April 18, 2026. Under the Government Accounting Manual (GAM) for NGAs, the agency applies straight-line depreciation with a residual value equal to 5% of cost and an 8-year estimated useful life. How much depreciation expense should the agency recognize for 2026?",
+    "options": [
+      "P190,000",
+      "P213,750",
+      "P200,000",
+      "P285,000"
+    ],
+    "answer": 0,
+    "explanation": "Under GAM for NGAs Vol. I Ch. 10 Sec. 27:\n1. Residual value is at least 5% of cost: P2,400,000 x 5% = P120,000.\n Depreciable amount = P2,400,000 - P120,000 = P2,280,000.\n Annual depreciation = P2,280,000 / 8 years = P285,000 (or P23,750 per month).\n2. Depreciation starts in the month of purchase if the asset is available for use on or before the 15th of the month, and in the SUCCEEDING month if available for use AFTER the 15th.\n\nBecause April 18 is after the 15th, depreciation begins in May 2026 (8 months: May through December).\n2026 depreciation = P285,000 x 8/12 = P190,000.\n\nP213,750 erroneously includes April (9 months), while P200,000 omits the 5% residual value.",
+    "difficulty": "medium",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)",
+    "reference": "GAM for NGAs Vol. I Ch. 10 Sec. 27"
+  },
+  {
+    "id": "afar-354",
+    "category": "problem",
+    "question": "On July 1, 2026, a national government agency received two cash grants from a foreign development partner:\n- Grant A: P4,000,000 with a binding stipulation requiring the agency to construct rural health stations by 2027, failing which any unspent funds must be returned to the donor. By December 31, 2026, the agency had spent P1,500,000 on qualifying construction.\n- Grant B: P2,000,000 restricted to community nutrition programs, with no obligation to return unspent funds. By December 31, 2026, the agency had spent P600,000.\n\nUnder IPSAS 23 (GAM for NGAs Vol. I Ch. 5), what total grant revenue and year-end deferred liability should the agency recognize for 2026?",
+    "options": [
+      "Revenue P2,100,000; Deferred liability P3,900,000",
+      "Revenue P3,500,000; Deferred liability P2,500,000",
+      "Revenue P6,000,000; Deferred liability P0",
+      "Revenue P1,500,000; Deferred liability P4,500,000"
+    ],
+    "answer": 1,
+    "explanation": "Under IPSAS 23 (Revenue from Non-Exchange Transactions), stipulations on transferred assets are distinguished between CONDITIONS and RESTRICTIONS:\n- Grant A carries a CONDITION (requires both specified performance AND return of unspent resources if not met). A liability is recognized upon receipt for P4,000,000, and revenue is recognized only as the condition is satisfied: Revenue = P1,500,000; remaining Deferred Liability = P4,000,000 - P1,500,000 = P2,500,000.\n- Grant B carries only a RESTRICTION (specifies use, but NO return obligation). Restrictions do not give rise to a present obligation/liability; therefore, the entire P2,000,000 is recognized as revenue immediately upon receipt.\n\nTotal 2026 grant revenue = P1,500,000 + P2,000,000 = P3,500,000; year-end liability = P2,500,000.",
+    "difficulty": "hard",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)",
+    "reference": "IPSAS 23 par. 14-19, 44-45; GAM for NGAs Vol. I Ch. 5"
+  },
+  {
+    "id": "afar-355",
+    "category": "problem",
+    "question": "A national government agency operates a public water-testing laboratory (classified as a non-cash-generating asset) with a carrying amount of P8,000,000 on December 31, 2026. After typhoon damage, the agency estimates the laboratory's fair value less costs to sell at P5,200,000 and its value in use (measured using the restoration cost approach) at P5,800,000. Under IPSAS 21 and the GAM for NGAs, what impairment loss should the agency recognize?",
+    "options": [
+      "P2,800,000",
+      "P0, because non-cash-generating government assets are exempt from impairment testing",
+      "P2,200,000",
+      "P600,000"
+    ],
+    "answer": 2,
+    "explanation": "Under IPSAS 21 (Impairment of Non-Cash-Generating Assets) as adopted in GAM for NGAs Vol. I Ch. 10, an impairment loss is the amount by which an asset's carrying amount exceeds its RECOVERABLE SERVICE AMOUNT.\n\nStep 1: Determine Recoverable Service Amount (the HIGHER of fair value less costs to sell and value in use):\n- Fair value less costs to sell = P5,200,000\n- Value in use (non-cash-generating asset, measured via depreciated replacement cost, restoration cost, or service units approach) = P5,800,000\n- Recoverable service amount = P5,800,000\n\nStep 2: Compute impairment loss = P8,000,000 - P5,800,000 = P2,200,000.\n\nSelecting P5,200,000 (the lower figure) overstates the impairment loss at P2,800,000.",
+    "difficulty": "medium",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)",
+    "reference": "IPSAS 21 par. 14, 35, 52; GAM for NGAs Vol. I Ch. 10"
+  },
+  {
+    "id": "afar-356",
+    "category": "problem",
+    "question": "For October 2026, a national government agency's payroll summary shows:\n- Salaries and Wages — Regular: P2,500,000\n- Personnel Economic Relief Allowance (PERA): P200,000\n- Employee payroll deductions: Withholding Tax (Due to BIR) P320,000; GSIS Life and Retirement P225,000; PhilHealth P62,500; Pag-IBIG P20,000\n\nThe agency pays net employee salaries via LDDAP-ADA (MDS), remits employee GSIS, PhilHealth, and Pag-IBIG deductions via MDS checks, and remits the BIR withholding tax via Tax Remittance Advice (TRA). What total amount is credited to Cash — Modified Disbursement System (MDS), Regular for this payroll and its employee deductions?",
+    "options": [
+      "P2,072,500",
+      "P2,700,000",
+      "P2,180,000",
+      "P2,380,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Compute gross compensation and net pay:\n- Gross payroll = Salaries P2,500,000 + PERA P200,000 = P2,700,000\n- Total deductions = BIR P320,000 + GSIS P225,000 + PhilHealth P62,500 + Pag-IBIG P20,000 = P627,500\n- Net pay (Due to Officers and Employees) = P2,700,000 - P627,500 = P2,072,500\n\nStep 2: Determine disbursements credited to Cash — MDS, Regular:\n- Net payroll paid via LDDAP-ADA: P2,072,500\n- GSIS, PhilHealth, and Pag-IBIG remitted via MDS checks: P225,000 + P62,500 + P20,000 = P307,500\n- Total credited to Cash — MDS, Regular = P2,072,500 + P307,500 = P2,380,000 (equivalently, Gross P2,700,000 minus BIR tax P320,000).\n\nThe BIR withholding tax of P320,000 is settled constructively by crediting Cash — Tax Remittance Advice, NOT Cash — MDS, Regular.",
+    "difficulty": "hard",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)",
+    "reference": "GAM for NGAs Vol. I Ch. 6 & Ch. 11 (Payroll & TRA)"
+  },
+  {
+    "id": "afar-357",
+    "category": "problem",
+    "question": "A national government agency maintains a P50,000 Petty Cash Fund under the imprest system. On December 31, 2026, a count reveals bills and coins of P18,500 and unreplenished paid petty cash vouchers totaling P31,500 (office supplies P19,000 and traveling expenses P12,500). No replenishment check is issued before year-end. Under the GAM for NGAs, what adjusting entry is required on December 31, 2026, and what Petty Cash balance is reported on the Statement of Financial Position?",
+    "options": [
+      "Debit expenses P31,500 and credit Petty Cash P31,500; reported Petty Cash balance is P18,500",
+      "No adjusting entry is required under the imprest system; reported Petty Cash balance remains P50,000",
+      "Debit expenses P31,500 and credit Cash — MDS, Regular P31,500; reported Petty Cash balance is P50,000",
+      "Debit Petty Cash P18,500 and credit Subsidy from National Government P18,500; reported Petty Cash balance is P31,500"
+    ],
+    "answer": 0,
+    "explanation": "Under GAM for NGAs Vol. I Ch. 6 Sec. 35, although the Petty Cash Fund operates on an imprest basis during the year, ALL unreplenished petty cash vouchers at the end of the reporting period must be adjusted to record the expenses in the proper period and state Petty Cash at actual cash on hand.\n\nAdjusting entry on December 31, 2026:\n- Dr. Office Supplies Expenses P19,000\n- Dr. Traveling Expenses P12,500\n- Cr. Petty Cash P31,500\n\nReported Petty Cash balance = P50,000 - P31,500 = P18,500 (the actual bills and coins on hand). Crediting Cash — MDS, Regular is done only when an actual replenishment check/ADA is issued.",
+    "difficulty": "medium",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)",
+    "reference": "GAM for NGAs Vol. I Ch. 6 Sec. 35"
+  },
+  {
+    "id": "afar-358",
+    "category": "theory",
+    "question": "Under the Government Accounting Manual (GAM) for National Government Agencies, what is the correct chronological sequence of the four phases of the Philippine national government budget cycle?",
+    "options": [
+      "Budget Legislation, Budget Preparation, Budget Accountability, Budget Execution",
+      "Budget Preparation, Budget Legislation, Budget Execution, Budget Accountability",
+      "Budget Preparation, Budget Execution, Budget Legislation, Budget Accountability",
+      "Budget Accountability, Budget Preparation, Budget Legislation, Budget Execution"
+    ],
+    "answer": 1,
+    "explanation": "Under GAM for NGAs Vol. I Ch. 3, the Philippine national budget cycle consists of four sequential phases:\n1. Budget Preparation (begins with DBM's Budget Call and culminates in the President's submission of the National Expenditure Program to Congress);\n2. Budget Legislation / Authorization (deliberation by Congress and enactment of the General Appropriations Act, GAA);\n3. Budget Execution (release of allotments and NCAs, incurrence of obligations, and disbursements); and\n4. Budget Accountability (monitoring, reporting, performance evaluation, and COA audit).\n\nLegislation cannot precede Preparation, and Execution cannot occur before Legislative Authorization.",
+    "difficulty": "easy",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)",
+    "reference": "GAM for NGAs Vol. I Ch. 3 Sec. 4"
+  },
+  {
+    "id": "afar-359",
+    "category": "theory",
+    "question": "Under the GAM for NGAs, national government agencies maintain four separate Registries of Allotments, Obligations and Disbursements (RAOD) corresponding to the four major allotment classes. Which option correctly lists all four allotment classes?",
+    "options": [
+      "Current Operating Expenses, Debt Service, Infrastructure Outlays, and Trust Liabilities",
+      "Salaries and Wages, Supplies and Materials, Depreciation Expense, and Equipment Outlays",
+      "Personnel Services (PS), Maintenance and Other Operating Expenses (MOOE), Financial Expenses (FE), and Capital Outlays (CO)",
+      "General Fund, Special Account in General Fund, Off-Budgetary Funds, and Custodial Funds"
+    ],
+    "answer": 2,
+    "explanation": "GAM for NGAs Vol. I Ch. 3 Sec. 10 requires four separate RAODs by allotment class: (1) RAOD-PS (Personnel Services), (2) RAOD-MOOE (Maintenance and Other Operating Expenses), (3) RAOD-FE (Financial Expenses), and (4) RAOD-CO (Capital Outlays).\n\nGeneral Fund, Off-Budgetary Funds, and Custodial Funds are fund clusters (not allotment classes), while Depreciation Expense is a non-cash expense that does not require an allotment or RAOD entry.",
+    "difficulty": "easy",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)",
+    "reference": "GAM for NGAs Vol. I Ch. 3 Sec. 10"
+  },
+  {
+    "id": "afar-360",
+    "category": "theory",
+    "question": "A foreign multilateral bank directly pays a foreign contractor for constructing a national highway under a Philippine government loan agreement, so no cash passes through the implementing agency's MDS account. Which disbursement authority is issued by the DBM to enable the agency to record the infrastructure asset and liquidate the obligation?",
+    "options": [
+      "Notice of Cash Allocation (NCA)",
+      "Cash Disbursement Ceiling (CDC)",
+      "Notice of Transfer of Allocation (NTA)",
+      "Non-Cash Availment Authority (NCAA)"
+    ],
+    "answer": 3,
+    "explanation": "Under GAM for NGAs Vol. I Ch. 3 Sec. 6 and Ch. 6, a Non-Cash Availment Authority (NCAA) is the authority issued by the DBM to agencies to cover the liquidation of their actual obligations incurred against available allotments for availment of proceeds from loans/grants through supplier's credit or constructive cash (direct payment by foreign lenders to contractors/suppliers).\n\nBy contrast, NCA authorizes domestic MDS cash disbursements, CDC authorizes foreign-based agencies (e.g., embassies/consulates) to use their collected income up to an approved ceiling, and NTA transfers cash allocation from a Central Office to its Regional/Operating Units.",
+    "difficulty": "medium",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)",
+    "reference": "GAM for NGAs Vol. I Ch. 3 Sec. 6 & Ch. 6"
+  },
+  {
+    "id": "afar-361",
+    "category": "theory",
+    "question": "Under the Unified Accounts Code Structure (UACS) and Revised Chart of Accounts (RCA) in the GAM for NGAs, how are accounts structured in the 8-digit object code?",
+    "options": [
+      "The first digit identifies the major account group: 1 for Assets, 2 for Liabilities, 3 for Equity, 4 for Income, and 5 for Expenses",
+      "The first digit identifies the fund cluster, while assets and liabilities share code prefix 1",
+      "It uses a 4-digit account code where 1 is Revenue, 2 is Expenses, 3 is Assets, and 4 is Liabilities",
+      "Only balance sheet accounts have numeric UACS codes; income and expenses use alphabetic registry codes"
+    ],
+    "answer": 0,
+    "explanation": "Under GAM for NGAs Vol. III (Revised Chart of Accounts) and the UACS Joint Circular, every general ledger account uses an 8-digit numeric object code (e.g., 1-01-04-040 for Cash — MDS, Regular). The first digit designates the major account group: 1 = Assets, 2 = Liabilities, 3 = Equity, 4 = Income, and 5 = Expenses.\n\nFund clusters are a separate UACS segment (2 digits) outside the 8-digit RCA object code, and all five financial statement elements have numeric UACS codes.",
+    "difficulty": "easy",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)",
+    "reference": "GAM for NGAs Vol. I Ch. 2 & Vol. III (Revised Chart of Accounts)"
+  },
+  {
+    "id": "afar-362",
+    "category": "theory",
+    "question": "A national government agency collects regulatory clearance fees and has NO special legal authority to retain or spend those collections. Under the GAM for NGAs, how should the agency account for the deposit of these collections to the Bureau of the Treasury (BTr) via an Authorized Government Depository Bank (AGDB)?",
+    "options": [
+      "Debit Cash — MDS, Regular and credit Cash — Collecting Officers, increasing the agency's spendable cash balance",
+      "Debit Cash — Treasury/Agency Deposit, Regular and credit Cash — Collecting Officers, with Cash — Treasury/Agency Deposit, Regular closed to Accumulated Surplus/(Deficit) at year-end",
+      "Debit Subsidy from National Government and credit Cash — Collecting Officers immediately upon deposit",
+      "Record the remittance only in the Registry of Revenue and Other Receipts (RROR) with no general ledger entry"
+    ],
+    "answer": 1,
+    "explanation": "Under the One-Fund Concept in GAM for NGAs Vol. I Ch. 5 and Ch. 6, revenues collected by an agency without authority to use must be remitted intact to the National Treasury (BTr) via an AGDB. The agency debits Cash — Treasury/Agency Deposit, Regular and credits Cash — Collecting Officers. At year-end, Cash — Treasury/Agency Deposit, Regular is closed to Accumulated Surplus/(Deficit) because the cash belongs to the National Government's General Fund, not to the agency's spendable MDS account.\n\nDebiting Cash — MDS, Regular is wrong because MDS funds come only from DBM-issued NCAs.",
+    "difficulty": "medium",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)",
+    "reference": "GAM for NGAs Vol. I Ch. 5 & Ch. 6 Sec. 16"
+  },
+  {
+    "id": "afar-363",
+    "category": "theory",
+    "question": "Under IPSAS 32 (Service Concession Arrangements: Grantor) as applied in the GAM for NGAs, a private operator builds a public expressway controlled by the Philippine government and is compensated solely by collecting tolls from motorists over 25 years (the Grant of a Right to the Operator model). When recognizing the Service Concession Asset, what corresponding credit entry does the government GRANTOR record?",
+    "options": [
+      "A Financial Liability measured at the present value of expected toll collections",
+      "Immediate Service Concession Revenue recognized in full upon completion of construction",
+      "A Liability (Deferred Service Concession Revenue / Unearned Revenue), which is subsequently recognized as revenue over the concession period",
+      "Accumulated Surplus/(Deficit) directly in net assets/equity"
+    ],
+    "answer": 2,
+    "explanation": "Under IPSAS 32 par. 14 and 24-26 (GAM for NGAs Vol. I Ch. 10), when the grantor compensates the operator by granting it the right to earn revenue from third-party users (rather than promising unconditional cash payments), the grantor recognizes a Service Concession Asset and credits a LIABILITY (Unearned Revenue / Deferred Service Concession Revenue) representing the unearned portion of revenue arising from the exchange of assets. This liability is systematically reduced and recognized as revenue over the term of the service concession arrangement.\n\nA Financial Liability is recognized only under the Financial Liability Model, where the grantor has an unconditional contractual obligation to pay cash to the operator.",
+    "difficulty": "hard",
+    "topic": "Government Accounting — General Fund (GAM / IPSAS)",
+    "reference": "IPSAS 32 par. 14, 24-26; GAM for NGAs Vol. I Ch. 10"
+  },
+  {
+    "id": "afar-364",
+    "category": "problem",
+    "question": "On January 1, 2027, Pearl of the Orient Insurance Corp. issues a group of 4-year insurance contracts measured under PFRS 17's General Measurement Model (GMM). Initial estimates on a present-value basis are:\n- Future cash inflows (premiums): P10,000,000\n- Future cash outflows (claims and directly attributable maintenance expenses): P7,600,000\n- Directly attributable insurance acquisition cash flows (agent commissions paid at inception): P400,000\n- Risk adjustment for non-financial risk: P500,000\n- General corporate overhead not directly attributable to the portfolio: P300,000\n\nWhat is the Contractual Service Margin (CSM) on initial recognition?",
+    "options": [
+      "P1,200,000",
+      "P1,900,000",
+      "P2,000,000",
+      "P1,500,000"
+    ],
+    "answer": 3,
+    "explanation": "Under PFRS 17 par. 32, 38, and B65, fulfilment cash flows (FCF) include directly attributable insurance acquisition cash flows, claims, directly attributable maintenance costs, and the risk adjustment for non-financial risk, but EXCLUDE general corporate overhead not directly attributable to fulfilling the contracts.\n\nStep 1: Compute Fulfilment Cash Flows (FCF):\n- PV of future cash outflows = P7,600,000 (claims & maintenance) + P400,000 (acquisition cash flows) = P8,000,000\n- Less: PV of future cash inflows (premiums) = (P10,000,000)\n- Add: Risk adjustment for non-financial risk = P500,000\n- Fulfilment Cash Flows = -P1,500,000 (a net cash inflow of P1,500,000)\n\nStep 2: Contractual Service Margin (CSM) = P1,500,000 (deferring the unearned profit so no day-1 gain is recognized). The P300,000 general overhead is expensed as incurred outside the FCF.",
+    "difficulty": "hard",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)",
+    "reference": "PFRS 17 par. 32, 38, B65-B66"
+  },
+  {
+    "id": "afar-365",
+    "category": "problem",
+    "question": "For 2027, a group of multi-year insurance contracts measured under PFRS 17's General Measurement Model has the following data:\n- Expected claims and directly attributable maintenance expenses for 2027 (released from LRC): P1,800,000\n- Release of risk adjustment for non-financial risk expired in 2027: P150,000\n- Amortization of Contractual Service Margin (CSM) for services rendered in 2027: P350,000\n- Recovery of insurance acquisition cash flows allocated to 2027: P100,000\n- Actual claims incurred during 2027: P1,950,000\n- Investment component (repayable deposit regardless of insured event) paid in 2027: P400,000\n\nWhat amount of insurance revenue should the insurer recognize for 2027?",
+    "options": [
+      "P2,400,000",
+      "P2,800,000",
+      "P2,300,000",
+      "P2,550,000"
+    ],
+    "answer": 0,
+    "explanation": "Under PFRS 17 par. 83, 85, and B123-B125, insurance revenue under the GMM represents the reduction in the Liability for Remaining Coverage (LRC) for services provided during the period, EXCLUDING any investment components:\n- Expected claims and maintenance expenses for the period: P1,800,000\n- Release of risk adjustment for expired risk: P150,000\n- CSM recognized for services provided: P350,000\n- Allocation of the portion of premiums related to recovering insurance acquisition cash flows: P100,000\n- Total Insurance Revenue = P1,800,000 + P150,000 + P350,000 + P100,000 = P2,400,000.\n\nInvestment components (P400,000) are excluded from both insurance revenue and insurance service expenses (PFRS 17 par. 85). Actual claims incurred (P1,950,000) are reported in insurance service expenses, not insurance revenue.",
+    "difficulty": "medium",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)",
+    "reference": "PFRS 17 par. 83, 85, B123-B125"
+  },
+  {
+    "id": "afar-366",
+    "category": "problem",
+    "question": "A group of insurance contracts measured under PFRS 17's General Measurement Model had an opening Contractual Service Margin (CSM) of P120,000 on January 1, 2027. Interest accreted on the CSM at the locked-in discount rate during 2027 is P10,000. On December 31, 2027 (before CSM amortization for services provided), unfavorable revisions to estimates of future-service fulfilment cash flows increase expected net future outflows by P200,000. What is the closing CSM balance and what onerous contract loss must be recognized in profit or loss for 2027?",
+    "options": [
+      "Closing CSM of (P70,000); P0 loss in profit or loss",
+      "Closing CSM of P0; P70,000 loss in profit or loss",
+      "Closing CSM of P0; P80,000 loss in profit or loss",
+      "Closing CSM of P130,000; P200,000 loss in profit or loss"
+    ],
+    "answer": 1,
+    "explanation": "Under PFRS 17 par. 44(b)-(c) and 48, changes in fulfilment cash flows relating to future service adjust the CSM, EXCEPT that the CSM can NEVER be negative. Any excess unfavorable change beyond the available CSM renders the group onerous and is recognized immediately as a loss in profit or loss (establishing a loss component).\n\nStep 1: CSM before absorbing future-service cash flow revisions:\n- Opening CSM P120,000 + Interest accreted P10,000 = P130,000\n\nStep 2: Absorb unfavorable future-service cash flow change of P200,000:\n- CSM absorbs P130,000 -> Closing CSM = P0 (no CSM left to amortize)\n- Excess loss recognized immediately in profit or loss = P200,000 - P130,000 = P70,000.\n\nReporting a negative CSM violates PFRS 17, while P80,000 overlooks the P10,000 interest accretion on the CSM.",
+    "difficulty": "hard",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)",
+    "reference": "PFRS 17 par. 44, 48"
+  },
+  {
+    "id": "afar-367",
+    "category": "problem",
+    "question": "Under a 10-year public-to-private service concession arrangement within IFRIC 12, Mindanao Skyway Corp. (operator) constructs a toll bridge during 2026 at a construction cost of P800,000,000. The fair value (stand-alone selling price under PFRS 15) of the construction services is P920,000,000. As consideration, the government grantor unconditionally guarantees minimum cash payments with a fair value of P550,000,000 upon completion, and also grants Mindanao Skyway the right to collect tolls from motorists for any amounts above the guarantee. Upon completion on December 31, 2026, what amounts should Mindanao Skyway recognize as a Financial Asset and as an Intangible Asset?",
+    "options": [
+      "Financial Asset P550,000,000; Intangible Asset P250,000,000",
+      "Financial Asset P920,000,000; Intangible Asset P0",
+      "Financial Asset P550,000,000; Intangible Asset P370,000,000",
+      "Financial Asset P0; Intangible Asset P920,000,000"
+    ],
+    "answer": 2,
+    "explanation": "Under IFRIC 12 par. 18 (the bifurcated or mixed model), when an operator is paid partly by a financial asset and partly by an intangible asset, each component of the consideration is accounted for separately, with initial recognition measured at the FAIR VALUE of the construction services (P920,000,000, NOT construction cost of P800,000,000).\n\nAllocation:\n- Financial Asset (unconditional contractual right to receive cash from grantor): P550,000,000\n- Intangible Asset (residual right to charge public users): P920,000,000 - P550,000,000 = P370,000,000.\n\nUsing construction cost P800,000,000 instead of fair value P920,000,000 erroneously understates the intangible asset at P250,000,000 and omits the P120,000,000 construction margin.",
+    "difficulty": "medium",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)",
+    "reference": "IFRIC 12 par. 15-18"
+  },
+  {
+    "id": "afar-368",
+    "category": "problem",
+    "question": "During 2026, Bicol Express Infrastructure Inc. constructs two separate multi-year public concession projects within IFRIC 12, each financed by specific project borrowings:\n- Project A (Toll road — accounted for under the Intangible Asset model): directly attributable borrowing costs incurred in 2026 = P18,000,000.\n- Project B (Public hospital — accounted for under the Financial Asset model): directly attributable borrowing costs incurred in 2026 = P14,000,000.\n\nUnder IFRIC 12 par. 22 and PAS 23, how much of these 2026 borrowing costs should be capitalized and how much should be expensed in profit or loss?",
+    "options": [
+      "P32,000,000 capitalized; P0 expensed",
+      "P0 capitalized; P32,000,000 expensed",
+      "P14,000,000 capitalized; P18,000,000 expensed",
+      "P18,000,000 capitalized; P14,000,000 expensed"
+    ],
+    "answer": 3,
+    "explanation": "IFRIC 12 par. 22 sets out a sharp distinction for borrowing costs incurred by an operator:\n- Under the INTANGIBLE ASSET model (Project A), the operator has a contractual right to receive an intangible asset (a qualifying asset under PAS 23), so directly attributable borrowing costs during the construction phase ARE CAPITALIZED: P18,000,000 capitalized.\n- Under the FINANCIAL ASSET model (Project B), borrowing costs MUST BE EXPENSED in the period incurred because PAS 23 par. 7 explicitly excludes financial assets from qualifying assets: P14,000,000 expensed.\n\nCapitalizing all P32,000,000 ignores PAS 23's exclusion of financial assets, whereas expensing all P32,000,000 ignores the capitalization requirement for intangible qualifying assets.",
+    "difficulty": "hard",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)",
+    "reference": "IFRIC 12 par. 22; PAS 23 par. 7"
+  },
+  {
+    "id": "afar-369",
+    "category": "theory",
+    "question": "Under PFRS 17 (Insurance Contracts), when does a contract transfer 'significant insurance risk' so that it falls within the scope of PFRS 17 rather than being accounted for as an investment contract under PFRS 9?",
+    "options": [
+      "Only if there is a scenario with commercial substance in which an insured event could cause the issuer to pay significant additional amounts on a present-value basis beyond what would be payable if no insured event occurred",
+      "Whenever the policyholder pays periodic premiums for a contract lasting longer than twelve months, regardless of payout variability",
+      "Whenever the contract exposes the issuer solely to financial risk such as interest rate or equity index fluctuations",
+      "Only if the expected value of claims exceeds the expected value of premiums at inception"
+    ],
+    "answer": 0,
+    "explanation": "Under PFRS 17 par. B18-B20, insurance risk is significant if, and only if, an insured event could cause the issuer to pay additional amounts that are significant in ANY single scenario (excluding scenarios lacking commercial substance), evaluated on a present-value basis, even if the insured event is extremely unlikely.\n\nContracts exposing the issuer only to financial risk (without non-financial insured event risk) are financial instruments under PFRS 9, and profitable insurance contracts routinely have expected premiums exceeding expected claims while still transferring significant insurance risk.",
+    "difficulty": "easy",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)",
+    "reference": "PFRS 17 par. B18-B23"
+  },
+  {
+    "id": "afar-370",
+    "category": "theory",
+    "question": "Under PFRS 17, what is the fundamental distinction between the Liability for Remaining Coverage (LRC) and the Liability for Incurred Claims (LIC)?",
+    "options": [
+      "LRC is measured under the Premium Allocation Approach only, whereas LIC is measured exclusively under the Variable Fee Approach",
+      "LRC reflects the insurer's obligation for insured events that have not yet occurred (unexpired coverage), whereas LIC reflects the obligation for insured events that have already occurred (including claims incurred but not yet reported)",
+      "LRC represents expected future premiums receivable, whereas LIC represents only paid claims awaiting reinsurance recovery",
+      "LRC is presented in equity as unearned surplus, whereas LIC is presented as a current liability"
+    ],
+    "answer": 1,
+    "explanation": "PFRS 17 par. 40 splits the carrying amount of a group of insurance contracts into two components:\n1. Liability for Remaining Coverage (LRC): the obligation to investigate and pay valid claims for insured events that have NOT YET occurred (the unexpired portion of coverage, which includes fulfilment cash flows for future service plus any CSM or loss component).\n2. Liability for Incurred Claims (LIC): the obligation to investigate and pay valid claims for insured events that HAVE ALREADY occurred, including events that have occurred but for which claims have not yet been reported (IBNR).\n\nBoth LRC and LIC are components of the insurance contract liability (not equity) and apply across measurement models.",
+    "difficulty": "medium",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)",
+    "reference": "PFRS 17 par. 40, Appendix A"
+  },
+  {
+    "id": "afar-371",
+    "category": "theory",
+    "question": "Under PFRS 17, how must an insurer present 'insurance finance income or expenses' (changes in the carrying amount of insurance contracts arising from the time value of money and changes in discount rates or financial risk)?",
+    "options": [
+      "Always 100% in profit or loss, with no option to use other comprehensive income",
+      "Always 100% in other comprehensive income, never reclassified to profit or loss",
+      "By making an accounting policy choice per portfolio either to include all insurance finance income or expenses in profit or loss, OR to disaggregate them between profit or loss and other comprehensive income",
+      "As a direct adjustment to the Contractual Service Margin (CSM) for every type of insurance contract"
+    ],
+    "answer": 2,
+    "explanation": "Under PFRS 17 par. 88-89, an insurer makes an accounting policy choice on a PORTFOLIO-BY-PORTFOLIO basis to either: (a) include all insurance finance income or expenses for the period in profit or loss, OR (b) disaggregate insurance finance income or expenses between profit or loss (using a systematic allocation) and other comprehensive income (OCI), thereby reducing accounting mismatches with financial assets measured at FVOCI.\n\nUnder the General Measurement Model, changes in discount rates do NOT adjust the CSM (only changes in fulfilment cash flows related to future non-financial service adjust the CSM).",
+    "difficulty": "medium",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)",
+    "reference": "PFRS 17 par. 87-90"
+  },
+  {
+    "id": "afar-372",
+    "category": "theory",
+    "question": "When an insurer applies the simplified Premium Allocation Approach (PAA) to eligible short-term insurance contracts under PFRS 17, how must it measure the Liability for Incurred Claims (LIC)?",
+    "options": [
+      "At the unearned portion of premiums received, amortized straight-line over the coverage period",
+      "At the undiscounted face amount of claims reported by policyholders only, ignoring IBNR and risk adjustments",
+      "At zero until claims are formally approved for settlement",
+      "Using the General Measurement Model's fulfilment cash flows (PV of future cash flows plus risk adjustment), except that discounting is not required if claims are expected to be settled within one year or less from the date incurred"
+    ],
+    "answer": 3,
+    "explanation": "Under PFRS 17 par. 59(b), the Premium Allocation Approach (PAA) simplifies ONLY the measurement of the Liability for Remaining Coverage (LRC). The Liability for Incurred Claims (LIC) is still measured using the General Measurement Model's fulfilment cash flows (including IBNR estimates and a risk adjustment for non-financial risk), with a practical expedient allowing the insurer to skip discounting future cash flows if they are expected to be paid or received in one year or less from the date the claims are incurred.\n\nAmortizing unearned premiums straight-line describes LRC under PAA, not LIC.",
+    "difficulty": "easy",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)",
+    "reference": "PFRS 17 par. 55, 59(b)"
+  },
+  {
+    "id": "afar-373",
+    "category": "theory",
+    "question": "Under Philippine Interpretation IFRIC 12 (Service Concession Arrangements), how does a private operator account for construction or upgrade services it performs on public infrastructure during the construction phase?",
+    "options": [
+      "Recognize construction revenue and construction costs in accordance with PFRS 15 at the fair value of consideration received or receivable, even if no cash is received during construction",
+      "Defer all construction costs as work-in-progress inventory and recognize revenue only when toll collections begin",
+      "Capitalize construction costs as Property, Plant and Equipment under PAS 16 and depreciate over the concession term",
+      "Recognize construction revenue equal strictly to construction costs incurred, prohibiting any construction profit margin"
+    ],
+    "answer": 0,
+    "explanation": "Under IFRIC 12 par. 13-15, the operator acts as a service provider performing construction or upgrade services for the grantor and must recognize revenue and costs in accordance with PFRS 15 (typically over time as construction progresses), measured at the fair value of consideration received or receivable (whether a financial asset or an intangible asset). If fair value exceeds construction cost, a construction margin is recognized during construction.\n\nOperators cannot recognize the public infrastructure as PPE (par. 11) and do not defer revenue until the operating phase.",
+    "difficulty": "easy",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)",
+    "reference": "IFRIC 12 par. 11, 13-15"
+  },
+  {
+    "id": "afar-374",
+    "category": "theory",
+    "question": "An operator holds an intangible asset representing the right to charge motorists tolls under a 25-year service concession arrangement within IFRIC 12. Under IFRIC 12 and PAS 38, which amortization method is generally PROHIBITED for this concession intangible asset?",
+    "options": [
+      "Straight-line amortization over the 25-year concession period",
+      "Revenue-based amortization (amortizing in proportion to expected toll revenues over the concession period)",
+      "Units-of-usage amortization based on projected vehicle traffic volume when traffic reflects consumption of economic benefits",
+      "Amortization beginning when the toll road becomes available for public use"
+    ],
+    "answer": 1,
+    "explanation": "Under IFRIC 12 par. 26, the concession intangible asset is amortized under PAS 38. PAS 38 par. 98A establishes a rebuttable presumption that an amortization method based on REVENUE generated by an activity that includes the use of an intangible asset is INAPPROPRIATE, because revenue reflects price changes and marketing factors rather than solely the consumption of economic benefits. In contrast, straight-line amortization or a usage-based method (such as vehicle passages) starting when the asset is available for use is permissible.\n\nThe narrow exceptions to PAS 38 par. 98A (e.g., where the intangible right itself is expressed purely as a fixed total revenue cap) do not apply to a standard time-based 25-year toll concession.",
+    "difficulty": "hard",
+    "topic": "Other Special Topics (PFRS 17 & IFRIC 12)",
+    "reference": "IFRIC 12 par. 26; PAS 38 par. 97, 98A-98C"
+  },
+  {
+    "id": "afar-375",
+    "category": "problem",
+    "question": "On January 1, 2026, a court-appointed liquidator assumed control of Zamboanga Mills Corp., which had Cash of P120,000, noncash assets (assets to be realized) of P1,400,000, and liabilities to be liquidated of P1,750,000. During the first quarter of 2026:\n- Noncash assets with a carrying amount of P900,000 were sold for P720,000 cash (remaining noncash assets not realized: P500,000).\n- Interest revenue collected in cash (supplementary credits): P30,000.\n- Liabilities with a face value of P600,000 were settled in full for P580,000 cash (remaining liabilities not liquidated: P1,150,000).\n- Liquidation expenses paid in cash (supplementary charges): P70,000.\n\nWhat are the ending Cash balance and the ending Estate Deficit on March 31, 2026?",
+    "options": [
+      "Ending Cash P220,000; Ending Estate Deficit P450,000",
+      "Ending Cash P200,000; Ending Estate Deficit P430,000",
+      "Ending Cash P220,000; Ending Estate Deficit P430,000",
+      "Ending Cash P220,000; Ending Estate Deficit P200,000"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Compute Ending Cash:\n- Beginning Cash: P120,000\n- Add: Cash from assets realized (P720,000) + Interest collected (P30,000) = P750,000\n- Less: Cash paid for liabilities liquidated (P580,000) + Liquidation expenses paid (P70,000) = (P650,000)\n- Ending Cash = P120,000 + P750,000 - P650,000 = P220,000.\n\nStep 2: Compute Ending Estate Deficit (two independent ways):\nMethod A (Ending Balance Sheet): Ending Assets (Cash P220,000 + Noncash P500,000 = P720,000) - Ending Liabilities (P1,150,000) = -P430,000 (Estate Deficit of P430,000).\nMethod B (Statement of Realization and Liquidation):\n- Beginning Estate Deficit = P1,750,000 - (P120,000 + P1,400,000) = P230,000\n- Net loss for Q1 = Loss on asset sale (P900,000 - P720,000 = P180,000) - Gain on liability settlement (P600,000 - P580,000 = P20,000) + Liquidation expenses (P70,000) - Interest income (P30,000) = P200,000\n- Ending Estate Deficit = P230,000 + P200,000 = P430,000.",
+    "difficulty": "medium",
+    "topic": "Corporate Liquidation",
+    "reference": "Corporate Liquidation — Statement of Realization and Liquidation"
+  },
+  {
+    "id": "afar-376",
+    "category": "problem",
+    "question": "Palawan Traders Inc. enters corporate liquidation on December 31, 2026. Its balance sheet reports total assets at book value of P3,200,000, total recorded liabilities of P2,900,000, and shareholders' equity of P300,000. On the Statement of Affairs, total assets have an estimated realizable value of P2,350,000, and additional unrecorded claims and liquidation costs total P150,000 (P90,000 unrecorded accrued wages and P60,000 estimated trustee fees). What is the estimated deficiency to unsecured creditors?",
+    "options": [
+      "P1,000,000",
+      "P550,000",
+      "P850,000",
+      "P700,000"
+    ],
+    "answer": 3,
+    "explanation": "Method 1 (Statement of Deficiency approach):\n- Estimated loss on realization of assets = Book value P3,200,000 - Realizable value P2,350,000 = P850,000\n- Add: Unrecorded liabilities and estimated liquidation expenses = P150,000\n- Total estimated loss and additional claims = P1,000,000\n- Less: Loss absorbed by shareholders' equity = (P300,000)\n- Estimated deficiency to unsecured creditors = P700,000.\n\nMethod 2 (Total Claims minus Total Realizable Assets):\n- Total claims = Recorded liabilities P2,900,000 + Unrecorded wages & trustee fees P150,000 = P3,050,000\n- Less: Total estimated realizable value of assets = (P2,350,000)\n- Estimated deficiency to unsecured creditors = P700,000.\n\nP1,000,000 forgets that shareholders' equity absorbs the first P300,000 of loss, and P550,000 omits the P150,000 unrecorded claims.",
+    "difficulty": "medium",
+    "topic": "Corporate Liquidation",
+    "reference": "Corporate Liquidation — Statement of Deficiency"
+  },
+  {
+    "id": "afar-377",
+    "category": "theory",
+    "question": "In the liquidation of an insolvent Philippine corporation under FRIA (RA 10142) and the Statement of Affairs framework, which group of claims is classified as UNSECURED LIABILITIES WITH PRIORITY paid out of free assets before general unsecured trade creditors?",
+    "options": [
+      "Trade accounts payable, unsecured bank loans, and declared dividends payable to shareholders",
+      "Administrative and liquidation expenses (trustee fees), unpaid employee wages and statutory benefits, and unpaid government taxes",
+      "Mortgage notes payable secured by real estate whose realizable value exceeds the mortgage balance",
+      "The unsecured deficiency balance of partially secured creditors"
+    ],
+    "answer": 1,
+    "explanation": "In preparing a Statement of Affairs under Philippine insolvency law (FRIA, RA 10142, in conjunction with the Labor Code Art. 110 and Civil Code rules on concurrence and preference of credits), unsecured liabilities with priority are claims without specific collateral that enjoy statutory preference out of free assets before general unsecured creditors. These include administrative/liquidation expenses (such as liquidator/trustee fees), unpaid employee wages and benefits, and unpaid taxes due to the government.\n\nMortgage notes backed by sufficient collateral are fully secured liabilities; trade payables and the unsecured deficiency of partially secured creditors are unsecured liabilities WITHOUT priority; and shareholders' claims rank last.",
+    "difficulty": "easy",
+    "topic": "Corporate Liquidation",
+    "reference": "FRIA (RA 10142) Sec. 133; Civil Code Arts. 2244-2245; Labor Code Art. 110"
+  },
+  {
+    "id": "afar-378",
+    "category": "problem",
+    "question": "Batangas Ceramics Inc. enters corporate liquidation on December 31, 2026 with the following selected items:\n- Land and Building (book value P2,200,000; estimated realizable value P1,800,000), pledged to secure a P1,500,000 mortgage payable plus P120,000 accrued mortgage interest payable (both covered by the mortgage lien).\n- Equipment (book value P700,000; estimated realizable value P420,000), pledged to secure a P500,000 bank loan.\n- Unpledged assets: Cash P90,000; Accounts Receivable (estimated realizable value P310,000); Prepaid Insurance P40,000 (zero realizable value).\n- Unsecured liabilities with priority: Unpaid employee salaries P130,000 and unpaid BIR taxes P70,000.\n\nWhat is the amount of Net Free Assets available to unsecured creditors without priority?",
+    "options": [
+      "P380,000",
+      "P500,000",
+      "P420,000",
+      "P580,000"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Excess from assets pledged to fully secured creditors:\n- Land and Building realizable value: P1,800,000\n- Less: Total secured mortgage claim (principal P1,500,000 + accrued interest P120,000 covered by the lien) = (P1,620,000)\n- Excess available to free assets = P180,000\n\nStep 2: Assets pledged to partially secured creditors (Equipment P420,000 vs P500,000 loan): P0 excess (the P80,000 deficiency becomes an unsecured claim without priority).\n\nStep 3: Unpledged free assets at estimated realizable value:\n- Cash P90,000 + Accounts Receivable P310,000 + Prepaid Insurance P0 = P400,000\n\nStep 4: Compute Net Free Assets:\n- Total Free Assets = P400,000 + P180,000 = P580,000\n- Less: Unsecured liabilities with priority (P130,000 + P70,000) = (P200,000)\n- Net Free Assets = P380,000.\n\nP500,000 fails to deduct the P120,000 accrued mortgage interest from the pledged real estate, and P420,000 erroneously includes Prepaid Insurance at book value.",
+    "difficulty": "medium",
+    "topic": "Corporate Liquidation",
+    "reference": "Corporate Liquidation — Statement of Affairs"
+  },
+  {
+    "id": "afar-379",
+    "category": "theory",
+    "question": "Under the Financial Rehabilitation and Insolvency Act of 2010 (FRIA, RA 10142), what is the fundamental distinction between corporate rehabilitation and corporate liquidation?",
+    "options": [
+      "Rehabilitation is available only to partnerships, whereas liquidation applies solely to stock corporations",
+      "Rehabilitation aims to restore the debtor to successful operation and solvency (preserving going-concern value), whereas liquidation dissolves the juridical entity, converts assets into cash, and distributes proceeds to creditors by priority",
+      "Rehabilitation permanently wipes out all secured creditors' liens, whereas liquidation converts all unsecured creditors into shareholders",
+      "Rehabilitation is conducted exclusively by the Bureau of Internal Revenue, whereas liquidation is supervised by the Bangko Sentral ng Pilipinas"
+    ],
+    "answer": 1,
+    "explanation": "Under FRIA (RA 10142) Sec. 4(gg), rehabilitation refers to the restoration of the debtor to a condition of successful operation and solvency if it is shown that its continuance of operation is economically feasible and its creditors can recover more by way of the present value of payments projected in the plan than if the debtor were immediately liquidated. In contrast, liquidation terminates the juridical personality of the insolvent corporation, realizes its assets, and distributes the proceeds according to the statutory order of preference of credits.\n\nBoth rehabilitation and liquidation are judicial (or out-of-court for rehabilitation) insolvency proceedings covering corporations and partnerships alike.",
+    "difficulty": "easy",
+    "topic": "Corporate Liquidation",
+    "reference": "FRIA (RA 10142) Sec. 4(gg), Sec. 112-113"
+  },
+  {
+    "id": "afar-380",
+    "category": "theory",
+    "question": "Under the Financial Rehabilitation and Insolvency Act of 2010 (FRIA, RA 10142), when an insolvent corporation undergoing liquidation and a creditor owe each other mutual debts that arose prior to the Liquidation Order, how are those mutual debts treated?",
+    "options": [
+      "Set-off is strictly prohibited in all cases; the creditor must pay its debt in full to the liquidator and claim only a pro-rata liquidation dividend on its receivable",
+      "Both debts are automatically extinguished in full regardless of their respective amounts",
+      "Mutual debts and credits may be set off (compensated) against each other so that only the net balance is allowed as a claim or collected by the liquidator, subject to statutory anti-abuse exceptions",
+      "The liquidator may unilaterally assign the creditor's receivable to shareholders before computing net free assets"
+    ],
+    "answer": 2,
+    "explanation": "Under FRIA (RA 10142) Sec. 124 (Right of Set-off), if the debtor and a creditor are mutually debtor and creditor of each other, one debt shall be set off against the other, and only the balance, if any, shall be allowed in the liquidation proceedings (provided the claim was not acquired after or in bad faith to obtain an unlawful preference).\n\nForcing the creditor to pay 100% while collecting only a fraction of its mutual receivable would negate the statutory right of set-off expressly recognized in FRIA Sec. 124.",
+    "difficulty": "medium",
+    "topic": "Corporate Liquidation",
+    "reference": "FRIA (RA 10142) Sec. 124"
+  },
+  {
+    "id": "afar-381",
+    "category": "problem",
+    "question": "On January 1, 2026, Luzon Energy Corp. acquired a 40% interest in SolarGrid Inc., a joint venture, for P3,400,000 cash. On that date, SolarGrid's identifiable net assets had a carrying amount of P8,000,000 and a fair value of P9,500,000 (the P1,500,000 excess was attributable entirely to land). For 2026, SolarGrid reported net income of P1,000,000 and declared and paid cash dividends of P250,000. Under PFRS 11 and PAS 28, what total income from the joint venture should Luzon Energy recognize in 2026 profit or loss?",
+    "options": [
+      "P400,000",
+      "P700,000",
+      "P200,000",
+      "P800,000"
+    ],
+    "answer": 3,
+    "explanation": "Under PFRS 11 par. 24 and PAS 28 par. 32(b), a joint venturer accounts for its investment using the equity method. Any excess of the venturer's share of the net fair value of the joint venture's identifiable assets and liabilities over the cost of the investment is included as INCOME (bargain purchase gain) in determining the venturer's share of the joint venture's profit or loss in the period of acquisition.\n\nStep 1: Bargain purchase gain on January 1, 2026:\n- Share of net fair value = 40% x P9,500,000 = P3,800,000\n- Less: Cost of investment = (P3,400,000)\n- Bargain purchase gain = P400,000\n\nStep 2: Share of 2026 net income:\n- 40% x P1,000,000 = P400,000 (no extra depreciation since the P1,500,000 fair value excess is on non-depreciable land).\n\nStep 3: Total income in 2026 profit or loss = P400,000 + P400,000 = P800,000. Cash dividends (P100,000) reduce the investment carrying amount and do not affect profit or loss.",
+    "difficulty": "medium",
+    "topic": "Joint Arrangements (PFRS 11)",
+    "reference": "PFRS 11 par. 24; PAS 28 par. 32(b)"
+  },
+  {
+    "id": "afar-382",
+    "category": "problem",
+    "question": "Mayon Builders holds a 40% interest in a joint operation (with Sierra Builders holding the remaining 60%). On January 1, 2026, Mayon sold a crane with a carrying amount of P1,500,000 and a remaining useful life of 5 years (straight-line, zero residual value) to the joint operation for P2,000,000 cash. Under PFRS 11, what gain on sale should Mayon recognize on January 1, 2026, and what carrying amount should Mayon report for its 40% share of the crane on December 31, 2026?",
+    "options": [
+      "Gain on sale P300,000; Carrying amount of crane P480,000",
+      "Gain on sale P300,000; Carrying amount of crane P640,000",
+      "Gain on sale P500,000; Carrying amount of crane P640,000",
+      "Gain on sale P200,000; Carrying amount of crane P480,000"
+    ],
+    "answer": 0,
+    "explanation": "Under PFRS 11 par. B34, when a joint operator sells an asset to its joint operation, it recognizes gains and losses ONLY to the extent of the OTHER parties' interests in the joint operation.\n\nStep 1: Gain recognized on January 1, 2026:\n- Total gain = P2,000,000 - P1,500,000 = P500,000\n- Recognized gain (Sierra's 60% share) = P500,000 x 60% = P300,000\n- Unrealized gain eliminated (Mayon's 40% share) = P500,000 x 40% = P200,000\n\nStep 2: Mayon's 40% share of the crane on December 31, 2026:\n- January 1, 2026 carrying amount = (40% x P2,000,000) - P200,000 unrealized gain = P800,000 - P200,000 = P600,000 (equal to 40% of Mayon's original P1,500,000 book value)\n- Less: 2026 depreciation (P600,000 / 5 years) = (P120,000)\n- December 31, 2026 carrying amount = P480,000.\n\nCross-check: 40% of depreciated P2,000,000 crane (P640,000) minus 4/5 of P200,000 unrealized gain (P160,000) = P480,000.",
+    "difficulty": "hard",
+    "topic": "Joint Arrangements (PFRS 11)",
+    "reference": "PFRS 11 par. 20, B34-B35"
+  },
+  {
+    "id": "afar-383",
+    "category": "problem",
+    "question": "Cebu Marine Corp. held a 50% joint venture interest in Coral Shipping Inc. with a carrying amount of P5,000,000 on July 1, 2026 (Coral Shipping had no accumulated OCI balances). On that date, Cebu Marine sold a 35% interest in Coral Shipping for P4,200,000 cash, losing both joint control and significant influence. The retained 15% interest had a fair value of P1,800,000 on July 1, 2026 and was classified at fair value through profit or loss (FVTPL). What total gain should Cebu Marine recognize in profit or loss on July 1, 2026?",
+    "options": [
+      "P700,000",
+      "P1,000,000",
+      "P300,000",
+      "P800,000"
+    ],
+    "answer": 1,
+    "explanation": "Under PAS 28 par. 22(b), when an entity discontinues the equity method because it loses joint control (and does not retain significant influence), it measures any retained financial asset at FAIR VALUE and recognizes in profit or loss the difference between:\n- Fair value of retained 15% interest (P1,800,000) + Proceeds from disposal of 35% interest (P4,200,000) = P6,000,000\n- Less: Carrying amount of the ENTIRE 50% investment at the date joint control is lost = (P5,000,000)\n- Total gain in profit or loss = P1,000,000.\n\nBreakdown:\n- Gain on 35% sold: P4,200,000 - (35/50 x P5,000,000 = P3,500,000) = P700,000\n- Remeasurement gain on 15% retained: P1,800,000 - (15/50 x P5,000,000 = P1,500,000) = P300,000\n- Total gain = P700,000 + P300,000 = P1,000,000.",
+    "difficulty": "medium",
+    "topic": "Joint Arrangements (PFRS 11)",
+    "reference": "PAS 28 par. 22(b); PFRS 11 par. 24"
+  },
+  {
+    "id": "afar-384",
+    "category": "problem",
+    "question": "Panay Holdings Inc. owns 50% of the ordinary shares of Iloilo Port JV Corp., a joint venture accounted for under the equity method. Iloilo Port JV also has P4,000,000 par value of 8% CUMULATIVE preference shares outstanding, all held by outside investors and classified as equity. For 2026, Iloilo Port JV reported net income of P1,520,000 and declared NO dividends on either preference or ordinary shares. What is Panay Holdings' share of the joint venture's profit for 2026?",
+    "options": [
+      "P760,000",
+      "P440,000",
+      "P600,000",
+      "P920,000"
+    ],
+    "answer": 2,
+    "explanation": "Under PAS 28 par. 37, if a joint venture (or associate) has outstanding CUMULATIVE preference shares held by parties other than the investor and classified as equity, the investor computes its share of profit or loss AFTER adjusting for the dividends on such preference shares, WHETHER OR NOT the dividends have been declared.\n\nStep 1: Annual preference dividend = P4,000,000 x 8% = P320,000\nStep 2: Profit attributable to ordinary shareholders = P1,520,000 - P320,000 = P1,200,000\nStep 3: Panay Holdings' 50% share = P1,200,000 x 50% = P600,000.\n\nP760,000 ignores the undeclared cumulative preference dividends, while P440,000 erroneously deducts 100% of the P320,000 preference dividend from Panay's 50% share (P760,000 - P320,000).",
+    "difficulty": "medium",
+    "topic": "Joint Arrangements (PFRS 11)",
+    "reference": "PAS 28 par. 37; PFRS 11 par. 24"
+  },
+  {
+    "id": "afar-385",
+    "category": "problem",
+    "question": "Rizal Mining Corp. and Quezon Mining Corp. operate a joint operation (not structured through a separate vehicle) to extract copper ore. Under their agreement, Rizal is entitled to 55% of the ore extracted and bears 55% of all joint operating costs, while Quezon receives 45%. During 2026, the joint operation extracted 100,000 metric tons at a total joint operating cost of P20,000,000. Rizal sold 80% of its share of the ore to third-party customers at P400 per metric ton (retaining the rest in inventory), while Quezon sold 100% of its share at P420 per metric ton. What gross profit should Rizal Mining recognize for 2026?",
+    "options": [
+      "P6,600,000",
+      "P11,000,000",
+      "P9,075,000",
+      "P8,800,000"
+    ],
+    "answer": 3,
+    "explanation": "Under PFRS 11 par. 20(c)-(e), a joint operator recognizes its revenue from the sale of ITS share of the output arising from the joint operation, and its share of expenses incurred jointly (with unsold ore carried in inventory).\n\nStep 1: Rizal's share of output and joint costs:\n- Rizal's ore share = 100,000 tons x 55% = 55,000 metric tons\n- Rizal's share of joint operating costs = P20,000,000 x 55% = P11,000,000 (P200 per ton)\n\nStep 2: Rizal's 2026 sales, cost of goods sold, and gross profit:\n- Tons sold by Rizal = 55,000 x 80% = 44,000 metric tons (11,000 tons remain in ending inventory at P2,200,000)\n- Sales revenue = 44,000 tons x P400 = P17,600,000 (Quezon's sales are Quezon's alone)\n- Cost of goods sold = 44,000 tons x P200 = P8,800,000 (80% x P11,000,000)\n- Gross profit = P17,600,000 - P8,800,000 = P8,800,000.\n\nP6,600,000 deducts 100% of Rizal's P11,000,000 extraction cost instead of capitalizing the unsold 20% in inventory.",
+    "difficulty": "hard",
+    "topic": "Joint Arrangements (PFRS 11)",
+    "reference": "PFRS 11 par. 20(c)-(e)"
+  },
+  {
+    "id": "afar-386",
+    "category": "theory",
+    "question": "An entity participates in a joint operation (with no separate vehicle), does NOT have joint control over the arrangement, yet possesses contractual rights to the assets and obligations for the liabilities relating to the joint operation. How must this entity account for its interest under PFRS 11?",
+    "options": [
+      "In the same manner as a joint operator (recognizing its share of assets, liabilities, revenues, and expenses under PFRS 11 par. 20)",
+      "Using the equity method under PAS 28 regardless of its ownership percentage",
+      "Exclusively as a financial asset measured at fair value under PFRS 9",
+      "By recording only cash distributions received as other income"
+    ],
+    "answer": 0,
+    "explanation": "Under PFRS 11 par. 23, a party that participates in, but does NOT have joint control of, a joint operation still accounts for its interest in the arrangement in accordance with PFRS 11 par. 20-22 (just like a joint operator) IF that party has rights to the assets and obligations for the liabilities relating to the joint operation.\n\nIn contrast, a party that participates in a joint VENTURE without joint control accounts for its interest under PFRS 9 (unless it has significant influence, in which case it applies PAS 28).",
+    "difficulty": "easy",
+    "topic": "Joint Arrangements (PFRS 11)",
+    "reference": "PFRS 11 par. 23, 25"
+  },
+  {
+    "id": "afar-387",
+    "category": "theory",
+    "question": "Two electronics manufacturers form a jointly controlled corporation (a separate legal vehicle) to produce custom microchips. Under their arrangement, the corporation is prohibited from selling microchips to third parties, and the two investors are obligated to purchase substantially ALL of its output at a price designed to cover all of its operating and financing costs. Under PFRS 11, how should this arrangement be classified?",
+    "options": [
+      "As a joint venture solely because it is structured through an incorporated separate vehicle",
+      "As a joint operation, because the other facts and circumstances give the parties rights to substantially all the economic benefits of the assets and make the vehicle continuously dependent on the parties to settle its liabilities",
+      "As a subsidiary of whichever manufacturer purchases more units during the year",
+      "As a financial asset under PFRS 9 because of the cost-plus pricing formula"
+    ],
+    "answer": 1,
+    "explanation": "Under PFRS 11 par. B29-B33, even when a joint arrangement is structured through a separate corporate vehicle whose legal form confers separation, the parties must assess 'other facts and circumstances.' When the arrangement's design restricts output exclusively to the parties (giving them rights to substantially all economic benefits of the assets) and relies continuously on the parties' cash flows to settle the entity's liabilities, the arrangement is classified as a JOINT OPERATION.\n\nAssuming every incorporated separate vehicle is automatically a joint venture ignores steps 2 and 3 of the PFRS 11 classification framework (contractual terms and other facts and circumstances).",
+    "difficulty": "medium",
+    "topic": "Joint Arrangements (PFRS 11)",
+    "reference": "PFRS 11 par. B15, B29-B33"
+  },
+  {
+    "id": "afar-388",
+    "category": "theory",
+    "question": "A joint venture accounted for under the equity method recognizes a P1,000,000 revaluation surplus on land in its other comprehensive income (OCI). How does a 40% joint venturer record its P400,000 share of this revaluation surplus?",
+    "options": [
+      "Debit Investment in Joint Venture P400,000; Credit Share in Profit of Joint Venture (Profit or Loss) P400,000",
+      "No journal entry is made because equity-method adjustments apply only to the joint venture's profit or loss",
+      "Debit Investment in Joint Venture P400,000; Credit Other Comprehensive Income (Share of OCI of Joint Venture) P400,000",
+      "Debit Land P400,000; Credit Revaluation Surplus P400,000"
+    ],
+    "answer": 2,
+    "explanation": "Under PAS 28 par. 10 (applied to joint ventures via PFRS 11 par. 24), adjustments to the carrying amount of the investment are also required for changes in the investor's proportionate interest in the investee arising from changes in the investee's OTHER COMPREHENSIVE INCOME (such as property revaluation surpluses and foreign exchange translation differences). The venturer's share of those changes is recognized in the venturer's own OCI.\n\nDebiting Land directly is appropriate only for a joint OPERATION (line-by-line accounting), not a joint venture.",
+    "difficulty": "easy",
+    "topic": "Joint Arrangements (PFRS 11)",
+    "reference": "PAS 28 par. 10; PFRS 11 par. 24"
+  },
+  {
+    "id": "afar-389",
+    "category": "theory",
+    "question": "An entity previously held a 15% interest in a joint operation whose activity constitutes a business (without having joint control) and later acquires an additional 35% interest, thereby obtaining joint control. Under PFRS 11, how should the entity account for its previously held 15% interest upon obtaining joint control?",
+    "options": [
+      "Remeasure the previously held 15% interest to acquisition-date fair value and recognize any gain or loss in profit or loss, identical to a step acquisition under PFRS 3",
+      "Remeasure the previously held 15% interest to fair value and recognize the difference in other comprehensive income",
+      "Write off the previously held 15% interest against retained earnings",
+      "Do NOT remeasure the previously held 15% interest in the joint operation"
+    ],
+    "answer": 3,
+    "explanation": "Under PFRS 11 par. B33CA (added by the IASB Annual Improvements 2015-2017 cycle), when a party that participated in, but did not have joint control of, a joint operation (whose activity constitutes a business) obtains JOINT CONTROL of that joint operation, it shall NOT remeasure its previously held interest in the joint operation.\n\nRemeasurement of a previously held interest to fair value through profit or loss applies when an entity obtains SOLE CONTROL over a business (a business combination achieved in stages under PFRS 3 par. 42A), not when obtaining joint control.",
+    "difficulty": "hard",
+    "topic": "Joint Arrangements (PFRS 11)",
+    "reference": "PFRS 11 par. B33CA; PFRS 3 par. 42A"
+  },
+  {
+    "id": "afar-390",
+    "category": "problem",
+    "question": "On January 1, 2026, Tagaytay Holdings Inc. acquired 100% of Taal Resorts Corp. for P6,000,000 cash. In its separate financial statements under PAS 27, Tagaytay Holdings elected to measure investments in subsidiaries in accordance with PFRS 9 and made an irrevocable election at initial recognition to present fair value changes in other comprehensive income (FVOCI). During 2026, Taal Resorts earned net income of P1,200,000 and declared and paid cash dividends of P450,000. On December 31, 2026, the fair value of Taal Resorts was P6,800,000. What amounts should Tagaytay Holdings recognize in profit or loss and in OCI in its 2026 separate financial statements?",
+    "options": [
+      "P450,000 in profit or loss; P800,000 in OCI",
+      "P1,250,000 in profit or loss; P0 in OCI",
+      "P0 in profit or loss; P1,250,000 in OCI",
+      "P1,200,000 in profit or loss; P800,000 in OCI"
+    ],
+    "answer": 0,
+    "explanation": "Under PAS 27 par. 10(b) and par. 12, when an entity measures its investment in a subsidiary under PFRS 9 and irrevocably elects FVOCI for the equity instrument:\n1. Dividends declared by the subsidiary (that do not clearly represent a recovery of part of the cost of the investment) are recognized in PROFIT OR LOSS = P450,000 (PFRS 9 par. 5.7.6; PAS 27 par. 12).\n2. Fair value change (P6,800,000 - P6,000,000) is recognized in OTHER COMPREHENSIVE INCOME = P800,000.\n3. The subsidiary's net income (P1,200,000) is NOT recognized in the parent's separate financial statements under PFRS 9 (that applies only under the equity method).",
+    "difficulty": "medium",
+    "topic": "Separate Financial Statements (PAS 27)",
+    "reference": "PAS 27 par. 10(b), 12; PFRS 9 par. 5.7.5-5.7.6"
+  },
+  {
+    "id": "afar-391",
+    "category": "problem",
+    "question": "Davao Industrial Corp. carried its 100%-owned subsidiary, Mati Packaging Inc., at cost of P8,000,000 in its separate financial statements. On September 30, 2026, Davao committed to a plan to sell Mati Packaging, meeting all PFRS 5 held-for-sale criteria; on that date, Mati Packaging's fair value was P7,400,000 and estimated costs to sell were P250,000. On December 31, 2026, the subsidiary remained held for sale with a fair value of P7,600,000 and estimated costs to sell of P200,000. In Davao's December 31, 2026 separate financial statements, what is the carrying amount of the investment and what net impairment loss is recognized in 2026 profit or loss?",
+    "options": [
+      "Carrying amount P7,150,000; Net impairment loss P850,000",
+      "Carrying amount P7,400,000; Net impairment loss P600,000",
+      "Carrying amount P7,600,000; Net impairment loss P400,000",
+      "Carrying amount P8,000,000; Net impairment loss P0"
+    ],
+    "answer": 1,
+    "explanation": "Under PAS 27 par. 11, an investment in a subsidiary accounted for at cost (or equity method) that is classified as held for sale must be accounted for in accordance with PFRS 5 (measured at the lower of carrying amount and fair value less costs to sell, FVLCS).\n\nStep 1: September 30, 2026 (initial classification as held for sale):\n- FVLCS = P7,400,000 - P250,000 = P7,150,000\n- Write-down (impairment loss) = P8,000,000 - P7,150,000 = P850,000\n\nStep 2: December 31, 2026 (subsequent remeasurement under PFRS 5 par. 21):\n- Updated FVLCS = P7,600,000 - P200,000 = P7,400,000 (still below original cost P8,000,000)\n- Reversal of impairment loss = P7,400,000 - P7,150,000 = P250,000 (permitted up to cumulative impairment previously recognized)\n\nStep 3: December 31, 2026 carrying amount = P7,400,000; Net 2026 impairment loss = P850,000 - P250,000 = P600,000.",
+    "difficulty": "medium",
+    "topic": "Separate Financial Statements (PAS 27)",
+    "reference": "PAS 27 par. 11; PFRS 5 par. 15, 21"
+  },
+  {
+    "id": "afar-392",
+    "category": "problem",
+    "question": "Cavite Holdings Inc. carried its 80%-owned subsidiary (800,000 ordinary shares) at cost of P12,000,000 (P15 per share) in its separate financial statements. On July 1, 2026, Cavite Holdings sold 700,000 shares (a 70% interest) for P14,000,000 cash, losing both control and significant influence. The remaining 100,000 shares (10% interest) had a fair value of P2,000,000 on July 1, 2026 and are subsequently measured at FVTPL under PFRS 9. In Cavite Holdings' 2026 SEPARATE financial statements, what total gain is recognized in profit or loss on July 1, 2026?",
+    "options": [
+      "P3,500,000",
+      "P2,000,000",
+      "P4,000,000",
+      "P500,000"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Gain on the 700,000 shares sold:\n- Proceeds = P14,000,000\n- Cost of shares sold = 700,000 x P15 = (P10,500,000)\n- Gain on disposal = P3,500,000\n\nStep 2: Initial recognition of the retained 100,000 shares (10% interest) under PFRS 9:\nBecause the retained 10% stake is no longer a subsidiary, associate, or joint venture, it leaves PAS 27 cost measurement and enters PFRS 9, where it is initially measured at fair value (P2,000,000). With FVTPL classification:\n- Fair value = P2,000,000\n- Previous cost basis = 100,000 x P15 = (P1,500,000)\n- Remeasurement gain = P500,000\n\nStep 3: Total gain in 2026 separate profit or loss = P3,500,000 + P500,000 = P4,000,000 (equivalently: P14,000,000 + P2,000,000 - P12,000,000).",
+    "difficulty": "hard",
+    "topic": "Separate Financial Statements (PAS 27)",
+    "reference": "PAS 27 par. 10; PFRS 9 par. 5.1.1"
+  },
+  {
+    "id": "afar-393",
+    "category": "theory",
+    "question": "Under PAS 27 (Separate Financial Statements), which statement correctly describes when an entity is required to present separate financial statements?",
+    "options": [
+      "Every parent company worldwide is strictly required by PAS 27 to publish separate financial statements alongside consolidated financial statements",
+      "Only listed corporations are permitted to prepare separate financial statements under PAS 27",
+      "Separate financial statements may be presented ONLY if the entity is exempt from consolidation under PFRS 10",
+      "PAS 27 does not mandate which entities produce separate financial statements; it applies when an entity elects, or is required by local regulations, to present separate financial statements"
+    ],
+    "answer": 3,
+    "explanation": "PAS 27 par. 3 explicitly states that the standard does NOT mandate which entities produce separate financial statements. Instead, PAS 27 prescribes the accounting and disclosure requirements when an entity elects, or is required by local regulations (such as Philippine SEC and BIR filing requirements), to present separate financial statements.\n\nA parent that presents consolidated financial statements may also present separate financial statements—they are not limited to consolidation-exempt entities.",
+    "difficulty": "easy",
+    "topic": "Separate Financial Statements (PAS 27)",
+    "reference": "PAS 27 par. 3"
+  },
+  {
+    "id": "afar-394",
+    "category": "theory",
+    "question": "Ilocos Trading Corp. holds several 5% minority equity investments measured at fair value through profit or loss under PFRS 9, and has NO subsidiaries, associates, or joint ventures. Under PAS 27, are Ilocos Trading's financial statements classified as 'separate financial statements'?",
+    "options": [
+      "No, because financial statements of an entity that does not have a subsidiary, associate, or joint venturer's interest in a joint venture are not separate financial statements",
+      "Yes, because any entity that does not prepare consolidated financial statements automatically presents separate financial statements",
+      "Yes, whenever an entity holds equity shares in other corporations",
+      "Only if Ilocos Trading elects to measure its 5% equity investments at cost"
+    ],
+    "answer": 0,
+    "explanation": "PAS 27 par. 7 explicitly specifies that the financial statements of an entity that does NOT have a subsidiary, associate, or joint venturer's interest in a joint venture are NOT separate financial statements. Such an entity simply prepares its regular individual financial statements under PFRS.\n\nConfusing individual financial statements of a standalone company with PAS 27 separate financial statements is a common conceptual trap.",
+    "difficulty": "easy",
+    "topic": "Separate Financial Statements (PAS 27)",
+    "reference": "PAS 27 par. 4, 7"
+  },
+  {
+    "id": "afar-395",
+    "category": "theory",
+    "question": "A parent elects the equity method under PAS 27 par. 10(c) to account for its investments in subsidiaries in its separate financial statements. When a subsidiary declares a cash dividend, how should the parent record the dividend in its separate financial statements?",
+    "options": [
+      "Recognize the full dividend as dividend income in profit or loss",
+      "Reduce the carrying amount of the investment in subsidiary (credit Investment in Subsidiary), without recognizing dividend income in profit or loss",
+      "Recognize the dividend in other comprehensive income",
+      "Credit retained earnings directly without affecting the investment account"
+    ],
+    "answer": 1,
+    "explanation": "Under PAS 27 par. 12, dividends from a subsidiary, joint venture, or associate are recognized in profit or loss in separate financial statements UNLESS the entity elects to use the EQUITY METHOD, in which case the dividend is recognized as a REDUCTION from the carrying amount of the investment (consistent with PAS 28 par. 10).\n\nRecognizing dividend income in profit or loss applies when the investment is accounted for at cost or in accordance with PFRS 9, not under the equity method (where the parent's share of subsidiary profits is already recognized as earned).",
+    "difficulty": "medium",
+    "topic": "Separate Financial Statements (PAS 27)",
+    "reference": "PAS 27 par. 10(c), 12"
+  },
+  {
+    "id": "afar-396",
+    "category": "problem",
+    "question": "Manila Home Office bills merchandise shipped to its Bacolod Branch at 120% of cost. On December 31, 2026, Bacolod Branch's physical ending inventory totaled P380,000, consisting of P240,000 acquired from the Home Office (at billed price) and P140,000 purchased from outside local suppliers. Before year-end adjustment, the Allowance for Overvaluation of Branch Inventory on Manila's books had a credit balance of P95,000. What are (1) the realized overvaluation (markup) credited to Branch Income for 2026 and (2) the true cost of Bacolod Branch's ending inventory?",
+    "options": [
+      "Realized markup P31,667; Ending inventory at cost P316,667",
+      "Realized markup P40,000; Ending inventory at cost P340,000",
+      "Realized markup P55,000; Ending inventory at cost P340,000",
+      "Realized markup P55,000; Ending inventory at cost P200,000"
+    ],
+    "answer": 2,
+    "explanation": "Only the inventory acquired from the Home Office contains the 20% markup on cost; goods purchased directly from outside local suppliers are already stated at cost.\n\nStep 1: True cost of Bacolod Branch ending inventory:\n- From Home Office: P240,000 / 1.20 = P200,000 (unrealized markup = P240,000 - P200,000 = P40,000)\n- From outside suppliers: P140,000 (unrealized markup = P0)\n- Total ending inventory at cost = P200,000 + P140,000 = P340,000\n\nStep 2: Realized overvaluation (markup) for 2026:\n- Unadjusted Allowance for Overvaluation: P95,000\n- Less: Required ending Allowance (unrealized markup in ending inventory): (P40,000)\n- Realized markup credited to Branch Income = P55,000.\n\nDividing the entire P380,000 by 1.20 wrongly removes markup from outsider purchases, and reporting P40,000 confuses the ending unrealized allowance with the realized markup.",
+    "difficulty": "medium",
+    "topic": "Home Office, Branch, and Agency Transactions",
+    "reference": "Home Office and Branch Accounting — Overvaluation of Branch Inventory"
+  },
+  {
+    "id": "afar-397",
+    "category": "problem",
+    "question": "Ortigas Home Office bills its Cagayan de Oro (CDO) Branch at 125% of cost. For 2026:\n- Ortigas Home Office net income from its own operations (before branch adjustments and before recognizing any excess inter-branch freight loss) = P1,200,000.\n- CDO Branch reported net income on its own books = P280,000 (after properly deducting P60,000 of Home Office advertising expenses allocated and billed to CDO Branch).\n- Unadjusted Allowance for Overvaluation of Branch Inventory = P150,000.\n- CDO Branch ending inventory consists solely of Home Office shipments billed at P250,000.\n- Goods costing P100,000 were originally shipped from Ortigas to CDO Branch (freight paid by Home Office: P8,000) and later transferred to Davao Branch (additional freight paid by CDO Branch: P7,000); direct freight from Ortigas to Davao would have been P10,000.\n\nWhat is the combined net income of the company for 2026?",
+    "options": [
+      "P1,580,000",
+      "P1,525,000",
+      "P1,635,000",
+      "P1,575,000"
+    ],
+    "answer": 3,
+    "explanation": "Step 1: Compute realized overvaluation of branch inventory:\n- Cost of CDO ending inventory = P250,000 / 1.25 = P200,000\n- Required ending Allowance (unrealized markup) = P250,000 - P200,000 = P50,000\n- Realized markup = P150,000 - P50,000 = P100,000\n\nStep 2: Compute true CDO Branch net income:\n- Reported branch net income P280,000 + Realized markup P100,000 = P380,000 (the P60,000 allocated advertising expense was already properly deducted by CDO Branch and credited by Home Office).\n\nStep 3: Compute excess inter-branch freight loss (borne by Home Office):\n- Actual freight incurred = P8,000 + P7,000 = P15,000\n- Less: Normal direct freight from Ortigas to Davao = (P10,000)\n- Excess freight loss = P5,000\n\nStep 4: Combined net income = P1,200,000 + P380,000 - P5,000 = P1,575,000.",
+    "difficulty": "hard",
+    "topic": "Home Office, Branch, and Agency Transactions",
+    "reference": "Home Office and Branch Accounting — Combined Net Income & Inter-Branch Freight"
+  },
+  {
+    "id": "afar-398",
+    "category": "problem",
+    "question": "Makati Corp. operates a sales agency in Laguna. During 2026, the Laguna agency generated sales of P1,600,000 (cost of goods sold is 65% of sales). Agency expenses for 2026 were: agency staff salaries P180,000; rent and utilities P95,000; miscellaneous agency expenses paid through working fund replenishments P35,000; and display samples originally costing P60,000, of which 40% were consumed or became obsolete during 2026. What is the net income of the Laguna sales agency for 2026?",
+    "options": [
+      "P226,000",
+      "P190,000",
+      "P250,000",
+      "P261,000"
+    ],
+    "answer": 0,
+    "explanation": "Step 1: Compute agency gross profit:\n- Agency sales = P1,600,000\n- Cost of goods sold (65%) = P1,040,000\n- Gross profit (35%) = P560,000\n\nStep 2: Compute total agency operating expenses:\n- Staff salaries: P180,000\n- Rent and utilities: P95,000\n- Miscellaneous expenses (working fund replenishments): P35,000\n- Samples expense (40% x P60,000): P24,000 (the remaining P36,000 stays as Samples Inventory asset)\n- Total expenses = P180,000 + P95,000 + P35,000 + P24,000 = P334,000\n\nStep 3: Agency net income = P560,000 - P334,000 = P226,000.\n\nP190,000 erroneously expenses 100% of the P60,000 display samples.",
+    "difficulty": "easy",
+    "topic": "Home Office, Branch, and Agency Transactions",
+    "reference": "Home Office and Agency Accounting"
+  },
+  {
+    "id": "afar-399",
+    "category": "theory",
+    "question": "A company's accounting policy requires all branch property, plant, and equipment to be recorded on the books of the Home Office rather than the branch. At year-end, how is annual depreciation on the branch's store equipment recorded on both sets of books?",
+    "options": [
+      "Home Office debits Depreciation Expense and credits Accumulated Depreciation; Branch makes no entry",
+      "Home Office debits Investment in Branch and credits Accumulated Depreciation — Branch Equipment; Branch debits Depreciation Expense and credits Home Office",
+      "Home Office debits Home Office and credits Branch Equipment; Branch debits Accumulated Depreciation and credits Depreciation Expense",
+      "Home Office makes no entry; Branch debits Depreciation Expense and credits Accumulated Depreciation"
+    ],
+    "answer": 1,
+    "explanation": "When branch plant assets are maintained on the Home Office books, the Home Office holds the asset and Accumulated Depreciation accounts, while the branch must still recognize the depreciation expense in order to measure true branch operating performance.\n\nAccordingly:\n- Home Office entry: Dr. Investment in Branch / Cr. Accumulated Depreciation — Branch Equipment (charging the branch for the asset's usage).\n- Branch entry: Dr. Depreciation Expense / Cr. Home Office.\n\nRecording depreciation expense on the Home Office books (with no branch entry) would overstate branch net income and understate Home Office operating income.",
+    "difficulty": "easy",
+    "topic": "Home Office, Branch, and Agency Transactions",
+    "reference": "Home Office and Branch Accounting — Branch Fixed Assets"
+  },
+  {
+    "id": "afar-400",
+    "category": "theory",
+    "question": "When a Home Office ships merchandise to a branch and incurs normal freight charges to transport the goods to the branch warehouse, how should the freight attributable to UNSOLD merchandise remaining at the branch at year-end be treated in the combined financial statements?",
+    "options": [
+      "Expensed immediately as selling expense on the combined income statement",
+      "Deducted from the Home Office account in the combined statement of financial position",
+      "Capitalized as part of the cost of branch ending inventory on the combined statement of financial position",
+      "Deferred as a separate intangible asset amortized over five years"
+    ],
+    "answer": 2,
+    "explanation": "Under PAS 2 par. 10-11, costs of inventory include all costs of purchase and other costs incurred in bringing inventories to their present location and condition. Normal freight-in paid to transport merchandise from the Home Office to a branch is an inventoriable cost. Therefore, the proportionate freight applicable to unsold branch inventory at year-end is included in the cost of ending inventory (only EXCESS freight caused by inefficient inter-branch transfers is expensed immediately as a loss).\n\nExpensing normal freight-in on unsold goods understates both ending inventory and combined net income.",
+    "difficulty": "easy",
+    "topic": "Home Office, Branch, and Agency Transactions",
+    "reference": "Home Office and Branch Accounting; PAS 2 par. 10-11"
+  },
+  {
+    "id": "afar-401",
+    "category": "theory",
+    "question": "On December 31, 2026, two unrecorded transactions caused the Investment in Branch account on the Home Office books and the Home Office account on the branch books to disagree: (1) the Home Office shipped merchandise to the branch on December 30 that was still in transit at year-end, and (2) the branch collected a Home Office customer's account receivable on December 31 without notifying the Home Office until January 2027. Which reconciling adjustments bring both reciprocal accounts into agreement?",
+    "options": [
+      "Deduct shipments in transit from Investment in Branch on Home Office books; add customer collection to Home Office account on branch books",
+      "Add both items to Investment in Branch on Home Office books; make no adjustment on branch books",
+      "Deduct both items from Home Office account on branch books; make no adjustment on Home Office books",
+      "Add shipments in transit to the Home Office account on the branch books; add the customer collection to the Investment in Branch account on the Home Office books"
+    ],
+    "answer": 3,
+    "explanation": "Each reconciling item must be recorded on the books of the party that has NOT YET recorded it:\n1. Shipments in transit: Already debited to Investment in Branch by the Home Office, but not yet received/recorded by the branch -> Branch must record Dr. Shipments from Home Office — In Transit / Cr. Home Office (ADDING to the Home Office account on branch books).\n2. Branch collection of Home Office receivable: Already debited to Cash and credited to Home Office by the branch, but not yet known by the Home Office -> Home Office must record Dr. Investment in Branch / Cr. Accounts Receivable (ADDING to Investment in Branch on Home Office books).",
+    "difficulty": "medium",
+    "topic": "Home Office, Branch, and Agency Transactions",
+    "reference": "Home Office and Branch Accounting — Reciprocal Account Reconciliation"
+  },
+  {
+    "id": "afar-402",
+    "category": "problem",
+    "question": "On January 1, 2026, Pampanga Power Corp. borrowed P20,000,000 on a 3-year variable-rate loan paying interest annually on December 31 at the market benchmark rate plus 1%. Simultaneously, Pampanga Power entered into a 3-year pay-fixed (7.0%), receive-variable (market benchmark rate) interest rate swap on a P20,000,000 notional amount (annual net settlement on December 31; zero initial fair value), designated as a fully effective CASH FLOW HEDGE. For 2026, the market benchmark rate was 5.5% (so loan interest paid was 6.5%). On December 31, 2026, after the 2026 net settlement, the swap had a negative fair value (liability) of P420,000. Under PFRS 9, what total interest expense is recognized in 2026 profit or loss, and what hedging loss is recognized in OCI for 2026?",
+    "options": [
+      "Interest expense P1,300,000; OCI loss P420,000",
+      "Interest expense P2,020,000; OCI loss P0",
+      "Interest expense P1,600,000; OCI loss P420,000",
+      "Interest expense P1,600,000; OCI loss P720,000"
+    ],
+    "answer": 2,
+    "explanation": "Under PFRS 9 par. 6.5.11, for a fully effective cash flow hedge of variable-rate debt:\n\nStep 1: Interest expense recognized in 2026 profit or loss:\n- Variable loan interest paid (5.5% + 1.0% = 6.5%): P20,000,000 x 6.5% = P1,300,000\n- Net swap cash settlement paid by Pampanga Power (pays fixed 7.0%, receives variable 5.5% -> net 1.5%): P20,000,000 x 1.5% = P300,000 (reclassified to profit or loss as an adjustment to interest expense)\n- Total 2026 interest expense = P1,300,000 + P300,000 = P1,600,000 (effectively locking in 7.0% + 1.0% spread = 8.0% fixed rate).\n\nStep 2: Unrealized fair value change on remaining future swap cash flows (effective portion):\n- Swap liability of P420,000 at December 31, 2026 is recognized in OTHER COMPREHENSIVE INCOME (Cash Flow Hedge Reserve) as a P420,000 loss (Dr. OCI P420,000 / Cr. Derivative Liability P420,000).\n\nReporting P720,000 in OCI double-counts the P300,000 current-year settlement already reflected in profit or loss.",
+    "difficulty": "hard",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)",
+    "reference": "PFRS 9 par. 6.5.11"
+  },
+  {
+    "id": "afar-403",
+    "category": "problem",
+    "question": "On November 1, 2026, Cebu Mango Exports Corp. hedged a highly probable US$100,000 export sale forecasted for February 2027 by paying a P90,000 premium for a 3-month put option to SELL US$100,000 at a strike price of P57.00 = $1 (spot rate on November 1 was P57.00 = $1, so initial intrinsic value was P0 and initial time value was P90,000). Cebu Mango designated ONLY the option's intrinsic value as the hedging instrument in a cash flow hedge. On December 31, 2026, the spot rate fell to P55.50 = $1 and the option's fair value increased to P185,000. Under PFRS 9, what amounts are recognized in OCI (Cash Flow Hedge Reserve and Cost of Hedging Reserve) for 2026?",
+    "options": [
+      "P150,000 gain in Cash Flow Hedge Reserve (OCI) and P55,000 loss in Cost of Hedging Reserve (OCI)",
+      "P150,000 gain in Cash Flow Hedge Reserve (OCI) and P55,000 loss in profit or loss",
+      "P95,000 gain in profit or loss and P0 in OCI",
+      "P185,000 gain in Cash Flow Hedge Reserve (OCI) and P90,000 loss in profit or loss"
+    ],
+    "answer": 0,
+    "explanation": "Under PFRS 9 par. 6.5.15, when an entity separates the intrinsic value and time value of an option and designates only the change in intrinsic value as the hedging instrument, the change in the option's TIME VALUE (to the extent aligned with the hedged item) is recognized in OTHER COMPREHENSIVE INCOME as a Cost of Hedging Reserve—NOT immediately in profit or loss.\n\nStep 1: Change in intrinsic value (designated hedging instrument):\n- December 31, 2026 intrinsic value = US$100,000 x (P57.00 - P55.50) = P150,000 (since spot fell below strike, the put option is in-the-money)\n- Gain recognized in Cash Flow Hedge Reserve (OCI) = P150,000 - P0 = P150,000\n\nStep 2: Change in time value (cost of hedging):\n- December 31, 2026 time value = Total fair value P185,000 - Intrinsic value P150,000 = P35,000\n- Change in time value = P35,000 - P90,000 = (P55,000) loss recognized in Cost of Hedging Reserve (OCI).\n\nCheck: Net OCI gain = P150,000 - P55,000 = P95,000, matching total option fair value gain (P185,000 - P90,000). Recognizing the P55,000 time-value decay in profit or loss reflects the superseded PAS 39 treatment.",
+    "difficulty": "hard",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)",
+    "reference": "PFRS 9 par. 6.5.15"
+  },
+  {
+    "id": "afar-404",
+    "category": "problem",
+    "question": "On October 1, 2026, Negros Sugar Millers designated a forward contract to BUY US$100,000 at P56.00 = $1 as a fully effective cash flow hedge of a highly probable forecast purchase of machinery parts for US$100,000 on January 15, 2027. On January 15, 2027, the spot rate was P58.40 = $1; Negros Sugar Millers settled the forward contract for a net cash receipt of P240,000 and simultaneously purchased and received the machinery parts for US$100,000 cash. Under PFRS 9, at what initial carrying amount must Negros Sugar Millers record the machinery parts inventory on January 15, 2027?",
+    "options": [
+      "P5,840,000",
+      "P5,600,000",
+      "P6,080,000",
+      "P5,720,000"
+    ],
+    "answer": 1,
+    "explanation": "Under PFRS 9 par. 6.5.11(d)(i), when a hedged forecast transaction subsequently results in the recognition of a NON-FINANCIAL ASSET (such as inventory or property, plant, and equipment), the entity MUST remove the cumulative gain or loss from the cash flow hedge reserve and include it directly in the initial cost of the asset (mandatory basis adjustment).\n\nComputation:\n- Spot purchase cost of machinery parts = US$100,000 x P58.40 = P5,840,000\n- Less: Cumulative hedging gain removed from Cash Flow Hedge Reserve = US$100,000 x (P58.40 - P56.00) = (P240,000)\n- Initial carrying amount of machinery parts = P5,840,000 - P240,000 = P5,600,000 (effectively locking in the P56.00 forward price).\n\nAdding P240,000 (P6,080,000) reverses the direction of a hedging gain, while keeping P5,840,000 ignores PFRS 9's mandatory basis adjustment.",
+    "difficulty": "medium",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)",
+    "reference": "PFRS 9 par. 6.5.11(d)(i)"
+  },
+  {
+    "id": "afar-405",
+    "category": "theory",
+    "question": "Under PFRS 9 (Financial Instruments), what are the three recognized types of hedging relationships?",
+    "options": [
+      "Speculative hedge, fair value hedge, and economic hedge",
+      "Fair value hedge, cash flow hedge, and foreign currency translation hedge",
+      "Fair value hedge, cash flow hedge, and hedge of a net investment in a foreign operation",
+      "Interest rate hedge, commodity price hedge, and currency option hedge"
+    ],
+    "answer": 2,
+    "explanation": "PFRS 9 par. 6.5.2 defines exactly three types of hedging relationships:\n1. Fair value hedge (a hedge of the exposure to changes in fair value of a recognized asset or liability, or an unrecognized firm commitment);\n2. Cash flow hedge (a hedge of the exposure to variability in cash flows attributable to a particular risk associated with a recognized asset/liability or a highly probable forecast transaction); and\n3. Hedge of a net investment in a foreign operation (as defined in PAS 21).\n\nSpeculative and undesignated economic hedges do not qualify for hedge accounting, while interest rate, commodity, and currency hedges describe risk categories rather than the three accounting hedge models.",
+    "difficulty": "easy",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)",
+    "reference": "PFRS 9 par. 6.5.2"
+  },
+  {
+    "id": "afar-406",
+    "category": "theory",
+    "question": "Under PFRS 9, if a designated hedging relationship ceases to meet the hedge effectiveness requirement relating to the hedge ratio, but the entity's risk management objective for that hedging relationship remains unchanged, what must the entity do?",
+    "options": [
+      "Immediately discontinue hedge accounting retrospectively back to inception",
+      "Reclassify the hedging instrument as a held-to-maturity financial asset",
+      "Ignore the hedge ratio mismatch until the derivative matures",
+      "Rebalance (adjust) the hedge ratio of the hedging relationship so that it meets the qualifying criteria again, treated as a continuation of the hedge"
+    ],
+    "answer": 3,
+    "explanation": "Under PFRS 9 par. 6.5.5, if a hedging relationship ceases to meet the hedge effectiveness requirement relating to the hedge ratio, but the risk management objective for that designated hedging relationship remains the same, the entity MUST REBALANCE the hedging relationship by adjusting the designated quantities of the hedged item or hedging instrument so the hedge ratio qualifies again. Rebalancing is accounted for as a continuation of the existing hedging relationship rather than a discontinuation.\n\nDiscontinuing hedge accounting (par. 6.5.6) is required only when the hedging relationship (or part of it) ceases to meet the qualifying criteria even after taking rebalancing into account (e.g., when the risk management objective changes or the hedging instrument expires).",
+    "difficulty": "medium",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)",
+    "reference": "PFRS 9 par. 6.5.5-6.5.6"
+  },
+  {
+    "id": "afar-407",
+    "category": "theory",
+    "question": "Under PFRS 9, an entity designates a derivative as a FAIR VALUE HEDGE of an equity investment for which it has irrevocably elected to present fair value changes in other comprehensive income (FVOCI). Where are the gains and losses on the hedging instrument recognized?",
+    "options": [
+      "In other comprehensive income (OCI), matching the presentation of fair value changes on the hedged FVOCI equity investment, with no subsequent reclassification to profit or loss",
+      "In profit or loss, creating an intentional accounting mismatch with the hedged equity investment",
+      "Deferred as a basis adjustment to retained earnings",
+      "Half in profit or loss and half in other comprehensive income"
+    ],
+    "answer": 0,
+    "explanation": "PFRS 9 par. 6.5.8 creates a specific exception to the general fair value hedge rule (where gains/losses on both the hedging instrument and hedged item go to profit or loss). When the hedged item is an equity instrument elected at FVOCI under PFRS 9 par. 5.7.5, the gain or loss on the hedging instrument MUST also be recognized in OTHER COMPREHENSIVE INCOME (and is never reclassified to profit or loss), preserving alignment between the hedge and the hedged item.\n\nPutting the hedging instrument's gain or loss in profit or loss would defeat the purpose of hedge accounting by introducing artificial profit-or-loss volatility.",
+    "difficulty": "hard",
+    "topic": "Derivatives and Hedging Accounting (PFRS 9)",
+    "reference": "PFRS 9 par. 6.5.8"
+  },
+  {
+    "id": "afar-408",
+    "category": "problem",
+    "question": "Parent Corp. owns 80% of Sub Corp. In 2025, Sub Corp. sold land with a carrying amount of P2,000,000 to Parent Corp. for P2,600,000 (an upstream sale). In 2026, Parent Corp. sold that same land to an unrelated third party for P2,900,000. For 2026, Parent Corp. reported standalone net income of P3,500,000 (which includes its P300,000 gain on reselling the land and excludes dividends from Sub), and Sub Corp. reported net income of P1,200,000. Assuming no acquisition-date fair value differentials, what is the Consolidated Net Income Attributable to Parent for 2026?",
+    "options": [
+      "P4,460,000",
+      "P4,940,000",
+      "P5,060,000",
+      "P5,300,000"
+    ],
+    "answer": 1,
+    "explanation": "In 2025, Sub Corp.'s P600,000 upstream gain (P2,600,000 - P2,000,000) was unrealized and eliminated in consolidation. When Parent resells the land to an outsider in 2026 for P2,900,000, the total consolidated gain is P900,000 (P2,900,000 - P2,000,000): P300,000 is already in Parent's 2026 books, and the deferred P600,000 upstream gain becomes REALIZED in 2026.\n\nBecause the original intercompany sale was UPSTREAM (Sub to Parent), the realized P600,000 gain is attributed to Sub Corp. (80% Parent, 20% NCI):\n- Sub's adjusted 2026 net income = P1,200,000 + P600,000 = P1,800,000\n- Parent's 80% share of Sub's adjusted net income = P1,800,000 x 80% = P1,440,000\n- Consolidated Net Income Attributable to Parent = Parent standalone P3,500,000 + P1,440,000 = P4,940,000.\n\n(NCI share = 20% x P1,800,000 = P360,000; Total Consolidated Net Income = P5,300,000. P5,060,000 erroneously treats the realized gain as downstream 100% to Parent.)",
+    "difficulty": "hard",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10 par. B86(c)"
+  },
+  {
+    "id": "afar-409",
+    "category": "problem",
+    "question": "Parent Corp. acquired 75% of Sub Corp. on January 1, 2025 at book value (no goodwill or fair value differentials). On January 1, 2026, consolidated retained earnings was P6,000,000. For 2026:\n- Parent Corp. reported standalone net income of P2,400,000 (which includes P150,000 dividend income received from Sub) and declared dividends of P700,000 to its own shareholders.\n- Sub Corp. reported net income of P1,000,000 and declared dividends of P200,000.\n- During 2026, Parent sold merchandise to Sub at a gross profit of P120,000; 50% of these goods remained in Sub's ending inventory on December 31, 2026.\n\nWhat is Consolidated Retained Earnings on December 31, 2026?",
+    "options": [
+      "P8,390,000",
+      "P8,255,000",
+      "P8,240,000",
+      "P8,040,000"
+    ],
+    "answer": 2,
+    "explanation": "Step 1: Compute Consolidated Net Income Attributable to Parent for 2026:\n- Parent's own net income (excluding intercompany dividend income): P2,400,000 - P150,000 = P2,250,000\n- Less: Unrealized downstream profit in Sub's ending inventory (100% charged to Parent): P120,000 x 50% = (P60,000)\n- Add: Parent's 75% share of Sub's net income: P1,000,000 x 75% = P750,000\n- Consolidated Net Income Attributable to Parent = P2,250,000 - P60,000 + P750,000 = P2,940,000\n\nStep 2: Compute Consolidated Retained Earnings on December 31, 2026:\n- Beginning Consolidated Retained Earnings: P6,000,000\n- Add: Consolidated Net Income Attributable to Parent: P2,940,000\n- Less: Parent dividends declared only: (P700,000)\n- Ending Consolidated Retained Earnings = P8,240,000.\n\nSub's dividends (P200,000) are eliminated in consolidation (P150,000 against Parent's dividend income and P50,000 against NCI) and never reduce Consolidated Retained Earnings.",
+    "difficulty": "medium",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10 par. B86"
+  },
+  {
+    "id": "afar-410",
+    "category": "theory",
+    "question": "A parent company measures its inventories using the FIFO cost formula, whereas its newly acquired 80%-owned subsidiary measures similar inventories using the weighted-average cost formula. Under PFRS 10, how must this difference in accounting policies be handled when preparing consolidated financial statements?",
+    "options": [
+      "Keep each entity's own inventory cost formula in consolidation and simply disclose the difference in the notes",
+      "Deconsolidate the subsidiary until it legally changes its separate-book inventory policy",
+      "Use weighted-average for both entities because the subsidiary was acquired more recently",
+      "Make appropriate consolidation adjustments to the subsidiary's financial statements so that uniform accounting policies are used across the group for like transactions and events"
+    ],
+    "answer": 3,
+    "explanation": "PFRS 10 par. 19 and B87 require a parent to prepare consolidated financial statements using UNIFORM accounting policies for like transactions and other events in similar circumstances. If a member of the group uses different accounting policies, appropriate consolidation adjustments are made to that group member's financial statements when preparing the consolidated financial statements to ensure conformity with the group's policies.\n\nMere footnote disclosure does not satisfy PFRS 10 par. 19, and a difference in accounting policies is never grounds for excluding a subsidiary from consolidation.",
+    "difficulty": "easy",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10 par. 19, B87"
+  },
+  {
+    "id": "afar-411",
+    "category": "theory",
+    "question": "A bank grants a long-term loan to a manufacturing company and holds contractual veto rights prohibiting the borrower from selling its primary factory or incurring additional senior debt above a specified threshold, solely to protect the bank's credit exposure. Under PFRS 10, can these veto rights give the bank 'power' (control) over the borrower?",
+    "options": [
+      "No, because these are protective rights designed to protect the lender's interest without giving it the ability to direct the borrower's relevant activities",
+      "Yes, because any contractual veto right automatically confers power under PFRS 10",
+      "Yes, whenever the loan principal exceeds the borrower's total shareholders' equity",
+      "Only if the borrower's board of directors has fewer than five members"
+    ],
+    "answer": 0,
+    "explanation": "Under PFRS 10 par. B26-B28, rights designed to protect the interest of the party holding those rights without giving that party power over the entity to which those rights relate are PROTECTIVE RIGHTS (for example, a lender's right to restrict a borrower from undertaking activities that could significantly change credit risk). An investor that holds only protective rights cannot have power or prevent another party from having power over an investee.\n\nControl requires SUBSTANTIVE rights that give the current ability to direct the investee's relevant activities (operating and financing activities that significantly affect returns).",
+    "difficulty": "medium",
+    "topic": "Consolidated Financial Statements (PFRS 10)",
+    "reference": "PFRS 10 par. B26-B28"
+  },
+  {
+    "id": "afar-412",
+    "category": "problem",
+    "question": "On January 1, 2026, Manila Tech Corp. acquired 100% of Laguna Software Inc. for P10,000,000 cash. Prior to the acquisition, Laguna Software was suing Manila Tech for patent infringement; on the acquisition date, the fair value of settling the lawsuit was P600,000, for which Manila Tech had previously recognized a PAS 37 legal provision of P450,000 on its books. Laguna Software's identifiable net assets (excluding any lawsuit claim) had an acquisition-date fair value of P8,200,000. Under PFRS 3, what amounts of goodwill and lawsuit settlement loss should Manila Tech recognize on January 1, 2026?",
+    "options": [
+      "Goodwill P1,800,000; Settlement loss P0",
+      "Goodwill P1,200,000; Settlement loss P150,000",
+      "Goodwill P1,350,000; Settlement loss P0",
+      "Goodwill P1,200,000; Settlement loss P600,000"
+    ],
+    "answer": 1,
+    "explanation": "Under PFRS 3 par. 51-52 and B51-B53, the effective settlement of a pre-existing non-contractual relationship (such as a pending lawsuit) between the acquirer and acquiree is accounted for as a SEPARATE TRANSACTION outside the business combination:\n\nStep 1: Separate settlement of the pre-existing lawsuit:\n- Fair value of lawsuit settlement (part of the P10,000,000 cash paid): P600,000\n- Carrying amount of Manila Tech's existing legal provision derecognized: P450,000\n- Settlement loss recognized in profit or loss = P600,000 - P450,000 = P150,000\n\nStep 2: Business combination goodwill:\n- Consideration transferred for the acquiree = Total cash P10,000,000 - Lawsuit settlement P600,000 = P9,400,000\n- Less: Fair value of identifiable net assets acquired = (P8,200,000)\n- Goodwill = P1,200,000.\n\nTreating the entire P10,000,000 as business combination consideration (yielding P1,800,000 goodwill) violates PFRS 3 par. 51.",
+    "difficulty": "hard",
+    "topic": "Business Combinations (PFRS 3)",
+    "reference": "PFRS 3 par. 51-52, B51-B53"
+  },
+  {
+    "id": "afar-413",
+    "category": "problem",
+    "question": "On January 1, 2026, Visayas Energy Corp. acquired 100% of Negros Grid Inc. for P15,000,000 cash. Negros Grid's identifiable net assets had a fair value of P12,500,000 before considering a pending BIR tax contingency with an acquisition-date fair value (liability) of P800,000. As part of the purchase agreement, Negros Grid's former owners contractually agreed to indemnify Visayas Energy for any resulting tax assessment up to a maximum cap of P500,000 (collectibility is assured). Under PFRS 3, what amount of goodwill should Visayas Energy recognize on January 1, 2026?",
+    "options": [
+      "P3,300,000",
+      "P2,500,000",
+      "P2,800,000",
+      "P2,000,000"
+    ],
+    "answer": 2,
+    "explanation": "Under PFRS 3 par. 27-28, when the seller in a business combination contractually indemnifies the acquirer for the outcome of a contingency or uncertainty, the acquirer recognizes an INDEMNIFICATION ASSET at the same time and on the same measurement basis as the indemnified liability, subject to any contractual limitation (cap) and collectibility.\n\nStep 1: Adjusted fair value of identifiable net assets acquired:\n- Identifiable net assets before tax contingency: P12,500,000\n- Less: Tax contingency liability recognized: (P800,000)\n- Add: Indemnification asset recognized (capped at P500,000): P500,000\n- Adjusted identifiable net assets = P12,200,000\n\nStep 2: Goodwill = Consideration P15,000,000 - Adjusted net assets P12,200,000 = P2,800,000.\n\nP3,300,000 omits the P500,000 indemnification asset, while P2,500,000 ignores the P300,000 unindemnified portion of the tax liability.",
+    "difficulty": "medium",
+    "topic": "Business Combinations (PFRS 3)",
+    "reference": "PFRS 3 par. 27-28"
+  },
+  {
+    "id": "afar-414",
+    "category": "theory",
+    "question": "As part of a business combination, an acquirer reacquires a franchise right that it had previously granted to the acquiree to operate under the acquirer's brand for a remaining contractual term of 6 years (with a renewal option for another 4 years). Under PFRS 3, how must the acquirer recognize and amortize this reacquired right?",
+    "options": [
+      "Subsume it entirely into goodwill with no separate recognition or amortization",
+      "Recognize it as an indefinite-life intangible asset tested annually for impairment",
+      "Measure it including the 4-year renewal period and amortize it over 10 years",
+      "Recognize it as an identifiable intangible asset separate from goodwill, measured on the basis of the remaining 6-year contractual term (excluding renewals), and amortize it over the remaining 6-year contractual period"
+    ],
+    "answer": 3,
+    "explanation": "PFRS 3 par. 29 and B35-B36 provide a specific measurement exception for a REACQUIRED RIGHT (a right previously granted by the acquirer to the acquiree to use the acquirer's assets). The acquirer recognizes the reacquired right as an identifiable intangible asset apart from goodwill, measured on the basis of the REMAINING CONTRACTUAL TERM of the related contract regardless of whether market participants would consider potential contractual renewals. Under PFRS 3 par. 55, it is then amortized over that remaining contractual period (6 years).\n\nIncluding potential renewals (10 years) or subsuming it into goodwill violates PFRS 3 par. 29 and 55.",
+    "difficulty": "easy",
+    "topic": "Business Combinations (PFRS 3)",
+    "reference": "PFRS 3 par. 29, 55, B35-B36"
+  },
+  {
+    "id": "afar-415",
+    "category": "theory",
+    "question": "In a business combination, the acquisition agreement promises an additional P5,000,000 cash payment to the acquiree's former owner-manager in two years, PROVIDED the former owner remains employed by the combined entity for the entire two-year period (the payment is automatically forfeited if employment terminates for any reason). Under PFRS 3, how must this P5,000,000 arrangement be accounted for?",
+    "options": [
+      "As post-combination employee compensation expense under PAS 19 over the two-year service period, NOT as contingent consideration in the business combination",
+      "As contingent consideration included in goodwill at its acquisition-date fair value",
+      "As an immediate acquisition-related cost expensed in full on the acquisition date",
+      "As a reduction of the acquiree's identifiable net assets on the acquisition date"
+    ],
+    "answer": 0,
+    "explanation": "Under PFRS 3 par. B55(a), an arrangement in which contingent payments to selling shareholders who become employees are AUTOMATICALLY FORFEITED if employment terminates is conclusively remuneration for post-combination services (employee compensation expense under PAS 19), NOT part of the consideration transferred for the acquiree.\n\nIf the payment were NOT affected by employment termination, other indicators in PFRS 3 par. B55 would be evaluated to determine whether it represents contingent consideration.",
+    "difficulty": "medium",
+    "topic": "Business Combinations (PFRS 3)",
+    "reference": "PFRS 3 par. 51, B55(a)"
+  },
+  {
+    "id": "afar-416",
+    "category": "problem",
+    "question": "Partners Morales and Navarro have a profit-sharing agreement providing: annual salaries of P240,000 to Morales and P160,000 to Navarro; a bonus to Morales equal to 25% of net income AFTER deducting both partners' salaries AND the bonus; and any remaining profit or loss shared equally. For 2026, partnership net income before salaries and bonus was P1,150,000. What is Morales's TOTAL share of 2026 net income?",
+    "options": [
+      "P708,750",
+      "P690,000",
+      "P730,000",
+      "P540,000"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Deduct salaries from net income:\n- Net income before salaries and bonus: P1,150,000\n- Less: Total salaries (Morales P240,000 + Navarro P160,000) = (P400,000)\n- Net income after salaries (before bonus) = P750,000\n\nStep 2: Compute Morales's bonus (25% of net income after salaries AND after bonus):\n- Let B = 0.25 x (P750,000 - B)\n- 1.25B = P187,500\n- B = P187,500 / 1.25 = P150,000\n(Check: P750,000 - P150,000 = P600,000; 25% x P600,000 = P150,000)\n\nStep 3: Allocate remaining profit equally:\n- Remaining profit = P750,000 - P150,000 = P600,000 -> P300,000 each\n\nStep 4: Morales's total share = Salary P240,000 + Bonus P150,000 + Remainder P300,000 = P690,000.\n(Navarro's share = P160,000 + P300,000 = P460,000; Total = P690,000 + P460,000 = P1,150,000.)",
+    "difficulty": "medium",
+    "topic": "Partnership Accounting",
+    "reference": "Partnership Accounting — Profit and Loss Distribution (Bonus)"
+  },
+  {
+    "id": "afar-417",
+    "category": "problem",
+    "question": "Partners Villanueva (capital P510,000) and Soriano (capital P390,000) share profits and losses 60:40. They agree to admit Mercado into the partnership for a 25% interest in capital and profits, using the bonus method (no asset revaluation), such that a P75,000 bonus is credited to the old partners (Villanueva and Soriano). How much cash must Mercado invest?",
+    "options": [
+      "P300,000",
+      "P375,000",
+      "P400,000",
+      "P325,000"
+    ],
+    "answer": 2,
+    "explanation": "Let X be the cash invested by Mercado.\n- Old partners' total capital = P510,000 + P390,000 = P900,000\n- Total agreed partnership capital after admission = P900,000 + X\n- Mercado's capital credit (25% interest) = 0.25 x (P900,000 + X) = P225,000 + 0.25X\n\nBecause a P75,000 bonus goes to the old partners, Mercado's cash investment exceeds Mercado's capital credit by P75,000:\n- X - (P225,000 + 0.25X) = P75,000\n- 0.75X = P300,000\n- X = P300,000 / 0.75 = P400,000.\n\nVerification: Total capital = P900,000 + P400,000 = P1,300,000; Mercado's 25% capital credit = P325,000; Bonus to old partners = P400,000 - P325,000 = P75,000 (P45,000 to Villanueva, P30,000 to Soriano). P375,000 erroneously adds P75,000 directly to the P300,000 no-bonus investment without accounting for Mercado's 25% share of the extra cash.",
+    "difficulty": "hard",
+    "topic": "Partnership Accounting",
+    "reference": "Partnership Accounting — Admission by Investment (Bonus Method)"
+  },
+  {
+    "id": "afar-418",
+    "category": "theory",
+    "question": "Under Article 1797 of the Civil Code of the Philippines, when a partnership agreement is silent on the sharing of profits and losses, how does an INDUSTRIAL partner (who contributed only services) share in partnership profits and losses as among the partners?",
+    "options": [
+      "Shares equally with capitalist partners in both profits and losses",
+      "Receives a share in profits equal to the smallest capitalist partner's share and shares in losses in the same proportion",
+      "Receives no share in profits unless stipulated, and bears losses in proportion to hours worked",
+      "Receives such share in profits as may be just and equitable under the circumstances (satisfied before capitalist partners divide the remainder), and is exempt from sharing in losses as among the partners"
+    ],
+    "answer": 3,
+    "explanation": "Under Civil Code Art. 1797, in the absence of stipulation:\n1. Profits: The industrial partner receives such share as may be JUST AND EQUITABLE under the circumstances (satisfied first before the capitalist partners divide the remaining profits in proportion to their capital contributions).\n2. Losses: The industrial partner is NOT liable for losses as among the partners (though third-party creditors may still hold an industrial partner subsidiarily liable for partnership debts, with a right of reimbursement from the capitalist partners).\n\nDividing equally or pegging the industrial partner's share to the smallest capitalist partner is not the rule under Art. 1797.",
+    "difficulty": "easy",
+    "topic": "Partnership Accounting",
+    "reference": "Civil Code of the Philippines Art. 1797"
+  },
+  {
+    "id": "afar-419",
+    "category": "theory",
+    "question": "How does the admission of a new partner by PURCHASING an interest directly from an existing partner differ in its effect on the partnership's financial position from admission by INVESTING cash directly into the partnership?",
+    "options": [
+      "Admission by purchase is a personal transaction that does not change total partnership assets or total equity (assuming no asset revaluation), whereas admission by investment increases both total partnership assets and total equity",
+      "Admission by purchase increases total partnership cash, whereas admission by investment leaves total partnership assets unchanged",
+      "Both methods always leave total partnership equity unchanged because capital is merely transferred between partners",
+      "Admission by purchase requires unanimous creditor approval, whereas admission by investment requires SEC incorporation"
+    ],
+    "answer": 0,
+    "explanation": "When a new partner is admitted by PURCHASE of an existing partner's interest, the cash payment flows privately between the incoming and selling partner—outside the partnership. Absent an agreed asset revaluation, the partnership simply transfers capital from the selling partner's capital account to the new partner's capital account, leaving total partnership assets and total partnership equity unchanged.\n\nIn contrast, when a new partner is admitted by INVESTMENT, cash or other assets are contributed directly to the partnership, increasing both total partnership assets and total partnership equity.",
+    "difficulty": "easy",
+    "topic": "Partnership Accounting",
+    "reference": "Partnership Accounting — Admission of a New Partner"
+  },
+  {
+    "id": "afar-420",
+    "category": "problem",
+    "question": "In December 2026, Ayala Apparel Corp. sold 1,000 winter jackets to customers for P2,500 each (cost P1,400 each) with a 30-day unconditional right to return for a full cash refund. Based on reliable historical data, Ayala Apparel estimates that 8% of the jackets will be returned and can be resold at a profit with negligible recovery costs. Under PFRS 15, what amounts should Ayala Apparel recognize upon sale for Revenue, Refund Liability, and Right-of-Return Asset?",
+    "options": [
+      "Revenue P2,500,000; Refund Liability P200,000; Right-of-Return Asset P112,000",
+      "Revenue P2,300,000; Refund Liability P200,000; Right-of-Return Asset P112,000",
+      "Revenue P2,300,000; Refund Liability P200,000; Right-of-Return Asset P200,000",
+      "Revenue P2,300,000; Refund Liability P112,000; Right-of-Return Asset P112,000"
+    ],
+    "answer": 1,
+    "explanation": "Under PFRS 15 par. B20-B25, for sales with a right of return:\n- Expected returns = 1,000 jackets x 8% = 80 jackets (920 jackets expected to be kept)\n1. Revenue (for consideration expected to be retained): 920 x P2,500 = P2,300,000\n2. Refund Liability (at selling price of expected returns): 80 x P2,500 = P200,000\n3. Right-of-Return Asset (at former carrying amount/cost of inventory expected to be returned, less recovery costs): 80 x P1,400 = P112,000 (while Cost of Goods Sold = 920 x P1,400 = P1,288,000).\n\nMeasuring the Right-of-Return Asset at selling price (P200,000) or the Refund Liability at cost (P112,000) violates PFRS 15 par. B23-B25.",
+    "difficulty": "medium",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15 par. B20-B25"
+  },
+  {
+    "id": "afar-421",
+    "category": "problem",
+    "question": "On January 1, 2026, Luzon Bottlers agreed to deliver 10,000 cases of bottled water (distinct goods) to a hotel chain at P300 per case. After delivering 6,000 cases and recognizing P1,800,000 in revenue, the parties modified the contract to add 6,000 MORE distinct cases at a discounted price of P200 per case, which does NOT reflect the stand-alone selling price of P300. Under PFRS 15, what revenue per case should Luzon Bottlers recognize for each of the remaining 10,000 cases delivered after the modification?",
+    "options": [
+      "P300 for the next 4,000 cases and P200 for the last 6,000 cases",
+      "P262.50 per case (with a cumulative catch-up adjustment on the 6,000 cases already delivered)",
+      "P240 per case prospectively",
+      "P250 per case prospectively"
+    ],
+    "answer": 2,
+    "explanation": "Under PFRS 15 par. 20-21(a), a contract modification adding distinct goods at a price that does NOT reflect stand-alone selling prices is NOT a separate contract. Instead, it is accounted for PROSPECTIVELY as a termination of the existing contract and creation of a new contract.\n\nComputation of blended prospective price:\n- Remaining unrecognized consideration from original contract: 4,000 undelivered cases x P300 = P1,200,000\n- Additional consideration from modification: 6,000 added cases x P200 = P1,200,000\n- Total remaining transaction price = P2,400,000\n- Total remaining distinct cases = 4,000 + 6,000 = 10,000 cases\n- Prospective revenue per case = P2,400,000 / 10,000 = P240 per case.\n\nNo cumulative catch-up adjustment (P262.50) is made because the remaining goods are distinct from the 6,000 cases already transferred.",
+    "difficulty": "medium",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15 par. 20-21(a)"
+  },
+  {
+    "id": "afar-422",
+    "category": "theory",
+    "question": "Under PFRS 15, when does a distinct license of intellectual property grant the customer a 'right to ACCESS' the licensor's intellectual property (requiring revenue recognition OVER TIME) rather than a 'right to USE' (recognized at a point in time)?",
+    "options": [
+      "Whenever the license fee is collected in monthly installments over more than one year",
+      "Whenever the licensed software or media is delivered electronically rather than on physical discs",
+      "Whenever the customer has the legal right to sub-license the intellectual property to third parties",
+      "When the licensor is required (or reasonably expected) to undertake activities that significantly affect the IP, those activities directly expose the customer to positive or negative effects, and they do not transfer a separate good or service to the customer"
+    ],
+    "answer": 3,
+    "explanation": "Under PFRS 15 par. B56 and B58, a distinct license provides a RIGHT TO ACCESS the entity's intellectual property as it exists throughout the license period (recognized OVER TIME) if ALL three criteria are met: (a) the contract requires, or the customer reasonably expects, that the entity will undertake activities that significantly affect the IP; (b) the rights granted directly expose the customer to any positive or negative effects of those activities; and (c) those activities do not result in the transfer of a good or a service to the customer as they occur.\n\nPayment terms (installments), delivery format (electronic vs physical), and sub-licensing rights do not determine whether a license is a right to access or a right to use.",
+    "difficulty": "easy",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15 par. B56-B61"
+  },
+  {
+    "id": "afar-423",
+    "category": "theory",
+    "question": "A Philippine coffee chain operates a customer loyalty program awarding points with every beverage purchase that customers can redeem for free drinks on future visits. Under PFRS 15, how should the coffee chain account for these loyalty points when they provide a material right?",
+    "options": [
+      "As a separate performance obligation, allocating part of the transaction price to the points based on relative stand-alone selling prices (reflecting expected breakage) and recognizing that revenue when points are redeemed or expire",
+      "Recognize 100% of cash received as immediate revenue and accrue a PAS 37 warranty provision for the incremental cost of free drinks",
+      "Record the points only in a memorandum ledger and recognize revenue when the free drinks are served at zero selling price",
+      "Deduct the full retail price of potential free drinks immediately as a marketing expense at the date of initial sale"
+    ],
+    "answer": 0,
+    "explanation": "Under PFRS 15 par. B39-B43, a customer option to acquire additional goods or services for free or at a discount (such as loyalty points) gives rise to a SEPARATE PERFORMANCE OBLIGATION if it provides a MATERIAL RIGHT that the customer would not receive without entering into that contract. The entity allocates the transaction price between the current sale and the loyalty points on a relative stand-alone selling price basis (estimating the points' stand-alone selling price by adjusting for expected likelihood of redemption/breakage), deferring the points' portion as a contract liability until redemption or expiration.\n\nAccruing only the incremental cost of free drinks was an outdated pre-IFRIC 13/pre-PFRS 15 practice.",
+    "difficulty": "medium",
+    "topic": "Revenue Recognition — Special Cases (PFRS 15)",
+    "reference": "PFRS 15 par. B39-B43"
+  },
+  {
+    "id": "afar-424",
+    "category": "problem",
+    "question": "Bulacan Plastics Corp. uses weighted-average process costing with no beginning work in process. Direct materials are added at the start of the process, and conversion costs are incurred evenly. Inspection occurs at the 50% stage of conversion, and normal spoilage is 5% of good units passing inspection. During June 2026:\n- Units started: 10,500\n- Good units completed and transferred out: 7,000\n- Ending work in process: 3,000 units (100% complete as to materials, 75% complete as to conversion)\n- Spoiled units detected at inspection: 500 units\n- Total June costs: Direct materials P420,000; Conversion costs P380,000\n\nWhat total cost should be assigned to Ending Work in Process on June 30, 2026?",
+    "options": [
+      "P210,000",
+      "P219,000",
+      "P240,000",
+      "P225,000"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: Determine normal spoilage and which units passed the 50% inspection point:\n- Both completed units (7,000) and ending WIP (3,000 at 75% > 50%) have passed the 50% inspection point = 10,000 good units.\n- Normal spoilage = 5% x 10,000 = 500 units (all 500 spoiled units are normal; 0 abnormal).\n\nStep 2: Equivalent Units of Production (EUP) and Cost per EUP:\n- Materials EUP = 7,000 + 3,000(100%) + 500(100%) = 10,500 -> P420,000 / 10,500 = P40/EUP\n- Conversion EUP = 7,000 + 3,000(75%) + 500(50%) = 7,000 + 2,250 + 250 = 9,500 -> P380,000 / 9,500 = P40/EUP\n\nStep 3: Cost of 500 normal spoiled units and allocation between completed (7,000) and ending WIP (3,000):\n- Total normal spoilage cost = (500 x P40) + (250 x P40) = P20,000 + P10,000 = P30,000\n- Share allocated to Ending WIP = P30,000 x (3,000 / 10,000) = P9,000 (and P21,000 to completed units)\n\nStep 4: Total Ending WIP cost:\n- Materials (3,000 x P40 = P120,000) + Conversion (2,250 x P40 = P90,000) + Allocated normal spoilage (P9,000) = P219,000.\n\n(Check: Completed cost = 7,000 x P80 + P21,000 = P581,000; P581,000 + P219,000 = P800,000. P210,000 erroneously omits Ending WIP's share of normal spoilage.)",
+    "difficulty": "hard",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Process Costing — Mid-Process Inspection & Spoilage)"
+  },
+  {
+    "id": "afar-425",
+    "category": "problem",
+    "question": "Laguna Foods Co. incurs P600,000 in joint processing costs to produce two joint products:\n- Product A: separable processing costs P200,000; final sales value P1,000,000\n- Product B: separable processing costs P400,000; final sales value P1,000,000\n\nUsing the Constant Gross-Margin Percentage Net Realizable Value (NRV) method, how much of the P600,000 joint cost is allocated to Product A?",
+    "options": [
+      "P342,857",
+      "P300,000",
+      "P400,000",
+      "P200,000"
+    ],
+    "answer": 2,
+    "explanation": "Under the Constant Gross-Margin Percentage NRV method, joint costs are allocated so that every joint product achieves the SAME overall gross margin percentage.\n\nStep 1: Compute overall gross margin percentage:\n- Total final sales value = P1,000,000 + P1,000,000 = P2,000,000\n- Total production costs = Joint costs P600,000 + Separable costs (P200,000 + P400,000) = P1,200,000\n- Overall gross margin = P2,000,000 - P1,200,000 = P800,000\n- Overall gross margin percentage = P800,000 / P2,000,000 = 40%\n\nStep 2: Allocate joint cost to Product A:\n- Final sales value of Product A: P1,000,000\n- Less: Target gross margin (40% x P1,000,000): (P400,000)\n- Total production cost allowed for Product A: P600,000\n- Less: Separable processing costs of Product A: (P200,000)\n- Joint cost allocated to Product A = P400,000 (and P200,000 to Product B; total = P600,000).\n\nP342,857 results from using the standard Estimated NRV method (P800,000 / P1,400,000 x P600,000), while P300,000 allocates equally based on final sales values.",
+    "difficulty": "medium",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Joint Cost Allocation — Constant Gross-Margin % NRV)"
+  },
+  {
+    "id": "afar-426",
+    "category": "theory",
+    "question": "In a job-order costing system, how does the accounting for NORMAL spoilage caused by the demanding technical specifications of a SPECIFIC job differ from normal spoilage considered COMMON to all jobs?",
+    "options": [
+      "Both types are expensed immediately as a period loss on the income statement",
+      "Spoilage specific to a job is charged to Factory Overhead Control, whereas spoilage common to all jobs is charged directly to the individual job",
+      "Spoilage specific to a job is capitalized as an intangible asset, whereas spoilage common to all jobs is deducted from sales revenue",
+      "Spoilage specific to a job remains charged directly to that specific job (Work in Process, net of any disposal value), whereas spoilage common to all jobs is charged to Factory Overhead Control"
+    ],
+    "answer": 3,
+    "explanation": "In job-order costing:\n- Normal spoilage attributable to a SPECIFIC job (e.g., ultra-tight tolerance requested by one customer) is borne solely by that job: any salvage/disposal value is debited to Spoiled Goods Inventory and credited to Work in Process (for that job), leaving the net spoilage cost inside that specific job's cost.\n- Normal spoilage COMMON to all production jobs (expected across normal operations) is not fairly charged to whichever random job happened to experience the defect; its net cost is debited to Factory Overhead Control (already built into the predetermined overhead rate).\n\nExpensing spoilage immediately as a period loss applies only to ABNORMAL spoilage.",
+    "difficulty": "easy",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (Job-Order Costing — Spoilage)"
+  },
+  {
+    "id": "afar-427",
+    "category": "theory",
+    "question": "In a Just-In-Time (JIT) backflush costing system that uses only TWO trigger points—(1) the purchase of direct materials and (2) the sale of finished goods—which traditional manufacturing inventory accounts are eliminated from the general ledger?",
+    "options": [
+      "Materials Inventory only; Work in Process and Finished Goods are still tracked in detail",
+      "Cost of Goods Sold and Factory Overhead Control",
+      "Finished Goods Inventory only; Work in Process is updated at every production operation",
+      "Both Work in Process Inventory and Finished Goods Inventory (costs are held in Raw and In-Process Inventory and flushed directly to Cost of Goods Sold upon sale)"
+    ],
+    "answer": 3,
+    "explanation": "Because JIT production minimizes buffer inventories and shortens cycle times dramatically, a two-trigger-point backflush costing system (Trigger 1: purchase of direct materials; Trigger 2: sale of finished goods) eliminates BOTH Work in Process (WIP) Inventory and Finished Goods Inventory accounts. Direct material purchases are debited to Raw and In-Process (RIP) Inventory, conversion costs are accumulated in Conversion Costs Control, and standard costs are flushed backward directly into Cost of Goods Sold when units are sold.\n\nA three-trigger-point version (adding completion of finished goods as a trigger) retains Finished Goods Inventory while still eliminating Work in Process.",
+    "difficulty": "medium",
+    "topic": "Cost Accounting (Job-Order, Process, ABC, JIT & Joint Costs)",
+    "reference": "Cost Accounting (JIT & Backflush Costing)"
   }
 ]
