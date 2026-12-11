@@ -5438,5 +5438,1157 @@
     "difficulty": "hard",
     "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)",
     "reference": "NIRC Secs. 106(A)(2), 108(B), 293, 294 and 295 as amended by RA 12066; RR 10-2025"
+  },
+  {
+    "id": "tax-341",
+    "category": "problem",
+    "question": "In 2026, a Philippine perfume manufacturer sold perfume to a VAT-registered buyer at a wholesale price of P800,000, net of excise tax and VAT. How much total excise tax and output VAT must be paid on the sale?",
+    "options": [
+      "P256,000",
+      "P115,200",
+      "P275,200",
+      "P160,000"
+    ],
+    "answer": 2,
+    "explanation": "Step 1 - Excise tax: perfumes and toilet waters are non-essential goods taxed at 20% of the wholesale price, net of excise tax and VAT. Excise tax = P800,000 x 20% = P160,000.\n\nStep 2 - VAT: the VAT base is the gross selling price, which INCLUDES the excise tax. VAT = (P800,000 + P160,000) x 12% = P960,000 x 12% = P115,200.\n\nTotal = P160,000 + P115,200 = P275,200.\n\nDistractors: P256,000 computes the VAT on P800,000 only (P96,000), forgetting that excise tax forms part of the VAT base; P115,200 is the VAT alone; P160,000 is the excise tax alone.",
+    "difficulty": "medium",
+    "topic": "Excise Taxes",
+    "reference": "NIRC Secs. 106(D) and 150 as amended by RA 10963"
+  },
+  {
+    "id": "tax-342",
+    "category": "theory",
+    "question": "Under NIRC Sec. 148 as amended by TRAIN, what is the specific excise tax on diesel fuel oil from January 1, 2020 onward?",
+    "options": [
+      "P10.00 per liter",
+      "P4.50 per liter",
+      "P2.50 per liter",
+      "P6.00 per liter"
+    ],
+    "answer": 3,
+    "explanation": "TRAIN phased in the excise tax on diesel fuel oil: P2.50 per liter in 2018, P4.50 per liter in 2019 and P6.00 per liter from January 1, 2020 onward. The rate is a specific tax, so it is charged per liter removed from the refinery or released from customs regardless of the selling price.\n\nP10.00 per liter is the final rate on unleaded gasoline, not diesel. P4.50 and P2.50 are the superseded 2019 and 2018 diesel rates.",
+    "difficulty": "easy",
+    "topic": "Excise Taxes",
+    "reference": "NIRC Sec. 148 as amended by RA 10963 (TRAIN)"
+  },
+  {
+    "id": "tax-343",
+    "category": "theory",
+    "question": "How is the excise tax on indigenous petroleum computed and who pays it under NIRC Sec. 151 as amended by TRAIN?",
+    "options": [
+      "4% of the actual market value of gross output, paid by the producer upon extraction",
+      "P150 per metric ton, paid by the contractor upon removal from the production area",
+      "6% of the producer's net income, paid together with the annual income tax return",
+      "6% of the fair international market price, on the first taxable sale, paid by the first buyer, purchaser or transferee"
+    ],
+    "answer": 3,
+    "explanation": "Sec. 151(A)(2) imposes an excise tax of 6% of the fair international market price of indigenous petroleum on the first taxable sale, barter, exchange or similar transaction. The tax is paid by the first buyer, purchaser or transferee, not by the producer.\n\nThe 4% of actual market value of gross output applies to metallic minerals and to non-metallic minerals and quarry resources. P150 per metric ton is the TRAIN rate on coal and coke. Excise tax on minerals and petroleum is never based on net income.",
+    "difficulty": "medium",
+    "topic": "Excise Taxes",
+    "reference": "NIRC Sec. 151(A)(2) as amended by RA 10963"
+  },
+  {
+    "id": "tax-344",
+    "category": "theory",
+    "question": "Which of the following beverages is NOT subject to the excise tax on sweetened beverages under NIRC Sec. 150-B?",
+    "options": [
+      "100% natural fruit juice with no added sweetener",
+      "Cola sweetened with sucrose",
+      "Powdered drink mix sweetened with sugar",
+      "Ready-to-drink iced tea sweetened with sugar"
+    ],
+    "answer": 0,
+    "explanation": "Sec. 150-B taxes beverages that contain caloric or non-caloric sweeteners: P6.00 per liter, and P12.00 per liter if they use purely high fructose corn syrup or a blend including it. Among the beverages the law excludes are milk products, 100% natural fruit or vegetable juices, ground coffee, and meal replacement and medically indicated beverages.\n\nCola and iced tea with sugar are plainly taxable. Powdered drink mixes and concentrates are covered as well, and are taxed per liter of the volume capacity of the beverage they produce when prepared.",
+    "difficulty": "easy",
+    "topic": "Excise Taxes",
+    "reference": "NIRC Sec. 150-B as amended by RA 10963 and RA 11467"
+  },
+  {
+    "id": "tax-345",
+    "category": "problem",
+    "question": "In 2026, Emilio sold a residential lot in Antipolo for P6,000,000 under a deed of absolute sale. The BIR zonal value of the lot was P7,500,000 and the local assessor's fair market value was P6,800,000. How much documentary stamp tax is due on the deed?",
+    "options": [
+      "P90,000",
+      "P102,000",
+      "P11,250",
+      "P112,500"
+    ],
+    "answer": 3,
+    "explanation": "Under NIRC Sec. 196, the DST on a deed of sale of real property is P15 for every P1,000 (or fractional part) of the consideration or of the fair market value, whichever is HIGHER. The fair market value is the higher of the BIR zonal value and the assessor's value.\n\nStep 1 - Tax base = the highest of P6,000,000 (price), P7,500,000 (zonal) and P6,800,000 (assessor) = P7,500,000.\nStep 2 - DST = P7,500,000 / P1,000 x P15 = 7,500 x P15 = P112,500.\n\nDistractors: P90,000 uses the contract price only; P102,000 uses the assessor's value; P11,250 uses a rate of P1.50 per P1,000, which is ten times too low.",
+    "difficulty": "medium",
+    "topic": "Documentary Stamp Tax (DST)",
+    "reference": "NIRC Sec. 196 as amended by RA 10963"
+  },
+  {
+    "id": "tax-346",
+    "category": "problem",
+    "question": "On January 2, 2026, Kalayaan Realty leased an office unit to a tenant for 2 years at a monthly rent of P8,000. How much documentary stamp tax is due on the lease contract?",
+    "options": [
+      "P194",
+      "P388",
+      "P396",
+      "P376"
+    ],
+    "answer": 1,
+    "explanation": "Under NIRC Sec. 194, the DST on a lease is P6 for the first P2,000 of rent for each year of the lease, plus P2 for every P1,000 or fractional part in excess of P2,000 for each year.\n\nStep 1 - Annual rent = P8,000 x 12 = P96,000.\nStep 2 - First P2,000 = P6.\nStep 3 - Excess = P94,000 / P1,000 = 94 x P2 = P188.\nStep 4 - DST per year = P6 + P188 = P194.\nStep 5 - Term of 2 years: P194 x 2 = P388.\n\nDistractors: P194 covers only one year; P396 applies the P2 rate to the whole P96,000 instead of the excess over P2,000; P376 omits the P6 for the first P2,000 each year.",
+    "difficulty": "medium",
+    "topic": "Documentary Stamp Tax (DST)",
+    "reference": "NIRC Sec. 194 as amended by RA 10963"
+  },
+  {
+    "id": "tax-347",
+    "category": "theory",
+    "question": "A Philippine resident borrower signed a promissory note in Singapore for a loan to be used and payable in the Philippines. Is the note subject to Philippine documentary stamp tax?",
+    "options": [
+      "Yes, because the obligation arises from Philippine sources, the DST applies wherever the document is made or signed",
+      "No, because the note was signed outside the Philippines",
+      "No, unless the note is later presented as evidence before a Philippine court",
+      "Yes, but only if the note is notarized by a Philippine notary public"
+    ],
+    "answer": 0,
+    "explanation": "NIRC Sec. 173 imposes the DST on the person making, signing, issuing, accepting or transferring the document, wherever the document is made, signed, issued, accepted or transferred, when the obligation or right arises from Philippine sources or the property is situated in the Philippines. The place of signing is therefore irrelevant.\n\nThe tempting answer that signing abroad avoids the tax confuses DST with the territorial rule on income of foreign persons. Court presentation affects admissibility under Sec. 201 but does not create the tax, and notarization is not a requirement for the DST to attach.",
+    "difficulty": "medium",
+    "topic": "Documentary Stamp Tax (DST)",
+    "reference": "NIRC Sec. 173 and Sec. 201"
+  },
+  {
+    "id": "tax-348",
+    "category": "problem",
+    "question": "On June 10, 2026, Bayanihan Foods Inc. executed a promissory note for a P5,000,000 loan with a term of 146 days. Under NIRC Sec. 179 as amended by CMEPA (RA 12214), how much documentary stamp tax is due on the note?",
+    "options": [
+      "P37,500",
+      "P15,000",
+      "P15,208",
+      "P20,000"
+    ],
+    "answer": 1,
+    "explanation": "Under Sec. 179 as amended by CMEPA, DST on debt instruments is P1.50 on each P200 of the issue price (0.75%). For a term of LESS than one year, the tax is prorated by the ratio of the term in days to 365 days.\n\nStep 1 - Full-year DST = P5,000,000 x 0.75% = P37,500.\nStep 2 - Proration = 146 / 365 = 0.40.\nStep 3 - DST = P37,500 x 0.40 = P15,000.\n\nDistractors: P37,500 forgets to prorate; P15,208 divides by 360 days instead of 365; P20,000 uses a 1% rate (P50,000 x 0.40).",
+    "difficulty": "hard",
+    "topic": "Documentary Stamp Tax (DST)",
+    "reference": "NIRC Sec. 179 as amended by RA 12214 (CMEPA); RR 19-2025"
+  },
+  {
+    "id": "tax-349",
+    "category": "problem",
+    "question": "In 2026, the Province of Quezon enacted an ordinance imposing a franchise tax at the maximum rate allowed by the Local Government Code on a cable television company holding a legislative franchise. The company's gross annual receipts for 2025 realized within the province were P24,000,000. How much franchise tax may the province collect?",
+    "options": [
+      "P120,000",
+      "P240,000",
+      "P180,000",
+      "P24,000"
+    ],
+    "answer": 0,
+    "explanation": "Under LGC Sec. 137, a province may impose a franchise tax on businesses enjoying a franchise at a rate not exceeding 50% of 1% of the gross annual receipts for the preceding calendar year, based on the incoming receipts realized within its territorial jurisdiction.\n\nMaximum tax = P24,000,000 x 50% x 1% = P24,000,000 x 0.5% = P120,000.\n\nDistractors: P240,000 applies a full 1%; P180,000 applies 0.75%, which exceeds the provincial cap; P24,000 applies only 0.1%.",
+    "difficulty": "medium",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)",
+    "reference": "RA 7160 (Local Government Code) Sec. 137"
+  },
+  {
+    "id": "tax-350",
+    "category": "theory",
+    "question": "Which of the following admissions is EXEMPT from the amusement tax that a province may levy under Sec. 140 of the Local Government Code?",
+    "options": [
+      "Admission to a pop or rock concert",
+      "Admission to a classical opera performance",
+      "Admission to a boxing match in a stadium",
+      "Admission to a movie house"
+    ],
+    "answer": 1,
+    "explanation": "Sec. 140 allows a province to levy an amusement tax of not more than 30% of the gross receipts from admission fees to theaters, cinemas, concert halls, circuses, boxing stadia and other places of amusement. The same section requires the province to exempt operas, concerts, dramas, recitals, painting and art exhibitions, flower shows, musical programs, and literary and oratorical presentations, EXCEPT pop, rock or similar concerts.\n\nPop and rock concerts, boxing matches and movie admissions therefore remain taxable.",
+    "difficulty": "easy",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)",
+    "reference": "RA 7160 (Local Government Code) Sec. 140"
+  },
+  {
+    "id": "tax-351",
+    "category": "theory",
+    "question": "Under Sec. 255 of the Local Government Code, what is the interest on unpaid real property tax?",
+    "options": [
+      "2% per month on the unpaid amount, but not exceeding 36 months (a maximum of 72%)",
+      "12% per annum on the unpaid amount, with no maximum period",
+      "2% per month on the unpaid amount, with no maximum period",
+      "25% surcharge on the unpaid amount, plus 12% interest per annum"
+    ],
+    "answer": 0,
+    "explanation": "Sec. 255 imposes interest at 2% per month on the unpaid amount of basic real property tax, the Special Education Fund levy and any other tax, from the date due until fully paid, but the interest may not exceed 36 months, a ceiling of 72% of the unpaid tax.\n\nThe 12% per annum and 25% surcharge rates belong to the NIRC for national taxes. Removing the 36-month ceiling is the common error, since the code expressly limits the accumulation of interest.",
+    "difficulty": "medium",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)",
+    "reference": "RA 7160 (Local Government Code) Sec. 255"
+  },
+  {
+    "id": "tax-352",
+    "category": "problem",
+    "question": "In 2026, Lakan Foods Inc., a domestic corporation in its sixth year of operations with total assets (excluding land) of P250,000,000, reported gross income of P50,000,000 and taxable income of P1,200,000. How much income tax must it pay for 2026?",
+    "options": [
+      "P1,000,000",
+      "P300,000",
+      "P1,300,000",
+      "P700,000"
+    ],
+    "answer": 0,
+    "explanation": "A domestic corporation pays the HIGHER of the regular corporate income tax (RCIT) and the minimum corporate income tax (MCIT) once the MCIT applies (from the fourth taxable year of operation).\n\nStep 1 - RCIT = P1,200,000 x 25% = P300,000 (the 20% rate does not apply because assets exceed P100,000,000).\nStep 2 - MCIT = P50,000,000 x 2% = P1,000,000 (2% rate since July 1, 2023).\nStep 3 - The MCIT is higher, so the tax due is P1,000,000.\n\nThe P700,000 excess of MCIT over RCIT may be carried forward and credited against RCIT in the next three taxable years. P300,000 ignores the MCIT, and P1,300,000 wrongly adds both taxes.",
+    "difficulty": "easy",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
+    "reference": "NIRC Sec. 27(E) as amended by RA 11534 (CREATE)"
+  },
+  {
+    "id": "tax-353",
+    "category": "theory",
+    "question": "A nonresident foreign corporation not engaged in trade or business in the Philippines leases machinery and equipment to a Philippine construction company. What tax applies to the gross rentals under NIRC Sec. 28(B)?",
+    "options": [
+      "25% final tax on the gross rentals",
+      "7.5% final tax on the gross rentals",
+      "4.5% final tax on the gross rentals",
+      "25% of the net rental income after deductions"
+    ],
+    "answer": 1,
+    "explanation": "A nonresident foreign corporation is taxed only on gross income from Philippine sources. For gross rentals, lease or charter fees from leases of aircraft, machinery and other equipment, Sec. 28(B) imposes a final tax of 7.5% of the gross rentals. For vessels leased to Filipino citizens or corporations as approved by MARINA, the rate is 4.5%.\n\n25% is the general rate on other gross income of a nonresident foreign corporation. Since the tax is on gross rentals, no deductions are allowed, which rules out the net-income choice.",
+    "difficulty": "medium",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
+    "reference": "NIRC Sec. 28(B) as amended by RA 10963 and RA 11534"
+  },
+  {
+    "id": "tax-354",
+    "category": "problem",
+    "question": "Gabay Trading Partnership, a general business partnership with total assets (excluding land) of P150,000,000, had taxable income of P4,000,000 for 2026. After paying its income tax, it distributed its remaining income to its partners. Mario, a resident citizen, owns a 30% interest. How much final tax is imposed on Mario's share?",
+    "options": [
+      "P120,000",
+      "P90,000",
+      "P127,500",
+      "P0"
+    ],
+    "answer": 1,
+    "explanation": "A general business partnership is taxable as a corporation (Sec. 22(B)). It pays 25% RCIT because its assets exceed P100,000,000: P4,000,000 x 25% = P1,000,000. Its net income after tax is P3,000,000.\n\nAn individual partner's share in the distributable net income after tax of a taxable partnership is taxed like a dividend, at a 10% final tax (Sec. 24(B)(2)).\n\nMario's share = P3,000,000 x 30% = P900,000. Final tax = P900,000 x 10% = P90,000.\n\nDistractors: P120,000 taxes his 30% share of the pre-tax income (P1,200,000); P127,500 applies the graduated rates to P900,000; P0 wrongly treats the share as exempt.",
+    "difficulty": "hard",
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Secs. 22(B), 24(B)(2) and 27(A)"
+  },
+  {
+    "id": "tax-355",
+    "category": "problem",
+    "question": "Santos, Reyes & Co., a general professional partnership of CPAs, had gross professional fees of P6,000,000 (exclusive of VAT) in 2026 and elected the 40% optional standard deduction. Profits are shared Santos 50%, Reyes 30% and Dela Cruz 20%. Reyes has no other income and uses graduated rates. How much income tax must Reyes pay on her share for 2026?",
+    "options": [
+      "P72,100",
+      "P352,500",
+      "P172,500",
+      "P124,000"
+    ],
+    "answer": 2,
+    "explanation": "A general professional partnership (GPP) is not subject to income tax. Each partner reports his or her distributive share of the net income, whether or not distributed.\n\nStep 1 - Net income after OSD = P6,000,000 x (100% - 40%) = P3,600,000.\nStep 2 - Reyes' share = P3,600,000 x 30% = P1,080,000.\nStep 3 - Tax under the 2023 and onward graduated table (over P800,000 to P2,000,000: P102,500 + 25% of the excess over P800,000) = P102,500 + 25% x P280,000 = P102,500 + P70,000 = P172,500.\n\nDistractors: P72,100 applies the 40% OSD a second time at the partner level; P352,500 taxes 30% of the GROSS fees (P1,800,000); P124,000 applies the 8% option to P1,800,000 less P250,000, which is not allowed on a GPP share.",
+    "difficulty": "hard",
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Secs. 24(A), 26 and 34(L)"
+  },
+  {
+    "id": "tax-356",
+    "category": "theory",
+    "question": "Which statement correctly describes the income taxation of an estate of a deceased person under judicial settlement?",
+    "options": [
+      "The estate is taxed at the flat 25% corporate rate on all of its income, whether or not distributed",
+      "The estate is exempt from income tax until the court closes the settlement proceedings",
+      "All income of the estate is taxed directly to the heirs in proportion to their shares, whether or not distributed",
+      "The estate is taxed as a separate taxpayer at the graduated rates for individuals, and income distributed currently to heirs is deducted by the estate and taxed to the heirs instead"
+    ],
+    "answer": 3,
+    "explanation": "NIRC Sec. 60(A) applies the individual income tax rates to the income of estates and trusts, including income received by estates of deceased persons during the period of administration or settlement. The estate is a separate taxpayer. To prevent double taxation, income that is distributable currently to beneficiaries is deducted in computing the estate's taxable income and is reported by the beneficiaries.\n\nThe 25% corporate rate does not apply to estates. Taxation is not deferred until closure of the proceedings. The heirs are taxed only on income actually or constructively distributed to them, not on income the estate retains.",
+    "difficulty": "medium",
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Secs. 60 to 66"
+  },
+  {
+    "id": "tax-357",
+    "category": "problem",
+    "question": "In 2026, Mega Corp., a non-top withholding agent, paid the following professional fees: (1) P400,000 to Ms. Dela Cruz, an individual CPA whose sworn declaration states that her gross income for the current year will not exceed P3,000,000; (2) P100,000 to Atty. Lim, an individual whose gross income for the current year is expected to exceed P3,000,000; and (3) P300,000 to Santos & Co., a non-individual professional partnership whose gross income for the preceding year exceeded P720,000. How much total expanded withholding tax must Mega Corp. withhold?",
+    "options": [
+      "P75,000",
+      "P60,000",
+      "P80,000",
+      "P40,000"
+    ],
+    "answer": 0,
+    "explanation": "Under RR 11-2018, expanded withholding tax on professional fees is: INDIVIDUALS 5% if gross income for the current year does not exceed P3,000,000, 10% if it exceeds; NON-INDIVIDUALS 10% if the preceding year's gross income does not exceed P720,000, 15% if it exceeds.\n\n(1) P400,000 x 5% = P20,000\n(2) P100,000 x 10% = P10,000\n(3) P300,000 x 15% = P45,000\nTotal = P75,000.\n\nDistractors: P60,000 applies only 10% to the partnership (P30,000); P80,000 applies 10% to all three payees; P40,000 applies 5% to all three payees.",
+    "difficulty": "medium",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "NIRC Sec. 57(B); RR 11-2018 as amended"
+  },
+  {
+    "id": "tax-358",
+    "category": "theory",
+    "question": "Which of the following income payments is subject to creditable (expanded) withholding tax rather than final withholding tax?",
+    "options": [
+      "Rent paid by a corporation for the use of office space",
+      "Interest on a peso savings deposit of a resident individual",
+      "Cash dividends paid to a resident citizen",
+      "A P50,000 raffle prize won by an individual"
+    ],
+    "answer": 0,
+    "explanation": "Creditable (expanded) withholding tax is withheld on certain business-related income payments such as professional fees, rentals (5%), commissions, and payments to contractors and suppliers. The tax withheld is only an advance payment, so the payee reports the income and credits the tax withheld against the final income tax due.\n\nBank interest (20%), dividends to resident individuals (10%) and prizes above P10,000 (20%) are subject to FINAL withholding tax, which settles the payee's tax on that income.",
+    "difficulty": "easy",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "NIRC Secs. 24(B), 57 and 58; RR 11-2018"
+  },
+  {
+    "id": "tax-359",
+    "category": "problem",
+    "question": "In 2026, Mabini Corp. granted a P1,300,000 interest-free salary loan to its managerial employee. Under the fringe benefit rules, interest foregone is measured at 12% per annum. How much fringe benefit tax must the employer pay on the loan for the year?",
+    "options": [
+      "P54,600",
+      "P156,000",
+      "P84,000",
+      "P240,000"
+    ],
+    "answer": 2,
+    "explanation": "An interest-free or below-market loan to a managerial or supervisory employee is a fringe benefit. The monetary value is the interest foregone at 12% per annum less the interest actually charged.\n\nStep 1 - Monetary value = P1,300,000 x 12% = P156,000.\nStep 2 - Grossed-up monetary value = P156,000 / 65% = P240,000 (the employer bears the tax, so the benefit is grossed up).\nStep 3 - FBT = P240,000 x 35% = P84,000.\n\nDistractors: P54,600 applies 35% without grossing up; P156,000 is the monetary value itself; P240,000 is the grossed-up value, not the tax.",
+    "difficulty": "hard",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "NIRC Sec. 33; RR 3-98"
+  },
+  {
+    "id": "tax-360",
+    "category": "problem",
+    "question": "In the first quarter of 2026, a VAT-registered company had vatable sales of P8,000,000 and VAT-exempt sales of P2,000,000 (both exclusive of VAT). Its input VAT was P150,000 directly attributable to the vatable sales, P60,000 directly attributable to the exempt sales, and P300,000 on expenses common to both activities that cannot be directly attributed. How much VAT is payable for the quarter?",
+    "options": [
+      "P450,000",
+      "P810,000",
+      "P570,000",
+      "P510,000"
+    ],
+    "answer": 2,
+    "explanation": "Input VAT attributable to exempt sales is not creditable. Input VAT on common expenses is creditable only in proportion to the vatable sales (NIRC Sec. 110(A)(4)).\n\nStep 1 - Output VAT = P8,000,000 x 12% = P960,000.\nStep 2 - Allocation ratio = P8,000,000 / P10,000,000 = 80%.\nStep 3 - Creditable common input VAT = P300,000 x 80% = P240,000.\nStep 4 - Total creditable input = P150,000 + P240,000 = P390,000. The P60,000 attributable to exempt sales is not creditable.\nStep 5 - VAT payable = P960,000 - P390,000 = P570,000.\n\nDistractors: P450,000 credits all input VAT (P510,000); P810,000 credits only the directly attributable P150,000; P510,000 credits the direct input plus all the common input.",
+    "difficulty": "hard",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
+    "reference": "NIRC Sec. 110(A) and (B)"
+  },
+  {
+    "id": "tax-361",
+    "category": "theory",
+    "question": "Which of the following transactions is VAT-exempt under NIRC Sec. 109?",
+    "options": [
+      "Professional fees of a physician in private practice with annual gross receipts of P4,000,000",
+      "Sale of processed canned sardines by a manufacturer",
+      "Sale of a new motor vehicle by a dealer",
+      "Services rendered by a hospital to its patients"
+    ],
+    "answer": 3,
+    "explanation": "Sec. 109(1) exempts medical, dental, hospital and veterinary services, except those rendered by professionals. A hospital's services to its patients are VAT-exempt.\n\nA physician in private practice is a professional, so the exemption does not apply; with gross receipts above P3,000,000 the physician is subject to 12% VAT. Processed food such as canned sardines and motor vehicles are ordinary vatable goods, since only raw agricultural food products in their original state are exempt.",
+    "difficulty": "easy",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
+    "reference": "NIRC Sec. 109(1) as amended by RA 10963"
+  },
+  {
+    "id": "tax-362",
+    "category": "problem",
+    "question": "In the third quarter of 2026, a VAT-registered corporation that processes sardines bought P5,000,000 worth of fresh fish from non-VAT fishermen and sold processed sardines for P12,000,000 (exclusive of VAT). It had no other input VAT. How much VAT is payable for the quarter?",
+    "options": [
+      "P1,440,000",
+      "P840,000",
+      "P1,340,000",
+      "P1,240,000"
+    ],
+    "answer": 3,
+    "explanation": "Processors of sardines, mackerel, milk, edible oil and refined sugar are allowed a PRESUMPTIVE input VAT of 4% of the gross value in money of their purchases of primary agricultural products used as inputs, even if the sellers are not VAT-registered (Sec. 111(B)).\n\nStep 1 - Output VAT = P12,000,000 x 12% = P1,440,000.\nStep 2 - Presumptive input VAT = P5,000,000 x 4% = P200,000.\nStep 3 - VAT payable = P1,440,000 - P200,000 = P1,240,000.\n\nDistractors: P1,440,000 ignores the presumptive credit; P840,000 credits 12% of the purchases (P600,000); P1,340,000 credits only 2% (P100,000).",
+    "difficulty": "medium",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
+    "reference": "NIRC Sec. 111(B) as amended by RA 10963"
+  },
+  {
+    "id": "tax-363",
+    "category": "theory",
+    "question": "Which statement about the percentage tax rate on non-VAT persons under NIRC Sec. 116 is correct for sales made in 2026?",
+    "options": [
+      "The rate is 1% of gross quarterly sales or receipts, as extended by CREATE",
+      "The rate is 2% of gross quarterly sales or receipts, matching the MCIT rate",
+      "The rate is 3% of gross quarterly sales or receipts; the temporary 1% rate under CREATE ended on June 30, 2023",
+      "The rate is 12% of gross quarterly sales or receipts, the same as VAT"
+    ],
+    "answer": 2,
+    "explanation": "Sec. 116 imposes a 3% percentage tax on persons exempt from VAT whose gross annual sales and receipts do not exceed P3,000,000 and who are not VAT-registered. CREATE temporarily reduced the rate to 1% for July 1, 2020 to June 30, 2023. From July 1, 2023 the rate returned to 3%, and it applies to sales in 2026.\n\nThe 2% figure is the MCIT rate, an unrelated income tax rate, and 12% is the VAT rate. Taxpayers who validly elect the 8% income tax option do not pay the percentage tax at all.",
+    "difficulty": "easy",
+    "topic": "Percentage Taxes",
+    "reference": "NIRC Sec. 116 as amended by RA 10963 and RA 11534 (CREATE)"
+  },
+  {
+    "id": "tax-364",
+    "category": "problem",
+    "question": "In 2026, a local vehicle assembler sold the following (net manufacturer's selling price, net of excise tax and VAT): a gasoline sedan at P550,000; a gasoline SUV at P1,250,000; a hybrid sedan at P950,000; and a purely electric vehicle at P2,000,000. How much total automobile excise tax is due under NIRC Sec. 149?",
+    "options": [
+      "P367,000",
+      "P319,500",
+      "P272,000",
+      "P719,500"
+    ],
+    "answer": 1,
+    "explanation": "Sec. 149 applies its rate to the WHOLE net manufacturer's selling price: up to P600,000 - 4%; over P600,000 to P1,000,000 - 10%; over P1,000,000 to P4,000,000 - 20%; over P4,000,000 - 50%. Hybrid vehicles pay 50% of the applicable rate, and purely electric vehicles are exempt.\n\nGasoline sedan: P550,000 x 4% = P22,000\nGasoline SUV: P1,250,000 x 20% = P250,000\nHybrid sedan: P950,000 x 10% x 50% = P47,500\nElectric vehicle: exempt = P0\nTotal = P319,500.\n\nDistractors: P367,000 charges the hybrid the full 10% (P95,000); P272,000 leaves out the hybrid; P719,500 taxes the electric vehicle at 20% (P400,000).",
+    "difficulty": "medium",
+    "topic": "Excise Taxes",
+    "reference": "NIRC Sec. 149 as amended by RA 10963 and RA 12214"
+  },
+  {
+    "id": "tax-365",
+    "category": "theory",
+    "question": "Which of the following sales of petroleum products is EXEMPT from excise tax under NIRC Sec. 135?",
+    "options": [
+      "Diesel sold to a Philippine bus company for its domestic routes",
+      "Unleaded gasoline sold to a gasoline retailer for resale",
+      "Petroleum products sold to an international air carrier for use outside the Philippines",
+      "Liquefied petroleum gas sold to a household cooking gas dealer"
+    ],
+    "answer": 2,
+    "explanation": "Sec. 135(a) exempts petroleum products sold to international carriers for use or consumption outside the Philippines. The products must be stored in a bonded storage tank and disposed of only under BIR rules. Petroleum products sold to exempt entities or agencies under special laws or international agreements are also exempt.\n\nDiesel for domestic bus routes, gasoline for resale and LPG for domestic use are consumed or sold locally, so excise tax applies at the refinery or on importation.",
+    "difficulty": "easy",
+    "topic": "Excise Taxes",
+    "reference": "NIRC Sec. 135"
+  },
+  {
+    "id": "tax-366",
+    "category": "theory",
+    "question": "What is the excise tax on non-metallic minerals and quarry resources such as sand and gravel under NIRC Sec. 151 as amended by TRAIN?",
+    "options": [
+      "4% of the actual market value of the gross output at the time of removal from the locality",
+      "2% of the gross selling price when sold",
+      "P150 per metric ton of output",
+      "6% of the fair international market price"
+    ],
+    "answer": 0,
+    "explanation": "TRAIN raised the excise tax on non-metallic minerals and quarry resources to 4% of the actual market value of the gross output at the time of removal. The same 4% applies to metallic minerals.\n\nP150 per metric ton is the TRAIN rate on coal and coke. 6% of the fair international market price is the rate on indigenous petroleum. 2% was the pre-TRAIN rate on non-metallic minerals and quarry resources.",
+    "difficulty": "easy",
+    "topic": "Excise Taxes",
+    "reference": "NIRC Sec. 151(A)(1) as amended by RA 10963"
+  },
+  {
+    "id": "tax-367",
+    "category": "problem",
+    "question": "In 2026, an insurer issued (1) a life insurance policy on a policyholder residing in the Philippines with an amount of insurance of P450,000, and (2) a fire insurance policy on a building with a premium of P25,300. How much total documentary stamp tax is due on the two policies?",
+    "options": [
+      "P3,162.50",
+      "P3,212.50",
+      "P3,262.50",
+      "P6,375.00"
+    ],
+    "answer": 1,
+    "explanation": "Life insurance (Sec. 183) is taxed by bracket of the amount of insurance: over P100,000 to P300,000 - P20; over P300,000 to P500,000 - P50; over P500,000 to P750,000 - P100; over P750,000 to P1,000,000 - P150; over P1,000,000 - P200. A P450,000 policy pays P50.\n\nProperty insurance (Sec. 184) pays P0.50 on each P4, or fractional part, of the premium: P25,300 / P4 = 6,325 units x P0.50 = P3,162.50.\n\nTotal = P50 + P3,162.50 = P3,212.50.\n\nDistractors: P3,162.50 omits the life policy; P3,262.50 uses P100 for the life policy; P6,375 forgets to multiply the 6,325 units by P0.50.",
+    "difficulty": "medium",
+    "topic": "Documentary Stamp Tax (DST)",
+    "reference": "NIRC Secs. 183 and 184 as amended by RA 10963"
+  },
+  {
+    "id": "tax-368",
+    "category": "problem",
+    "question": "In 2026, Dela Rosa Corp. executed a deed of real estate mortgage over its lot to secure P1,250,000 of unpaid trade credit owed to a supplier. No loan agreement or promissory note was signed. How much documentary stamp tax is due on the mortgage?",
+    "options": [
+      "P5,000",
+      "P5,040",
+      "P5,020",
+      "P9,375"
+    ],
+    "answer": 2,
+    "explanation": "Under NIRC Sec. 195, the DST on mortgages, pledges and deeds of trust is P40 on the first P5,000 and P20 on each P5,000 or fractional part in excess.\n\nStep 1 - Excess over the first P5,000 = P1,250,000 - P5,000 = P1,245,000.\nStep 2 - Number of P5,000 units = P1,245,000 / P5,000 = 249.\nStep 3 - DST = P40 + (249 x P20) = P40 + P4,980 = P5,020.\n\nDistractors: P5,000 charges P20 per P5,000 on the entire P1,250,000 and skips the P40; P5,040 adds P40 on top of 250 units; P9,375 wrongly applies the 0.75% debt-instrument rate under Sec. 179, which applies to loan agreements and promissory notes, not to a mortgage securing trade credit.",
+    "difficulty": "hard",
+    "topic": "Documentary Stamp Tax (DST)",
+    "reference": "NIRC Sec. 195 as amended by RA 10963"
+  },
+  {
+    "id": "tax-369",
+    "category": "theory",
+    "question": "Which BIR form is used to declare and pay documentary stamp tax on a one-time transaction, such as a sale of real property evidenced by a deed of sale?",
+    "options": [
+      "BIR Form 2000, the monthly DST return",
+      "BIR Form 1706, the capital gains tax return",
+      "BIR Form 2000-OT",
+      "BIR Form 1707, the capital gains tax return on shares"
+    ],
+    "answer": 2,
+    "explanation": "BIR Form 2000-OT is the Documentary Stamp Tax Declaration/Return for one-time transactions, such as a deed of sale of real property or a transfer of unlisted shares. BIR Form 2000 is the monthly DST return used for regular, recurring taxable documents.\n\nForms 1706 and 1707 report the capital gains tax on real property and on shares of stock, which are separate taxes. A real property sale therefore needs a separate DST return in addition to the CGT return.",
+    "difficulty": "easy",
+    "topic": "Documentary Stamp Tax (DST)",
+    "reference": "NIRC Sec. 200(B); RR 6-2001"
+  },
+  {
+    "id": "tax-370",
+    "category": "problem",
+    "question": "A quarry operator extracted 12,000 cubic meters of sand and gravel from a river bed in a province in 2026. The fair market value in the locality is P400 per cubic meter. The provincial ordinance imposes the maximum rate allowed under the Local Government Code. How much tax may the province collect?",
+    "options": [
+      "P48,000",
+      "P960,000",
+      "P240,000",
+      "P480,000"
+    ],
+    "answer": 3,
+    "explanation": "LGC Sec. 138 allows a province to levy a tax of not more than 10% of the fair market value in the locality per cubic meter of ordinary stones, sand, gravel, earth and other quarry resources extracted from public lands or from the beds of seas, lakes, rivers, streams, creeks and other public waters within its territory.\n\nFair market value of the extraction = 12,000 x P400 = P4,800,000.\nMaximum tax = P4,800,000 x 10% = P480,000.\n\nDistractors: P48,000 applies 1%; P960,000 applies 20%; P240,000 applies 5%.",
+    "difficulty": "easy",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)",
+    "reference": "RA 7160 (Local Government Code) Sec. 138"
+  },
+  {
+    "id": "tax-371",
+    "category": "theory",
+    "question": "Which of the following retained its local tax exemption after the Local Government Code withdrew tax exemption privileges effective January 1, 1992?",
+    "options": [
+      "A for-profit private school",
+      "A government-owned corporation engaged in telecommunications",
+      "A local water district",
+      "A stock corporation operating a private hospital"
+    ],
+    "answer": 2,
+    "explanation": "LGC Sec. 193 withdrew all tax exemption privileges granted to or presently enjoyed by all persons, whether natural or juridical, including government-owned or controlled corporations. The exceptions are local water districts, cooperatives duly registered under the Cooperative Code (RA 6938, now RA 9520), and non-stock and non-profit hospitals and educational institutions.\n\nA for-profit school and a stock hospital are not non-stock and non-profit, and a government-owned telecommunications corporation is a GOCC whose exemption was withdrawn.",
+    "difficulty": "medium",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)",
+    "reference": "RA 7160 (Local Government Code) Sec. 193"
+  },
+  {
+    "id": "tax-372",
+    "category": "theory",
+    "question": "Under Sec. 191 of the Local Government Code, how much and how often may a sanggunian adjust the rates of local taxes, fees and charges?",
+    "options": [
+      "By not more than 20% of the rates fixed in the Code, once every three years",
+      "By not more than 10% of the rates fixed in the Code, once every five years",
+      "By not more than 10% of the rates fixed in the Code, every year",
+      "By any rate approved by the voters in a local referendum"
+    ],
+    "answer": 1,
+    "explanation": "Sec. 191 empowers a sanggunian to adjust the tax rates, fees, charges and other impositions once every five years, but the adjustment may in no case exceed 10% of the rates fixed under the Code. The limit prevents local governments from frequently and drastically raising the burden on taxpayers.\n\nThe 20% and every-three-years version and the yearly adjustment misstate the interval or ceiling. A local referendum cannot lift the statutory cap on the adjustment.",
+    "difficulty": "medium",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)",
+    "reference": "RA 7160 (Local Government Code) Sec. 191"
+  },
+  {
+    "id": "tax-373",
+    "category": "problem",
+    "question": "In 2026, Rizal Metals Corp., a domestic corporation in its eighth year with total assets (excluding land) of P150,000,000, had gross income of P12,000,000 and allowable deductions of P8,000,000. It also has an unexpired net operating loss of P1,500,000 incurred in 2025 that has not been deducted before. How much income tax must it pay for 2026?",
+    "options": [
+      "P1,000,000",
+      "P625,000",
+      "P240,000",
+      "P210,000"
+    ],
+    "answer": 1,
+    "explanation": "A corporation in its fourth or later year pays the HIGHER of the RCIT and the MCIT.\n\nStep 1 - Taxable income before NOLCO = P12,000,000 - P8,000,000 = P4,000,000.\nStep 2 - Less NOLCO = P4,000,000 - P1,500,000 = P2,500,000.\nStep 3 - RCIT = P2,500,000 x 25% = P625,000 (25% since assets exceed P100,000,000).\nStep 4 - MCIT = 2% of GROSS income = P12,000,000 x 2% = P240,000. NOLCO is deducted only from taxable income, so it does not reduce the MCIT base.\nStep 5 - RCIT is higher, so the tax due is P625,000.\n\nDistractors: P1,000,000 ignores NOLCO; P240,000 is the MCIT; P210,000 wrongly deducts the NOLCO from gross income before applying the 2% MCIT.",
+    "difficulty": "hard",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
+    "reference": "NIRC Secs. 27(A), 27(E) and 34(D)(3) as amended by RA 11534"
+  },
+  {
+    "id": "tax-374",
+    "category": "theory",
+    "question": "How is a private, non-government proprietary educational institution taxed on its taxable income for taxable year 2026?",
+    "options": [
+      "At 1% of taxable income, because the CREATE rate has been extended through 2026",
+      "It is exempt from income tax, because it is an educational institution",
+      "At 10% of taxable income, but at the regular corporate rate on ALL its taxable income if gross income from unrelated activities exceeds 50% of its total gross income",
+      "At a flat 20% of taxable income regardless of the source of its gross income"
+    ],
+    "answer": 2,
+    "explanation": "NIRC Sec. 27(B) taxes proprietary educational institutions and non-profit hospitals at 10% of taxable income. CREATE reduced this to 1% only from July 1, 2020 to June 30, 2023; the 10% rate has applied since July 1, 2023. If gross income from unrelated trade, business or other activity exceeds 50% of total gross income from all sources, the regular corporate rate applies to the entire taxable income.\n\nThe constitutional exemption for revenues actually, directly and exclusively used for educational purposes belongs to non-stock, non-profit educational institutions, not to proprietary schools. A flat 20% has no basis.",
+    "difficulty": "medium",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
+    "reference": "NIRC Sec. 27(B) as amended by RA 11534 (CREATE)"
+  },
+  {
+    "id": "tax-375",
+    "category": "problem",
+    "question": "In 2026, the Philippine branch of a foreign corporation (a resident foreign corporation not registered with PEZA) had net profit after income tax of P6,000,000, all of which was earmarked for remittance to its head office abroad. How much branch profit remittance tax is due?",
+    "options": [
+      "P1,500,000",
+      "P900,000",
+      "P600,000",
+      "P0"
+    ],
+    "answer": 1,
+    "explanation": "NIRC Sec. 28(A)(5) imposes a 15% tax on the total profits applied or earmarked for remittance without any deduction for the tax component, except for activities registered with PEZA. The branch profit remittance tax is separate from the 25% income tax paid on the branch's Philippine income.\n\nBPRT = P6,000,000 x 15% = P900,000.\n\nDistractors: P1,500,000 applies the 25% corporate rate; P600,000 applies a 10% rate; P0 assumes the branch is exempt, but only PEZA-registered activities are excepted.",
+    "difficulty": "medium",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
+    "reference": "NIRC Sec. 28(A)(5)"
+  },
+  {
+    "id": "tax-376",
+    "category": "problem",
+    "question": "For 2026, the estate of the late Mr. Villanueva, under judicial settlement, had gross income of P1,200,000 and allowable deductions of P200,000. The executor is required to distribute P400,000 of the income currently to the heirs. How much income tax must the estate pay?",
+    "options": [
+      "P102,500",
+      "P152,500",
+      "P202,500",
+      "P62,500"
+    ],
+    "answer": 3,
+    "explanation": "An estate is taxed on its taxable income at the graduated rates for individuals. Income distributable currently to the heirs is deducted by the estate and is taxed to the heirs.\n\nStep 1 - Taxable income = P1,200,000 - P200,000 (deductions) - P400,000 (distributable income) = P600,000.\nStep 2 - Tax on P600,000 under the 2023 and onward table (over P400,000 to P800,000: P22,500 + 20% of the excess over P400,000) = P22,500 + 20% x P200,000 = P62,500.\n\nDistractors: P102,500 does not deduct the P200,000 of expenses (taxable income P800,000); P152,500 does not deduct the distributed income (P1,000,000); P202,500 deducts neither (P1,200,000).",
+    "difficulty": "hard",
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Secs. 24(A) and 60 to 66"
+  },
+  {
+    "id": "tax-377",
+    "category": "theory",
+    "question": "Atty. Gomez is a partner in a general professional partnership of lawyers. For 2026 his distributive share in the partnership's net income was P900,000, but he actually withdrew only P300,000 during the year. How much must he report in his gross income for 2026?",
+    "options": [
+      "P300,000",
+      "P600,000",
+      "P0 until the partnership is dissolved",
+      "P900,000"
+    ],
+    "answer": 3,
+    "explanation": "A general professional partnership is not subject to income tax. Under NIRC Sec. 26, each partner is liable for income tax in his separate and individual capacity on his distributive share in the net income of the partnership, WHETHER OR NOT the share is actually distributed.\n\nAtty. Gomez reports his full P900,000 share. The P300,000 actually withdrawn and the P600,000 left in the partnership are irrelevant to the tax base, and the tax is not deferred until dissolution.",
+    "difficulty": "easy",
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Sec. 26"
+  },
+  {
+    "id": "tax-378",
+    "category": "problem",
+    "question": "In 2026, Mr. Tanaka, a nonresident alien not engaged in trade or business in the Philippines, received from Philippine sources royalties of P400,000 from a Philippine licensee, cash dividends of P200,000 from a domestic corporation, and interest of P100,000 on a peso bank deposit. How much final withholding tax applies?",
+    "options": [
+      "P120,000",
+      "P105,000",
+      "P70,000",
+      "P175,000"
+    ],
+    "answer": 3,
+    "explanation": "A nonresident alien not engaged in trade or business is taxed at a final rate of 25% on the gross income received from all sources within the Philippines, other than capital gains (NIRC Sec. 25(B)). No deductions are allowed.\n\nGross income = P400,000 + P200,000 + P100,000 = P700,000.\nTax = P700,000 x 25% = P175,000.\n\nDistractors: P120,000 applies the resident-citizen rates (20% on royalties, 10% on dividends, 20% on interest); P105,000 applies 15%; P70,000 applies 10%.",
+    "difficulty": "medium",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "NIRC Sec. 25(B)"
+  },
+  {
+    "id": "tax-379",
+    "category": "theory",
+    "question": "Under the withholding tax rules, by when must an employer furnish each employee the BIR Form 2316 for the preceding calendar year?",
+    "options": [
+      "On or before March 1 of the following year",
+      "On or before April 15 of the following year",
+      "Within 30 days after the employee files his own income tax return",
+      "On or before January 31 of the following year"
+    ],
+    "answer": 3,
+    "explanation": "Form 2316 is the Certificate of Compensation Payment/Tax Withheld. The employer must furnish it to each employee on or before January 31 of the year following the year the compensation was paid. For example, the Form 2316 for 2025 compensation is due to employees on or before January 31, 2026. The certificate is also needed for the employee's substituted filing.\n\nMarch 1 is the deadline for the employer's annual information return for expanded and final withholding taxes. April 15 is the usual due date of individual annual income tax returns. The employer cannot wait for the employee's own return.",
+    "difficulty": "easy",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "NIRC Sec. 58; RR 11-2018"
+  },
+  {
+    "id": "tax-380",
+    "category": "problem",
+    "question": "In the second quarter of 2026, a VAT-registered manufacturer had export sales of P6,000,000 (zero-rated) and domestic vatable sales of P4,000,000, both exclusive of VAT. Its input VAT was P400,000 directly attributable to the export sales, P240,000 directly attributable to the domestic sales, and P500,000 on common expenses that cannot be directly attributed. How much VAT is payable for the quarter, and how much input VAT is attributable to the zero-rated sales?",
+    "options": [
+      "VAT payable P40,000; input VAT attributable to zero-rated sales P700,000",
+      "VAT payable P240,000; input VAT attributable to zero-rated sales P900,000",
+      "VAT payable P0; excess input VAT P660,000, with nothing allocated to the zero-rated sales",
+      "VAT payable P480,000; input VAT attributable to zero-rated sales P1,140,000"
+    ],
+    "answer": 0,
+    "explanation": "Common input VAT is allocated by the ratio of each type of sale to total sales.\n\nStep 1 - Output VAT = P4,000,000 x 12% = P480,000. Export sales have zero output VAT.\nStep 2 - Allocation: zero-rated 60% (P6,000,000 / P10,000,000), vatable 40%.\nStep 3 - Common input allocated to zero-rated sales = P500,000 x 60% = P300,000; to domestic sales = P500,000 x 40% = P200,000.\nStep 4 - Input VAT attributable to domestic sales = P240,000 + P200,000 = P440,000.\nStep 5 - VAT payable = P480,000 - P440,000 = P40,000.\nStep 6 - Input VAT attributable to zero-rated sales = P400,000 + P300,000 = P700,000. This portion may be claimed as a refund or tax credit within two years after the close of the quarter.\n\nDistractors: the P240,000 / P900,000 answer allocates all of the common input VAT to the zero-rated sales; the P0 / P660,000 answer offsets all P1,140,000 of input VAT against the domestic output VAT; the P480,000 / P1,140,000 answer ignores the input VAT on the domestic sales.",
+    "difficulty": "hard",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
+    "reference": "NIRC Secs. 110(A)(4), 110(B) and 112(A)"
+  },
+  {
+    "id": "tax-381",
+    "category": "theory",
+    "question": "A VAT-registered exporter has unutilized input VAT attributable to zero-rated sales made in the first quarter of 2026 (ending March 31, 2026). Within what period must it file its administrative claim for refund or tax credit?",
+    "options": [
+      "Within two years after the filing of the quarterly VAT return for that quarter",
+      "Within two years after the close of the taxable quarter when the zero-rated sales were made",
+      "Within two years after the payment of the output VAT for that quarter",
+      "Within three years after the close of the taxable year"
+    ],
+    "answer": 1,
+    "explanation": "NIRC Sec. 112(A) requires a VAT-registered person whose sales are zero-rated or effectively zero-rated to apply for the issuance of a tax credit certificate or refund of creditable input tax within two years after the close of the taxable quarter when the sales were made. For sales in the first quarter of 2026, the two years run from March 31, 2026.\n\nThe period does not run from the filing of the VAT return or from payment, and it is two years, not three. The two years are also counted from the close of the quarter, not the end of the taxable year.",
+    "difficulty": "medium",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
+    "reference": "NIRC Sec. 112(A)"
+  },
+  {
+    "id": "tax-382",
+    "category": "problem",
+    "question": "For a quarter in 2026, a domestic commercial bank had the following gross receipts from Philippine sources: interest on loans with a remaining maturity of 4 years, P10,000,000; interest on loans with a remaining maturity of 7 years, P5,000,000; rentals of bank premises and profit on foreign exchange, P3,000,000; and cash dividends from a domestic corporation, P1,000,000. How much percentage tax is due under NIRC Sec. 121?",
+    "options": [
+      "P760,000",
+      "P710,000",
+      "P830,000",
+      "P960,000"
+    ],
+    "answer": 0,
+    "explanation": "Banks and non-bank financial intermediaries performing quasi-banking functions pay a percentage tax on gross receipts: on interest, commissions and discounts from lending activities and income from financial leasing - 5% if the remaining maturity is five years or less, and 1% if more than five years; on dividends and equity share in net income of subsidiaries - 0%; and 7% on royalties, rentals of property, profits from exchange and all other items treated as gross income.\n\nLoans of 4 years: P10,000,000 x 5% = P500,000\nLoans of 7 years: P5,000,000 x 1% = P50,000\nRentals and exchange profit: P3,000,000 x 7% = P210,000\nDividends: P1,000,000 x 0% = P0\nTotal = P760,000.\n\nDistractors: P710,000 omits the 1% tax on the long-term loans; P830,000 wrongly taxes the dividends at 7% (P70,000); P960,000 taxes all P15,000,000 of lending interest at 5%.",
+    "difficulty": "medium",
+    "topic": "Percentage Taxes",
+    "reference": "NIRC Sec. 121 as amended by RA 9337"
+  },
+  {
+    "id": "tax-383",
+    "category": "theory",
+    "question": "Rina, a non-VAT-registered freelance graphic designer with gross receipts of P2,200,000 in 2026, validly elected the 8% income tax option in her first quarter return. What is the effect of the election on the 3% percentage tax?",
+    "options": [
+      "The 8% option is in lieu of both the graduated income tax and the 3% percentage tax, so she pays no percentage tax",
+      "She still pays the 3% percentage tax in addition to the 8% income tax",
+      "She pays the 3% percentage tax only on gross receipts above P250,000",
+      "She pays 1% percentage tax, because the 8% option halves the rate"
+    ],
+    "answer": 0,
+    "explanation": "The 8% income tax option under NIRC Sec. 24(A)(2)(b) is available to self-employed individuals and professionals whose gross sales and receipts do not exceed P3,000,000 and who are not VAT-registered. The 8% tax on gross receipts in excess of P250,000 is in lieu of the graduated income tax rates AND the percentage tax under Sec. 116.\n\nThe percentage tax is not paid in addition, is not charged on a partial base, and is not reduced by the election; it simply does not apply.",
+    "difficulty": "easy",
+    "topic": "Percentage Taxes",
+    "reference": "NIRC Secs. 24(A)(2)(b) and 116 as amended by RA 10963"
+  },
+  {
+    "id": "tax-384",
+    "category": "theory",
+    "question": "Under the 1987 Constitution, what vote is required in Congress to pass a law granting a tax exemption?",
+    "options": [
+      "The concurrence of two-thirds of all the Members of Congress",
+      "A majority of the Members present, constituting a quorum",
+      "The concurrence of a majority of all the Members of Congress",
+      "The concurrence of the President and a majority of the Senate"
+    ],
+    "answer": 2,
+    "explanation": "Article VI, Section 28(4) of the Constitution states that no law granting any tax exemption shall be passed without the concurrence of a majority of all the Members of Congress. This is a stricter requirement than the ordinary majority of those present, because exemptions reduce public revenue.\n\nTwo-thirds is required for other acts, such as overriding a veto, not for granting an exemption. The Constitution does not make presidential concurrence beyond the usual signing or veto process a requirement.",
+    "difficulty": "medium",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "1987 Constitution, Art. VI, Sec. 28(4)"
+  },
+  {
+    "id": "tax-385",
+    "category": "problem",
+    "question": "The BIR issued a final assessment of P3,000,000 basic tax against Aling Nena Trading. The taxpayer offers a compromise because the validity of the assessment is doubtful, and not because of financial incapacity. What is the minimum compromise amount acceptable to the BIR under the regulations?",
+    "options": [
+      "P300,000",
+      "P1,500,000",
+      "P750,000",
+      "P1,200,000"
+    ],
+    "answer": 3,
+    "explanation": "Under NIRC Sec. 204(A) and RR 7-2012, the minimum compromise rate is 40% of the basic assessed tax for compromises based on the doubtful validity of the assessment, and 10% of the basic assessed tax for compromises based on financial incapacity.\n\nMinimum compromise = P3,000,000 x 40% = P1,200,000.\n\nDistractors: P300,000 applies the 10% rate for financial incapacity; P1,500,000 applies 50%; P750,000 applies 25%, which is not a prescribed rate.",
+    "difficulty": "medium",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Sec. 204(A) as amended by RA 10963; RR 30-2002 as amended"
+  },
+  {
+    "id": "tax-386",
+    "category": "problem",
+    "question": "In 2026, Liza, a non-VAT-registered resident citizen, earned P1,800,000 from her purely self-employed business (no compensation income) and had no itemized deductions. How much LOWER is her total tax if she elects the 8% income tax option than if she uses graduated rates with the 40% optional standard deduction (OSD) and pays the 3% percentage tax?",
+    "options": [
+      "P102,500",
+      "P48,500",
+      "P82,500",
+      "P226,500"
+    ],
+    "answer": 0,
+    "explanation": "Option 1 - 8% income tax: (P1,800,000 - P250,000) x 8% = P1,550,000 x 8% = P124,000. No percentage tax applies.\n\nOption 2 - Graduated rates with OSD: taxable income = P1,800,000 x 60% = P1,080,000. Tax = P102,500 + 25% x (P1,080,000 - P800,000) = P102,500 + P70,000 = P172,500. Add the 3% percentage tax = P1,800,000 x 3% = P54,000. Total = P226,500.\n\nSavings = P226,500 - P124,000 = P102,500.\n\nDistractors: P48,500 ignores the percentage tax; P82,500 forgets to deduct the P250,000 from the 8% base (tax of P144,000); P226,500 is the total tax under graduated rates, not the savings.",
+    "difficulty": "hard",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
+    "reference": "NIRC Secs. 24(A), 34(L) and 116 as amended by RA 10963"
+  },
+  {
+    "id": "tax-387",
+    "category": "problem",
+    "question": "Mr. Alonzo, a Filipino citizen, died in 2026. His gross estate was P25,000,000, which includes the family home (his exclusive property) with a fair market value of P9,000,000. He also left actual funeral expenses of P350,000, judicial expenses of P150,000, claims against the estate of P400,000, and medical expenses of P600,000 incurred within one year before death. The family home qualifies for the deduction. How much is the estate tax due?",
+    "options": [
+      "P585,000",
+      "P636,000",
+      "P660,000",
+      "P1,176,000"
+    ],
+    "answer": 1,
+    "explanation": "Estate tax is 6% of the net estate. Since TRAIN (RA 10963), funeral expenses, judicial expenses and medical expenses are NO LONGER deductible.\n\nAllowable deductions:\nClaims against the estate = P400,000\nStandard deduction = P5,000,000\nFamily home: the lower of FMV (P9,000,000) or the P10,000,000 ceiling = P9,000,000\nTotal deductions = P14,400,000.\n\nNet estate = P25,000,000 - P14,400,000 = P10,600,000. Estate tax = P10,600,000 x 6% = P636,000.\n\nDistractors: P585,000 also deducts funeral (P200,000), judicial (P150,000) and medical (P500,000) expenses under the pre-TRAIN rules; P660,000 forgets the claims against the estate; P1,176,000 leaves out the family home deduction.",
+    "difficulty": "hard",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Secs. 84 and 86 as amended by RA 10963 (TRAIN)"
+  },
+  {
+    "id": "tax-388",
+    "category": "problem",
+    "question": "A senior citizen bought a restaurant meal for his exclusive use with a VAT-inclusive price of P1,120. How much must he pay after the senior citizen benefits under RA 9994?",
+    "options": [
+      "P800",
+      "P896",
+      "P1,000",
+      "P1,120"
+    ],
+    "answer": 0,
+    "explanation": "A senior citizen is entitled to a 20% discount on meals in restaurants and is exempt from VAT on the purchase. The discount is computed on the price net of VAT, because the senior citizen is not liable for the VAT.\n\nStep 1 - Remove VAT: P1,120 / 1.12 = P1,000.\nStep 2 - Discount = P1,000 x 20% = P200.\nStep 3 - Amount payable = P1,000 - P200 = P800.\n\nDistractors: P896 applies the 20% discount to the VAT-inclusive price (P1,120 x 80%) and ignores the VAT exemption; P1,000 gives only the VAT exemption without the 20% discount; P1,120 gives no benefit.",
+    "difficulty": "medium",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)",
+    "reference": "RA 9994 Sec. 4; RR 7-2010"
+  },
+  {
+    "id": "tax-389",
+    "category": "theory",
+    "question": "When and to whom must the excise tax on imported excisable articles be paid under NIRC Sec. 131?",
+    "options": [
+      "Within 15 days after release from customs, by the importer to the BIR Revenue District Office",
+      "Together with the importer's quarterly VAT return, to an authorized agent bank",
+      "Upon the first domestic sale of the articles, by the buyer to the BIR",
+      "Before the articles are released from customs custody, by the owner or importer to the customs officers"
+    ],
+    "answer": 3,
+    "explanation": "Sec. 131(A) makes the owner or importer liable for the excise tax on imported articles. It is paid to the customs officers, under the regulations of the Department of Finance, BEFORE the articles are released from the customs house. The VAT on importation is likewise collected before release.\n\nThe contrasting rule applies to domestic products: the manufacturer or producer files the excise tax return and pays the tax to the BIR before removal from the place of production. Payment after release, with a periodic return, or by a later buyer is not allowed for imported goods.",
+    "difficulty": "medium",
+    "topic": "Excise Taxes",
+    "reference": "NIRC Sec. 131(A)"
+  },
+  {
+    "id": "tax-390",
+    "category": "problem",
+    "question": "In 2026, a refinery removed 100,000 liters of diesel fuel oil and 20,000 liters of unleaded premium gasoline from its premises. Of the diesel, 40,000 liters were sold to an international shipping line for use outside the Philippines, and the rest was sold domestically. All the gasoline was sold domestically. How much excise tax is due?",
+    "options": [
+      "P800,000",
+      "P560,000",
+      "P360,000",
+      "P200,000"
+    ],
+    "answer": 1,
+    "explanation": "Petroleum products sold to international carriers for use or consumption outside the Philippines are exempt from excise tax under Sec. 135(a). The other removals are taxed at the TRAIN specific rates of P6.00 per liter for diesel and P10.00 per liter for unleaded premium gasoline.\n\nDiesel (taxable) = (100,000 - 40,000) x P6.00 = 60,000 x P6.00 = P360,000\nGasoline = 20,000 x P10.00 = P200,000\nTotal = P560,000.\n\nDistractors: P800,000 taxes all 100,000 liters of diesel; P360,000 omits the gasoline; P200,000 omits the diesel.",
+    "difficulty": "medium",
+    "topic": "Excise Taxes",
+    "reference": "NIRC Secs. 135(a) and 148 as amended by RA 10963"
+  },
+  {
+    "id": "tax-391",
+    "category": "theory",
+    "question": "How is the excise tax on cigarettes packed by machine structured under the Tobacco Tax Act (RA 11346) from 2020 onward?",
+    "options": [
+      "A four-tier specific tax depending on the net retail price per pack",
+      "A single (unitary) specific tax per pack of 20, regardless of the net retail price, with scheduled yearly increases",
+      "An ad valorem tax of 22% of the net retail price per pack",
+      "A specific tax per kilogram of tobacco leaf used in manufacturing"
+    ],
+    "answer": 1,
+    "explanation": "RA 11346 replaced the four-tier price classification system with a single, unified specific tax per pack of 20 cigarettes packed by machine, regardless of the net retail price. The rate increases on a fixed schedule, and from 2024 it rises by 5% every year (P60.00 in 2023).\n\nThe four-tier system based on net retail price is the pre-reform structure. A 22% ad valorem tax is a rate that applies to distilled spirits, together with a specific tax. Cigarette tax is based on packs, not on the weight of tobacco leaf.",
+    "difficulty": "easy",
+    "topic": "Excise Taxes",
+    "reference": "NIRC Sec. 145 as amended by RA 11346"
+  },
+  {
+    "id": "tax-392",
+    "category": "problem",
+    "question": "In 2026, Marites sold 30,000 unlisted common shares of Alpha Corp., with a par value of P100 per share, to a buyer for P4,500,000. How much documentary stamp tax is due on the sale?",
+    "options": [
+      "P22,500",
+      "P33,750",
+      "P30,000",
+      "P45,000"
+    ],
+    "answer": 0,
+    "explanation": "Under NIRC Sec. 175, the sale or transfer of unlisted shares of stock is subject to DST of P1.50 on each P200 (0.75%) of the PAR value. The selling price is not the base.\n\nStep 1 - Total par value = 30,000 x P100 = P3,000,000.\nStep 2 - Units of P200 = P3,000,000 / P200 = 15,000.\nStep 3 - DST = 15,000 x P1.50 = P22,500.\n\nDistractors: P33,750 uses the P4,500,000 selling price as the base; P30,000 applies a 1% rate to par value; P45,000 applies P15 per P1,000 of par value, which is the rate for deeds of sale of real property.",
+    "difficulty": "medium",
+    "topic": "Documentary Stamp Tax (DST)",
+    "reference": "NIRC Sec. 175"
+  },
+  {
+    "id": "tax-393",
+    "category": "problem",
+    "question": "On September 1, 2025, Union Co. signed a P4,000,000 promissory note with a term of one year and paid the DST due. On September 1, 2026, the lender and Union Co. renewed the note for another full year without changing the amount. How much additional DST is due on the renewal?",
+    "options": [
+      "P30,000",
+      "P0",
+      "P60,000",
+      "P15,000"
+    ],
+    "answer": 0,
+    "explanation": "Under NIRC Sec. 198, the renewal or continuance of an agreement, contract or evidence of indebtedness, whether by altering it or otherwise, is taxed at the same rate as the original instrument. The DST paid on the original note does not cover the renewal.\n\nDST on the renewal = P4,000,000 x 0.75% (P1.50 per P200) = P30,000. The renewal term is a full year, so no proration applies.\n\nDistractors: P0 assumes the first payment covers the renewal; P60,000 doubles the tax for a second year of coverage; P15,000 prorates the tax as if only half a year were renewed.",
+    "difficulty": "easy",
+    "topic": "Documentary Stamp Tax (DST)",
+    "reference": "NIRC Secs. 179 and 198 as amended by RA 12214"
+  },
+  {
+    "id": "tax-394",
+    "category": "theory",
+    "question": "A deed of sale of unlisted shares was signed on October 9, 2026. By when must the documentary stamp tax be paid and the DST return filed, assuming no extension?",
+    "options": [
+      "On or before October 14, 2026, which is within five days after the document was signed",
+      "On or before November 15, 2026, which is the 15th day of the following month",
+      "On or before November 5, 2026, which is within five days after the close of the month the document was signed",
+      "On or before January 15, 2027, which is the 15th day after the close of the taxable year"
+    ],
+    "answer": 2,
+    "explanation": "Under NIRC Sec. 200(B), the DST return is filed and the tax is paid within five days after the close of the month when the taxable document was made, signed, issued, accepted or transferred. For a one-time transaction the return is BIR Form 2000-OT.\n\nThe document was signed in October, so the month closes on October 31 and the deadline is November 5, 2026. Counting five days from the date of signing is wrong, and DST is not paid on the 15th of the following month or at year-end. Under Sec. 201, an unpaid document may not be recorded or admitted as evidence.",
+    "difficulty": "medium",
+    "topic": "Documentary Stamp Tax (DST)",
+    "reference": "NIRC Sec. 200(B) and Sec. 201; RR 6-2001"
+  },
+  {
+    "id": "tax-395",
+    "category": "problem",
+    "question": "Atty. Dizon, a resident of Quezon City, had business income of P5,000,000 and rental income of P2,200,000 in 2025. How much community tax must he pay for 2026 under Sec. 157 of the Local Government Code?",
+    "options": [
+      "P5,005",
+      "P7,205",
+      "P5,000",
+      "P2,205"
+    ],
+    "answer": 0,
+    "explanation": "An individual liable for the community tax pays a basic tax of P5 plus an additional tax of P1 for every P1,000 of income, regardless of whether it comes from business, the exercise of a profession or property. The additional tax may not exceed P5,000.\n\nStep 1 - Income for the preceding year = P5,000,000 + P2,200,000 = P7,200,000.\nStep 2 - Additional tax = P7,200,000 / P1,000 x P1 = P7,200, which is capped at P5,000.\nStep 3 - Community tax = P5 + P5,000 = P5,005.\n\nDistractors: P7,205 ignores the cap; P5,000 forgets the basic tax of P5; P2,205 counts only the rental income of P2,200,000.",
+    "difficulty": "medium",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)",
+    "reference": "RA 7160 (Local Government Code) Sec. 157"
+  },
+  {
+    "id": "tax-396",
+    "category": "problem",
+    "question": "In 2026, a city outside Metro Manila sold a lot of its resident for P8,000,000. The fair market value of the lot in the schedule of market values is P9,000,000. The city imposes its transfer tax at the maximum rate that a city may charge. How much transfer tax may the city collect?",
+    "options": [
+      "P45,000",
+      "P67,500",
+      "P60,000",
+      "P90,000"
+    ],
+    "answer": 1,
+    "explanation": "A province may impose a transfer tax of not more than 50% of 1% of the total consideration or the fair market value, whichever is HIGHER (Sec. 135). A city may levy the taxes a province may impose at rates up to 50% higher than the provincial maximum (Sec. 151), so the city maximum is 75% of 1%, or 0.75%.\n\nStep 1 - Base = the higher of P8,000,000 and P9,000,000 = P9,000,000.\nStep 2 - Transfer tax = P9,000,000 x 0.75% = P67,500.\n\nDistractors: P45,000 uses the provincial rate of 0.5% on P9,000,000; P60,000 applies 0.75% to the P8,000,000 consideration; P90,000 applies 1% to P9,000,000.",
+    "difficulty": "medium",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)",
+    "reference": "RA 7160 (Local Government Code) Secs. 135 and 151"
+  },
+  {
+    "id": "tax-397",
+    "category": "theory",
+    "question": "Which of the following real properties is EXEMPT from real property tax under Sec. 234 of the Local Government Code?",
+    "options": [
+      "A lot owned by the national government but leased to a private corporation for a restaurant",
+      "A lot owned by a church but leased to a commercial establishment",
+      "Real property owned by a cooperative duly registered under the Cooperative Code",
+      "A building of a stock hospital that charges its patients regular rates"
+    ],
+    "answer": 2,
+    "explanation": "Sec. 234 exempts, among others, real property owned by duly registered cooperatives, and real property owned by the Republic or its political subdivisions. The exemption for government property is lost when the beneficial use is granted, for consideration or otherwise, to a taxable person.\n\nChurch property is exempt only to the extent that it is actually, directly and exclusively used for religious, charitable or educational purposes, so leasing it to a commercial establishment makes it taxable. A stock hospital is neither charitable nor non-profit, so its building is taxable.",
+    "difficulty": "easy",
+    "topic": "Local Government Taxation (Local Business Tax & Real Property Tax)",
+    "reference": "RA 7160 (Local Government Code) Sec. 234"
+  },
+  {
+    "id": "tax-398",
+    "category": "problem",
+    "question": "In 2026, Rural Foods Corp., a domestic corporation in its sixth year of operations with total assets (excluding land) of P60,000,000, had gross sales of P20,000,000 and cost of sales of P12,000,000. It did not itemize its deductions and elected the 40% optional standard deduction (OSD). How much income tax must it pay for 2026?",
+    "options": [
+      "P960,000",
+      "P1,200,000",
+      "P1,600,000",
+      "P160,000"
+    ],
+    "answer": 0,
+    "explanation": "For a corporation, the OSD is 40% of gross income, where gross income is gross sales less cost of sales (not 40% of gross sales).\n\nStep 1 - Gross income = P20,000,000 - P12,000,000 = P8,000,000.\nStep 2 - OSD = P8,000,000 x 40% = P3,200,000.\nStep 3 - Taxable income = P8,000,000 - P3,200,000 = P4,800,000.\nStep 4 - Because taxable income does not exceed P5,000,000 and total assets (excluding land) do not exceed P100,000,000, the 20% RCIT applies: P4,800,000 x 20% = P960,000.\nStep 5 - MCIT = P8,000,000 x 2% = P160,000, which is lower than the RCIT, so the tax due is P960,000.\n\nDistractors: P1,200,000 applies 25% instead of 20%; P1,600,000 applies 20% to gross income without the OSD; P160,000 is the MCIT, which is lower.",
+    "difficulty": "hard",
+    "topic": "Corporate Income Taxation (RCIT, MCIT & Special Corporations)",
+    "reference": "NIRC Secs. 27(A), 27(E) and 34(L) as amended by RA 11534"
+  },
+  {
+    "id": "tax-399",
+    "category": "problem",
+    "question": "In 2026, a general professional partnership of architects had gross professional fees of P7,000,000 (exclusive of VAT) and itemized deductions of P2,200,000. Profits are shared 60% to Arch. Aquino and 40% to Arch. Bautista. Arch. Aquino has no other income and uses the graduated rates. How much income tax must he pay on his share?",
+    "options": [
+      "P622,500",
+      "P1,062,500",
+      "P666,500",
+      "P1,242,500"
+    ],
+    "answer": 2,
+    "explanation": "A general professional partnership pays no income tax. Each partner reports his distributive share of the net income.\n\nStep 1 - Net income = P7,000,000 - P2,200,000 = P4,800,000.\nStep 2 - Aquino's share = P4,800,000 x 60% = P2,880,000.\nStep 3 - Tax under the 2023 and onward table (over P2,000,000 to P8,000,000: P402,500 + 30% of the excess over P2,000,000) = P402,500 + 30% x P880,000 = P402,500 + P264,000 = P666,500.\n\nDistractors: P622,500 uses the 25% bracket (P102,500 + 25% of the excess over P800,000); P1,062,500 taxes 60% of the GROSS fees (P4,200,000); P1,242,500 taxes the entire P4,800,000 net income on Aquino.",
+    "difficulty": "hard",
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Secs. 24(A) and 26"
+  },
+  {
+    "id": "tax-400",
+    "category": "theory",
+    "question": "Mr. Chua transferred shares of stock to a trust for the benefit of his children, but he kept the power to revoke the trust and take back the shares. The trust earned dividends and interest during the year. Who is taxed on the income of the trust?",
+    "options": [
+      "The trust itself, at the graduated rates for individuals",
+      "The children, in proportion to their shares, whether or not the income is distributed",
+      "No one, because the income is exempt until the trust is revoked",
+      "Mr. Chua, the grantor, because he retained the power to revoke the trust"
+    ],
+    "answer": 3,
+    "explanation": "The income of a trust is taxed to the GRANTOR when the grantor keeps the power to revoke the trust or to revest in himself the title to the property, because he in effect still controls the income and the property. The trust is not treated as a separate taxpayer for that income.\n\nTaxing the trust at graduated rates applies to irrevocable trusts, where the income is accumulated or held for unascertained or contingent beneficiaries. The children are taxed only on income actually distributed to them. There is no exemption for income of a revocable trust.",
+    "difficulty": "hard",
+    "topic": "Partnerships, Estates & Trusts Taxation",
+    "reference": "NIRC Secs. 60 to 66"
+  },
+  {
+    "id": "tax-401",
+    "category": "problem",
+    "question": "In 2026, Luzon Corp., a domestic corporation, paid cash dividends of P1,000,000 to each of: (1) a resident citizen; (2) a domestic corporation; and (3) a nonresident foreign corporation whose country of domicile allows a credit against its domestic tax for taxes deemed paid in the Philippines equivalent to at least 10 percentage points. How much total final withholding tax must Luzon Corp. withhold?",
+    "options": [
+      "P350,000",
+      "P450,000",
+      "P150,000",
+      "P250,000"
+    ],
+    "answer": 3,
+    "explanation": "(1) Cash dividends to a resident citizen: 10% final tax = P1,000,000 x 10% = P100,000.\n(2) Dividends received by a domestic corporation from another domestic corporation are exempt (inter-corporate dividends) = P0.\n(3) Dividends to a nonresident foreign corporation are taxed at 25%, reduced to 15% if the corporation's home country allows a tax credit for taxes deemed paid in the Philippines equivalent to at least 10 percentage points (tax sparing) = P1,000,000 x 15% = P150,000.\nTotal = P100,000 + P0 + P150,000 = P250,000.\n\nDistractors: P350,000 uses 25% for the foreign corporation; P450,000 also taxes the domestic corporation at 10% and uses 25% for the foreign one; P150,000 counts only the foreign corporation.",
+    "difficulty": "hard",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "NIRC Secs. 24(B)(2), 27(D)(4) and 28(B)(5)(b) as amended by RA 11534"
+  },
+  {
+    "id": "tax-402",
+    "category": "theory",
+    "question": "Which retirement benefit received in 2026 is EXCLUDED from gross income and is therefore not subject to withholding tax?",
+    "options": [
+      "Retirement pay of an employee aged 48 with 20 years of service under a BIR-approved plan",
+      "Retirement pay of an employee aged 55 with 8 years of service under a BIR-approved plan",
+      "Retirement pay under the same plan of an employee who already availed of the exemption from a previous employer",
+      "Retirement pay of an employee aged 52 with 12 years of service under a BIR-approved reasonable private benefit plan, availed of for the first time"
+    ],
+    "answer": 3,
+    "explanation": "Under NIRC Sec. 32(B)(6)(a), retirement benefits under a reasonable private benefit plan maintained by the employer and approved by the BIR are excluded from gross income if the retiree has served the same employer for at least 10 years, is at least 50 years old at retirement, and avails of the benefit only once. Retirement benefits under RA 7641 are also excluded.\n\nThe employee aged 48 fails the age test, the one with 8 years of service fails the service test, and the one who already used the exemption cannot avail of it again.",
+    "difficulty": "medium",
+    "topic": "Withholding Tax Systems (Final, Creditable & Compensation)",
+    "reference": "NIRC Sec. 32(B)(6)(a)"
+  },
+  {
+    "id": "tax-403",
+    "category": "problem",
+    "question": "Mabuhay Trading Inc. became liable to VAT in the first quarter of 2026 after its gross sales exceeded P3,000,000. Its beginning inventory of goods was valued at P1,500,000, of which goods costing P1,000,000 were bought from VAT-registered suppliers with VAT paid of P120,000, and the rest were bought from non-VAT suppliers. How much transitional input VAT may it claim?",
+    "options": [
+      "P30,000",
+      "P120,000",
+      "P180,000",
+      "P20,000"
+    ],
+    "answer": 1,
+    "explanation": "A person who becomes liable to VAT is allowed a transitional input tax credit on the beginning inventory of goods, materials and supplies, equal to 2% of the value of the inventory OR the actual VAT paid on those goods, whichever is HIGHER (NIRC Sec. 111(A)).\n\nStep 1 - 2% of the inventory value = P1,500,000 x 2% = P30,000.\nStep 2 - Actual VAT paid = P120,000.\nStep 3 - Transitional input tax = the higher amount = P120,000.\n\nDistractors: P30,000 applies only the 2% method; P180,000 applies 12% to the whole inventory, including goods bought from non-VAT suppliers on which no VAT was paid; P20,000 applies 2% to the P1,000,000 of VAT-supplier purchases only.",
+    "difficulty": "hard",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
+    "reference": "NIRC Sec. 111(A)"
+  },
+  {
+    "id": "tax-404",
+    "category": "problem",
+    "question": "In the third quarter of 2026, a VAT-registered retailer sold goods for P1,680,000 (VAT-inclusive) and bought merchandise from VAT-registered suppliers for P840,000 (VAT-inclusive). How much VAT is payable for the quarter?",
+    "options": [
+      "P100,800",
+      "P180,000",
+      "P79,200",
+      "P90,000"
+    ],
+    "answer": 3,
+    "explanation": "The VAT is included in the invoice amounts, so each amount is first divided by 1.12.\n\nStep 1 - Vatable sales = P1,680,000 / 1.12 = P1,500,000. Output VAT = P1,500,000 x 12% = P180,000.\nStep 2 - Vatable purchases = P840,000 / 1.12 = P750,000. Input VAT = P750,000 x 12% = P90,000.\nStep 3 - VAT payable = P180,000 - P90,000 = P90,000.\n\nDistractors: P100,800 applies 12% directly to the VAT-inclusive amounts for both sales and purchases (P201,600 - P100,800); P180,000 ignores the input VAT; P79,200 computes the output VAT correctly (P180,000) but applies 12% to the VAT-inclusive purchases (P100,800).",
+    "difficulty": "easy",
+    "topic": "Value-Added Tax (VAT), Digital Services & Exemptions",
+    "reference": "NIRC Secs. 106, 108 and 110"
+  },
+  {
+    "id": "tax-405",
+    "category": "problem",
+    "question": "For the third quarter of 2026, the operator of a night club in Makati had gross receipts of P2,000,000. How much amusement tax is due under NIRC Sec. 125?",
+    "options": [
+      "P300,000",
+      "P200,000",
+      "P360,000",
+      "P600,000"
+    ],
+    "answer": 2,
+    "explanation": "NIRC Sec. 125 imposes a national amusement tax on the gross receipts of operators of cockpits, cabarets, night or day clubs, boxing exhibitions, professional basketball games, Jai-Alai and racetracks. Cockpits, cabarets, and night or day clubs are taxed at 18% of gross receipts.\n\nTax = P2,000,000 x 18% = P360,000.\n\nDistractors: P300,000 applies the 15% rate for professional basketball games; P200,000 applies 10%; P600,000 applies 30%.",
+    "difficulty": "easy",
+    "topic": "Percentage Taxes",
+    "reference": "NIRC Sec. 125"
+  },
+  {
+    "id": "tax-406",
+    "category": "theory",
+    "question": "Which of the following operators pays amusement tax to the BIR under NIRC Sec. 125 rather than to a province under Sec. 140 of the Local Government Code?",
+    "options": [
+      "The operator of a cinema",
+      "The operator of a concert hall",
+      "The operator of a cabaret",
+      "The operator of a circus"
+    ],
+    "answer": 2,
+    "explanation": "Sec. 125 of the NIRC imposes a national amusement tax on the gross receipts of cockpits, cabarets, night or day clubs, boxing exhibitions, professional basketball games, Jai-Alai and racetracks. The tax is a percentage tax collected by the BIR.\n\nLGC Sec. 140 separately allows a province to tax admission fees to theaters, cinemas, concert halls, circuses and other places of amusement at up to 30% of gross receipts from admissions. That is a local tax collected by the provincial treasurer, so cinemas, concert halls and circuses do not pay the national amusement tax.",
+    "difficulty": "medium",
+    "topic": "Percentage Taxes",
+    "reference": "NIRC Sec. 125; RA 7160 (Local Government Code) Sec. 140"
+  },
+  {
+    "id": "tax-407",
+    "category": "theory",
+    "question": "Under NIRC Sec. 120, who bears the overseas communications tax and who collects it?",
+    "options": [
+      "The telecommunications company bears the tax and cannot pass it on to its customers",
+      "The recipient of the call bears the tax, and the Bureau of Customs collects it",
+      "The person originating the overseas call bears the tax, and the telecommunications company collects it and remits it to the BIR",
+      "The telecommunications company bears the tax, and the customer reports it in his income tax return"
+    ],
+    "answer": 2,
+    "explanation": "Sec. 120 imposes a 10% tax on the amount paid for overseas dispatch, message or conversation originating from the Philippines. It is an indirect tax: the person originating the call pays it as part of the bill, and the telecommunications company, as collecting agent, collects it from the customer and remits it to the BIR.\n\nThe tax is not imposed on the call recipient, and Customs has no role. The telecommunications company is only the collector, not the taxpayer who bears the tax.",
+    "difficulty": "easy",
+    "topic": "Percentage Taxes",
+    "reference": "NIRC Sec. 120"
+  },
+  {
+    "id": "tax-408",
+    "category": "theory",
+    "question": "Rodel owes the government P500,000 in income tax. He claims that the government owes him P600,000 under a contract with a government agency and asks that his tax liability be set off against that claim. Under prevailing doctrine, may the BIR grant the set-off?",
+    "options": [
+      "Yes, because legal compensation automatically extinguishes both obligations once they exist, without need of agreement",
+      "No, because taxes are not debts in the sense of the Civil Code, and the government and the taxpayer are not mutually creditors and debtors, so legal compensation does not apply",
+      "Yes, but only if the taxpayer's claim against the government is larger than the tax due",
+      "No, but only because the contract claim has not yet been approved by the Commission on Audit"
+    ],
+    "answer": 1,
+    "explanation": "In Philex Mining Corp. v. CIR (G.R. No. 125704, 1998), the Supreme Court held that taxes are not subject to set-off or legal compensation. A tax is not a debt arising from a contract; it is an obligation imposed by law to support the government, and the government and the taxpayer are not mutually creditor and debtor. Allowing compensation would also defeat the government's need for revenue.\n\nThe argument that legal compensation operates automatically therefore fails at the threshold. The size of the claim and COA approval are not the grounds for denial, as the doctrine denies set-off even for a larger claim.",
+    "difficulty": "hard",
+    "topic": "Principles of Taxation & Tax Administration",
+    "reference": "Philex Mining Corp. v. CIR, G.R. No. 125704 (1998)"
+  },
+  {
+    "id": "tax-409",
+    "category": "problem",
+    "question": "A large taxpayer filed its income tax return and paid its tax of P400,000 exactly 73 days after the due date. There was no fraud or willful neglect. Assuming 25% surcharge and 12% interest per annum for late filing and payment, how much must the taxpayer pay in total, excluding any compromise penalty?",
+    "options": [
+      "P500,000",
+      "P509,600",
+      "P609,600",
+      "P449,600"
+    ],
+    "answer": 1,
+    "explanation": "NIRC Sec. 248(A) imposes a 25% surcharge on the amount due for failure to file a return and pay the tax on time, and Sec. 249 imposes interest at 12% per annum on the unpaid amount from the due date until paid.\n\nStep 1 - Surcharge = P400,000 x 25% = P100,000.\nStep 2 - Interest = P400,000 x 12% x (73 / 365) = P400,000 x 12% x 0.20 = P9,600.\nStep 3 - Total payable = P400,000 + P100,000 + P9,600 = P509,600.\n\nDistractors: P500,000 omits the interest; P609,600 applies the 50% surcharge for fraud; P449,600 applies a 10% surcharge, which is the reduced rate for micro and small taxpayers and does not apply to a large taxpayer.",
+    "difficulty": "medium",
+    "topic": "Tax Remedies, Assessment & Judicial Appeals",
+    "reference": "NIRC Secs. 248(A) and 249 as amended by RA 10963 and RA 11976"
+  },
+  {
+    "id": "tax-410",
+    "category": "theory",
+    "question": "Which of the following receipts of a resident citizen is EXCLUDED from gross income?",
+    "options": [
+      "Interest on a promissory note issued to him by a debtor",
+      "A P30,000 cash prize won in a company raffle",
+      "Monthly rental income from a house he leases to a tenant",
+      "Proceeds of a life insurance policy paid to him as beneficiary upon the death of the insured"
+    ],
+    "answer": 3,
+    "explanation": "NIRC Sec. 32(B)(1) excludes from gross income the proceeds of life insurance policies paid to the heirs or beneficiaries upon the death of the insured, whether in a single sum or otherwise. If the insured himself receives the proceeds at maturity or on surrender, only the excess over the premiums paid is taxable.\n\nInterest on a note, rental income and prizes are items of gross income under Sec. 32(A). A prize above P10,000 is taxed at 20% final tax.",
+    "difficulty": "easy",
+    "topic": "Individual Income Taxation (Compensation, Business & Passive)",
+    "reference": "NIRC Sec. 32(B)(1)"
+  },
+  {
+    "id": "tax-411",
+    "category": "theory",
+    "question": "In which of the following cases are life insurance proceeds on the decedent's life included in the gross estate?",
+    "options": [
+      "The decedent designated his spouse as a revocable beneficiary and reserved the right to change the beneficiary",
+      "The decedent designated his spouse as an irrevocable beneficiary",
+      "The decedent designated his child as an irrevocable beneficiary",
+      "The decedent designated his parents as irrevocable beneficiaries"
+    ],
+    "answer": 0,
+    "explanation": "Under NIRC Sec. 85(E), the proceeds of life insurance on the decedent's life are included in the gross estate to the extent of the amount receivable by the executor or administrator, or by any beneficiary designated in the policy as REVOCABLE. If the beneficiary is revocable, the decedent still controlled the policy at death.\n\nWhen the beneficiary is irrevocable, the decedent could not change the designation or take back the benefit, so the proceeds are not included in his gross estate, whether the beneficiary is the spouse, a child or a parent.",
+    "difficulty": "medium",
+    "topic": "Transfer Taxes (Estate Tax & Donor's Tax)",
+    "reference": "NIRC Sec. 85(E)"
+  },
+  {
+    "id": "tax-412",
+    "category": "theory",
+    "question": "Which statement correctly describes the incentives of a barangay micro business enterprise (BMBE) registered under RA 9178?",
+    "options": [
+      "It may have total assets of up to P10,000,000 excluding land, and its income is exempt from income tax",
+      "It must have total assets of not more than P3,000,000 excluding land, and it is exempt from VAT on all its sales",
+      "It must have total assets of not more than P3,000,000 excluding land, and its income from operations is exempt from income tax",
+      "Its income from operations is exempt from income tax only up to P250,000 a year"
+    ],
+    "answer": 2,
+    "explanation": "RA 9178 defines a BMBE as a business entity engaged in production, processing or manufacturing of products, trading and services, whose total assets, including those arising from loans but excluding the land on which the office, plant and equipment are situated, are not more than P3,000,000. A registered BMBE is exempt from income tax on income arising from its operations, and from coverage of the Minimum Wage Law, although its employees remain entitled to the same social security and health care benefits.\n\nThe P10,000,000 limit is wrong. The exemption does not extend to a general VAT exemption on all sales, and the income tax exemption is not capped at P250,000 a year.",
+    "difficulty": "medium",
+    "topic": "Preferential Taxation (CREATE MORE, PEZA/BOI, BMBE, Senior/PWD & Tax Treaties)",
+    "reference": "RA 9178 (Barangay Micro Business Enterprises Act of 2002)"
   }
 ]
