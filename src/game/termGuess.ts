@@ -153,8 +153,8 @@ export function applyGuess<T extends TermGuessEntry>(
 }
 
 /**
- * Reveals one unguessed letter of the term at the cost of one miss.
- * If spending the miss reaches MAX_MISSES, the term is lost.
+ * Reveals one unguessed letter of the term without costing a miss.
+ * If all unique letters are revealed, the term is won.
  */
 export function applyHint<T extends TermGuessEntry>(state: TermGuessState<T>): TermGuessState<T> {
   if (state.status !== 'playing') return state;
@@ -162,16 +162,13 @@ export function applyHint<T extends TermGuessEntry>(state: TermGuessState<T>): T
   if (!nextLetter) return state;
 
   const guessed = [...state.guessed, nextLetter];
-  const misses = state.misses + 1;
   const hintsUsed = state.hintsUsed + 1;
-  const lost = misses >= MAX_MISSES;
-  const won = !lost && state.uniqueLetters.every((ch) => guessed.includes(ch));
-  const status: TermStatus = lost ? 'lost' : won ? 'won' : 'playing';
+  const won = state.uniqueLetters.every((ch) => guessed.includes(ch));
+  const status: TermStatus = won ? 'won' : 'playing';
 
   return {
     ...state,
     guessed,
-    misses,
     hintsUsed,
     status,
   };

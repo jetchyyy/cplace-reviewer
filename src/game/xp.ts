@@ -20,7 +20,6 @@ export const RANKS: Rank[] = [
 export const XP_LIGHTNING_CORRECT = 5;
 export const XP_MATCH_COMPLETE = 30;
 export const XP_CROSSWORD_BASE = 60;
-export const XP_CROSSWORD_HINT_COST = 10;
 export const XP_SNL_WIN = 50;
 export const XP_BOSS_WIN = 80;
 export const XP_DAILY_COMPLETE = 30;
@@ -42,6 +41,6 @@ export function rankForXp(xp: number): { rank: Rank; next: Rank | null; progress
   return { rank, next, progress: Math.min(1, Math.max(0, progress)) };
 }
 
-export function crosswordReward(hints: number): number {
-  return Math.max(0, XP_CROSSWORD_BASE - XP_CROSSWORD_HINT_COST * hints);
+export function crosswordReward(_hints = 0): number {
+  return XP_CROSSWORD_BASE;
 }

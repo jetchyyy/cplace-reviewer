@@ -75,7 +75,7 @@ describe('applyEvent', () => {
   });
   it('awards lightning, crossword and snl XP', () => {
     expect(applyEvent({ ...today, missions: [] }, { type: 'lightning_complete', subject: 'ALL', score: 4 }, ctx).xpGained).toBe(20);
-    expect(applyEvent({ ...today, missions: [] }, { type: 'crossword_complete', subject: 'ALL', hints: 1 }, ctx).xpGained).toBe(50);
+    expect(applyEvent({ ...today, missions: [] }, { type: 'crossword_complete', subject: 'ALL', hints: 1 }, ctx).xpGained).toBe(60);
     expect(applyEvent({ ...today, missions: [] }, { type: 'snl_win' }, ctx).xpGained).toBe(50);
   });
   it('counts a Daily Challenge once per date', () => {

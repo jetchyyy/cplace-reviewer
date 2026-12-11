@@ -45,9 +45,9 @@ describe('rankForXp', () => {
 });
 
 describe('crosswordReward', () => {
-  it('is 60 with no hints and never below 0', () => {
+  it('awards full 60 XP regardless of hints used', () => {
     expect(crosswordReward(0)).toBe(60);
-    expect(crosswordReward(2)).toBe(40);
-    expect(crosswordReward(7)).toBe(0);
+    expect(crosswordReward(2)).toBe(60);
+    expect(crosswordReward(7)).toBe(60);
   });
 });

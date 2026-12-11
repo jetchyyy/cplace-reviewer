@@ -146,32 +146,33 @@ describe('termGuess gameplay state', () => {
     expect(remainingMisses(state)).toBe(0);
   });
 
-  it('hint reveals one unguessed letter and costs a miss', () => {
+  it('hint reveals one unguessed letter without costing a miss', () => {
     let state = createTermState(sampleEntries[0]); // ASSET -> unique A, S, E, T
     state = applyHint(state);
     expect(state.guessed).toEqual(['A']);
-    expect(state.misses).toBe(1);
+    expect(state.misses).toBe(0);
     expect(state.hintsUsed).toBe(1);
     expect(state.status).toBe('playing');
 
-    // Hinting remaining 3 letters wins (4 misses < 6)
+    // Hinting remaining 3 letters wins with 0 misses
     state = applyHint(state);
     state = applyHint(state);
     state = applyHint(state);
     expect(state.status).toBe('won');
-    expect(state.misses).toBe(4);
+    expect(state.misses).toBe(0);
     expect(state.hintsUsed).toBe(4);
   });
 
-  it('hint causes a loss if it uses the 6th miss', () => {
+  it('hint does not cause a loss when on the last try', () => {
     let state = createTermState(sampleEntries[0]); // ASSET
     for (const wrong of ['B', 'C', 'D', 'F', 'G']) {
       state = applyGuess(state, wrong);
     }
     expect(state.misses).toBe(5);
     state = applyHint(state);
-    expect(state.misses).toBe(6);
-    expect(state.status).toBe('lost');
+    expect(state.misses).toBe(5);
+    expect(state.hintsUsed).toBe(1);
+    expect(state.status).toBe('playing');
   });
 
   it('formats display words with hyphens revealed and letters conditionally shown', () => {

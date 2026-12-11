@@ -1,10 +1,11 @@
 import React, { useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { AlertTriangle, Award, CheckCircle2, Search, Sparkles, Target, Wrench, XCircle } from 'lucide-react';
+import { AlertTriangle, Award, CheckCircle2, Coins, Lightbulb, Search, Sparkles, Target, Wrench, XCircle } from 'lucide-react';
 import { PageWrapper } from '../../components/layout/PageWrapper';
 import { Button } from '../../components/common/Button';
 import { Card } from '../../components/common/Card';
 import { GameHeader } from '../../components/play/GameHeader';
+import { CoinBalance } from '../../components/play/HintBar';
 import { NotEnoughItems } from '../../components/play/NotEnoughItems';
 import { GameReview } from '../../components/play/GameReview';
 import { UpgradePrompt } from '../../components/plan/UpgradePrompt';
@@ -19,9 +20,11 @@ import {
   SPOT_ROUND_SIZE,
   type SpotScoreBreakdown,
 } from '../../game/spotError';
+import { HINTS } from '../../game/coins';
 import type { ReviewItem } from '../../game/review';
 import { BADGES } from '../../game/badges';
 import type { Mission } from '../../game/missions';
+import { useCoins } from '../../hooks/useCoins';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { recordStudyActivity } from '../../lib/activity';
@@ -47,6 +50,7 @@ export const SpotTheError: React.FC = () => {
   const navigate = useNavigate();
   const { subject, query } = usePlayFilters();
   const { record } = useGameProgress();
+  const { coins, spend } = useCoins();
   const { isPro, remainingQuestions, dailyLimit } = useFreeLimits();
 
   const pool = useMemo(() => filterPuzzlesBySubject(SPOT_THE_ERROR_PUZZLES, subject), [subject]);
@@ -57,6 +61,7 @@ export const SpotTheError: React.FC = () => {
   const [puzzles, setPuzzles] = useState<SpotErrorPuzzle[]>([]);
   const [idx, setIdx] = useState(0);
   const [wrongPicks, setWrongPicks] = useState<number[]>([]);
+  const [hintRange, setHintRange] = useState<[number, number] | null>(null);
   const [resolved, setResolved] = useState(false);
   const [foundOnTry, setFoundOnTry] = useState<number | null>(null);
   const [lastScore, setLastScore] = useState<SpotScoreBreakdown | null>(null);
@@ -109,6 +114,7 @@ export const SpotTheError: React.FC = () => {
     setPuzzles(round);
     setIdx(0);
     setWrongPicks([]);
+    setHintRange(null);
     setResolved(false);
     setFoundOnTry(null);
     setLastScore(null);
@@ -175,6 +181,19 @@ export const SpotTheError: React.FC = () => {
     }
   };
 
+  const hintPrice = HINTS.clue.price;
+  const canAffordHint = coins >= hintPrice;
+
+  const useSectionHint = () => {
+    const puzzle = puzzles[idx];
+    if (!puzzle || resolved || hintRange) return;
+    if (!spend(hintPrice)) return;
+    const mid = Math.ceil(puzzle.lines.length / 2);
+    const range: [number, number] =
+      puzzle.errorIndex < mid ? [0, mid - 1] : [mid, puzzle.lines.length - 1];
+    setHintRange(range);
+  };
+
   const next = () => {
     if (idx < puzzles.length - 1) {
       if (!isPro && idx + 1 >= initialRemainingRef.current) {
@@ -184,6 +203,7 @@ export const SpotTheError: React.FC = () => {
       }
       setIdx(idx + 1);
       setWrongPicks([]);
+      setHintRange(null);
       setResolved(false);
       setFoundOnTry(null);
       setLastScore(null);
@@ -221,7 +241,7 @@ export const SpotTheError: React.FC = () => {
     const roundLength = Math.min(SPOT_ROUND_SIZE, pool.length);
     return (
       <PageWrapper>
-        <GameHeader title="Spot the Error" onExit={exit} />
+        <GameHeader title="Spot the Error" onExit={exit} right={<CoinBalance coins={coins} />} />
         <Card className="p-6 max-w-md mx-auto text-center space-y-4">
           <div className="w-12 h-12 rounded-2xl bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center mx-auto">
             <Search className="w-6 h-6" aria-hidden />
@@ -254,7 +274,7 @@ export const SpotTheError: React.FC = () => {
     const badgeNames = badges.map((id) => BADGES.find((b) => b.id === id)?.name ?? id);
     return (
       <PageWrapper>
-        <GameHeader title="Round complete" onExit={exit} />
+        <GameHeader title="Round complete" onExit={exit} right={<CoinBalance coins={coins} />} />
         <Card className="p-6 max-w-lg mx-auto text-center space-y-4">
           <div>
             <p className="font-display font-bold text-4xl text-slate-900 dark:text-slate-50 tabular-nums">
@@ -309,11 +329,12 @@ export const SpotTheError: React.FC = () => {
           onExit={exit}
           right={
             <>
-              <span className="inline-flex items-center gap-1 text-sm font-semibold text-blue-600 dark:text-blue-400 tabular-nums">
-                <Sparkles className="w-4 h-4" aria-hidden />
-                {score.toLocaleString('en-PH')} pts
+              <CoinBalance coins={coins} />
+              <span className="inline-flex items-center gap-1 text-xs sm:text-sm font-semibold text-blue-600 dark:text-blue-400 tabular-nums">
+                <Sparkles className="w-3.5 h-3.5 sm:w-4 sm:h-4" aria-hidden />
+                {score.toLocaleString('en-PH')}<span className="hidden sm:inline"> pts</span>
               </span>
-              <span className="text-sm font-semibold text-slate-600 dark:text-slate-300 tabular-nums">
+              <span className="text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 tabular-nums">
                 {idx + 1}/{puzzles.length}
               </span>
             </>
@@ -333,15 +354,37 @@ export const SpotTheError: React.FC = () => {
                 </span>
               </div>
               {!resolved && (
-                <span
-                  className={`text-xs font-semibold px-2.5 py-0.5 rounded-full tabular-nums ${
-                    triesLeft === 1
-                      ? 'bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300'
-                      : 'bg-slate-200/80 text-slate-700 dark:bg-slate-800 dark:text-slate-300'
-                  }`}
-                >
-                  {triesLeft} {triesLeft === 1 ? 'try' : 'tries'} left
-                </span>
+                <div className="flex items-center gap-2">
+                  <Button
+                    size="sm"
+                    variant="secondary"
+                    onClick={useSectionHint}
+                    disabled={Boolean(hintRange) || !canAffordHint}
+                    title={
+                      !canAffordHint
+                        ? `Needs ${hintPrice} coins. Answer questions to earn more.`
+                        : hintRange
+                          ? 'Hint already used on this statement'
+                          : `Highlight which section has the error (${hintPrice} coins)`
+                    }
+                  >
+                    <Lightbulb className="w-3.5 h-3.5 mr-1" aria-hidden />
+                    Show section
+                    <span className="ml-1 inline-flex items-center gap-0.5 text-amber-700 dark:text-amber-400">
+                      <Coins className="w-3 h-3" aria-hidden />
+                      {hintPrice}
+                    </span>
+                  </Button>
+                  <span
+                    className={`text-xs font-semibold px-2.5 py-0.5 rounded-full tabular-nums ${
+                      triesLeft === 1
+                        ? 'bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300'
+                        : 'bg-slate-200/80 text-slate-700 dark:bg-slate-800 dark:text-slate-300'
+                    }`}
+                  >
+                    {triesLeft} {triesLeft === 1 ? 'try' : 'tries'} left
+                  </span>
+                </div>
               )}
             </div>
             <h2 className="font-display font-bold text-base sm:text-lg text-slate-900 dark:text-slate-50">
@@ -352,6 +395,12 @@ export const SpotTheError: React.FC = () => {
                 {wrongPicks.length === 0
                   ? 'Tap the single line that contains an error.'
                   : 'Not that line — look closely and try once more.'}
+              </p>
+            )}
+            {hintRange && !resolved && (
+              <p className="mt-2 rounded-lg bg-amber-50 px-3 py-1.5 text-xs font-medium text-amber-900 dark:bg-amber-950/40 dark:text-amber-200">
+                <Lightbulb className="inline w-3.5 h-3.5 mr-1 -mt-0.5" aria-hidden />
+                Hint: The error is in Lines {hintRange[0] + 1}–{hintRange[1] + 1}.
               </p>
             )}
           </div>
@@ -369,6 +418,8 @@ export const SpotTheError: React.FC = () => {
               const wasWrongPick = wrongPicks.includes(i);
               const isFoundLine = resolved && isError && foundOnTry !== null;
               const isMissedErrorLine = resolved && isError && foundOnTry === null;
+              const inHintRange = !resolved && hintRange !== null && i >= hintRange[0] && i <= hintRange[1];
+              const outsideHintRange = !resolved && hintRange !== null && !inHintRange;
 
               let rowClass =
                 'bg-white dark:bg-slate-900 hover:bg-blue-50/60 dark:hover:bg-blue-950/30 text-slate-800 dark:text-slate-100 cursor-pointer';
@@ -383,6 +434,12 @@ export const SpotTheError: React.FC = () => {
                   'bg-red-50/70 dark:bg-red-950/25 text-slate-500 dark:text-slate-400 line-through decoration-red-400/70 cursor-not-allowed';
               } else if (resolved) {
                 rowClass = 'bg-white dark:bg-slate-900 text-slate-500 dark:text-slate-400 cursor-default';
+              } else if (inHintRange) {
+                rowClass =
+                  'bg-amber-50/50 dark:bg-amber-950/20 hover:bg-amber-50 dark:hover:bg-amber-950/35 text-slate-900 dark:text-slate-50 border-l-4 border-l-amber-400 dark:border-l-amber-500 cursor-pointer';
+              } else if (outsideHintRange) {
+                rowClass =
+                  'bg-white dark:bg-slate-900 hover:bg-blue-50/60 dark:hover:bg-blue-950/30 text-slate-500 dark:text-slate-400 opacity-55 cursor-pointer';
               }
 
               const isTotalLike = i === puzzle.lines.length - 1 && line.amount !== undefined;

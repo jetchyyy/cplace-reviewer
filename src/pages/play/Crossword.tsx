@@ -1,19 +1,21 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { CheckCircle2, Lightbulb, RefreshCw } from 'lucide-react';
+import { CheckCircle2, Coins, Lightbulb, RefreshCw } from 'lucide-react';
 import { PageWrapper } from '../../components/layout/PageWrapper';
 import { Button } from '../../components/common/Button';
 import { Card } from '../../components/common/Card';
 import { GameHeader } from '../../components/play/GameHeader';
+import { CoinBalance } from '../../components/play/HintBar';
 import { NotEnoughItems } from '../../components/play/NotEnoughItems';
 import { byTopic } from '../../lib/topics';
 import { GameReview } from '../../components/play/GameReview';
 import { UpgradePrompt } from '../../components/plan/UpgradePrompt';
+import { useCoins } from '../../hooks/useCoins';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
+import { HINTS } from '../../game/coins';
 import { generateCrossword, type PlacedWord } from '../../game/crossword';
 import { dateKey } from '../../game/random';
-import { crosswordReward } from '../../game/xp';
 import { recordStudyActivity } from '../../lib/activity';
 import { readDailyActivity, remainingFreeQuestions, useFreeLimits } from '../../lib/plan';
 import glossaryRaw from '../../data/glossary';
@@ -43,6 +45,7 @@ export const Crossword: React.FC = () => {
   const navigate = useNavigate();
   const { subject, topic, query, scope, matches } = usePlayFilters();
   const { record } = useGameProgress();
+  const { coins, spend } = useCoins();
   const { isPro, remainingQuestions, dailyLimit } = useFreeLimits();
   const [allowed] = useState(() => isPro || remainingQuestions > 0);
   const [hitLimit, setHitLimit] = useState(false);
@@ -155,10 +158,15 @@ export const Crossword: React.FC = () => {
     } else move(-1);
   };
 
+  const hintPrice = HINTS.revealLetter.price;
+  const canAffordHint = coins >= hintPrice;
+  const hasHintTarget = Boolean(word && wordCells.some((k) => letters[k] !== solution(k)));
+
   const hint = () => {
     if (!word || done) return;
     const target = wordCells.find((k) => letters[k] !== solution(k));
     if (!target) return;
+    if (!spend(hintPrice)) return;
     setHints((h) => h + 1);
     setHintedWords((s) => new Set(s).add(word.id));
     update({ ...letters, [target]: solution(target) });
@@ -252,8 +260,23 @@ export const Crossword: React.FC = () => {
           onExit={exit}
           right={
             <>
-              <Button size="sm" variant="secondary" onClick={hint} disabled={done}><Lightbulb className="w-4 h-4 mr-1" aria-hidden />Hint</Button>
-              <Button size="sm" variant="ghost" onClick={startNewPuzzle} aria-label="New puzzle"><RefreshCw className="w-4 h-4" /></Button>
+              <CoinBalance coins={coins} />
+              <Button
+                size="sm"
+                variant="secondary"
+                className="px-2.5 sm:px-3.5"
+                onClick={hint}
+                disabled={done || !hasHintTarget || !canAffordHint}
+                title={canAffordHint ? `Reveal one letter (${hintPrice} coins)` : `Needs ${hintPrice} coins. Answer questions to earn more.`}
+              >
+                <Lightbulb className="w-4 h-4 mr-1" aria-hidden />
+                Hint
+                <span className="ml-1 inline-flex items-center gap-0.5 text-amber-700 dark:text-amber-400">
+                  <Coins className="w-3 h-3" aria-hidden />
+                  {hintPrice}
+                </span>
+              </Button>
+              <Button size="sm" variant="ghost" className="px-2" onClick={startNewPuzzle} aria-label="New puzzle"><RefreshCw className="w-4 h-4" /></Button>
             </>
           }
         />
@@ -283,7 +306,7 @@ export const Crossword: React.FC = () => {
 
         {word && !done && (
           <p className="mb-3 text-sm font-semibold text-slate-800 dark:text-slate-100" aria-live="polite">
-            {word.number} {word.dir}: {word.clue} <span className="text-slate-500 font-normal">({word.answer.length}) · hint costs 10 of {crosswordReward(0)} XP</span>
+            {word.number} {word.dir}: {word.clue} <span className="text-slate-500 dark:text-slate-400 font-normal">({word.answer.length}) · hint reveals 1 letter ({hintPrice} coins)</span>
           </p>
         )}
 

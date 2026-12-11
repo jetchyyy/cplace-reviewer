@@ -1,19 +1,22 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Award, BookOpen, CheckCircle2, Lightbulb, RefreshCw, Target, XCircle } from 'lucide-react';
+import { Award, BookOpen, CheckCircle2, Coins, Lightbulb, RefreshCw, Target, XCircle } from 'lucide-react';
 import { PageWrapper } from '../../components/layout/PageWrapper';
 import { Button } from '../../components/common/Button';
 import { Card } from '../../components/common/Card';
 import { GameHeader } from '../../components/play/GameHeader';
+import { CoinBalance } from '../../components/play/HintBar';
 import { NotEnoughItems } from '../../components/play/NotEnoughItems';
 import { GameReview } from '../../components/play/GameReview';
 import { UpgradePrompt } from '../../components/plan/UpgradePrompt';
+import { useCoins } from '../../hooks/useCoins';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { byTopic } from '../../lib/topics';
 import { recordStudyActivity } from '../../lib/activity';
 import { readDailyActivity, remainingFreeQuestions, useFreeLimits } from '../../lib/plan';
 import { BADGES } from '../../game/badges';
+import { HINTS } from '../../game/coins';
 import type { Mission } from '../../game/missions';
 import type { ReviewItem } from '../../game/review';
 import {
@@ -27,7 +30,6 @@ import {
   getDisplayWords,
   maskDefinition,
   pickTerms,
-  remainingMisses,
   type TermGuessState,
 } from '../../game/termGuess';
 import glossaryRaw from '../../data/glossary';
@@ -106,6 +108,7 @@ export const TermGuess: React.FC = () => {
   const navigate = useNavigate();
   const { subject, topic, query, scope } = usePlayFilters();
   const { record } = useGameProgress();
+  const { coins, spend } = useCoins();
   const { isPro, remainingQuestions, dailyLimit } = useFreeLimits();
 
   const [allowed] = useState(() => isPro || remainingQuestions > 0);
@@ -158,9 +161,15 @@ export const TermGuess: React.FC = () => {
     setTermState((prev) => (prev ? applyGuess(prev, letter) : prev));
   }, []);
 
+  const hintPrice = HINTS.revealLetter.price;
+  const canAffordHint = coins >= hintPrice;
+
   const handleHint = useCallback(() => {
+    if (!termState || termState.status !== 'playing') return;
+    if (!termState.uniqueLetters.some((ch) => !termState.guessed.includes(ch))) return;
+    if (!spend(hintPrice)) return;
     setTermState((prev) => (prev ? applyHint(prev) : prev));
-  }, []);
+  }, [termState, spend, hintPrice]);
 
   const finishRound = useCallback(
     (allCompleted: CompletedTerm[]) => {
@@ -274,7 +283,7 @@ export const TermGuess: React.FC = () => {
     return (
       <PageWrapper>
         <div className="max-w-xl w-full mx-auto">
-          <GameHeader title="Term Guess" onExit={exit} />
+          <GameHeader title="Term Guess" onExit={exit} right={<CoinBalance coins={coins} />} />
           <Card className="p-6 text-center space-y-4">
             <p className="text-xs font-semibold uppercase tracking-[0.12em] text-blue-600 dark:text-blue-400">
               Round complete
@@ -337,7 +346,6 @@ export const TermGuess: React.FC = () => {
   const clueText = maskDefinition(fullDefinition, termState.entry.answer);
   const displayWords = getDisplayWords(termState.normalized, termState.guessed, !isPlaying);
   const solvedSoFar = completed.filter((c) => c.state.status === 'won').length + (isWon ? 1 : 0);
-  const triesLeft = remainingMisses(termState);
 
   return (
     <PageWrapper>
@@ -347,6 +355,7 @@ export const TermGuess: React.FC = () => {
           onExit={exit}
           right={
             <>
+              <CoinBalance coins={coins} />
               <span className="text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 tabular-nums">
                 Solved {solvedSoFar}
               </span>
@@ -375,11 +384,15 @@ export const TermGuess: React.FC = () => {
                 size="sm"
                 variant="secondary"
                 onClick={handleHint}
-                disabled={!isPlaying}
-                title={triesLeft <= 1 ? 'Revealing a letter will use your last try' : 'Reveal one letter (costs 1 try)'}
+                disabled={!isPlaying || !canAffordHint}
+                title={canAffordHint ? `Reveal one letter (${hintPrice} coins)` : `Needs ${hintPrice} coins. Answer questions to earn more.`}
               >
                 <Lightbulb className="w-4 h-4 mr-1" aria-hidden />
-                Hint (-1 try)
+                {HINTS.revealLetter.label}
+                <span className="ml-1.5 inline-flex items-center gap-0.5 text-amber-700 dark:text-amber-400">
+                  <Coins className="w-3 h-3" aria-hidden />
+                  {hintPrice}
+                </span>
               </Button>
             </div>
 

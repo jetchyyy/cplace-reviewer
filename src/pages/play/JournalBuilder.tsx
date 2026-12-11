@@ -4,6 +4,8 @@ import {
   ArrowLeftRight,
   Award,
   CheckCircle2,
+  Coins,
+  Lightbulb,
   Scale,
   Target,
   Trash2,
@@ -14,6 +16,7 @@ import { PageWrapper } from '../../components/layout/PageWrapper';
 import { Button } from '../../components/common/Button';
 import { Card } from '../../components/common/Card';
 import { GameHeader } from '../../components/play/GameHeader';
+import { CoinBalance } from '../../components/play/HintBar';
 import { GameReview } from '../../components/play/GameReview';
 import { UpgradePrompt } from '../../components/plan/UpgradePrompt';
 import { FreeQuestionsHint } from '../../components/plan/FreeQuestionsHint';
@@ -28,9 +31,11 @@ import {
   scoreJournalRound,
   type JournalCheckResult,
 } from '../../game/journal';
+import { HINTS } from '../../game/coins';
 import type { ReviewItem } from '../../game/review';
 import { BADGES } from '../../game/badges';
 import type { Mission } from '../../game/missions';
+import { useCoins } from '../../hooks/useCoins';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { recordStudyActivity } from '../../lib/activity';
@@ -67,6 +72,7 @@ export const JournalBuilder: React.FC = () => {
   const navigate = useNavigate();
   const { subject, query } = usePlayFilters();
   const { record } = useGameProgress();
+  const { coins, spend } = useCoins();
   const { isPro, remainingQuestions, dailyLimit } = useFreeLimits();
 
   const pool = useMemo(() => filterJournalPool(JOURNAL_ENTRIES, subject), [subject]);
@@ -79,6 +85,7 @@ export const JournalBuilder: React.FC = () => {
   const [chips, setChips] = useState<string[]>([]);
   const [activeSide, setActiveSide] = useState<Side>('debit');
   const [draftLines, setDraftLines] = useState<DraftLine[]>([]);
+  const [hintLine, setHintLine] = useState<JournalLine | null>(null);
   const [result, setResult] = useState<JournalCheckResult | null>(null);
   const [outcomes, setOutcomes] = useState<boolean[]>([]);
   const [review, setReview] = useState<ReviewItem[]>([]);
@@ -111,6 +118,7 @@ export const JournalBuilder: React.FC = () => {
     setChips(shuffleArray(accountBank(entry)));
     setActiveSide('debit');
     setDraftLines([]);
+    setHintLine(null);
     setResult(null);
   };
 
@@ -143,6 +151,39 @@ export const JournalBuilder: React.FC = () => {
   const debitDrafts = useMemo(() => draftLines.filter((l) => l.side === 'debit'), [draftLines]);
   const creditDrafts = useMemo(() => draftLines.filter((l) => l.side === 'credit'), [draftLines]);
   const liveTotals = useMemo(() => journalTotals(toJournalLines(draftLines)), [draftLines]);
+  const currentEntry = entries[idx];
+  const nextHintTarget = useMemo(() => {
+    if (!currentEntry || result) return null;
+    return (
+      currentEntry.lines.find((exp) => {
+        const match = draftLines.find((d) => d.account === exp.account);
+        return !match || match.side !== exp.side || Math.abs(parseAmount(match.amountText) - exp.amount) >= 0.005;
+      }) ?? null
+    );
+  }, [currentEntry, draftLines, result]);
+
+  const hintPrice = HINTS.clue.price;
+  const canAffordHint = coins >= hintPrice;
+
+  const revealOneLine = () => {
+    if (result || hintLine || !nextHintTarget) return;
+    if (!spend(hintPrice)) return;
+    setHintLine(nextHintTarget);
+    setDraftLines((prev) => {
+      const exists = prev.some((l) => l.account === nextHintTarget.account);
+      if (exists) {
+        return prev.map((l) =>
+          l.account === nextHintTarget.account
+            ? { account: nextHintTarget.account, side: nextHintTarget.side, amountText: String(nextHintTarget.amount) }
+            : l,
+        );
+      }
+      return [
+        ...prev,
+        { account: nextHintTarget.account, side: nextHintTarget.side, amountText: String(nextHintTarget.amount) },
+      ];
+    });
+  };
 
   const addChip = (account: string) => {
     if (result || placedAccounts.has(account)) return;
@@ -227,7 +268,7 @@ export const JournalBuilder: React.FC = () => {
     const roundLength = Math.min(ROUND_SIZE, pool.length);
     return (
       <PageWrapper>
-        <GameHeader title="Journal Entry Builder" onExit={exit} />
+        <GameHeader title="Journal Entry Builder" onExit={exit} right={<CoinBalance coins={coins} />} />
         <Card className="p-6 max-w-md mx-auto text-center space-y-4">
           <div className="w-12 h-12 rounded-2xl bg-blue-50 dark:bg-blue-950/50 text-blue-600 dark:text-blue-400 flex items-center justify-center mx-auto">
             <Scale className="w-6 h-6" aria-hidden />
@@ -257,7 +298,7 @@ export const JournalBuilder: React.FC = () => {
     const badgeNames = badges.map((id) => BADGES.find((b) => b.id === id)?.name ?? id);
     return (
       <PageWrapper>
-        <GameHeader title="Round complete" onExit={exit} />
+        <GameHeader title="Round complete" onExit={exit} right={<CoinBalance coins={coins} />} />
         <Card className="p-6 max-w-lg mx-auto text-center space-y-4">
           <p className="font-display font-bold text-4xl text-slate-900 dark:text-slate-50">
             {summary.correct}/{summary.total}
@@ -420,25 +461,60 @@ export const JournalBuilder: React.FC = () => {
           title="Journal Entry Builder"
           onExit={exit}
           right={
-            <span className="text-sm font-semibold text-slate-600 dark:text-slate-300 tabular-nums">
-              {idx + 1}/{entries.length}
-            </span>
+            <>
+              <CoinBalance coins={coins} />
+              <span className="text-sm font-semibold text-slate-600 dark:text-slate-300 tabular-nums">
+                {idx + 1}/{entries.length}
+              </span>
+            </>
           }
         />
 
         {/* Transaction Prompt */}
         <Card className="p-5 space-y-2.5">
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="px-2.5 py-0.5 rounded-full text-xs font-bold bg-blue-50 text-blue-700 dark:bg-blue-950/60 dark:text-blue-300">
-              {current.subject}
-            </span>
-            <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">
-              {current.topic}
-            </span>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="px-2.5 py-0.5 rounded-full text-xs font-bold bg-blue-50 text-blue-700 dark:bg-blue-950/60 dark:text-blue-300">
+                {current.subject}
+              </span>
+              <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+                {current.topic}
+              </span>
+            </div>
+            {!result && (
+              <Button
+                size="sm"
+                variant="secondary"
+                onClick={revealOneLine}
+                disabled={Boolean(hintLine) || !nextHintTarget || !canAffordHint}
+                title={
+                  !canAffordHint
+                    ? `Needs ${hintPrice} coins. Answer questions to earn more.`
+                    : hintLine
+                      ? 'Hint already used on this transaction'
+                      : !nextHintTarget
+                        ? 'All required lines are already filled in'
+                        : `Fill in one correct line (${hintPrice} coins)`
+                }
+              >
+                <Lightbulb className="w-3.5 h-3.5 mr-1" aria-hidden />
+                Reveal 1 line
+                <span className="ml-1 inline-flex items-center gap-0.5 text-amber-700 dark:text-amber-400">
+                  <Coins className="w-3 h-3" aria-hidden />
+                  {hintPrice}
+                </span>
+              </Button>
+            )}
           </div>
           <p className="text-base font-medium text-slate-900 dark:text-slate-50 leading-relaxed">
             {current.prompt}
           </p>
+          {hintLine && !result && (
+            <p className="rounded-lg bg-amber-50 px-3 py-1.5 text-xs font-medium text-amber-900 dark:bg-amber-950/40 dark:text-amber-200">
+              <Lightbulb className="inline w-3.5 h-3.5 mr-1 -mt-0.5" aria-hidden />
+              Hint added: {hintLine.side === 'debit' ? 'Dr' : 'Cr'} {hintLine.account} — {formatPeso(hintLine.amount)}
+            </p>
+          )}
         </Card>
 
         {/* Column Selector & Account Chip Bank */}

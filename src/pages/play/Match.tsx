@@ -1,16 +1,19 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion, useReducedMotion } from 'framer-motion';
-import { Check, Timer, X } from 'lucide-react';
+import { Check, Coins, Lightbulb, Timer, X } from 'lucide-react';
 import { PageWrapper } from '../../components/layout/PageWrapper';
 import { Button } from '../../components/common/Button';
 import { Card } from '../../components/common/Card';
 import { GameHeader } from '../../components/play/GameHeader';
+import { CoinBalance } from '../../components/play/HintBar';
 import { NotEnoughItems } from '../../components/play/NotEnoughItems';
 import { byTopic } from '../../lib/topics';
 import { GameReview } from '../../components/play/GameReview';
 import { UpgradePrompt } from '../../components/plan/UpgradePrompt';
+import { HINTS } from '../../game/coins';
 import type { ReviewItem } from '../../game/review';
+import { useCoins } from '../../hooks/useCoins';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { dateKey, seededRandom, shuffleWith } from '../../game/random';
@@ -29,6 +32,7 @@ export const Match: React.FC = () => {
   const navigate = useNavigate();
   const { subject, topic, query, scope, matches } = usePlayFilters();
   const { progress, record } = useGameProgress();
+  const { coins, spend } = useCoins();
   const { isPro, remainingQuestions, dailyLimit } = useFreeLimits();
   const [allowed] = useState(() => isPro || remainingQuestions > 0);
   const [hitLimit, setHitLimit] = useState(false);
@@ -61,6 +65,8 @@ export const Match: React.FC = () => {
   const [term, setTerm] = useState<string | null>(null);
   const [meaning, setMeaning] = useState<string | null>(null);
   const [matched, setMatched] = useState<Set<string>>(new Set());
+  /** term ids revealed via coin hint (not counted as first-try matches in review) */
+  const [hinted, setHinted] = useState<Set<string>>(new Set());
   const [wrong, setWrong] = useState(false);
   /** term id -> meanings it was wrongly paired with (for the review) */
   const [misses, setMisses] = useState<Record<string, string[]>>({});
@@ -73,6 +79,7 @@ export const Match: React.FC = () => {
     setTerm(null);
     setMeaning(null);
     setMatched(new Set());
+    setHinted(new Set());
     setMisses({});
     setDone(false);
     setSeconds(0);
@@ -86,6 +93,15 @@ export const Match: React.FC = () => {
     return () => clearInterval(t);
   }, [done, blocked]);
 
+  const finishRound = () => {
+    const secs = Math.max(1, Math.round((Date.now() - startedAt.current) / 1000));
+    setSeconds(secs);
+    setDone(true);
+    const r = record({ type: 'match_complete', subject, seconds: secs, pairs: entries.length });
+    setXp(r.xpGained);
+    recordStudyActivity({ questionsAnswered: entries.length, correct: entries.length, seconds: secs });
+  };
+
   useEffect(() => {
     if (!term || !meaning) return;
     if (term === meaning) {
@@ -93,14 +109,7 @@ export const Match: React.FC = () => {
       setMatched(next);
       setTerm(null);
       setMeaning(null);
-      if (next.size === entries.length) {
-        const secs = Math.max(1, Math.round((Date.now() - startedAt.current) / 1000));
-        setSeconds(secs);
-        setDone(true);
-        const r = record({ type: 'match_complete', subject, seconds: secs, pairs: entries.length });
-        setXp(r.xpGained);
-        recordStudyActivity({ questionsAnswered: entries.length, correct: entries.length, seconds: secs });
-      }
+      if (next.size === entries.length) finishRound();
       return;
     }
     setWrong(true);
@@ -113,6 +122,22 @@ export const Match: React.FC = () => {
     }, 700);
     return () => clearTimeout(t);
   }, [term, meaning]);
+
+  const hintPrice = HINTS.revealLetter.price;
+  const unmatched = entries.filter((e) => !matched.has(e.id));
+  const canAffordHint = coins >= hintPrice;
+
+  const revealPair = () => {
+    if (done || wrong || unmatched.length === 0) return;
+    if (!spend(hintPrice)) return;
+    const pick = unmatched[Math.floor(Math.random() * unmatched.length)];
+    const next = new Set(matched).add(pick.id);
+    setMatched(next);
+    setHinted((h) => new Set(h).add(pick.id));
+    if (term === pick.id) setTerm(null);
+    if (meaning === pick.id) setMeaning(null);
+    if (next.size === entries.length) finishRound();
+  };
 
   const exit = () => navigate(`/play${query}`);
   const best = progress.best[`match:${subject}`];
@@ -169,9 +194,12 @@ export const Match: React.FC = () => {
           title="Match"
           onExit={exit}
           right={
-            <span className="inline-flex items-center gap-1 text-sm font-semibold tabular-nums text-slate-600 dark:text-slate-300" aria-label={`Time ${fmt(seconds)}`}>
-              <Timer className="w-4 h-4" aria-hidden />{fmt(seconds)}
-            </span>
+            <>
+              <CoinBalance coins={coins} />
+              <span className="inline-flex items-center gap-1 text-sm font-semibold tabular-nums text-slate-600 dark:text-slate-300" aria-label={`Time ${fmt(seconds)}`}>
+                <Timer className="w-4 h-4" aria-hidden />{fmt(seconds)}
+              </span>
+            </>
           }
         />
 
@@ -184,15 +212,23 @@ export const Match: React.FC = () => {
             <p className="font-display font-bold text-lg text-blue-600 dark:text-blue-400">+{xp} XP</p>
             <GameReview
               title="Review the pairs"
-              items={entries.map((e): ReviewItem => ({
-                id: e.id,
-                prompt: `${e.answer}: ${e.clue}`,
-                correct: !misses[e.id]?.length,
-                yourAnswer: misses[e.id]?.length ? `First paired with "${misses[e.id][0]}"` : 'Matched on the first try',
-                correctAnswer: e.meaning,
-                explanation: `${e.meaning} (${e.reference})`,
-                tag: e.subjectCode,
-              }))}
+              items={entries.map((e): ReviewItem => {
+                const hadMiss = Boolean(misses[e.id]?.length);
+                const usedHint = hinted.has(e.id);
+                return {
+                  id: e.id,
+                  prompt: `${e.answer}: ${e.clue}`,
+                  correct: !hadMiss && !usedHint,
+                  yourAnswer: usedHint
+                    ? 'Revealed with a hint'
+                    : hadMiss
+                      ? `First paired with "${misses[e.id][0]}"`
+                      : 'Matched on the first try',
+                  correctAnswer: e.meaning,
+                  explanation: `${e.meaning} (${e.reference})`,
+                  tag: e.subjectCode,
+                };
+              })}
             />
             <div className="flex justify-center gap-3 pt-2">
               <Button variant="accent" onClick={startNewRound}>New round</Button>
@@ -201,7 +237,23 @@ export const Match: React.FC = () => {
           </Card>
         ) : (
           <>
-            <p className="text-sm text-slate-600 dark:text-slate-300 mb-4">Tap a term, then its meaning.{best !== undefined ? ` Best time: ${fmt(best)}.` : ''}</p>
+            <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <p className="text-sm text-slate-600 dark:text-slate-300">Tap a term, then its meaning.{best !== undefined ? ` Best time: ${fmt(best)}.` : ''}</p>
+              <Button
+                size="sm"
+                variant="secondary"
+                onClick={revealPair}
+                disabled={wrong || unmatched.length === 0 || !canAffordHint}
+                title={canAffordHint ? `Auto-match one pair (${hintPrice} coins)` : `Needs ${hintPrice} coins. Answer questions to earn more.`}
+              >
+                <Lightbulb className="w-4 h-4 mr-1" aria-hidden />
+                Reveal a pair
+                <span className="ml-1.5 inline-flex items-center gap-0.5 text-amber-700 dark:text-amber-400">
+                  <Coins className="w-3 h-3" aria-hidden />
+                  {hintPrice}
+                </span>
+              </Button>
+            </div>
             <div className="grid grid-cols-[2fr_3fr] gap-3">
               <ul className="space-y-2" aria-label="Terms">
                 {terms.map((e) => (
