@@ -74,6 +74,7 @@ export const Match: React.FC = () => {
   const [done, setDone] = useState(false);
   const [xp, setXp] = useState(0);
   const startedAt = useRef(Date.now());
+  const recordedRef = useRef(false);
 
   useEffect(() => {
     setTerm(null);
@@ -85,6 +86,7 @@ export const Match: React.FC = () => {
     setSeconds(0);
     setXp(0);
     startedAt.current = Date.now();
+    recordedRef.current = false;
   }, [entries]);
 
   useEffect(() => {
@@ -94,6 +96,8 @@ export const Match: React.FC = () => {
   }, [done, blocked]);
 
   const finishRound = () => {
+    if (recordedRef.current) return;
+    recordedRef.current = true;
     const secs = Math.max(1, Math.round((Date.now() - startedAt.current) / 1000));
     setSeconds(secs);
     setDone(true);
@@ -139,10 +143,30 @@ export const Match: React.FC = () => {
     if (next.size === entries.length) finishRound();
   };
 
-  const exit = () => navigate(`/play${query}`);
+  /**
+   * Records partial-round XP/coins when leaving before all pairs are matched.
+   * `correct` = player-matched pairs excluding coin-hint reveals (`hinted`).
+   * `answered` = `correct` + still-unmatched terms that had at least one wrong attempt (`misses`).
+   */
+  const recordRoundExit = () => {
+    if (done || recordedRef.current) return;
+    let correct = 0;
+    for (const id of matched) if (!hinted.has(id)) correct += 1;
+    const missedUnmatched = Object.keys(misses).filter((id) => !matched.has(id) && misses[id].length > 0).length;
+    const answered = correct + missedUnmatched;
+    if (answered <= 0) return;
+    recordedRef.current = true;
+    record({ type: 'round_exit', game: 'match', answered, correct });
+  };
+
+  const exit = () => {
+    recordRoundExit();
+    navigate(`/play${query}`);
+  };
   const best = progress.best[`match:${subject}`];
 
   const startNewRound = () => {
+    recordRoundExit();
     if (!isPro && remainingFreeQuestions(readDailyActivity()) <= 0) {
       setHitLimit(true);
       return;

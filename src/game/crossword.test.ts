@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { generateCrossword, type CrosswordEntry, type Crossword } from './crossword';
+import { crosswordExitCounts, generateCrossword, type CrosswordEntry, type Crossword } from './crossword';
 
 const words = ['AUDIT', 'ASSET', 'TAX', 'TRAIN', 'LEASE', 'EQUITY', 'REVENUE', 'VAT', 'GOODWILL', 'ACCRUAL', 'PROVISION', 'DEFERRED'];
 const entries: CrosswordEntry[] = words.map((w, i) => ({ id: `e${i}`, answer: w, clue: `Clue for ${i}` }));
@@ -88,5 +88,51 @@ describe('generateCrossword', () => {
       for (const w of out.words) expect(cellsOf(out, w).map(([r, c]) => at(out, r, c)).join('')).toBe(w.answer);
       expect(Math.max(out.width, out.height)).toBeLessThanOrEqual(13);
     }
+  });
+});
+
+describe('crosswordExitCounts', () => {
+  const cw = generateCrossword(
+    [
+      { id: 'a', answer: 'AUDIT', clue: 'c1' },
+      { id: 'b', answer: 'TAX', clue: 'c2' },
+    ],
+    'exit-seed',
+  );
+  const w0 = cw.words[0];
+  const w1 = cw.words[1];
+  const fillWord = (w: Crossword['words'][number], text = w.answer) => {
+    const out: Record<string, string> = {};
+    cellsOf(cw, w).forEach(([r, c], i) => {
+      out[`${r},${c}`] = text[i];
+    });
+    return out;
+  };
+
+  it('returns zero when no words are filled', () => {
+    expect(crosswordExitCounts(cw, {}, new Set())).toEqual({ answered: 0, correct: 0 });
+  });
+
+  it('counts a solved word without falsely counting its untouched crossing word', () => {
+    expect(crosswordExitCounts(cw, fillWord(w0), new Set())).toEqual({ answered: 1, correct: 1 });
+  });
+
+  it('counts a wrong fully-filled word as answered but not correct', () => {
+    const letters = { ...fillWord(w0), ...fillWord(w1, 'Z'.repeat(w1.answer.length)) };
+    // Re-apply w0's crossing cell so w0 stays solved while w1 is wrong
+    Object.assign(letters, fillWord(w0));
+    expect(crosswordExitCounts(cw, letters, new Set())).toEqual({ answered: 2, correct: 1 });
+  });
+
+  it('excludes words whose every cell was revealed by hints, but keeps partially hinted words', () => {
+    const w0Cells = cellsOf(cw, w0).map(([r, c]) => `${r},${c}`);
+    expect(crosswordExitCounts(cw, fillWord(w0), new Set(w0Cells))).toEqual({ answered: 0, correct: 0 });
+    expect(crosswordExitCounts(cw, fillWord(w0), new Set([w0Cells[0]]))).toEqual({ answered: 1, correct: 1 });
+  });
+
+  it('excludes words already solved in initialLetters to prevent duplicate XP on reload', () => {
+    const initial = fillWord(w0);
+    expect(crosswordExitCounts(cw, initial, new Set(), initial)).toEqual({ answered: 0, correct: 0 });
+    expect(crosswordExitCounts(cw, { ...initial, ...fillWord(w1) }, new Set(), initial)).toEqual({ answered: 1, correct: 1 });
   });
 });

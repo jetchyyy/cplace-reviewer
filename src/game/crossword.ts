@@ -198,3 +198,41 @@ export function generateCrossword(
   }
   return toCrossword(best!);
 }
+
+/**
+ * Counts words answered and solved by the player in an unfinished crossword, for `round_exit`.
+ * Excludes words whose every letter was revealed via coin hints (`hintedCells`) and words
+ * already solved/filled before this session (`initialLetters`, e.g. restored from sessionStorage).
+ */
+export function crosswordExitCounts(
+  puzzle: Crossword,
+  letters: Readonly<Record<string, string>>,
+  hintedCells: ReadonlySet<string>,
+  initialLetters: Readonly<Record<string, string>> = {},
+): { answered: number; correct: number } {
+  let answered = 0;
+  let correct = 0;
+  for (const w of puzzle.words) {
+    const cells = Array.from({ length: w.answer.length }, (_, i) =>
+      w.dir === 'across' ? key(w.row, w.col + i) : key(w.row + i, w.col),
+    );
+    if (cells.every((k) => hintedCells.has(k))) continue;
+
+    const solved = cells.every((k, i) => letters[k] === w.answer[i]);
+    const wasSolved = cells.every((k, i) => initialLetters[k] === w.answer[i]);
+    if (solved) {
+      if (!wasSolved) {
+        correct += 1;
+        answered += 1;
+      }
+      continue;
+    }
+
+    const filled = cells.every((k) => Boolean(letters[k]));
+    const wasFilled = cells.every((k) => Boolean(initialLetters[k]));
+    if (filled && !wasFilled) {
+      answered += 1;
+    }
+  }
+  return { answered, correct };
+}

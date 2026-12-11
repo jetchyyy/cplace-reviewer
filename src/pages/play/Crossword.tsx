@@ -14,7 +14,7 @@ import { useCoins } from '../../hooks/useCoins';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { HINTS } from '../../game/coins';
-import { generateCrossword, type PlacedWord } from '../../game/crossword';
+import { crosswordExitCounts, generateCrossword, type PlacedWord } from '../../game/crossword';
 import { dateKey } from '../../game/random';
 import { recordStudyActivity } from '../../lib/activity';
 import { readDailyActivity, remainingFreeQuestions, useFreeLimits } from '../../lib/plan';
@@ -70,17 +70,25 @@ export const Crossword: React.FC = () => {
   const [hints, setHints] = useState(0);
   /** ids of words that had a letter revealed by a hint (for the review) */
   const [hintedWords, setHintedWords] = useState<Set<string>>(new Set());
+  /** grid cells revealed via coin hint, so all-hinted words are excluded on early exit */
+  const [hintedCells, setHintedCells] = useState<Set<string>>(new Set());
   const [done, setDone] = useState(false);
   const [xp, setXp] = useState(0);
   const inputRef = useRef<HTMLInputElement>(null);
   const startedAt = useRef(Date.now());
+  const recordedRef = useRef(false);
+  const initialLettersRef = useRef<Record<string, string>>(letters);
 
   useEffect(() => {
-    setLetters(loadLetters(seed));
+    const loaded = loadLetters(seed);
+    initialLettersRef.current = loaded;
+    recordedRef.current = false;
+    setLetters(loaded);
     setSelected(0);
     setCursor(puzzle.words[0] ? cellsOf(puzzle.words[0])[0] : null);
     setHints(0);
     setHintedWords(new Set());
+    setHintedCells(new Set());
     setDone(false);
     setXp(0);
     startedAt.current = Date.now();
@@ -95,8 +103,9 @@ export const Crossword: React.FC = () => {
 
   // completion
   useEffect(() => {
-    if (done || puzzle.words.length === 0) return;
+    if (done || recordedRef.current || puzzle.words.length === 0) return;
     if (puzzle.words.every(wordSolved)) {
+      recordedRef.current = true;
       setDone(true);
       const r = record({ type: 'crossword_complete', subject, hints });
       setXp(r.xpGained);
@@ -169,6 +178,7 @@ export const Crossword: React.FC = () => {
     if (!spend(hintPrice)) return;
     setHints((h) => h + 1);
     setHintedWords((s) => new Set(s).add(word.id));
+    setHintedCells((s) => new Set(s).add(target));
     update({ ...letters, [target]: solution(target) });
     setCursor(target);
   };
@@ -199,9 +209,21 @@ export const Crossword: React.FC = () => {
     e.target.value = '';
   };
 
-  const exit = () => navigate(`/play${query}`);
+  const recordRoundExit = () => {
+    if (done || recordedRef.current || puzzle.words.length < 2) return;
+    const { answered, correct } = crosswordExitCounts(puzzle, letters, hintedCells, initialLettersRef.current);
+    if (answered <= 0) return;
+    recordedRef.current = true;
+    record({ type: 'round_exit', game: 'crossword', answered, correct });
+  };
+
+  const exit = () => {
+    recordRoundExit();
+    navigate(`/play${query}`);
+  };
 
   const startNewPuzzle = () => {
+    recordRoundExit();
     if (!isPro && remainingFreeQuestions(readDailyActivity()) <= 0) {
       setHitLimit(true);
       return;

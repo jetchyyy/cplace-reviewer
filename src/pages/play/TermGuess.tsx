@@ -226,9 +226,23 @@ export const TermGuess: React.FC = () => {
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [blocked, done, termState, handleGuess, handleNext]);
 
-  const exit = () => navigate(`/play${query}`);
+  const recordRoundExit = () => {
+    if (done || recordedRef.current) return;
+    const answered = completed.length + (termState && termState.status !== 'playing' ? 1 : 0);
+    const correct =
+      completed.filter((c) => c.state.status === 'won').length + (termState?.status === 'won' ? 1 : 0);
+    if (answered <= 0) return;
+    recordedRef.current = true;
+    record({ type: 'round_exit', game: 'hangman', answered, correct });
+  };
+
+  const exit = () => {
+    recordRoundExit();
+    navigate(`/play${query}`);
+  };
 
   const startNewRound = () => {
+    recordRoundExit();
     if (!isPro && remainingFreeQuestions(readDailyActivity()) <= 0) {
       setHitLimit(true);
       return;

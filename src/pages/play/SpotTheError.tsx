@@ -77,6 +77,13 @@ export const SpotTheError: React.FC = () => {
   const puzzleStartedAt = useRef(0);
   const initialRemainingRef = useRef(remainingQuestions);
   const loggedRef = useRef(false);
+  const recordedRef = useRef(false);
+
+  const recordExit = (count: number, correct: number) => {
+    if (recordedRef.current || count <= 0) return;
+    recordedRef.current = true;
+    record({ type: 'round_exit', game: 'spot', answered: count, correct });
+  };
 
   const logRunActivity = (count: number, correct: number) => {
     if (loggedRef.current || count <= 0) return;
@@ -89,7 +96,10 @@ export const SpotTheError: React.FC = () => {
   };
 
   const exit = () => {
-    if (phase === 'play') logRunActivity(review.length, correctCount);
+    if (phase === 'play') {
+      recordExit(review.length, correctCount);
+      logRunActivity(review.length, correctCount);
+    }
     navigate(`/play${query}`);
   };
 
@@ -100,6 +110,7 @@ export const SpotTheError: React.FC = () => {
   };
 
   const start = () => {
+    if (phase === 'play') recordExit(review.length, correctCount);
     const freshRemaining = remainingFreeQuestions(readDailyActivity());
     if (!isPro && freshRemaining <= 0) {
       setHitLimit(true);
@@ -110,6 +121,7 @@ export const SpotTheError: React.FC = () => {
 
     initialRemainingRef.current = freshRemaining;
     loggedRef.current = false;
+    recordedRef.current = false;
     setHitLimit(false);
     setPuzzles(round);
     setIdx(0);
@@ -197,6 +209,7 @@ export const SpotTheError: React.FC = () => {
   const next = () => {
     if (idx < puzzles.length - 1) {
       if (!isPro && idx + 1 >= initialRemainingRef.current) {
+        recordExit(review.length, correctCount);
         logRunActivity(idx + 1, correctCount);
         setHitLimit(true);
         return;
@@ -211,7 +224,10 @@ export const SpotTheError: React.FC = () => {
       return;
     }
 
-    absorb(record({ type: 'puzzle_complete', game: 'spot', correct: correctCount, total: puzzles.length }));
+    if (!recordedRef.current) {
+      recordedRef.current = true;
+      absorb(record({ type: 'puzzle_complete', game: 'spot', correct: correctCount, total: puzzles.length }));
+    }
     logRunActivity(puzzles.length, correctCount);
     setPhase('done');
   };

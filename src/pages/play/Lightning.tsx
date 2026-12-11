@@ -57,6 +57,7 @@ export const Lightning: React.FC = () => {
   const exit = () => {
     if (phase === 'play' && !finishedRef.current && answered > 0) {
       finishedRef.current = true;
+      record({ type: 'round_exit', game: 'lightning', answered, correct: score });
       recordStudyActivity({ questionsAnswered: answered, correct: score, seconds: (ROUND_MS - remainingRef.current) / 1000 });
     }
     navigate(`/play${query}`);
@@ -129,6 +130,7 @@ export const Lightning: React.FC = () => {
       if (pos + 1 >= deck.length) finish(nextScore, nextAnswered);
       else if (!isPro && nextAnswered >= initialRemainingRef.current) {
         finishedRef.current = true;
+        record({ type: 'round_exit', game: 'lightning', answered: nextAnswered, correct: nextScore });
         recordStudyActivity({ questionsAnswered: nextAnswered, correct: nextScore, seconds: (ROUND_MS - remainingRef.current) / 1000 });
         setHitLimit(true);
       } else setPos((p) => p + 1);

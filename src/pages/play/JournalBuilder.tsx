@@ -96,8 +96,15 @@ export const JournalBuilder: React.FC = () => {
   const startedAt = useRef(0);
   const initialRemainingRef = useRef(remainingQuestions);
   const loggedRef = useRef(false);
+  const recordedRef = useRef(false);
 
   const correctCount = useMemo(() => outcomes.filter(Boolean).length, [outcomes]);
+
+  const recordExit = (count: number, correct: number) => {
+    if (recordedRef.current || count <= 0) return;
+    recordedRef.current = true;
+    record({ type: 'round_exit', game: 'journal', answered: count, correct });
+  };
 
   const logRunActivity = (count: number, correct: number) => {
     if (loggedRef.current || count <= 0) return;
@@ -110,7 +117,10 @@ export const JournalBuilder: React.FC = () => {
   };
 
   const exit = () => {
-    if (phase === 'play') logRunActivity(review.length, correctCount);
+    if (phase === 'play') {
+      recordExit(outcomes.length, correctCount);
+      logRunActivity(review.length, correctCount);
+    }
     navigate(`/play${query}`);
   };
 
@@ -123,6 +133,7 @@ export const JournalBuilder: React.FC = () => {
   };
 
   const startRound = () => {
+    if (phase === 'play') recordExit(outcomes.length, correctCount);
     const freshRemaining = remainingFreeQuestions(readDailyActivity());
     if (!isPro && freshRemaining <= 0) {
       setHitLimit(true);
@@ -133,6 +144,7 @@ export const JournalBuilder: React.FC = () => {
 
     initialRemainingRef.current = freshRemaining;
     loggedRef.current = false;
+    recordedRef.current = false;
     setHitLimit(false);
     setEntries(picked);
     setIdx(0);
@@ -232,6 +244,7 @@ export const JournalBuilder: React.FC = () => {
   const next = () => {
     if (idx < entries.length - 1) {
       if (!isPro && idx + 1 >= initialRemainingRef.current) {
+        recordExit(outcomes.length, correctCount);
         logRunActivity(idx + 1, correctCount);
         setHitLimit(true);
         return;
@@ -244,10 +257,13 @@ export const JournalBuilder: React.FC = () => {
 
     const total = entries.length;
     const finalCorrect = outcomes.filter(Boolean).length;
-    const r = record({ type: 'puzzle_complete', game: 'journal', correct: finalCorrect, total });
-    setXp(r.xpGained);
-    setMissions(r.completedMissions);
-    setBadges(r.newBadges);
+    if (!recordedRef.current) {
+      recordedRef.current = true;
+      const r = record({ type: 'puzzle_complete', game: 'journal', correct: finalCorrect, total });
+      setXp(r.xpGained);
+      setMissions(r.completedMissions);
+      setBadges(r.newBadges);
+    }
     logRunActivity(total, finalCorrect);
     setPhase('done');
   };
