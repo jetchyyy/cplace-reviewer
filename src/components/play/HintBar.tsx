@@ -1,17 +1,24 @@
 import React from 'react';
-import { Coins, Lightbulb, Scissors, SplitSquareHorizontal } from 'lucide-react';
+import { motion } from 'framer-motion';
+import { Lightbulb, Scissors, SplitSquareHorizontal } from 'lucide-react';
+import { CoinIcon } from './CoinIcon';
 import { HINTS } from '../../game/coins';
 import type { ChoiceHintId, ChoiceHints } from '../../hooks/useChoiceHints';
 import { cn } from '../../lib/utils';
 
-/** Coin balance pill, for game headers and quiz toolbars. */
+/** Coin balance chip in a game HUD style, for game headers and quiz toolbars. Pops when the balance changes. */
 export const CoinBalance: React.FC<{ coins: number; className?: string }> = ({ coins, className }) => (
   <span
-    className={cn('inline-flex items-center gap-1 rounded-full bg-amber-100 px-2.5 py-1 text-sm font-semibold tabular-nums text-amber-800 dark:bg-amber-900/40 dark:text-amber-300', className)}
+    className={cn(
+      'inline-flex items-center gap-1.5 rounded-full bg-gradient-to-b from-slate-800 to-slate-950 py-0.5 pl-0.5 pr-3 text-sm font-extrabold tabular-nums text-amber-300 shadow-sm ring-2 ring-amber-400/70',
+      className,
+    )}
     aria-label={`${coins} coins`}
   >
-    <Coins className="w-4 h-4" aria-hidden />
-    {coins}
+    <CoinIcon className="w-6 h-6 drop-shadow" />
+    <motion.span key={coins} initial={{ scale: 1.35 }} animate={{ scale: 1 }} transition={{ type: 'spring', stiffness: 500, damping: 18 }}>
+      {coins.toLocaleString()}
+    </motion.span>
   </span>
 );
 
@@ -48,7 +55,7 @@ export const HintBar: React.FC<{
               <Icon className="w-3.5 h-3.5" aria-hidden />
               {HINTS[id].label}
               <span className="inline-flex items-center gap-0.5 text-amber-700 dark:text-amber-400">
-                <Coins className="w-3 h-3" aria-hidden />
+                <CoinIcon className="w-3.5 h-3.5" />
                 {HINTS[id].price}
               </span>
             </button>

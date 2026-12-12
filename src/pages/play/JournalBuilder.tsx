@@ -4,7 +4,6 @@ import {
   ArrowLeftRight,
   Award,
   CheckCircle2,
-  Coins,
   Lightbulb,
   Scale,
   Target,
@@ -36,6 +35,7 @@ import type { ReviewItem } from '../../game/review';
 import { BADGES } from '../../game/badges';
 import type { Mission } from '../../game/missions';
 import { useCoins } from '../../hooks/useCoins';
+import { CoinIcon } from '../../components/play/CoinIcon';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { recordStudyActivity } from '../../lib/activity';
@@ -516,7 +516,7 @@ export const JournalBuilder: React.FC = () => {
                 <Lightbulb className="w-3.5 h-3.5 mr-1" aria-hidden />
                 Reveal 1 line
                 <span className="ml-1 inline-flex items-center gap-0.5 text-amber-700 dark:text-amber-400">
-                  <Coins className="w-3 h-3" aria-hidden />
+                  <CoinIcon className="w-3.5 h-3.5" />
                   {hintPrice}
                 </span>
               </Button>

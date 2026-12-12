@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Award, BookOpen, CheckCircle2, Coins, Lightbulb, RefreshCw, Target, XCircle } from 'lucide-react';
+import { Award, BookOpen, CheckCircle2, Lightbulb, RefreshCw, Target, XCircle } from 'lucide-react';
 import { PageWrapper } from '../../components/layout/PageWrapper';
 import { Button } from '../../components/common/Button';
 import { Card } from '../../components/common/Card';
@@ -10,6 +10,7 @@ import { NotEnoughItems } from '../../components/play/NotEnoughItems';
 import { GameReview } from '../../components/play/GameReview';
 import { UpgradePrompt } from '../../components/plan/UpgradePrompt';
 import { useCoins } from '../../hooks/useCoins';
+import { CoinIcon } from '../../components/play/CoinIcon';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { byTopic } from '../../lib/topics';
@@ -404,7 +405,7 @@ export const TermGuess: React.FC = () => {
                 <Lightbulb className="w-4 h-4 mr-1" aria-hidden />
                 {HINTS.revealLetter.label}
                 <span className="ml-1.5 inline-flex items-center gap-0.5 text-amber-700 dark:text-amber-400">
-                  <Coins className="w-3 h-3" aria-hidden />
+                  <CoinIcon className="w-3.5 h-3.5" />
                   {hintPrice}
                 </span>
               </Button>

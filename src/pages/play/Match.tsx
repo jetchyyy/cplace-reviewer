@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion, useReducedMotion } from 'framer-motion';
-import { Check, Coins, Lightbulb, Timer, X } from 'lucide-react';
+import { Check, Lightbulb, Timer, X } from 'lucide-react';
 import { PageWrapper } from '../../components/layout/PageWrapper';
 import { Button } from '../../components/common/Button';
 import { Card } from '../../components/common/Card';
@@ -14,6 +14,7 @@ import { UpgradePrompt } from '../../components/plan/UpgradePrompt';
 import { HINTS } from '../../game/coins';
 import type { ReviewItem } from '../../game/review';
 import { useCoins } from '../../hooks/useCoins';
+import { CoinIcon } from '../../components/play/CoinIcon';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { dateKey, seededRandom, shuffleWith } from '../../game/random';
@@ -273,7 +274,7 @@ export const Match: React.FC = () => {
                 <Lightbulb className="w-4 h-4 mr-1" aria-hidden />
                 Reveal a pair
                 <span className="ml-1.5 inline-flex items-center gap-0.5 text-amber-700 dark:text-amber-400">
-                  <Coins className="w-3 h-3" aria-hidden />
+                  <CoinIcon className="w-3.5 h-3.5" />
                   {hintPrice}
                 </span>
               </Button>

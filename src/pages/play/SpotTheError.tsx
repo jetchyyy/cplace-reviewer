@@ -1,6 +1,6 @@
 import React, { useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { AlertTriangle, Award, CheckCircle2, Coins, Lightbulb, Search, Sparkles, Target, Wrench, XCircle } from 'lucide-react';
+import { AlertTriangle, Award, CheckCircle2, Lightbulb, Search, Sparkles, Target, Wrench, XCircle } from 'lucide-react';
 import { PageWrapper } from '../../components/layout/PageWrapper';
 import { Button } from '../../components/common/Button';
 import { Card } from '../../components/common/Card';
@@ -25,6 +25,7 @@ import type { ReviewItem } from '../../game/review';
 import { BADGES } from '../../game/badges';
 import type { Mission } from '../../game/missions';
 import { useCoins } from '../../hooks/useCoins';
+import { CoinIcon } from '../../components/play/CoinIcon';
 import { useGameProgress } from '../../hooks/useGameProgress';
 import { usePlayFilters } from '../../hooks/usePlayFilters';
 import { recordStudyActivity } from '../../lib/activity';
@@ -387,7 +388,7 @@ export const SpotTheError: React.FC = () => {
                     <Lightbulb className="w-3.5 h-3.5 mr-1" aria-hidden />
                     Show section
                     <span className="ml-1 inline-flex items-center gap-0.5 text-amber-700 dark:text-amber-400">
-                      <Coins className="w-3 h-3" aria-hidden />
+                      <CoinIcon className="w-3.5 h-3.5" />
                       {hintPrice}
                     </span>
                   </Button>
